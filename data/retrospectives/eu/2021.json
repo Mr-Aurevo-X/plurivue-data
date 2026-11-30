@@ -1,0 +1,193 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2021,
+  "generated_at": "2026-12-01T01:45:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2021",
+  "moments": [
+    {
+      "id": "plan-relance-belgique-valide",
+      "date": "2021-06-23",
+      "title": "La Commission valide le plan de relance belge de 5,9 milliards d'euros",
+      "summary": "Le 23 juin 2021, la Commission a donné un avis favorable au plan belge pour la reprise et la résilience, étape vers le versement de 5,9 milliards d'euros de subventions. Le 3 août, la Belgique a reçu 770 millions d'euros de préfinancement.",
+      "category": "belgique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://commission.europa.eu/strategy-and-policy/coronavirus-response/timeline-eu-action-2021_en"
+        }
+      ]
+    },
+    {
+      "id": "loi-europeenne-climat",
+      "date": "2021-06-28",
+      "title": "La loi européenne sur le climat inscrit la neutralité climatique 2050 dans le droit",
+      "summary": "Le Conseil a adopté le 28 juin 2021 la loi européenne sur le climat, qui rend contraignants l'objectif de neutralité climatique en 2050 et la réduction des émissions nettes d'au moins 55 % en 2030 par rapport à 1990.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2021/06/28/council-adopts-european-climate-law/"
+        },
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://climate.ec.europa.eu/areas-action/european-climate-law_en"
+        }
+      ]
+    },
+    {
+      "id": "certificat-covid-numerique",
+      "date": "2021-07-01",
+      "title": "Le certificat Covid numérique de l'UE entre en application",
+      "summary": "Depuis le 1er juillet 2021, les citoyens et résidents de l'UE peuvent faire délivrer et vérifier leur certificat Covid numérique dans toute l'Union. En octobre 2021, plus de 591 millions de certificats avaient été émis, selon la Commission.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://commission.europa.eu/strategy-and-policy/coronavirus-response/timeline-eu-action-2021_en"
+        }
+      ]
+    },
+    {
+      "id": "paquet-fit-for-55",
+      "date": "2021-07-14",
+      "title": "La Commission présente le paquet climat « Fit for 55 »",
+      "summary": "Le 14 juillet 2021, la Commission a proposé une série de textes pour atteindre l'objectif de −55 % d'émissions en 2030 : réforme du marché du carbone, nouveau marché pour les bâtiments et le transport routier, Fonds social pour le climat, normes CO2 des voitures et mécanisme d'ajustement carbone aux frontières.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://taxation-customs.ec.europa.eu/news/commission-proposes-new-carbon-border-adjustment-mechanism-and-revision-energy-taxation-directive-2021-07-14_en"
+        },
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52021DC0550"
+        }
+      ]
+    },
+    {
+      "id": "vaccination-70-pour-cent",
+      "date": "2021-07-27",
+      "title": "70 % des adultes de l'UE ont reçu au moins une dose de vaccin",
+      "summary": "Le 27 juillet 2021, Ursula von der Leyen a annoncé que 70 % de la population adulte de l'UE avait reçu au moins une dose de vaccin contre la Covid-19.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://commission.europa.eu/strategy-and-policy/coronavirus-response/timeline-eu-action-2021_en"
+        }
+      ]
+    },
+    {
+      "id": "premiere-obligation-verte-ngeu",
+      "date": "2021-10-12",
+      "title": "Première obligation verte de NextGenerationEU : 12 milliards d'euros levés",
+      "summary": "Le 12 octobre 2021, la Commission a émis la première obligation verte de NextGenerationEU et levé 12 milliards d'euros réservés à des investissements verts. Selon la Commission, c'était la plus grande émission d'obligation verte au monde.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://commission.europa.eu/strategy-and-policy/coronavirus-response/timeline-eu-action-2021_en"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-climat-2021",
+      "title": "Règlement (UE) 2021/1119, loi européenne sur le climat",
+      "summary": "Neutralité climatique de l'UE en 2050 et réduction d'au moins 55 % des émissions nettes en 2030 par rapport à 1990.",
+      "adopted_on": "2021-06-28",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — communiqué",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2021/06/28/council-adopts-european-climate-law/"
+        },
+        {
+          "label": "Commission — loi climat",
+          "url": "https://climate.ec.europa.eu/areas-action/european-climate-law_en"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2021",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.6,
+      "unit": "%",
+      "previous": 0.3,
+      "change": 2.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2021",
+      "label": "Inflation moyenne, UE (IPCH)",
+      "value": 2.9,
+      "unit": "%",
+      "previous": 0.7,
+      "change": 2.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2021",
+      "label": "Croissance du PIB réel, UE",
+      "value": 6.4,
+      "unit": "%",
+      "previous": -5.5,
+      "change": 11.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (tec00115)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00115/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2021",
+      "label": "Taux de chômage, UE (15-74 ans)",
+      "value": 7.1,
+      "unit": "%",
+      "previous": 7.2,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "loi-europeenne-climat",
+    "certificat-covid-numerique",
+    "plan-relance-belgique-valide"
+  ]
+}

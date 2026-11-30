@@ -1,0 +1,216 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2020,
+  "generated_at": "2026-12-01T01:45:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2020",
+  "moments": [
+    {
+      "id": "brexit-sortie-royaume-uni",
+      "date": "2020-01-31",
+      "title": "Le Royaume-Uni quitte l'Union européenne",
+      "summary": "Le 31 janvier 2020 à minuit, heure de Bruxelles, le Royaume-Uni a cessé d'être un État membre et l'accord de retrait est entré en vigueur. Une période de transition s'est ouverte jusqu'au 31 décembre 2020.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/policies/the-eu-uk-withdrawal-agreement/timeline-eu-uk-withdrawal-agreement/"
+        },
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2020/01/30/brexit-council-adopts-decision-to-conclude-the-withdrawal-agreement/"
+        }
+      ]
+    },
+    {
+      "id": "sure-chomage-partiel",
+      "date": "2020-05-19",
+      "title": "Covid-19 : l'UE crée SURE, jusqu'à 100 milliards d'euros de prêts pour le chômage partiel",
+      "summary": "Le Conseil a adopté le 19 mai 2020 l'instrument SURE, qui permet de prêter aux États membres jusqu'à 100 milliards d'euros à des conditions favorables pour financer le chômage partiel et des mesures similaires pendant la pandémie.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2020/05/19/covid-19-council-reaches-political-agreement-on-temporary-support-to-mitigate-unemployment-risks-in-an-emergency-sure/"
+        },
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/eli/reg/2020/672/oj/eng"
+        }
+      ]
+    },
+    {
+      "id": "plan-de-relance-next-generation-eu",
+      "date": "2020-07-21",
+      "title": "Accord des Vingt-Sept sur le plan de relance NextGenerationEU de 750 milliards d'euros",
+      "summary": "Après un sommet de cinq jours, le Conseil européen a autorisé le 21 juillet 2020 la Commission à emprunter jusqu'à 750 milliards d'euros (prix 2018) sur les marchés pour financer la relance : 390 milliards de subventions et 360 milliards de prêts, à rembourser au plus tard en 2058.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil européen",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/media/45125/210720-euco-final-conclusions-fr.pdf"
+        },
+        {
+          "outlet": "Conseil européen",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/meetings/european-council/2020/07/17-21/"
+        }
+      ]
+    },
+    {
+      "id": "cadre-financier-2021-2027-adopte",
+      "date": "2020-12-17",
+      "title": "Le budget pluriannuel 2021-2027 est adopté",
+      "summary": "Le Conseil a adopté le 17 décembre 2020 le règlement fixant le cadre financier pluriannuel 2021-2027, après l'approbation du Parlement européen la veille. Il fonctionne avec le plan de relance NextGenerationEU.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2020/12/17/multiannual-financial-framework-for-2021-2027-adopted/"
+        },
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/eli/reg/2020/2093/oj/eng"
+        }
+      ]
+    },
+    {
+      "id": "premier-vaccin-covid-autorise",
+      "date": "2020-12-21",
+      "title": "La Commission autorise le premier vaccin contre la Covid-19",
+      "summary": "Le 21 décembre 2020, la Commission européenne a accordé une autorisation conditionnelle de mise sur le marché au vaccin de BioNTech et Pfizer, le premier vaccin contre la Covid-19 autorisé dans l'UE, après l'avis favorable de l'Agence européenne des médicaments.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_20_2466/IP_20_2466_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "accord-commerce-ue-royaume-uni",
+      "date": "2020-12-24",
+      "title": "Accord de commerce et de coopération entre l'UE et le Royaume-Uni",
+      "summary": "Le 24 décembre 2020, après de longues négociations, la Commission a conclu avec le Royaume-Uni un accord sur leurs relations futures, une semaine avant la fin de la période de transition.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_20_2531/IP_20_2531_EN.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "reglement-sure",
+      "title": "Règlement (UE) 2020/672 créant l'instrument SURE",
+      "summary": "Instrument temporaire de prêts jusqu'à 100 milliards d'euros pour soutenir le chômage partiel pendant la pandémie de Covid-19.",
+      "adopted_on": "2020-05-19",
+      "level": "international",
+      "sources": [
+        {
+          "label": "EUR-Lex — règlement 2020/672",
+          "url": "https://eur-lex.europa.eu/eli/reg/2020/672/oj/eng"
+        }
+      ]
+    },
+    {
+      "id": "reglement-cfp-2021-2027",
+      "title": "Règlement (UE, Euratom) 2020/2093 fixant le cadre financier pluriannuel 2021-2027",
+      "summary": "Plafonds de dépenses de l'UE pour 2021-2027, adoptés par le Conseil après l'approbation du Parlement européen.",
+      "adopted_on": "2020-12-17",
+      "level": "international",
+      "sources": [
+        {
+          "label": "EUR-Lex — règlement 2020/2093",
+          "url": "https://eur-lex.europa.eu/eli/reg/2020/2093/oj/eng"
+        },
+        {
+          "label": "Conseil de l'UE — communiqué",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2020/12/17/multiannual-financial-framework-for-2021-2027-adopted/"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2020",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 0.3,
+      "unit": "%",
+      "previous": 1.2,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2020",
+      "label": "Inflation moyenne, UE (IPCH)",
+      "value": 0.7,
+      "unit": "%",
+      "previous": 1.4,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2020",
+      "label": "Croissance du PIB réel, UE",
+      "value": -5.5,
+      "unit": "%",
+      "previous": 1.9,
+      "change": -7.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (tec00115)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00115/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2020",
+      "label": "Taux de chômage, UE (15-74 ans)",
+      "value": 7.2,
+      "unit": "%",
+      "previous": 6.8,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "plan-de-relance-next-generation-eu",
+    "brexit-sortie-royaume-uni",
+    "premier-vaccin-covid-autorise"
+  ]
+}

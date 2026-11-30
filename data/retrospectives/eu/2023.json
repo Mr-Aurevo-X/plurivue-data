@@ -1,0 +1,192 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2023,
+  "generated_at": "2026-12-01T01:45:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2023",
+  "moments": [
+    {
+      "id": "croatie-euro-schengen",
+      "date": "2023-01-01",
+      "title": "La Croatie adopte l'euro et rejoint l'espace Schengen",
+      "summary": "Le 1er janvier 2023, la Croatie est devenue le 20e pays de la zone euro et les contrôles aux frontières intérieures terrestres et maritimes ont été levés ; ceux des aéroports ont pris fin le 26 mars 2023.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/07/12/croatia-set-to-join-the-euro-area-on-1-january-2023-council-adopts-final-required-legal-acts/"
+        },
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/12/08/schengen-area-council-decides-to-lift-border-controls-with-croatia/"
+        }
+      ]
+    },
+    {
+      "id": "fin-moteurs-thermiques-2035",
+      "date": "2023-03-28",
+      "title": "Voitures neuves : objectif zéro émission de CO2 en 2035",
+      "summary": "Le 28 mars 2023, le Conseil a adopté de nouvelles normes : −55 % d'émissions de CO2 pour les voitures neuves et −50 % pour les camionnettes de 2030 à 2034 par rapport à 2021, puis −100 % à partir de 2035.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2023/03/28/fit-for-55-council-adopts-regulation-on-co2-emissions-for-new-cars-and-vans/"
+        },
+        {
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/business/autos-transportation/eu-countries-poised-approve-2035-phaseout-co2-emitting-cars-2023-03-28/"
+        }
+      ]
+    },
+    {
+      "id": "accord-politique-ai-act",
+      "date": "2023-12-09",
+      "title": "Accord politique sur le règlement européen sur l'intelligence artificielle",
+      "summary": "Le 9 décembre 2023, après trois jours de négociations, le Conseil et le Parlement ont conclu un accord provisoire sur les premières règles complètes au monde pour l'IA, fondées sur le niveau de risque, avec des interdictions pour certains usages.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2023/12/09/artificial-intelligence-act-council-and-parliament-strike-a-deal-on-the-first-worldwide-rules-for-ai/"
+        },
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_6473/IP_23_6473_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ouverture-negociations-ukraine-moldavie",
+      "date": "2023-12-14",
+      "title": "Le Conseil européen décide d'ouvrir les négociations d'adhésion avec l'Ukraine et la Moldavie",
+      "summary": "Lors du sommet des 14 et 15 décembre 2023, le Conseil européen a décidé d'ouvrir les négociations d'adhésion avec l'Ukraine et la République de Moldavie, une fois remplies les étapes recommandées par la Commission.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil européen",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2023/12/14-15/"
+        },
+        {
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/world-europe-67722252"
+        }
+      ]
+    },
+    {
+      "id": "accord-pacte-migration",
+      "date": "2023-12-20",
+      "title": "Accord entre le Conseil et le Parlement sur le pacte migration et asile",
+      "summary": "Le 20 décembre 2023, le Conseil et le Parlement européen ont trouvé un accord politique sur les principaux textes du pacte : procédures d'asile, gestion de l'asile et de la migration avec un mécanisme de solidarité, filtrage, Eurodac et situations de crise.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2023/12/20/the-council-and-the-european-parliament-reach-breakthrough-in-reform-of-eu-asylum-and-migration-system/"
+        },
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://home-affairs.ec.europa.eu/news/historic-agreement-reached-today-european-parliament-and-council-pact-migration-and-asylum-2023-12-20_en"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "co2-voitures-2023",
+      "title": "Règlement (UE) 2023/851 sur les normes de CO2 des voitures et camionnettes neuves",
+      "summary": "Réduction de 100 % des émissions de CO2 des voitures et camionnettes neuves à partir de 2035.",
+      "adopted_on": "2023-03-28",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — communiqué",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2023/03/28/fit-for-55-council-adopts-regulation-on-co2-emissions-for-new-cars-and-vans/"
+        },
+        {
+          "label": "EUR-Lex — règlement 2023/851",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R0851"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2023",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 5.4,
+      "unit": "%",
+      "previous": 8.4,
+      "change": -3.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2023",
+      "label": "Inflation moyenne, UE (IPCH)",
+      "value": 6.4,
+      "unit": "%",
+      "previous": 9.2,
+      "change": -2.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2023",
+      "label": "Croissance du PIB réel, UE",
+      "value": 0.4,
+      "unit": "%",
+      "previous": 3.6,
+      "change": -3.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (tec00115)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00115/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2023",
+      "label": "Taux de chômage, UE (15-74 ans)",
+      "value": 6.1,
+      "unit": "%",
+      "previous": 6.2,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "ouverture-negociations-ukraine-moldavie",
+    "accord-politique-ai-act",
+    "accord-pacte-migration"
+  ]
+}

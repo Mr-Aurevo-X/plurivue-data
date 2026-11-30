@@ -1,0 +1,276 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2024,
+  "generated_at": "2026-12-01T01:45:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2024",
+  "moments": [
+    {
+      "id": "pacte-migration-adopte",
+      "date": "2024-05-14",
+      "title": "Le Conseil adopte le pacte sur la migration et l'asile",
+      "summary": "Le 14 mai 2024, le Conseil a adopté les dix textes du pacte sur la migration et l'asile, qui réforment les procédures d'asile, la gestion des frontières et la solidarité entre États. Ils s'appliquent depuis le 12 juin 2026.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/05/14/the-council-adopts-the-eu-s-pact-on-migration-and-asylum/"
+        },
+        {
+          "outlet": "Commission européenne",
+          "language": "fr",
+          "url": "https://france.representation.ec.europa.eu/informations-et-evenements/informations/le-pacte-asile-et-migration-entre-en-vigueur-le-12-juin-2026-06-11_fr"
+        }
+      ]
+    },
+    {
+      "id": "ai-act-adopte",
+      "date": "2024-05-21",
+      "title": "Feu vert final au règlement européen sur l'intelligence artificielle",
+      "summary": "Le 21 mai 2024, le Conseil a approuvé le règlement sur l'IA, présenté comme les premières règles complètes au monde. Il classe les systèmes selon leur niveau de risque et fixe des obligations et des sanctions.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/05/21/artificial-intelligence-ai-act-council-gives-final-green-light-to-the-first-worldwide-rules-on-ai/"
+        }
+      ]
+    },
+    {
+      "id": "elections-europeennes-2024",
+      "date": "2024-06-09",
+      "title": "Élections européennes : participation de 50,74 %",
+      "summary": "Les citoyens de l'UE ont élu leurs eurodéputés du 6 au 9 juin 2024. La participation finale a atteint 50,74 %, contre 50,66 % en 2019. En Belgique, où le vote est obligatoire, elle était de 89,01 %.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement européen",
+          "language": "en",
+          "url": "https://results.elections.europa.eu/en/turnout/"
+        }
+      ]
+    },
+    {
+      "id": "fin-presidence-belge",
+      "date": "2024-06-30",
+      "title": "La présidence belge du Conseil de l'UE s'achève",
+      "summary": "La Belgique a présidé le Conseil de l'UE de janvier à juin 2024. Selon la RTBF, 69 accords ont été conclus en trilogue et près de 90 textes approuvés par le Conseil, dont le pacte sur la migration, la loi sur l'IA et la loi sur la restauration de la nature. Les négociations d'adhésion avec l'Ukraine se sont aussi ouvertes.",
+      "category": "belgique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/la-presidence-belge-du-conseil-de-l-ue-s-acheve-la-belgique-a-fait-le-job-11396467"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/international/europe/2024/06/30/la-belgique-cede-la-presidence-du-conseil-de-lunion-europeenne-avec-le-sentiment-du-devoir-accompli-3UIU4QA2LBDNPE7ORSIDC3D4GE/"
+        }
+      ]
+    },
+    {
+      "id": "nouvelle-commission-approuvee",
+      "date": "2024-11-27",
+      "title": "Le Parlement approuve la deuxième Commission von der Leyen",
+      "summary": "Le 27 novembre 2024, le Parlement européen a approuvé le nouveau collège des commissaires par 370 voix contre 282 et 36 abstentions.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement européen",
+          "language": "en",
+          "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-11-27-VOT_EN.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "pacte-migration-2024",
+      "title": "Pacte sur la migration et l'asile (dix actes législatifs)",
+      "summary": "Réforme des procédures d'asile et de retour, du filtrage aux frontières, d'Eurodac et création d'un mécanisme permanent de solidarité.",
+      "adopted_on": "2024-05-14",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — communiqué",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/05/14/the-council-adopts-the-eu-s-pact-on-migration-and-asylum/"
+        }
+      ]
+    },
+    {
+      "id": "ai-act-2024",
+      "title": "Règlement sur l'intelligence artificielle",
+      "summary": "Règles fondées sur le risque pour les systèmes d'IA, avec des interdictions d'usages, des obligations pour l'IA à haut risque et des sanctions.",
+      "adopted_on": "2024-05-21",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — communiqué",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/05/21/artificial-intelligence-ai-act-council-gives-final-green-light-to-the-first-worldwide-rules-on-ai/"
+        }
+      ]
+    },
+    {
+      "id": "schengen-bulgarie-roumanie-2024",
+      "title": "Décision (UE) 2024/3212 du Conseil sur la levée des contrôles terrestres avec la Bulgarie et la Roumanie",
+      "summary": "Fixe au 1er janvier 2025 la fin des contrôles aux frontières intérieures terrestres avec et entre la Bulgarie et la Roumanie.",
+      "adopted_on": "2024-12-12",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — communiqué",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/12/12/schengen-council-decides-to-lift-land-border-controls-with-bulgaria-and-romania/"
+        },
+        {
+          "label": "EUR-Lex — décision 2024/3212",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024D3212"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2024",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.4,
+      "unit": "%",
+      "previous": 5.4,
+      "change": -3.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2024",
+      "label": "Inflation moyenne, UE (IPCH)",
+      "value": 2.6,
+      "unit": "%",
+      "previous": 6.4,
+      "change": -3.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2024",
+      "label": "Croissance du PIB réel, UE",
+      "value": 1.4,
+      "unit": "%",
+      "previous": 0.4,
+      "change": 1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (tec00115)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tec00115/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2024",
+      "label": "Taux de chômage, UE (15-74 ans)",
+      "value": 6.0,
+      "unit": "%",
+      "previous": 6.1,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "participation-europeennes-2024",
+      "label": "Participation aux européennes (vs 2019)",
+      "value": 50.74,
+      "unit": "%",
+      "previous": 50.66,
+      "change": 0.08,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Parlement européen, résultats définitifs",
+      "source_url": "https://results.elections.europa.eu/en/turnout/"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-europeennes-juin-2024",
+      "date": "2024-06-09",
+      "kind": "election",
+      "title": "Élections du Parlement européen",
+      "summary": "Élection des eurodéputés du 6 au 9 juin 2024 ; participation finale de 50,74 % dans l'UE et de 89,01 % en Belgique.",
+      "sources": [
+        {
+          "label": "Parlement européen — résultats",
+          "url": "https://results.elections.europa.eu/en/turnout/"
+        }
+      ]
+    },
+    {
+      "id": "von-der-leyen-reelue",
+      "date": "2024-07-18",
+      "kind": "government",
+      "title": "Ursula von der Leyen réélue présidente de la Commission",
+      "summary": "Le Parlement européen a réélu Ursula von der Leyen par 401 voix contre 284 et 15 abstentions.",
+      "sources": [
+        {
+          "label": "Parlement européen — résumé OEIL",
+          "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1786815"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/eu-parliament-decide-second-term-commission-chief-von-der-leyen-2024-07-18/"
+        }
+      ]
+    },
+    {
+      "id": "college-commissaires-approuve",
+      "date": "2024-11-27",
+      "kind": "government",
+      "title": "Approbation du collège des commissaires 2024-2029",
+      "summary": "Le Parlement a approuvé le collège par 370 voix contre 282 et 36 abstentions.",
+      "sources": [
+        {
+          "label": "Parlement européen — résultats des votes",
+          "url": "https://www.europarl.europa.eu/doceo/document/PV-10-2024-11-27-VOT_EN.html"
+        }
+      ]
+    },
+    {
+      "id": "costa-president-conseil-europeen",
+      "date": "2024-12-01",
+      "kind": "government",
+      "title": "António Costa prend ses fonctions de président du Conseil européen",
+      "summary": "Élu par les dirigeants le 27 juin 2024, António Costa a pris ses fonctions le 1er décembre 2024 pour un mandat de deux ans et demi.",
+      "sources": [
+        {
+          "label": "Conseil européen — biographie",
+          "url": "https://www.consilium.europa.eu/en/european-council/president/biography/"
+        },
+        {
+          "label": "EUR-Lex — décision 2024/1861",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024D1861"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-europeennes-2024",
+    "nouvelle-commission-approuvee",
+    "ai-act-adopte"
+  ]
+}
