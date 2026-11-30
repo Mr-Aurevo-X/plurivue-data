@@ -1,0 +1,310 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2020,
+  "generated_at": "2026-12-01T01:30:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2020",
+  "moments": [
+    {
+      "id": "wilmes-ii-confinement",
+      "date": "2020-03-17",
+      "title": "Le gouvernement Wilmès II prête serment et annonce le premier confinement",
+      "summary": "Le 17 mars 2020, le Roi nomme un gouvernement de plein exercice dirigé par Sophie Wilmès, composé de l'équipe qui gérait les affaires courantes. Le soir même, après le Conseil national de sécurité, la Première ministre annonce un confinement général à partir du lendemain midi : la population doit rester chez elle, sauf déplacements essentiels.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2020/03/17/la-belgique-passe-au-confinement-general-a-partir-de-mercredi-mi/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/17-mars-2020-20h28-sophie-wilmes-s-adresse-solennellement-a-la-belgique-le-premier-confinement-est-lance-11519011"
+        }
+      ]
+    },
+    {
+      "id": "loi-euthanasie-2020",
+      "date": "2020-03-23",
+      "title": "La loi modifiant la législation sur l'euthanasie est publiée",
+      "summary": "La loi du 15 mars 2020, publiée au Moniteur le 23 mars et en vigueur le 2 avril, prévoit qu'aucune clause écrite ou non écrite ne peut empêcher un médecin de pratiquer une euthanasie dans les conditions légales, et encadre le refus du médecin pour raison de conscience.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Moniteur belge (Justel)",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2020/03/15/2020040680/justel"
+        }
+      ]
+    },
+    {
+      "id": "pouvoirs-speciaux-covid",
+      "date": "2020-03-26",
+      "title": "La Chambre vote les pouvoirs spéciaux contre le coronavirus",
+      "summary": "La Chambre adopte le 26 mars 2020 deux lois habilitant le Roi à prendre, par arrêtés délibérés en Conseil des ministres, des mesures contre la propagation du Covid-19 et ses conséquences. Ces pouvoirs sont limités à trois mois et les arrêtés doivent être confirmés par une loi dans l'année.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Chambre",
+          "language": "fr",
+          "url": "https://www.lachambre.be/FLWB/html/55/F/55K1104.html"
+        },
+        {
+          "outlet": "Moniteur belge (Justel)",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2020/03/27/2020040937/justel"
+        }
+      ]
+    },
+    {
+      "id": "regrets-roi-congo",
+      "date": "2020-06-30",
+      "title": "Le roi Philippe exprime ses « plus profonds regrets » pour la période coloniale",
+      "summary": "Pour le 60e anniversaire de l'indépendance de la République démocratique du Congo, le roi Philippe adresse une lettre au président Félix Tshisekedi. Il y exprime ses plus profonds regrets pour les violences et les souffrances de l'État indépendant du Congo puis de la période coloniale belge.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2020/06/30/le-roi-philippe-exprime-ses-plus-profonds-regrets-pour-les-sou/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/le-roi-philippe-exprime-au-congo-ses-profonds-regrets-pour-les-blessures-du-passe-10532781"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-de-croo",
+      "date": "2020-10-01",
+      "title": "Alexander De Croo devient Premier ministre de la coalition Vivaldi",
+      "summary": "Le 1er octobre 2020, 493 jours après les élections, le gouvernement d'Alexander De Croo prête serment devant le Roi. La coalition dite Vivaldi réunit sept partis : PS, sp.a, MR, Open Vld, CD&V, Ecolo et Groen. Sophie Wilmès devient vice-Première ministre et ministre des Affaires étrangères.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/agenda/prestation-de-serment-du-gouvernement-federal"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/les-nouveaux-ministres-du-nouveau-gouvernement-belge-ont-prete-serment-ce-matin-chez-le-roi-voici-leurs-noms-et-fonctions-10597060"
+        }
+      ]
+    },
+    {
+      "id": "second-confinement",
+      "date": "2020-11-02",
+      "title": "La Belgique entre dans un « confinement renforcé » de six semaines",
+      "summary": "Décidé par le Comité de concertation le 30 octobre, un confinement renforcé entre en vigueur le 2 novembre 2020 pour six semaines, en principe jusqu'au 13 décembre. Les commerces non essentiels ferment, avec une reprise partielle de l'enseignement prévue le 16 novembre.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2020/10/30/la-belgique-passera-le-2-novembre-a-un-confinement-renforce-de/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/comite-de-concertation-les-commerces-non-essentiels-devront-fermer-leurs-portes-a-partir-du-lundi-2-novembre-jusqu-au-13-decembre-10621438"
+        }
+      ]
+    },
+    {
+      "id": "premieres-vaccinations",
+      "date": "2020-12-28",
+      "title": "Premières vaccinations contre le Covid-19 dans trois maisons de repos",
+      "summary": "Les premières doses du vaccin Pfizer-BioNTech, produit à Puurs, sont administrées le 28 décembre 2020 dans trois maisons de repos pilotes, à Puurs-Sint-Amands, Woluwe-Saint-Pierre et Mons. La campagne de vaccination générale est fixée au 5 janvier 2021.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2020/12/28/les-premiers-belges-ont-ete-vaccines-contre-le-coronavirus/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/vaccins-anti-covid-les-premieres-doses-inoculees-en-maison-de-repos-a-woluwe-mons-et-puurs-10662325"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "pouvoirs-speciaux-covid-19",
+      "title": "Lois habilitant le Roi à prendre des mesures contre la propagation du coronavirus (I et II)",
+      "summary": "Deux lois du 27 mars 2020 confient au gouvernement des pouvoirs spéciaux pour trois mois afin de lutter contre l'épidémie et ses conséquences économiques et sociales. Les arrêtés pris doivent être confirmés par la loi dans un délai d'un an.",
+      "adopted_on": "2020-03-26",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Chambre, dossier 55K1104",
+          "url": "https://www.lachambre.be/FLWB/html/55/F/55K1104.html"
+        },
+        {
+          "label": "Justel, loi du 27 mars 2020 (I)",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2020/03/27/2020040937/justel"
+        },
+        {
+          "label": "Justel, loi du 27 mars 2020 (II)",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2020/03/27/2020040938/justel"
+        }
+      ]
+    },
+    {
+      "id": "loi-euthanasie-2020",
+      "title": "Loi du 15 mars 2020 modifiant la législation relative à l'euthanasie",
+      "summary": "Le texte interdit toute clause empêchant un médecin de pratiquer une euthanasie dans les conditions légales et oblige le médecin qui refuse à en informer le patient. Il est entré en vigueur le 2 avril 2020.",
+      "adopted_on": "2020-03-15",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, loi du 15 mars 2020",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2020/03/15/2020040680/justel"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2021",
+      "value": 11521238,
+      "unit": "habitants",
+      "previous": 11492641,
+      "change": 28597,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Statbel, population légale",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/au-1er-janvier-2021-la-population-legale-belge-comptait-11521238-habitants"
+    },
+    {
+      "id": "inflation",
+      "label": "Inflation annuelle moyenne (IPC)",
+      "value": 0.7,
+      "unit": "%",
+      "previous": 1.4,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Statbel, repris par le SPF Sécurité sociale (monitoring du 5/10/2026)",
+      "source_url": "https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/elaboration-politique-sociale/WGSIC/45459_T%20F%20T3_2026_Monitoring_20261005_clean.pdf"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 5.8,
+      "unit": "%",
+      "previous": 5.5,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": -4.8,
+      "unit": "%",
+      "previous": 2.4,
+      "change": -7.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 111.4,
+      "unit": "% du PIB",
+      "previous": 97.7,
+      "change": 13.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -9.0,
+      "unit": "% du PIB",
+      "previous": -2.0,
+      "change": -7.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "wilmes-ii",
+      "date": "2020-03-17",
+      "kind": "government",
+      "title": "Le gouvernement Wilmès II devient de plein exercice",
+      "summary": "Nommé le 17 mars 2020 avec l'équipe des affaires courantes, le gouvernement Wilmès II obtient la confiance de la Chambre le 19 mars, puis des pouvoirs spéciaux pour gérer la crise du Covid-19.",
+      "sources": [
+        {
+          "label": "RTL Info, vote de confiance du 19 mars 2020",
+          "url": "https://www.rtl.be/actu/coronavirus-en-belgique-le-gouvernement-wilmes-obtient-la-confiance-la-chambre/2020-03-19/article/295209"
+        },
+        {
+          "label": "RTBF, 17 mars 2020",
+          "url": "https://www.rtbf.be/article/17-mars-2020-20h28-sophie-wilmes-s-adresse-solennellement-a-la-belgique-le-premier-confinement-est-lance-11519011"
+        },
+        {
+          "label": "Chambre, dossier 55K1104",
+          "url": "https://www.lachambre.be/FLWB/html/55/F/55K1104.html"
+        }
+      ]
+    },
+    {
+      "id": "de-croo-i",
+      "date": "2020-10-01",
+      "kind": "government",
+      "title": "Prestation de serment du gouvernement De Croo (Vivaldi)",
+      "summary": "Alexander De Croo (Open Vld) devient Premier ministre d'une coalition de sept partis : PS, sp.a, MR, Open Vld, CD&V, Ecolo et Groen. Le gouvernement est paritaire.",
+      "sources": [
+        {
+          "label": "La Monarchie belge",
+          "url": "https://www.monarchie.be/fr/agenda/prestation-de-serment-du-gouvernement-federal"
+        },
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/vivaldi-decouvrez-qui-fait-partie-du-nouveau-gouvernement-belge-et-qui-fait-quoi-la-photo-de-famille-interactive-10597848"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "wilmes-ii-confinement",
+    "gouvernement-de-croo",
+    "second-confinement",
+    "premieres-vaccinations"
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2023,
+  "generated_at": "2026-12-01T01:30:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2023",
+  "moments": [
+    {
+      "id": "indexation-cp200",
+      "date": "2023-01-01",
+      "title": "Indexation historique de 11,08 % pour les employés de la CP 200",
+      "summary": "Au 1er janvier 2023, les salaires des employés de la commission paritaire 200, la plus grande du pays, sont indexés de 11,08 %, conséquence de l'inflation élevée de 2022.",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Acerta",
+          "language": "fr",
+          "url": "https://www.acerta.be/fr/inspiration/indexation-historiquement-elevee-pour-les-employes-de-la-cp-200"
+        }
+      ]
+    },
+    {
+      "id": "tihange-2-arret",
+      "date": "2023-01-31",
+      "title": "Tihange 2 cesse définitivement sa production",
+      "summary": "Dans la nuit du 31 janvier au 1er février 2023, le réacteur Tihange 2 cesse définitivement de produire de l'électricité. C'est le deuxième des sept réacteurs belges arrêtés, après Doel 3.",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "AFCN",
+          "language": "fr",
+          "url": "https://afcn.fgov.be/fr/actualites/tihange-2-la-mise-larret-sest-deroulee-en-toute-surete"
+        }
+      ]
+    },
+    {
+      "id": "delhaize-franchise",
+      "date": "2023-03-07",
+      "title": "Delhaize veut franchiser ses 128 supermarchés, grèves spontanées",
+      "summary": "Delhaize annonce son intention de convertir en magasins affiliés indépendants les 128 supermarchés qu'il gère en propre en Belgique. Des grèves spontanées éclatent le jour même dans de nombreux magasins.",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Delhaize",
+          "language": "fr",
+          "url": "https://press.delhaize.be/delhaize-annonce-son-intention-de-convertir-lensemble-de-ses-128-supermarches-belges-en-gestion-propre-en-magasins-delhaize-affilies-independants"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/entreprises-startup/2023/03/07/franchisation-des-magasins-delhaize-des-greves-spontanees-eclatent-dans-plusieurs-supermarches-C64WWQJC7JFUBIFTREYT4RGOCI/"
+        }
+      ]
+    },
+    {
+      "id": "accord-engie-juin",
+      "date": "2023-06-29",
+      "title": "Accord avec Engie sur la prolongation de Doel 4 et Tihange 3",
+      "summary": "Engie et le gouvernement belge signent un accord intermédiaire sur l'extension de Doel 4 et Tihange 3. Il prévoit aussi un transfert à l'État des obligations liées aux déchets nucléaires d'Engie en Belgique, pour un montant total de 15 milliards d'euros.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Engie",
+          "language": "fr",
+          "url": "https://corporate.press.engie.be/fr/presse/engie-signe-un-accord-avec-le-gouvernement-belge-sur-la-prolongation-des-reacteurs"
+        }
+      ]
+    },
+    {
+      "id": "accord-pensions-2023",
+      "date": "2023-07-10",
+      "title": "Accord au sein du gouvernement sur une réforme des pensions",
+      "summary": "Le Premier ministre et la ministre des Pensions Karine Lalieux annoncent un accord : un bonus pension progressif, versé net et possible en une fois jusqu'à 22.645 euros après trois années de travail supplémentaires, et une péréquation des pensions de la fonction publique plafonnée à 0,3 %.",
+      "category": "pensions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2023/07/10/le-gouvernement-federal-parvient-a-un-accord-sur-la-reforme-des/"
+        }
+      ]
+    },
+    {
+      "id": "reforme-fiscale-echec",
+      "date": "2023-07-18",
+      "title": "Pas d'accord sur la réforme fiscale",
+      "summary": "Après cinq semaines de discussions, le gouvernement De Croo constate qu'un accord sur la réforme fiscale du ministre des Finances n'est pas possible sans peser significativement sur le budget.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2023/07/19/le-gouvernement-de-croo-echoue-a-saccorder-sur-une-reforme-fisca/"
+        }
+      ]
+    },
+    {
+      "id": "verdict-attentats",
+      "date": "2023-07-25",
+      "title": "Verdict du procès des attentats de Bruxelles",
+      "summary": "Le jury de la cour d'assises reconnaît Salah Abdeslam, Mohamed Abrini et d'autres accusés coupables d'assassinats dans un contexte terroriste. Les peines sont prononcées le 15 septembre : 30 ans pour Mohamed Abrini et aucune nouvelle peine pour Salah Abdeslam, déjà condamné en France.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTL Info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/belgique/faits-divers/proces-des-attentats-de-bruxelles-abdeslam-abrini-et-quatre-autres-accuses/2023-07-25/article/572372"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/proces-des-attentats-de-bruxelles-peines-mesurees-pour-les-accuses-les-jures-ont-tenu-compte-de-la-severite-de-la-justice-francaise-11255226"
+        }
+      ]
+    },
+    {
+      "id": "attentat-16-octobre",
+      "date": "2023-10-16",
+      "title": "Attentat à Bruxelles : deux supporters suédois tués",
+      "summary": "Un homme ouvre le feu près de la place Sainctelette, à Bruxelles, et tue deux supporters suédois, à quelques heures d'un match de qualification pour l'Euro 2024 entre la Belgique et la Suède. Le parquet fédéral se saisit de l'enquête et le niveau de la menace est relevé à 4 dans la Région bruxelloise.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/attentat-a-bruxelles-deux-supporters-de-la-suede-tues-un-blesse-suspect-en-fuite-le-rappel-des-faits-11272900"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2024",
+      "value": 11763650,
+      "unit": "habitants",
+      "previous": 11697557,
+      "change": 66093,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Statbel, population légale",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/la-belgique-comptait-11763650-habitants-au-1er-janvier-2024"
+    },
+    {
+      "id": "inflation",
+      "label": "Inflation annuelle moyenne (IPC)",
+      "value": 4.1,
+      "unit": "%",
+      "previous": 9.6,
+      "change": -5.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Statbel, repris par le SPF Sécurité sociale (monitoring du 5/10/2026)",
+      "source_url": "https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/elaboration-politique-sociale/WGSIC/45459_T%20F%20T3_2026_Monitoring_20261005_clean.pdf"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 5.5,
+      "unit": "%",
+      "previous": 5.6,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 4.0,
+      "change": -2.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 102.3,
+      "unit": "% du PIB",
+      "previous": 103.3,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.1,
+      "unit": "% du PIB",
+      "previous": -3.5,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "verdict-attentats",
+    "attentat-16-octobre",
+    "accord-pensions-2023",
+    "indexation-cp200"
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2022,
+  "generated_at": "2026-12-01T01:30:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2022",
+  "moments": [
+    {
+      "id": "deal-emploi",
+      "date": "2022-02-15",
+      "title": "Le gouvernement s'accorde sur un « deal pour l'emploi »",
+      "summary": "Le gouvernement fédéral conclut une réforme du marché du travail en quatre piliers. Elle prévoit notamment la possibilité de prester un temps plein sur quatre jours à la demande du travailleur, un droit à la déconnexion, davantage de formation et des horaires variables communiqués au moins sept jours à l'avance.",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2022/02/15/le-gouvernement-saccorde-sur-une-reforme-du-marche-du-travail-e/"
+        }
+      ]
+    },
+    {
+      "id": "code-jaune",
+      "date": "2022-03-07",
+      "title": "Code jaune : fin du Covid Safe Ticket",
+      "summary": "La Belgique passe au code jaune du baromètre corona le 7 mars 2022. Le Covid Safe Ticket est suspendu et le masque reste limité aux transports en commun et aux soins.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2022/03/04/la-belgique-en-code-jaune-des-le-7-mars-le-cst-suspendu-le-ma/"
+        }
+      ]
+    },
+    {
+      "id": "mesures-energie",
+      "date": "2022-03-14",
+      "title": "Mesures d'urgence face à la flambée des prix de l'énergie",
+      "summary": "Le gouvernement fédéral décide de réduire la TVA sur le gaz à 6 % d'avril à fin septembre, de prolonger la TVA réduite sur l'électricité et le tarif social élargi, dont bénéficie un ménage sur cinq, et d'aider les ménages qui se chauffent au mazout.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/carburant-mazout-gaz-et-electricite-le-gouvernement-federal-s-accorde-pour-prendre-des-mesures-urgentes-10954479"
+        }
+      ]
+    },
+    {
+      "id": "prolongation-doel4-tihange3",
+      "date": "2022-03-18",
+      "title": "Le gouvernement veut prolonger Doel 4 et Tihange 3 de dix ans",
+      "summary": "Le gouvernement fédéral reporte la sortie complète du nucléaire et décide de prolonger de dix ans les réacteurs Doel 4 et Tihange 3, avec un mandat de négociation avec l'exploitant Engie.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2022/03/18/la-sortie-du-nucleaire-reportee-le-gouvernement-federal-veut-p/"
+        }
+      ]
+    },
+    {
+      "id": "roi-kinshasa",
+      "date": "2022-06-08",
+      "title": "À Kinshasa, le roi Philippe réaffirme ses regrets pour le passé colonial",
+      "summary": "Lors de sa visite en République démocratique du Congo, le roi Philippe prononce un discours sur l'esplanade du Palais du Peuple à Kinshasa, où il réaffirme ses plus profonds regrets pour les blessures du passé colonial.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/agenda/discours-de-sa-majeste-le-roi-esplanade-du-palais-du-peuple-kinshasa"
+        }
+      ]
+    },
+    {
+      "id": "doel-3-arret",
+      "date": "2022-09-23",
+      "title": "Doel 3, premier réacteur belge définitivement arrêté",
+      "summary": "Le réacteur Doel 3 est définitivement déconnecté du réseau le 23 septembre 2022. C'est le premier des sept réacteurs nucléaires belges à cesser sa production dans le cadre de la sortie progressive du nucléaire.",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "AFCN",
+          "language": "fr",
+          "url": "https://afcn.fgov.be/fr/actualites/doel-3-arret-en-toute-surete"
+        },
+        {
+          "outlet": "Engie",
+          "language": "fr",
+          "url": "https://corporate.engie.be/fr/article/actualites/arret-definitif-de-doel-3"
+        }
+      ]
+    },
+    {
+      "id": "evenepoel-champion-monde",
+      "date": "2022-09-25",
+      "title": "Remco Evenepoel champion du monde sur route à Wollongong",
+      "summary": "À 22 ans, Remco Evenepoel remporte en solitaire la course en ligne des championnats du monde de cyclisme à Wollongong, en Australie, devant le Français Christophe Laporte.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/remco-evenepoel-triomphe-a-wollongong-apres-un-coup-de-maitre-de-la-belgique-et-devient-champion-du-monde-a-22-ans-11072693"
+        }
+      ]
+    },
+    {
+      "id": "inflation-record",
+      "date": "2022-10-28",
+      "title": "L'inflation atteint 12,27 % en octobre",
+      "summary": "Statbel mesure une inflation de 12,27 % en octobre 2022, son niveau le plus élevé depuis 1975, sous l'effet surtout de la hausse des prix de l'énergie. Sur l'ensemble de l'année, l'inflation moyenne atteint 9,6 %.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Statbel",
+          "language": "fr",
+          "url": "https://statbel.fgov.be/fr/nouvelles/linflation-seleve-1227"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/pouvoir-d-achat-le-taux-d-inflation-a-grimpe-a-12-27-en-octobre-un-record-depuis-1975-11094587"
+        }
+      ]
+    },
+    {
+      "id": "greve-9-novembre",
+      "date": "2022-11-09",
+      "title": "Grève générale en front commun pour le pouvoir d'achat",
+      "summary": "La CSC, la FGTB et la CGSLB mènent une grève générale contre la hausse des prix et de l'énergie et pour une marge de négociation salariale. Le réseau ferroviaire est fermé dans une grande partie des provinces de Namur, de Luxembourg et du Brabant wallon.",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/greve-generale-ce-mercredi-9-novembre-transports-en-commun-hopitaux-supermarches-voici-les-perturbations-attendues-11100133"
+        },
+        {
+          "outlet": "SNCB",
+          "language": "fr",
+          "url": "https://press.sncb.be/greve-nationale-circulation-des-trains-fortement-perturbee-ce-mercredi-9-novembre"
+        }
+      ]
+    },
+    {
+      "id": "policier-schaerbeek",
+      "date": "2022-11-10",
+      "title": "Un policier tué au couteau à Schaerbeek",
+      "summary": "Le 10 novembre 2022, un homme attaque au couteau un véhicule de police rue d'Aerschot à Schaerbeek. Le policier Thomas M., 29 ans, décède ; son collègue est blessé. Le parquet fédéral se saisit des faits, qualifiés d'assassinat dans un contexte terroriste.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parquet fédéral",
+          "language": "fr",
+          "url": "https://www.om-mp.be/sites/default/files/media/documents/Persbericht-11-11-2022.pdf"
+        }
+      ]
+    },
+    {
+      "id": "proces-attentats-ouverture",
+      "date": "2022-12-05",
+      "title": "Ouverture du procès des attentats du 22 mars 2016",
+      "summary": "Après la composition du jury le 30 novembre, la cour d'assises de Bruxelles entame le 5 décembre 2022 les audiences au fond du procès des attentats de Zaventem et de Maelbeek.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cours et tribunaux",
+          "language": "fr",
+          "url": "https://www.rechtbanken-tribunaux.be/fr/node/1492"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "droit-penal-sexuel",
+      "title": "Loi du 21 mars 2022 modifiant le Code pénal en ce qui concerne le droit pénal sexuel",
+      "summary": "La réforme du droit pénal sexuel, en vigueur depuis le 1er juin 2022, retire le travail du sexe du Code pénal et le dépénalise, tout en maintenant la répression des abus.",
+      "adopted_on": "2022-03-21",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, loi du 21 mars 2022",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/03/21/2022031330/justel"
+        },
+        {
+          "label": "SPF Justice, travail du sexe",
+          "url": "https://justice.belgium.be/fr/themes/securite_et_criminalite/travail_du_sexe"
+        }
+      ]
+    },
+    {
+      "id": "deal-emploi-loi",
+      "title": "Loi du 3 octobre 2022 portant des dispositions diverses relatives au travail",
+      "summary": "Ce texte traduit une partie du « deal pour l'emploi » : semaine de quatre jours à la demande du travailleur, droit à la déconnexion et autres mesures. Il est publié le 10 novembre 2022 et entre en vigueur le 20 novembre 2022.",
+      "adopted_on": "2022-10-03",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, loi du 3 octobre 2022",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2022/10/03/2022206360/justel"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2023",
+      "value": 11697557,
+      "unit": "habitants",
+      "previous": 11584008,
+      "change": 113549,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Statbel, population légale",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/la-belgique-comptait-11697557-habitants-au-1er-janvier-2023"
+    },
+    {
+      "id": "inflation",
+      "label": "Inflation annuelle moyenne (IPC)",
+      "value": 9.6,
+      "unit": "%",
+      "previous": 2.4,
+      "change": 7.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Statbel, repris par le SPF Sécurité sociale (monitoring du 5/10/2026)",
+      "source_url": "https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/elaboration-politique-sociale/WGSIC/45459_T%20F%20T3_2026_Monitoring_20261005_clean.pdf"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 5.6,
+      "unit": "%",
+      "previous": 6.3,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 4.0,
+      "unit": "%",
+      "previous": 6.3,
+      "change": -2.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 103.3,
+      "unit": "% du PIB",
+      "previous": 108.7,
+      "change": -5.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.5,
+      "unit": "% du PIB",
+      "previous": -5.4,
+      "change": 1.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "inflation-record",
+    "prolongation-doel4-tihange3",
+    "deal-emploi",
+    "proces-attentats-ouverture"
+  ]
+}

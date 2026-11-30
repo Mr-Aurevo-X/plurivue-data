@@ -1,0 +1,249 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2021,
+  "generated_at": "2026-12-01T01:30:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2021",
+  "moments": [
+    {
+      "id": "traque-conings",
+      "date": "2021-06-20",
+      "title": "Le corps du militaire Jürgen Conings est retrouvé à Dilsen-Stokkem",
+      "summary": "Après plusieurs semaines de recherches, le corps du militaire soupçonné de projets terroristes est retrouvé le 20 juin 2021 dans le bois de Dilsen-Stokkem. Le parquet confirme la découverte et l'OCAM estime qu'il n'y a plus de menace réelle.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2021/06/20/jurgen-conings/"
+        }
+      ]
+    },
+    {
+      "id": "euro-diables-italie",
+      "date": "2021-07-02",
+      "title": "Les Diables rouges éliminés par l'Italie en quart de finale de l'Euro",
+      "summary": "À Munich, la Belgique perd 2-1 contre l'Italie en quart de finale de l'Euro 2020, disputé en 2021. Romelu Lukaku réduit l'écart sur penalty avant la pause, sans empêcher l'élimination.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/euro-2020-l-italie-eteint-les-espoirs-des-diables-et-affrontera-l-espagne-en-demi-finale-10797181"
+        }
+      ]
+    },
+    {
+      "id": "inondations-juillet",
+      "date": "2021-07-14",
+      "title": "Inondations historiques en Wallonie : 39 morts",
+      "summary": "À la mi-juillet 2021, des pluies diluviennes touchent 209 communes wallonnes sur 262, en particulier la province de Liège et la vallée de la Vesdre. Selon la police, 39 personnes sont décédées et environ 100.000 personnes ont été sinistrées. Une commission d'enquête du Parlement wallon formule ensuite 161 recommandations.",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement de Wallonie",
+          "language": "fr",
+          "url": "https://www.wallonie.be/sites/default/files/2022-07/%5BCP%5D%20-%20Inondations%20de%20juillet%202021%20-%20Bilan%20et%20perspectives.pdf"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/inondations-de-l-ete-2021-la-commission-d-enquete-du-parlement-wallon-fait-plus-de-150-recommandations-10960941"
+        }
+      ]
+    },
+    {
+      "id": "loi-pandemie",
+      "date": "2021-07-15",
+      "title": "La Chambre adopte la « loi pandémie »",
+      "summary": "La Chambre approuve, majorité contre opposition, la loi relative aux mesures de police administrative lors d'une situation d'urgence épidémique. Promulguée le 14 août 2021, elle donne une base légale aux mesures sanitaires et entre en vigueur le 4 octobre 2021.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/la-chambre-approuve-la-loi-pandemie-interieur-majorite-contre-opposition-10805273"
+        },
+        {
+          "outlet": "Moniteur belge (Justel)",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2021/08/14/2021021663/justel"
+        }
+      ]
+    },
+    {
+      "id": "tokyo-trois-ors",
+      "date": "2021-08-08",
+      "title": "Trois médailles d'or pour la Belgique aux Jeux de Tokyo",
+      "summary": "La délégation belge termine les Jeux de Tokyo avec sept médailles : trois en or (Nafi Thiam en heptathlon, Nina Derwael aux barres asymétriques et les Red Lions en hockey), une en argent et trois en bronze. Trois titres olympiques, c'est une première depuis les Jeux de Paris en 1924.",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Team Belgium",
+          "language": "fr",
+          "url": "https://www.teambelgium.be/fr/nouvelles/tokyo-2020-jeux-uniques-avec-trois-medailles-dor-pour-le-team-belgium"
+        }
+      ]
+    },
+    {
+      "id": "budget-vivaldi-2021",
+      "date": "2021-10-12",
+      "title": "La Vivaldi conclut un accord budgétaire assorti de réformes",
+      "summary": "Le gouvernement De Croo annonce un accord budgétaire qui comprend aussi des réformes du marché du travail, la réintégration des malades de longue durée et des mesures sur les prix de l'énergie.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/conjoncture/2021/10/12/la-vivaldi-tient-son-accord-xxl-SZFNJZVXL5AJHD6NG5AWTX5DX4/"
+        }
+      ]
+    },
+    {
+      "id": "covid-safe-ticket",
+      "date": "2021-10-15",
+      "title": "Le Covid Safe Ticket devient obligatoire dans l'horeca à Bruxelles",
+      "summary": "Le Covid Safe Ticket s'applique à Bruxelles à partir du 15 octobre 2021 pour l'horeca à l'intérieur et d'autres lieux, puis en Wallonie à partir du 1er novembre.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/le-covid-safe-ticket-entre-en-vigueur-ce-15-octobre-a-bruxelles-le-1er-novembre-en-wallonie-comment-ca-marche-10860323"
+        }
+      ]
+    },
+    {
+      "id": "nucleaire-decision-reportee",
+      "date": "2021-12-23",
+      "title": "Sortie du nucléaire : la décision finale est reportée au 18 mars",
+      "summary": "Le gouvernement fédéral s'accorde sur le dossier nucléaire mais reporte au 18 mars 2022 la décision d'activer ou non un plan B, la prolongation de Doel 4 et Tihange 3, selon la sécurité d'approvisionnement en électricité.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/conjoncture/2021/12/23/la-vivaldi-reporte-sa-decision-sur-la-sortie-du-nucleaire-rendez-vous-en-mars-FEGNT65Z2NFWTJEM4RNVS2H2Z4/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-pandemie",
+      "title": "Loi relative aux mesures de police administrative lors d'une situation d'urgence épidémique",
+      "summary": "Dite « loi pandémie », elle encadre la déclaration d'une situation d'urgence épidémique et les mesures de police administrative qui peuvent être prises. Adoptée à la Chambre le 15 juillet 2021, elle porte la date du 14 août 2021 et entre en vigueur le 4 octobre 2021.",
+      "adopted_on": "2021-07-15",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, loi du 14 août 2021",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2021/08/14/2021021663/justel"
+        },
+        {
+          "label": "RTBF, vote à la Chambre",
+          "url": "https://www.rtbf.be/article/la-chambre-approuve-la-loi-pandemie-interieur-majorite-contre-opposition-10805273"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2022",
+      "value": 11584008,
+      "unit": "habitants",
+      "previous": 11521238,
+      "change": 62770,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Statbel, population légale",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/au-1er-janvier-2022-la-population-legale-belge-comptait-11584008-habitants"
+    },
+    {
+      "id": "inflation",
+      "label": "Inflation annuelle moyenne (IPC)",
+      "value": 2.4,
+      "unit": "%",
+      "previous": 0.7,
+      "change": 1.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Statbel, repris par le SPF Sécurité sociale (monitoring du 5/10/2026)",
+      "source_url": "https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/elaboration-politique-sociale/WGSIC/45459_T%20F%20T3_2026_Monitoring_20261005_clean.pdf"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 6.3,
+      "unit": "%",
+      "previous": 5.8,
+      "change": 0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 6.3,
+      "unit": "%",
+      "previous": -4.8,
+      "change": 11.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 108.7,
+      "unit": "% du PIB",
+      "previous": 111.4,
+      "change": -2.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -5.4,
+      "unit": "% du PIB",
+      "previous": -9.0,
+      "change": 3.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "inondations-juillet",
+    "tokyo-trois-ors",
+    "loi-pandemie"
+  ]
+}

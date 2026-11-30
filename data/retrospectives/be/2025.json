@@ -1,0 +1,365 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2025,
+  "generated_at": "2026-12-01T01:30:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2025",
+  "moments": [
+    {
+      "id": "gouvernement-de-wever",
+      "date": "2025-02-03",
+      "title": "Bart De Wever devient Premier ministre de la coalition Arizona",
+      "summary": "Bart De Wever (N-VA) et ses ministres prêtent serment devant le Roi. La coalition Arizona réunit cinq partis : N-VA, MR, Les Engagés, Vooruit et CD&V.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/agenda/prestation-de-serment-du-gouvernement-federal-0"
+        },
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2025/02/03/les-quinze-nouveaux-ministres-du-gouvernement-federal-ont-prete/"
+        }
+      ]
+    },
+    {
+      "id": "fusillade-clemenceau",
+      "date": "2025-02-05",
+      "title": "Fusillade près du métro Clemenceau à Anderlecht",
+      "summary": "Le 5 février 2025 vers 6 heures, des coups de feu sont tirés au-dessus de la station de métro Clemenceau à Anderlecht. Personne n'est blessé et un périmètre judiciaire est mis en place.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parquet de Bruxelles",
+          "language": "fr",
+          "url": "https://www.om-mp.be/fr/article/parquet-du-procureur-du-roi-bruxelles-communique-presse-fusillade-devant-station-clemenceau"
+        }
+      ]
+    },
+    {
+      "id": "greve-31-mars",
+      "date": "2025-03-31",
+      "title": "Grève générale contre les mesures du gouvernement fédéral",
+      "summary": "Les syndicats mènent une grève générale contre plusieurs mesures de l'accord de gouvernement, notamment sur les pensions et le pouvoir d'achat. Administrations, transports, écoles et aéroports tournent au ralenti.",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2025/03/31/greve-generale-contre-les-mesures-du-gouvernement-federal-la-b/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/trains-bus-avions-la-belgique-tourne-au-ralenti-11526154"
+        }
+      ]
+    },
+    {
+      "id": "accord-paques-defense",
+      "date": "2025-04-11",
+      "title": "Accord de Pâques : la défense portée à 2 % du PIB dès 2025",
+      "summary": "Le gouvernement fédéral décide que les dépenses de défense atteindront 2 % du PIB avant la fin de l'année. L'accord de Pâques porte aussi sur le chômage, les pensions et la santé.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/chomage-pensions-budget-defense-de-wever-obtient-un-accord-de-paques-11532256"
+        }
+      ]
+    },
+    {
+      "id": "abrogation-sortie-nucleaire",
+      "date": "2025-05-15",
+      "title": "La Chambre abroge la sortie du nucléaire",
+      "summary": "La Chambre adopte une loi en matière d'énergie nucléaire qui met fin au cadre de sortie du nucléaire. Elle porte la date du 17 mai 2025 et entre en vigueur le 5 juin 2025.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Chambre",
+          "language": "fr",
+          "url": "https://www.lachambre.be/FLWB/html/56/F/56K0318.html"
+        },
+        {
+          "outlet": "Moniteur belge (Justel)",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2025/05/17/2025003894/justel"
+        }
+      ]
+    },
+    {
+      "id": "union-championne",
+      "date": "2025-05-25",
+      "title": "L'Union Saint-Gilloise championne de Belgique, 90 ans après",
+      "summary": "En battant La Gantoise 3-1 lors de la dernière journée, l'Union Saint-Gilloise remporte son douzième titre de champion de Belgique, le premier depuis 1935.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Pro League",
+          "language": "fr",
+          "url": "https://www.proleague.be/fr/informations/lunion-saint-gilloise-sacree-pour-la-premiere-fois-en-90-ans-apres-des-play-offs-solides"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/union-saint-gilloise-la-gantoise-enfin-la-bonne-pour-les-bruxellois-direct-commente-et-auvio-18h30-11550887"
+        }
+      ]
+    },
+    {
+      "id": "chomage-limite-deux-ans",
+      "date": "2025-07-18",
+      "title": "La Chambre limite les allocations de chômage à deux ans",
+      "summary": "La Chambre adopte la loi-programme, majorité contre opposition et avec l'abstention de l'Open Vld. Elle limite dans le temps les allocations de chômage, à deux ans au maximum, et contient aussi des mesures sur le regroupement familial et la fiscalité.",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/la-reforme-des-allocations-de-chomage-entrera-en-vigueur-le-1er-janvier-11577598"
+        }
+      ]
+    },
+    {
+      "id": "accord-ete-pensions",
+      "date": "2025-07-21",
+      "title": "Accord de l'été : bonus-malus pension et réforme fiscale",
+      "summary": "Le gouvernement fédéral conclut un accord sur la réforme des pensions, la réforme fiscale, le marché du travail et la loi-cadre sur les soins de santé. Il introduit un bonus-malus pension : pas de malus pour qui a travaillé au moins à mi-temps 35 ans et 7.020 jours. La fusion des six zones de police bruxelloises est confirmée.",
+      "category": "pensions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/fumee-blanche-le-gouvernement-federal-obtient-son-accord-de-l-ete-au-bout-de-la-nuit-11578612"
+        }
+      ]
+    },
+    {
+      "id": "manifestation-14-octobre",
+      "date": "2025-10-14",
+      "title": "Manifestation nationale à Bruxelles contre les réformes",
+      "summary": "Une manifestation nationale contre les réformes du gouvernement rassemble 80.000 personnes selon la police, 140.000 selon la FGTB.",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/80-000-selon-la-police-140-000-d-apres-la-fgtb-comment-ont-ete-faits-les-decomptes-a-la-manifestation-nationale-du-14-octobre-11616786"
+        }
+      ]
+    },
+    {
+      "id": "accord-budgetaire-2025",
+      "date": "2025-11-24",
+      "title": "Accord budgétaire : un effort de 9,2 milliards d'ici 2029",
+      "summary": "Le gouvernement fédéral conclut un accord budgétaire représentant un effort de 9,2 milliards d'euros d'ici 2029. Il modifie la TVA sur certains produits et l'indexation automatique des salaires au-delà de 4.000 euros bruts et des allocations au-delà de 2.000 euros.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2025/11/24/le-gouvernement-federal-a-conclu-un-accord-sur-le-budget-un-ef/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/tva-indexation-des-salaires-epaules-les-plus-larges-voici-l-accord-budgetaire-du-gouvernement-de-wever-11636589"
+        }
+      ]
+    },
+    {
+      "id": "greve-novembre",
+      "date": "2025-11-26",
+      "title": "Troisième jour d'une grève nationale de trois jours",
+      "summary": "Les 24, 25 et 26 novembre 2025, le front commun syndical mène trois journées de grève nationale. Le dernier jour, tous les secteurs sont concernés.",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/belgique/2025/11/26/aeroports-transports-ecoles-quelles-seront-les-consequences-de-la-grande-greve-nationale-de-ce-mercredi-direct-PG7KE6JIYJAPXHKDMWWSZZDLKI/"
+        }
+      ]
+    },
+    {
+      "id": "bruxelles-sans-gouvernement",
+      "date": "2025-11-30",
+      "title": "Bruxelles approche du record de 541 jours sans gouvernement",
+      "summary": "Depuis les élections de juin 2024, la Région de Bruxelles-Capitale n'a toujours pas de gouvernement de plein exercice. Elle s'apprête à égaler puis battre début décembre le record belge de 541 jours, établi au niveau fédéral en 2010-2011.",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTL Info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/regions/bruxelles/541-toujours-sans-gouvernement-la-region-bruxelloise-sapprete-battre-un-triste/2025-11-30/article/772114"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/crise-politique-a-la-region-bruxelloise-voici-la-ligne-du-temps-du-record-mondial-sans-gouvernement-de-plein-exercice-11640556"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-nucleaire-2025",
+      "title": "Loi du 17 mai 2025 portant diverses dispositions en matière d'énergie nucléaire",
+      "summary": "Votée à la Chambre le 15 mai 2025, la loi vise à garantir la sécurité d'approvisionnement en électricité et met fin au cadre légal de sortie du nucléaire. Elle est publiée le 26 mai et entre en vigueur le 5 juin 2025.",
+      "adopted_on": "2025-05-15",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Chambre, dossier 56K0318",
+          "url": "https://www.lachambre.be/FLWB/html/56/F/56K0318.html"
+        },
+        {
+          "label": "Justel, loi du 17 mai 2025",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2025/05/17/2025003894/justel"
+        }
+      ]
+    },
+    {
+      "id": "loi-programme-2025-chomage",
+      "title": "Loi-programme de juillet 2025 : limitation dans le temps des allocations de chômage",
+      "summary": "La Chambre adopte en séance plénière la loi-programme qui limite les allocations de chômage à deux ans au maximum et contient aussi des mesures sur le regroupement familial et la fiscalité.",
+      "adopted_on": "2025-07-18",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "RTBF, vote à la Chambre",
+          "url": "https://www.rtbf.be/article/la-reforme-des-allocations-de-chomage-entrera-en-vigueur-le-1er-janvier-11577598"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2026",
+      "value": 11867634,
+      "unit": "habitants",
+      "previous": 11825551,
+      "change": 42083,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Statbel, population légale",
+      "source_url": "https://statbel.fgov.be/fr/themes/population/structure-de-la-population"
+    },
+    {
+      "id": "inflation",
+      "label": "Inflation annuelle moyenne (IPC)",
+      "value": 2.5,
+      "unit": "%",
+      "previous": 3.1,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Statbel, repris par le SPF Sécurité sociale (monitoring du 5/10/2026)",
+      "source_url": "https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/elaboration-politique-sociale/WGSIC/45459_T%20F%20T3_2026_Monitoring_20261005_clean.pdf"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 6.2,
+      "unit": "%",
+      "previous": 5.7,
+      "change": 0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.9,
+      "unit": "%",
+      "previous": 0.9,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 108.1,
+      "unit": "% du PIB",
+      "previous": 104.0,
+      "change": 4.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -5.2,
+      "unit": "% du PIB",
+      "previous": -4.4,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "de-wever-i",
+      "date": "2025-02-03",
+      "kind": "government",
+      "title": "Prestation de serment du gouvernement De Wever (Arizona)",
+      "summary": "Bart De Wever (N-VA) devient Premier ministre d'une coalition de cinq partis : N-VA, MR, Les Engagés, Vooruit et CD&V.",
+      "sources": [
+        {
+          "label": "La Monarchie belge",
+          "url": "https://www.monarchie.be/fr/agenda/prestation-de-serment-du-gouvernement-federal-0"
+        },
+        {
+          "label": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/fr/2025/02/03/les-quinze-nouveaux-ministres-du-gouvernement-federal-ont-prete/"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "gouvernement-de-wever",
+    "accord-ete-pensions",
+    "chomage-limite-deux-ans",
+    "accord-budgetaire-2025"
+  ]
+}

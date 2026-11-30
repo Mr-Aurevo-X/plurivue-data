@@ -1,0 +1,379 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2024,
+  "generated_at": "2026-12-01T01:30:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2024",
+  "moments": [
+    {
+      "id": "presidence-ue",
+      "date": "2024-01-01",
+      "title": "La Belgique prend la présidence du Conseil de l'Union européenne",
+      "summary": "Du 1er janvier au 30 juin 2024, la Belgique préside pour la 13e fois le Conseil de l'Union européenne, après l'Espagne et avant la Hongrie. Le lancement officiel a lieu le 5 janvier à Bozar.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EMN Belgium",
+          "language": "fr",
+          "url": "https://emnbelgium.be/fr/nouvelles/la-belgique-prend-la-presidence-du-conseil-de-lunion-europeenne"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/une-soiree-de-gala-pour-lancer-la-presidence-belge-de-l-union-europeenne-photos-et-videos-11309020"
+        }
+      ]
+    },
+    {
+      "id": "code-penal-adopte",
+      "date": "2024-02-22",
+      "title": "La Chambre adopte le nouveau Code pénal",
+      "summary": "La Chambre adopte le 22 février 2024 le nouveau Code pénal, première révision majeure depuis 1867. Ses deux livres sont entrés en vigueur le 1er septembre 2026.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Justice",
+          "language": "fr",
+          "url": "https://justice.belgium.be/fr/themes/securite_et_criminalite/reforme_du_code_penal"
+        }
+      ]
+    },
+    {
+      "id": "elections-9-juin",
+      "date": "2024-06-09",
+      "title": "Élections fédérales, régionales et européennes",
+      "summary": "À la Chambre, la N-VA arrive en tête avec 24 sièges, devant le Vlaams Belang et le MR (20 sièges chacun), le PS (16), le PVDA (15), Les Engagés (14), Vooruit (13), le CD&V (11), l'Open Vld (7), Groen (6), Ecolo (3) et DéFI (1).",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/chambre-des-repr%C3%A9sentants/2024/royaume/251712"
+        }
+      ]
+    },
+    {
+      "id": "de-wever-formateur",
+      "date": "2024-07-10",
+      "title": "Bart De Wever nommé formateur",
+      "summary": "Le roi Philippe nomme le président de la N-VA Bart De Wever formateur du prochain gouvernement fédéral, à l'issue de sa mission de préformateur.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2024/07/10/le-preformateur-bart-de-wever-a-ete-recu-en-audience-par-le-roi/"
+        }
+      ]
+    },
+    {
+      "id": "gouvernements-wallonie-fwb",
+      "date": "2024-07-15",
+      "title": "Nouveaux gouvernements MR-Les Engagés en Wallonie et en Fédération Wallonie-Bruxelles",
+      "summary": "Le gouvernement wallon d'Adrien Dolimont (MR) prête serment le 15 juillet 2024 et celui de la Fédération Wallonie-Bruxelles, présidé par Elisabeth Degryse (Les Engagés), le 16 juillet.",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2024/07/15/les-ministres-du-nouveau-gouvernement-wallon-ont-prete-serment-d/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/six-ministres-en-place-a-la-federation-wallonie-bruxelles-11405359"
+        }
+      ]
+    },
+    {
+      "id": "jo-paris",
+      "date": "2024-08-11",
+      "title": "Paris 2024 : dix médailles dont trois en or",
+      "summary": "La Belgique termine les Jeux de Paris avec dix médailles, dont trois en or : Remco Evenepoel en contre-la-montre et en course en ligne, et Nafi Thiam, qui remporte un troisième titre olympique consécutif en heptathlon.",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Team Belgium",
+          "language": "fr",
+          "url": "https://www.teambelgium.be/fr/nouvelles/paris-2024-le-team-belgium-rentre-a-la-maison-avec-10-medailles-et-33-places-dans-le-top-8-un-resultat-historique"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/une-moisson-historique-thiam-et-evenepoel-imperiaux-mais-aussi-des-deceptions-le-bilan-de-la-belgique-aux-jeux-olympiques-11419387"
+        }
+      ]
+    },
+    {
+      "id": "visite-pape",
+      "date": "2024-09-26",
+      "title": "Visite du pape François en Belgique",
+      "summary": "Du 26 au 29 septembre 2024, le pape François se rend en Belgique, où il rencontre notamment la KU Leuven et l'UCLouvain et célèbre une messe au stade Roi Baudouin.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Vatican",
+          "language": "fr",
+          "url": "https://www.vatican.va/content/francesco/fr/travels/2024/outside/documents/lussemburgo-belgio2024.html"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-flamand",
+      "date": "2024-09-30",
+      "title": "Le gouvernement flamand de Matthias Diependaele prête serment",
+      "summary": "Une coalition N-VA, Vooruit et CD&V forme le nouveau gouvernement flamand. Matthias Diependaele prête serment comme ministre-président devant le Roi.",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2024/09/30/le-ministre-president-flamand-matthias-diependaele-a-prete-serme/"
+        }
+      ]
+    },
+    {
+      "id": "communales-2024",
+      "date": "2024-10-13",
+      "title": "Élections communales et provinciales, sans vote obligatoire en Flandre",
+      "summary": "Pour la première fois, le vote n'est plus obligatoire aux élections locales en Flandre, et la participation y baisse nettement par rapport à 2018.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/elections-locales-la-fin-du-vote-obligatoire-est-elle-la-seule-cause-qui-explique-le-faible-taux-de-participation-en-flandre-11449233"
+        }
+      ]
+    },
+    {
+      "id": "audi-forest",
+      "date": "2024-10-29",
+      "title": "Audi annonce l'arrêt de la production à Forest",
+      "summary": "La direction d'Audi Brussels annonce lors d'un conseil d'entreprise extraordinaire son intention de cesser la production à l'usine de Forest le 28 février 2025.",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/audi-forest-cessera-sa-production-le-28-fevrier-2025-11456405"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "code-penal-livre-1",
+      "title": "Loi du 29 février 2024 introduisant le livre Ier du Code pénal",
+      "summary": "Le nouveau Code pénal est adopté par la Chambre le 22 février 2024 et remplace le Code de 1867. Son entrée en vigueur, d'abord prévue en avril 2026, a été reportée au 1er septembre 2026.",
+      "adopted_on": "2024-02-22",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, loi du 29 février 2024",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2024/02/29/2024002052/justel"
+        },
+        {
+          "label": "SPF Justice, réforme du Code pénal",
+          "url": "https://justice.belgium.be/fr/themes/securite_et_criminalite/reforme_du_code_penal"
+        }
+      ]
+    },
+    {
+      "id": "travail-du-sexe-contrat",
+      "title": "Loi du 3 mai 2024 sur le travail du sexe sous contrat de travail",
+      "summary": "Le texte permet d'exercer le travail du sexe sous un contrat de travail, avec un employeur agréé. Publiée le 6 juin 2024, la loi entre en vigueur le 1er décembre 2024.",
+      "adopted_on": "2024-05-03",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, loi du 3 mai 2024",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2024/05/03/2024202750/justel"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2025",
+      "value": 11825551,
+      "unit": "habitants",
+      "previous": 11763650,
+      "change": 61901,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Statbel, population légale",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/la-belgique-comptait-11825551-habitants-au-1er-janvier-2025-0"
+    },
+    {
+      "id": "inflation",
+      "label": "Inflation annuelle moyenne (IPC)",
+      "value": 3.1,
+      "unit": "%",
+      "previous": 4.1,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Statbel, repris par le SPF Sécurité sociale (monitoring du 5/10/2026)",
+      "source_url": "https://socialsecurity.belgium.be/sites/default/files/content/docs/fr/elaboration-politique-sociale/WGSIC/45459_T%20F%20T3_2026_Monitoring_20261005_clean.pdf"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 5.7,
+      "unit": "%",
+      "previous": 5.5,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.9,
+      "unit": "%",
+      "previous": 1.6,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 104.0,
+      "unit": "% du PIB",
+      "previous": 102.3,
+      "change": 1.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.4,
+      "unit": "% du PIB",
+      "previous": -4.1,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1 (notification d'octobre 2026)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-2024",
+      "date": "2024-06-09",
+      "kind": "election",
+      "title": "Élections fédérales, régionales et européennes du 9 juin 2024",
+      "summary": "La N-VA reste le premier parti à la Chambre avec 24 sièges sur 150. Le Vlaams Belang et le MR obtiennent 20 sièges chacun, le PS 16.",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre",
+          "url": "https://resultatselection.belgium.be/fr/election-results/chambre-des-repr%C3%A9sentants/2024/royaume/251712"
+        }
+      ]
+    },
+    {
+      "id": "formateur-de-wever",
+      "date": "2024-07-10",
+      "kind": "government",
+      "title": "Bart De Wever chargé de former le gouvernement fédéral",
+      "summary": "Le Roi nomme Bart De Wever formateur. Les négociations portent sur une coalition dite Arizona avec la N-VA, le MR, Les Engagés, Vooruit et le CD&V.",
+      "sources": [
+        {
+          "label": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/fr/2024/07/10/le-preformateur-bart-de-wever-a-ete-recu-en-audience-par-le-roi/"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-dolimont",
+      "date": "2024-07-15",
+      "kind": "government",
+      "title": "Gouvernement wallon d'Adrien Dolimont (MR-Les Engagés)",
+      "summary": "Les ministres du nouveau gouvernement wallon prêtent serment devant le Parlement de Wallonie le 15 juillet 2024.",
+      "sources": [
+        {
+          "label": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/fr/2024/07/15/les-ministres-du-nouveau-gouvernement-wallon-ont-prete-serment-d/"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-degryse",
+      "date": "2024-07-16",
+      "kind": "government",
+      "title": "Gouvernement de la Fédération Wallonie-Bruxelles d'Elisabeth Degryse",
+      "summary": "Six ministres MR et Les Engagés forment le gouvernement de la Fédération Wallonie-Bruxelles, présidé par Elisabeth Degryse.",
+      "sources": [
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/six-ministres-en-place-a-la-federation-wallonie-bruxelles-11405359"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-diependaele",
+      "date": "2024-09-30",
+      "kind": "government",
+      "title": "Gouvernement flamand de Matthias Diependaele (N-VA, Vooruit, CD&V)",
+      "summary": "Le nouveau gouvernement flamand prête serment au Parlement flamand, puis le ministre-président devant le Roi.",
+      "sources": [
+        {
+          "label": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/fr/2024/09/30/le-ministre-president-flamand-matthias-diependaele-a-prete-serme/"
+        }
+      ]
+    },
+    {
+      "id": "communales-2024",
+      "date": "2024-10-13",
+      "kind": "election",
+      "title": "Élections communales et provinciales du 13 octobre 2024",
+      "summary": "Scrutin local dans toutes les communes ; en Flandre, le vote n'est plus obligatoire pour la première fois.",
+      "sources": [
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/elections-locales-la-fin-du-vote-obligatoire-est-elle-la-seule-cause-qui-explique-le-faible-taux-de-participation-en-flandre-11449233"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-9-juin",
+    "jo-paris",
+    "presidence-ue",
+    "audi-forest"
+  ]
+}
