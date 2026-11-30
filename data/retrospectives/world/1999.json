@@ -1,0 +1,168 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1999,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1999",
+  "moments": [
+    {
+      "id": "naissance-euro",
+      "date": "1999-01-01",
+      "title": "Naissance de l'euro",
+      "summary": "Onze pays de l'Union européenne adoptent une monnaie unique pour les transactions financières ; les pièces et billets circuleront à partir de 2002.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Euro"
+        }
+      ]
+    },
+    {
+      "id": "bombardements-otan-yougoslavie",
+      "date": "1999-03-24",
+      "title": "L'OTAN bombarde la Yougoslavie à cause du Kosovo",
+      "summary": "Sans mandat explicite du Conseil de sécurité, l'Alliance mène 78 jours de frappes pour contraindre Belgrade à cesser la répression au Kosovo ; la province passe sous administration de l'ONU en juin.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bombardement_de_l'OTAN_en_Yougoslavie"
+        }
+      ]
+    },
+    {
+      "id": "guerre-de-kargil",
+      "date": "1999-05-03",
+      "title": "Guerre de Kargil entre l'Inde et le Pakistan",
+      "summary": "Des infiltrations depuis le Pakistan dans la région de Kargil, au Cachemire indien, entraînent un conflit armé jusqu'en juillet entre les deux puissances nucléaires.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_de_Kargil"
+        }
+      ]
+    },
+    {
+      "id": "seisme-izmit",
+      "date": "1999-08-17",
+      "title": "Un séisme frappe le nord-ouest de la Turquie",
+      "summary": "Le tremblement de terre d'Izmit, de magnitude 7,6, fait plus de 17 000 morts.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1999_%C3%A0_Izmit"
+        }
+      ]
+    },
+    {
+      "id": "referendum-timor-oriental",
+      "date": "1999-08-30",
+      "title": "Le Timor oriental vote pour son indépendance",
+      "summary": "Lors d'un référendum organisé par l'ONU, 78,5 % des électeurs rejettent l'autonomie au sein de l'Indonésie ; des milices pro-indonésiennes répliquent par des violences, avant le déploiement d'une force internationale.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Timor_oriental"
+        }
+      ]
+    },
+    {
+      "id": "manifestations-seattle",
+      "date": "1999-11-30",
+      "title": "Manifestations altermondialistes à Seattle contre l'OMC",
+      "summary": "Des dizaines de milliers de manifestants perturbent la conférence ministérielle de l'Organisation mondiale du commerce, qui échoue à lancer un nouveau cycle de négociations.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Manifestations_de_1999_%C3%A0_Seattle"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-182-oit",
+      "title": "Convention n° 182 de l'OIT sur les pires formes de travail des enfants",
+      "summary": "Adoptée à l'unanimité par la Conférence internationale du travail, elle impose l'élimination urgente de l'esclavage, de la prostitution et des travaux dangereux imposés aux enfants.",
+      "adopted_on": "1999-06-17",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention 182",
+          "url": "https://fr.wikipedia.org/wiki/Convention_182"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1999",
+      "label": "Croissance du PIB mondial",
+      "value": 3.6,
+      "unit": "%",
+      "previous": 2.8,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1999",
+      "label": "Population mondiale",
+      "value": 6.078,
+      "unit": "milliards",
+      "previous": 5.994,
+      "change": 1.41,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "poutine-president-interim",
+      "date": "1999-12-31",
+      "kind": "government",
+      "title": "Boris Eltsine démissionne, Vladimir Poutine assure l'intérim",
+      "summary": "Le président russe annonce sa démission le 31 décembre ; son Premier ministre Vladimir Poutine devient président par intérim avant d'être élu en mars 2000.",
+      "sources": [
+        {
+          "label": "Wikipédia : Vladimir Poutine",
+          "url": "https://fr.wikipedia.org/wiki/Vladimir_Poutine"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "naissance-euro",
+    "bombardements-otan-yougoslavie",
+    "referendum-timor-oriental"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1998,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1998",
+  "moments": [
+    {
+      "id": "intox-wakefield-rro",
+      "date": "1998-02-28",
+      "title": "Une étude frauduleuse associe le vaccin ROR à l'autisme",
+      "summary": "Andrew Wakefield publie dans The Lancet un article suggérant un lien entre le vaccin contre la rougeole, les oreillons et la rubéole et l'autisme. L'article sera rétracté en 2010 et son auteur radié ; de nombreuses études n'ont trouvé aucun lien.",
+      "category": "desinformation",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Andrew_Wakefield"
+        }
+      ]
+    },
+    {
+      "id": "accord-vendredi-saint",
+      "date": "1998-04-10",
+      "title": "Accord du Vendredi saint en Irlande du Nord",
+      "summary": "Les gouvernements britannique et irlandais et la plupart des partis nord-irlandais concluent un accord de partage du pouvoir qui met fin à trois décennies de conflit.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accord_du_Vendredi_saint"
+        }
+      ]
+    },
+    {
+      "id": "essais-nucleaires-inde-pakistan",
+      "date": "1998-05-11",
+      "title": "L'Inde puis le Pakistan procèdent à des essais nucléaires",
+      "summary": "L'Inde effectue cinq essais à Pokhran en mai ; le Pakistan répond par ses propres essais à la fin du mois. Les deux pays font l'objet de sanctions internationales.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pokhran-II"
+        }
+      ]
+    },
+    {
+      "id": "attentats-ambassades-afrique",
+      "date": "1998-08-07",
+      "title": "Attentats contre les ambassades américaines de Nairobi et Dar es Salaam",
+      "summary": "Les attentats revendiqués par al-Qaïda font plus de 220 morts, majoritairement kényans et tanzaniens.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_des_ambassades_am%C3%A9ricaines_en_Afrique"
+        }
+      ]
+    },
+    {
+      "id": "crise-financiere-russe",
+      "date": "1998-08-17",
+      "title": "La Russie fait défaut et dévalue le rouble",
+      "summary": "Le gouvernement russe suspend le remboursement d'une partie de sa dette intérieure et laisse filer le rouble, provoquant une grave crise économique.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_financi%C3%A8re_russe_de_1998"
+        }
+      ]
+    },
+    {
+      "id": "fondation-google",
+      "date": "1998-09-04",
+      "title": "Fondation de Google",
+      "summary": "Larry Page et Sergey Brin, doctorants à Stanford, créent l'entreprise qui exploite leur moteur de recherche fondé sur l'analyse des liens.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Google"
+        }
+      ]
+    },
+    {
+      "id": "ouragan-mitch",
+      "date": "1998-10-29",
+      "title": "L'ouragan Mitch ravage l'Amérique centrale",
+      "summary": "Les pluies diluviennes provoquées par l'ouragan font plus de 10 000 morts, surtout au Honduras et au Nicaragua.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ouragan_Mitch"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "statut-de-rome",
+      "title": "Statut de Rome de la Cour pénale internationale",
+      "summary": "Adopté à Rome par 120 États, il crée la première cour pénale internationale permanente, compétente pour le génocide, les crimes contre l'humanité et les crimes de guerre. Il entre en vigueur en 2002.",
+      "adopted_on": "1998-07-17",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Statut de Rome",
+          "url": "https://fr.wikipedia.org/wiki/Statut_de_Rome"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1998",
+      "label": "Croissance du PIB mondial",
+      "value": 2.8,
+      "unit": "%",
+      "previous": 4.0,
+      "change": -1.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1998",
+      "label": "Population mondiale",
+      "value": 5.994,
+      "unit": "milliards",
+      "previous": 5.908,
+      "change": 1.45,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "schroder-chancelier",
+      "date": "1998-09-27",
+      "kind": "election",
+      "title": "Gerhard Schröder remporte les élections fédérales allemandes",
+      "summary": "Le SPD devance la CDU d'Helmut Kohl, au pouvoir depuis seize ans ; Schröder forme une coalition avec les Verts.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élections fédérales allemandes de 1998",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lections_f%C3%A9d%C3%A9rales_allemandes_de_1998"
+        }
+      ]
+    },
+    {
+      "id": "chavez-president",
+      "date": "1998-12-06",
+      "kind": "election",
+      "title": "Hugo Chávez élu président du Venezuela",
+      "summary": "L'ancien officier, auteur d'une tentative de coup d'État en 1992, remporte l'élection présidentielle avec environ 56 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia : Hugo Chávez",
+          "url": "https://fr.wikipedia.org/wiki/Hugo_Ch%C3%A1vez"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "accord-vendredi-saint",
+    "essais-nucleaires-inde-pakistan",
+    "intox-wakefield-rro"
+  ]
+}

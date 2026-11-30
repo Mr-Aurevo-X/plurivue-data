@@ -1,0 +1,183 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1993,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1993",
+  "moments": [
+    {
+      "id": "partition-tchecoslovaquie",
+      "date": "1993-01-01",
+      "title": "La Tchécoslovaquie se scinde pacifiquement en deux États",
+      "summary": "La République tchèque et la Slovaquie deviennent indépendantes sans référendum ni violence, une séparation surnommée « divorce de velours ».",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Dissolution_de_la_Tch%C3%A9coslovaquie"
+        }
+      ]
+    },
+    {
+      "id": "attentat-world-trade-center-1993",
+      "date": "1993-02-26",
+      "title": "Attentat à la camionnette piégée contre le World Trade Center",
+      "summary": "L'explosion dans le parking souterrain d'une des tours de New York fait six morts et plus d'un millier de blessés ; ses auteurs, liés à des réseaux islamistes, sont condamnés.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_du_World_Trade_Center_de_1993"
+        }
+      ]
+    },
+    {
+      "id": "web-domaine-public",
+      "date": "1993-04-30",
+      "title": "Le CERN place le World Wide Web dans le domaine public",
+      "summary": "Le CERN rend librement utilisables les logiciels du Web, ce qui favorise son adoption rapide dans le monde entier.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/World_Wide_Web"
+        }
+      ]
+    },
+    {
+      "id": "creation-tpiy",
+      "date": "1993-05-25",
+      "title": "Le Conseil de sécurité crée le Tribunal pénal international pour l'ex-Yougoslavie",
+      "summary": "Par la résolution 827, l'ONU institue à La Haye la première juridiction pénale internationale depuis les procès de Nuremberg et de Tokyo.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Tribunal_p%C3%A9nal_international_pour_l'ex-Yougoslavie"
+        }
+      ]
+    },
+    {
+      "id": "accords-oslo",
+      "date": "1993-09-13",
+      "title": "Signature des accords d'Oslo à Washington",
+      "summary": "Yitzhak Rabin et Yasser Arafat signent une déclaration de principes prévoyant une autonomie palestinienne transitoire, après une reconnaissance mutuelle entre Israël et l'OLP.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_d'Oslo"
+        }
+      ]
+    },
+    {
+      "id": "crise-constitutionnelle-russe",
+      "date": "1993-10-04",
+      "title": "Boris Eltsine fait donner l'assaut contre le Parlement russe",
+      "summary": "Le conflit entre le président et le Soviet suprême, qu'il a dissous, s'achève par le bombardement de la Maison-Blanche de Moscou ; une nouvelle Constitution est adoptée par référendum en décembre.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_constitutionnelle_russe_de_1993"
+        }
+      ]
+    },
+    {
+      "id": "entree-vigueur-maastricht",
+      "date": "1993-11-01",
+      "title": "Naissance de l'Union européenne",
+      "summary": "Le traité de Maastricht entre en vigueur après sa ratification par les douze États membres, dont le Danemark à l'issue d'un second référendum.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Maastricht"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-armes-chimiques",
+      "title": "Convention sur l'interdiction des armes chimiques",
+      "summary": "Signée à Paris, elle interdit la mise au point, la production, le stockage et l'emploi des armes chimiques et prévoit leur destruction sous le contrôle de l'OIAC. Elle entre en vigueur en 1997.",
+      "adopted_on": "1993-01-13",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention sur l'interdiction des armes chimiques",
+          "url": "https://fr.wikipedia.org/wiki/Convention_sur_l'interdiction_des_armes_chimiques"
+        }
+      ]
+    },
+    {
+      "id": "resolution-827-tpiy",
+      "title": "Résolution 827 du Conseil de sécurité créant le TPIY",
+      "summary": "Le tribunal est chargé de juger les personnes présumées responsables de violations graves du droit international humanitaire commises sur le territoire de l'ex-Yougoslavie depuis 1991.",
+      "adopted_on": "1993-05-25",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Tribunal pénal international pour l'ex-Yougoslavie",
+          "url": "https://fr.wikipedia.org/wiki/Tribunal_p%C3%A9nal_international_pour_l'ex-Yougoslavie"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1993",
+      "label": "Croissance du PIB mondial",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 2.1,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1993",
+      "label": "Population mondiale",
+      "value": 5.564,
+      "unit": "milliards",
+      "previous": 5.477,
+      "change": 1.6,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "accords-oslo",
+    "creation-tpiy",
+    "entree-vigueur-maastricht"
+  ]
+}

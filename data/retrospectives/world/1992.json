@@ -1,0 +1,165 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1992,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1992",
+  "moments": [
+    {
+      "id": "traite-maastricht",
+      "date": "1992-02-07",
+      "title": "Signature du traité de Maastricht",
+      "summary": "Les douze États membres des Communautés européennes créent l'Union européenne, prévoient une monnaie unique et instaurent une citoyenneté européenne. Le traité entre en vigueur le 1er novembre 1993.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Maastricht"
+        }
+      ]
+    },
+    {
+      "id": "referendum-afrique-du-sud",
+      "date": "1992-03-17",
+      "title": "Les électeurs blancs sud-africains approuvent la fin de l'apartheid",
+      "summary": "Lors d'un référendum réservé aux Blancs, 68,7 % des votants soutiennent la poursuite des négociations engagées par Frederik de Klerk.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sud-africain_de_1992"
+        }
+      ]
+    },
+    {
+      "id": "siege-de-sarajevo",
+      "date": "1992-04-05",
+      "title": "Début de la guerre de Bosnie-Herzégovine et du siège de Sarajevo",
+      "summary": "Après la proclamation d'indépendance de la Bosnie-Herzégovine, les forces serbes de Bosnie encerclent Sarajevo. Le siège, le plus long d'une capitale dans l'histoire moderne, dure près de quatre ans.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Sarajevo"
+        }
+      ]
+    },
+    {
+      "id": "sommet-de-la-terre-rio",
+      "date": "1992-06-03",
+      "title": "Sommet de la Terre à Rio de Janeiro",
+      "summary": "La conférence des Nations unies sur l'environnement et le développement réunit plus de 170 pays, adopte la déclaration de Rio et l'Agenda 21, et ouvre à la signature les conventions sur le climat et sur la biodiversité.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Sommet_de_la_Terre_de_Rio_de_Janeiro"
+        }
+      ]
+    },
+    {
+      "id": "mercredi-noir",
+      "date": "1992-09-16",
+      "title": "« Mercredi noir » : la livre sterling quitte le Système monétaire européen",
+      "summary": "Face à une spéculation massive, le Royaume-Uni retire la livre du mécanisme de change européen ; l'Italie fait de même pour la lire.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mercredi_noir"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "ccnucc",
+      "title": "Convention-cadre des Nations unies sur les changements climatiques",
+      "summary": "Adoptée à New York puis ouverte à la signature à Rio, elle vise à stabiliser les concentrations de gaz à effet de serre « à un niveau qui empêche toute perturbation anthropique dangereuse du système climatique ».",
+      "adopted_on": "1992-05-09",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention-cadre des Nations unies sur les changements climatiques",
+          "url": "https://fr.wikipedia.org/wiki/Convention-cadre_des_Nations_unies_sur_les_changements_climatiques"
+        }
+      ]
+    },
+    {
+      "id": "convention-diversite-biologique",
+      "title": "Convention sur la diversité biologique",
+      "summary": "Adoptée à Nairobi et ouverte à la signature au Sommet de la Terre, elle porte sur la conservation de la biodiversité, l'utilisation durable de ses éléments et le partage des avantages des ressources génétiques.",
+      "adopted_on": "1992-05-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention sur la diversité biologique",
+          "url": "https://fr.wikipedia.org/wiki/Convention_sur_la_diversit%C3%A9_biologique"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1992",
+      "label": "Croissance du PIB mondial",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 1.2,
+      "change": 0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1992",
+      "label": "Population mondiale",
+      "value": 5.477,
+      "unit": "milliards",
+      "previous": 5.388,
+      "change": 1.64,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-us-1992",
+      "date": "1992-11-03",
+      "kind": "election",
+      "title": "Bill Clinton élu président des États-Unis",
+      "summary": "Le gouverneur démocrate de l'Arkansas bat le président sortant George H. W. Bush, dans un scrutin marqué par la candidature indépendante de Ross Perot.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1992",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1992"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "traite-maastricht",
+    "sommet-de-la-terre-rio",
+    "siege-de-sarajevo"
+  ]
+}

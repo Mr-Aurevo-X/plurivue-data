@@ -1,0 +1,195 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1991,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1991",
+  "moments": [
+    {
+      "id": "tempete-du-desert",
+      "date": "1991-01-17",
+      "title": "Début de l'opération « Tempête du désert » contre l'Irak",
+      "summary": "Une coalition menée par les États-Unis et mandatée par l'ONU lance une campagne aérienne, puis une offensive terrestre fin février qui libère le Koweït en quelques jours. Le cessez-le-feu est proclamé le 28 février.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Golfe"
+        }
+      ]
+    },
+    {
+      "id": "eruption-pinatubo",
+      "date": "1991-06-15",
+      "title": "Éruption du Pinatubo aux Philippines",
+      "summary": "L'une des plus puissantes éruptions du XXe siècle projette des millions de tonnes de dioxyde de soufre dans la stratosphère, entraînant un refroidissement temporaire du climat mondial l'année suivante.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pinatubo"
+        }
+      ]
+    },
+    {
+      "id": "fin-lois-apartheid",
+      "date": "1991-06-17",
+      "title": "L'Afrique du Sud abolit les dernières lois de l'apartheid",
+      "summary": "Le Parlement sud-africain abroge le Population Registration Act, qui classait la population par race, après l'abrogation des lois sur la séparation des terres et des zones résidentielles.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Apartheid"
+        }
+      ]
+    },
+    {
+      "id": "debut-guerres-yougoslavie",
+      "date": "1991-06-25",
+      "title": "La Slovénie et la Croatie proclament leur indépendance",
+      "summary": "Les déclarations d'indépendance du 25 juin déclenchent les premiers combats de l'éclatement de la Yougoslavie, qui se poursuivront par une guerre en Croatie puis en Bosnie-Herzégovine.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerres_de_Yougoslavie"
+        }
+      ]
+    },
+    {
+      "id": "world-wide-web-public",
+      "date": "1991-08-06",
+      "title": "Le World Wide Web s'ouvre au public",
+      "summary": "Tim Berners-Lee, chercheur au CERN, présente publiquement son projet de « toile » hypertexte sur Internet ; le premier site web décrit le fonctionnement du système.",
+      "category": "technologie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/World_Wide_Web"
+        }
+      ]
+    },
+    {
+      "id": "dislocation-urss",
+      "date": "1991-12-26",
+      "title": "Dissolution de l'Union soviétique",
+      "summary": "Après l'échec du putsch d'août et les déclarations d'indépendance des républiques, Mikhaïl Gorbatchev démissionne le 25 décembre ; le lendemain, le Soviet suprême constate la fin de l'URSS, remplacée par la Communauté des États indépendants.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Dislocation_de_l'URSS"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-asuncion-mercosur",
+      "title": "Traité d'Asunción créant le Mercosur",
+      "summary": "L'Argentine, le Brésil, le Paraguay et l'Uruguay créent un marché commun du Sud.",
+      "adopted_on": "1991-03-26",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Mercosur",
+          "url": "https://fr.wikipedia.org/wiki/Mercosur"
+        }
+      ]
+    },
+    {
+      "id": "start-i",
+      "title": "Traité de réduction des armes stratégiques (START I)",
+      "summary": "Signé à Moscou par George H. W. Bush et Mikhaïl Gorbatchev, il prévoit une réduction importante des arsenaux nucléaires stratégiques américain et soviétique.",
+      "adopted_on": "1991-07-31",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : START I",
+          "url": "https://fr.wikipedia.org/wiki/START_I"
+        }
+      ]
+    },
+    {
+      "id": "protocole-madrid-antarctique",
+      "title": "Protocole de Madrid relatif à la protection de l'environnement en Antarctique",
+      "summary": "Ce protocole au traité sur l'Antarctique désigne le continent comme « réserve naturelle consacrée à la paix et à la science » et y interdit l'exploitation des ressources minérales.",
+      "adopted_on": "1991-10-04",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Protocole de Madrid",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_de_Madrid"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1991",
+      "label": "Croissance du PIB mondial",
+      "value": 1.2,
+      "unit": "%",
+      "previous": 2.7,
+      "change": -1.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1991",
+      "label": "Population mondiale",
+      "value": 5.388,
+      "unit": "milliards",
+      "previous": 5.299,
+      "change": 1.68,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "eltsine-president-russie",
+      "date": "1991-06-12",
+      "kind": "election",
+      "title": "Boris Eltsine élu président de la Russie",
+      "summary": "Premier président élu au suffrage universel de la République socialiste fédérative soviétique de Russie, il s'oppose en août aux putschistes à Moscou.",
+      "sources": [
+        {
+          "label": "Wikipédia : Boris Eltsine",
+          "url": "https://fr.wikipedia.org/wiki/Boris_Eltsine"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "dislocation-urss",
+    "tempete-du-desert",
+    "debut-guerres-yougoslavie",
+    "world-wide-web-public"
+  ]
+}

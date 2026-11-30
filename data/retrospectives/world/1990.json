@@ -1,0 +1,181 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1990,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1990",
+  "moments": [
+    {
+      "id": "liberation-mandela",
+      "date": "1990-02-11",
+      "title": "Nelson Mandela est libéré après 27 ans de détention",
+      "summary": "Le président sud-africain Frederik de Klerk lève l'interdiction de l'ANC et libère Nelson Mandela, ouvrant les négociations qui mettront fin à l'apartheid.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela"
+        }
+      ]
+    },
+    {
+      "id": "lancement-hubble",
+      "date": "1990-04-24",
+      "title": "Lancement du télescope spatial Hubble",
+      "summary": "La navette Discovery emporte le télescope de la NASA et de l'Agence spatiale européenne. Un défaut de son miroir principal sera corrigé lors d'une mission de maintenance en 1993.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Hubble_(t%C3%A9lescope_spatial)"
+        }
+      ]
+    },
+    {
+      "id": "invasion-koweit",
+      "date": "1990-08-02",
+      "title": "L'Irak envahit le Koweït",
+      "summary": "Les troupes de Saddam Hussein occupent le Koweït en quelques heures. Le Conseil de sécurité impose un embargo puis, par la résolution 678 du 29 novembre, autorise le recours à la force si l'Irak ne se retire pas avant le 15 janvier 1991.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Invasion_du_Kowe%C3%AFt"
+        }
+      ]
+    },
+    {
+      "id": "reunification-allemande",
+      "date": "1990-10-03",
+      "title": "Réunification de l'Allemagne",
+      "summary": "La République démocratique allemande adhère à la République fédérale, onze mois après la chute du mur de Berlin. Le traité « 2+4 » signé à Moscou le 12 septembre a réglé les aspects internationaux.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9unification_allemande"
+        }
+      ]
+    },
+    {
+      "id": "intox-temoignage-nayirah",
+      "date": "1990-10-10",
+      "title": "Le faux témoignage de « Nayirah » sur les couveuses du Koweït",
+      "summary": "Devant un caucus du Congrès américain, une jeune fille présentée comme une infirmière bénévole affirme avoir vu des soldats irakiens retirer des bébés de couveuses. On apprendra en 1992 qu'elle était la fille de l'ambassadeur du Koweït et que son témoignage avait été préparé par une agence de relations publiques ; les enquêtes ultérieures n'ont pas confirmé ses accusations.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_des_couveuses_au_Kowe%C3%AFt"
+        }
+      ]
+    },
+    {
+      "id": "charte-de-paris",
+      "date": "1990-11-21",
+      "title": "La Charte de Paris proclame la fin de la guerre froide en Europe",
+      "summary": "Les 34 États de la Conférence sur la sécurité et la coopération en Europe signent une charte affirmant la démocratie, les droits de l'homme et l'économie de marché comme fondements communs ; la veille, le traité sur les forces conventionnelles en Europe (FCE) a été signé.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Charte_de_Paris_pour_une_nouvelle_Europe"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-fce",
+      "title": "Traité sur les forces armées conventionnelles en Europe (FCE)",
+      "summary": "Signé à Paris par les membres de l'OTAN et du pacte de Varsovie, il plafonne les chars, pièces d'artillerie, véhicules blindés, avions et hélicoptères de combat déployés de l'Atlantique à l'Oural.",
+      "adopted_on": "1990-11-19",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité sur les forces armées conventionnelles en Europe",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_les_forces_arm%C3%A9es_conventionnelles_en_Europe"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1990",
+      "label": "Croissance du PIB mondial",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 3.6,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1990",
+      "label": "Population mondiale",
+      "value": 5.299,
+      "unit": "milliards",
+      "previous": 5.207,
+      "change": 1.76,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "john-major",
+      "date": "1990-11-28",
+      "kind": "government",
+      "title": "John Major succède à Margaret Thatcher au Royaume-Uni",
+      "summary": "Contestée au sein du Parti conservateur, Margaret Thatcher démissionne après onze ans au pouvoir ; son chancelier de l'Échiquier John Major devient Premier ministre.",
+      "sources": [
+        {
+          "label": "Wikipédia : John Major",
+          "url": "https://fr.wikipedia.org/wiki/John_Major"
+        }
+      ]
+    },
+    {
+      "id": "walesa-president",
+      "date": "1990-12-09",
+      "kind": "election",
+      "title": "Lech Wałęsa élu président de la Pologne",
+      "summary": "Le leader historique du syndicat Solidarność remporte la première élection présidentielle polonaise au suffrage universel direct.",
+      "sources": [
+        {
+          "label": "Wikipédia : Lech Wałęsa",
+          "url": "https://fr.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "reunification-allemande",
+    "invasion-koweit",
+    "liberation-mandela"
+  ]
+}

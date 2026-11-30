@@ -1,0 +1,179 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1997,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1997",
+  "moments": [
+    {
+      "id": "brebis-dolly",
+      "date": "1997-02-22",
+      "title": "Annonce du clonage de la brebis Dolly",
+      "summary": "Des chercheurs de l'Institut Roslin, en Écosse, révèlent la naissance du premier mammifère cloné à partir d'une cellule adulte, ouvrant un débat éthique mondial.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Dolly_(brebis)"
+        }
+      ]
+    },
+    {
+      "id": "deep-blue-kasparov",
+      "date": "1997-05-11",
+      "title": "L'ordinateur Deep Blue bat Garry Kasparov aux échecs",
+      "summary": "Le superordinateur d'IBM remporte un match en six parties contre le champion du monde, une première face à un champion en titre dans des conditions de tournoi.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Deep_Blue"
+        }
+      ]
+    },
+    {
+      "id": "retrocession-hong-kong",
+      "date": "1997-07-01",
+      "title": "Rétrocession de Hong Kong à la Chine",
+      "summary": "Après plus de 150 ans d'administration britannique, Hong Kong devient une région administrative spéciale de la Chine selon le principe « un pays, deux systèmes ».",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9trocession_de_Hong_Kong"
+        }
+      ]
+    },
+    {
+      "id": "crise-financiere-asiatique",
+      "date": "1997-07-02",
+      "title": "La crise financière asiatique éclate en Thaïlande",
+      "summary": "La Thaïlande laisse flotter le baht, qui s'effondre ; la crise se propage à l'Indonésie, à la Corée du Sud et à d'autres économies, qui font appel au FMI.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_%C3%A9conomique_asiatique"
+        }
+      ]
+    },
+    {
+      "id": "protocole-kyoto-adopte",
+      "date": "1997-12-11",
+      "title": "Adoption du protocole de Kyoto",
+      "summary": "Les pays industrialisés s'engagent à réduire leurs émissions de gaz à effet de serre d'au moins 5 % en moyenne sur 2008-2012 par rapport à 1990.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_de_Kyoto"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-ottawa",
+      "title": "Convention d'Ottawa sur l'interdiction des mines antipersonnel",
+      "summary": "Signée à Ottawa par 122 États, elle interdit l'emploi, le stockage, la production et le transfert des mines antipersonnel. La campagne qui l'a portée reçoit le prix Nobel de la paix 1997.",
+      "adopted_on": "1997-12-03",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention d'Ottawa",
+          "url": "https://fr.wikipedia.org/wiki/Convention_d'Ottawa"
+        }
+      ]
+    },
+    {
+      "id": "protocole-kyoto",
+      "title": "Protocole de Kyoto",
+      "summary": "Premier instrument juridiquement contraignant de réduction des émissions pour les pays industrialisés ; il entre en vigueur en 2005.",
+      "adopted_on": "1997-12-11",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Protocole de Kyoto",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_de_Kyoto"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1997",
+      "label": "Croissance du PIB mondial",
+      "value": 4.0,
+      "unit": "%",
+      "previous": 3.6,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1997",
+      "label": "Population mondiale",
+      "value": 5.908,
+      "unit": "milliards",
+      "previous": 5.822,
+      "change": 1.47,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "tony-blair",
+      "date": "1997-05-02",
+      "kind": "government",
+      "title": "Tony Blair devient Premier ministre du Royaume-Uni",
+      "summary": "Le Parti travailliste remporte une large victoire aux élections générales et met fin à dix-huit ans de gouvernements conservateurs.",
+      "sources": [
+        {
+          "label": "Wikipédia : Tony Blair",
+          "url": "https://fr.wikipedia.org/wiki/Tony_Blair"
+        }
+      ]
+    },
+    {
+      "id": "khatami-iran",
+      "date": "1997-05-23",
+      "kind": "election",
+      "title": "Mohammad Khatami élu président de l'Iran",
+      "summary": "Candidat réformateur, il remporte l'élection présidentielle iranienne avec près de 70 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia : Mohammad Khatami",
+          "url": "https://fr.wikipedia.org/wiki/Mohammad_Khatami"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "retrocession-hong-kong",
+    "crise-financiere-asiatique",
+    "protocole-kyoto-adopte",
+    "brebis-dolly"
+  ]
+}

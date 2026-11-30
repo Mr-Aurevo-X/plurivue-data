@@ -1,0 +1,149 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1996,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1996",
+  "moments": [
+    {
+      "id": "crise-vache-folle",
+      "date": "1996-03-20",
+      "title": "Le Royaume-Uni reconnaît un lien probable entre la « vache folle » et une maladie humaine",
+      "summary": "Le gouvernement britannique annonce que l'encéphalopathie spongiforme bovine pourrait être à l'origine d'une nouvelle variante de la maladie de Creutzfeldt-Jakob ; l'Union européenne interdit les exportations de bœuf britannique.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_de_la_vache_folle"
+        }
+      ]
+    },
+    {
+      "id": "tice-adopte",
+      "date": "1996-09-10",
+      "title": "L'Assemblée générale de l'ONU adopte le traité d'interdiction complète des essais nucléaires",
+      "summary": "Le traité, ouvert à la signature le 24 septembre, interdit toute explosion nucléaire expérimentale ; il n'est pas encore entré en vigueur faute de ratification par plusieurs États clés.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d'interdiction_compl%C3%A8te_des_essais_nucl%C3%A9aires"
+        }
+      ]
+    },
+    {
+      "id": "talibans-kaboul-1996",
+      "date": "1996-09-27",
+      "title": "Les talibans prennent Kaboul",
+      "summary": "Le mouvement islamiste s'empare de la capitale afghane et instaure un régime fondé sur une interprétation rigoriste de la charia, reconnu par seulement trois États.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89mirat_islamique_d'Afghanistan_(1996-2001)"
+        }
+      ]
+    },
+    {
+      "id": "premiere-guerre-congo",
+      "date": "1996-10-24",
+      "title": "Début de la première guerre du Congo",
+      "summary": "Une rébellion soutenue par le Rwanda et l'Ouganda lance une offensive dans l'est du Zaïre ; elle aboutit en mai 1997 à la chute de Mobutu et à la prise du pouvoir de Laurent-Désiré Kabila.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_guerre_du_Congo"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "tice-1996",
+      "title": "Traité d'interdiction complète des essais nucléaires (TICE)",
+      "summary": "Adopté par l'Assemblée générale des Nations unies, il interdit toutes les explosions nucléaires, à des fins militaires comme civiles, et prévoit un système de surveillance international.",
+      "adopted_on": "1996-09-10",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité d'interdiction complète des essais nucléaires",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d'interdiction_compl%C3%A8te_des_essais_nucl%C3%A9aires"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1996",
+      "label": "Croissance du PIB mondial",
+      "value": 3.6,
+      "unit": "%",
+      "previous": 3.2,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1996",
+      "label": "Population mondiale",
+      "value": 5.822,
+      "unit": "milliards",
+      "previous": 5.736,
+      "change": 1.5,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-russe-1996",
+      "date": "1996-07-03",
+      "kind": "election",
+      "title": "Boris Eltsine réélu président de la Russie",
+      "summary": "Au second tour, le président sortant bat le communiste Guennadi Ziouganov.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle russe de 1996",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_russe_de_1996"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-us-1996",
+      "date": "1996-11-05",
+      "kind": "election",
+      "title": "Bill Clinton réélu président des États-Unis",
+      "summary": "Le président démocrate bat le républicain Bob Dole.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1996",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1996"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "talibans-kaboul-1996",
+    "crise-vache-folle",
+    "tice-adopte"
+  ]
+}

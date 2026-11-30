@@ -1,0 +1,165 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1995,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1995",
+  "moments": [
+    {
+      "id": "seisme-kobe",
+      "date": "1995-01-17",
+      "title": "Un séisme dévaste Kobe au Japon",
+      "summary": "Le tremblement de terre de Hanshin-Awaji fait plus de 6 400 morts et détruit une grande partie de la ville portuaire.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1995_%C3%A0_Kobe"
+        }
+      ]
+    },
+    {
+      "id": "attentat-sarin-tokyo",
+      "date": "1995-03-20",
+      "title": "Attentat au gaz sarin dans le métro de Tokyo",
+      "summary": "La secte Aum Shinrikyo libère du sarin dans plusieurs rames, tuant au moins treize personnes et en blessant des milliers.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_au_sarin_dans_le_m%C3%A9tro_de_Tokyo"
+        }
+      ]
+    },
+    {
+      "id": "massacre-srebrenica",
+      "date": "1995-07-11",
+      "title": "Massacre de Srebrenica",
+      "summary": "Après la prise de l'enclave protégée par l'ONU, les forces serbes de Bosnie tuent plus de 8 000 hommes et garçons bosniaques. Le TPIY et la Cour internationale de justice qualifient ces crimes de génocide.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_Srebrenica"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-rabin",
+      "date": "1995-11-04",
+      "title": "Yitzhak Rabin est assassiné à Tel-Aviv",
+      "summary": "Le Premier ministre israélien, artisan des accords d'Oslo, est tué par un extrémiste juif opposé au processus de paix à l'issue d'un rassemblement pour la paix.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Assassinat_d'Yitzhak_Rabin"
+        }
+      ]
+    },
+    {
+      "id": "accords-dayton",
+      "date": "1995-12-14",
+      "title": "Les accords de Dayton mettent fin à la guerre en Bosnie-Herzégovine",
+      "summary": "Négociés à Dayton (Ohio) et signés à Paris, les accords maintiennent un État bosnien composé de deux entités et prévoient le déploiement d'une force de l'OTAN.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Dayton"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "prorogation-tnp",
+      "title": "Prorogation illimitée du traité sur la non-prolifération",
+      "summary": "La conférence d'examen et de prorogation du TNP décide, sans vote, de proroger le traité pour une durée indéfinie.",
+      "adopted_on": "1995-05-11",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité sur la non-prolifération des armes nucléaires",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_la_non-prolif%C3%A9ration_des_armes_nucl%C3%A9aires"
+        }
+      ]
+    },
+    {
+      "id": "accords-dayton-1995",
+      "title": "Accord-cadre général pour la paix en Bosnie-Herzégovine (accords de Dayton)",
+      "summary": "Signé à Paris par les présidents bosnien, croate et serbe, il fixe la constitution de la Bosnie-Herzégovine et le cadre de la paix.",
+      "adopted_on": "1995-12-14",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accords de Dayton",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Dayton"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1995",
+      "label": "Croissance du PIB mondial",
+      "value": 3.2,
+      "unit": "%",
+      "previous": 3.4,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1995",
+      "label": "Population mondiale",
+      "value": 5.736,
+      "unit": "milliards",
+      "previous": 5.651,
+      "change": 1.52,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-france-1995",
+      "date": "1995-05-07",
+      "kind": "election",
+      "title": "Jacques Chirac élu président de la République française",
+      "summary": "Le maire de Paris bat le socialiste Lionel Jospin au second tour et succède à François Mitterrand.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle française de 1995",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_1995"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "massacre-srebrenica",
+    "accords-dayton",
+    "assassinat-rabin"
+  ]
+}

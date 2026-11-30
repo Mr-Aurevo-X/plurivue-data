@@ -1,0 +1,189 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1994,
+  "generated_at": "2026-12-01T00:37:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1994",
+  "moments": [
+    {
+      "id": "alena-zapatistes",
+      "date": "1994-01-01",
+      "title": "L'Alena entre en vigueur, soulèvement zapatiste au Mexique",
+      "summary": "L'accord de libre-échange entre les États-Unis, le Canada et le Mexique s'applique ; le même jour, l'Armée zapatiste de libération nationale se soulève au Chiapas.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accord_de_libre-%C3%A9change_nord-am%C3%A9ricain"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_zapatiste_de_lib%C3%A9ration_nationale"
+        }
+      ]
+    },
+    {
+      "id": "genocide-tutsi-rwanda",
+      "date": "1994-04-07",
+      "title": "Début du génocide des Tutsi au Rwanda",
+      "summary": "Au lendemain de l'attentat contre l'avion du président Habyarimana, des extrémistes hutus lancent des massacres qui font, selon l'ONU, environ 800 000 morts en une centaine de jours, principalement des Tutsi, ainsi que des Hutu modérés.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/G%C3%A9nocide_des_Tutsi_au_Rwanda"
+        }
+      ]
+    },
+    {
+      "id": "elections-afrique-du-sud",
+      "date": "1994-04-27",
+      "title": "Premières élections multiraciales en Afrique du Sud",
+      "summary": "L'ANC remporte largement le scrutin et Nelson Mandela devient le 10 mai le premier président noir du pays.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_sud-africaines_de_1994"
+        }
+      ]
+    },
+    {
+      "id": "tunnel-sous-la-manche",
+      "date": "1994-05-06",
+      "title": "Inauguration du tunnel sous la Manche",
+      "summary": "La reine Elizabeth II et le président François Mitterrand inaugurent le lien ferroviaire entre la France et le Royaume-Uni.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche"
+        }
+      ]
+    },
+    {
+      "id": "convention-droit-de-la-mer-vigueur",
+      "date": "1994-11-16",
+      "title": "La Convention des Nations unies sur le droit de la mer entre en vigueur",
+      "summary": "Adoptée en 1982, la « Constitution des océans » s'applique un an après la 60e ratification ; elle définit notamment les zones économiques exclusives.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Convention_des_Nations_unies_sur_le_droit_de_la_mer"
+        }
+      ]
+    },
+    {
+      "id": "premiere-guerre-tchetchenie",
+      "date": "1994-12-11",
+      "title": "La Russie lance la première guerre de Tchétchénie",
+      "summary": "Les troupes russes entrent en Tchétchénie pour mettre fin à son indépendance de fait ; le conflit fait des dizaines de milliers de morts jusqu'aux accords de Khassaviourt en 1996.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_guerre_de_Tch%C3%A9tch%C3%A9nie"
+        }
+      ]
+    },
+    {
+      "id": "crise-peso-mexicain",
+      "date": "1994-12-20",
+      "title": "Crise du peso mexicain",
+      "summary": "La dévaluation du peso déclenche une grave crise financière au Mexique, suivie d'un plan de soutien international mené par les États-Unis et le FMI.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_%C3%A9conomique_mexicaine"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accord-marrakech-omc",
+      "title": "Accord de Marrakech instituant l'Organisation mondiale du commerce",
+      "summary": "Signé à l'issue du cycle d'Uruguay du GATT, il crée l'OMC, opérationnelle le 1er janvier 1995, et étend les règles commerciales aux services et à la propriété intellectuelle.",
+      "adopted_on": "1994-04-15",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Organisation mondiale du commerce",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1994",
+      "label": "Croissance du PIB mondial",
+      "value": 3.4,
+      "unit": "%",
+      "previous": 1.9,
+      "change": 1.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1994",
+      "label": "Population mondiale",
+      "value": 5.651,
+      "unit": "milliards",
+      "previous": 5.564,
+      "change": 1.55,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "mandela-president",
+      "date": "1994-05-10",
+      "kind": "government",
+      "title": "Nelson Mandela devient président de l'Afrique du Sud",
+      "summary": "Investi à Pretoria, il forme un gouvernement d'unité nationale avec le Parti national de Frederik de Klerk.",
+      "sources": [
+        {
+          "label": "Wikipédia : Nelson Mandela",
+          "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "genocide-tutsi-rwanda",
+    "elections-afrique-du-sud",
+    "premiere-guerre-tchetchenie"
+  ]
+}
