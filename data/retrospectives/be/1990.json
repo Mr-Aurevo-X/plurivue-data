@@ -1,0 +1,66 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1990,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1990",
+  "moments": [
+    {
+      "id": "impossibilite-regner",
+      "date": "1990-04-03",
+      "title": "Le roi Baudouin dans « l'impossibilité de régner » pour la loi sur l'avortement",
+      "summary": "Le roi Baudouin refusant en conscience de sanctionner la loi dépénalisant partiellement l'avortement, le Conseil des ministres constate le 3 avril 1990 son impossibilité de régner, sanctionne et promulgue lui-même la loi. Les Chambres réunies mettent fin à cette impossibilité le 5 avril.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-baudouin"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2015/04/02/3-avril-1990-le-soir-ou-le-roi-a-cesse-de-regner-44TAD37BSNBHDHYJKSYEHDXNXY/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-avortement",
+      "title": "Loi du 3 avril 1990 relative à l'interruption de grossesse",
+      "summary": "Dépénalise partiellement l'avortement pratiqué dans les douze premières semaines par un médecin, dans un établissement de soins, à la demande d'une femme en situation de détresse.",
+      "adopted_on": "1990-04-03",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "La Libre",
+          "url": "https://www.lalibre.be/belgique/2015/04/02/3-avril-1990-le-soir-ou-le-roi-a-cesse-de-regner-44TAD37BSNBHDHYJKSYEHDXNXY/"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1991",
+      "value": 9986975,
+      "unit": "habitants",
+      "previous": 9947782,
+      "change": 39193,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "impossibilite-regner"
+  ]
+}

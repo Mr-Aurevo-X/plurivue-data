@@ -1,0 +1,167 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1999,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 1999",
+  "moments": [
+    {
+      "id": "naissance-euro",
+      "date": "1999-01-01",
+      "title": "Naissance de l'euro dans 11 pays",
+      "summary": "Le 1er janvier 1999, l'euro est introduit dans 11 pays pour les transactions commerciales et financières : Allemagne, Autriche, Belgique, Espagne, Finlande, France, Irlande, Italie, Luxembourg, Pays-Bas et Portugal. Danemark, Suède et Royaume-Uni restent en dehors.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1990-1999",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    },
+    {
+      "id": "demission-santer",
+      "date": "1999-03-15",
+      "title": "Démission collective de la Commission Santer",
+      "summary": "Le 15 mars 1999, après un rapport d'experts indépendants sur des cas de fraude, de mauvaise gestion et de népotisme, les vingt commissaires de la Commission Santer démissionnent collectivement.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement européen",
+          "language": "fr",
+          "url": "https://www.europarl.europa.eu/experts/report1_fr.htm"
+        },
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "en",
+          "url": "https://www.cvce.eu/content/publication/1999/1/1/238c3949-c3b9-4cae-8d39-4b693d58795b/publishable_en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "amsterdam-en-vigueur",
+      "date": "1999-05-01",
+      "title": "Entrée en vigueur du traité d'Amsterdam",
+      "summary": "Le 1er mai 1999, le traité d'Amsterdam entre en vigueur.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1990-1999",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    },
+    {
+      "id": "commission-prodi",
+      "date": "1999-09-15",
+      "title": "Le Parlement investit la Commission Prodi",
+      "summary": "Le 15 septembre 1999, le Parlement européen investit la Commission présidée par Romano Prodi par 404 voix contre 153 et 37 abstentions.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement européen",
+          "language": "en",
+          "url": "https://www.europarl.europa.eu/doceo/document/TA-5-1999-0009_EN.html"
+        },
+        {
+          "outlet": "Les Echos",
+          "language": "fr",
+          "url": "https://www.lesechos.fr/1999/09/investie-par-le-parlement-la-commission-prodi-doit-maintenant-convaincre-les-quinze-776437"
+        }
+      ]
+    },
+    {
+      "id": "helsinki-turquie",
+      "date": "1999-12-11",
+      "title": "Helsinki : la Turquie reconnue candidate à l'adhésion",
+      "summary": "Les 10 et 11 décembre 1999, le Conseil européen d'Helsinki accorde à la Turquie le statut de pays candidat, sur la base des mêmes critères que les autres candidats.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement européen",
+          "language": "fr",
+          "url": "https://www.europarl.europa.eu/summits/hel1_fr.htm"
+        },
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/policies/turkey-enlargement/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-1999",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 1.1,
+      "unit": "%",
+      "previous": 1.1,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-1999",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 3.0,
+      "unit": "%",
+      "previous": 3.0,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "demission-santer",
+      "date": "1999-03-15",
+      "kind": "government",
+      "title": "Démission collective de la Commission Santer",
+      "summary": "Les vingt commissaires démissionnent le 15 mars 1999.",
+      "sources": [
+        {
+          "label": "Parlement européen",
+          "url": "https://www.europarl.europa.eu/experts/report1_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "commission-prodi",
+      "date": "1999-09-15",
+      "kind": "government",
+      "title": "Investiture de la Commission Prodi",
+      "summary": "404 voix pour, 153 contre, 37 abstentions au Parlement européen.",
+      "sources": [
+        {
+          "label": "Parlement européen",
+          "url": "https://www.europarl.europa.eu/doceo/document/TA-5-1999-0009_EN.html"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "naissance-euro",
+    "demission-santer",
+    "commission-prodi"
+  ]
+}

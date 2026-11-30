@@ -1,0 +1,134 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1998,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1998",
+  "moments": [
+    {
+      "id": "evasion-dutroux",
+      "date": "1998-04-23",
+      "title": "Brève évasion de Marc Dutroux : deux ministres démissionnent",
+      "summary": "Le 23 avril 1998, Marc Dutroux s'évade du palais de justice de Neufchâteau avant d'être repris quelques heures plus tard. Les ministres de la Justice, Stefaan De Clerck, et de l'Intérieur, Johan Vande Lanotte, démissionnent.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/il-y-a-20-ans-marc-dutroux-s-evadait-et-provoquait-un-seisme-politique-9898461"
+        },
+        {
+          "outlet": "Le Monde",
+          "language": "fr",
+          "url": "https://www.lemonde.fr/archives/article/1998/04/25/la-cavale-de-marc-dutroux-declenche-une-tempete-politique-en-belgique_3646769_1819218.html"
+        }
+      ]
+    },
+    {
+      "id": "accord-octopus",
+      "date": "1998-05-23",
+      "title": "Accord Octopus sur la réforme des polices",
+      "summary": "Le 23 mai 1998, huit partis de la majorité et de l'opposition concluent l'accord Octopus : la gendarmerie, la police judiciaire et les polices communales seront fusionnées en une police intégrée à deux niveaux, locale et fédérale, opérationnelle en 2001.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/l-accord-octopus-et-la-refonte-de-la-police-consequences-de-l-affaire-dutroux-9014240"
+        },
+        {
+          "outlet": "Alter Échos",
+          "language": "fr",
+          "url": "https://www.alterechos.be/zones-de-police-un-desequilibre-geographique-inscrit-dans-ladn-de-la-reforme-de-1998/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1999",
+      "value": 10213752,
+      "unit": "habitants",
+      "previous": 10192264,
+      "change": 21488,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.9,
+      "unit": "%",
+      "previous": 1.5,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.3,
+      "unit": "%",
+      "previous": 9.3,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.0,
+      "unit": "%",
+      "previous": 3.8,
+      "change": -1.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 119.3,
+      "unit": "% du PIB",
+      "previous": 124.3,
+      "change": -5.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -1.0,
+      "unit": "% du PIB",
+      "previous": -2.2,
+      "change": 1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "evasion-dutroux",
+    "accord-octopus"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1998,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 1998",
+  "moments": [
+    {
+      "id": "creation-bce",
+      "date": "1998-06-01",
+      "title": "Création de la Banque centrale européenne",
+      "summary": "Le 1er juin 1998, la Banque centrale européenne est créée à Francfort-sur-le-Main, sous la présidence du Néerlandais Wim Duisenberg, pour préparer la politique monétaire de la zone euro.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/ecb/history-arts-culture/archives/european/html/index.fr.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-1998",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 1.1,
+      "unit": "%",
+      "previous": 1.6,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-1998",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 3.0,
+      "unit": "%",
+      "previous": 2.7,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "creation-bce"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1997,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 1997",
+  "moments": [
+    {
+      "id": "pacte-stabilite",
+      "date": "1997-06-17",
+      "title": "Le Conseil européen d'Amsterdam adopte le pacte de stabilité",
+      "summary": "Le 17 juin 1997, le Conseil européen d'Amsterdam adopte la résolution sur le pacte de stabilité et de croissance : objectif budgétaire proche de l'équilibre à moyen terme et correction rapide des déficits excessifs.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/EN/legal-content/summary/resolution-of-the-amsterdam-european-council-on-the-stability-and-growth-pact.html"
+        },
+        {
+          "outlet": "vie-publique.fr",
+          "language": "fr",
+          "url": "https://www.vie-publique.fr/discours/169962-annexes-aux-conclusions-du-conseil-europeen-sur-la-mise-en-oeuvre-du-pac"
+        }
+      ]
+    },
+    {
+      "id": "traite-amsterdam",
+      "date": "1997-10-02",
+      "title": "Signature du traité d'Amsterdam",
+      "summary": "Le 2 octobre 1997, le traité d'Amsterdam est signé. Il prolonge Maastricht, réforme les institutions, renforce la voix de l'Europe dans le monde et consacre plus de moyens à l'emploi et aux droits des citoyens. Il entre en vigueur le 1er mai 1999.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1990-1999",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-amsterdam",
+      "title": "Traité d'Amsterdam",
+      "summary": "Modifie les traités : réformes institutionnelles, emploi, droits des citoyens, intégration de l'acquis de Schengen. En vigueur le 1er mai 1999.",
+      "adopted_on": "1997-10-02",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Union européenne, histoire de l'UE 1990-1999",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-pib-ue-1997",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 1.8,
+      "change": 0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "traite-amsterdam",
+    "pacte-stabilite"
+  ]
+}

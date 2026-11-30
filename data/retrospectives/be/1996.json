@@ -1,0 +1,105 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1996,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1996",
+  "moments": [
+    {
+      "id": "arrestation-dutroux",
+      "date": "1996-08-13",
+      "title": "Arrestation de Marc Dutroux ; Sabine et Laetitia libérées",
+      "summary": "Le 13 août 1996, Marc Dutroux, Michelle Martin et Michel Lelièvre sont arrêtés. Le 15 août, Dutroux conduit les enquêteurs à sa cache de Marcinelle, où Sabine Dardenne et Laetitia Delhez sont retrouvées vivantes.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/il-y-a-25-ans-sabine-et-laetitia-etaient-liberees-de-la-cache-de-dutroux-a-marcinelle-10822069"
+        }
+      ]
+    },
+    {
+      "id": "marche-blanche",
+      "date": "1996-10-20",
+      "title": "La Marche blanche rassemble plus de 300 000 personnes",
+      "summary": "Le 20 octobre 1996, plus de 300 000 personnes vêtues de blanc défilent dans Bruxelles, de la gare du Nord à la gare du Midi, en soutien aux familles des victimes et pour réclamer une justice et une police plus efficaces.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2026/10/20/20-octobre-1996-il-y-a-30-ans-la-marche-blanche-rassemblait/"
+        },
+        {
+          "outlet": "Connaître la Wallonie",
+          "language": "fr",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/20-octobre-1996-la-marche-blanche"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1997",
+      "value": 10170226,
+      "unit": "habitants",
+      "previous": 10143047,
+      "change": 27179,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.5,
+      "unit": "%",
+      "previous": 9.5,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 129.2,
+      "unit": "% du PIB",
+      "previous": 131.5,
+      "change": -2.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.0,
+      "unit": "% du PIB",
+      "previous": -4.5,
+      "change": 0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "marche-blanche",
+    "arrestation-dutroux"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1999,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1999",
+  "moments": [
+    {
+      "id": "euro-scriptural",
+      "date": "1999-01-01",
+      "title": "Naissance de l'euro dans 11 pays dont la Belgique",
+      "summary": "Le 1er janvier 1999, l'euro devient la monnaie de la Belgique et de dix autres pays pour les transactions commerciales et financières. Les billets et pièces suivront en 2002.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1990-1999",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    },
+    {
+      "id": "crise-dioxine",
+      "date": "1999-06-01",
+      "title": "Crise de la dioxine : deux ministres démissionnent",
+      "summary": "Fin mai 1999, on apprend que des farines animales contaminées à la dioxine ont pollué poulets et œufs belges. Le 1er juin, les ministres de la Santé, Marcel Colla, et de l'Agriculture, Karel Pinxten, démissionnent, accusés d'avoir tardé à informer.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/avant-les-pfas-la-dioxine-retour-sur-la-plus-grave-crise-sanitaire-de-notre-histoire-11299784"
+        },
+        {
+          "outlet": "Les Echos",
+          "language": "fr",
+          "url": "https://www.lesechos.fr/1999/06/poulets-contamines-la-crise-setend-en-europe-et-devient-politique-en-belgique-770279"
+        }
+      ]
+    },
+    {
+      "id": "elections-1999",
+      "date": "1999-06-13",
+      "title": "Élections du 13 juin 1999 : défaite des sociaux-chrétiens",
+      "summary": "Le 13 juin 1999, le VLD devient le premier parti (23 sièges sur 150) devant le CVP (22). Les écologistes progressent fortement (Ecolo 11, Agalev 9) et le Vlaams Blok obtient 15 sièges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/155423"
+        }
+      ]
+    },
+    {
+      "id": "verhofstadt-i",
+      "date": "1999-07-12",
+      "title": "Gouvernement arc-en-ciel de Guy Verhofstadt",
+      "summary": "Le 12 juillet 1999, Guy Verhofstadt forme une coalition inédite de libéraux, socialistes et écologistes, qui renvoie les sociaux-chrétiens dans l'opposition.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Les Echos",
+          "language": "fr",
+          "url": "https://www.lesechos.fr/1999/07/la-belgique-dirigee-par-une-coalition-gouvernementale-arc-en-ciel-inedite-773059"
+        },
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/verhofstadti"
+        }
+      ]
+    },
+    {
+      "id": "mariage-philippe-mathilde",
+      "date": "1999-12-04",
+      "title": "Mariage du prince Philippe et de Mathilde d'Udekem d'Acoz",
+      "summary": "Le 4 décembre 1999, le prince Philippe épouse Mathilde d'Udekem d'Acoz à l'hôtel de ville de Bruxelles, puis à la cathédrale Saints-Michel-et-Gudule.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/la-reine"
+        },
+        {
+          "outlet": "Moniteur belge (etaamb)",
+          "language": "nl",
+          "url": "https://etaamb.openjustice.be/nl/document_n1999010174.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2000",
+      "value": 10239085,
+      "unit": "habitants",
+      "previous": 10213752,
+      "change": 25333,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.1,
+      "unit": "%",
+      "previous": 0.9,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.6,
+      "unit": "%",
+      "previous": 9.3,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.5,
+      "unit": "%",
+      "previous": 2.0,
+      "change": 1.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 115.4,
+      "unit": "% du PIB",
+      "previous": 119.3,
+      "change": -3.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -0.6,
+      "unit": "% du PIB",
+      "previous": -1.0,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-1999",
+      "date": "1999-06-13",
+      "kind": "election",
+      "title": "Élections législatives du 13 juin 1999",
+      "summary": "150 sièges : VLD 23, CVP 22, PS 19, PRL-FDF 18, Vlaams Blok 15, SP 14, Ecolo 11, PSC 10, Agalev 9, VU-ID 8.",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre 1999",
+          "url": "https://resultatselection.belgium.be/fr/election-results/155423"
+        }
+      ]
+    },
+    {
+      "id": "verhofstadt-i",
+      "date": "1999-07-12",
+      "kind": "government",
+      "title": "Gouvernement Verhofstadt I (VLD, PRL-FDF, PS, SP, Ecolo, Agalev)",
+      "summary": "Coalition « arc-en-ciel » en fonction du 12 juillet 1999 au 12 juillet 2003.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/verhofstadti"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "crise-dioxine",
+    "verhofstadt-i",
+    "elections-1999"
+  ]
+}

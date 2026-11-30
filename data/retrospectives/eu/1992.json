@@ -1,0 +1,70 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1992,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1992",
+  "moments": [
+    {
+      "id": "traite-maastricht",
+      "date": "1992-02-07",
+      "title": "Signature du traité de Maastricht",
+      "summary": "Le 7 février 1992, le traité sur l'Union européenne est signé à Maastricht. Il fixe les règles de la future monnaie unique, crée une politique étrangère et de sécurité commune et une coopération en justice et affaires intérieures. L'« Union européenne » naît à son entrée en vigueur, le 1er novembre 1993.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1990-1999",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    },
+    {
+      "id": "referendums-maastricht",
+      "date": "1992-06-02",
+      "title": "Le Danemark dit non à Maastricht, la France oui de justesse",
+      "summary": "Le 2 juin 1992, 50,7 % des votants danois rejettent le traité de Maastricht. Le 20 septembre, les Français l'approuvent avec 51,04 % des suffrages exprimés.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Chambre des communes (Royaume-Uni)",
+          "language": "en",
+          "url": "https://researchbriefings.files.parliament.uk/documents/SN06472/SN06472.pdf"
+        },
+        {
+          "outlet": "Conseil constitutionnel (France)",
+          "language": "fr",
+          "url": "https://www.conseil-constitutionnel.fr/decision/1992/9219ref.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-maastricht",
+      "title": "Traité sur l'Union européenne (Maastricht)",
+      "summary": "Crée l'Union européenne, prévoit l'union économique et monétaire, la PESC et la coopération en justice et affaires intérieures. En vigueur le 1er novembre 1993.",
+      "adopted_on": "1992-02-07",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Union européenne, histoire de l'UE 1990-1999",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "traite-maastricht",
+    "referendums-maastricht"
+  ]
+}

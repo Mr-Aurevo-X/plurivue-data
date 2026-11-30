@@ -1,0 +1,64 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1994,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1994",
+  "moments": [
+    {
+      "id": "paras-kigali",
+      "date": "1994-04-07",
+      "title": "Dix casques bleus belges tués à Kigali",
+      "summary": "Le 7 avril 1994, au début du génocide des Tutsi au Rwanda, dix para-commandos belges de la MINUAR chargés de protéger la Première ministre Agathe Uwilingiyimana sont désarmés puis tués au camp Kigali. La Belgique retire ensuite ses troupes.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Défense belge",
+          "language": "fr",
+          "url": "https://www.mil.be/fr/news/rwanda-1994-2024/"
+        },
+        {
+          "outlet": "RFI",
+          "language": "fr",
+          "url": "https://www.rfi.fr/fr/afrique/20140409-rwanda-hommage-10-casques-bleus-belges-tues-le-7-avril-1994"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1995",
+      "value": 10130574,
+      "unit": "habitants",
+      "previous": 10100631,
+      "change": 29943,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.5,
+      "unit": "%",
+      "previous": 8.5,
+      "change": 1.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "paras-kigali"
+  ]
+}

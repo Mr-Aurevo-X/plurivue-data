@@ -1,0 +1,87 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1995,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 1995",
+  "moments": [
+    {
+      "id": "elargissement-1995",
+      "date": "1995-01-01",
+      "title": "Autriche, Finlande et Suède rejoignent l'UE",
+      "summary": "Le 1er janvier 1995, l'Autriche, la Finlande et la Suède adhèrent à l'Union, qui passe à 15 membres.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1990-1999",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    },
+    {
+      "id": "commission-santer",
+      "date": "1995-01-23",
+      "title": "La Commission Santer entre en fonction",
+      "summary": "Investie par le Parlement le 18 janvier 1995 (416 voix contre 103), la Commission présidée par le Luxembourgeois Jacques Santer prend ses fonctions le 23 janvier.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A41995D0012"
+        },
+        {
+          "outlet": "Encyclopædia Universalis",
+          "language": "fr",
+          "url": "https://www.universalis.fr/evenement/1er-23-janvier-1995-presidence-francaise-et-entree-en-fonctions-de-jacques-santer/"
+        }
+      ]
+    },
+    {
+      "id": "schengen-effectif",
+      "date": "1995-03-26",
+      "title": "Schengen : fin des contrôles aux frontières dans sept pays",
+      "summary": "Le 26 mars 1995, l'accord de Schengen prend effet en Belgique, en France, en Allemagne, au Luxembourg, aux Pays-Bas, au Portugal et en Espagne : plus de contrôle des passeports aux frontières entre ces pays.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1990-1999",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "commission-santer",
+      "date": "1995-01-23",
+      "kind": "government",
+      "title": "La Commission Santer prend ses fonctions",
+      "summary": "Investie par le Parlement européen le 18 janvier 1995.",
+      "sources": [
+        {
+          "label": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A41995D0012"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elargissement-1995",
+    "schengen-effectif",
+    "commission-santer"
+  ]
+}

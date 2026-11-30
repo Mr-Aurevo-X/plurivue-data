@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1996,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 1996",
+  "moments": [
+    {
+      "id": "embargo-boeuf",
+      "date": "1996-03-27",
+      "title": "Vache folle : embargo sur le bœuf britannique",
+      "summary": "Le 27 mars 1996, après l'évocation d'un lien possible entre l'ESB et la maladie de Creutzfeldt-Jakob, la Commission interdit l'exportation de bovins et de viande bovine du Royaume-Uni. L'embargo ne sera totalement levé qu'en 2006.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex, décision 96/239/CE",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A31996D0239"
+        },
+        {
+          "outlet": "Les Echos",
+          "language": "fr",
+          "url": "https://www.lesechos.fr/1996/03/la-commission-europeenne-confirme-lembargo-832314"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "embargo-boeuf"
+  ]
+}

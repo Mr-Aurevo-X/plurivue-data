@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1994,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 1994",
+  "moments": [
+    {
+      "id": "eee-ime",
+      "date": "1994-01-01",
+      "title": "Espace économique européen et Institut monétaire européen",
+      "summary": "Le 1er janvier 1994, l'accord sur l'Espace économique européen étend le marché unique aux pays de l'AELE. Le même jour, l'Institut monétaire européen est créé à Francfort : c'est la deuxième phase de l'union économique et monétaire.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1990-1999",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_fr"
+        },
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/ecb/history-arts-culture/archives/emi/html/index.fr.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "eee-ime"
+  ]
+}

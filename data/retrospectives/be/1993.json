@@ -1,0 +1,88 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1993,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1993",
+  "moments": [
+    {
+      "id": "etat-federal",
+      "date": "1993-05-05",
+      "title": "La Constitution proclame la Belgique « État fédéral »",
+      "summary": "La révision constitutionnelle du 5 mai 1993 inscrit à l'article 1er que « la Belgique est un État fédéral qui se compose des communautés et des régions ». C'est le cœur de la quatrième réforme de l'État.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium.be",
+          "language": "fr",
+          "url": "https://www.belgium.be/fr/la_belgique/connaitre_le_pays/histoire/la_belgique_a_partir_de_1830/constitution_de_l_etat_federal"
+        },
+        {
+          "outlet": "La Constitution belge, historique de l'article 1er",
+          "language": "fr",
+          "url": "https://www.laconstitution.be/fr/texte/1831-02-07/article/1/historique"
+        }
+      ]
+    },
+    {
+      "id": "mort-baudouin",
+      "date": "1993-07-31",
+      "title": "Mort du roi Baudouin ; Albert II lui succède",
+      "summary": "Le roi Baudouin meurt d'un arrêt cardiaque le 31 juillet 1993 à Motril, en Espagne, après 42 ans de règne. Son frère Albert prête serment devant les Chambres réunies le 9 août 1993 et devient Albert II.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-baudouin"
+        },
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/le-roi-albert-ii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "revision-art-1",
+      "title": "Révision de l'article 1er de la Constitution (5 mai 1993)",
+      "summary": "La Belgique devient un État fédéral composé des communautés et des régions ; les parlements régionaux seront élus directement.",
+      "adopted_on": "1993-05-05",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Belgium.be",
+          "url": "https://www.belgium.be/fr/la_belgique/connaitre_le_pays/histoire/la_belgique_a_partir_de_1830/constitution_de_l_etat_federal"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1994",
+      "value": 10100631,
+      "unit": "habitants",
+      "previous": 10068319,
+      "change": 32312,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "mort-baudouin",
+    "etat-federal"
+  ]
+}

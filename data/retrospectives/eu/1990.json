@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1990,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1990",
+  "moments": [
+    {
+      "id": "convention-schengen",
+      "date": "1990-06-19",
+      "title": "Signature de la convention d'application de Schengen",
+      "summary": "Le 19 juin 1990, la Belgique, l'Allemagne, la France, le Luxembourg et les Pays-Bas signent à Schengen la convention qui fixe les modalités de suppression des contrôles aux frontières intérieures : frontières extérieures, visas, coopération policière.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/glossary/schengen-agreement-and-convention.html"
+        },
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "fr",
+          "url": "https://www.cvce.eu/content/publication/2002/1/29/34df2451-3af1-48d1-bd61-132209a4e8e1/publishable_fr.pdf"
+        }
+      ]
+    },
+    {
+      "id": "reunification-allemande",
+      "date": "1990-10-03",
+      "title": "Réunification allemande : l'ex-RDA entre dans la Communauté",
+      "summary": "Le 3 octobre 1990, l'Allemagne est réunifiée. Le territoire de l'ex-RDA rejoint la Communauté sans révision des traités, en tant que partie de l'Allemagne, avec des mesures transitoires pour l'agriculture, le commerce et l'environnement.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "fr",
+          "url": "https://www.cvce.eu/education/unit-content/-/unit/df06517b-babc-451d-baf6-a2d4b19c1c88/03167992-d38d-4f75-90f7-a8b69492bda3"
+        },
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "en",
+          "url": "https://www.cvce.eu/content/publication/2002/2/8/abf162ef-0c23-4d78-aa50-ad47505acd38/publishable_en.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "reunification-allemande",
+    "convention-schengen"
+  ]
+}

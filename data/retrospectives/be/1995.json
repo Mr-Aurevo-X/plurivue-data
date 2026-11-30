@@ -1,0 +1,130 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1995,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1995",
+  "moments": [
+    {
+      "id": "elections-1995",
+      "date": "1995-05-21",
+      "title": "Élections fédérales et premières élections régionales directes",
+      "summary": "Le 21 mai 1995, les Belges élisent une Chambre réduite à 150 sièges et, pour la première fois, les parlements wallon et flamand au suffrage direct. Le CVP reste premier (29 sièges) ; la coalition sortante est reconduite.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/155425"
+        },
+        {
+          "outlet": "Connaître la Wallonie",
+          "language": "fr",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/21-mai-1995-premiere-election-directe-des-deputes-au-parlement-wallon"
+        }
+      ]
+    },
+    {
+      "id": "dehaene-ii",
+      "date": "1995-06-23",
+      "title": "Le gouvernement Dehaene II prête serment",
+      "summary": "Le 23 juin 1995, Jean-Luc Dehaene reconduit sa coalition CVP, PS, SP et PSC.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/dehaeneii"
+        }
+      ]
+    },
+    {
+      "id": "claes-otan",
+      "date": "1995-10-20",
+      "title": "Affaire Agusta : Willy Claes quitte l'OTAN",
+      "summary": "Le 20 octobre 1995, mis en accusation par la Chambre dans l'affaire de corruption Agusta-Dassault, le Belge Willy Claes démissionne de son poste de secrétaire général de l'OTAN.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "OTAN",
+          "language": "fr",
+          "url": "https://www.nato.int/fr/news-and-events/articles/news/1995/10/21/willy-claes-resigns-as-nato-secretary-general"
+        },
+        {
+          "outlet": "The New York Times",
+          "language": "en",
+          "url": "https://www.nytimes.com/1995/10/21/world/facing-charges-nato-head-steps-down.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1996",
+      "value": 10143047,
+      "unit": "habitants",
+      "previous": 10130574,
+      "change": 12473,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.5,
+      "unit": "%",
+      "previous": 9.5,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-1995",
+      "date": "1995-05-21",
+      "kind": "election",
+      "title": "Élections législatives du 21 mai 1995",
+      "summary": "150 sièges : CVP 29, VLD 21, PS 21, SP 20, PRL-FDF 18, Vlaams Blok 11, autres partis ensuite.",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre 1995",
+          "url": "https://resultatselection.belgium.be/fr/election-results/155425"
+        }
+      ]
+    },
+    {
+      "id": "dehaene-ii",
+      "date": "1995-06-23",
+      "kind": "government",
+      "title": "Gouvernement Dehaene II (CVP, PS, SP, PSC)",
+      "summary": "En fonction du 23 juin 1995 au 12 juillet 1999.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/dehaeneii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1995",
+    "claes-otan",
+    "dehaene-ii"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1991,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1991",
+  "moments": [
+    {
+      "id": "assassinat-cools",
+      "date": "1991-07-18",
+      "title": "Assassinat d'André Cools à Liège",
+      "summary": "Le 18 juillet 1991 vers 7 h 25, l'ancien vice-Premier ministre socialiste André Cools est abattu à Cointe, sur les hauteurs de Liège ; sa compagne est grièvement blessée. Les tueurs seront condamnés en Tunisie et six autres personnes en Belgique en 2004, mais une part du mobile reste inconnue.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Connaître la Wallonie",
+          "language": "fr",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/18-juillet-1991-assassinat-dandre-cools"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/mobile-commanditaires-30-ans-apres-l-assassinat-d-andre-cools-a-liege-une-part-de-mystere-demeure-10790946"
+        }
+      ]
+    },
+    {
+      "id": "dimanche-noir",
+      "date": "1991-11-24",
+      "title": "« Dimanche noir » : percée du Vlaams Blok",
+      "summary": "Aux élections du 24 novembre 1991, le Vlaams Blok passe de 2 à 12 sièges à la Chambre (6,6 % des voix) et la liste de Jean-Pierre Van Rossem en obtient 3. Les partis traditionnels reculent et renforcent le « cordon sanitaire » contre l'extrême droite.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/154972"
+        },
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2021/11/24/il-y-a-30-ans-le-dimanche-noir-marquait-l-emergence-du-parti/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1992",
+      "value": 10021997,
+      "unit": "habitants",
+      "previous": 9986975,
+      "change": 35022,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "martens-ix",
+      "date": "1991-09-29",
+      "kind": "government",
+      "title": "Gouvernement Martens IX (CVP, PS, SP, PSC)",
+      "summary": "Wilfried Martens forme son dernier gouvernement, en fonction jusqu'au 7 mars 1992.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/martensix"
+        }
+      ]
+    },
+    {
+      "id": "elections-1991",
+      "date": "1991-11-24",
+      "kind": "election",
+      "title": "Élections législatives du 24 novembre 1991",
+      "summary": "212 sièges : CVP 39, PS 35, SP 28, PVV 26, PRL 20, PSC 18, Vlaams Blok 12, VU 10, Ecolo 10, Agalev 7, Rossem 3, FDF 3.",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre 1991",
+          "url": "https://resultatselection.belgium.be/fr/election-results/154972"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "dimanche-noir",
+    "assassinat-cools"
+  ]
+}
