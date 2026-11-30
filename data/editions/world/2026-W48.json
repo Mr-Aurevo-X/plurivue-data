@@ -1,0 +1,477 @@
+{
+  "schema_version": "2",
+  "scope": "world",
+  "cadence": "weekly",
+  "period": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "country": "world",
+  "date": "2026-11-29",
+  "generated_at": "2026-12-01T00:06:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — semaine du 23 au 29 novembre 2026",
+  "sources": [
+    {
+      "id": "ap",
+      "outlet": "Associated Press",
+      "language": "en",
+      "url": "https://apnews.com/"
+    },
+    {
+      "id": "carbon-brief",
+      "outlet": "Carbon Brief",
+      "language": "en",
+      "url": "https://www.carbonbrief.org/"
+    },
+    {
+      "id": "guardian",
+      "outlet": "The Guardian",
+      "language": "en",
+      "url": "https://www.theguardian.com/"
+    },
+    {
+      "id": "wfp",
+      "outlet": "Programme alimentaire mondial",
+      "language": "fr",
+      "url": "https://www.wfp.org/"
+    },
+    {
+      "id": "ustr",
+      "outlet": "United States Trade Representative",
+      "language": "en",
+      "url": "https://ustr.gov/"
+    },
+    {
+      "id": "france24",
+      "outlet": "France 24",
+      "language": "fr",
+      "url": "https://www.france24.com/"
+    },
+    {
+      "id": "franceinfo",
+      "outlet": "franceinfo",
+      "language": "fr",
+      "url": "https://www.franceinfo.fr/"
+    },
+    {
+      "id": "eur-lex",
+      "outlet": "EUR-Lex",
+      "language": "fr",
+      "url": "https://eur-lex.europa.eu/"
+    },
+    {
+      "id": "commission",
+      "outlet": "Commission européenne",
+      "language": "fr",
+      "url": "https://commission.europa.eu/"
+    },
+    {
+      "id": "knack",
+      "outlet": "Knack",
+      "language": "nl",
+      "url": "https://www.knack.be/"
+    },
+    {
+      "id": "afp-factuel",
+      "outlet": "AFP Factuel",
+      "language": "fr",
+      "url": "https://factuel.afp.com/"
+    },
+    {
+      "id": "rtbf-faky",
+      "outlet": "RTBF Faky",
+      "language": "fr",
+      "url": "https://www.rtbf.be/"
+    }
+  ],
+  "stories": [
+    {
+      "id": "iran-blocus-rial",
+      "title": "Sous le blocus américain, le rial iranien touche un plus bas historique",
+      "summary": "Le taux de marché du rial iranien a approché 3 millions pour un dollar, un nouveau record de faiblesse, alors que Téhéran subit un blocus naval américain de ses ports, des sanctions et la fermeture de certains passages frontaliers. Le taux officiel de la banque centrale se situait vers 1,96 million de rials pour un dollar. Le 26 novembre, les forces américaines ont mis hors de combat, dans le golfe d’Oman, le vraquier Pacific Archer, battant pavillon paluan ; le Centcom a indiqué que l’équipage était indemne et que le navire avait ignoré des avertissements liés au blocus.",
+      "category": "geopolitique",
+      "region": "moyen-orient",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Le taux de marché du rial a approché 3 millions pour un dollar, contre environ 1,96 million au taux officiel.",
+          "source_id": "ap"
+        },
+        {
+          "kind": "fact",
+          "text": "Le 26 novembre, les forces américaines ont mis hors de combat le vraquier Pacific Archer dans le golfe d’Oman ; le Centcom a dit l’équipage indemne.",
+          "source_id": "ap"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/west-bank-gaza-israel-november-29-2026-3c8ad3d80773d80de6ed5968ae912c75"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cop31-antalya",
+      "title": "La COP31 s’achève à Antalya sans décision principale",
+      "summary": "La conférence climat de l’ONU à Antalya, en Turquie, s’est achevée le 22 novembre sans décision de couverture, après être devenue le plus long sommet COP jamais tenu. L’Union européenne, des États insulaires et d’autres ont rejeté le texte final, qui ne mentionnait pas explicitement les combustibles fossiles et ne prévoyait pas d’engagements financiers clairs des pays riches. Des décisions annexes ont néanmoins été adoptées, dont un mécanisme de « just transition ». Le pape Léon a jugé le résultat « troublant », selon Reuters cité par Carbon Brief.",
+      "category": "climat",
+      "region": "international",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La COP31 s’est achevée le 22 novembre à Antalya sans décision de couverture, au terme du plus long sommet COP enregistré.",
+          "source_id": "carbon-brief"
+        },
+        {
+          "kind": "statement",
+          "text": "Le pape Léon a décrit le résultat comme « troublant », selon Reuters cité par Carbon Brief.",
+          "source_id": "carbon-brief"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "carbon-brief",
+          "outlet": "Carbon Brief",
+          "language": "en",
+          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "temperatures-2c",
+      "title": "Six jours d’affilée au-dessus de 2 °C par rapport à l’ère préindustrielle",
+      "summary": "Pour la première fois, la température moyenne mondiale à la surface a dépassé de plus de 2 °C le niveau préindustriel (1850–1900) pendant six jours consécutifs, du 19 au 24 novembre, selon The Guardian. Cela ne signifie pas que la limite de 2 °C de l’accord de Paris est officiellement franchie : celle-ci s’apprécie sur des moyennes de long terme, et non sur des journées isolées.",
+      "category": "climat",
+      "region": "international",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "La température mondiale a dépassé de plus de 2 °C le niveau 1850–1900 pendant six jours consécutifs, du 19 au 24 novembre.",
+          "source_id": "guardian"
+        },
+        {
+          "kind": "fact",
+          "text": "Ce seuil quotidien ne constitue pas, à lui seul, un dépassement officiel de la limite de 2 °C de l’accord de Paris, jugée sur des moyennes de long terme.",
+          "source_id": "guardian"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "guardian",
+          "outlet": "The Guardian",
+          "language": "en",
+          "url": "https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time"
+        },
+        {
+          "outlet_id": "carbon-brief",
+          "outlet": "Carbon Brief",
+          "language": "en",
+          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "faim-fao-pam",
+      "title": "La FAO et le PAM recensent 16 foyers de faim et un risque de famine",
+      "summary": "La FAO et le Programme alimentaire mondial avertissent que l’insécurité alimentaire aiguë devrait s’aggraver dans 16 foyers entre décembre 2026 et mai 2027, contre 13 en juin. El Niño a notamment ajouté l’Afrique australe, le couloir sec d’Amérique centrale et le nord-est de l’Ouganda. Le Soudan, le Soudan du Sud, la Somalie, des régions du Nigeria et le Yémen restent les zones de plus haute préoccupation, avec un risque de famine identifié dans des parties du Soudan et du Soudan du Sud. L’aide humanitaire consacrée à ces cinq foyers a chuté de 62 % entre 2022 et 2025.",
+      "category": "climat",
+      "region": "international",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Le rapport Hunger Hotspots recense 16 foyers pour décembre 2026–mai 2027, contre 13 en juin.",
+          "source_id": "wfp"
+        },
+        {
+          "kind": "official_figure",
+          "text": "L’aide humanitaire pour les cinq foyers de plus haute préoccupation a chuté de 62 %, de 5,1 milliards de dollars en 2022 à 2,0 milliards en 2025.",
+          "source_id": "wfp"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "wfp",
+          "outlet": "Programme alimentaire mondial",
+          "language": "en",
+          "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-of-famine-warn-fao-and-wfp"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "droits-douane-usa",
+      "title": "Washington propose de nouveaux droits de douane à 14 économies, dont l’UE",
+      "summary": "Le 25 novembre, le représentant américain au commerce a conclu que les pratiques de 14 économies liées à une surcapacité industrielle structurelle sont déraisonnables et portent atteinte au commerce américain. La liste comprend la Chine, l’Union européenne, le Japon, l’Inde, la Corée, Taïwan, le Vietnam, le Bangladesh, le Cambodge, la Thaïlande, l’Indonésie, la Malaisie, Singapour et la Suisse. Aucune décision n’a été prise pour le moment concernant le Mexique et la Norvège. L’USTR propose des droits additionnels, variables selon les économies ; les commentaires écrits sont attendus jusqu’au 5 janvier 2027 et des auditions sont prévues le 25 janvier 2027.",
+      "category": "economie",
+      "region": "international",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "L’USTR a rendu, le 25 novembre, des déterminations visant 14 économies, dont la Chine et l’Union européenne.",
+          "source_id": "ustr"
+        },
+        {
+          "kind": "fact",
+          "text": "Les commentaires écrits sont attendus jusqu’au 5 janvier 2027 ; des auditions sont prévues le 25 janvier 2027.",
+          "source_id": "ustr"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ustr",
+          "outlet": "United States Trade Representative",
+          "language": "en",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "puces-nvidia-chine",
+      "title": "Contrôle des puces d’IA : liste noire américaine et retour de Jensen Huang",
+      "summary": "Washington a inscrit sept entreprises sur liste noire, dont la société singapourienne Megaspeed et Apex, filiale d’Alibaba à Singapour, suspectées d’avoir détourné vers la Chine des puces avancées de Nvidia. Alibaba a rejeté ces accusations. Singapour et la Malaisie ont indiqué coopérer pour éviter d’être utilisées comme canaux de contournement. Jensen Huang a été réintégré à la tête de Nvidia après une intervention revendiquée de Donald Trump ; l’action a bondi d’environ 30 % et plusieurs Bourses asiatiques ont fortement progressé. Le ministre allemand des Affaires étrangères s’est dit « choqué » par cette intervention politique. M. Huang doit s’expliquer au Congrès début décembre.",
+      "category": "tech",
+      "region": "asie-pacifique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le département américain du Commerce a inscrit sept entreprises sur liste noire, dont Megaspeed et Apex (filiale d’Alibaba à Singapour).",
+          "source_id": "france24"
+        },
+        {
+          "kind": "official_figure",
+          "text": "L’action Nvidia a bondi d’environ 30 % après la réintégration de Jensen Huang, selon France 24.",
+          "source_id": "france24"
+        },
+        {
+          "kind": "statement",
+          "text": "Le ministre allemand des Affaires étrangères s’est dit « choqué » par l’intervention revendiquée de Donald Trump.",
+          "source_id": "france24"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france24",
+          "outlet": "France 24",
+          "language": "fr",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261124-washington-durcit-la-lutte-contre-la-contrebande-de-puces-vers-la-chine-nvidia-rassure-les-bourses"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "taiwan-referendum-nucleaire",
+      "title": "Taïwan vote la fin de la politique de « patrie sans nucléaire »",
+      "summary": "Un référendum visant à abroger la politique de « patrie sans nucléaire » a été adopté à Taïwan, avec 7 434 677 voix pour et 4 557 768 contre, au-dessus du seuil d’un quart des électeurs inscrits. La participation s’est élevée à 62,79 %, selon les décomptes repris par la presse taïwanaise et l’Associated Press. Le vote rouvre la voie à l’usage de l’énergie nucléaire sur l’île.",
+      "category": "economie",
+      "region": "asie-pacifique",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Le référendum a recueilli 7 434 677 voix pour et 4 557 768 contre, avec une participation de 62,79 %.",
+          "source_id": "ap"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/taiwan-nuclear-free-homeland-policy-election-ai-e4ca5bd52b6f53aed44626aa22ae4767"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ukraine-benghazi-merkury",
+      "title": "Frappe navale ukrainienne à Benghazi : une corvette russe coule, la Libye réagit",
+      "summary": "La corvette russe Merkury a été touchée le 22 novembre par une attaque de drones navals ukrainiens alors qu’elle était à quai au port de Benghazi, en Libye ; le navire a ensuite chaviré et coulé. Un cargo battant pavillon russe, l’Angara, a également été visé au large de Benghazi. Deux officiers de marine libyens sont ensuite décédés de leurs blessures, et Tripoli a annoncé qu’elle répondrait, selon l’AP reprise dans les comptes rendus. Volodymyr Zelensky a revendiqué des attaques contre deux navires russes au large de la Libye.",
+      "category": "conflits",
+      "region": "afrique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La corvette russe Merkury a été frappée à quai à Benghazi le 22 novembre, puis a chaviré et coulé ; l’Angara a aussi été visé.",
+          "source_id": "franceinfo"
+        },
+        {
+          "kind": "statement",
+          "text": "Volodymyr Zelensky a revendiqué des attaques contre deux navires russes au large de la Libye.",
+          "source_id": "franceinfo"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-revendique-les-attaques-contre-deux-navires-russes-menees-au-large-de-la-libye_8295668.html"
+        }
+      ],
+      "image": null
+    }
+  ],
+  "regulations": [
+    {
+      "id": "reg-ue-2026-2614-hybrides",
+      "title": "Quotas provisoires à l’importation de certains véhicules hybrides",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "Le règlement d’exécution (UE) 2026/2614, adopté le 23 novembre 2026, ouvre pour 200 jours, jusqu’au 18 juin 2027, des contingents à l’importation de certains véhicules hybrides neufs destinés au transport de personnes. Une fois le quota épuisé, l’entrée de ces véhicules dans l’Union n’est plus autorisée. Les quotas sont administrés par trimestres à compter du 1er décembre 2026.",
+      "adopted_on": "2026-11-23",
+      "entry_into_force": [
+        {
+          "date": "2026-12-01",
+          "label": "Entrée en vigueur des quotas provisoires"
+        }
+      ],
+      "status": "adopted",
+      "sources": [
+        {
+          "label": "Règlement d’exécution (UE) 2026/2614",
+          "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2614/oj"
+        }
+      ],
+      "belgium_impact": "Les importateurs établis en Belgique sont soumis aux mêmes contingents et formalités douanières que dans le reste de l’Union."
+    },
+    {
+      "id": "reg-ue-2026-2487-bacs-ia",
+      "title": "Règles d’application des bacs à sable réglementaires de l’IA",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "Le règlement d’exécution (UE) 2026/2487, adopté le 10 novembre 2026, précise les règles d’établissement, de fonctionnement et de supervision des bacs à sable réglementaires prévus par le règlement IA (UE) 2024/1689. Il entre en vigueur le vingtième jour suivant sa publication au Journal officiel, soit le 1er décembre 2026.",
+      "adopted_on": "2026-11-10",
+      "entry_into_force": [
+        {
+          "date": "2026-12-01",
+          "label": "Entrée en vigueur du règlement d’exécution"
+        }
+      ],
+      "status": "adopted",
+      "sources": [
+        {
+          "label": "Règlement d’exécution (UE) 2026/2487",
+          "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj"
+        }
+      ],
+      "belgium_impact": "Les autorités belges et les entreprises qui testent des systèmes d’IA en Belgique relèvent de ces règles communes à compter du 1er décembre 2026."
+    },
+    {
+      "id": "reg-ue-2026-2163-nc-2027",
+      "title": "Nomenclature combinée 2027 pour les déclarations douanières",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "Le règlement d’exécution (UE) 2026/2163, adopté le 17 septembre 2026 et publié le 30 octobre, met à jour la nomenclature combinée utilisée pour les déclarations d’importation et d’exportation et pour les statistiques Intrastat. Il s’applique à partir du 1er janvier 2027 et détermine les codes, donc le traitement statistique et les droits de douane applicables.",
+      "adopted_on": "2026-09-17",
+      "entry_into_force": [
+        {
+          "date": "2027-01-01",
+          "label": "Application de la nomenclature combinée 2027"
+        }
+      ],
+      "status": "partial",
+      "sources": [
+        {
+          "label": "Publication de la nomenclature combinée 2027",
+          "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en"
+        }
+      ],
+      "belgium_impact": "Les entreprises belges qui importent, exportent ou déposent des déclarations Intrastat devront utiliser les nouveaux codes à compter du 1er janvier 2027."
+    },
+    {
+      "id": "reg-usa-section-301-surcapacite",
+      "title": "États-Unis : déterminations et droits proposés au titre de la section 301",
+      "issuer": "United States Trade Representative",
+      "issuer_kind": "country",
+      "summary": "Le 25 novembre 2026, l’USTR a jugé actionnables, au titre de la section 301, les pratiques de 14 économies liées à une surcapacité industrielle structurelle, parmi lesquelles l’Union européenne. Des droits de douane additionnels sont proposés, variables selon les économies. Aucune décision n’a été prise pour le Mexique et la Norvège. La mesure n’est pas encore appliquée : commentaires jusqu’au 5 janvier 2027 et auditions le 25 janvier 2027.",
+      "adopted_on": "2026-11-25",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "Communiqué de l’USTR du 25 novembre 2026",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+        }
+      ],
+      "belgium_impact": "Si des droits étaient finalement appliqués à l’Union européenne, les exportateurs belges vers les États-Unis pourraient y être soumis comme les autres exportateurs de l’UE."
+    }
+  ],
+  "fact_checks": [
+    {
+      "id": "fc-loi-urgence-vaccinale-ue",
+      "claim": "Le Parlement européen a approuvé une loi d’urgence permettant d’imposer des vaccinations.",
+      "verdict": "faux",
+      "explanation": "Knack Factcheck conclut que le vote du 25 novembre 2026 sur la législation pharmaceutique européenne ne contient pas de disposition de vaccination obligatoire. L’allégation d’une « loi d’urgence » au Parlement européen est donc fausse, selon cette vérification.",
+      "sources": [
+        {
+          "outlet": "Knack Factcheck",
+          "url": "https://www.knack.be/factcheck/factcheck-nee-het-europees-parlement-heeft-geen-noodwet-goedgekeurd-die-vaccinaties-verplicht-kan-maken/",
+          "language": "nl"
+        }
+      ],
+      "date": "2026-11-28",
+      "circulated_in": [
+        "réseaux sociaux"
+      ]
+    },
+    {
+      "id": "fc-bbc-tom-hanks",
+      "claim": "Une capture d’écran de la BBC annonce l’arrestation de Tom Hanks pour possession de contenus pédopornographiques.",
+      "verdict": "faux",
+      "explanation": "AFP Factuel établit qu’il s’agit d’un montage circulant depuis 2021. La BBC l’a confirmé à l’AFP le 25 novembre 2026. Aucune source fiable ne fait état d’une arrestation ou d’une enquête visant l’acteur.",
+      "sources": [
+        {
+          "outlet": "AFP Factuel",
+          "url": "https://factuel.afp.com/doc.afp.com.D849963",
+          "language": "fr"
+        }
+      ],
+      "date": "2026-11-25",
+      "circulated_in": [
+        "réseaux sociaux",
+        "Facebook"
+      ]
+    },
+    {
+      "id": "fc-blackout-mondial-17-novembre",
+      "claim": "Un blackout électrique mondial devait frapper le 17 novembre 2026 pendant deux à 72 heures.",
+      "verdict": "sans_preuve",
+      "explanation": "RTBF Faky n’a trouvé aucun élément factuel à l’appui d’une coupure généralisée. La date circule à partir d’un épisode des Simpson. Le seul fait réel identifié était un test de routine du système d’alerte américain (EAS), d’environ une minute, sans alerte sur les téléphones.",
+      "sources": [
+        {
+          "outlet": "RTBF Faky",
+          "url": "https://www.rtbf.be/article/un-blackout-mondial-ce-17-novembre-aucun-element-factuel-ne-vient-appuyer-la-these-11816194",
+          "language": "fr"
+        }
+      ],
+      "date": "2026-11-16",
+      "circulated_in": [
+        "réseaux sociaux",
+        "Facebook",
+        "réseau X",
+        "Instagram"
+      ]
+    }
+  ]
+}
