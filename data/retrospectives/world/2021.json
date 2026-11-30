@@ -1,0 +1,309 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2021,
+  "generated_at": "2026-12-01T00:12:14+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2021",
+  "moments": [
+    {
+      "id": "assaut-capitole",
+      "date": "2021-01-06",
+      "title": "Des partisans de Donald Trump prennent d'assaut le Capitole",
+      "summary": "Le 6 janvier 2021, une foule de partisans du président sortant envahit le Capitole à Washington pendant la certification de la victoire de Joe Biden. Cinq personnes meurent dans les événements liés à l'assaut. Le Congrès reprend la séance dans la nuit et certifie le résultat.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/congress-confirm-joe-biden-78104aea082995bbd7412a6e6cd13818"
+        }
+      ]
+    },
+    {
+      "id": "traite-interdiction-armes-nucleaires",
+      "date": "2021-01-22",
+      "title": "Le traité d'interdiction des armes nucléaires entre en vigueur",
+      "summary": "Après la 50e ratification déposée en octobre 2020, le traité sur l'interdiction des armes nucléaires entre en vigueur. Aucune puissance nucléaire ne l'a signé, mais le secrétaire général de l'ONU y voit une étape vers un monde sans armes nucléaires.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2021/01/1082702"
+        }
+      ]
+    },
+    {
+      "id": "coup-etat-birmanie",
+      "date": "2021-02-01",
+      "title": "Coup d'État militaire en Birmanie",
+      "summary": "L'armée birmane prend le pouvoir, arrête Aung San Suu Kyi, le président Win Myint et d'autres dirigeants de la Ligue nationale pour la démocratie, et proclame l'état d'urgence en invoquant des fraudes électorales que le parti au pouvoir conteste.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/aung-san-suu-kyi-myanmar-bd328e8ce90931c5f4032872bf7c0827"
+        }
+      ]
+    },
+    {
+      "id": "canal-suez-ever-given",
+      "date": "2021-03-29",
+      "title": "Le porte-conteneurs Ever Given libéré, le canal de Suez rouvre",
+      "summary": "Échoué depuis le 23 mars en travers du canal de Suez, le porte-conteneurs géant Ever Given est renfloué le 29 mars. Le blocage de près d'une semaine a immobilisé des centaines de navires et illustré la fragilité des chaînes d'approvisionnement mondiales.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/suez-canal-ship-freed-live-updates-48f856c9afed58feb908878c2a495287"
+        }
+      ]
+    },
+    {
+      "id": "intox-vaccins-puces-aimants",
+      "date": "2021-05-20",
+      "title": "Démentie : les vaccins anti-Covid ne contiennent ni puce ni métal",
+      "summary": "Avec le déploiement de la vaccination, des vidéos montrant des aimants collés au bras de personnes vaccinées et des affirmations sur des puces électroniques injectées circulent largement. Les vérificateurs de l'AFP rappellent que les vaccins ne contiennent ni puce ni composant capable d'attirer un aimant.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "AFP Factuel",
+          "language": "fr",
+          "url": "https://factuel.afp.com/non-les-vaccins-anti-covid-ne-contiennent-pas-de-puces-magnetiques"
+        }
+      ]
+    },
+    {
+      "id": "talibans-prennent-kaboul",
+      "date": "2021-08-15",
+      "title": "Les talibans s'emparent de Kaboul",
+      "summary": "Au terme d'une offensive éclair, les talibans entrent dans Kaboul après l'effondrement du gouvernement afghan ; le président Ashraf Ghani quitte le pays. Le retrait des troupes américaines s'achève à la fin du mois d'août.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/afghanistan-taliban-kabul-bagram-e1ed33fe0c665ee67ba132c51b8e32a5"
+        }
+      ]
+    },
+    {
+      "id": "oms-vaccin-paludisme",
+      "date": "2021-10-06",
+      "title": "L'OMS recommande le premier vaccin contre le paludisme",
+      "summary": "L'OMS recommande l'utilisation à grande échelle du vaccin RTS,S/AS01 chez les enfants vivant dans les régions de transmission modérée à forte, notamment en Afrique subsaharienne, en complément des moustiquaires et des traitements.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/news/item/06-10-2021-who-recommends-groundbreaking-malaria-vaccine-for-children-at-risk"
+        }
+      ]
+    },
+    {
+      "id": "cop26-glasgow",
+      "date": "2021-11-13",
+      "title": "La COP26 adopte le Pacte de Glasgow pour le climat",
+      "summary": "Près de 200 pays adoptent à Glasgow un texte appelant à accélérer la « diminution progressive » du charbon sans captage et la suppression des subventions inefficaces aux combustibles fossiles. La formulation sur le charbon a été adoucie au dernier moment à la demande de l'Inde et de la Chine.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2021/11/1105792"
+        },
+        {
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/business/cop/factbox-whats-glasgow-climate-pact-2021-11-13/"
+        }
+      ]
+    },
+    {
+      "id": "variant-omicron",
+      "date": "2021-11-26",
+      "title": "L'OMS classe Omicron comme variant préoccupant",
+      "summary": "Sur avis de son groupe consultatif technique, l'OMS désigne le variant B.1.1.529, détecté en Afrique australe, comme « variant préoccupant » et le nomme Omicron, en raison de nombreuses mutations et d'une hausse rapide des cas en Afrique du Sud.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/news/item/26-11-2021-classification-of-omicron-(b.1.1.529)-sars-cov-2-variant-of-concern"
+        }
+      ]
+    },
+    {
+      "id": "lancement-telescope-webb",
+      "date": "2021-12-25",
+      "title": "Lancement du télescope spatial James Webb",
+      "summary": "Le télescope James Webb, fruit d'une collaboration entre la NASA, l'Agence spatiale européenne et l'Agence spatiale canadienne, décolle de Kourou à bord d'une fusée Ariane 5 pour observer les premières galaxies et des exoplanètes.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "NASA",
+          "language": "en",
+          "url": "https://science.nasa.gov/missions/webb/nasas-webb-telescope-launches-to-see-first-galaxies-distant-worlds/"
+        },
+        {
+          "outlet": "Agence spatiale européenne",
+          "language": "en",
+          "url": "https://www.esa.int/media/webb-liftoff-on-ariane-5"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "tian-entree-en-vigueur",
+      "title": "Entrée en vigueur du traité sur l'interdiction des armes nucléaires",
+      "summary": "Adopté en 2017 à l'ONU, le traité interdit la mise au point, la détention et l'emploi d'armes nucléaires pour les États parties. Il entre en vigueur le 22 janvier 2021, quatre-vingt-dix jours après la 50e ratification.",
+      "adopted_on": "2021-01-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "ONU Info : entrée en vigueur",
+          "url": "https://news.un.org/en/story/2021/01/1082702"
+        },
+        {
+          "label": "Collection des traités de l'ONU",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=TREATY"
+        }
+      ]
+    },
+    {
+      "id": "loi-europeenne-climat",
+      "title": "Loi européenne sur le climat (règlement (UE) 2021/1119)",
+      "summary": "Le règlement inscrit dans le droit de l'Union l'objectif de neutralité climatique d'ici à 2050 et une réduction nette des émissions d'au moins 55 % d'ici à 2030 par rapport à 1990.",
+      "adopted_on": "2021-06-30",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Règlement (UE) 2021/1119 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2021/1119/oj"
+        }
+      ]
+    },
+    {
+      "id": "impot-minimum-mondial",
+      "title": "Accord de l'OCDE sur un impôt minimum mondial de 15 %",
+      "summary": "136 des 140 juridictions du Cadre inclusif OCDE/G20 s'accordent sur une réforme en deux piliers de la fiscalité internationale, dont un taux d'imposition minimum de 15 % pour les grandes multinationales.",
+      "adopted_on": "2021-10-08",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Déclaration de l'OCDE du 8 octobre 2021",
+          "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/beps/statement-on-a-two-pillar-solution-to-address-the-tax-challenges-arising-from-the-digitalisation-of-the-economy-october-2021.pdf"
+        },
+        {
+          "label": "Reuters : accord conclu",
+          "url": "https://www.reuters.com/business/oecd-says-deal-global-minimum-corporate-tax-rate-has-been-reached-2021-10-08/"
+        }
+      ]
+    },
+    {
+      "id": "pacte-climat-glasgow",
+      "title": "Pacte de Glasgow pour le climat (COP26)",
+      "summary": "Décision adoptée par les parties à la convention-cadre de l'ONU sur les changements climatiques : appel à réviser les contributions nationales, à réduire progressivement le charbon sans captage et à doubler le financement de l'adaptation.",
+      "adopted_on": "2021-11-13",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Décisions de la COP26 (CCNUCC)",
+          "url": "https://unfccc.int/sites/default/files/resource/cp2021_12_add1E.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2021",
+      "label": "Croissance du PIB mondial",
+      "value": 6.7,
+      "unit": "%",
+      "previous": -2.7,
+      "change": 9.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "FMI, World Economic Outlook (DataMapper, série consultée le 1er décembre 2026)",
+      "source_url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/OEMDC/ADVEC/WEOWORLD"
+    },
+    {
+      "id": "deplaces-forces-2021",
+      "label": "Personnes déplacées de force (fin d'année)",
+      "value": 88.23,
+      "unit": "millions",
+      "previous": 81.49,
+      "change": 6.74,
+      "change_kind": "absolute",
+      "change_unit": "millions",
+      "source": "HCR, Global Trends 2025 (série révisée publiée le 11 juin 2026)",
+      "source_url": "https://www.unhcr.org/my/about-unhcr/overview/figures-glance"
+    }
+  ],
+  "government": [
+    {
+      "id": "investiture-joe-biden",
+      "date": "2021-01-20",
+      "kind": "government",
+      "title": "Joe Biden devient le 46e président des États-Unis",
+      "summary": "Joe Biden prête serment au Capitole, deux semaines après l'assaut du 6 janvier, et appelle à l'unité face à la pandémie et à la crise économique. Kamala Harris devient la première femme vice-présidente.",
+      "sources": [
+        {
+          "label": "AP : Biden prend ses fonctions",
+          "url": "https://apnews.com/article/biden-inauguration-joe-biden-democracy-coronavirus-pandemic-michael-pence-cca268c9f2435d6b1b6441e3aa66a97b"
+        }
+      ]
+    },
+    {
+      "id": "scholz-chancelier",
+      "date": "2021-12-08",
+      "kind": "government",
+      "title": "Olaf Scholz succède à Angela Merkel à la chancellerie allemande",
+      "summary": "Élu par le Bundestag par 395 voix contre 303, le social-démocrate Olaf Scholz prend la tête d'une coalition avec les Verts et les libéraux, mettant fin à 16 ans de mandats d'Angela Merkel.",
+      "sources": [
+        {
+          "label": "AP : Scholz remplace Merkel",
+          "url": "https://apnews.com/article/climate-elections-europe-angela-merkel-european-union-675ee26e99ce6e7f57d0f61989b05a16"
+        },
+        {
+          "label": "DW : prestation de serment",
+          "url": "https://www.dw.com/en/olaf-scholz-formally-sworn-in-as-german-chancellor/a-60052911"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "talibans-prennent-kaboul",
+    "assaut-capitole",
+    "coup-etat-birmanie",
+    "cop26-glasgow",
+    "variant-omicron"
+  ]
+}

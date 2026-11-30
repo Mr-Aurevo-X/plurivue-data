@@ -1,0 +1,326 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2023,
+  "generated_at": "2026-12-01T00:12:14+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2023",
+  "moments": [
+    {
+      "id": "seisme-turquie-syrie",
+      "date": "2023-02-06",
+      "title": "Un séisme dévastateur frappe la Turquie et la Syrie",
+      "summary": "Un tremblement de terre de magnitude 7,8, suivi d'une réplique de magnitude 7,5, frappe le sud de la Turquie et le nord-ouest de la Syrie. Le bilan dépasse 59 000 morts dans les deux pays, selon le décompte compilé par l'AP.",
+      "category": "catastrophes",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/earthquake-turkey-syria-february-2023-62dba95d0608a3a587ddd2fe5ec39541"
+        }
+      ]
+    },
+    {
+      "id": "faillite-silicon-valley-bank",
+      "date": "2023-03-10",
+      "title": "Faillite de la Silicon Valley Bank",
+      "summary": "Les régulateurs californiens ferment la Silicon Valley Bank, victime d'une ruée sur les dépôts, et confient sa gestion à l'agence fédérale de garantie des dépôts (FDIC). C'est la plus grosse faillite bancaire américaine depuis 2008 ; elle ébranle le secteur bancaire mondial.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/svb-fed-bonds-rates-banks-inflation-a24b28b3caeede91c76cd120aa9b7966"
+        },
+        {
+          "outlet": "FDIC",
+          "language": "en",
+          "url": "https://www.fdic.gov/news/press-releases/2023/pr23016.html"
+        }
+      ]
+    },
+    {
+      "id": "cpi-mandat-arret-poutine",
+      "date": "2023-03-17",
+      "title": "La CPI émet un mandat d'arrêt contre Vladimir Poutine",
+      "summary": "La Cour pénale internationale délivre des mandats d'arrêt contre le président russe et la commissaire russe aux droits de l'enfant, Maria Lvova-Belova, pour la déportation et le transfert présumés illégaux d'enfants ukrainiens. Moscou, qui ne reconnaît pas la compétence de la Cour, rejette ces mandats.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour pénale internationale",
+          "language": "en",
+          "url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and"
+        },
+        {
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/world/europe/icc-judges-issue-arrest-warrant-against-putin-over-alleged-war-crimes-2023-03-17/"
+        }
+      ]
+    },
+    {
+      "id": "guerre-soudan",
+      "date": "2023-04-15",
+      "title": "Une guerre éclate au Soudan entre l'armée et les Forces de soutien rapide",
+      "summary": "Les combats entre l'armée soudanaise et les paramilitaires des Forces de soutien rapide (FSR) éclatent à Khartoum puis s'étendent à d'autres régions, ouvrant l'une des plus graves crises humanitaires et de déplacement au monde.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/sudan-khartoum-firing-coup-deal-85464b8f9b7eaf1f7ec77eb7337d7881"
+        }
+      ]
+    },
+    {
+      "id": "fin-urgence-covid",
+      "date": "2023-05-05",
+      "title": "L'OMS met fin à l'urgence sanitaire mondiale liée au Covid-19",
+      "summary": "Sur avis de son comité d'urgence, l'OMS déclare que le Covid-19 ne constitue plus une urgence de santé publique de portée internationale, en raison de la baisse des décès et hospitalisations et d'une immunité élevée de la population. La maladie entre dans une gestion à long terme.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/news/item/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-(2005)-emergency-committee-regarding-the-coronavirus-disease-(covid-19)-pandemic"
+        }
+      ]
+    },
+    {
+      "id": "intox-image-ia-pentagone",
+      "date": "2023-05-22",
+      "title": "Démentie : une fausse image d'explosion au Pentagone fait vaciller Wall Street",
+      "summary": "Une image vraisemblablement générée par intelligence artificielle, montrant une explosion près du Pentagone, se propage sur les réseaux sociaux et provoque une brève baisse des marchés. Les pompiers et la police d'Arlington confirment qu'aucun incident n'a eu lieu.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/pentagon-explosion-misinformation-stock-market-ai-96f534c790872fde67012ee81b5ed6a4"
+        },
+        {
+          "outlet": "AFP Fact Check",
+          "language": "en",
+          "url": "https://factcheck.afp.com/doc.afp.com.33FV4BU"
+        }
+      ]
+    },
+    {
+      "id": "chandrayaan-3-lune",
+      "date": "2023-08-23",
+      "title": "L'Inde se pose près du pôle Sud de la Lune",
+      "summary": "Le module Vikram de la mission Chandrayaan-3 alunit près du pôle Sud lunaire. L'Inde devient le premier pays à se poser dans cette région et le quatrième à réussir un alunissage contrôlé.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/india-spacecraft-chandrayaan-moon-landing-b31109bb08197f33b829e7a6e4edfc6d"
+        }
+      ]
+    },
+    {
+      "id": "nobel-medecine-arn-messager",
+      "date": "2023-10-02",
+      "title": "Le Nobel de médecine distingue les travaux à l'origine des vaccins à ARN messager",
+      "summary": "Katalin Karikó et Drew Weissman reçoivent le prix Nobel de physiologie ou médecine pour leurs découvertes sur les modifications des bases nucléosidiques de l'ARN messager, qui ont permis la mise au point des vaccins à ARNm contre le Covid-19.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "NobelPrize.org",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "attaque-7-octobre-guerre-gaza",
+      "date": "2023-10-07",
+      "title": "Attaque du Hamas contre Israël et début de la guerre à Gaza",
+      "summary": "Des commandos menés par le Hamas lancent depuis Gaza une attaque contre le sud d'Israël, qui fait près de 1 200 morts et plus de 250 otages selon les autorités israéliennes. Israël riposte par une campagne de frappes puis une offensive terrestre dans la bande de Gaza.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/israel-palestinians-militants-hamas-war-gaza-rockets-captives-6870d4d97883e4807cea48cb5bb33a57"
+        }
+      ]
+    },
+    {
+      "id": "declaration-bletchley-ia",
+      "date": "2023-11-01",
+      "title": "28 pays signent la déclaration de Bletchley sur la sécurité de l'IA",
+      "summary": "Lors du premier sommet sur la sécurité de l'intelligence artificielle, organisé au Royaume-Uni, 28 pays dont les États-Unis et la Chine, ainsi que l'UE, s'engagent à coopérer pour comprendre et gérer les risques des modèles d'IA les plus avancés.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement britannique (GOV.UK)",
+          "language": "en",
+          "url": "https://www.gov.uk/government/news/countries-agree-to-safe-and-responsible-development-of-frontier-ai-in-landmark-bletchley-declaration"
+        }
+      ]
+    },
+    {
+      "id": "cop28-sortie-fossiles",
+      "date": "2023-12-13",
+      "title": "La COP28 appelle pour la première fois à s'éloigner des énergies fossiles",
+      "summary": "À Dubaï, le « consensus des Émirats arabes unis » appelle les pays à « opérer une transition hors des combustibles fossiles dans les systèmes énergétiques » de manière juste et ordonnée, et à tripler les capacités renouvelables d'ici à 2030, sans aller jusqu'à une sortie programmée.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2023/12/1144742"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "mecanisme-ajustement-carbone",
+      "title": "Mécanisme d'ajustement carbone aux frontières de l'UE (CBAM)",
+      "summary": "Le règlement (UE) 2023/956 instaure un prix du carbone sur certaines importations (acier, ciment, aluminium, engrais, électricité, hydrogène), avec une phase de déclaration à partir d'octobre 2023, ce qui concerne les exportateurs du monde entier.",
+      "adopted_on": "2023-05-10",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Règlement (UE) 2023/956 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/956/oj"
+        }
+      ]
+    },
+    {
+      "id": "reglement-mica-crypto",
+      "title": "Règlement européen sur les marchés de crypto-actifs (MiCA)",
+      "summary": "Le règlement (UE) 2023/1114 crée un cadre harmonisé pour l'émission de crypto-actifs et de « stablecoins » et pour les prestataires de services, parmi les premiers régimes complets de ce type au monde.",
+      "adopted_on": "2023-05-31",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Règlement (UE) 2023/1114 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+        }
+      ]
+    },
+    {
+      "id": "traite-haute-mer-bbnj",
+      "title": "Traité de l'ONU sur la haute mer (BBNJ)",
+      "summary": "Adopté par consensus, l'accord sur la biodiversité au-delà des juridictions nationales, conclu dans le cadre de la convention des Nations unies sur le droit de la mer, permet notamment de créer des aires marines protégées en haute mer.",
+      "adopted_on": "2023-06-19",
+      "level": "international",
+      "sources": [
+        {
+          "label": "ONU : communiqué d'adoption",
+          "url": "https://press.un.org/en/2023/sea2181.doc.htm"
+        },
+        {
+          "label": "ONU Info : pourquoi le traité compte",
+          "url": "https://news.un.org/en/story/2023/06/1137857"
+        }
+      ]
+    },
+    {
+      "id": "bilan-mondial-cop28",
+      "title": "Bilan mondial de la COP28 (« consensus des Émirats arabes unis »)",
+      "summary": "Première évaluation officielle de l'accord de Paris : le texte appelle à une transition hors des combustibles fossiles dans les systèmes énergétiques, à tripler les capacités renouvelables et à doubler le rythme d'amélioration de l'efficacité énergétique d'ici à 2030.",
+      "adopted_on": "2023-12-13",
+      "level": "international",
+      "sources": [
+        {
+          "label": "ONU : clôture de la conférence de Dubaï",
+          "url": "https://press.un.org/en/2023/sgsm22082.doc.htm"
+        },
+        {
+          "label": "OMM : accord historique à la COP28",
+          "url": "https://wmo.int/news/media-centre/cop28-concludes-historic-agreement-try-tackle-climate-crisis"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2023",
+      "label": "Croissance du PIB mondial",
+      "value": 3.3,
+      "unit": "%",
+      "previous": 3.8,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "FMI, World Economic Outlook (DataMapper, série consultée le 1er décembre 2026)",
+      "source_url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/OEMDC/ADVEC/WEOWORLD"
+    },
+    {
+      "id": "deplaces-forces-2023",
+      "label": "Personnes déplacées de force (fin d'année)",
+      "value": 116.36,
+      "unit": "millions",
+      "previous": 107.22,
+      "change": 9.14,
+      "change_kind": "absolute",
+      "change_unit": "millions",
+      "source": "HCR, Global Trends 2025 (série révisée publiée le 11 juin 2026)",
+      "source_url": "https://www.unhcr.org/my/about-unhcr/overview/figures-glance"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-turquie-2023",
+      "date": "2023-05-28",
+      "kind": "election",
+      "title": "Recep Tayyip Erdoğan réélu président de la Turquie",
+      "summary": "Au second tour, le président sortant obtient environ 52 % des voix face à Kemal Kılıçdaroğlu, candidat de l'opposition unie, et entame un nouveau mandat de cinq ans.",
+      "sources": [
+        {
+          "label": "AP : Erdoğan remporte un nouveau mandat",
+          "url": "https://apnews.com/article/turkey-presidential-election-erdogan-kilicdaroglu-d4f8adee43d7cc807b39d1f47ef4baea"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-argentine-2023",
+      "date": "2023-11-19",
+      "kind": "election",
+      "title": "Javier Milei élu président de l'Argentine",
+      "summary": "L'économiste libertarien remporte le second tour avec 55,7 % des voix face au ministre de l'Économie Sergio Massa (44,3 %), sur fond d'inflation très élevée.",
+      "sources": [
+        {
+          "label": "AP : Milei remporte la présidence",
+          "url": "https://apnews.com/article/argentina-election-president-milei-massa-a4811c5229d35551f8dbf7056d87aae6"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "attaque-7-octobre-guerre-gaza",
+    "seisme-turquie-syrie",
+    "guerre-soudan",
+    "cop28-sortie-fossiles",
+    "fin-urgence-covid"
+  ]
+}

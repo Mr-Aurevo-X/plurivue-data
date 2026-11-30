@@ -1,0 +1,373 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2025,
+  "generated_at": "2026-12-01T00:12:14+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2025",
+  "moments": [
+    {
+      "id": "retour-trump-retraits",
+      "date": "2025-01-20",
+      "title": "Retour de Donald Trump : retrait de l'OMS et de l'accord de Paris",
+      "summary": "Le jour de son investiture, Donald Trump signe des décrets engageant le retrait des États-Unis de l'Organisation mondiale de la santé et de l'accord de Paris sur le climat.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/trump-paris-agreement-climate-change-788907bb89fe307a964be757313cdfb0"
+        },
+        {
+          "outlet": "Maison-Blanche",
+          "language": "en",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/withdrawing-the-united-states-from-the-worldhealth-organization/"
+        }
+      ]
+    },
+    {
+      "id": "seisme-birmanie",
+      "date": "2025-03-28",
+      "title": "Un séisme de magnitude 7,7 frappe la Birmanie",
+      "summary": "Le tremblement de terre, dont l'épicentre se situe près de Mandalay, fait des milliers de victimes dans un pays déjà en guerre civile et est ressenti jusqu'en Thaïlande.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/myanmar-bangkok-earthquake-0a2bd512bca189d034905566605989e9"
+        },
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/southeastasia/news/detail/01-04-2025-who-response-mmr-eq25"
+        }
+      ]
+    },
+    {
+      "id": "droits-de-douane-trump",
+      "date": "2025-04-02",
+      "title": "Washington annonce des droits de douane généralisés",
+      "summary": "Lors du « Liberation Day », le président américain annonce un droit de douane de base de 10 % sur les importations de tous les pays, et des taux plus élevés pour de nombreux partenaires (34 % pour la Chine, 20 % pour l'UE), déclenchant de fortes turbulences sur les marchés.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/trump-tariffs-liberation-day-2a031b3c16120a5672a6ddd01da09933"
+        }
+      ]
+    },
+    {
+      "id": "mort-pape-francois-election-leon-xiv",
+      "date": "2025-05-08",
+      "title": "Après la mort du pape François, Léon XIV est élu",
+      "summary": "Le pape François meurt le 21 avril 2025 à 88 ans. Le 8 mai, le conclave élit le cardinal américain Robert Prevost, qui prend le nom de Léon XIV et devient le premier pape originaire des États-Unis.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/vatican-pope-francis-dead-01ca7d73c3c48d25fd1504ba076e2e2a"
+        },
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/conclave-pope-francis-cardinals-vatican-d7991a37a679f09792ed220cc1f6bbed"
+        },
+        {
+          "outlet": "Vatican News",
+          "language": "en",
+          "url": "https://www.vaticannews.va/en/pope/news/2025-05/cardinal-elected-pope-papal-name.html"
+        }
+      ]
+    },
+    {
+      "id": "affrontements-inde-pakistan",
+      "date": "2025-05-10",
+      "title": "Inde et Pakistan concluent un cessez-le-feu après plusieurs jours de frappes",
+      "summary": "Après un attentat au Cachemire indien en avril, l'Inde frappe le 7 mai des sites au Pakistan qu'elle présente comme terroristes ; plusieurs jours d'échanges de missiles, de drones et d'artillerie suivent avant un cessez-le-feu le 10 mai, après une médiation américaine.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/pakistan-india-tensions-timeline-kashmir-d43f29a59c31e2cf5e56c119aa098cb9"
+        }
+      ]
+    },
+    {
+      "id": "intox-ia-guerre-israel-iran",
+      "date": "2025-06-20",
+      "title": "Démentie : une vague de fausses vidéos générées par IA sur la guerre Israël-Iran",
+      "summary": "Pendant le conflit de juin, des vidéos créées par intelligence artificielle montrant de faux bombardements sur Tel-Aviv ou des avions abattus cumulent plus de 100 millions de vues ; la cellule de vérification BBC Verify les identifie comme fausses.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.com/news/articles/c0k78715enxo"
+        }
+      ]
+    },
+    {
+      "id": "guerre-israel-iran",
+      "date": "2025-06-24",
+      "title": "Douze jours de guerre entre Israël et l'Iran",
+      "summary": "Israël lance le 13 juin des frappes contre des sites nucléaires et militaires iraniens ; l'Iran riposte par des salves de missiles. Les États-Unis frappent trois sites nucléaires le 22 juin, avant un cessez-le-feu négocié par Washington le 24 juin.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/israel-attack-iran-strike-nuclear-us-news-5adea3ffa51264e0c7c803d8acfde338"
+        }
+      ]
+    },
+    {
+      "id": "cij-avis-climat",
+      "date": "2025-07-23",
+      "title": "La CIJ rend un avis consultatif sur les obligations climatiques des États",
+      "summary": "À l'unanimité, la Cour internationale de justice estime que les États ont l'obligation de protéger le système climatique des émissions de gaz à effet de serre, et qu'un manquement peut engager leur responsabilité internationale.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2025/07/1165475"
+        },
+        {
+          "outlet": "Cour internationale de justice",
+          "language": "en",
+          "url": "https://www.icj-cij.org/case/187"
+        }
+      ]
+    },
+    {
+      "id": "famine-gaza-ipc",
+      "date": "2025-08-22",
+      "title": "La famine confirmée dans le gouvernorat de Gaza",
+      "summary": "Pour la première fois à Gaza, le cadre intégré de classification de la sécurité alimentaire (IPC), soutenu par l'ONU, confirme une famine (phase 5) dans le gouvernorat de Gaza, touchant plus d'un demi-million de personnes. Israël conteste cette évaluation.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Nations unies (FAO, UNICEF, OMS, PAM)",
+          "language": "en",
+          "url": "https://www.un.org/unispal/document/joint-press-release-by-fao-unicef-who-and-wfp-22aug25/"
+        }
+      ]
+    },
+    {
+      "id": "intox-paracetamol-autisme",
+      "date": "2025-09-24",
+      "title": "L'OMS : pas de lien établi entre paracétamol pendant la grossesse et autisme",
+      "summary": "Après des déclarations du président américain associant le paracétamol pris pendant la grossesse à l'autisme, l'OMS rappelle que les recherches, y compris de vastes études, n'ont pas établi de lien constant et que les données restent non concluantes.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/news/item/24-09-2025-who-statement-on-autism-related-issues"
+        },
+        {
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-says-there-is-no-link-between-autism-paracetamol-during-pregnancy-2025-09-24/"
+        }
+      ]
+    },
+    {
+      "id": "cessez-le-feu-gaza-otages",
+      "date": "2025-10-13",
+      "title": "Cessez-le-feu à Gaza et libération des derniers otages vivants",
+      "summary": "Un cessez-le-feu entre Israël et le Hamas, fondé sur un plan américain, entre en vigueur le 10 octobre. Le 13 octobre, le Hamas libère les 20 derniers otages vivants et Israël relâche plus de 1 900 prisonniers palestiniens.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/gaza-israel-hamas-hostages-ceasefire-10-13-2025-9e4921406e846189c90144609c1a9530"
+        }
+      ]
+    },
+    {
+      "id": "cop30-belem",
+      "date": "2025-11-22",
+      "title": "La COP30 de Belém se conclut sur le « Mutirão mondial »",
+      "summary": "Au Brésil, les pays adoptent un ensemble de décisions visant notamment à tripler le financement de l'adaptation et à mobiliser 1 300 milliards de dollars par an d'ici à 2035, sans engagement clair sur la sortie des énergies fossiles.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2025/11/1166433"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accord-pandemies-oms",
+      "title": "Accord de l'OMS sur les pandémies",
+      "summary": "Adopté par consensus par la 78e Assemblée mondiale de la santé, le premier accord international sur la prévention et la riposte aux pandémies prévoit un accès plus équitable aux vaccins, traitements et diagnostics. Il ne sera ouvert à la signature qu'après l'adoption d'une annexe sur le partage des agents pathogènes et des avantages.",
+      "adopted_on": "2025-05-20",
+      "level": "international",
+      "sources": [
+        {
+          "label": "OMS : adoption de l'accord",
+          "url": "https://www.who.int/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics"
+        },
+        {
+          "label": "Résolution WHA78.1",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_R1-en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "traite-haute-mer-ratification",
+      "title": "Le traité sur la haute mer atteint le seuil de 60 ratifications",
+      "summary": "En septembre 2025, l'accord BBNJ dépasse les 60 ratifications nécessaires ; il est appelé à entrer en vigueur en janvier 2026, ouvrant la voie aux premières aires marines protégées en haute mer.",
+      "adopted_on": "2025-09-19",
+      "level": "international",
+      "sources": [
+        {
+          "label": "ONU Info : seuil de ratification franchi",
+          "url": "https://news.un.org/en/story/2025/09/1165901"
+        }
+      ]
+    },
+    {
+      "id": "decisions-cop30-mutirao",
+      "title": "Décisions de la COP30 (« Mutirão mondial »)",
+      "summary": "Le paquet adopté à Belém prévoit de tripler le financement de l'adaptation, rend opérationnel le fonds pour les pertes et dommages et lance un « accélérateur mondial de mise en œuvre » ainsi qu'une « mission de Belém vers 1,5 °C ».",
+      "adopted_on": "2025-11-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "ONU : clôture de la COP30",
+          "url": "https://www.un.org/en/climatechange/cop30"
+        },
+        {
+          "label": "Déclaration du secrétaire général",
+          "url": "https://www.un.org/sg/en/content/sg/statements/2025-11-22/statement-the-secretary-general-the-agreement-cop30"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2025",
+      "label": "Croissance du PIB mondial",
+      "value": 3.5,
+      "unit": "%",
+      "previous": 3.5,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "FMI, World Economic Outlook (DataMapper, série consultée le 1er décembre 2026)",
+      "source_url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/OEMDC/ADVEC/WEOWORLD"
+    },
+    {
+      "id": "deplaces-forces-2025",
+      "label": "Personnes déplacées de force (fin d'année)",
+      "value": 117.83,
+      "unit": "millions",
+      "previous": 123.25,
+      "change": -5.42,
+      "change_kind": "absolute",
+      "change_unit": "millions",
+      "source": "HCR, Global Trends 2025 (série révisée publiée le 11 juin 2026)",
+      "source_url": "https://www.unhcr.org/my/about-unhcr/overview/figures-glance"
+    },
+    {
+      "id": "temperature-mondiale-2025",
+      "label": "Réchauffement mondial (vs 1850-1900)",
+      "value": 1.47,
+      "unit": "°C",
+      "previous": 1.6,
+      "change": -0.13,
+      "change_kind": "absolute",
+      "change_unit": "°C",
+      "source": "Copernicus (C3S/ECMWF), Global Climate Highlights 2025",
+      "source_url": "https://climate.copernicus.eu/copernicus-2025-was-third-hottest-year-record"
+    }
+  ],
+  "government": [
+    {
+      "id": "legislatives-canada-2025",
+      "date": "2025-04-28",
+      "kind": "election",
+      "title": "Les libéraux de Mark Carney remportent les élections au Canada",
+      "summary": "Le Parti libéral obtient 169 des 343 sièges, juste en dessous de la majorité absolue, et Mark Carney forme un gouvernement minoritaire.",
+      "sources": [
+        {
+          "label": "AP : Carney remporte l'élection",
+          "url": "https://apnews.com/article/canada-election-trump-carney-poilievre-861f5b00794355b231ee3f218568949b"
+        }
+      ]
+    },
+    {
+      "id": "merz-chancelier",
+      "date": "2025-05-06",
+      "kind": "government",
+      "title": "Friedrich Merz élu chancelier allemand au second tour",
+      "summary": "Fait inédit, le chef de la CDU échoue au premier vote du Bundestag avant d'être élu quelques heures plus tard avec 325 voix, à la tête d'une coalition avec le SPD.",
+      "sources": [
+        {
+          "label": "AP : Merz élu au second tour",
+          "url": "https://apnews.com/article/germany-government-merz-coalition-98e9007ea41b8bbd36be8d09baefb632"
+        }
+      ]
+    },
+    {
+      "id": "takaichi-premiere-ministre",
+      "date": "2025-10-21",
+      "kind": "government",
+      "title": "Sanae Takaichi devient la première femme Premier ministre du Japon",
+      "summary": "Le Parlement japonais élit la nouvelle présidente du Parti libéral-démocrate, qui succède à Shigeru Ishiba.",
+      "sources": [
+        {
+          "label": "AP : Takaichi élue Première ministre",
+          "url": "https://apnews.com/article/japan-first-female-prime-minister-vote-trump-24b4a5e2a2b777139de66e38665ced0d"
+        },
+        {
+          "label": "Cabinet du Premier ministre du Japon",
+          "url": "https://japan.kantei.go.jp/104/actions/202510/21shimei.html"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "cessez-le-feu-gaza-otages",
+    "droits-de-douane-trump",
+    "guerre-israel-iran",
+    "cij-avis-climat",
+    "retour-trump-retraits"
+  ]
+}

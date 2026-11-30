@@ -1,0 +1,361 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2024,
+  "generated_at": "2026-12-01T00:12:14+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2024",
+  "moments": [
+    {
+      "id": "intox-robocall-biden",
+      "date": "2024-01-22",
+      "title": "Démentie : un faux appel automatisé imite la voix de Joe Biden",
+      "summary": "Avant la primaire du New Hampshire, des électeurs reçoivent un appel automatisé utilisant une voix de Joe Biden générée par IA et les incitant à ne pas voter. L'auteur, un consultant politique, est identifié et l'autorité américaine des télécommunications lui inflige ensuite une amende de 6 millions de dollars.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/new-hampshire-primary-biden-ai-deepfake-robocall-f3469ceb6dd613079092287994663db5"
+        },
+        {
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/world/us/fcc-finalizes-6-million-fine-over-ai-generated-biden-robocalls-2024-09-26/"
+        }
+      ]
+    },
+    {
+      "id": "cij-mesures-conservatoires-gaza",
+      "date": "2024-01-26",
+      "title": "La CIJ ordonne à Israël des mesures conservatoires dans l'affaire Afrique du Sud c. Israël",
+      "summary": "Saisie par l'Afrique du Sud au titre de la convention sur le génocide, la Cour internationale de justice ordonne à Israël de prendre toutes les mesures pour prévenir les actes visés par la convention et de permettre l'aide humanitaire. La Cour ne se prononce pas à ce stade sur le fond ; Israël rejette l'accusation de génocide.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU (communiqué de la CIJ)",
+          "language": "en",
+          "url": "https://www.un.org/unispal/document/application-of-the-convention-on-the-prevention-and-punishment-of-the-crime-of-genocide-in-the-gaza-strip-south-africa-v-israel-the-court-indicates-provisional-measures-icj-press-release-26jan2024/"
+        }
+      ]
+    },
+    {
+      "id": "panne-crowdstrike",
+      "date": "2024-07-19",
+      "title": "Une mise à jour défectueuse de CrowdStrike paralyse des ordinateurs dans le monde",
+      "summary": "Une mise à jour du logiciel de cybersécurité CrowdStrike provoque le plantage d'environ 8,5 millions d'ordinateurs Windows, selon Microsoft, perturbant compagnies aériennes, banques, hôpitaux et médias. Il ne s'agissait pas d'une cyberattaque.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/crowdstrike-microsoft-outage-software-update-ebcba985600530a4689289eae38619bf"
+        }
+      ]
+    },
+    {
+      "id": "mpox-nouvelle-urgence",
+      "date": "2024-08-14",
+      "title": "Le mpox à nouveau déclaré urgence sanitaire mondiale",
+      "summary": "Face à la propagation du nouveau clade 1b en République démocratique du Congo et dans des pays voisins, l'OMS déclare pour la deuxième fois en deux ans que le mpox constitue une urgence de santé publique de portée internationale.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/news/item/14-08-2024-who-director-general-declares-mpox-outbreak-a-public-health-emergency-of-international-concern/"
+        }
+      ]
+    },
+    {
+      "id": "intox-animaux-springfield",
+      "date": "2024-09-10",
+      "title": "Démentie : pas d'immigrés haïtiens mangeant des animaux de compagnie à Springfield",
+      "summary": "Une rumeur reprise en campagne présidentielle américaine accuse des immigrés haïtiens de Springfield (Ohio) de voler et manger des animaux domestiques. La police et les autorités de la ville affirment n'avoir reçu aucun signalement crédible en ce sens.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/haitian-immigrants-vance-trump-ohio-a0135009451b5aa919136d988049df8e"
+        },
+        {
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/fact-check/no-evidence-haitian-immigrants-stealing-eating-pets-ohio-2024-09-10/"
+        }
+      ]
+    },
+    {
+      "id": "pacte-pour-l-avenir",
+      "date": "2024-09-22",
+      "title": "L'ONU adopte le Pacte pour l'avenir",
+      "summary": "L'Assemblée générale adopte sans vote le Pacte pour l'avenir, accompagné d'un Pacte numérique mondial et d'une Déclaration sur les générations futures : 56 engagements sur le développement, la paix, le numérique et la réforme de la gouvernance mondiale.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2024/09/1154581"
+        },
+        {
+          "outlet": "ONU, couverture des réunions",
+          "language": "en",
+          "url": "https://press.un.org/en/2024/ga12627.doc.htm"
+        }
+      ]
+    },
+    {
+      "id": "nobel-chimie-proteines-ia",
+      "date": "2024-10-09",
+      "title": "Le Nobel de chimie récompense la prédiction des protéines par l'IA",
+      "summary": "David Baker est distingué pour la conception de protéines par ordinateur, Demis Hassabis et John Jumper (Google DeepMind) pour AlphaFold2, un modèle d'IA qui prédit la structure tridimensionnelle des protéines.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "NobelPrize.org",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "cpi-mandats-netanyahou-gallant-deif",
+      "date": "2024-11-21",
+      "title": "La CPI émet des mandats d'arrêt contre Benyamin Netanyahou, Yoav Gallant et Mohammed Deif",
+      "summary": "La Cour pénale internationale rejette les exceptions d'incompétence soulevées par Israël et délivre des mandats d'arrêt contre le Premier ministre israélien et son ancien ministre de la Défense pour des crimes présumés commis à Gaza, ainsi que contre le chef militaire du Hamas Mohammed Deif pour les crimes présumés du 7 octobre 2023. Israël conteste la compétence de la Cour.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour pénale internationale",
+          "language": "en",
+          "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges"
+        },
+        {
+          "outlet": "Cour pénale internationale",
+          "language": "en",
+          "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-issues-warrant-arrest-mohammed-diab-ibrahim"
+        }
+      ]
+    },
+    {
+      "id": "cop29-financement-climat",
+      "date": "2024-11-24",
+      "title": "La COP29 fixe un nouvel objectif de financement climatique",
+      "summary": "À Bakou, les pays développés s'engagent à mobiliser au moins 300 milliards de dollars par an d'ici à 2035 pour l'action climatique des pays en développement, un montant jugé insuffisant par de nombreux pays bénéficiaires.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2024/11/1157416"
+        }
+      ]
+    },
+    {
+      "id": "chute-bachar-al-assad",
+      "date": "2024-12-08",
+      "title": "Chute du régime de Bachar al-Assad en Syrie",
+      "summary": "Après une offensive éclair menée par le groupe Hayat Tahrir al-Cham, les rebelles entrent dans Damas. Bachar al-Assad fuit vers Moscou, mettant fin à plus de 50 ans de pouvoir de la famille Assad.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/syria-assad-ousted-rebel-offensive-timeline-8c54a8b97803d4b10cde53b97227128e"
+        }
+      ]
+    },
+    {
+      "id": "annee-record-chaleur-2024",
+      "date": "2024-12-31",
+      "title": "2024, première année civile au-dessus de 1,5 °C de réchauffement",
+      "summary": "Selon le service Copernicus, 2024 est l'année la plus chaude jamais mesurée, avec une température moyenne de 1,60 °C au-dessus du niveau préindustriel. Cela ne signifie pas que la limite de l'accord de Paris est franchie, celle-ci portant sur des moyennes de plusieurs décennies.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Copernicus",
+          "language": "en",
+          "url": "https://climate.copernicus.eu/copernicus-2024-first-year-exceed-15degc-above-pre-industrial-level"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-conseil-europe-ia",
+      "title": "Convention-cadre du Conseil de l'Europe sur l'intelligence artificielle",
+      "summary": "Premier traité international juridiquement contraignant consacré à l'IA, la convention vise à garantir le respect des droits humains, de la démocratie et de l'État de droit tout au long du cycle de vie des systèmes d'IA. Elle est ouverte à la signature, y compris d'États non européens, en septembre 2024.",
+      "adopted_on": "2024-05-17",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'Europe : adoption du traité",
+          "url": "https://www.coe.int/en/web/portal/-/council-of-europe-adopts-first-international-treaty-on-artificial-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "reglement-europeen-ia",
+      "title": "Règlement européen sur l'intelligence artificielle (AI Act)",
+      "summary": "Le règlement (UE) 2024/1689 classe les systèmes d'IA selon leur niveau de risque, interdit certaines pratiques et impose des obligations aux fournisseurs de modèles d'IA à usage général. Ses dispositions s'appliquent progressivement de 2025 à 2027.",
+      "adopted_on": "2024-06-13",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Règlement (UE) 2024/1689 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+        }
+      ]
+    },
+    {
+      "id": "pacte-avenir-onu",
+      "title": "Pacte pour l'avenir (résolution de l'Assemblée générale de l'ONU)",
+      "summary": "Adopté lors du Sommet de l'avenir, le pacte comporte 56 actions sur la paix et la sécurité, le développement durable, la coopération numérique, la jeunesse et la réforme des institutions internationales.",
+      "adopted_on": "2024-09-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "ONU : Pacte pour l'avenir",
+          "url": "https://www.un.org/en/summit-of-the-future/pact-for-the-future"
+        }
+      ]
+    },
+    {
+      "id": "nouvel-objectif-financement-cop29",
+      "title": "Nouvel objectif collectif quantifié de financement climatique (COP29)",
+      "summary": "Les parties à l'accord de Paris fixent un objectif d'au moins 300 milliards de dollars par an d'ici à 2035, mobilisés sous la conduite des pays développés, et appellent à porter le total des financements à 1 300 milliards par an.",
+      "adopted_on": "2024-11-24",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Décisions de la CMA6 (CCNUCC)",
+          "url": "https://unfccc.int/sites/default/files/resource/cma2024_17a01E.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2024",
+      "label": "Croissance du PIB mondial",
+      "value": 3.5,
+      "unit": "%",
+      "previous": 3.3,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "FMI, World Economic Outlook (DataMapper, série consultée le 1er décembre 2026)",
+      "source_url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/OEMDC/ADVEC/WEOWORLD"
+    },
+    {
+      "id": "deplaces-forces-2024",
+      "label": "Personnes déplacées de force (fin d'année)",
+      "value": 123.25,
+      "unit": "millions",
+      "previous": 116.36,
+      "change": 6.89,
+      "change_kind": "absolute",
+      "change_unit": "millions",
+      "source": "HCR, Global Trends 2025 (série révisée publiée le 11 juin 2026)",
+      "source_url": "https://www.unhcr.org/my/about-unhcr/overview/figures-glance"
+    },
+    {
+      "id": "temperature-mondiale-2024",
+      "label": "Réchauffement mondial (vs 1850-1900)",
+      "value": 1.6,
+      "unit": "°C",
+      "previous": 1.48,
+      "change": 0.12,
+      "change_kind": "absolute",
+      "change_unit": "°C",
+      "source": "Copernicus (C3S/ECMWF), Global Climate Highlights 2024",
+      "source_url": "https://climate.copernicus.eu/global-climate-highlights-2024"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-mexique-2024",
+      "date": "2024-06-02",
+      "kind": "election",
+      "title": "Claudia Sheinbaum élue première présidente du Mexique",
+      "summary": "La candidate de la coalition au pouvoir remporte l'élection présidentielle avec environ 59 % des voix selon les résultats préliminaires, loin devant Xóchitl Gálvez.",
+      "sources": [
+        {
+          "label": "AP : Sheinbaum élue",
+          "url": "https://apnews.com/article/mexico-elections-president-governorships-lopez-obrador-d7fef5c7ac964072401ba6d9809dd7d4"
+        }
+      ]
+    },
+    {
+      "id": "modi-troisieme-mandat",
+      "date": "2024-06-09",
+      "kind": "government",
+      "title": "Narendra Modi entame un troisième mandat en Inde, à la tête d'une coalition",
+      "summary": "Son parti, le BJP, n'obtient que 240 sièges sur 543 et perd la majorité absolue ; Narendra Modi gouverne grâce aux 293 sièges de l'Alliance démocratique nationale.",
+      "sources": [
+        {
+          "label": "AP : Modi prête serment",
+          "url": "https://apnews.com/article/india-election-modi-swearing-lok-sabha-0506b077b41cc39eb5a76b7e49b7076e"
+        }
+      ]
+    },
+    {
+      "id": "starmer-premier-ministre",
+      "date": "2024-07-05",
+      "kind": "government",
+      "title": "Keir Starmer devient Premier ministre britannique",
+      "summary": "Le Parti travailliste remporte 412 des 650 sièges de la Chambre des communes et met fin à 14 ans de gouvernements conservateurs.",
+      "sources": [
+        {
+          "label": "AP : Starmer devient Premier ministre",
+          "url": "https://apnews.com/article/uk-election-keir-starmer-profile-labour-e98d16e0810273f6041b61747e084aae"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-etats-unis-2024",
+      "date": "2024-11-06",
+      "kind": "election",
+      "title": "Donald Trump élu pour un second mandat",
+      "summary": "L'ancien président bat la vice-présidente Kamala Harris et retrouve la Maison-Blanche quatre ans après l'avoir quittée.",
+      "sources": [
+        {
+          "label": "AP : Trump remporte la Maison-Blanche",
+          "url": "https://apnews.com/article/election-day-trump-harris-white-house-83c8e246ab97f5b97be45cdc156af4e2"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "chute-bachar-al-assad",
+    "annee-record-chaleur-2024",
+    "cij-mesures-conservatoires-gaza",
+    "cpi-mandats-netanyahou-gallant-deif",
+    "panne-crowdstrike"
+  ]
+}

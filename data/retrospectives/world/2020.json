@@ -1,0 +1,314 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2020,
+  "generated_at": "2026-12-01T00:12:14+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2020",
+  "moments": [
+    {
+      "id": "brexit-sortie-ue",
+      "date": "2020-01-31",
+      "title": "Le Royaume-Uni quitte officiellement l'Union européenne",
+      "summary": "Après 47 ans d'appartenance, le Royaume-Uni sort de l'UE le 31 janvier 2020 à 23 h GMT. L'accord de retrait entre en vigueur et ouvre une période de transition jusqu'au 31 décembre 2020, durant laquelle les règles européennes continuent de s'appliquer.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.com/news/live/uk-politics-51324431"
+        },
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12020W/TXT"
+        }
+      ]
+    },
+    {
+      "id": "covid-pandemie-declaree",
+      "date": "2020-03-11",
+      "title": "L'OMS qualifie le Covid-19 de pandémie",
+      "summary": "Le directeur général de l'OMS, Tedros Adhanom Ghebreyesus, déclare que le Covid-19 peut être qualifié de pandémie, la première causée par un coronavirus. L'agence recense alors plus de 118 000 cas dans 114 pays et 4 291 décès, et appelle les États à « détecter, tester, traiter, isoler et tracer ».",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020"
+        },
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/united-nations-michael-pence-religion-travel-virus-outbreak-52e12ca90c55b6e0c398d134a2cc286e"
+        }
+      ]
+    },
+    {
+      "id": "intox-5g-covid",
+      "date": "2020-04-15",
+      "title": "Démentie : la 5G n'a ni créé ni propagé le coronavirus",
+      "summary": "Au printemps 2020, des publications virales accusent les réseaux 5G d'avoir causé ou propagé le Covid-19, et des antennes sont incendiées dans plusieurs pays. Les experts consultés par les vérificateurs rappellent que les virus ne se transmettent pas par les ondes radio et que l'épidémie a touché des pays dépourvus de 5G.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "AFP Fact Check",
+          "language": "en",
+          "url": "https://factcheck.afp.com/experts-dismiss-claims-5g-wireless-technology-created-novel-coronavirus"
+        },
+        {
+          "outlet": "Inserm (Canal Détox)",
+          "language": "fr",
+          "url": "https://presse.inserm.fr/canal-detox/des-ondes-5g-responsables-de-la-pandemie-de-covid-19-vraiment/"
+        }
+      ]
+    },
+    {
+      "id": "petrole-prix-negatif",
+      "date": "2020-04-20",
+      "title": "Le baril de pétrole américain passe sous zéro dollar",
+      "summary": "Pour la première fois, le contrat à terme sur le brut américain WTI de livraison en mai clôture en territoire négatif, à -37,63 dollars le baril. L'effondrement de la demande lié à la pandémie et la saturation des capacités de stockage expliquent ce plongeon, selon l'Agence américaine d'information sur l'énergie.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/article/business/oil-price-crashes-into-negative-territory-for-the-first-time-in-history-amid-pan-idUSKBN2210V8/"
+        },
+        {
+          "outlet": "U.S. Energy Information Administration",
+          "language": "en",
+          "url": "https://www.eia.gov/Todayinenergy/detail.php?id=43495"
+        }
+      ]
+    },
+    {
+      "id": "george-floyd-manifestations",
+      "date": "2020-06-06",
+      "title": "La mort de George Floyd déclenche des manifestations dans le monde",
+      "summary": "La mort de George Floyd, un Afro-Américain tué lors de son interpellation par un policier à Minneapolis le 25 mai 2020, provoque des manifestations contre le racisme et les violences policières aux États-Unis puis dans de nombreuses villes du monde, dont Londres, Paris, Berlin et Sydney, début juin.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.com/news/world-us-canada-52975912"
+        },
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.com/news/world-52952031"
+        }
+      ]
+    },
+    {
+      "id": "explosion-port-beyrouth",
+      "date": "2020-08-04",
+      "title": "Une explosion dévaste le port de Beyrouth",
+      "summary": "Un incendie dans un entrepôt du port de Beyrouth provoque l'explosion d'un stock de nitrate d'ammonium entreposé depuis des années. L'explosion fait plus de 200 morts et des milliers de blessés, et ravage une partie de la capitale libanaise.",
+      "category": "catastrophes",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.com/news/world-middle-east-53668493"
+        },
+        {
+          "outlet": "Human Rights Watch",
+          "language": "en",
+          "url": "https://www.hrw.org/report/2021/08/03/they-killed-us-inside/investigation-august-4-beirut-blast"
+        }
+      ]
+    },
+    {
+      "id": "nobel-chimie-crispr",
+      "date": "2020-10-07",
+      "title": "Le Nobel de chimie récompense les « ciseaux génétiques » CRISPR-Cas9",
+      "summary": "Emmanuelle Charpentier et Jennifer Doudna reçoivent le prix Nobel de chimie 2020 pour le développement de la méthode d'édition du génome CRISPR-Cas9, qui permet de modifier l'ADN des animaux, des plantes et des micro-organismes avec une grande précision.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "NobelPrize.org",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+        }
+      ]
+    },
+    {
+      "id": "haut-karabakh-cessez-le-feu",
+      "date": "2020-11-10",
+      "title": "Un accord met fin à la guerre du Haut-Karabakh",
+      "summary": "Après six semaines de combats, l'Arménie, l'Azerbaïdjan et la Russie signent un accord de cessez-le-feu. L'Azerbaïdjan conserve les zones reprises, l'Arménie doit restituer plusieurs districts et environ 2 000 soldats russes de maintien de la paix sont déployés, notamment le long du corridor de Latchine.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.com/news/world-europe-54882564"
+        },
+        {
+          "outlet": "Gouvernement arménien",
+          "language": "en",
+          "url": "https://www.primeminister.am/en/press-release/item/2020/11/10/Announcement/"
+        }
+      ]
+    },
+    {
+      "id": "intox-fraude-presidentielle-us",
+      "date": "2020-11-12",
+      "title": "Les autorités électorales américaines démentent une fraude massive",
+      "summary": "Face aux accusations de fraude massive lancées après la présidentielle du 3 novembre, l'agence fédérale de cybersécurité CISA et des responsables électoraux affirment dans une déclaration commune qu'il n'existe aucune preuve que des systèmes de vote aient supprimé, perdu ou modifié des votes, et qualifient le scrutin de « plus sûr de l'histoire américaine ».",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "CISA",
+          "language": "en",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-elections-infrastructure-government-coordinating-council-election-infrastructure"
+        },
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/top-officials-elections-most-secure-66f9361084ccbc461e3bbf42861057a5"
+        }
+      ]
+    },
+    {
+      "id": "premier-vaccin-covid-autorise",
+      "date": "2020-12-02",
+      "title": "Le Royaume-Uni autorise le premier vaccin contre le Covid-19",
+      "summary": "L'agence britannique du médicament (MHRA) est la première au monde à autoriser l'utilisation à grande échelle du vaccin à ARN messager de Pfizer et BioNTech, jugé sûr et efficace à environ 95 %. Les premières injections débutent quelques jours plus tard.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.co.uk/news/health-55145696"
+        },
+        {
+          "outlet": "Pfizer",
+          "language": "en",
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-achieve-first-authorization-world"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accord-retrait-ue-royaume-uni",
+      "title": "Accord de retrait entre l'Union européenne et le Royaume-Uni",
+      "summary": "Conclu par l'UE fin janvier 2020 et entré en vigueur le 1er février 2020, l'accord organise la sortie britannique : droits des citoyens, règlement financier, protocole sur l'Irlande du Nord et période de transition jusqu'à la fin de 2020.",
+      "adopted_on": "2020-01-30",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Texte au Journal officiel de l'UE (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12020W/TXT"
+        }
+      ]
+    },
+    {
+      "id": "rcep-signature",
+      "title": "Signature du Partenariat économique régional global (RCEP)",
+      "summary": "Quinze pays d'Asie-Pacifique, dont les dix membres de l'ASEAN, la Chine, le Japon, la Corée du Sud, l'Australie et la Nouvelle-Zélande, signent le 15 novembre 2020 l'accord commercial présenté comme le plus vaste du monde, couvrant près d'un tiers de l'activité économique mondiale.",
+      "adopted_on": "2020-11-15",
+      "level": "international",
+      "sources": [
+        {
+          "label": "AP : signature du RCEP",
+          "url": "https://apnews.com/article/global-trade-summits-coronavirus-pandemic-asia-east-asia-00e9be01d98abe6663af4e80dc2a1772"
+        }
+      ]
+    },
+    {
+      "id": "accord-commerce-ue-royaume-uni",
+      "title": "Accord de commerce et de coopération entre l'UE et le Royaume-Uni",
+      "summary": "Annoncé le 24 décembre 2020 au terme des négociations, l'accord fixe les relations post-Brexit : échanges sans droits de douane ni quotas, règles de concurrence, coopération sécuritaire et mécanismes de règlement des différends. Il s'applique provisoirement dès le 1er janvier 2021.",
+      "adopted_on": "2020-12-24",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Commission européenne : vue d'ensemble de l'accord",
+          "url": "https://commission.europa.eu/publications/eu-uk-trade-and-cooperation-agreement-new-relationship-big-changes-overview-consequences-and_en"
+        },
+        {
+          "label": "BBC : annonce de l'accord",
+          "url": "https://www.bbc.com/news/uk-55437428"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2020",
+      "label": "Croissance du PIB mondial",
+      "value": -2.7,
+      "unit": "%",
+      "previous": 3.0,
+      "change": -5.7,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "FMI, World Economic Outlook (DataMapper, série consultée le 1er décembre 2026)",
+      "source_url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/OEMDC/ADVEC/WEOWORLD"
+    },
+    {
+      "id": "deplaces-forces-2020",
+      "label": "Personnes déplacées de force (fin d'année)",
+      "value": 81.49,
+      "unit": "millions",
+      "previous": 78.38,
+      "change": 3.11,
+      "change_kind": "absolute",
+      "change_unit": "millions",
+      "source": "HCR, Global Trends 2025 (série révisée publiée le 11 juin 2026)",
+      "source_url": "https://www.unhcr.org/my/about-unhcr/overview/figures-glance"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-etats-unis-2020",
+      "date": "2020-11-07",
+      "kind": "election",
+      "title": "Joe Biden remporte l'élection présidentielle américaine",
+      "summary": "Quatre jours après le scrutin du 3 novembre, la victoire en Pennsylvanie donne à Joe Biden plus des 270 grands électeurs nécessaires face au président sortant Donald Trump. Il l'emporte finalement par 306 grands électeurs contre 232.",
+      "sources": [
+        {
+          "label": "AP : Biden remporte la Maison-Blanche",
+          "url": "https://apnews.com/article/joe-biden-wins-white-house-ap-fd58df73aa677acb74fce2a69adb71f9"
+        },
+        {
+          "label": "AP : pourquoi l'AP a déclaré Biden vainqueur",
+          "url": "https://apnews.com/article/why-did-AP-call-election-for-Biden-fe79276cd9175fffc7cf4fb58045fcf9"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "covid-pandemie-declaree",
+    "premier-vaccin-covid-autorise",
+    "brexit-sortie-ue",
+    "george-floyd-manifestations",
+    "explosion-port-beyrouth"
+  ]
+}

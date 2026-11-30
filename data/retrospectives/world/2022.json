@@ -1,0 +1,300 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2022,
+  "generated_at": "2026-12-01T00:12:14+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2022",
+  "moments": [
+    {
+      "id": "invasion-russe-ukraine",
+      "date": "2022-02-24",
+      "title": "La Russie lance une invasion à grande échelle de l'Ukraine",
+      "summary": "Vladimir Poutine annonce une « opération militaire spéciale » : frappes sur des sites militaires puis entrée de troupes par le nord, l'est et le sud de l'Ukraine. C'est la plus vaste guerre en Europe depuis 1945 ; elle provoque des millions de déplacés et des sanctions occidentales massives.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/russia-ukraine-europe-russia-moscow-kyiv-626a8c5ec22217bacb24ece60fac4fe1"
+        }
+      ]
+    },
+    {
+      "id": "onu-resolution-agression-ukraine",
+      "date": "2022-03-02",
+      "title": "L'Assemblée générale de l'ONU exige le retrait russe d'Ukraine",
+      "summary": "Réunie en session extraordinaire d'urgence, l'Assemblée générale adopte la résolution ES-11/1 « Agression contre l'Ukraine » par 141 voix pour, 5 contre (dont la Russie et le Bélarus) et 35 abstentions.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU, couverture des réunions",
+          "language": "en",
+          "url": "https://press.un.org/en/2022/ga12407.doc.htm"
+        }
+      ]
+    },
+    {
+      "id": "intox-boutcha-mise-en-scene",
+      "date": "2022-04-04",
+      "title": "Démentie : les corps de Boutcha n'ont pas été mis en scène",
+      "summary": "Après la découverte de corps de civils à Boutcha, près de Kiev, les autorités russes affirment qu'il s'agit d'une mise en scène postérieure au retrait de leurs troupes. Des images satellites de Maxar datées du 19 mars, analysées par la BBC, montrent des corps aux mêmes emplacements alors que la ville était sous contrôle russe.",
+      "category": "desinformation",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.com/news/60981238"
+        }
+      ]
+    },
+    {
+      "id": "premieres-images-webb",
+      "date": "2022-07-12",
+      "title": "Le télescope James Webb livre ses premières images",
+      "summary": "La NASA publie les premières images en couleur du télescope, dont l'amas de galaxies SMACS 0723, la nébuleuse de la Carène et le Quintette de Stephan, ainsi que le spectre de l'exoplanète WASP-96b.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "NASA",
+          "language": "en",
+          "url": "https://science.nasa.gov/missions/webb/nasa-reveals-webb-telescopes-first-images-of-unseen-universe/"
+        }
+      ]
+    },
+    {
+      "id": "initiative-cereales-mer-noire",
+      "date": "2022-07-22",
+      "title": "Accord sur l'exportation des céréales ukrainiennes par la mer Noire",
+      "summary": "Sous l'égide de l'ONU et de la Turquie, la Russie et l'Ukraine signent à Istanbul des accords permettant l'exportation de céréales et d'engrais depuis trois ports ukrainiens, afin d'apaiser la crise alimentaire mondiale.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2022/07/1123062"
+        }
+      ]
+    },
+    {
+      "id": "variole-singe-urgence",
+      "date": "2022-07-23",
+      "title": "L'OMS déclare la variole du singe urgence de santé publique internationale",
+      "summary": "Faute de consensus au sein de son comité d'urgence, le directeur général de l'OMS déclare lui-même que la flambée multinationale de variole du singe (mpox) constitue une urgence de santé publique de portée internationale.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-statement-on-the-press-conference-following-IHR-emergency-committee-regarding-the-multi--country-outbreak-of-monkeypox--23-july-2022"
+        }
+      ]
+    },
+    {
+      "id": "mort-elizabeth-ii",
+      "date": "2022-09-08",
+      "title": "Mort de la reine Elizabeth II",
+      "summary": "La reine Elizabeth II meurt à 96 ans au château de Balmoral, en Écosse, après 70 ans de règne, le plus long de l'histoire britannique. Son fils lui succède sous le nom de Charles III.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "language": "en",
+          "url": "https://www.bbc.com/news/uk-61585886"
+        }
+      ]
+    },
+    {
+      "id": "huit-milliards-humains",
+      "date": "2022-11-15",
+      "title": "La population mondiale atteint 8 milliards selon l'ONU",
+      "summary": "Selon les projections des Perspectives de la population mondiale de l'ONU, l'humanité franchit le seuil des 8 milliards d'habitants le 15 novembre 2022, alors que le rythme de croissance démographique ralentit.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2022/07/1122272"
+        },
+        {
+          "outlet": "Nations unies",
+          "language": "en",
+          "url": "https://www.un.org/en/dayof8billion"
+        }
+      ]
+    },
+    {
+      "id": "cop27-pertes-dommages",
+      "date": "2022-11-20",
+      "title": "La COP27 crée un fonds pour les pertes et dommages climatiques",
+      "summary": "À Charm el-Cheikh, les pays s'accordent sur la création d'un fonds destiné à aider les pays en développement vulnérables à faire face aux catastrophes climatiques, sans nouvel engagement sur la réduction des énergies fossiles.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2022/11/1130832"
+        }
+      ]
+    },
+    {
+      "id": "lancement-chatgpt",
+      "date": "2022-11-30",
+      "title": "OpenAI lance ChatGPT au grand public",
+      "summary": "L'entreprise américaine OpenAI ouvre au public son agent conversationnel ChatGPT, qui popularise l'intelligence artificielle générative et déclenche une course mondiale aux grands modèles de langage.",
+      "category": "technologie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "OpenAI",
+          "language": "en",
+          "url": "https://openai.com/index/chatgpt/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "dma-marches-numeriques",
+      "title": "Règlement européen sur les marchés numériques (DMA)",
+      "summary": "Le règlement (UE) 2022/1925 impose des obligations aux grandes plateformes désignées comme « contrôleurs d'accès » (interopérabilité, interdiction de favoriser leurs propres services), avec des effets sur les géants mondiaux du numérique.",
+      "adopted_on": "2022-09-14",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Règlement (UE) 2022/1925 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/1925/oj"
+        }
+      ]
+    },
+    {
+      "id": "dsa-services-numeriques",
+      "title": "Règlement européen sur les services numériques (DSA)",
+      "summary": "Le règlement (UE) 2022/2065 encadre la modération des contenus illicites, la transparence des algorithmes et la publicité en ligne, avec des obligations renforcées pour les très grandes plateformes et moteurs de recherche.",
+      "adopted_on": "2022-10-19",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Règlement (UE) 2022/2065 (EUR-Lex)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+        }
+      ]
+    },
+    {
+      "id": "fonds-pertes-dommages-cop27",
+      "title": "Décision de la COP27 créant un fonds pour les pertes et dommages",
+      "summary": "Les parties décident d'établir de nouveaux mécanismes de financement, dont un fonds, pour aider les pays en développement particulièrement vulnérables aux effets néfastes du changement climatique. Un comité transitoire est chargé de le rendre opérationnel.",
+      "adopted_on": "2022-11-20",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Décision 2/CP.27 (CCNUCC)",
+          "url": "https://unfccc.int/sites/default/files/resource/decision%202%20CP%2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cadre-mondial-biodiversite",
+      "title": "Cadre mondial de la biodiversité de Kunming-Montréal",
+      "summary": "Adopté à la COP15, le cadre fixe 4 objectifs et 23 cibles pour 2030, dont la protection effective d'au moins 30 % des terres et des mers de la planète (« 30x30 »).",
+      "adopted_on": "2022-12-19",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Convention sur la diversité biologique : communiqué",
+          "url": "https://www.cbd.int/article/cop15-cbd-press-release-final-19dec2022"
+        },
+        {
+          "label": "ONU Info : accord « historique »",
+          "url": "https://news.un.org/en/story/2022/12/1131837"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2022",
+      "label": "Croissance du PIB mondial",
+      "value": 3.8,
+      "unit": "%",
+      "previous": 6.7,
+      "change": -2.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "FMI, World Economic Outlook (DataMapper, série consultée le 1er décembre 2026)",
+      "source_url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/OEMDC/ADVEC/WEOWORLD"
+    },
+    {
+      "id": "deplaces-forces-2022",
+      "label": "Personnes déplacées de force (fin d'année)",
+      "value": 107.22,
+      "unit": "millions",
+      "previous": 88.23,
+      "change": 18.99,
+      "change_kind": "absolute",
+      "change_unit": "millions",
+      "source": "HCR, Global Trends 2025 (série révisée publiée le 11 juin 2026)",
+      "source_url": "https://www.unhcr.org/my/about-unhcr/overview/figures-glance"
+    }
+  ],
+  "government": [
+    {
+      "id": "meloni-presidente-conseil",
+      "date": "2022-10-22",
+      "kind": "government",
+      "title": "Giorgia Meloni devient la première femme à diriger le gouvernement italien",
+      "summary": "Après la victoire de la coalition de droite aux législatives du 25 septembre, Giorgia Meloni, cheffe de Fratelli d'Italia, prête serment devant le président Sergio Mattarella, à la tête d'une coalition avec la Ligue et Forza Italia.",
+      "sources": [
+        {
+          "label": "AP : Meloni installée à la tête du gouvernement",
+          "url": "https://apnews.com/article/silvio-berlusconi-matteo-salvini-giorgia-meloni-italy-europe-81b662bb7a62184968b1567564b3287f"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-bresil-2022",
+      "date": "2022-10-30",
+      "kind": "election",
+      "title": "Lula bat Jair Bolsonaro à la présidentielle brésilienne",
+      "summary": "Luiz Inácio Lula da Silva remporte le second tour avec 50,9 % des voix contre 49,1 % au président sortant, et retrouve la présidence qu'il avait occupée de 2003 à 2010.",
+      "sources": [
+        {
+          "label": "AP : Lula bat Bolsonaro",
+          "url": "https://apnews.com/article/lula-elected-president-brazil-election-24a50c4820a8a1ae38210407a499ef3d"
+        },
+        {
+          "label": "Tribunal supérieur électoral (TSE)",
+          "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Outubro/100-das-secoes-totalizadas-confira-como-ficou-o-quadro-eleitoral-apos-o-2o-turno"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "invasion-russe-ukraine",
+    "lancement-chatgpt",
+    "cop27-pertes-dommages",
+    "intox-boutcha-mise-en-scene",
+    "huit-milliards-humains"
+  ]
+}
