@@ -1,0 +1,181 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2006,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2006",
+  "moments": [
+    {
+      "id": "creation-conseil-droits-homme",
+      "date": "2006-03-15",
+      "title": "L'ONU crée le Conseil des droits de l'homme",
+      "summary": "L'Assemblée générale remplace la Commission des droits de l'homme, très critiquée, par un nouveau Conseil de 47 membres.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conseil_des_droits_de_l'homme_des_Nations_unies"
+        }
+      ]
+    },
+    {
+      "id": "guerre-liban-2006",
+      "date": "2006-07-12",
+      "title": "Guerre entre Israël et le Hezbollah au Liban",
+      "summary": "Après l'enlèvement de deux soldats israéliens par le Hezbollah, 34 jours de conflit font plus d'un millier de morts libanais et plus de 150 israéliens ; la résolution 1701 de l'ONU impose un cessez-le-feu le 14 août.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_isra%C3%A9lo-libanaise_de_2006"
+        }
+      ]
+    },
+    {
+      "id": "pluton-planete-naine",
+      "date": "2006-08-24",
+      "title": "Pluton est reclassée « planète naine »",
+      "summary": "L'Union astronomique internationale adopte une définition du mot planète qui exclut Pluton ; le Système solaire compte désormais huit planètes.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pluton_(plan%C3%A8te_naine)"
+        }
+      ]
+    },
+    {
+      "id": "essai-nucleaire-coree-nord",
+      "date": "2006-10-09",
+      "title": "La Corée du Nord procède à son premier essai nucléaire",
+      "summary": "Pyongyang annonce un essai souterrain ; le Conseil de sécurité adopte des sanctions par la résolution 1718.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Essai_nucl%C3%A9aire_nord-cor%C3%A9en_de_2006"
+        }
+      ]
+    },
+    {
+      "id": "nobel-paix-yunus",
+      "date": "2006-10-13",
+      "title": "Le Nobel de la paix récompense Muhammad Yunus et la Grameen Bank",
+      "summary": "L'économiste bangladais et sa banque sont distingués pour le développement du microcrédit.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "NobelPrize.org",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/peace/2006/summary/"
+        }
+      ]
+    },
+    {
+      "id": "execution-saddam-hussein",
+      "date": "2006-12-30",
+      "title": "Saddam Hussein est exécuté",
+      "summary": "L'ancien président irakien, condamné à mort par le Haut Tribunal pénal irakien pour le massacre de Doujaïl, est pendu à Bagdad.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Saddam_Hussein"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-droits-personnes-handicapees",
+      "title": "Convention relative aux droits des personnes handicapées",
+      "summary": "Adoptée par l'Assemblée générale des Nations unies, elle reconnaît les droits des personnes handicapées à l'égalité, à l'accessibilité et à l'inclusion.",
+      "adopted_on": "2006-12-13",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention relative aux droits des personnes handicapées",
+          "url": "https://fr.wikipedia.org/wiki/Convention_relative_aux_droits_des_personnes_handicap%C3%A9es"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2006",
+      "label": "Croissance du PIB mondial",
+      "value": 4.5,
+      "unit": "%",
+      "previous": 4.1,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2006",
+      "label": "Population mondiale",
+      "value": 6.66,
+      "unit": "milliards",
+      "previous": 6.575,
+      "change": 1.28,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "evo-morales",
+      "date": "2006-01-22",
+      "kind": "government",
+      "title": "Evo Morales devient président de la Bolivie",
+      "summary": "Élu en décembre 2005, il est le premier président issu d'un peuple autochtone du pays.",
+      "sources": [
+        {
+          "label": "Wikipédia : Evo Morales",
+          "url": "https://fr.wikipedia.org/wiki/Evo_Morales"
+        }
+      ]
+    },
+    {
+      "id": "ban-ki-moon",
+      "date": "2006-10-13",
+      "kind": "government",
+      "title": "Ban Ki-moon nommé secrétaire général de l'ONU",
+      "summary": "L'Assemblée générale nomme le ministre sud-coréen des Affaires étrangères pour succéder à Kofi Annan au 1er janvier 2007.",
+      "sources": [
+        {
+          "label": "Wikipédia : Ban Ki-moon",
+          "url": "https://fr.wikipedia.org/wiki/Ban_Ki-moon"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "guerre-liban-2006",
+    "essai-nucleaire-coree-nord",
+    "pluton-planete-naine"
+  ]
+}

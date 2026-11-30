@@ -1,0 +1,198 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2003,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2003",
+  "moments": [
+    {
+      "id": "accident-columbia",
+      "date": "2003-02-01",
+      "title": "La navette Columbia se désintègre lors de son retour",
+      "summary": "Les sept astronautes périssent lorsque la navette se disloque au-dessus du Texas, à la suite d'une brèche dans le bouclier thermique de son aile.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accident_de_la_navette_spatiale_Columbia"
+        }
+      ]
+    },
+    {
+      "id": "intox-armes-destruction-massive",
+      "date": "2003-02-05",
+      "title": "Devant l'ONU, Washington affirme que l'Irak détient des armes de destruction massive",
+      "summary": "Le secrétaire d'État Colin Powell présente au Conseil de sécurité des éléments censés prouver l'existence de programmes irakiens d'armes de destruction massive. Le rapport du groupe d'inspection américain (2004) conclut à l'absence de stocks ; Colin Powell qualifiera ce discours de « tache » sur sa carrière.",
+      "category": "desinformation",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Armes_de_destruction_massive_en_Irak"
+        }
+      ]
+    },
+    {
+      "id": "guerre-darfour",
+      "date": "2003-02-26",
+      "title": "Début de la guerre au Darfour",
+      "summary": "Des groupes rebelles attaquent les forces gouvernementales soudanaises ; la répression menée avec les milices janjawids fait des centaines de milliers de morts selon l'ONU.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Darfour"
+        }
+      ]
+    },
+    {
+      "id": "alerte-sras-oms",
+      "date": "2003-03-12",
+      "title": "L'OMS lance une alerte mondiale sur le SRAS",
+      "summary": "L'épidémie de syndrome respiratoire aigu sévère touche une trentaine de pays et fait environ 800 morts avant d'être déclarée contenue en juillet.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Syndrome_respiratoire_aigu_s%C3%A9v%C3%A8re"
+        }
+      ]
+    },
+    {
+      "id": "invasion-irak",
+      "date": "2003-03-20",
+      "title": "Une coalition menée par les États-Unis envahit l'Irak",
+      "summary": "Sans nouvelle autorisation du Conseil de sécurité, les forces américaines et britanniques lancent l'invasion ; Bagdad tombe le 9 avril et Saddam Hussein est capturé le 13 décembre.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Irak"
+        }
+      ]
+    },
+    {
+      "id": "genome-humain-acheve",
+      "date": "2003-04-14",
+      "title": "Achèvement du séquençage du génome humain",
+      "summary": "Le Projet génome humain annonce la fin du séquençage, deux ans plus tôt que prévu.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Projet_g%C3%A9nome_humain"
+        }
+      ]
+    },
+    {
+      "id": "canicule-europe-2003",
+      "date": "2003-08-01",
+      "title": "Une canicule exceptionnelle frappe l'Europe",
+      "summary": "La vague de chaleur de l'été 2003 provoque des dizaines de milliers de décès supplémentaires en Europe, dont environ 15 000 en France.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Canicule_europ%C3%A9enne_de_2003"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "ccla-oms",
+      "title": "Convention-cadre de l'OMS pour la lutte antitabac",
+      "summary": "Premier traité négocié sous l'égide de l'OMS, adopté par l'Assemblée mondiale de la santé : restrictions de la publicité, avertissements sanitaires, protection contre le tabagisme passif.",
+      "adopted_on": "2003-05-21",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention-cadre de l'OMS pour la lutte antitabac",
+          "url": "https://fr.wikipedia.org/wiki/Convention-cadre_de_l'OMS_pour_la_lutte_antitabac"
+        }
+      ]
+    },
+    {
+      "id": "convention-onu-corruption",
+      "title": "Convention des Nations unies contre la corruption",
+      "summary": "Premier instrument universel juridiquement contraignant contre la corruption, adopté par l'Assemblée générale.",
+      "adopted_on": "2003-10-31",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention des Nations unies contre la corruption",
+          "url": "https://fr.wikipedia.org/wiki/Convention_des_Nations_unies_contre_la_corruption"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2003",
+      "label": "Croissance du PIB mondial",
+      "value": 3.1,
+      "unit": "%",
+      "previous": 2.3,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2003",
+      "label": "Population mondiale",
+      "value": 6.409,
+      "unit": "milliards",
+      "previous": 6.327,
+      "change": 1.3,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "revolution-des-roses",
+      "date": "2003-11-23",
+      "kind": "government",
+      "title": "La « révolution des Roses » pousse Edouard Chevardnadze à la démission en Géorgie",
+      "summary": "Des manifestations contre des législatives jugées truquées entraînent le départ du président ; Mikheïl Saakachvili est élu en janvier 2004.",
+      "sources": [
+        {
+          "label": "Wikipédia : Révolution des Roses",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_des_Roses"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "invasion-irak",
+    "intox-armes-destruction-massive",
+    "guerre-darfour",
+    "canicule-europe-2003"
+  ]
+}

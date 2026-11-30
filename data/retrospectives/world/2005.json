@@ -1,0 +1,207 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2005,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2005",
+  "moments": [
+    {
+      "id": "kyoto-entree-vigueur",
+      "date": "2005-02-16",
+      "title": "Entrée en vigueur du protocole de Kyoto",
+      "summary": "La ratification de la Russie permet l'entrée en vigueur du protocole ; les États-Unis, premiers émetteurs de l'époque, n'y participent pas.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_de_Kyoto"
+        }
+      ]
+    },
+    {
+      "id": "benoit-xvi-elu",
+      "date": "2005-04-19",
+      "title": "Mort de Jean-Paul II, élection de Benoît XVI",
+      "summary": "Le pape polonais meurt le 2 avril après plus de 26 ans de pontificat ; le cardinal allemand Joseph Ratzinger lui succède sous le nom de Benoît XVI.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_XVI"
+        }
+      ]
+    },
+    {
+      "id": "non-constitution-europeenne",
+      "date": "2005-05-29",
+      "title": "La France puis les Pays-Bas rejettent la Constitution européenne",
+      "summary": "Les électeurs français (55 % de « non ») puis néerlandais (61,5 %) rejettent par référendum le traité établissant une Constitution pour l'Europe, qui est abandonné.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_%C3%A9tablissant_une_constitution_pour_l'Europe"
+        }
+      ]
+    },
+    {
+      "id": "attentats-londres",
+      "date": "2005-07-07",
+      "title": "Attentats dans les transports de Londres",
+      "summary": "Quatre kamikazes islamistes font exploser des bombes dans trois rames de métro et un bus, tuant 52 personnes.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_7_juillet_2005_%C3%A0_Londres"
+        }
+      ]
+    },
+    {
+      "id": "ouragan-katrina",
+      "date": "2005-08-29",
+      "title": "L'ouragan Katrina dévaste La Nouvelle-Orléans",
+      "summary": "La rupture des digues inonde 80 % de la ville ; l'ouragan fait plus de 1 800 morts aux États-Unis.",
+      "category": "catastrophes",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ouragan_Katrina"
+        }
+      ]
+    },
+    {
+      "id": "seisme-cachemire",
+      "date": "2005-10-08",
+      "title": "Séisme meurtrier au Cachemire",
+      "summary": "Le tremblement de terre de magnitude 7,6 fait plus de 80 000 morts, principalement au Pakistan.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_2005_au_Cachemire"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "rsi-2005",
+      "title": "Règlement sanitaire international (2005)",
+      "summary": "Adopté par l'Assemblée mondiale de la santé, il oblige les États à notifier à l'OMS les événements pouvant constituer une urgence de santé publique de portée internationale. Il entre en vigueur en 2007.",
+      "adopted_on": "2005-05-23",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Règlement sanitaire international",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_sanitaire_international"
+        }
+      ]
+    },
+    {
+      "id": "convention-unesco-diversite",
+      "title": "Convention de l'UNESCO sur la diversité des expressions culturelles",
+      "summary": "Elle reconnaît le droit des États à soutenir leurs politiques culturelles ; adoptée par 148 voix contre 2 (États-Unis et Israël).",
+      "adopted_on": "2005-10-20",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention sur la protection et la promotion de la diversité des expressions culturelles",
+          "url": "https://fr.wikipedia.org/wiki/Convention_sur_la_protection_et_la_promotion_de_la_diversit%C3%A9_des_expressions_culturelles"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2005",
+      "label": "Croissance du PIB mondial",
+      "value": 4.1,
+      "unit": "%",
+      "previous": 4.5,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2005",
+      "label": "Population mondiale",
+      "value": 6.575,
+      "unit": "milliards",
+      "previous": 6.492,
+      "change": 1.28,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "ahmadinejad-elu",
+      "date": "2005-06-24",
+      "kind": "election",
+      "title": "Mahmoud Ahmadinejad élu président de l'Iran",
+      "summary": "Le maire conservateur de Téhéran remporte le second tour face à Akbar Hachemi Rafsandjani.",
+      "sources": [
+        {
+          "label": "Wikipédia : Mahmoud Ahmadinejad",
+          "url": "https://fr.wikipedia.org/wiki/Mahmoud_Ahmadinejad"
+        }
+      ]
+    },
+    {
+      "id": "merkel-chanceliere",
+      "date": "2005-11-22",
+      "kind": "government",
+      "title": "Angela Merkel devient la première femme chancelière d'Allemagne",
+      "summary": "Elle prend la tête d'une grande coalition CDU-CSU et SPD.",
+      "sources": [
+        {
+          "label": "Wikipédia : Angela Merkel",
+          "url": "https://fr.wikipedia.org/wiki/Angela_Merkel"
+        }
+      ]
+    },
+    {
+      "id": "johnson-sirleaf",
+      "date": "2005-11-08",
+      "kind": "election",
+      "title": "Ellen Johnson Sirleaf élue présidente du Liberia",
+      "summary": "Elle devient la première femme élue cheffe d'État en Afrique.",
+      "sources": [
+        {
+          "label": "Wikipédia : Ellen Johnson Sirleaf",
+          "url": "https://fr.wikipedia.org/wiki/Ellen_Johnson_Sirleaf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "ouragan-katrina",
+    "seisme-cachemire",
+    "attentats-londres"
+  ]
+}

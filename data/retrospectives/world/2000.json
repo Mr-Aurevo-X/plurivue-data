@@ -1,0 +1,210 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2000,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2000",
+  "moments": [
+    {
+      "id": "bulle-internet",
+      "date": "2000-03-10",
+      "title": "L'indice Nasdaq atteint son sommet avant l'éclatement de la bulle Internet",
+      "summary": "Après des années d'envolée des valeurs technologiques, le Nasdaq culmine le 10 mars puis chute de près de 80 % en deux ans ; de nombreuses « start-up » disparaissent.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bulle_Internet"
+        }
+      ]
+    },
+    {
+      "id": "genome-humain-premiere-ebauche",
+      "date": "2000-06-26",
+      "title": "Annonce d'une première ébauche du génome humain",
+      "summary": "Le consortium public du Projet génome humain et l'entreprise Celera Genomics annoncent conjointement à la Maison-Blanche une première version du séquençage du génome humain.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Projet_g%C3%A9nome_humain"
+        }
+      ]
+    },
+    {
+      "id": "accident-concorde",
+      "date": "2000-07-25",
+      "title": "Accident du Concorde à Gonesse",
+      "summary": "Le vol Air France 4590 s'écrase peu après son décollage de Roissy, faisant 113 morts. C'est le seul accident mortel du supersonique, retiré du service en 2003.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Vol_Air_France_4590"
+        }
+      ]
+    },
+    {
+      "id": "sous-marin-koursk",
+      "date": "2000-08-12",
+      "title": "Naufrage du sous-marin nucléaire russe Koursk",
+      "summary": "Le sous-marin coule en mer de Barents après des explosions à bord ; ses 118 membres d'équipage périssent.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/K-141_Koursk"
+        }
+      ]
+    },
+    {
+      "id": "declaration-du-millenaire",
+      "date": "2000-09-08",
+      "title": "L'ONU adopte la Déclaration du millénaire",
+      "summary": "Les chefs d'État et de gouvernement fixent des objectifs à l'horizon 2015, dont la réduction de moitié de l'extrême pauvreté, qui deviendront les Objectifs du millénaire pour le développement.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Objectifs_du_mill%C3%A9naire_pour_le_d%C3%A9veloppement"
+        }
+      ]
+    },
+    {
+      "id": "seconde-intifada",
+      "date": "2000-09-28",
+      "title": "Début de la seconde Intifada",
+      "summary": "Après la visite d'Ariel Sharon sur l'esplanade des Mosquées, un nouveau soulèvement palestinien éclate ; les violences font plusieurs milliers de morts palestiniens et israéliens en quatre ans.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Seconde_Intifada"
+        }
+      ]
+    },
+    {
+      "id": "premier-equipage-iss",
+      "date": "2000-11-02",
+      "title": "Le premier équipage permanent s'installe dans la Station spatiale internationale",
+      "summary": "L'Américain William Shepherd et les Russes Iouri Guidzenko et Sergueï Krikaliov ouvrent une présence humaine continue en orbite.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_1"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "protocole-carthagene",
+      "title": "Protocole de Carthagène sur la prévention des risques biotechnologiques",
+      "summary": "Adopté à Montréal dans le cadre de la Convention sur la diversité biologique, il encadre les mouvements transfrontières d'organismes vivants modifiés.",
+      "adopted_on": "2000-01-29",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Protocole de Carthagène sur la prévention des risques biotechnologiques",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_de_Carthag%C3%A8ne_sur_la_pr%C3%A9vention_des_risques_biotechnologiques"
+        }
+      ]
+    },
+    {
+      "id": "convention-palerme",
+      "title": "Convention des Nations unies contre la criminalité transnationale organisée",
+      "summary": "Adoptée par l'Assemblée générale, la convention dite de Palerme et ses protocoles visent notamment la traite des êtres humains et le trafic de migrants.",
+      "adopted_on": "2000-11-15",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention des Nations unies contre la criminalité transnationale organisée",
+          "url": "https://fr.wikipedia.org/wiki/Convention_des_Nations_unies_contre_la_criminalit%C3%A9_transnationale_organis%C3%A9e"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2000",
+      "label": "Croissance du PIB mondial",
+      "value": 4.6,
+      "unit": "%",
+      "previous": 3.6,
+      "change": 1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2000",
+      "label": "Population mondiale",
+      "value": 6.162,
+      "unit": "milliards",
+      "previous": 6.078,
+      "change": 1.37,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "poutine-elu-2000",
+      "date": "2000-03-26",
+      "kind": "election",
+      "title": "Vladimir Poutine élu président de la Russie",
+      "summary": "Président par intérim depuis la démission de Boris Eltsine, il est élu dès le premier tour.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle russe de 2000",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_russe_de_2000"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-us-2000",
+      "date": "2000-12-12",
+      "kind": "election",
+      "title": "La Cour suprême tranche l'élection présidentielle américaine en faveur de George W. Bush",
+      "summary": "Après des semaines de recomptage contesté en Floride, la décision Bush v. Gore met fin aux recomptages ; George W. Bush l'emporte au collège électoral, bien qu'Al Gore ait obtenu davantage de voix au niveau national.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 2000",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_2000"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "seconde-intifada",
+    "bulle-internet",
+    "genome-humain-premiere-ebauche"
+  ]
+}

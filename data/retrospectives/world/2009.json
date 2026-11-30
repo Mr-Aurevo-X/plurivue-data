@@ -1,0 +1,184 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2009,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2009",
+  "moments": [
+    {
+      "id": "bitcoin",
+      "date": "2009-01-03",
+      "title": "Création du premier bloc de Bitcoin",
+      "summary": "La personne ou le groupe signant Satoshi Nakamoto lance le réseau de la première cryptomonnaie décentralisée.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bitcoin"
+        }
+      ]
+    },
+    {
+      "id": "fin-guerre-sri-lanka",
+      "date": "2009-05-18",
+      "title": "Fin de la guerre civile au Sri Lanka",
+      "summary": "L'armée sri-lankaise écrase les Tigres de libération de l'Eelam tamoul ; l'ONU estime que des dizaines de milliers de civils ont été tués lors de la phase finale.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_civile_du_Sri_Lanka"
+        }
+      ]
+    },
+    {
+      "id": "pandemie-h1n1",
+      "date": "2009-06-11",
+      "title": "L'OMS déclare la pandémie de grippe A (H1N1)",
+      "summary": "Apparu au Mexique et aux États-Unis au printemps, le virus se répand mondialement ; l'OMS déclare la fin de la pandémie en août 2010.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pand%C3%A9mie_de_grippe_A_(H1N1)_de_2009"
+        }
+      ]
+    },
+    {
+      "id": "manifestations-iran-2009",
+      "date": "2009-06-13",
+      "title": "Manifestations massives après la réélection contestée d'Ahmadinejad",
+      "summary": "L'opposition dénonce des fraudes ; le « mouvement vert » est réprimé, faisant des dizaines de morts selon les opposants.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Soul%C3%A8vement_post%C3%A9lectoral_de_2009_en_Iran"
+        }
+      ]
+    },
+    {
+      "id": "crise-dette-grecque",
+      "date": "2009-10-20",
+      "title": "La Grèce révèle un déficit bien plus élevé qu'annoncé",
+      "summary": "Le nouveau gouvernement révise fortement à la hausse le déficit public, point de départ de la crise de la dette dans la zone euro.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_de_la_dette_publique_grecque"
+        }
+      ]
+    },
+    {
+      "id": "intox-climategate",
+      "date": "2009-11-19",
+      "title": "« Climategate » : des courriels piratés utilisés pour mettre en doute le réchauffement",
+      "summary": "Des courriels de chercheurs de l'université d'East Anglia sont diffusés et présentés comme la preuve d'une manipulation des données climatiques. Plusieurs enquêtes indépendantes au Royaume-Uni et aux États-Unis concluent à l'absence de fraude ou de manipulation scientifique.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Incident_des_courriels_du_Climatic_Research_Unit"
+        }
+      ]
+    },
+    {
+      "id": "cop15-copenhague",
+      "date": "2009-12-19",
+      "title": "La conférence de Copenhague sur le climat se termine sur un accord minimal",
+      "summary": "La COP15 se contente de « prendre note » d'un accord politique non contraignant visant à limiter le réchauffement à 2 °C, sans objectifs chiffrés de réduction des émissions.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Copenhague_de_2009_sur_le_climat"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "lisbonne-entree-vigueur",
+      "title": "Entrée en vigueur du traité de Lisbonne",
+      "summary": "Le traité crée une présidence stable du Conseil européen, un haut représentant pour les affaires étrangères et rend la Charte des droits fondamentaux juridiquement contraignante.",
+      "adopted_on": "2009-12-01",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité de Lisbonne",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Lisbonne"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2009",
+      "label": "Croissance du PIB mondial",
+      "value": -1.3,
+      "unit": "%",
+      "previous": 2.1,
+      "change": -3.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2009",
+      "label": "Population mondiale",
+      "value": 6.916,
+      "unit": "milliards",
+      "previous": 6.83,
+      "change": 1.26,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "investiture-obama",
+      "date": "2009-01-20",
+      "kind": "government",
+      "title": "Barack Obama devient président des États-Unis",
+      "summary": "Il prête serment au Capitole en pleine récession mondiale.",
+      "sources": [
+        {
+          "label": "Wikipédia : Barack Obama",
+          "url": "https://fr.wikipedia.org/wiki/Barack_Obama"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "pandemie-h1n1",
+    "crise-dette-grecque",
+    "cop15-copenhague"
+  ]
+}

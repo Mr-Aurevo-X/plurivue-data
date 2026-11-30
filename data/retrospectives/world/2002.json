@@ -1,0 +1,199 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2002,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2002",
+  "moments": [
+    {
+      "id": "euro-fiduciaire",
+      "date": "2002-01-01",
+      "title": "Les billets et pièces en euros entrent en circulation",
+      "summary": "Douze pays de l'Union européenne remplacent leurs monnaies nationales par l'euro fiduciaire, la plus vaste opération de changement de monnaie de l'histoire.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Euro"
+        }
+      ]
+    },
+    {
+      "id": "fin-guerre-civile-angola",
+      "date": "2002-04-04",
+      "title": "Fin de la guerre civile en Angola",
+      "summary": "Six semaines après la mort du chef de l'UNITA Jonas Savimbi, un cessez-le-feu met fin à 27 ans de guerre civile.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_civile_angolaise"
+        }
+      ]
+    },
+    {
+      "id": "independance-timor-oriental",
+      "date": "2002-05-20",
+      "title": "Le Timor oriental devient indépendant",
+      "summary": "Après deux ans et demi d'administration onusienne, le pays devient le premier nouvel État souverain du XXIe siècle.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Timor_oriental"
+        }
+      ]
+    },
+    {
+      "id": "cpi-entree-en-vigueur",
+      "date": "2002-07-01",
+      "title": "Entrée en vigueur du Statut de Rome : naissance de la Cour pénale internationale",
+      "summary": "Après la 60e ratification, la CPI devient compétente pour les crimes commis à partir de cette date ; plusieurs grandes puissances, dont les États-Unis, la Chine et la Russie, n'en sont pas membres.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cour_p%C3%A9nale_internationale"
+        }
+      ]
+    },
+    {
+      "id": "union-africaine",
+      "date": "2002-07-09",
+      "title": "Lancement de l'Union africaine",
+      "summary": "L'Union africaine remplace l'Organisation de l'unité africaine lors d'un sommet à Durban.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Union_africaine"
+        }
+      ]
+    },
+    {
+      "id": "attentats-bali",
+      "date": "2002-10-12",
+      "title": "Attentats de Bali",
+      "summary": "Des explosions revendiquées par le groupe islamiste Jemaah Islamiyah tuent 202 personnes, dont de nombreux touristes australiens, dans des discothèques de Kuta.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_de_Bali_du_12_octobre_2002"
+        }
+      ]
+    },
+    {
+      "id": "resolution-1441",
+      "date": "2002-11-08",
+      "title": "Le Conseil de sécurité adopte la résolution 1441 sur l'Irak",
+      "summary": "Adoptée à l'unanimité, elle offre à l'Irak « une dernière chance » de se conformer à ses obligations de désarmement et organise le retour des inspecteurs.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9solution_1441_du_Conseil_de_s%C3%A9curit%C3%A9_des_Nations_unies"
+        }
+      ]
+    },
+    {
+      "id": "debut-sras",
+      "date": "2002-11-16",
+      "title": "Premiers cas d'une pneumonie atypique dans le Guangdong",
+      "summary": "Les premiers cas de ce qui sera identifié comme le syndrome respiratoire aigu sévère (SRAS) apparaissent dans le sud de la Chine ; l'épidémie devient internationale en 2003.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Syndrome_respiratoire_aigu_s%C3%A9v%C3%A8re"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2002",
+      "label": "Croissance du PIB mondial",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 2.0,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2002",
+      "label": "Population mondiale",
+      "value": 6.327,
+      "unit": "milliards",
+      "previous": 6.245,
+      "change": 1.32,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-france-2002",
+      "date": "2002-05-05",
+      "kind": "election",
+      "title": "Jacques Chirac réélu face à Jean-Marie Le Pen",
+      "summary": "La qualification du candidat d'extrême droite au second tour provoque une forte mobilisation ; Jacques Chirac l'emporte avec 82 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle française de 2002",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2002"
+        }
+      ]
+    },
+    {
+      "id": "lula-elu-2002",
+      "date": "2002-10-27",
+      "kind": "election",
+      "title": "Lula élu président du Brésil",
+      "summary": "L'ancien syndicaliste du Parti des travailleurs remporte le second tour avec 61 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle brésilienne de 2002",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_br%C3%A9silienne_de_2002"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "euro-fiduciaire",
+    "cpi-entree-en-vigueur",
+    "resolution-1441"
+  ]
+}

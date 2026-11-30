@@ -1,0 +1,181 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2008,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2008",
+  "moments": [
+    {
+      "id": "independance-kosovo",
+      "date": "2008-02-17",
+      "title": "Le Kosovo proclame son indépendance",
+      "summary": "Reconnue par les États-Unis et une majorité de pays de l'UE, l'indépendance est rejetée par la Serbie et la Russie ; la Cour internationale de justice jugera en 2010 qu'elle ne viole pas le droit international.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ind%C3%A9pendance_du_Kosovo"
+        }
+      ]
+    },
+    {
+      "id": "cyclone-nargis",
+      "date": "2008-05-02",
+      "title": "Le cyclone Nargis dévaste la Birmanie",
+      "summary": "Le cyclone fait environ 140 000 morts et disparus dans le delta de l'Irrawaddy ; la junte freine dans un premier temps l'aide internationale.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cyclone_Nargis"
+        }
+      ]
+    },
+    {
+      "id": "seisme-sichuan",
+      "date": "2008-05-12",
+      "title": "Séisme dans le Sichuan en Chine",
+      "summary": "Le tremblement de terre de magnitude 7,9 fait près de 70 000 morts et environ 18 000 disparus.",
+      "category": "catastrophes",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_2008_au_Sichuan"
+        }
+      ]
+    },
+    {
+      "id": "guerre-russo-georgienne",
+      "date": "2008-08-08",
+      "title": "Guerre entre la Russie et la Géorgie",
+      "summary": "Après une offensive géorgienne en Ossétie du Sud, la Russie intervient militairement ; un cessez-le-feu négocié par l'UE intervient le 12 août et Moscou reconnaît l'Abkhazie et l'Ossétie du Sud.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_russo-g%C3%A9orgienne"
+        }
+      ]
+    },
+    {
+      "id": "faillite-lehman-brothers",
+      "date": "2008-09-15",
+      "title": "Faillite de Lehman Brothers, la crise financière devient mondiale",
+      "summary": "La faillite de la banque d'affaires américaine provoque une panique sur les marchés ; gouvernements et banques centrales lancent des plans de sauvetage massifs et le G20 se réunit pour la première fois au niveau des chefs d'État en novembre.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Lehman_Brothers"
+        }
+      ]
+    },
+    {
+      "id": "attentats-bombay",
+      "date": "2008-11-26",
+      "title": "Attentats de Bombay",
+      "summary": "Dix assaillants venus du Pakistan, liés au groupe Lashkar-e-Toiba, attaquent hôtels, gare et centre juif pendant trois jours : 166 morts.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attaques_%C3%A0_Bombay_du_26_au_29_novembre_2008"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-armes-sous-munitions",
+      "title": "Convention sur les armes à sous-munitions",
+      "summary": "Adoptée à Dublin par 107 États, elle interdit l'emploi, la production, le stockage et le transfert des armes à sous-munitions.",
+      "adopted_on": "2008-05-30",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention sur les armes à sous-munitions",
+          "url": "https://fr.wikipedia.org/wiki/Convention_sur_les_armes_%C3%A0_sous-munitions"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2008",
+      "label": "Croissance du PIB mondial",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 4.4,
+      "change": -2.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2008",
+      "label": "Population mondiale",
+      "value": 6.83,
+      "unit": "milliards",
+      "previous": 6.744,
+      "change": 1.28,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "medvedev-elu",
+      "date": "2008-03-02",
+      "kind": "election",
+      "title": "Dmitri Medvedev élu président de la Russie",
+      "summary": "Désigné par Vladimir Poutine, qui devient son Premier ministre, il remporte le scrutin dès le premier tour.",
+      "sources": [
+        {
+          "label": "Wikipédia : Dmitri Medvedev",
+          "url": "https://fr.wikipedia.org/wiki/Dmitri_Medvedev"
+        }
+      ]
+    },
+    {
+      "id": "obama-elu",
+      "date": "2008-11-04",
+      "kind": "election",
+      "title": "Barack Obama élu président des États-Unis",
+      "summary": "Le sénateur démocrate de l'Illinois bat le républicain John McCain et devient le premier président afro-américain.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 2008",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_2008"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "faillite-lehman-brothers",
+    "guerre-russo-georgienne",
+    "seisme-sichuan"
+  ]
+}

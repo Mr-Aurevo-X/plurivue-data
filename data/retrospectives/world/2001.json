@@ -1,0 +1,197 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2001,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2001",
+  "moments": [
+    {
+      "id": "lancement-wikipedia",
+      "date": "2001-01-15",
+      "title": "Lancement de Wikipédia",
+      "summary": "Jimmy Wales et Larry Sanger lancent une encyclopédie en ligne librement modifiable, qui deviendra l'un des sites les plus consultés au monde.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia"
+        }
+      ]
+    },
+    {
+      "id": "attentats-11-septembre",
+      "date": "2001-09-11",
+      "title": "Attentats du 11 septembre aux États-Unis",
+      "summary": "Dix-neuf membres d'al-Qaïda détournent quatre avions de ligne et les précipitent sur les tours du World Trade Center et le Pentagone ; le quatrième s'écrase en Pennsylvanie. Près de 3 000 personnes sont tuées.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001"
+        }
+      ]
+    },
+    {
+      "id": "intox-complot-11-septembre",
+      "date": "2001-09-11",
+      "title": "Théories du complot sur le 11 septembre : démenties par les enquêtes",
+      "summary": "Dans les mois qui suivent, des théories attribuent les attentats au gouvernement américain ou évoquent une « démolition contrôlée » des tours. La commission d'enquête du Congrès et les rapports de l'institut américain des normes (NIST) concluent à des attentats d'al-Qaïda et expliquent l'effondrement par les impacts et les incendies.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ories_du_complot_%C3%A0_propos_des_attentats_du_11_septembre_2001"
+        }
+      ]
+    },
+    {
+      "id": "guerre-afghanistan-2001",
+      "date": "2001-10-07",
+      "title": "Les États-Unis et leurs alliés lancent une guerre en Afghanistan",
+      "summary": "Après le refus des talibans de livrer Oussama ben Laden, une coalition menée par les États-Unis lance des frappes ; le régime taliban tombe en décembre.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Afghanistan_(2001-2021)"
+        }
+      ]
+    },
+    {
+      "id": "cycle-de-doha",
+      "date": "2001-11-14",
+      "title": "L'OMC lance le cycle de Doha",
+      "summary": "Les membres de l'OMC ouvrent un cycle de négociations commerciales centré sur le développement et adoptent une déclaration sur l'accès aux médicaments face aux brevets.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cycle_de_Doha"
+        }
+      ]
+    },
+    {
+      "id": "chine-adhere-omc",
+      "date": "2001-12-11",
+      "title": "La Chine adhère à l'Organisation mondiale du commerce",
+      "summary": "Après quinze ans de négociations, l'entrée de la Chine dans l'OMC accélère son intégration à l'économie mondiale.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce"
+        }
+      ]
+    },
+    {
+      "id": "crise-argentine",
+      "date": "2001-12-20",
+      "title": "La crise argentine fait tomber le président De la Rúa",
+      "summary": "Gel des dépôts bancaires, émeutes et dizaines de morts : le président Fernando de la Rúa démissionne et l'Argentine se déclare quelques jours plus tard en défaut de paiement.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_%C3%A9conomique_argentine"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-stockholm-pop",
+      "title": "Convention de Stockholm sur les polluants organiques persistants",
+      "summary": "Elle vise l'élimination ou la restriction de substances chimiques toxiques et persistantes comme certains pesticides et les PCB.",
+      "adopted_on": "2001-05-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention de Stockholm sur les polluants organiques persistants",
+          "url": "https://fr.wikipedia.org/wiki/Convention_de_Stockholm_sur_les_polluants_organiques_persistants"
+        }
+      ]
+    },
+    {
+      "id": "convention-budapest-cybercriminalite",
+      "title": "Convention de Budapest sur la cybercriminalité",
+      "summary": "Premier traité international sur les infractions commises via Internet, adopté au Conseil de l'Europe et ouvert à des États non européens.",
+      "adopted_on": "2001-11-23",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention sur la cybercriminalité",
+          "url": "https://fr.wikipedia.org/wiki/Convention_sur_la_cybercriminalit%C3%A9"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2001",
+      "label": "Croissance du PIB mondial",
+      "value": 2.0,
+      "unit": "%",
+      "previous": 4.6,
+      "change": -2.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2001",
+      "label": "Population mondiale",
+      "value": 6.245,
+      "unit": "milliards",
+      "previous": 6.162,
+      "change": 1.35,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "investiture-bush",
+      "date": "2001-01-20",
+      "kind": "government",
+      "title": "George W. Bush devient président des États-Unis",
+      "summary": "Le républicain prête serment après l'élection disputée de novembre 2000.",
+      "sources": [
+        {
+          "label": "Wikipédia : George W. Bush",
+          "url": "https://fr.wikipedia.org/wiki/George_W._Bush"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "attentats-11-septembre",
+    "guerre-afghanistan-2001",
+    "chine-adhere-omc"
+  ]
+}

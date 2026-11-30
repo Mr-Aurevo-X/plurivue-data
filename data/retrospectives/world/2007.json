@@ -1,0 +1,178 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2007,
+  "generated_at": "2026-12-01T00:40:23+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2007",
+  "moments": [
+    {
+      "id": "presentation-iphone",
+      "date": "2007-01-09",
+      "title": "Apple présente l'iPhone",
+      "summary": "Steve Jobs dévoile un téléphone à écran tactile qui popularise le smartphone et l'économie des applications mobiles.",
+      "category": "technologie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/iPhone"
+        }
+      ]
+    },
+    {
+      "id": "crise-subprimes",
+      "date": "2007-08-09",
+      "title": "La crise des subprimes gagne les marchés financiers",
+      "summary": "BNP Paribas gèle trois fonds exposés aux crédits hypothécaires américains à risque ; la Banque centrale européenne injecte des liquidités d'urgence. La crise débouchera sur la crise financière mondiale de 2008.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_des_subprimes"
+        }
+      ]
+    },
+    {
+      "id": "declaration-peuples-autochtones",
+      "date": "2007-09-13",
+      "title": "L'ONU adopte la Déclaration sur les droits des peuples autochtones",
+      "summary": "Adoptée par 144 voix contre 4 (Australie, Canada, États-Unis, Nouvelle-Zélande), elle reconnaît notamment le droit à l'autodétermination et aux terres traditionnelles.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_des_Nations_unies_sur_les_droits_des_peuples_autochtones"
+        }
+      ]
+    },
+    {
+      "id": "nobel-paix-giec-gore",
+      "date": "2007-10-12",
+      "title": "Le Nobel de la paix récompense le GIEC et Al Gore",
+      "summary": "Le prix distingue leurs efforts pour diffuser les connaissances sur le changement climatique d'origine humaine, l'année du quatrième rapport d'évaluation du GIEC.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "NobelPrize.org",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/peace/2007/summary/"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-benazir-bhutto",
+      "date": "2007-12-27",
+      "title": "Benazir Bhutto est assassinée au Pakistan",
+      "summary": "L'ancienne Première ministre est tuée lors d'un attentat à Rawalpindi, en pleine campagne électorale.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Assassinat_de_Benazir_Bhutto"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-lisbonne",
+      "title": "Traité de Lisbonne",
+      "summary": "Signé par les 27 États membres, il réforme les institutions de l'Union européenne après l'échec de la Constitution européenne. Il entre en vigueur le 1er décembre 2009.",
+      "adopted_on": "2007-12-13",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité de Lisbonne",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Lisbonne"
+        }
+      ]
+    },
+    {
+      "id": "dnudpa",
+      "title": "Déclaration des Nations unies sur les droits des peuples autochtones",
+      "summary": "Texte non contraignant adopté par l'Assemblée générale, devenu une référence pour les droits des peuples autochtones.",
+      "adopted_on": "2007-09-13",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Déclaration des Nations unies sur les droits des peuples autochtones",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_des_Nations_unies_sur_les_droits_des_peuples_autochtones"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2007",
+      "label": "Croissance du PIB mondial",
+      "value": 4.4,
+      "unit": "%",
+      "previous": 4.5,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2007",
+      "label": "Population mondiale",
+      "value": 6.744,
+      "unit": "milliards",
+      "previous": 6.66,
+      "change": 1.27,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "sarkozy-elu",
+      "date": "2007-05-06",
+      "kind": "election",
+      "title": "Nicolas Sarkozy élu président de la République française",
+      "summary": "Il bat la socialiste Ségolène Royal au second tour.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle française de 2007",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2007"
+        }
+      ]
+    },
+    {
+      "id": "gordon-brown",
+      "date": "2007-06-27",
+      "kind": "government",
+      "title": "Gordon Brown succède à Tony Blair au Royaume-Uni",
+      "summary": "Le chancelier de l'Échiquier devient Premier ministre après dix ans de gouvernement Blair.",
+      "sources": [
+        {
+          "label": "Wikipédia : Gordon Brown",
+          "url": "https://fr.wikipedia.org/wiki/Gordon_Brown"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "crise-subprimes",
+    "presentation-iphone",
+    "nobel-paix-giec-gore"
+  ]
+}
