@@ -1,0 +1,225 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2003,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2003",
+  "moments": [
+    {
+      "id": "sortie-nucleaire",
+      "date": "2003-01-31",
+      "title": "Loi sur la sortie progressive du nucléaire",
+      "summary": "La loi du 31 janvier 2003 interdit la construction de nouvelles centrales nucléaires et prévoit l'arrêt des réacteurs existants 40 ans après leur mise en service. Plusieurs prolongations ont depuis modifié ce calendrier.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Économie",
+          "language": "fr",
+          "url": "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/nucleaire/base-legale-de-la-sortie-du"
+        },
+        {
+          "outlet": "Moniteur belge (etaamb)",
+          "language": "fr",
+          "url": "https://etaamb.openjustice.be/fr/loi-du-31-janvier-2003_n2003011096.html"
+        }
+      ]
+    },
+    {
+      "id": "elections-2003",
+      "date": "2003-05-18",
+      "title": "Élections fédérales : victoire des libéraux et des socialistes, défaite des écologistes",
+      "summary": "Aux élections du 18 mai 2003, le VLD et le PS obtiennent chacun 25 sièges sur 150, devant le MR (24) et le sp.a-spirit (23). Agalev perd tous ses sièges et Ecolo tombe à 4. Le Vlaams Blok obtient 18 sièges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/166476"
+        }
+      ]
+    },
+    {
+      "id": "mariage-meme-sexe",
+      "date": "2003-06-01",
+      "title": "Le mariage entre personnes de même sexe entre en vigueur",
+      "summary": "La loi du 13 février 2003 ouvre le mariage civil aux couples de même sexe ; elle entre en vigueur le 1er juin 2003. La Belgique est le deuxième pays au monde à le permettre, après les Pays-Bas. L'adoption reste alors exclue.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Justel, SPF Justice",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2003/02/13/2003009163/justel"
+        },
+        {
+          "outlet": "Sénat, question écrite 4-6598",
+          "language": "fr",
+          "url": "https://www.senaat.be/www/?LANG=fr&LEG=4&MIval=Vragen%2FSchriftelijkeVraag&NR=6598"
+        }
+      ]
+    },
+    {
+      "id": "verhofstadt-ii",
+      "date": "2003-07-12",
+      "title": "Le gouvernement Verhofstadt II prête serment",
+      "summary": "Le 12 juillet 2003, Guy Verhofstadt (VLD) forme une coalition « violette » de libéraux et socialistes, sans les écologistes.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/verhofstadtii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-sortie-nucleaire",
+      "title": "Loi du 31 janvier 2003 sur la sortie progressive de l'énergie nucléaire",
+      "summary": "Interdit toute nouvelle centrale nucléaire de production d'électricité et fixe la désactivation des centrales 40 ans après leur mise en service industrielle.",
+      "adopted_on": "2003-01-31",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SPF Économie",
+          "url": "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/nucleaire/base-legale-de-la-sortie-du"
+        },
+        {
+          "label": "Moniteur belge (etaamb)",
+          "url": "https://etaamb.openjustice.be/fr/loi-du-31-janvier-2003_n2003011096.html"
+        }
+      ]
+    },
+    {
+      "id": "loi-mariage-meme-sexe",
+      "title": "Loi du 13 février 2003 ouvrant le mariage à des personnes de même sexe",
+      "summary": "Modifie le Code civil : deux personnes de sexe différent ou de même sexe peuvent contracter mariage. Entrée en vigueur le 1er juin 2003.",
+      "adopted_on": "2003-02-13",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, SPF Justice",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2003/02/13/2003009163/justel"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2004",
+      "value": 10396421,
+      "unit": "habitants",
+      "previous": 10355844,
+      "change": 40577,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.5,
+      "unit": "%",
+      "previous": 1.5,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.2,
+      "unit": "%",
+      "previous": 7.5,
+      "change": 0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.0,
+      "unit": "%",
+      "previous": 1.7,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 101.8,
+      "unit": "% du PIB",
+      "previous": 105.6,
+      "change": -3.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -1.9,
+      "unit": "% du PIB",
+      "previous": 0.0,
+      "change": -1.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-2003",
+      "date": "2003-05-18",
+      "kind": "election",
+      "title": "Élections législatives fédérales du 18 mai 2003",
+      "summary": "VLD et PS : 25 sièges chacun ; MR : 24 ; sp.a-spirit : 23 ; CD&V : 21 ; Vlaams Blok : 18 ; cdH : 8 ; Ecolo : 4 ; Agalev : 0.",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre 2003",
+          "url": "https://resultatselection.belgium.be/fr/election-results/166476"
+        }
+      ]
+    },
+    {
+      "id": "verhofstadt-ii",
+      "date": "2003-07-12",
+      "kind": "government",
+      "title": "Gouvernement Verhofstadt II (VLD, MR, PS, sp.a-spirit)",
+      "summary": "Coalition libérale-socialiste en fonction du 12 juillet 2003 au 21 décembre 2007.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/verhofstadtii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-2003",
+    "mariage-meme-sexe",
+    "sortie-nucleaire"
+  ]
+}

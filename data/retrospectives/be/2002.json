@@ -1,0 +1,169 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2002,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2002",
+  "moments": [
+    {
+      "id": "euro-fiduciaire",
+      "date": "2002-01-01",
+      "title": "Les billets et pièces en euros remplacent le franc belge",
+      "summary": "Le 1er janvier 2002, les billets et pièces en euros deviennent la monnaie légale en Belgique et dans onze autres pays de l'UE. Le franc belge disparaît après 170 ans d'existence.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    },
+    {
+      "id": "sn-brussels",
+      "date": "2002-02-15",
+      "title": "Premier vol de SN Brussels Airlines, héritière de la Sabena",
+      "summary": "Trois mois après la faillite de la Sabena, SN Brussels Airlines effectue son premier vol le 15 février 2002, de Brussels Airport vers Genève. La compagnie deviendra Brussels Airlines en 2007.",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Brussels Airlines",
+          "language": "fr",
+          "url": "https://press.brusselsairlines.com/brussels-airlines-celebre-son-quinzieme-anniversaire"
+        },
+        {
+          "outlet": "Air Journal",
+          "language": "fr",
+          "url": "https://www.air-journal.fr/2017-02-19-brussels-airlines-souffle-ses-15-bougies-5177393.html"
+        }
+      ]
+    },
+    {
+      "id": "vote-euthanasie",
+      "date": "2002-05-16",
+      "title": "La Chambre adopte la loi sur l'euthanasie",
+      "summary": "Le 16 mai 2002, la Chambre adopte par 86 voix contre 51 et 10 abstentions la loi relative à l'euthanasie, déjà votée au Sénat. La Belgique devient l'un des premiers pays au monde à encadrer l'euthanasie.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Chambre des représentants",
+          "language": "fr",
+          "url": "https://www.dekamer.be/kvvcr/pdf_sections/pri/euthanasie/vote.pdf"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2002/05/16/cette-loi-est-une-reponse-pas-la-reponse-4FCJKR2RT5AXZGEUZX3DPFG6Q4/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-euthanasie",
+      "title": "Loi du 28 mai 2002 relative à l'euthanasie",
+      "summary": "Dépénalise l'euthanasie pratiquée par un médecin à la demande volontaire, réfléchie et répétée d'un patient majeur en situation médicale sans issue, avec consultation d'un autre médecin et contrôle par une commission.",
+      "adopted_on": "2002-05-28",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, SPF Justice",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2002/05/28/2002009590/justel"
+        },
+        {
+          "label": "Chambre, dossier 50K1488",
+          "url": "https://www.dekamer.be/FLWB/html/50/F/50K1488.html"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2003",
+      "value": 10355844,
+      "unit": "habitants",
+      "previous": 10309725,
+      "change": 46119,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.5,
+      "unit": "%",
+      "previous": 2.4,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.5,
+      "unit": "%",
+      "previous": 6.6,
+      "change": 0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.7,
+      "unit": "%",
+      "previous": 1.1,
+      "change": 0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 105.6,
+      "unit": "% du PIB",
+      "previous": 108.5,
+      "change": -2.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": 0.0,
+      "unit": "% du PIB",
+      "previous": 0.2,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "euro-fiduciaire",
+    "vote-euthanasie",
+    "sn-brussels"
+  ]
+}

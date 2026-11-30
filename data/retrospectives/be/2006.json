@@ -1,0 +1,156 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2006,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2006",
+  "moments": [
+    {
+      "id": "joe-van-holsbeeck",
+      "date": "2006-04-23",
+      "title": "Marche blanche pour Joe Van Holsbeeck",
+      "summary": "Le 12 avril 2006, Joe Van Holsbeeck, 17 ans, est tué à coups de couteau près de la gare Centrale de Bruxelles pour son lecteur MP3. Le 23 avril, une marche silencieuse rassemble environ 80 000 personnes dans la capitale.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Dépêche",
+          "language": "fr",
+          "url": "https://www.ladepeche.fr/article/2006/04/24/44756-belgique-une-marche-contre-une-mort-pour-un-baladeur.html"
+        },
+        {
+          "outlet": "Courrier international",
+          "language": "fr",
+          "url": "https://www.courrierinternational.com/breve/2006/04/24/80-000-belges-dans-la-rue"
+        }
+      ]
+    },
+    {
+      "id": "van-themsche",
+      "date": "2006-05-11",
+      "title": "Meurtres racistes à Anvers",
+      "summary": "Le 11 mai 2006, Hans Van Themsche tue à Anvers Oulematou Niangadou, une nounou malienne, et la fillette de deux ans dont elle avait la garde, et blesse grièvement une femme d'origine turque. Il sera condamné à la perpétuité en octobre 2007.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2007/10/12/la-perpetuite-pour-hans-van-themsche-DRTVLYLALVDUTJF6Z3QELXW34U/"
+        },
+        {
+          "outlet": "RTS",
+          "language": "fr",
+          "url": "https://www.rts.ch/info/monde/1111864-belgique-perpetuite-pour-un-crime-raciste.html"
+        }
+      ]
+    },
+    {
+      "id": "bye-bye-belgium",
+      "date": "2006-12-13",
+      "title": "« Bye Bye Belgium » : la RTBF simule l'indépendance de la Flandre",
+      "summary": "Le 13 décembre 2006, la RTBF interrompt ses programmes pour un faux journal annonçant la sécession de la Flandre. Beaucoup de téléspectateurs y croient avant l'affichage de la mention « Ceci est une fiction ». L'émission provoque un scandale et un vaste débat sur l'avenir du pays.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/bye-bye-belgium-en-2006-le-docu-fiction-de-la-rtbf-creait-un-electrochoc-9479103"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2006/12/14/la-rtbf-lache-une-bombe-N443E54AYFEMXJQO3QUFXKJEPY/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2007",
+      "value": 10584534,
+      "unit": "habitants",
+      "previous": 10511382,
+      "change": 73152,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 2.5,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.3,
+      "unit": "%",
+      "previous": 8.5,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.6,
+      "unit": "%",
+      "previous": 2.3,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 91.5,
+      "unit": "% du PIB",
+      "previous": 95.2,
+      "change": -3.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": 0.2,
+      "unit": "% du PIB",
+      "previous": -2.7,
+      "change": 2.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "joe-van-holsbeeck",
+    "van-themsche",
+    "bye-bye-belgium"
+  ]
+}

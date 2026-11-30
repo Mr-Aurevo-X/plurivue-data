@@ -1,0 +1,170 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2004,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2004",
+  "moments": [
+    {
+      "id": "elargissement-2004",
+      "date": "2004-05-01",
+      "title": "Le grand élargissement : dix nouveaux pays",
+      "summary": "Le 1er mai 2004, Chypre, Malte et huit pays d'Europe centrale et orientale (Tchéquie, Estonie, Hongrie, Lettonie, Lituanie, Pologne, Slovaquie, Slovénie) rejoignent l'UE, qui passe à 25 membres.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        },
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/summary/the-2004-enlargement-the-challenge-of-a-25-member-eu.html"
+        }
+      ]
+    },
+    {
+      "id": "pe-2004",
+      "date": "2004-06-13",
+      "title": "Premières élections européennes à 25",
+      "summary": "Du 10 au 13 juin 2004, les citoyens de 25 pays élisent 732 députés. La participation moyenne tombe à 45,5 %, de 17 % en Slovaquie à près de 91 % en Belgique, où le vote est obligatoire.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement européen",
+          "language": "en",
+          "url": "https://www.europarl.europa.eu/elections2004/ep-election/sites/en/results1306/turnout_ep/index.html"
+        }
+      ]
+    },
+    {
+      "id": "constitution-signee",
+      "date": "2004-10-29",
+      "title": "Signature du traité constitutionnel à Rome",
+      "summary": "Le 29 octobre 2004, les 25 signent à Rome le traité établissant une Constitution pour l'Europe, issu des travaux de la Convention. Il ne sera jamais ratifié.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Assemblée nationale (France)",
+          "language": "fr",
+          "url": "https://www.assemblee-nationale.fr/europe/fiches-actualite/ratification.asp"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    },
+    {
+      "id": "commission-barroso",
+      "date": "2004-11-22",
+      "title": "La Commission Barroso entre en fonction",
+      "summary": "Approuvée le 18 novembre 2004 par le Parlement (449 voix contre 149), la Commission présidée par José Manuel Barroso prend ses fonctions le 22 novembre.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004D0064%2801%29"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2004",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 2.1,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2004",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 2.5,
+      "unit": "%",
+      "previous": 2.3,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2004",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 2.5,
+      "unit": "%",
+      "previous": 0.9,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2004",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 9.9,
+      "unit": "%",
+      "previous": 9.7,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a_h), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "pe-2004",
+      "date": "2004-06-13",
+      "kind": "election",
+      "title": "Élections au Parlement européen du 10 au 13 juin 2004",
+      "summary": "732 sièges dans 25 pays ; participation moyenne de 45,5 %.",
+      "sources": [
+        {
+          "label": "Parlement européen",
+          "url": "https://www.europarl.europa.eu/elections2004/ep-election/sites/en/results1306/turnout_ep/index.html"
+        }
+      ]
+    },
+    {
+      "id": "commission-barroso",
+      "date": "2004-11-22",
+      "kind": "government",
+      "title": "La Commission Barroso I prend ses fonctions",
+      "summary": "Investie par le Parlement le 18 novembre 2004, pour un mandat prévu jusqu'au 31 octobre 2009.",
+      "sources": [
+        {
+          "label": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004D0064%2801%29"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elargissement-2004",
+    "constitution-signee",
+    "pe-2004"
+  ]
+}

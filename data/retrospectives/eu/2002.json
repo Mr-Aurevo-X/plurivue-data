@@ -1,0 +1,122 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2002,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2002",
+  "moments": [
+    {
+      "id": "euro-fiduciaire",
+      "date": "2002-01-01",
+      "title": "Les billets et pièces en euros arrivent dans 12 pays",
+      "summary": "Le 1er janvier 2002, les billets et pièces en euros deviennent la monnaie légale dans 12 pays de l'UE. Les billets sont identiques partout ; les pièces ont une face commune et une face nationale.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    },
+    {
+      "id": "convention-avenir",
+      "date": "2002-02-28",
+      "title": "Séance inaugurale de la Convention sur l'avenir de l'Europe",
+      "summary": "Le 28 février 2002, la Convention convoquée à Laeken tient sa séance inaugurale à Bruxelles. Elle rédigera le projet de traité constitutionnel.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "fr",
+          "url": "https://www.cvce.eu/content/publication/2002/9/26/a76801d5-4bf0-4483-9000-e6df94b07a55/publishable_fr.pdf"
+        }
+      ]
+    },
+    {
+      "id": "copenhague-2002",
+      "date": "2002-12-13",
+      "title": "Copenhague : fin des négociations avec dix pays candidats",
+      "summary": "Les 12 et 13 décembre 2002, le Conseil européen de Copenhague conclut les négociations d'adhésion avec Chypre, l'Estonie, la Hongrie, la Lettonie, la Lituanie, Malte, la Pologne, la République tchèque, la Slovaquie et la Slovénie, pour une adhésion au 1er mai 2004.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "vie-publique.fr",
+          "language": "fr",
+          "url": "https://www.vie-publique.fr/discours/134120-conclusions-de-la-presidence-du-conseil-europeen-sur-lelargissement-de"
+        },
+        {
+          "outlet": "Assemblée nationale (France)",
+          "language": "fr",
+          "url": "https://www.assemblee-nationale.fr/europe/conseil-copenhague.asp"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2002",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 2.3,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2002",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 3.6,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2002",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 1.0,
+      "unit": "%",
+      "previous": 2.1,
+      "change": -1.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2002",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 9.6,
+      "unit": "%",
+      "previous": 9.3,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a_h), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "euro-fiduciaire",
+    "copenhague-2002",
+    "convention-avenir"
+  ]
+}

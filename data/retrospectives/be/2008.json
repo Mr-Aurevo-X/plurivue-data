@@ -1,0 +1,183 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2008,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2008",
+  "moments": [
+    {
+      "id": "leterme-i",
+      "date": "2008-03-20",
+      "title": "Le gouvernement Leterme I prête serment après neuf mois de crise",
+      "summary": "Le 20 mars 2008, Yves Leterme (CD&V) et son gouvernement de cinq partis prêtent serment au château de Laeken, plus de neuf mois après les élections de juin 2007.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Les Echos",
+          "language": "fr",
+          "url": "https://www.lesechos.fr/2008/03/belgique-yves-leterme-nomme-premier-ministre-508733"
+        },
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/letermei"
+        }
+      ]
+    },
+    {
+      "id": "fortis-bnp",
+      "date": "2008-10-06",
+      "title": "Sauvetage de Fortis : la banque cédée à BNP Paribas",
+      "summary": "En pleine crise financière, l'État rachète pour 4,7 milliards d'euros la totalité de Fortis Banque Belgique, puis annonce le 6 octobre 2008 en céder 75 % à BNP Paribas en restant actionnaire minoritaire.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/fortis-vendue-au-groupe-francais-paribas-5191973"
+        },
+        {
+          "outlet": "Ageas",
+          "language": "en",
+          "url": "https://www.ageas.com/en/newsroom/fortis-confirms-sale-banking-and-belgian-insurance-activities"
+        }
+      ]
+    },
+    {
+      "id": "demission-leterme",
+      "date": "2008-12-19",
+      "title": "« Fortisgate » : Yves Leterme démissionne",
+      "summary": "Le 19 décembre 2008, soupçonné d'avoir fait pression sur la justice dans le dossier Fortis, le gouvernement Leterme présente sa démission, acceptée par le Roi le 22 décembre. Herman Van Rompuy prête serment le 30 décembre.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTS",
+          "language": "fr",
+          "url": "https://www.rts.ch/info/monde/1021316-belgique-demission-de-leterme-acceptee.html"
+        },
+        {
+          "outlet": "Encyclopædia Universalis",
+          "language": "fr",
+          "url": "https://www.universalis.fr/evenement/12-30-decembre-2008-demission-du-gouvernement-d-yves-leterme/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2009",
+      "value": 10753080,
+      "unit": "habitants",
+      "previous": 10666866,
+      "change": 86214,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 4.5,
+      "unit": "%",
+      "previous": 1.8,
+      "change": 2.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.0,
+      "unit": "%",
+      "previous": 7.5,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.4,
+      "unit": "%",
+      "previous": 3.7,
+      "change": -3.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 93.2,
+      "unit": "% du PIB",
+      "previous": 87.5,
+      "change": 5.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -1.1,
+      "unit": "% du PIB",
+      "previous": 0.1,
+      "change": -1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "leterme-i",
+      "date": "2008-03-20",
+      "kind": "government",
+      "title": "Gouvernement Leterme I (CD&V, MR, PS, Open VLD, cdH)",
+      "summary": "En fonction du 20 mars au 30 décembre 2008.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/letermei"
+        }
+      ]
+    },
+    {
+      "id": "van-rompuy",
+      "date": "2008-12-30",
+      "kind": "government",
+      "title": "Gouvernement Van Rompuy",
+      "summary": "Même coalition, dirigée par Herman Van Rompuy (CD&V), du 30 décembre 2008 au 25 novembre 2009.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanrompuy"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "fortis-bnp",
+    "demission-leterme",
+    "leterme-i"
+  ]
+}

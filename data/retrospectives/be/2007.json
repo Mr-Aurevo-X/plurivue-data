@@ -1,0 +1,173 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2007,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2007",
+  "moments": [
+    {
+      "id": "elections-2007",
+      "date": "2007-06-10",
+      "title": "Élections fédérales : le cartel CD&V/N-VA en tête",
+      "summary": "Aux élections du 10 juin 2007, le cartel CD&V/N-VA d'Yves Leterme obtient 30 sièges sur 150 (18,5 %), devant le MR (23) et le PS (20), qui perd sa place de premier parti francophone. S'ouvre une longue crise de formation.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/221475"
+        }
+      ]
+    },
+    {
+      "id": "vote-bhv-commission",
+      "date": "2007-11-07",
+      "title": "Les députés flamands votent la scission de BHV en commission",
+      "summary": "Le 7 novembre 2007, la commission de l'Intérieur de la Chambre adopte la scission de l'arrondissement électoral de Bruxelles-Hal-Vilvorde par un vote des seuls députés flamands, les francophones ayant quitté la séance. La Communauté française lance une procédure en conflit d'intérêts.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2007/11/07/la-scission-de-bhv-passe-en-force-I4ES7GTRYVEVNGALDRQUFSCZM4/"
+        },
+        {
+          "outlet": "Le Monde",
+          "language": "fr",
+          "url": "https://www.lemonde.fr/europe/article/2007/11/08/belgique-vote-historique-des-flamands-contre-la-minorite-francophone_976013_3214.html"
+        }
+      ]
+    },
+    {
+      "id": "verhofstadt-iii",
+      "date": "2007-12-21",
+      "title": "Gouvernement intérimaire Verhofstadt III",
+      "summary": "Faute d'accord pour un gouvernement de législature, Guy Verhofstadt forme le 21 décembre 2007 un gouvernement intérimaire de cinq partis, chargé du budget et des affaires urgentes.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/verhofstadtiii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2008",
+      "value": 10666866,
+      "unit": "habitants",
+      "previous": 10584534,
+      "change": 82332,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.8,
+      "unit": "%",
+      "previous": 2.3,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.5,
+      "unit": "%",
+      "previous": 8.3,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.7,
+      "unit": "%",
+      "previous": 2.6,
+      "change": 1.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 87.5,
+      "unit": "% du PIB",
+      "previous": 91.5,
+      "change": -4.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": 0.1,
+      "unit": "% du PIB",
+      "previous": 0.2,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-2007",
+      "date": "2007-06-10",
+      "kind": "election",
+      "title": "Élections législatives fédérales du 10 juin 2007",
+      "summary": "CD&V/N-VA : 30 sièges ; MR : 23 ; PS : 20 ; Open VLD : 18 ; Vlaams Belang : 17 ; sp.a-spirit : 14 ; cdH : 10 ; Ecolo : 8 ; Lijst Dedecker : 5 ; Groen! : 4.",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre 2007",
+          "url": "https://resultatselection.belgium.be/fr/election-results/221475"
+        }
+      ]
+    },
+    {
+      "id": "verhofstadt-iii",
+      "date": "2007-12-21",
+      "kind": "government",
+      "title": "Gouvernement intérimaire Verhofstadt III",
+      "summary": "En fonction du 21 décembre 2007 au 20 mars 2008.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/verhofstadtiii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-2007",
+    "vote-bhv-commission",
+    "verhofstadt-iii"
+  ]
+}

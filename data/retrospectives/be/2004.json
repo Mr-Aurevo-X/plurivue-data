@@ -1,0 +1,156 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2004,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2004",
+  "moments": [
+    {
+      "id": "verdict-dutroux",
+      "date": "2004-06-22",
+      "title": "Marc Dutroux condamné à la perpétuité",
+      "summary": "Le 22 juin 2004, après 62 jours d'audience, la cour d'assises d'Arlon condamne Marc Dutroux à la réclusion à perpétuité pour les enlèvements, viols et assassinats de 1995-1996. Trois coaccusés, dont Michelle Martin, sont aussi condamnés.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2004/06/22/quatre-accuses-condamnes-apres-62-jours-daudience-AZUYEN26E5HP3MFNKWNY7AKPCU/"
+        },
+        {
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/faits/2004/06/22/les-verdicts-sont-tombes-MSH7GBJTBJFYPJW5YPPY5DLWMM/"
+        }
+      ]
+    },
+    {
+      "id": "ghislenghien",
+      "date": "2004-07-30",
+      "title": "Catastrophe de Ghislenghien : 24 morts",
+      "summary": "Le 30 juillet 2004, un gazoduc à haute pression, endommagé lors de travaux antérieurs, explose dans le zoning de Ghislenghien, près d'Ath. La déflagration fait 24 morts, dont cinq pompiers et un policier, et 132 blessés.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Connaître la Wallonie",
+          "language": "fr",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/30-juillet-2004-explosion-dun-gazoduc-ghislenghien"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/ghislenghien-trois-coupables-onze-acquittements-4915183"
+        }
+      ]
+    },
+    {
+      "id": "vlaams-blok-condamne",
+      "date": "2004-11-09",
+      "title": "Le Vlaams Blok condamné pour racisme devient le Vlaams Belang",
+      "summary": "Le 9 novembre 2004, la Cour de cassation confirme la condamnation de trois associations liées au Vlaams Blok pour incitation à la discrimination. Le parti se dissout et se refonde le 14 novembre sous le nom de Vlaams Belang.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Unia",
+          "language": "fr",
+          "url": "https://www.unia.be/fr/legislation-et-jurisprudence/jurisprudence/cour-de-cassation-9-novembre-2004"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2004/11/15/le-blok-devient-belang-CSV2COOMLJFVHJN4EFYIAR7TNA/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2005",
+      "value": 10445852,
+      "unit": "habitants",
+      "previous": 10396421,
+      "change": 49431,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 1.5,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.4,
+      "unit": "%",
+      "previous": 8.2,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.6,
+      "unit": "%",
+      "previous": 1.0,
+      "change": 2.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 97.2,
+      "unit": "% du PIB",
+      "previous": 101.8,
+      "change": -4.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -0.2,
+      "unit": "% du PIB",
+      "previous": -1.9,
+      "change": 1.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "ghislenghien",
+    "verdict-dutroux",
+    "vlaams-blok-condamne"
+  ]
+}

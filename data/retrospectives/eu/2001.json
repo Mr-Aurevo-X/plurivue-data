@@ -1,0 +1,171 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2001,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2001",
+  "moments": [
+    {
+      "id": "grece-euro",
+      "date": "2001-01-01",
+      "title": "La Grèce rejoint la zone euro",
+      "summary": "Le 1er janvier 2001, la Grèce devient le douzième pays de l'UE à adopter l'euro, deux ans après les onze premiers.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "en",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2001/html/pr010102.en.html"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    },
+    {
+      "id": "traite-nice",
+      "date": "2001-02-26",
+      "title": "Signature du traité de Nice",
+      "summary": "Le 26 février 2001, les dirigeants de l'UE signent le traité de Nice, qui réforme les institutions pour permettre à l'Union de fonctionner à 25 et préparer le grand élargissement. Il entre en vigueur le 1er février 2003.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        },
+        {
+          "outlet": "Parlement européen",
+          "language": "fr",
+          "url": "https://www.europarl.europa.eu/about-parliament/fr/in-the-past/the-parliament-and-the-treaties/treaty-of-nice"
+        }
+      ]
+    },
+    {
+      "id": "irlande-non-nice",
+      "date": "2001-06-07",
+      "title": "Les Irlandais rejettent le traité de Nice",
+      "summary": "Le 7 juin 2001, 53,9 % des votants irlandais rejettent le traité de Nice, avec une participation de 34,8 %. Un second référendum l'approuvera en octobre 2002.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Referendum Commission (Irlande)",
+          "language": "en",
+          "url": "https://www.referendum.ie/archive/the-nice-treaty-twenty-fourth-amendment-of-the-constitution-bill-2001/index.html"
+        },
+        {
+          "outlet": "RTÉ",
+          "language": "en",
+          "url": "https://www.rte.ie/news/2001/0608/15826-referendum/"
+        }
+      ]
+    },
+    {
+      "id": "attentats-11-septembre",
+      "date": "2001-09-11",
+      "title": "Attentats du 11 septembre : l'UE aux côtés des États-Unis",
+      "summary": "Après les attentats qui font près de 3 000 morts à New York et Washington, les pays de l'UE se rangent aux côtés des États-Unis et renforcent leur coopération contre le terrorisme et la criminalité.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    },
+    {
+      "id": "laeken",
+      "date": "2001-12-15",
+      "title": "Déclaration de Laeken et convocation de la Convention sur l'avenir de l'Europe",
+      "summary": "Le 15 décembre 2001, le Conseil européen de Laeken adopte une déclaration sur l'avenir de l'Union et convoque une Convention présidée par Valéry Giscard d'Estaing pour préparer la réforme des traités.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/media/20946/68779.pdf"
+        },
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "fr",
+          "url": "https://www.cvce.eu/content/publication/2002/9/26/a76801d5-4bf0-4483-9000-e6df94b07a55/publishable_fr.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-nice",
+      "title": "Traité de Nice",
+      "summary": "Réforme la pondération des voix au Conseil, la taille de la Commission et le recours à la majorité qualifiée en vue de l'élargissement. En vigueur le 1er février 2003.",
+      "adopted_on": "2001-02-26",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Union européenne, histoire de l'UE 2000-2009",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2001",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 2.1,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2001",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 3.9,
+      "change": -1.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2001",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 9.3,
+      "unit": "%",
+      "previous": 9.7,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a_h), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "traite-nice",
+    "attentats-11-septembre",
+    "irlande-non-nice"
+  ]
+}

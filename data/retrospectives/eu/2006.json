@@ -1,0 +1,137 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2006,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2006",
+  "moments": [
+    {
+      "id": "directive-services",
+      "date": "2006-12-12",
+      "title": "Adoption de la directive Services",
+      "summary": "Le 12 décembre 2006, après deux ans de controverse autour de la proposition Bolkestein, le Parlement et le Conseil adoptent la directive 2006/123/CE pour faciliter la liberté d'établissement et la libre prestation de services.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/eli/dir/2006/123/oj?locale=fr"
+        },
+        {
+          "outlet": "Parlement européen",
+          "language": "fr",
+          "url": "https://www.europarl.europa.eu/factsheets/fr/sheet/40/la-liberte-d-etablissement-et-la-liberte-de-prestation-de-services"
+        }
+      ]
+    },
+    {
+      "id": "reach",
+      "date": "2006-12-18",
+      "title": "Adoption du règlement REACH sur les substances chimiques",
+      "summary": "Le 18 décembre 2006, l'UE adopte le règlement REACH : les substances chimiques doivent être enregistrées, évaluées et autorisées, sous l'égide d'une nouvelle Agence européenne des produits chimiques (ECHA).",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Agence Europe",
+          "language": "fr",
+          "url": "https://agenceurope.eu/fr/bulletin/article/9330/10/reach-est-formellement-adopte"
+        },
+        {
+          "outlet": "Ministère de la Transition écologique (France)",
+          "language": "fr",
+          "url": "https://www.ecologie.gouv.fr/politiques-publiques/reglement-reach"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "directive-services",
+      "title": "Directive 2006/123/CE relative aux services dans le marché intérieur",
+      "summary": "Simplifie les procédures et supprime des obstacles à la libre prestation de services et à la liberté d'établissement.",
+      "adopted_on": "2006-12-12",
+      "level": "international",
+      "sources": [
+        {
+          "label": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/dir/2006/123/oj?locale=fr"
+        }
+      ]
+    },
+    {
+      "id": "reach",
+      "title": "Règlement (CE) n° 1907/2006 (REACH)",
+      "summary": "Enregistrement, évaluation et autorisation des substances chimiques ; création de l'ECHA. Entré en vigueur le 1er juin 2007.",
+      "adopted_on": "2006-12-18",
+      "level": "international",
+      "sources": [
+        {
+          "label": "AIDA (Ineris)",
+          "url": "https://aida.ineris.fr/reglementation/reglement-ndeg-19072006-181206-concernant-lenregistrement-levaluation-19"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2006",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.2,
+      "unit": "%",
+      "previous": 2.2,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2006",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 2.3,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2006",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 3.5,
+      "unit": "%",
+      "previous": 1.9,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2006",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 8.6,
+      "unit": "%",
+      "previous": 9.6,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a_h), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "directive-services",
+    "reach"
+  ]
+}

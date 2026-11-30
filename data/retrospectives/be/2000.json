@@ -1,0 +1,177 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2000,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2000",
+  "moments": [
+    {
+      "id": "regularisation-2000",
+      "date": "2000-01-10",
+      "title": "Ouverture de la campagne de régularisation des sans-papiers",
+      "summary": "En application de la loi du 22 décembre 1999, une régularisation exceptionnelle s'ouvre le 10 janvier 2000. Au 1er mars 2000, 32 662 dossiers avaient été introduits, concernant environ 50 000 personnes. Les critères : longue procédure d'asile, impossibilité de retour, maladie grave ou circonstances humanitaires avec attaches durables.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Justel, SPF Justice",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/1999/12/22/1999000985/justel"
+        },
+        {
+          "outlet": "Regards économiques (UCLouvain)",
+          "language": "fr",
+          "url": "https://www.regards-economiques.be/images/reco-pdf/reco_83.pdf"
+        }
+      ]
+    },
+    {
+      "id": "euro-2000",
+      "date": "2000-06-10",
+      "title": "La Belgique et les Pays-Bas coorganisent l'Euro 2000",
+      "summary": "Du 10 juin au 2 juillet 2000, la Belgique et les Pays-Bas accueillent le Championnat d'Europe de football, avec quatre villes hôtes dans chaque pays. La France remporte la finale à Rotterdam contre l'Italie (2-1 après prolongation).",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union belge de football (RBFA)",
+          "language": "fr",
+          "url": "https://www.rbfa.be/fr/la-belgique-et-les-pays-bas-accueillent-leuro-2000"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_de_football_2000"
+        }
+      ]
+    },
+    {
+      "id": "communales-2000",
+      "date": "2000-10-08",
+      "title": "Élections communales : le Vlaams Blok à 33 % à Anvers",
+      "summary": "Aux élections communales du 8 octobre 2000, le Vlaams Blok obtient 32,95 % des voix et 20 des 55 sièges du conseil communal d'Anvers, où il reste exclu du pouvoir par le « cordon sanitaire » des autres partis.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/conseils-communaux/2000/commune/165214"
+        },
+        {
+          "outlet": "Courrier international",
+          "language": "fr",
+          "url": "https://www.courrierinternational.com/article/2000/10/19/pourquoi-le-vlaams-blok-progresse-a-anvers"
+        }
+      ]
+    },
+    {
+      "id": "lambermont-i",
+      "date": "2000-10-16",
+      "title": "Accord du Lambermont sur une nouvelle réforme de l'État",
+      "summary": "Le 16 octobre 2000, les partis de la majorité fédérale (libéraux, socialistes et écologistes) concluent l'accord du Lambermont, complété le 23 janvier 2001. Il prévoit de nouveaux transferts de compétences aux Régions et le refinancement des Communautés.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "CRISP, Vocabulaire politique",
+          "language": "fr",
+          "url": "https://www.vocabulairepolitique.be/accords-du-lambermont/"
+        },
+        {
+          "outlet": "Connaître la Wallonie",
+          "language": "fr",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/23-janvier-2001-accords-institutionnels-dits-du-lambermont-voire-aussi-de-la-saint"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2001",
+      "value": 10263414,
+      "unit": "habitants",
+      "previous": 10239085,
+      "change": 24329,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 1.1,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.0,
+      "unit": "%",
+      "previous": 8.6,
+      "change": -1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.7,
+      "unit": "%",
+      "previous": 3.5,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 109.7,
+      "unit": "% du PIB",
+      "previous": 115.4,
+      "change": -5.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -0.1,
+      "unit": "% du PIB",
+      "previous": -0.6,
+      "change": 0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "communales-2000",
+    "regularisation-2000",
+    "lambermont-i"
+  ]
+}

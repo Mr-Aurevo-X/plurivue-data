@@ -1,0 +1,195 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2001,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2001",
+  "moments": [
+    {
+      "id": "lois-lambermont",
+      "date": "2001-07-13",
+      "title": "Cinquième réforme de l'État : les lois spéciales du Lambermont",
+      "summary": "Deux lois spéciales du 13 juillet 2001 traduisent les accords du Lambermont : l'agriculture, le commerce extérieur et les pouvoirs locaux passent aux Régions, les Communautés sont refinancées et l'autonomie fiscale des Régions est élargie, sans révision de la Constitution.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "CRISP, Vocabulaire politique",
+          "language": "fr",
+          "url": "https://www.vocabulairepolitique.be/cinquieme-reforme-de-letat/"
+        },
+        {
+          "outlet": "Belgium.be",
+          "language": "fr",
+          "url": "https://www.belgium.be/fr/la_belgique/connaitre_le_pays/histoire/la_belgique_a_partir_de_1830/constitution_de_l_etat_federal/cinquieme_reforme_de_l_etat"
+        }
+      ]
+    },
+    {
+      "id": "naissance-elisabeth",
+      "date": "2001-10-25",
+      "title": "Naissance de la princesse Elisabeth",
+      "summary": "Le 25 octobre 2001, la princesse Mathilde donne naissance à l'hôpital Erasme, à Anderlecht, à une fille, Elisabeth. Premier enfant du couple princier, elle deviendra héritière du trône en 2013.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/la-princesse-elisabeth-duchesse-de-brabant"
+        },
+        {
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/belgique/2001/10/26/la-princesse-mathilde-donne-naissance-a-une-fille-6HFUCKUD5JDERCKC7M5WZ36BXE/"
+        }
+      ]
+    },
+    {
+      "id": "faillite-sabena",
+      "date": "2001-11-07",
+      "title": "Faillite de la Sabena",
+      "summary": "Privée de l'apport promis par Swissair, la compagnie aérienne nationale est déclarée en faillite par le tribunal de commerce de Bruxelles (jugement daté du 7 novembre 2001). Plus de 8 000 emplois de la Sabena SA disparaissent ; c'est la plus grande faillite de l'histoire du pays.",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "L'Agefi",
+          "language": "fr",
+          "url": "https://agefi.com/actualites/archives/le-couperet-est-tombe-hier-soir-sur-la-vieille-dame-du-cie"
+        },
+        {
+          "outlet": "Le Parisien",
+          "language": "fr",
+          "url": "https://www.leparisien.fr/economie/la-belgique-perd-sa-compagnie-aerienne-08-11-2001-2002570329.php"
+        }
+      ]
+    },
+    {
+      "id": "declaration-laeken",
+      "date": "2001-12-15",
+      "title": "Présidence belge de l'UE : la déclaration de Laeken",
+      "summary": "Au Conseil européen de Laeken des 14 et 15 décembre 2001, sous présidence belge, les dirigeants adoptent la déclaration sur l'avenir de l'Union et convoquent une Convention présidée par Valéry Giscard d'Estaing, avec Jean-Luc Dehaene comme vice-président.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE, conclusions de Laeken",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/media/20946/68779.pdf"
+        },
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "fr",
+          "url": "https://www.cvce.eu/education/unit-content/-/unit/df06517b-babc-451d-baf6-a2d4b19c1c88/05c48216-3682-43be-ad30-bf13e07bfbd8"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "lois-speciales-lambermont",
+      "title": "Lois spéciales du 13 juillet 2001 (accords du Lambermont)",
+      "summary": "Transfèrent aux Régions l'agriculture, le commerce extérieur et la tutelle sur les pouvoirs locaux, refinancent les Communautés et élargissent l'autonomie fiscale des Régions.",
+      "adopted_on": "2001-07-13",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "CRISP, Vocabulaire politique",
+          "url": "https://www.vocabulairepolitique.be/accords-du-lambermont/"
+        },
+        {
+          "label": "ELI, Moniteur belge",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2001/07/13"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2002",
+      "value": 10309725,
+      "unit": "habitants",
+      "previous": 10263414,
+      "change": 46311,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.4,
+      "unit": "%",
+      "previous": 2.7,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 6.6,
+      "unit": "%",
+      "previous": 7.0,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.1,
+      "unit": "%",
+      "previous": 3.7,
+      "change": -2.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 108.5,
+      "unit": "% du PIB",
+      "previous": 109.7,
+      "change": -1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": 0.2,
+      "unit": "% du PIB",
+      "previous": -0.1,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "faillite-sabena",
+    "lois-lambermont",
+    "naissance-elisabeth"
+  ]
+}

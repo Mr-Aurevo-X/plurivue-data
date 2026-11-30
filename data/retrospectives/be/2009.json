@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2009,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2009",
+  "moments": [
+    {
+      "id": "creche-termonde",
+      "date": "2009-01-23",
+      "title": "Attaque d'une crèche à Termonde",
+      "summary": "Le 23 janvier 2009, Kim De Gelder attaque au couteau la crèche Fabeltjesland à Saint-Gilles-lez-Termonde : deux bébés et une puéricultrice sont tués et treize personnes blessées.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Dépêche",
+          "language": "fr",
+          "url": "https://www.ladepeche.fr/article/2009/01/23/529148-tuerie-belgique-bilan-repasse-3-morts-deces-enfant-blesse.html"
+        },
+        {
+          "outlet": "RTL Info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/belgique/faits-divers/il-y-15-ans-kim-de-gelder-commettait-limpensable-termonde/2024-01-23/article/629672"
+        }
+      ]
+    },
+    {
+      "id": "regionales-2009",
+      "date": "2009-06-07",
+      "title": "Élections régionales : CD&V en tête en Flandre, PS en Wallonie, percée d'Ecolo",
+      "summary": "Le 7 juin 2009, le CD&V devient le premier parti flamand (22,9 %, 31 sièges sur 124). En Wallonie, le PS reste en tête (32,8 %, 29 sièges sur 75) et Ecolo passe de 8,5 % à 18,5 %.",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, Parlement wallon 2009",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/parlement-wallon/r%C3%A9gion/2009/221604"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2009/06/08/le-ps-wallon-incontestable-leader-ecolo-unique-vainqueur-2QFEQSLQZNAWBMGVFOR67XTYK4/"
+        }
+      ]
+    },
+    {
+      "id": "van-rompuy-europe",
+      "date": "2009-11-19",
+      "title": "Herman Van Rompuy désigné premier président du Conseil européen",
+      "summary": "Le 19 novembre 2009, les chefs d'État et de gouvernement de l'UE désignent le Premier ministre belge Herman Van Rompuy comme premier président permanent du Conseil européen, une fonction créée par le traité de Lisbonne.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/uedocs/cms_data/docs/pressdata/fr/ec/111344.pdf"
+        }
+      ]
+    },
+    {
+      "id": "leterme-ii",
+      "date": "2009-11-25",
+      "title": "Yves Leterme revient au 16 rue de la Loi",
+      "summary": "Le 25 novembre 2009, Yves Leterme succède à Herman Van Rompuy ; le gouvernement Leterme II prête serment avec la même coalition.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2009/11/25/le_gouvernement_letermeiiapreteserment-1-640764/"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2009/11/25/yves-leterme-nomme-premier-ministre-LNRGUBDSRFHMZHNH2N445VRMAI/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2010",
+      "value": 10839905,
+      "unit": "habitants",
+      "previous": 10753080,
+      "change": 86825,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.0,
+      "unit": "%",
+      "previous": 4.5,
+      "change": -4.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.9,
+      "unit": "%",
+      "previous": 7.0,
+      "change": 0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a_h (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": -1.9,
+      "unit": "%",
+      "previous": 0.4,
+      "change": -2.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 99.9,
+      "unit": "% du PIB",
+      "previous": 93.2,
+      "change": 6.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -5.4,
+      "unit": "% du PIB",
+      "previous": -1.1,
+      "change": -4.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "leterme-ii",
+      "date": "2009-11-25",
+      "kind": "government",
+      "title": "Gouvernement Leterme II (CD&V, MR, PS, Open VLD, cdH)",
+      "summary": "En fonction du 25 novembre 2009 à décembre 2011 (affaires courantes à partir d'avril 2010).",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/letermeii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "van-rompuy-europe",
+    "regionales-2009",
+    "creche-termonde"
+  ]
+}

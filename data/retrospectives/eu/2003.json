@@ -1,0 +1,136 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2003,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2003",
+  "moments": [
+    {
+      "id": "nice-en-vigueur",
+      "date": "2003-02-01",
+      "title": "Entrée en vigueur du traité de Nice",
+      "summary": "Le 1er février 2003, le traité de Nice entre en vigueur, adaptant les institutions à une Union élargie.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    },
+    {
+      "id": "operation-concordia",
+      "date": "2003-03-31",
+      "title": "Première opération militaire de l'UE, en Macédoine",
+      "summary": "Le 31 mars 2003, une force placée sous la direction de l'UE remplace les unités de l'OTAN dans l'actuelle Macédoine du Nord, première opération de maintien de la paix de l'Union, avant la Bosnie-Herzégovine.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    },
+    {
+      "id": "traite-athenes",
+      "date": "2003-04-16",
+      "title": "Signature du traité d'adhésion à Athènes",
+      "summary": "Le 16 avril 2003, les quinze et les dix pays candidats signent à Athènes le traité d'adhésion, qui entre en vigueur le 1er mai 2004.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2003007"
+        },
+        {
+          "outlet": "Encyclopædia Universalis",
+          "language": "fr",
+          "url": "https://www.universalis.fr/evenement/16-avril-2003-signature-du-traite-d-adhesion-des-dix-nouveaux-membres/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-adhesion-2003",
+      "title": "Traité d'adhésion d'Athènes",
+      "summary": "Organise l'adhésion de dix pays d'Europe centrale, orientale et méditerranéenne au 1er mai 2004.",
+      "adopted_on": "2003-04-16",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'UE",
+          "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2003007"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2003",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 2.3,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2003",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 2.7,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2003",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 0.9,
+      "unit": "%",
+      "previous": 1.0,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2003",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 9.7,
+      "unit": "%",
+      "previous": 9.6,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a_h), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "traite-athenes",
+    "nice-en-vigueur",
+    "operation-concordia"
+  ]
+}

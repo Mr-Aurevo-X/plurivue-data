@@ -1,0 +1,148 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2008,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2008",
+  "moments": [
+    {
+      "id": "chypre-malte-euro",
+      "date": "2008-01-01",
+      "title": "Chypre et Malte adoptent l'euro",
+      "summary": "Le 1er janvier 2008, l'euro remplace la livre chypriote et la lire maltaise ; la zone euro compte 15 membres.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.fr.html"
+        },
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/euro/changeover/malta/html/index.fr.html"
+        }
+      ]
+    },
+    {
+      "id": "irlande-non-lisbonne",
+      "date": "2008-06-12",
+      "title": "Les Irlandais rejettent le traité de Lisbonne",
+      "summary": "Le 12 juin 2008, 53,4 % des votants irlandais rejettent le traité de Lisbonne, avec une participation de 53,1 %. La ratification est suspendue.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTÉ",
+          "language": "en",
+          "url": "https://www.rte.ie/news/2008/0613/104482-eulisbon/"
+        },
+        {
+          "outlet": "Fondation Robert Schuman",
+          "language": "fr",
+          "url": "https://www.robert-schuman.eu/fr/observatoire/851-l-irlande-dit-non-au-traite-de-lisbonne"
+        }
+      ]
+    },
+    {
+      "id": "crise-financiere",
+      "date": "2008-09-15",
+      "title": "La crise financière mondiale frappe l'Europe",
+      "summary": "À partir de septembre 2008, la crise née sur le marché hypothécaire américain touche toute l'économie mondiale. Plusieurs banques européennes sont en difficulté, ce qui pousse les pays de l'UE à coopérer plus étroitement.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2000-2009",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_fr"
+        }
+      ]
+    },
+    {
+      "id": "paquet-climat",
+      "date": "2008-12-17",
+      "title": "Adoption du paquet climat-énergie « 3 x 20 »",
+      "summary": "Après l'accord du Conseil européen des 11 et 12 décembre 2008, le Parlement adopte le 17 décembre les six textes du paquet climat-énergie : d'ici 2020, -20 % d'émissions de gaz à effet de serre, 20 % d'énergies renouvelables et 20 % d'efficacité énergétique en plus.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "fr",
+          "url": "https://www.cvce.eu/content/publication/2012/4/23/b02d5dbf-2a6f-40e1-9fc6-d00c59e11e0e/publishable_fr.pdf"
+        },
+        {
+          "outlet": "AEF info",
+          "language": "fr",
+          "url": "https://www.aefinfo.fr/depeche/307142-paquet-energie-climat-le-parlement-europeen-adopte-six-textes"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2008",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 3.3,
+      "unit": "%",
+      "previous": 2.1,
+      "change": 1.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2008",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 3.7,
+      "unit": "%",
+      "previous": 2.4,
+      "change": 1.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2008",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 0.6,
+      "unit": "%",
+      "previous": 3.1,
+      "change": -2.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2008",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 7.2,
+      "unit": "%",
+      "previous": 7.5,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a_h), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a_h/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "crise-financiere",
+    "irlande-non-lisbonne",
+    "paquet-climat"
+  ]
+}
