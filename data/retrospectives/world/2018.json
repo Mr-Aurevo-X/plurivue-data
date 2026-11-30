@@ -1,0 +1,239 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2018,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2018",
+  "moments": [
+    {
+      "id": "affaire-skripal",
+      "date": "2018-03-04",
+      "title": "Empoisonnement de Sergueï Skripal au Royaume-Uni",
+      "summary": "L'ancien agent double russe et sa fille sont empoisonnés au Novitchok à Salisbury ; l'OIAC confirme l'agent. Londres accuse Moscou, qui dément et avance des versions contradictoires ; une vague d'expulsions de diplomates suit.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_Skripal"
+        }
+      ]
+    },
+    {
+      "id": "cambridge-analytica",
+      "date": "2018-03-17",
+      "title": "Scandale Facebook-Cambridge Analytica",
+      "summary": "Des enquêtes de presse révèlent que les données de dizaines de millions d'utilisateurs de Facebook ont été exploitées à des fins de ciblage politique.",
+      "category": "technologie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Scandale_Facebook-Cambridge_Analytica"
+        }
+      ]
+    },
+    {
+      "id": "rgpd-application",
+      "date": "2018-05-25",
+      "title": "Le règlement européen sur la protection des données (RGPD) s'applique",
+      "summary": "Adopté en 2016, le RGPD s'impose à toute organisation traitant des données de résidents européens et inspire des législations dans de nombreux pays.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es"
+        }
+      ]
+    },
+    {
+      "id": "sommet-singapour",
+      "date": "2018-06-12",
+      "title": "Premier sommet entre un président américain et un dirigeant nord-coréen",
+      "summary": "Donald Trump et Kim Jong-un signent à Singapour une déclaration vague sur la « dénucléarisation complète de la péninsule coréenne ».",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Sommet_entre_la_Cor%C3%A9e_du_Nord_et_les_%C3%89tats-Unis_%C3%A0_Singapour_en_2018"
+        }
+      ]
+    },
+    {
+      "id": "guerre-commerciale-chine-usa",
+      "date": "2018-07-06",
+      "title": "Début de la guerre commerciale entre les États-Unis et la Chine",
+      "summary": "Washington impose des droits de douane sur 34 milliards de dollars d'importations chinoises ; Pékin riposte, ouvrant une escalade tarifaire.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_commerciale_entre_la_Chine_et_les_%C3%89tats-Unis"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-khashoggi",
+      "date": "2018-10-02",
+      "title": "Le journaliste Jamal Khashoggi tué au consulat saoudien d'Istanbul",
+      "summary": "Riyad finit par reconnaître la mort du chroniqueur du Washington Post dans son consulat ; une rapporteuse de l'ONU met en cause des responsables saoudiens.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Assassinat_de_Jamal_Khashoggi"
+        }
+      ]
+    },
+    {
+      "id": "rapport-giec-15",
+      "date": "2018-10-08",
+      "title": "Le GIEC publie son rapport spécial sur un réchauffement de 1,5 °C",
+      "summary": "Le rapport estime que limiter le réchauffement à 1,5 °C nécessiterait de réduire les émissions nettes de CO2 d'environ 45 % d'ici 2030 par rapport à 2010.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Rapport_sp%C3%A9cial_du_GIEC_sur_les_cons%C3%A9quences_d'un_r%C3%A9chauffement_plan%C3%A9taire_de_1,5_%C2%B0C"
+        }
+      ]
+    },
+    {
+      "id": "bebes-crispr",
+      "date": "2018-11-26",
+      "title": "Un chercheur chinois annonce la naissance de bébés génétiquement modifiés",
+      "summary": "He Jiankui affirme avoir modifié le génome de jumelles avec CRISPR ; l'annonce est unanimement condamnée et il sera condamné à la prison en Chine.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/He_Jiankui"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accord-escazu",
+      "title": "Accord d'Escazú",
+      "summary": "Premier traité environnemental d'Amérique latine et des Caraïbes, il garantit l'accès à l'information et à la justice en matière environnementale et protège les défenseurs de l'environnement.",
+      "adopted_on": "2018-03-04",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accord d'Escazú",
+          "url": "https://fr.wikipedia.org/wiki/Accord_d'Escaz%C3%BA"
+        }
+      ]
+    },
+    {
+      "id": "pacte-migrations",
+      "title": "Pacte mondial pour des migrations sûres, ordonnées et régulières",
+      "summary": "Adopté à Marrakech, ce cadre de coopération non contraignant est approuvé par l'Assemblée générale le 19 décembre ; plusieurs pays, dont les États-Unis, s'en tiennent à l'écart.",
+      "adopted_on": "2018-12-10",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Pacte mondial pour des migrations sûres, ordonnées et régulières",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_mondial_pour_des_migrations_s%C3%BBres,_ordonn%C3%A9es_et_r%C3%A9guli%C3%A8res"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2018",
+      "label": "Croissance du PIB mondial",
+      "value": 3.3,
+      "unit": "%",
+      "previous": 3.4,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2018",
+      "label": "Population mondiale",
+      "value": 7.696,
+      "unit": "milliards",
+      "previous": 7.614,
+      "change": 1.08,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "abiy-ahmed",
+      "date": "2018-04-02",
+      "kind": "government",
+      "title": "Abiy Ahmed devient Premier ministre de l'Éthiopie",
+      "summary": "Il engage des réformes et conclut la paix avec l'Érythrée, ce qui lui vaut le Nobel de la paix 2019.",
+      "sources": [
+        {
+          "label": "Wikipédia : Abiy Ahmed",
+          "url": "https://fr.wikipedia.org/wiki/Abiy_Ahmed"
+        }
+      ]
+    },
+    {
+      "id": "amlo-elu",
+      "date": "2018-07-01",
+      "kind": "election",
+      "title": "Andrés Manuel López Obrador élu président du Mexique",
+      "summary": "Le candidat de gauche remporte l'élection avec 53 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia : Andrés Manuel López Obrador",
+          "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+        }
+      ]
+    },
+    {
+      "id": "bolsonaro-elu",
+      "date": "2018-10-28",
+      "kind": "election",
+      "title": "Jair Bolsonaro élu président du Brésil",
+      "summary": "Le député d'extrême droite bat Fernando Haddad au second tour avec 55 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia : Jair Bolsonaro",
+          "url": "https://fr.wikipedia.org/wiki/Jair_Bolsonaro"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "guerre-commerciale-chine-usa",
+    "cambridge-analytica",
+    "rapport-giec-15"
+  ]
+}

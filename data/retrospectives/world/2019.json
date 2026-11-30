@@ -1,0 +1,215 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2019,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2019",
+  "moments": [
+    {
+      "id": "oms-hesitation-vaccinale",
+      "date": "2019-01-16",
+      "title": "L'OMS classe l'hésitation vaccinale parmi les dix menaces sanitaires mondiales",
+      "summary": "Alors que les cas de rougeole progressent d'environ 30 % dans le monde, l'OMS cite la réticence ou le refus de se faire vacciner parmi les dix principales menaces pour la santé en 2019, et appelle les soignants à diffuser une information crédible face au manque de confiance.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Organisation mondiale de la santé",
+          "language": "en",
+          "url": "https://www.who.int/news-room/spotlight/ten-threats-to-global-health-in-2019"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/H%C3%A9sitation_vaccinale"
+        }
+      ]
+    },
+    {
+      "id": "attentats-christchurch",
+      "date": "2019-03-15",
+      "title": "Attentats contre deux mosquées à Christchurch",
+      "summary": "Un terroriste d'extrême droite tue 51 fidèles en Nouvelle-Zélande en diffusant son attaque en direct ; le pays durcit sa législation sur les armes.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_de_Christchurch"
+        }
+      ]
+    },
+    {
+      "id": "premiere-image-trou-noir",
+      "date": "2019-04-10",
+      "title": "Première image d'un trou noir",
+      "summary": "La collaboration Event Horizon Telescope dévoile l'image de l'ombre du trou noir supermassif de la galaxie M87.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Event_Horizon_Telescope"
+        }
+      ]
+    },
+    {
+      "id": "incendie-notre-dame",
+      "date": "2019-04-15",
+      "title": "Incendie de Notre-Dame de Paris",
+      "summary": "Le feu détruit la flèche et la toiture de la cathédrale ; une souscription internationale finance sa restauration, achevée en 2024.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Incendie_de_Notre-Dame_de_Paris"
+        }
+      ]
+    },
+    {
+      "id": "manifestations-hong-kong",
+      "date": "2019-06-09",
+      "title": "Manifestations massives à Hong Kong",
+      "summary": "Un projet de loi sur les extraditions vers la Chine continentale déclenche des mois de manifestations ; Pékin impose en 2020 une loi sur la sécurité nationale.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Manifestations_de_2019-2020_%C3%A0_Hong_Kong"
+        }
+      ]
+    },
+    {
+      "id": "greve-mondiale-climat",
+      "date": "2019-09-20",
+      "title": "Grève mondiale pour le climat",
+      "summary": "Inspirées par Greta Thunberg, des millions de personnes manifestent dans plus de 150 pays avant le sommet de l'ONU sur l'action climatique.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_scolaire_pour_le_climat"
+        }
+      ]
+    },
+    {
+      "id": "premiers-cas-covid",
+      "date": "2019-12-31",
+      "title": "La Chine signale des cas de pneumonie d'origine inconnue à Wuhan",
+      "summary": "Le bureau de l'OMS en Chine est informé de cas groupés de pneumonie ; le nouveau coronavirus SARS-CoV-2 sera identifié début janvier 2020.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pand%C3%A9mie_de_Covid-19"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-190-oit",
+      "title": "Convention n° 190 de l'OIT sur la violence et le harcèlement",
+      "summary": "Adoptée par la Conférence internationale du travail, c'est la première norme internationale sur la violence et le harcèlement dans le monde du travail.",
+      "adopted_on": "2019-06-21",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Violence and Harassment Convention, 2019",
+          "url": "https://en.wikipedia.org/wiki/Violence_and_Harassment_Convention,_2019"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2019",
+      "label": "Croissance du PIB mondial",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 3.3,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2019",
+      "label": "Population mondiale",
+      "value": 7.777,
+      "unit": "milliards",
+      "previous": 7.696,
+      "change": 1.05,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "zelensky-elu",
+      "date": "2019-04-21",
+      "kind": "election",
+      "title": "Volodymyr Zelensky élu président de l'Ukraine",
+      "summary": "L'acteur et humoriste remporte le second tour avec 73 % des voix face au président sortant Petro Porochenko.",
+      "sources": [
+        {
+          "label": "Wikipédia : Volodymyr Zelensky",
+          "url": "https://fr.wikipedia.org/wiki/Volodymyr_Zelensky"
+        }
+      ]
+    },
+    {
+      "id": "von-der-leyen",
+      "date": "2019-07-16",
+      "kind": "election",
+      "title": "Ursula von der Leyen élue présidente de la Commission européenne",
+      "summary": "Le Parlement européen l'élit avec une courte majorité ; elle devient la première femme à ce poste.",
+      "sources": [
+        {
+          "label": "Wikipédia : Ursula von der Leyen",
+          "url": "https://fr.wikipedia.org/wiki/Ursula_von_der_Leyen"
+        }
+      ]
+    },
+    {
+      "id": "boris-johnson",
+      "date": "2019-07-24",
+      "kind": "government",
+      "title": "Boris Johnson devient Premier ministre du Royaume-Uni",
+      "summary": "Il succède à Theresa May et remporte en décembre des élections anticipées sur la promesse de réaliser le Brexit.",
+      "sources": [
+        {
+          "label": "Wikipédia : Boris Johnson",
+          "url": "https://fr.wikipedia.org/wiki/Boris_Johnson"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "premiers-cas-covid",
+    "manifestations-hong-kong",
+    "greve-mondiale-climat"
+  ]
+}

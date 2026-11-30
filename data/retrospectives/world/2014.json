@@ -1,0 +1,160 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2014,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2014",
+  "moments": [
+    {
+      "id": "disparition-mh370",
+      "date": "2014-03-08",
+      "title": "Disparition du vol MH370 de Malaysia Airlines",
+      "summary": "Le Boeing 777 reliant Kuala Lumpur à Pékin disparaît avec 239 personnes à bord ; malgré des recherches dans l'océan Indien, l'épave principale n'a pas été retrouvée.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Vol_370_Malaysia_Airlines"
+        }
+      ]
+    },
+    {
+      "id": "annexion-crimee",
+      "date": "2014-03-18",
+      "title": "La Russie annexe la Crimée",
+      "summary": "Après un référendum organisé sous contrôle militaire russe et non reconnu par l'Assemblée générale de l'ONU, Moscou annexe la péninsule ; un conflit armé éclate en avril dans le Donbass.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Annexion_de_la_Crim%C3%A9e_par_la_Russie_en_2014"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Donbass"
+        }
+      ]
+    },
+    {
+      "id": "califat-etat-islamique",
+      "date": "2014-06-29",
+      "title": "L'État islamique proclame un « califat »",
+      "summary": "Après la prise de Mossoul, le groupe djihadiste proclame un califat sur les territoires qu'il contrôle en Irak et en Syrie ; une coalition internationale lance des frappes à partir d'août.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89tat_islamique_(organisation)"
+        }
+      ]
+    },
+    {
+      "id": "crash-mh17",
+      "date": "2014-07-17",
+      "title": "Le vol MH17 abattu au-dessus de l'est de l'Ukraine",
+      "summary": "Le Boeing de Malaysia Airlines est détruit par un missile sol-air, tuant les 298 personnes à bord. L'enquête internationale conclura que le missile Bouk provenait d'une brigade de l'armée russe.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Vol_17_Malaysia_Airlines"
+        }
+      ]
+    },
+    {
+      "id": "ebola-urgence",
+      "date": "2014-08-08",
+      "title": "L'OMS déclare l'épidémie d'Ebola en Afrique de l'Ouest urgence sanitaire internationale",
+      "summary": "L'épidémie, partie de Guinée, frappe surtout la Guinée, le Liberia et la Sierra Leone et fait plus de 11 000 morts jusqu'en 2016.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_maladie_%C3%A0_virus_Ebola_en_Afrique_de_l'Ouest"
+        }
+      ]
+    },
+    {
+      "id": "philae-comete",
+      "date": "2014-11-12",
+      "title": "Le module Philae se pose sur une comète",
+      "summary": "La mission Rosetta de l'Agence spatiale européenne réussit le premier atterrissage sur le noyau d'une comète, 67P/Tchourioumov-Guerassimenko.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Philae_(atterrisseur)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2014",
+      "label": "Croissance du PIB mondial",
+      "value": 3.2,
+      "unit": "%",
+      "previous": 2.9,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2014",
+      "label": "Population mondiale",
+      "value": 7.354,
+      "unit": "milliards",
+      "previous": 7.265,
+      "change": 1.21,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "modi-premier-ministre",
+      "date": "2014-05-26",
+      "kind": "government",
+      "title": "Narendra Modi devient Premier ministre de l'Inde",
+      "summary": "Le BJP obtient la majorité absolue à la Lok Sabha, une première pour un parti depuis 1984.",
+      "sources": [
+        {
+          "label": "Wikipédia : Narendra Modi",
+          "url": "https://fr.wikipedia.org/wiki/Narendra_Modi"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "annexion-crimee",
+    "califat-etat-islamique",
+    "ebola-urgence",
+    "crash-mh17"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2016,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2016",
+  "moments": [
+    {
+      "id": "alphago-lee-sedol",
+      "date": "2016-03-15",
+      "title": "Le programme AlphaGo bat le champion de go Lee Sedol",
+      "summary": "Le programme de DeepMind (Google) remporte quatre parties sur cinq contre l'un des meilleurs joueurs du monde, une étape symbolique pour l'intelligence artificielle.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/AlphaGo"
+        }
+      ]
+    },
+    {
+      "id": "panama-papers",
+      "date": "2016-04-03",
+      "title": "Révélations des « Panama Papers »",
+      "summary": "Un consortium international de journalistes publie des documents d'un cabinet panaméen révélant l'usage de sociétés offshore par des responsables politiques et des personnalités du monde entier.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Panama_Papers"
+        }
+      ]
+    },
+    {
+      "id": "referendum-brexit",
+      "date": "2016-06-23",
+      "title": "Les Britanniques votent pour quitter l'Union européenne",
+      "summary": "Le « Leave » l'emporte avec 51,9 % des voix ; le Premier ministre David Cameron annonce sa démission.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_sur_l'appartenance_du_Royaume-Uni_%C3%A0_l'Union_europ%C3%A9enne"
+        }
+      ]
+    },
+    {
+      "id": "tentative-coup-turquie",
+      "date": "2016-07-15",
+      "title": "Tentative de coup d'État en Turquie",
+      "summary": "Le putsch d'une partie de l'armée échoue ; plus de 250 personnes sont tuées et le gouvernement lance des purges massives.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Tentative_de_coup_d'%C3%89tat_de_2016_en_Turquie"
+        }
+      ]
+    },
+    {
+      "id": "intox-mh17-jit",
+      "date": "2016-09-28",
+      "title": "L'enquête internationale réfute les versions russes sur le crash du MH17",
+      "summary": "L'équipe commune d'enquête dirigée par les Pays-Bas établit que le missile Bouk ayant abattu l'avion a été tiré depuis une zone contrôlée par les séparatistes prorusses et acheminé depuis la Russie, contredisant les récits officiels russes accusant l'Ukraine.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Vol_17_Malaysia_Airlines"
+        }
+      ]
+    },
+    {
+      "id": "accord-paix-colombie",
+      "date": "2016-11-24",
+      "title": "Accord de paix entre le gouvernement colombien et les FARC",
+      "summary": "Après le rejet d'une première version par référendum en octobre, un accord révisé met fin à plus de cinquante ans de conflit armé ; le président Juan Manuel Santos reçoit le Nobel de la paix.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Processus_de_paix_en_Colombie"
+        }
+      ]
+    },
+    {
+      "id": "intox-pizzagate",
+      "date": "2016-12-04",
+      "title": "« Pizzagate » : une théorie complotiste aboutit à des coups de feu à Washington",
+      "summary": "Une rumeur sans fondement accusant des proches d'Hillary Clinton d'un réseau pédocriminel dans une pizzeria conduit un homme armé à y tirer ; aucune preuve n'a jamais étayé ces accusations, démontées par la presse et la police.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pizzagate"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "amendement-kigali",
+      "title": "Amendement de Kigali au protocole de Montréal",
+      "summary": "Les parties s'engagent à réduire progressivement les hydrofluorocarbures (HFC), de puissants gaz à effet de serre.",
+      "adopted_on": "2016-10-15",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accord de Kigali",
+          "url": "https://fr.wikipedia.org/wiki/Accord_de_Kigali"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2016",
+      "label": "Croissance du PIB mondial",
+      "value": 2.8,
+      "unit": "%",
+      "previous": 3.1,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2016",
+      "label": "Population mondiale",
+      "value": 7.528,
+      "unit": "milliards",
+      "previous": 7.441,
+      "change": 1.17,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "theresa-may",
+      "date": "2016-07-13",
+      "kind": "government",
+      "title": "Theresa May devient Première ministre du Royaume-Uni",
+      "summary": "Elle succède à David Cameron avec la mission de conduire la sortie de l'UE.",
+      "sources": [
+        {
+          "label": "Wikipédia : Theresa May",
+          "url": "https://fr.wikipedia.org/wiki/Theresa_May"
+        }
+      ]
+    },
+    {
+      "id": "guterres-nomme",
+      "date": "2016-10-13",
+      "kind": "government",
+      "title": "António Guterres nommé secrétaire général de l'ONU",
+      "summary": "L'ancien Premier ministre portugais et ancien Haut-Commissaire pour les réfugiés succède à Ban Ki-moon au 1er janvier 2017.",
+      "sources": [
+        {
+          "label": "Wikipédia : António Guterres",
+          "url": "https://fr.wikipedia.org/wiki/Ant%C3%B3nio_Guterres"
+        }
+      ]
+    },
+    {
+      "id": "trump-elu-2016",
+      "date": "2016-11-08",
+      "kind": "election",
+      "title": "Donald Trump élu président des États-Unis",
+      "summary": "Le républicain l'emporte au collège électoral face à Hillary Clinton, qui obtient davantage de voix au niveau national.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 2016",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_2016"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "referendum-brexit",
+    "accord-paix-colombie",
+    "panama-papers"
+  ]
+}

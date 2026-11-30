@@ -1,0 +1,214 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2013,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2013",
+  "moments": [
+    {
+      "id": "pape-francois-elu",
+      "date": "2013-03-13",
+      "title": "Jorge Mario Bergoglio élu pape sous le nom de François",
+      "summary": "Après la renonciation de Benoît XVI, l'archevêque de Buenos Aires devient le premier pape originaire des Amériques.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_(pape)"
+        }
+      ]
+    },
+    {
+      "id": "rana-plaza",
+      "date": "2013-04-24",
+      "title": "Effondrement du Rana Plaza au Bangladesh",
+      "summary": "L'effondrement d'un immeuble abritant des ateliers textiles travaillant pour des marques internationales tue plus de 1 100 ouvriers.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Effondrement_du_Rana_Plaza"
+        }
+      ]
+    },
+    {
+      "id": "revelations-snowden",
+      "date": "2013-06-06",
+      "title": "Les révélations d'Edward Snowden dévoilent la surveillance de masse",
+      "summary": "Les documents transmis par l'ancien sous-traitant de la NSA à des journalistes révèlent l'ampleur des programmes de surveillance électronique américains et britanniques.",
+      "category": "technologie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9v%C3%A9lations_d'Edward_Snowden"
+        }
+      ]
+    },
+    {
+      "id": "attaque-chimique-ghouta",
+      "date": "2013-08-21",
+      "title": "Attaque chimique dans la Ghouta, près de Damas",
+      "summary": "Une attaque au sarin tue des centaines de personnes ; les inspecteurs de l'ONU confirment l'usage de sarin sans désigner de responsable. Un accord russo-américain conduit au démantèlement de l'arsenal chimique déclaré de la Syrie.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_la_Ghouta"
+        }
+      ]
+    },
+    {
+      "id": "rapport-giec-ar5",
+      "date": "2013-09-27",
+      "title": "Le GIEC juge « extrêmement probable » le rôle humain dans le réchauffement",
+      "summary": "Le premier volet du cinquième rapport d'évaluation estime à plus de 95 % la probabilité que les activités humaines soient la cause principale du réchauffement observé depuis le milieu du XXe siècle.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_rapport_d'%C3%A9valuation_du_GIEC"
+        }
+      ]
+    },
+    {
+      "id": "typhon-haiyan",
+      "date": "2013-11-08",
+      "title": "Le typhon Haiyan dévaste les Philippines",
+      "summary": "L'un des cyclones tropicaux les plus puissants jamais observés fait plus de 6 000 morts.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Typhon_Haiyan"
+        }
+      ]
+    },
+    {
+      "id": "euromaidan",
+      "date": "2013-11-21",
+      "title": "Début des manifestations de l'Euromaïdan en Ukraine",
+      "summary": "La suspension de l'accord d'association avec l'UE par le président Viktor Ianoukovytch déclenche des manifestations à Kiev, qui aboutissent à sa fuite en février 2014.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Euroma%C3%AFdan"
+        }
+      ]
+    },
+    {
+      "id": "mort-mandela",
+      "date": "2013-12-05",
+      "title": "Mort de Nelson Mandela",
+      "summary": "L'ancien président sud-africain et prix Nobel de la paix meurt à 95 ans ; des dirigeants du monde entier assistent à son hommage.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-commerce-armes",
+      "title": "Traité sur le commerce des armes",
+      "summary": "Adopté par l'Assemblée générale des Nations unies, il réglemente le commerce international des armes classiques. Il entre en vigueur le 24 décembre 2014.",
+      "adopted_on": "2013-04-02",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité sur le commerce des armes",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_le_commerce_des_armes"
+        }
+      ]
+    },
+    {
+      "id": "convention-minamata",
+      "title": "Convention de Minamata sur le mercure",
+      "summary": "Adoptée et signée au Japon, elle vise à réduire les émissions et l'usage du mercure.",
+      "adopted_on": "2013-10-10",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention de Minamata sur le mercure",
+          "url": "https://fr.wikipedia.org/wiki/Convention_de_Minamata_sur_le_mercure"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2013",
+      "label": "Croissance du PIB mondial",
+      "value": 2.9,
+      "unit": "%",
+      "previous": 2.7,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2013",
+      "label": "Population mondiale",
+      "value": 7.265,
+      "unit": "milliards",
+      "previous": 7.176,
+      "change": 1.24,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "rohani-elu",
+      "date": "2013-06-14",
+      "kind": "election",
+      "title": "Hassan Rohani élu président de l'Iran",
+      "summary": "Le religieux modéré l'emporte dès le premier tour et ouvre la voie à des négociations nucléaires.",
+      "sources": [
+        {
+          "label": "Wikipédia : Hassan Rohani",
+          "url": "https://fr.wikipedia.org/wiki/Hassan_Rohani"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "attaque-chimique-ghouta",
+    "revelations-snowden",
+    "rana-plaza",
+    "euromaidan"
+  ]
+}

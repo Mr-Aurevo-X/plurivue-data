@@ -1,0 +1,207 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2015,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2015",
+  "moments": [
+    {
+      "id": "attentat-charlie-hebdo",
+      "date": "2015-01-07",
+      "title": "Attentat contre Charlie Hebdo à Paris",
+      "summary": "Deux djihadistes tuent douze personnes au siège de l'hebdomadaire satirique ; les attaques des jours suivants portent le bilan à dix-sept morts.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_contre_Charlie_Hebdo"
+        }
+      ]
+    },
+    {
+      "id": "seisme-nepal",
+      "date": "2015-04-25",
+      "title": "Séisme au Népal",
+      "summary": "Le tremblement de terre de magnitude 7,8 fait près de 9 000 morts et détruit une partie du patrimoine de la vallée de Katmandou.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_2015_au_N%C3%A9pal"
+        }
+      ]
+    },
+    {
+      "id": "crise-migratoire-europe",
+      "date": "2015-09-02",
+      "title": "La crise des réfugiés culmine en Europe",
+      "summary": "Plus d'un million de migrants et réfugiés, dont de nombreux Syriens, arrivent en Europe en 2015 ; la photo du petit Alan Kurdi, noyé sur une plage turque, émeut l'opinion mondiale.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_migratoire_en_Europe"
+        }
+      ]
+    },
+    {
+      "id": "intervention-russe-syrie",
+      "date": "2015-09-30",
+      "title": "La Russie intervient militairement en Syrie",
+      "summary": "Moscou lance des frappes aériennes en soutien au régime de Bachar al-Assad, qui reprend progressivement l'avantage.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Intervention_militaire_de_la_Russie_en_Syrie"
+        }
+      ]
+    },
+    {
+      "id": "attentats-13-novembre",
+      "date": "2015-11-13",
+      "title": "Attentats du 13 novembre à Paris et Saint-Denis",
+      "summary": "Des commandos de l'État islamique attaquent le Stade de France, des terrasses et la salle du Bataclan : 130 morts.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentats_du_13_novembre_2015_%C3%A0_Paris_et_Saint-Denis"
+        }
+      ]
+    },
+    {
+      "id": "accord-de-paris-adopte",
+      "date": "2015-12-12",
+      "title": "Adoption de l'accord de Paris sur le climat",
+      "summary": "Lors de la COP21, 195 pays s'accordent pour contenir le réchauffement « nettement en dessous de 2 °C » et poursuivre les efforts pour le limiter à 1,5 °C.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accord-nucleaire-iranien",
+      "title": "Plan d'action global commun sur le nucléaire iranien",
+      "summary": "Conclu à Vienne entre l'Iran et le groupe P5+1, il limite le programme nucléaire iranien en échange de la levée progressive des sanctions ; endossé par la résolution 2231 du Conseil de sécurité.",
+      "adopted_on": "2015-07-14",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accord de Vienne sur le nucléaire iranien",
+          "url": "https://fr.wikipedia.org/wiki/Accord_de_Vienne_sur_le_nucl%C3%A9aire_iranien"
+        }
+      ]
+    },
+    {
+      "id": "objectifs-developpement-durable",
+      "title": "Programme de développement durable à l'horizon 2030",
+      "summary": "L'Assemblée générale des Nations unies adopte 17 objectifs de développement durable (ODD) et 169 cibles.",
+      "adopted_on": "2015-09-25",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Objectifs de développement durable",
+          "url": "https://fr.wikipedia.org/wiki/Objectifs_de_d%C3%A9veloppement_durable"
+        }
+      ]
+    },
+    {
+      "id": "accord-de-paris",
+      "title": "Accord de Paris sur le climat",
+      "summary": "Premier accord universel sur le climat : chaque pays présente des contributions nationales révisées tous les cinq ans. Il entre en vigueur le 4 novembre 2016.",
+      "adopted_on": "2015-12-12",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accord de Paris sur le climat",
+          "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2015",
+      "label": "Croissance du PIB mondial",
+      "value": 3.1,
+      "unit": "%",
+      "previous": 3.2,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2015",
+      "label": "Population mondiale",
+      "value": 7.441,
+      "unit": "milliards",
+      "previous": 7.354,
+      "change": 1.19,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-birmanie-2015",
+      "date": "2015-11-08",
+      "kind": "election",
+      "title": "La Ligue nationale pour la démocratie remporte les élections en Birmanie",
+      "summary": "Le parti d'Aung San Suu Kyi obtient la majorité absolue au Parlement lors des premières élections ouvertes depuis 25 ans.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élections législatives birmanes de 2015",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_birmanes_de_2015"
+        }
+      ]
+    },
+    {
+      "id": "trudeau",
+      "date": "2015-11-04",
+      "kind": "government",
+      "title": "Justin Trudeau devient Premier ministre du Canada",
+      "summary": "Les libéraux remportent la majorité aux élections fédérales d'octobre.",
+      "sources": [
+        {
+          "label": "Wikipédia : Justin Trudeau",
+          "url": "https://fr.wikipedia.org/wiki/Justin_Trudeau"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "accord-de-paris-adopte",
+    "crise-migratoire-europe",
+    "attentats-13-novembre"
+  ]
+}

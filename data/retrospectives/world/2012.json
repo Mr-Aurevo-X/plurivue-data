@@ -1,0 +1,194 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2012,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2012",
+  "moments": [
+    {
+      "id": "boson-de-higgs",
+      "date": "2012-07-04",
+      "title": "Le CERN annonce la découverte d'une particule compatible avec le boson de Higgs",
+      "summary": "Les expériences ATLAS et CMS du Grand collisionneur de hadrons observent la particule prédite en 1964 ; François Englert et Peter Higgs reçoivent le Nobel de physique 2013.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Boson_de_Higgs"
+        }
+      ]
+    },
+    {
+      "id": "draghi-whatever-it-takes",
+      "date": "2012-07-26",
+      "title": "Mario Draghi promet de tout faire pour sauver l'euro",
+      "summary": "Le président de la BCE déclare être prêt à faire « tout ce qu'il faudra » pour préserver l'euro, ce qui apaise les marchés au plus fort de la crise des dettes souveraines.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mario_Draghi"
+        }
+      ]
+    },
+    {
+      "id": "curiosity-mars",
+      "date": "2012-08-06",
+      "title": "Le robot Curiosity se pose sur Mars",
+      "summary": "Le rover de la NASA atterrit dans le cratère Gale pour étudier l'habitabilité passée de la planète.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Curiosity_(rover)"
+        }
+      ]
+    },
+    {
+      "id": "ouragan-sandy",
+      "date": "2012-10-29",
+      "title": "L'ouragan Sandy frappe les Caraïbes et la côte est des États-Unis",
+      "summary": "L'ouragan fait plus de 200 morts, dont une partie en Haïti, et inonde New York.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ouragan_Sandy"
+        }
+      ]
+    },
+    {
+      "id": "palestine-etat-observateur",
+      "date": "2012-11-29",
+      "title": "La Palestine devient État observateur non membre de l'ONU",
+      "summary": "L'Assemblée générale rehausse le statut de la Palestine par 138 voix pour, 9 contre et 41 abstentions.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Palestine_(%C3%89tat)"
+        }
+      ]
+    },
+    {
+      "id": "intox-fin-du-monde-2012",
+      "date": "2012-12-21",
+      "title": "Démentie : la « fin du monde » maya du 21 décembre 2012",
+      "summary": "Des rumeurs annonçant une apocalypse liée au calendrier maya circulent dans le monde entier. La NASA et les spécialistes du monde maya rappellent qu'aucune source ne prédit la fin du monde ; la date passe sans incident.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9dictions_pour_d%C3%A9cembre_2012"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "amendement-doha-kyoto",
+      "title": "Amendement de Doha au protocole de Kyoto",
+      "summary": "Adopté lors de la COP18, il ouvre une deuxième période d'engagement (2013-2020) pour les pays industrialisés participants.",
+      "adopted_on": "2012-12-08",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Protocole de Kyoto",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_de_Kyoto"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2012",
+      "label": "Croissance du PIB mondial",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 3.3,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2012",
+      "label": "Population mondiale",
+      "value": 7.176,
+      "unit": "milliards",
+      "previous": 7.087,
+      "change": 1.27,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "hollande-elu",
+      "date": "2012-05-06",
+      "kind": "election",
+      "title": "François Hollande élu président de la République française",
+      "summary": "Le socialiste bat le président sortant Nicolas Sarkozy.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle française de 2012",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2012"
+        }
+      ]
+    },
+    {
+      "id": "obama-reelu",
+      "date": "2012-11-06",
+      "kind": "election",
+      "title": "Barack Obama réélu président des États-Unis",
+      "summary": "Le président démocrate bat le républicain Mitt Romney.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 2012",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_2012"
+        }
+      ]
+    },
+    {
+      "id": "xi-jinping-secretaire-general",
+      "date": "2012-11-15",
+      "kind": "government",
+      "title": "Xi Jinping prend la tête du Parti communiste chinois",
+      "summary": "Il devient secrétaire général du Parti, puis président de la République populaire de Chine en mars 2013.",
+      "sources": [
+        {
+          "label": "Wikipédia : Xi Jinping",
+          "url": "https://fr.wikipedia.org/wiki/Xi_Jinping"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "boson-de-higgs",
+    "draghi-whatever-it-takes",
+    "palestine-etat-observateur"
+  ]
+}

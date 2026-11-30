@@ -1,0 +1,210 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2010,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2010",
+  "moments": [
+    {
+      "id": "seisme-haiti",
+      "date": "2010-01-12",
+      "title": "Un séisme dévaste Haïti",
+      "summary": "Le tremblement de terre de magnitude 7,0 frappe la région de Port-au-Prince et fait plus de 200 000 morts selon les estimations, l'une des catastrophes les plus meurtrières de la décennie.",
+      "category": "catastrophes",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_2010_en_Ha%C3%AFti"
+        }
+      ]
+    },
+    {
+      "id": "retractation-wakefield",
+      "date": "2010-02-02",
+      "title": "The Lancet rétracte l'étude liant le vaccin ROR à l'autisme",
+      "summary": "Après une enquête du Conseil médical général britannique, la revue retire l'article d'Andrew Wakefield publié en 1998 ; le médecin est radié en mai. La rumeur qu'il a lancée continue pourtant de nourrir la défiance vaccinale.",
+      "category": "desinformation",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Andrew_Wakefield"
+        }
+      ]
+    },
+    {
+      "id": "nuage-eyjafjallajokull",
+      "date": "2010-04-15",
+      "title": "Le nuage de cendres d'un volcan islandais paralyse le trafic aérien européen",
+      "summary": "L'éruption de l'Eyjafjallajökull entraîne la fermeture d'une grande partie de l'espace aérien européen pendant près d'une semaine, avec plus de 100 000 vols annulés.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_de_l'Eyjafj%C3%B6ll_en_2010"
+        }
+      ]
+    },
+    {
+      "id": "maree-noire-deepwater-horizon",
+      "date": "2010-04-20",
+      "title": "Explosion de la plateforme Deepwater Horizon dans le golfe du Mexique",
+      "summary": "L'explosion tue onze ouvriers et provoque la plus grande marée noire de l'histoire des États-Unis, le puits n'étant colmaté qu'en juillet.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Deepwater_Horizon"
+        }
+      ]
+    },
+    {
+      "id": "plan-aide-grece",
+      "date": "2010-05-02",
+      "title": "Premier plan d'aide à la Grèce",
+      "summary": "La zone euro et le FMI accordent 110 milliards d'euros à la Grèce en échange d'un programme d'austérité, première étape de la crise de la dette souveraine européenne.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_de_la_dette_publique_grecque"
+        }
+      ]
+    },
+    {
+      "id": "inondations-pakistan",
+      "date": "2010-07-29",
+      "title": "Inondations historiques au Pakistan",
+      "summary": "Les pluies de mousson submergent environ un cinquième du pays et affectent quelque 20 millions de personnes.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Inondations_de_2010_au_Pakistan"
+        }
+      ]
+    },
+    {
+      "id": "bouazizi-tunisie",
+      "date": "2010-12-17",
+      "title": "L'immolation de Mohamed Bouazizi déclenche la révolution tunisienne",
+      "summary": "Le geste de ce vendeur ambulant à Sidi Bouzid provoque un soulèvement qui chasse le président Ben Ali le 14 janvier 2011 et inaugure le « printemps arabe ».",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_tunisienne"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "new-start",
+      "title": "Traité New START",
+      "summary": "Signé à Prague par Barack Obama et Dmitri Medvedev, il limite à 1 550 le nombre d'ogives nucléaires stratégiques déployées par chaque pays.",
+      "adopted_on": "2010-04-08",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : New START",
+          "url": "https://fr.wikipedia.org/wiki/New_START"
+        }
+      ]
+    },
+    {
+      "id": "protocole-nagoya",
+      "title": "Protocole de Nagoya sur l'accès aux ressources génétiques",
+      "summary": "Adopté lors de la COP10 de la Convention sur la diversité biologique, il organise le partage juste et équitable des avantages tirés de l'utilisation des ressources génétiques.",
+      "adopted_on": "2010-10-29",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Protocole de Nagoya",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_de_Nagoya"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2010",
+      "label": "Croissance du PIB mondial",
+      "value": 4.5,
+      "unit": "%",
+      "previous": -1.3,
+      "change": 5.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2010",
+      "label": "Population mondiale",
+      "value": 7.001,
+      "unit": "milliards",
+      "previous": 6.916,
+      "change": 1.22,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "cameron-premier-ministre",
+      "date": "2010-05-11",
+      "kind": "government",
+      "title": "David Cameron devient Premier ministre britannique",
+      "summary": "Les conservateurs forment une coalition avec les libéraux-démocrates, une première depuis la Seconde Guerre mondiale.",
+      "sources": [
+        {
+          "label": "Wikipédia : David Cameron",
+          "url": "https://fr.wikipedia.org/wiki/David_Cameron"
+        }
+      ]
+    },
+    {
+      "id": "dilma-rousseff",
+      "date": "2010-10-31",
+      "kind": "election",
+      "title": "Dilma Rousseff élue présidente du Brésil",
+      "summary": "Candidate du Parti des travailleurs soutenue par Lula, elle devient la première femme présidente du pays.",
+      "sources": [
+        {
+          "label": "Wikipédia : Dilma Rousseff",
+          "url": "https://fr.wikipedia.org/wiki/Dilma_Rousseff"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "seisme-haiti",
+    "bouazizi-tunisie",
+    "plan-aide-grece"
+  ]
+}

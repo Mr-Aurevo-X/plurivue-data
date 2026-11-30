@@ -1,0 +1,210 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 2017,
+  "generated_at": "2026-12-01T00:43:38+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 2017",
+  "moments": [
+    {
+      "id": "wannacry",
+      "date": "2017-05-12",
+      "title": "La cyberattaque WannaCry frappe des centaines de milliers d'ordinateurs",
+      "summary": "Un rançongiciel exploitant une faille de Windows paralyse hôpitaux britanniques, entreprises et administrations dans plus de 150 pays ; Washington et Londres l'attribueront à la Corée du Nord.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/WannaCry"
+        }
+      ]
+    },
+    {
+      "id": "retrait-us-accord-paris-annonce",
+      "date": "2017-06-01",
+      "title": "Donald Trump annonce le retrait des États-Unis de l'accord de Paris",
+      "summary": "Le président américain annonce que son pays quittera l'accord sur le climat ; le retrait ne deviendra effectif qu'en novembre 2020.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat"
+        }
+      ]
+    },
+    {
+      "id": "reprise-mossoul",
+      "date": "2017-07-10",
+      "title": "Les forces irakiennes reprennent Mossoul à l'État islamique",
+      "summary": "Après neuf mois de combats, Bagdad proclame la libération de la ville ; Raqqa, en Syrie, tombe en octobre.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Mossoul_(2016-2017)"
+        }
+      ]
+    },
+    {
+      "id": "exode-rohingyas",
+      "date": "2017-08-25",
+      "title": "Exode massif des Rohingyas de Birmanie",
+      "summary": "Une offensive de l'armée birmane pousse plus de 700 000 Rohingyas à fuir vers le Bangladesh ; une mission de l'ONU évoquera une intention génocidaire.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Rohingya"
+        }
+      ]
+    },
+    {
+      "id": "essai-nucleaire-coree-2017",
+      "date": "2017-09-03",
+      "title": "La Corée du Nord mène son essai nucléaire le plus puissant",
+      "summary": "Pyongyang affirme avoir testé une bombe à hydrogène ; le Conseil de sécurité durcit les sanctions.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Essai_nucl%C3%A9aire_nord-cor%C3%A9en_du_3_septembre_2017"
+        }
+      ]
+    },
+    {
+      "id": "ouragan-maria",
+      "date": "2017-09-20",
+      "title": "L'ouragan Maria dévaste Porto Rico",
+      "summary": "Après Irma, l'ouragan Maria ravage la Dominique et Porto Rico, où une étude estimera la surmortalité à près de 3 000 décès.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ouragan_Maria"
+        }
+      ]
+    },
+    {
+      "id": "metoo",
+      "date": "2017-10-15",
+      "title": "Le mouvement #MeToo se propage dans le monde",
+      "summary": "Après des révélations sur le producteur Harvey Weinstein, des millions de personnes témoignent de violences sexuelles sur les réseaux sociaux.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/MeToo"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "tian-adopte-2017",
+      "title": "Traité sur l'interdiction des armes nucléaires",
+      "summary": "Adopté à New York par 122 États, sans les puissances nucléaires ; la campagne ICAN reçoit le Nobel de la paix 2017. Il entre en vigueur en 2021.",
+      "adopted_on": "2017-07-07",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité sur l'interdiction des armes nucléaires",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l'interdiction_des_armes_nucl%C3%A9aires"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-2017",
+      "label": "Croissance du PIB mondial",
+      "value": 3.4,
+      "unit": "%",
+      "previous": 2.8,
+      "change": 0.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-2017",
+      "label": "Population mondiale",
+      "value": 7.614,
+      "unit": "milliards",
+      "previous": 7.528,
+      "change": 1.14,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "investiture-trump-2017",
+      "date": "2017-01-20",
+      "kind": "government",
+      "title": "Donald Trump devient président des États-Unis",
+      "summary": "Il prête serment et engage une politique « America First ».",
+      "sources": [
+        {
+          "label": "Wikipédia : Donald Trump",
+          "url": "https://fr.wikipedia.org/wiki/Donald_Trump"
+        }
+      ]
+    },
+    {
+      "id": "macron-elu",
+      "date": "2017-05-07",
+      "kind": "election",
+      "title": "Emmanuel Macron élu président de la République française",
+      "summary": "Il bat Marine Le Pen au second tour avec 66 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle française de 2017",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2017"
+        }
+      ]
+    },
+    {
+      "id": "chute-mugabe",
+      "date": "2017-11-21",
+      "kind": "government",
+      "title": "Robert Mugabe démissionne au Zimbabwe",
+      "summary": "Après une intervention de l'armée, le président au pouvoir depuis 37 ans démissionne ; Emmerson Mnangagwa lui succède.",
+      "sources": [
+        {
+          "label": "Wikipédia : Robert Mugabe",
+          "url": "https://fr.wikipedia.org/wiki/Robert_Mugabe"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "exode-rohingyas",
+    "retrait-us-accord-paris-annonce",
+    "metoo"
+  ]
+}
