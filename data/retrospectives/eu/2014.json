@@ -1,0 +1,204 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2014,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2014",
+  "moments": [
+    {
+      "id": "lettonie-euro",
+      "date": "2014-01-01",
+      "title": "La Lettonie adopte l'euro",
+      "summary": "Le 1er janvier 2014, la Lettonie remplace le lats par l'euro et devient le 18e pays de la zone euro ; sa banque centrale rejoint l'Eurosystème.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/euro/changeover/latvia/html/index.fr.html"
+        },
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "en",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2014/html/pr140101.en.html"
+        }
+      ]
+    },
+    {
+      "id": "elections-europeennes-2014",
+      "date": "2014-05-25",
+      "title": "Élections européennes : le PPE reste en tête, participation de 42,6 %",
+      "summary": "Du 22 au 25 mai 2014, les citoyens élisent 751 députés européens. Le Parti populaire européen arrive en tête avec 221 sièges. La participation moyenne est de 42,61 %.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement européen",
+          "language": "fr",
+          "url": "https://www.europarl.europa.eu/elections2014-results/fr/election-results-2014.html"
+        }
+      ]
+    },
+    {
+      "id": "sanctions-russie",
+      "date": "2014-07-29",
+      "title": "Premières sanctions économiques sectorielles contre la Russie",
+      "summary": "Le 29 juillet 2014, après l'annexion de la Crimée et la destruction du vol MH17 au-dessus de l'est de l'Ukraine, l'UE décide des sanctions sectorielles : accès restreint des banques publiques russes aux marchés de capitaux, embargo sur les armes et contrôles sur certaines technologies énergétiques.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/media/22022/144163.pdf"
+        },
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/STATEMENT_14_244"
+        }
+      ]
+    },
+    {
+      "id": "commission-juncker",
+      "date": "2014-11-01",
+      "title": "La Commission Juncker entre en fonction",
+      "summary": "Approuvée par le Parlement européen le 22 octobre 2014 par 423 voix contre 209 et 67 abstentions, la Commission présidée par Jean-Claude Juncker prend ses fonctions le 1er novembre 2014.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/es/ip_14_1192/"
+        },
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014D0749"
+        }
+      ]
+    },
+    {
+      "id": "bce-supervision",
+      "date": "2014-11-04",
+      "title": "La BCE devient le superviseur des banques de la zone euro",
+      "summary": "Le 4 novembre 2014, la BCE assume la responsabilité du contrôle bancaire dans la zone euro dans le cadre du mécanisme de surveillance unique, en supervisant directement les banques importantes.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2014/html/pr141104.fr.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2014",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 0.4,
+      "unit": "%",
+      "previous": 1.4,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2014",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 0.4,
+      "unit": "%",
+      "previous": 1.3,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2014",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 0.0,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2014",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 11.0,
+      "unit": "%",
+      "previous": 11.6,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "pe-2014",
+      "date": "2014-05-25",
+      "kind": "election",
+      "title": "Élections au Parlement européen du 22 au 25 mai 2014",
+      "summary": "751 députés élus ; le PPE obtient 221 sièges. Participation moyenne : 42,61 %.",
+      "sources": [
+        {
+          "label": "Parlement européen, résultats",
+          "url": "https://www.europarl.europa.eu/elections2014-results/fr/election-results-2014.html"
+        }
+      ]
+    },
+    {
+      "id": "tusk-elu",
+      "date": "2014-08-30",
+      "kind": "government",
+      "title": "Donald Tusk élu président du Conseil européen",
+      "summary": "Le Conseil européen élit le Premier ministre polonais Donald Tusk le 30 août 2014 ; il succède à Herman Van Rompuy le 1er décembre 2014.",
+      "sources": [
+        {
+          "label": "EUR-Lex, décision 2014/638/UE",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014D0638"
+        }
+      ]
+    },
+    {
+      "id": "commission-juncker",
+      "date": "2014-11-01",
+      "kind": "government",
+      "title": "La Commission Juncker prend ses fonctions",
+      "summary": "Nommée par le Conseil européen le 23 octobre 2014 après le vote d'approbation du Parlement, la Commission entre en fonction pour un mandat courant jusqu'au 31 octobre 2019.",
+      "sources": [
+        {
+          "label": "EUR-Lex, décision 2014/749/UE",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014D0749"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-europeennes-2014",
+    "sanctions-russie",
+    "commission-juncker"
+  ]
+}

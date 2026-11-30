@@ -1,0 +1,193 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2016,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2016",
+  "moments": [
+    {
+      "id": "arrestation-abdeslam",
+      "date": "2016-03-18",
+      "title": "Salah Abdeslam arrêté à Molenbeek",
+      "summary": "Le 18 mars 2016, Salah Abdeslam, seul membre encore en vie des commandos des attentats de Paris, est arrêté lors d'un assaut rue des Quatre-Vents à Molenbeek-Saint-Jean, après quatre mois de cavale.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/assaut-termine-dans-la-rue-des-quatre-vents-a-molenbeek-salah-abdeslam-arrete-videos-9244482"
+        },
+        {
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attaques-du-13-novembre-a-paris/arrestation-de-salah-abdeslam/attentats-du-13-novembre-salah-abdelsam-arrete-a-molenbeek_1365547.html"
+        }
+      ]
+    },
+    {
+      "id": "attentats-22-mars",
+      "date": "2016-03-22",
+      "title": "Attentats de Zaventem et de Maelbeek : 32 morts",
+      "summary": "Le 22 mars 2016, deux explosions frappent l'aéroport de Bruxelles à Zaventem, puis une troisième la station de métro Maelbeek. Les attentats, revendiqués par le groupe État islamique, font 32 morts et plus de 300 blessés.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2022/03/22/il-y-a-six-ans-deux-attentats-faisaient-32-morts-et-plus-de-300/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/attentats-a-bruxelles-les-faits-et-les-chiffres-9248508"
+        }
+      ]
+    },
+    {
+      "id": "thiam-or-rio",
+      "date": "2016-08-13",
+      "title": "Nafissatou Thiam championne olympique de l'heptathlon",
+      "summary": "Aux Jeux de Rio, Nafissatou Thiam, 21 ans, remporte l'heptathlon avec 6 810 points, devant la Britannique Jessica Ennis-Hill.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Comité international olympique",
+          "language": "en",
+          "url": "https://www.olympics.com/en/olympic-games/rio-2016/results/athletics/heptathlon-women"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/une-exceptionnelle-thiam-enleve-le-titre-de-l-heptathlon-la-4e-medaille-belge-9377422"
+        }
+      ]
+    },
+    {
+      "id": "caterpillar-gosselies",
+      "date": "2016-09-02",
+      "title": "Caterpillar annonce la fermeture de son site de Gosselies",
+      "summary": "Le 2 septembre 2016, Caterpillar annonce son intention de fermer son usine de Gosselies, près de Charleroi ; environ 2 200 emplois directs sont touchés.",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/economie/caterpillar-gosselies-va-fermer-2-200-emplois-touches-57c9008f3570cbdd8863193a"
+        }
+      ]
+    },
+    {
+      "id": "ceta-wallonie",
+      "date": "2016-10-27",
+      "title": "La Wallonie lève son blocage sur le CETA après un accord intra-belge",
+      "summary": "Après plusieurs semaines de refus du Parlement wallon, un accord intra-belge est trouvé le 27 octobre 2016 sur le traité commercial UE-Canada (CETA), avec des garanties sur l'arbitrage et l'agriculture. Le Parlement wallon approuve la délégation de signature le lendemain.",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/ceta-un-accord-intra-belge-a-ete-trouve-les-differents-parlements-vont-voter-9441341"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/le-parlement-wallon-vote-en-faveur-du-ceta-9442743"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2017",
+      "value": 11351727,
+      "unit": "habitants",
+      "previous": 11311117,
+      "change": 40610,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.8,
+      "unit": "%",
+      "previous": 0.6,
+      "change": 1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.9,
+      "unit": "%",
+      "previous": 8.7,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.2,
+      "unit": "%",
+      "previous": 1.5,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 105.8,
+      "unit": "% du PIB",
+      "previous": 105.7,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -2.4,
+      "unit": "% du PIB",
+      "previous": -2.5,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "attentats-22-mars",
+    "ceta-wallonie",
+    "thiam-or-rio"
+  ]
+}

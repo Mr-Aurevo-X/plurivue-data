@@ -1,0 +1,208 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2010,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2010",
+  "moments": [
+    {
+      "id": "catastrophe-buizingen",
+      "date": "2010-02-15",
+      "title": "Catastrophe ferroviaire de Buizingen : 19 morts",
+      "summary": "Le 15 février 2010 vers 8 h 28, un train local Louvain-Braine-le-Comte percute un train IC Quiévrain-Liège à Buizingen, près de Hal. Le bilan définitif est de 19 morts et environ 160 blessés, le plus lourd accident ferroviaire du pays au XXIe siècle. La SNCB et Infrabel seront jugées en partie responsables près de dix ans plus tard.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/catastrophe-ferroviaire-buizingen-un-hommage-rendu-aux-victimes-de-la-catastrophe-de-buizingen-quinze-ans-plus-tard-11504438"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/catastrophe-de-buizingen-l-instruction-est-terminee-9428388"
+        }
+      ]
+    },
+    {
+      "id": "chute-leterme-ii",
+      "date": "2010-04-22",
+      "title": "L'Open VLD quitte le gouvernement Leterme II sur la question de BHV",
+      "summary": "Le 22 avril 2010, l'Open VLD retire sa confiance au gouvernement Leterme II, faute d'accord sur la scission de l'arrondissement électoral de Bruxelles-Hal-Vilvorde. Le Premier ministre remet sa démission ; le Roi l'accepte le 26 avril et charge le gouvernement des affaires courantes. Des élections anticipées suivent.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2010/04/22/l_open_vld_quittelegouvernement-1-764836/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/crise-politique-le-roi-a-accepte-la-demission-d-yves-leterme-4985923"
+        }
+      ]
+    },
+    {
+      "id": "elections-13-juin-2010",
+      "date": "2010-06-13",
+      "title": "Élections fédérales anticipées : la N-VA devient le premier parti",
+      "summary": "Aux élections du 13 juin 2010, la N-VA obtient 27 sièges sur 150 à la Chambre (17,4 % des voix), devant le PS (26 sièges). Le CD&V (17), le MR (18), le sp.a et l'Open VLD (13 chacun) suivent. S'ouvre la plus longue formation de gouvernement de l'histoire du pays.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/222182"
+        },
+        {
+          "outlet": "VRT NWS",
+          "language": "en",
+          "url": "https://www.vrt.be/vrtnws/en/2010/06/14/n-va_wins_generalelection-1-800881/"
+        }
+      ]
+    },
+    {
+      "id": "operation-calice",
+      "date": "2010-06-24",
+      "title": "Opération Calice : perquisitions à l'archevêché de Malines",
+      "summary": "Dans une enquête sur des abus sexuels dans l'Église, la justice perquisitionne le 24 juin 2010 le palais archiépiscopal de Malines, le domicile du cardinal Danneels et le siège de la commission Adriaenssens, où des centaines de dossiers de plaintes sont saisis. Plusieurs de ces perquisitions seront ensuite jugées illégales.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2011/11/29/les_perquisitionschezdanneelsillegales-1-1165668/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/operation-calice-un-an-et-demi-de-procedures-7399743"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2011",
+      "value": 11000638,
+      "unit": "habitants",
+      "previous": 10839905,
+      "change": 160733,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 0.0,
+      "change": 2.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.4,
+      "unit": "%",
+      "previous": 8.0,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.7,
+      "unit": "%",
+      "previous": -1.9,
+      "change": 4.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 100.3,
+      "unit": "% du PIB",
+      "previous": 99.9,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.1,
+      "unit": "% du PIB",
+      "previous": -5.4,
+      "change": 1.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "chute-leterme-ii",
+      "date": "2010-04-26",
+      "kind": "government",
+      "title": "Le Roi accepte la démission du gouvernement Leterme II",
+      "summary": "Après le départ de l'Open VLD le 22 avril, le Roi accepte la démission le 26 avril 2010 ; le gouvernement Leterme II (CD&V, MR, PS, Open VLD, cdH) reste en affaires courantes jusqu'au 5 décembre 2011.",
+      "sources": [
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/crise-politique-le-roi-a-accepte-la-demission-d-yves-leterme-4985923"
+        },
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/letermeii"
+        }
+      ]
+    },
+    {
+      "id": "elections-2010",
+      "date": "2010-06-13",
+      "kind": "election",
+      "title": "Élections législatives fédérales anticipées du 13 juin 2010",
+      "summary": "Premier parti : N-VA, 27 sièges sur 150. Suivent le PS (26), le MR (18), le CD&V (17), le sp.a et l'Open VLD (13 chacun).",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre 2010",
+          "url": "https://resultatselection.belgium.be/fr/election-results/222182"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-13-juin-2010",
+    "chute-leterme-ii",
+    "catastrophe-buizingen"
+  ]
+}

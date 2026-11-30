@@ -1,0 +1,161 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2012,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2012",
+  "moments": [
+    {
+      "id": "pacte-budgetaire",
+      "date": "2012-03-02",
+      "title": "Signature du traité sur la stabilité, la coordination et la gouvernance",
+      "summary": "Le 2 mars 2012, 25 États membres, tous sauf le Royaume-Uni et la République tchèque, signent le « pacte budgétaire », qui impose notamment une règle d'équilibre budgétaire. Il entre en vigueur le 1er janvier 2013.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2012008"
+        },
+        {
+          "outlet": "Fondation Robert Schuman",
+          "language": "fr",
+          "url": "https://www.robert-schuman.eu/fr/nos-dossiers-pedagogiques/4-comprendre-le-pacte-budgetaire"
+        }
+      ]
+    },
+    {
+      "id": "draghi-whatever-it-takes",
+      "date": "2012-07-26",
+      "title": "Mario Draghi : la BCE fera « tout ce qu'il faudra » pour l'euro",
+      "summary": "Le 26 juillet 2012 à Londres, le président de la BCE déclare que, dans le cadre de son mandat, la banque centrale est prête à faire « whatever it takes » pour préserver l'euro. La déclaration marque un tournant dans la crise des dettes souveraines.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "en",
+          "url": "https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html"
+        }
+      ]
+    },
+    {
+      "id": "inauguration-mes",
+      "date": "2012-10-08",
+      "title": "Inauguration du Mécanisme européen de stabilité",
+      "summary": "Le 8 octobre 2012, le Mécanisme européen de stabilité, fonds permanent de sauvetage de la zone euro, est inauguré. Sa capacité maximale de prêt est de 500 milliards d'euros.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Mécanisme européen de stabilité",
+          "language": "en",
+          "url": "https://www.esm.europa.eu/press-releases/european-stability-mechanism-esm-inaugurated"
+        }
+      ]
+    },
+    {
+      "id": "prix-nobel-paix",
+      "date": "2012-12-10",
+      "title": "L'Union européenne reçoit le prix Nobel de la paix",
+      "summary": "Annoncé le 12 octobre 2012, le prix Nobel de la paix est remis à l'UE à Oslo le 10 décembre 2012, pour avoir contribué pendant plus de six décennies à la paix et à la réconciliation, à la démocratie et aux droits de l'homme en Europe.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Fondation Nobel",
+          "language": "en",
+          "url": "https://www.nobelprize.org/prizes/peace/2012/press-release/"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 2010-2019",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "tscg",
+      "title": "Traité sur la stabilité, la coordination et la gouvernance au sein de l'UEM",
+      "summary": "Traité intergouvernemental signé le 2 mars 2012 par 25 États membres ; il fixe une règle d'équilibre budgétaire à transposer en droit national et entre en vigueur le 1er janvier 2013.",
+      "adopted_on": "2012-03-02",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'UE, texte du traité",
+          "url": "https://skribi.consilium.europa.eu/media/20386/st00tscg26-fr-12.pdf"
+        },
+        {
+          "label": "Conseil de l'UE, fiche du traité",
+          "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2012008"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2012",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.5,
+      "unit": "%",
+      "previous": 2.7,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2012",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 2.6,
+      "unit": "%",
+      "previous": 2.9,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2012",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": -0.8,
+      "unit": "%",
+      "previous": 1.9,
+      "change": -2.7,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2012",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 11.1,
+      "unit": "%",
+      "previous": 10.1,
+      "change": 1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "draghi-whatever-it-takes",
+    "pacte-budgetaire",
+    "prix-nobel-paix"
+  ]
+}

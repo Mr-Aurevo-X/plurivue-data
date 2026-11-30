@@ -1,0 +1,216 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2011,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2011",
+  "moments": [
+    {
+      "id": "pukkelpop-tempete",
+      "date": "2011-08-18",
+      "title": "Tempête meurtrière au festival Pukkelpop",
+      "summary": "Le 18 août 2011, un violent orage s'abat sur le festival Pukkelpop à Kiewit, près de Hasselt. Des chapiteaux s'effondrent et des arbres sont déracinés : cinq personnes meurent et de nombreuses autres sont blessées. Les organisateurs annulent le reste du festival.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/pukkelpop-5-morts-3-blesses-graves-le-festival-est-annule-6613013"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2011/08/19/pukkelpop-les-5-personnes-decedees-sont-belges-FUQUG7CMXZF2DM4WNKAOESVA2E/"
+        }
+      ]
+    },
+    {
+      "id": "dexia-banque-belgique",
+      "date": "2011-10-10",
+      "title": "L'État rachète Dexia Banque Belgique pour 4 milliards d'euros",
+      "summary": "Face au démantèlement du groupe Dexia, l'État belge reprend 100 % de Dexia Banque Belgique pour 4 milliards d'euros, une opération finalisée le 20 octobre 2011 via la Société fédérale de participations et d'investissement. La banque est rebaptisée Belfius en 2012.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/entreprises-startup/2011/10/10/letat-belge-prend-100-de-dexia-banque-belgique-pour-4-milliards-deuros-FNPYT4BOUNAYBFYJDPQ35ZBE6A/"
+        },
+        {
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/article/2011/10/10/dexia-idUSL5E7L90W720111010/"
+        }
+      ]
+    },
+    {
+      "id": "accord-institutionnel",
+      "date": "2011-10-11",
+      "title": "Accord institutionnel pour la sixième réforme de l'État",
+      "summary": "Le 11 octobre 2011, huit partis (PS, MR, cdH, Ecolo, CD&V, sp.a, Open VLD, Groen!) concluent l'accord institutionnel de la sixième réforme de l'État. Il prévoit la scission de la circonscription électorale de Bruxelles-Hal-Vilvorde, le transfert de compétences aux entités fédérées et une réforme du Sénat et de la loi de financement.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/les-huit-partis-ont-valide-l-accord-institutionnel-6890443"
+        },
+        {
+          "outlet": "CRISP, Vocabulaire politique",
+          "language": "fr",
+          "url": "https://www.vocabulairepolitique.be/accord-institutionnel-pour-la-sixieme-reforme-de-l-etat/"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-di-rupo",
+      "date": "2011-12-06",
+      "title": "Le gouvernement Di Rupo prête serment après 541 jours de crise",
+      "summary": "Le 6 décembre 2011, Elio Di Rupo (PS) et son équipe de six partis (PS, MR, cdH, CD&V, Open VLD, sp.a) prêtent serment devant le Roi, 541 jours après les élections de juin 2010. Selon la presse, il est le premier Premier ministre socialiste et francophone depuis trente-huit ans.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2011/12/06/leterme-a-remis-le-badge-du-16-rue-de-la-loi-a-di-rupo-FTPWY5JOFRDEPAYXUUV62RMDR4/"
+        },
+        {
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/monde/europe/belgique-un-nouveau-gouvernement-mais-encore-beaucoup-de-problemes_35685.html"
+        }
+      ]
+    },
+    {
+      "id": "tuerie-liege",
+      "date": "2011-12-13",
+      "title": "Tuerie de la place Saint-Lambert à Liège",
+      "summary": "Le 13 décembre 2011, Nordine Amrani lance des grenades et tire sur la foule place Saint-Lambert, à Liège, avant de se donner la mort. L'attaque fait cinq morts sur la place et plus d'une centaine de blessés ; une sixième victime avait été tuée par l'auteur plus tôt dans la journée.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/il-y-a-5-ans-nordine-amrani-faisait-6-morts-et-130-blesses-dans-la-tuerie-de-liege-9479198"
+        },
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2012/12/13/liege_se_souvientdesvictimesdelafusilladede2011-1-1503617/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2012",
+      "value": 11075889,
+      "unit": "habitants",
+      "previous": 11000638,
+      "change": 75251,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 3.4,
+      "unit": "%",
+      "previous": 2.3,
+      "change": 1.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.2,
+      "unit": "%",
+      "previous": 8.4,
+      "change": -1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 2.7,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 102.8,
+      "unit": "% du PIB",
+      "previous": 100.3,
+      "change": 2.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.4,
+      "unit": "% du PIB",
+      "previous": -4.1,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "di-rupo",
+      "date": "2011-12-05",
+      "kind": "government",
+      "title": "Gouvernement Di Rupo (PS, MR, cdH, CD&V, Open VLD, sp.a)",
+      "summary": "Six partis forment le gouvernement fédéral dirigé par Elio Di Rupo, nommé le 5 décembre et installé le 6 décembre 2011, après 541 jours de crise. Il reste en fonction jusqu'au 11 octobre 2014.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/dirupo"
+        },
+        {
+          "label": "La Libre",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2011/12/06/leterme-a-remis-le-badge-du-16-rue-de-la-loi-a-di-rupo-FTPWY5JOFRDEPAYXUUV62RMDR4/"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "gouvernement-di-rupo",
+    "accord-institutionnel",
+    "tuerie-liege"
+  ]
+}

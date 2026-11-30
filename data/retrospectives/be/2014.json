@@ -1,0 +1,258 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2014,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2014",
+  "moments": [
+    {
+      "id": "sixieme-reforme-moniteur",
+      "date": "2014-01-31",
+      "title": "Publication des textes de la sixième réforme de l'État",
+      "summary": "Le 31 janvier 2014, les modifications de la Constitution, les lois spéciales et les lois qui exécutent la sixième réforme de l'État sont publiées au Moniteur belge, soit environ 1 000 pages de textes. Les entités fédérées reçoivent de nouvelles compétences et des moyens supplémentaires.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium.be",
+          "language": "fr",
+          "url": "https://www.belgium.be/fr/la_belgique/connaitre_le_pays/histoire/la_belgique_a_partir_de_1830/constitution_de_l_etat_federal/sixieme_reforme_etat"
+        }
+      ]
+    },
+    {
+      "id": "euthanasie-mineurs",
+      "date": "2014-02-13",
+      "title": "La Chambre étend l'euthanasie aux mineurs",
+      "summary": "Le 13 février 2014, la Chambre adopte, avec 44 voix contre et 12 abstentions, l'extension de la loi de 2002 sur l'euthanasie aux mineurs dotés de la capacité de discernement, en situation médicale sans issue et de souffrance physique insupportable, avec l'accord des parents.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2014/02/14/la_chambre_depenaliseleuthanasiepourlesmineurs-1-1875409/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/euthanasie-des-mineurs-la-chambre-a-vote-l-extension-de-la-loi-de-2002-8200201"
+        }
+      ]
+    },
+    {
+      "id": "attentat-musee-juif",
+      "date": "2014-05-24",
+      "title": "Attentat au Musée juif de Belgique : quatre morts",
+      "summary": "Le 24 mai 2014, un homme ouvre le feu au Musée juif de Belgique, rue des Minimes à Bruxelles. Quatre personnes sont tuées.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/il-y-a-dix-ans-l-attentat-du-musee-juif-a-plonge-la-belgique-dans-la-terreur-11378225"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/hommage-aux-victimes-de-la-tuerie-du-musee-juif-il-y-a-tout-juste-un-an-8988758"
+        }
+      ]
+    },
+    {
+      "id": "elections-25-mai-2014",
+      "date": "2014-05-25",
+      "title": "Élections fédérales, régionales et européennes : la N-VA à 33 sièges",
+      "summary": "Le 25 mai 2014, la N-VA obtient 33 sièges sur 150 à la Chambre (20,3 %), devant le PS (23), le MR (20) et le CD&V (18).",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/222892"
+        }
+      ]
+    },
+    {
+      "id": "diables-mondial-2014",
+      "date": "2014-07-05",
+      "title": "Les Diables rouges en quart de finale de la Coupe du monde",
+      "summary": "De retour en Coupe du monde après douze ans d'absence, la Belgique atteint les quarts de finale au Brésil. Elle est éliminée par l'Argentine (1-0) le 5 juillet 2014 à Brasilia.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "FIFA",
+          "language": "fr",
+          "url": "https://www.fifa.com/fr/match-centre/match/17/251164/255953/300186504"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/sports/football/2014/07/05/les-diables-rouges-quittent-le-bresil-la-tete-haute-1-0-AHB7VPI4RFG6XLPEFQTHH6KZ5A/"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-michel",
+      "date": "2014-10-11",
+      "title": "Le gouvernement Michel prête serment",
+      "summary": "Le 11 octobre 2014, Charles Michel (MR) devient Premier ministre d'une coalition N-VA, MR, CD&V et Open VLD, dite « suédoise ». Le MR est le seul parti francophone de la majorité fédérale.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/gouvernement-michel-les-faits-marquants-de-la-passation-de-pouvoirs-8375551"
+        },
+        {
+          "outlet": "News.belgium.be",
+          "language": "nl",
+          "url": "https://news.belgium.be/nl/node/17515/pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "euthanasie-mineurs",
+      "title": "Loi du 28 février 2014 étendant l'euthanasie aux mineurs",
+      "summary": "Modifie la loi du 28 mai 2002 pour permettre l'euthanasie d'un mineur doté de la capacité de discernement, en situation médicale sans issue, avec avis d'un pédopsychiatre ou psychologue et accord des représentants légaux.",
+      "adopted_on": "2014-02-28",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, SPF Justice",
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?cn_search=2014022803&language=fr&lg_txt=f"
+        },
+        {
+          "label": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/fr/2014/02/14/la_chambre_depenaliseleuthanasiepourlesmineurs-1-1875409/"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2015",
+      "value": 11237274,
+      "unit": "habitants",
+      "previous": 11180840,
+      "change": 56434,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.5,
+      "unit": "%",
+      "previous": 1.2,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.7,
+      "unit": "%",
+      "previous": 8.6,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.8,
+      "unit": "%",
+      "previous": 0.3,
+      "change": 1.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 106.6,
+      "unit": "% du PIB",
+      "previous": 105.1,
+      "change": 1.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.2,
+      "unit": "% du PIB",
+      "previous": -3.2,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-2014",
+      "date": "2014-05-25",
+      "kind": "election",
+      "title": "Élections législatives fédérales du 25 mai 2014",
+      "summary": "Premier parti : N-VA, 33 sièges sur 150. Suivent le PS (23), le MR (20), le CD&V (18) et l'Open VLD (14).",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre 2014",
+          "url": "https://resultatselection.belgium.be/fr/election-results/222892"
+        }
+      ]
+    },
+    {
+      "id": "michel-i",
+      "date": "2014-10-11",
+      "kind": "government",
+      "title": "Gouvernement Michel I (N-VA, MR, CD&V, Open VLD)",
+      "summary": "Charles Michel succède à Elio Di Rupo le 11 octobre 2014 à la tête d'une coalition de quatre partis.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/michel"
+        },
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/gouvernement-michel-les-faits-marquants-de-la-passation-de-pouvoirs-8375551"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-25-mai-2014",
+    "attentat-musee-juif",
+    "gouvernement-michel"
+  ]
+}

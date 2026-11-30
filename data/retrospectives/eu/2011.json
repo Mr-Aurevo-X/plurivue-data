@@ -1,0 +1,166 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2011,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2011",
+  "moments": [
+    {
+      "id": "estonie-euro",
+      "date": "2011-01-01",
+      "title": "L'Estonie adopte l'euro",
+      "summary": "Le 1er janvier 2011, l'Estonie remplace la couronne estonienne par l'euro et devient le dix-septième pays de la zone euro.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/euro/changeover/estonia/html/index.fr.html"
+        }
+      ]
+    },
+    {
+      "id": "aide-portugal",
+      "date": "2011-05-17",
+      "title": "Programme d'assistance de 78 milliards d'euros pour le Portugal",
+      "summary": "En mai 2011, le Portugal obtient un programme de trois ans de 78 milliards d'euros, financé à parts égales par le mécanisme européen de stabilisation, le Fonds européen de stabilité financière et le FMI, en échange de réformes et d'un assainissement budgétaire.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Eurogroupe et Ecofin",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/media/25725/122011.pdf"
+        },
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://economy-finance.ec.europa.eu/eu-financial-assistance/euro-area-countries/financial-assistance-portugal_en"
+        }
+      ]
+    },
+    {
+      "id": "traite-adhesion-croatie",
+      "date": "2011-12-09",
+      "title": "Signature du traité d'adhésion de la Croatie",
+      "summary": "Le 9 décembre 2011, le traité relatif à l'adhésion de la République de Croatie à l'Union européenne est signé à Bruxelles. La Croatie deviendra le 28e État membre le 1er juillet 2013.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12012J%2FTXT"
+        },
+        {
+          "outlet": "Sénat (France)",
+          "language": "fr",
+          "url": "https://www.senat.fr/leg/pjl12-225-conv.pdf"
+        }
+      ]
+    },
+    {
+      "id": "six-pack",
+      "date": "2011-12-13",
+      "title": "Entrée en vigueur du « six-pack » sur la gouvernance économique",
+      "summary": "Le 13 décembre 2011 entrent en vigueur six textes (cinq règlements et une directive) qui renforcent la surveillance budgétaire, la procédure de déficit excessif et la détection des déséquilibres macroéconomiques dans l'UE et la zone euro.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Europaforum Luxembourg",
+          "language": "fr",
+          "url": "https://europaforum.public.lu/fr/dossiers-thematiques/2011/six-pack/index.html"
+        },
+        {
+          "outlet": "Parlement européen",
+          "language": "en",
+          "url": "https://www.europarl.europa.eu/factsheets/en/sheet/89/the-eu-framework-for-fiscal-policies"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "six-pack",
+      "title": "Paquet « six-pack » sur la gouvernance économique (cinq règlements et une directive)",
+      "summary": "Renforce le pacte de stabilité et de croissance, introduit des sanctions plus automatiques pour la zone euro et crée la procédure concernant les déséquilibres macroéconomiques. Entré en vigueur le 13 décembre 2011.",
+      "adopted_on": "2011-11-16",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Conseil de l'UE, adoption des textes",
+          "url": "https://www.consilium.europa.eu/uedocs/cms_data/docs/pressdata/en/ecofin/125952.pdf"
+        },
+        {
+          "label": "Europaforum Luxembourg",
+          "url": "https://europaforum.public.lu/fr/dossiers-thematiques/2011/six-pack/index.html"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2011",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 1.6,
+      "change": 1.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2011",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 2.9,
+      "unit": "%",
+      "previous": 1.8,
+      "change": 1.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2011",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 2.1,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2011",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 10.1,
+      "unit": "%",
+      "previous": 10.1,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "six-pack",
+    "aide-portugal",
+    "traite-adhesion-croatie"
+  ]
+}

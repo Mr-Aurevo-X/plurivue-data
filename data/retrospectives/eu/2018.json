@@ -1,0 +1,159 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2018,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2018",
+  "moments": [
+    {
+      "id": "rgpd-application",
+      "date": "2018-05-25",
+      "title": "Le RGPD entre en application",
+      "summary": "Le 25 mai 2018, le règlement général sur la protection des données devient applicable dans tous les États membres.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/content/news/general-data-protection-regulation-GDPR-applies-from-25-May-2018.html?locale=fr"
+        }
+      ]
+    },
+    {
+      "id": "accord-ue-japon",
+      "date": "2018-07-17",
+      "title": "Signature de l'accord de partenariat économique UE-Japon",
+      "summary": "Le 17 juillet 2018, l'UE et le Japon signent à Tokyo un accord de partenariat économique, entré en vigueur le 1er février 2019.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/summary/economic-partnership-agreement-between-the-eu-and-japan.html"
+        },
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2018/12/21/eu-japan-trade-agreement-will-enter-into-force-on-1-february-2019/"
+        }
+      ]
+    },
+    {
+      "id": "grece-fin-programme",
+      "date": "2018-08-20",
+      "title": "La Grèce achève son troisième programme d'aide",
+      "summary": "Le 20 août 2018, la Grèce termine son programme du Mécanisme européen de stabilité, qui lui a versé 61,9 milliards d'euros sur un plafond de 86 milliards, et sort de huit années de programmes d'assistance.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Mécanisme européen de stabilité",
+          "language": "en",
+          "url": "https://www.esm.europa.eu/press-releases/greece-successfully-concludes-esm-programme"
+        },
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/infographics/financial-assistance-to-greece-2010-2018/"
+        }
+      ]
+    },
+    {
+      "id": "article-7-hongrie",
+      "date": "2018-09-12",
+      "title": "Le Parlement européen déclenche l'article 7 contre la Hongrie",
+      "summary": "Le 12 septembre 2018, le Parlement adopte par 448 voix contre 197 et 48 abstentions le rapport demandant au Conseil de constater un risque clair de violation grave des valeurs de l'UE par la Hongrie.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement européen",
+          "language": "fr",
+          "url": "https://www.europarl.europa.eu/news/fr/press-room/20180906IPR12104/etat-de-droit-en-hongrie-le-parlement-appelle-l-ue-a-agir"
+        }
+      ]
+    },
+    {
+      "id": "accord-retrait-approuve",
+      "date": "2018-11-25",
+      "title": "Les Vingt-Sept approuvent l'accord de retrait du Royaume-Uni",
+      "summary": "Le 25 novembre 2018, le Conseil européen (article 50) approuve l'accord de retrait du Royaume-Uni et la déclaration politique sur les relations futures, en vue d'une entrée en vigueur le 30 mars 2019.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2018/11/25/european-council-art-50-conclusions-25-november-2018/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2018",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 1.8,
+      "unit": "%",
+      "previous": 1.5,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2018",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 1.8,
+      "unit": "%",
+      "previous": 1.6,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2018",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 2.9,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2018",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 7.4,
+      "unit": "%",
+      "previous": 8.3,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "accord-retrait-approuve",
+    "grece-fin-programme",
+    "rgpd-application"
+  ]
+}

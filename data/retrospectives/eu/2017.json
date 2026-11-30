@@ -1,0 +1,154 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2017,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2017",
+  "moments": [
+    {
+      "id": "declaration-de-rome",
+      "date": "2017-03-25",
+      "title": "Déclaration de Rome pour les 60 ans des traités",
+      "summary": "Le 25 mars 2017, les dirigeants de 27 États membres et des institutions adoptent la déclaration de Rome, qui affirme que l'Union est « une et indivisible » et fixe quatre priorités : sécurité, prospérité et durabilité, dimension sociale, rôle mondial.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2017/03/25/rome-declaration/"
+        }
+      ]
+    },
+    {
+      "id": "notification-article-50",
+      "date": "2017-03-29",
+      "title": "Le Royaume-Uni notifie son retrait de l'UE",
+      "summary": "Le 29 mars 2017, la Première ministre Theresa May adresse au président du Conseil européen Donald Tusk la lettre notifiant l'intention du Royaume-Uni de quitter l'Union, au titre de l'article 50 du traité.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/media/24079/070329_uk_letter_tusk_art50.pdf"
+        },
+        {
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://commission.europa.eu/news-and-media/news/notification-article-50-teu-united-kingdom-2017-03-29_en"
+        }
+      ]
+    },
+    {
+      "id": "fin-itinerance",
+      "date": "2017-06-15",
+      "title": "Fin des frais d'itinérance dans l'UE",
+      "summary": "Depuis le 15 juin 2017, appels, SMS et données mobiles utilisés lors d'un séjour dans un autre pays de l'UE sont facturés au tarif national, sans surcoût d'itinérance.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Commission européenne",
+          "language": "fr",
+          "url": "https://digital-strategy.ec.europa.eu/fr/policies/roaming-history"
+        }
+      ]
+    },
+    {
+      "id": "socle-droits-sociaux",
+      "date": "2017-11-17",
+      "title": "Proclamation du socle européen des droits sociaux",
+      "summary": "Le 17 novembre 2017, au sommet social de Göteborg, le Parlement, le Conseil et la Commission proclament le socle européen des droits sociaux, qui énonce 20 principes sur l'égalité des chances, les conditions de travail et la protection sociale.",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2017/11/17/european-pillar-of-social-rights-proclamation-and-signing/"
+        }
+      ]
+    },
+    {
+      "id": "cooperation-structuree",
+      "date": "2017-12-11",
+      "title": "Lancement de la coopération structurée permanente en défense",
+      "summary": "Le 11 décembre 2017, le Conseil établit la coopération structurée permanente (CSP/PESCO) en matière de sécurité et de défense, avec 25 États membres participants.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/summary/permanent-structured-cooperation-on-defence-and-security-pesco.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2017",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 1.5,
+      "unit": "%",
+      "previous": 0.2,
+      "change": 1.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2017",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 0.2,
+      "change": 1.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2017",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 2.9,
+      "unit": "%",
+      "previous": 2.0,
+      "change": 0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2017",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 8.3,
+      "unit": "%",
+      "previous": 9.3,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "notification-article-50",
+    "declaration-de-rome",
+    "fin-itinerance"
+  ]
+}

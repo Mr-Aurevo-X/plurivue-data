@@ -1,0 +1,156 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2016,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2016",
+  "moments": [
+    {
+      "id": "declaration-ue-turquie",
+      "date": "2016-03-18",
+      "title": "Déclaration UE-Turquie sur les migrations",
+      "summary": "Le 18 mars 2016, l'UE et la Turquie conviennent que les nouveaux migrants irréguliers arrivant sur les îles grecques à partir du 20 mars pourront être renvoyés en Turquie, chaque demande d'asile étant examinée individuellement.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2016/03/18/eu-turkey-statement/"
+        }
+      ]
+    },
+    {
+      "id": "adoption-rgpd",
+      "date": "2016-04-27",
+      "title": "Adoption du règlement général sur la protection des données",
+      "summary": "Le 27 avril 2016, le Parlement européen et le Conseil adoptent le règlement (UE) 2016/679 sur la protection des données personnelles, qui remplace la directive de 1995. Il s'applique à partir du 25 mai 2018.",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/summary/general-data-protection-regulation-gdpr.html"
+        }
+      ]
+    },
+    {
+      "id": "referendum-brexit",
+      "date": "2016-06-23",
+      "title": "Le Royaume-Uni vote pour quitter l'Union européenne",
+      "summary": "Lors du référendum du 23 juin 2016, 51,9 % des votants britanniques (17,4 millions de voix) se prononcent pour la sortie de l'UE, contre 48,1 % pour le maintien, avec une participation de 72,2 %.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Electoral Commission (Royaume-Uni)",
+          "language": "en",
+          "url": "https://www.electoralcommission.org.uk/media-centre/official-result-eu-referendum-declared-electoral-commission-manchester"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 2010-2019",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_fr"
+        }
+      ]
+    },
+    {
+      "id": "signature-ceta",
+      "date": "2016-10-30",
+      "title": "Signature de l'accord commercial UE-Canada (CETA)",
+      "summary": "Le 30 octobre 2016, l'UE et le Canada signent à Bruxelles l'accord économique et commercial global, après le déblocage obtenu en Belgique. Il s'applique à titre provisoire depuis le 21 septembre 2017.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/documents/treaties-agreements/agreement/?id=2016017"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "rgpd",
+      "title": "Règlement (UE) 2016/679, règlement général sur la protection des données",
+      "summary": "Encadre le traitement des données personnelles dans toute l'UE et abroge la directive 95/46/CE. Adopté le 27 avril 2016, applicable depuis le 25 mai 2018.",
+      "adopted_on": "2016-04-27",
+      "level": "international",
+      "sources": [
+        {
+          "label": "EUR-Lex, texte du règlement",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32016R0679"
+        },
+        {
+          "label": "EUR-Lex, synthèse",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/summary/general-data-protection-regulation-gdpr.html"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2016",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 0.2,
+      "unit": "%",
+      "previous": 0.2,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2016",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 0.2,
+      "unit": "%",
+      "previous": 0.1,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2016",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 2.0,
+      "unit": "%",
+      "previous": 2.4,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2016",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 9.3,
+      "unit": "%",
+      "previous": 10.2,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "referendum-brexit",
+    "declaration-ue-turquie",
+    "adoption-rgpd"
+  ]
+}

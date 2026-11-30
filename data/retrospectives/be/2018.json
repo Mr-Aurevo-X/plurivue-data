@@ -1,0 +1,216 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2018,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2018",
+  "moments": [
+    {
+      "id": "mort-de-mawda",
+      "date": "2018-05-17",
+      "title": "Mort de Mawda, deux ans, lors d'une course-poursuite policière",
+      "summary": "Dans la nuit du 17 mai 2018, une camionnette transportant une trentaine de migrants est poursuivie par la police sur l'E42. Un tir policier tue Mawda, une fillette kurde de deux ans. Le policier sera condamné en appel en 2021 pour homicide involontaire.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/monde/europe/migrants/la-mort-de-mawda-une-kurde-de-2-ans-tuee-par-un-policier-on-vous-resume-l-affaire-qui-bouleverse-la-belgique_2765741.html"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/deces-de-la-petite-mawda-la-cour-d-appel-reduit-la-peine-du-policier-10872867"
+        }
+      ]
+    },
+    {
+      "id": "attaque-liege-2018",
+      "date": "2018-05-29",
+      "title": "Attaque terroriste à Liège : deux policières et un étudiant tués",
+      "summary": "Le 29 mai 2018, un détenu en congé pénitentiaire tue deux policières au couteau puis avec leurs armes sur le boulevard d'Avroy, à Liège, ainsi qu'un étudiant de 22 ans. Il est abattu par la police après avoir pris une employée en otage dans un athénée.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/fusillade-a-liege-les-victimes-sont-deux-policieres-et-un-jeune-homme-de-22-ans-9930608"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/il-y-a-un-an-l-attaque-terroriste-de-liege-faisait-3-morts-10227191"
+        }
+      ]
+    },
+    {
+      "id": "diables-troisiemes",
+      "date": "2018-07-14",
+      "title": "Les Diables rouges troisièmes de la Coupe du monde",
+      "summary": "Le 14 juillet 2018 à Saint-Pétersbourg, la Belgique bat l'Angleterre 2-0 dans le match pour la troisième place, son meilleur classement en Coupe du monde.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "FIFA",
+          "language": "fr",
+          "url": "https://www.fifa.com/fr/match-centre/match/17/254645/275099/300331536"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/historique-les-diables-rouges-battent-l-angleterre-et-terminent-troisiemes-du-mondial-9942371"
+        }
+      ]
+    },
+    {
+      "id": "n-va-quitte-gouvernement",
+      "date": "2018-12-08",
+      "title": "La N-VA quitte le gouvernement fédéral à propos du pacte de Marrakech",
+      "summary": "En désaccord sur le pacte mondial des Nations unies sur les migrations, la N-VA quitte la coalition fédérale le 8 décembre 2018. Charles Michel poursuit avec un gouvernement minoritaire MR, CD&V et Open VLD, dit Michel II.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/cnt/dmf20181208_01268288/la-n-va-quitte-le-gouvernement-federal-charles-michel-en-prend-acte"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/actu/politique-belge/le-roi-a-accepte-la-demission-des-ministres-et-secretaires-d-etat-n-va-voici-le-nouveau-casting-du-gouvernement-5c0cd775cd70e3d2f7269427"
+        }
+      ]
+    },
+    {
+      "id": "demission-michel",
+      "date": "2018-12-21",
+      "title": "Le Roi accepte la démission de Charles Michel",
+      "summary": "Menacé d'une motion de méfiance, Charles Michel présente la démission de son gouvernement le 18 décembre 2018. Le Roi l'accepte le 21 décembre et charge le gouvernement des affaires courantes jusqu'aux élections de mai 2019.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/le-roi-philippe-accepte-la-demission-de-charles-michel-la-belgique-est-officiellement-en-affaires-courantes-10103704"
+        },
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/michelii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2019",
+      "value": 11455519,
+      "unit": "habitants",
+      "previous": 11398589,
+      "change": 56930,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 2.2,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 6.0,
+      "unit": "%",
+      "previous": 7.2,
+      "change": -1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 1.5,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 100.2,
+      "unit": "% du PIB",
+      "previous": 102.6,
+      "change": -2.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -1.0,
+      "unit": "% du PIB",
+      "previous": -0.8,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "michel-ii",
+      "date": "2018-12-09",
+      "kind": "government",
+      "title": "Gouvernement Michel II (MR, CD&V, Open VLD), minoritaire",
+      "summary": "Après le départ des ministres N-VA, le gouvernement continue avec trois partis. Démissionnaire dès le 18 décembre 2018, il passe en affaires courantes le 21 décembre.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/michelii"
+        },
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/le-roi-philippe-accepte-la-demission-de-charles-michel-la-belgique-est-officiellement-en-affaires-courantes-10103704"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "n-va-quitte-gouvernement",
+    "attaque-liege-2018",
+    "diables-troisiemes"
+  ]
+}

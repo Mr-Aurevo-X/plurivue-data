@@ -1,0 +1,182 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2013,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2013",
+  "moments": [
+    {
+      "id": "arcelormittal-phase-froid",
+      "date": "2013-01-24",
+      "title": "ArcelorMittal annonce la fermeture d'une partie de la phase à froid liégeoise",
+      "summary": "Le 24 janvier 2013, ArcelorMittal annonce l'arrêt définitif de six lignes de la phase à froid et de la cokerie de Seraing, invoquant la faiblesse de la demande d'acier en Europe. Environ 1 300 emplois sont menacés.",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RFI",
+          "language": "fr",
+          "url": "https://www.rfi.fr/fr/europe/20130124-arcelormittal-suppression-1300-postes-belgique-florange"
+        },
+        {
+          "outlet": "Les Echos",
+          "language": "fr",
+          "url": "https://www.lesechos.fr/2013/01/arcelor-annonce-1300-suppressions-de-postes-en-belgique-334844"
+        }
+      ]
+    },
+    {
+      "id": "braquage-zaventem",
+      "date": "2013-02-18",
+      "title": "Vol de diamants sur le tarmac de l'aéroport de Zaventem",
+      "summary": "Le 18 février 2013, huit hommes armés déguisés en policiers pénètrent sur le tarmac de Brussels Airport et dérobent des colis de diamants pendant le chargement d'un avion, un butin estimé à 50 millions de dollars, sans faire de blessé. L'enquête aboutit à des dizaines d'interpellations.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2013/02/19/vol_de_diamants_surletarmacdezaventem-1-1552823/"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2013/02/19/braquage-a-laeroport-les-braqueurs-etaient-deguises-en-policiers-67IFQYZ4WNHBFNWYEETIEBESMY/"
+        }
+      ]
+    },
+    {
+      "id": "deraillement-wetteren",
+      "date": "2013-05-04",
+      "title": "Déraillement d'un train de produits chimiques à Wetteren",
+      "summary": "Le 4 mai 2013, un train de marchandises déraille à Wetteren ; des wagons-citernes d'acrylonitrile prennent feu. Environ 2 000 riverains sont évacués et un habitant meurt après avoir inhalé des vapeurs toxiques. L'enquête met en cause une vitesse excessive.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "ARIA, ministère français de la Transition écologique",
+          "language": "fr",
+          "url": "https://www.aria.developpement-durable.gouv.fr/accident/43772/"
+        },
+        {
+          "outlet": "De Morgen",
+          "language": "nl",
+          "url": "https://www.demorgen.be/nieuws/treinramp-wetteren-is-volledig-de-fout-van-machinist~bfae39d1/"
+        }
+      ]
+    },
+    {
+      "id": "abdication-albert-ii",
+      "date": "2013-07-21",
+      "title": "Abdication d'Albert II, Philippe devient le septième roi des Belges",
+      "summary": "Le 21 juillet 2013, jour de la fête nationale, le roi Albert II signe l'acte d'abdication au Palais royal. Le prince Philippe prête ensuite le serment constitutionnel devant les Chambres réunies et devient le septième roi des Belges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Chambre des représentants",
+          "language": "fr",
+          "url": "https://www.lachambre.be/kvvcr/showpage.cfm?language=fr&section=%2Fpri%2F1418&story=presta2013.xml"
+        },
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/agenda/discours-de-sa-majeste-le-roi-prestation-de-serment"
+        },
+        {
+          "outlet": "SPF Justice",
+          "language": "fr",
+          "url": "https://www.justice.belgium.be/fr/nouvelles/communiques_de_presse/le_roi_philippe_accede_au_trone_la_justice_officialise_levenement"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2014",
+      "value": 11180840,
+      "unit": "habitants",
+      "previous": 11137974,
+      "change": 42866,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.2,
+      "unit": "%",
+      "previous": 2.6,
+      "change": -1.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.6,
+      "unit": "%",
+      "previous": 7.6,
+      "change": 1.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.3,
+      "unit": "%",
+      "previous": 0.2,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 105.1,
+      "unit": "% du PIB",
+      "previous": 104.4,
+      "change": 0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.2,
+      "unit": "% du PIB",
+      "previous": -4.3,
+      "change": 1.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "abdication-albert-ii",
+    "deraillement-wetteren",
+    "braquage-zaventem"
+  ]
+}

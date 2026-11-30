@@ -1,0 +1,148 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2015,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2015",
+  "moments": [
+    {
+      "id": "lituanie-euro",
+      "date": "2015-01-01",
+      "title": "La Lituanie adopte l'euro",
+      "summary": "Le 1er janvier 2015, la Lituanie devient le 19e État membre de la zone euro ; le litas est converti au taux de 3,45280 litas pour un euro.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2015/html/pr150101.fr.html"
+        }
+      ]
+    },
+    {
+      "id": "crise-grecque-2015",
+      "date": "2015-07-13",
+      "title": "Après le « non » grec au référendum, accord sur un troisième programme",
+      "summary": "Le 5 juillet 2015, 61 % des électeurs grecs rejettent par référendum les propositions des créanciers. Le 13 juillet, un accord de principe est trouvé sur un troisième programme d'aide ; financé par le Mécanisme européen de stabilité et plafonné à 86 milliards d'euros, il démarre le 19 août 2015.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/policies/financial-assistance-eurozone-members/greece-programme/"
+        },
+        {
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/monde/grece/grece-accord-sur-un-troisieme-plan-d-aide-80-a-86-milliards-d-euros_996989.html"
+        }
+      ]
+    },
+    {
+      "id": "relocalisation-120000",
+      "date": "2015-09-22",
+      "title": "Le Conseil décide de relocaliser 120 000 demandeurs d'asile",
+      "summary": "Face à l'arrivée de plus d'un million de demandeurs d'asile en 2015, le Conseil adopte le 22 septembre à la majorité qualifiée un mécanisme provisoire de relocalisation de 120 000 personnes depuis l'Italie et la Grèce vers d'autres États membres.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/meetings/jha/2015/09/22/"
+        },
+        {
+          "outlet": "Présidence luxembourgeoise du Conseil",
+          "language": "fr",
+          "url": "https://www.eu2015lu.eu/fr/actualites/articles-actualite/2015/09/22-conseil-jai-extra/index.html"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 2010-2019",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_fr"
+        }
+      ]
+    },
+    {
+      "id": "accord-de-paris",
+      "date": "2015-12-12",
+      "title": "Accord de Paris sur le climat",
+      "summary": "Le 12 décembre 2015, 195 pays concluent à Paris un accord visant à contenir le réchauffement nettement en dessous de 2 °C par rapport à l'ère préindustrielle. L'UE y a joué un rôle central selon sa chronologie officielle.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2010-2019",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2015",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 0.2,
+      "unit": "%",
+      "previous": 0.4,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2015",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 0.1,
+      "unit": "%",
+      "previous": 0.4,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2015",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 2.4,
+      "unit": "%",
+      "previous": 1.6,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2015",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 10.2,
+      "unit": "%",
+      "previous": 11.0,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "crise-grecque-2015",
+    "relocalisation-120000",
+    "accord-de-paris"
+  ]
+}

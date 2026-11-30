@@ -1,0 +1,172 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2017,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2017",
+  "moments": [
+    {
+      "id": "demission-mayeur",
+      "date": "2017-06-08",
+      "title": "Affaire du Samusocial : Yvan Mayeur démissionne",
+      "summary": "Le 8 juin 2017, le bourgmestre de Bruxelles Yvan Mayeur (PS) démissionne après les révélations sur les jetons de présence perçus au Samusocial, l'association d'aide aux sans-abri. L'affaire suit le scandale Publifin en Wallonie.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/yvan-mayeur-presente-sa-demission-une-decision-necessaire-et-politiquement-la-seule-possible-9628684"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2017/06/09/yvan-mayeur-la-fin-dun-regne-qui-a-divise-les-bruxellois-LTJCGYAIVVCMDLIRIALOHWOIU4/"
+        }
+      ]
+    },
+    {
+      "id": "attentat-gare-centrale",
+      "date": "2017-06-20",
+      "title": "Attentat manqué à la gare de Bruxelles-Central",
+      "summary": "Le 20 juin 2017, un homme fait exploser une valise dans la gare de Bruxelles-Central, puis fonce sur des militaires en patrouille dans le cadre de l'opération Vigilant Guardian. Il est abattu par un soldat.",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/explosion-a-bruxelles-central-ce-que-l-on-sait-sur-la-tentative-d-attentat-9639595"
+        },
+        {
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/monde/europe/menace-terroriste-en-belgique/bruxelles-attentat-manque-a-la-gare-centrale_2247489.html"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-borsus",
+      "date": "2017-07-28",
+      "title": "Changement de majorité en Wallonie : le gouvernement Borsus",
+      "summary": "Après la rupture voulue par le cdH avec le PS, un gouvernement wallon MR-cdH dirigé par Willy Borsus prête serment devant le Parlement de Wallonie le 28 juillet 2017.",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/info/belgique/detail_vers-le-gouvernement-borsus-suivez-la-seance-du-parlement-wallon-en-direct?id=9670628"
+        }
+      ]
+    },
+    {
+      "id": "puigdemont-bruxelles",
+      "date": "2017-10-30",
+      "title": "L'ex-président catalan Carles Puigdemont s'installe en Belgique",
+      "summary": "Le 30 octobre 2017, le président catalan destitué Carles Puigdemont arrive à Bruxelles avec plusieurs membres de son exécutif. Le lendemain, au Press Club, il affirme ne pas être venu demander l'asile et dit accepter les élections catalanes du 21 décembre.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/monde/espagne/referendum-en-catalogne/catalogne-l-etrange-voyage-de-carles-puigdemont-a-bruxelles_2444472.html"
+        },
+        {
+          "outlet": "BX1",
+          "language": "fr",
+          "url": "https://bx1.be/communes/bruxelles-ville/carles-puigdemont-a-bruxelles-faire-clarte-avenir-catalogne/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2018",
+      "value": 11398589,
+      "unit": "habitants",
+      "previous": 11351727,
+      "change": 46862,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.2,
+      "unit": "%",
+      "previous": 1.8,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.2,
+      "unit": "%",
+      "previous": 7.9,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.5,
+      "unit": "%",
+      "previous": 1.2,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 102.6,
+      "unit": "% du PIB",
+      "previous": 105.8,
+      "change": -3.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -0.8,
+      "unit": "% du PIB",
+      "previous": -2.4,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "demission-mayeur",
+    "gouvernement-borsus",
+    "attentat-gare-centrale"
+  ]
+}

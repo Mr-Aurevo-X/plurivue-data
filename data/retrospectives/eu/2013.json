@@ -1,0 +1,148 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2013,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2013",
+  "moments": [
+    {
+      "id": "programme-chypre",
+      "date": "2013-03-25",
+      "title": "Accord sur un programme d'aide à Chypre, avec mise à contribution des gros dépôts",
+      "summary": "Le 25 mars 2013, l'Eurogroupe s'accorde avec Chypre sur un programme pouvant atteindre 10 milliards d'euros. La banque Laïki est résolue et les dépôts non garantis au-delà de 100 000 euros subissent des pertes, tandis que les dépôts inférieurs restent protégés.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Eurogroupe",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/media/24032/136487.pdf"
+        },
+        {
+          "outlet": "Banque centrale de Chypre",
+          "language": "en",
+          "url": "https://www.centralbank.cy/en/announcements/25032013-3"
+        }
+      ]
+    },
+    {
+      "id": "croatie-28e-membre",
+      "date": "2013-07-01",
+      "title": "La Croatie devient le 28e État membre",
+      "summary": "Le 1er juillet 2013, la Croatie adhère à l'Union européenne, dont elle devient le 28e membre.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 2010-2019",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_fr"
+        }
+      ]
+    },
+    {
+      "id": "naufrage-lampedusa",
+      "date": "2013-10-03",
+      "title": "Naufrage au large de Lampedusa : 366 morts",
+      "summary": "Le 3 octobre 2013, un bateau parti de Libye avec plus de 500 migrants, majoritairement érythréens, chavire à moins d'un kilomètre de Lampedusa. 155 personnes sont sauvées et 366 corps sont retrouvés. Le drame relance le débat européen sur la migration en Méditerranée.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "language": "en",
+          "url": "https://www.theguardian.com/world/2014/mar/22/lampedusa-boat-tragedy-migrants-africa"
+        },
+        {
+          "outlet": "Novecento.org",
+          "language": "it",
+          "url": "https://www.novecento.org/dossier/italia-didattica/globalizzazione-guerre-migrazioni-3-ottobre-2013-il-naufragio-di-lampedusa/"
+        }
+      ]
+    },
+    {
+      "id": "reglement-mus",
+      "date": "2013-10-15",
+      "title": "Adoption du règlement créant la supervision bancaire européenne",
+      "summary": "Le 15 octobre 2013, le Conseil adopte le règlement (UE) n° 1024/2013 qui confie à la BCE la surveillance prudentielle des banques de la zone euro, premier pilier de l'union bancaire. La BCE exercera ces missions à partir du 4 novembre 2014.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2014/html/pr141104.fr.html"
+        },
+        {
+          "outlet": "CSSF Luxembourg",
+          "language": "fr",
+          "url": "https://www.cssf.lu/fr/mecanisme-de-surveillance-unique/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2013",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 1.4,
+      "unit": "%",
+      "previous": 2.5,
+      "change": -1.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2013",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 1.3,
+      "unit": "%",
+      "previous": 2.6,
+      "change": -1.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2013",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 0.0,
+      "unit": "%",
+      "previous": -0.8,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2013",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 11.6,
+      "unit": "%",
+      "previous": 11.1,
+      "change": 0.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "croatie-28e-membre",
+    "programme-chypre",
+    "reglement-mus"
+  ]
+}

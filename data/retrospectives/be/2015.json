@@ -1,0 +1,177 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2015,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2015",
+  "moments": [
+    {
+      "id": "operation-verviers",
+      "date": "2015-01-15",
+      "title": "Opération antiterroriste à Verviers",
+      "summary": "Le 15 janvier 2015, les forces spéciales donnent l'assaut à une cellule djihadiste rue de la Colline à Verviers. Deux suspects sont tués après avoir ouvert le feu, un troisième est arrêté. Selon l'enquête, ils préparaient des attaques contre des policiers.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2015/01/15/operation_anti-terroristeaverviersdeuxsuspectstues-1-2209681/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/l-operation-anti-terroriste-de-verviers-c-etait-il-y-a-un-an-rappel-des-faits-9184350"
+        }
+      ]
+    },
+    {
+      "id": "parc-maximilien",
+      "date": "2015-09-01",
+      "title": "Des centaines de demandeurs d'asile campent au parc Maximilien",
+      "summary": "En septembre 2015, faute de pouvoir enregistrer leur demande le jour même, des centaines de demandeurs d'asile campent au parc Maximilien, face à l'Office des étrangers à Bruxelles. Des bénévoles organisent l'aide ; le gouvernement ouvre un pré-accueil dans une tour du World Trade Center.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/parc-maximilien-le-village-pour-refugies-s-organise-tant-bien-que-mal-9081582"
+        },
+        {
+          "outlet": "Le Soir",
+          "language": "fr",
+          "url": "https://www.lesoir.be/art/996994/article/actualite/regions/bruxelles/2015-09-23/parc-maximilien-un-enjeu-politique-nationale"
+        }
+      ]
+    },
+    {
+      "id": "diables-numero-un",
+      "date": "2015-11-05",
+      "title": "Les Diables rouges prennent la tête du classement FIFA",
+      "summary": "En novembre 2015, la Belgique devient pour la première fois numéro un du classement mondial de la FIFA, devant l'Allemagne et l'Argentine.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/sports/football/2015/11/05/officiel-les-diables-n1-au-classement-fifa-B4MKEZY56VDZ3EOJYSPO3ZVAKY/"
+        },
+        {
+          "outlet": "Focus on Belgium",
+          "language": "fr",
+          "url": "https://focusonbelgium.be/fr/sport/les-diables-rouges-numero-un-mondial"
+        }
+      ]
+    },
+    {
+      "id": "lockdown-bruxelles",
+      "date": "2015-11-21",
+      "title": "Bruxelles en alerte terroriste maximale",
+      "summary": "Après les attentats de Paris du 13 novembre, dont plusieurs auteurs venaient de Bruxelles, la menace est relevée au niveau 4 dans la capitale le 21 novembre 2015. Le métro est fermé, les écoles le sont les 23 et 24 novembre ; le niveau redescend à 3 le 26 novembre.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/metro-a-l-arret-ecoles-fermees-il-y-a-un-an-bruxelles-vivait-son-lockdown-9459023"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/menace-terroriste-de-niveau-4-a-bruxelles-ce-qui-est-ouvert-ce-qui-est-ferme-9143355"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2016",
+      "value": 11311117,
+      "unit": "habitants",
+      "previous": 11237274,
+      "change": 73843,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.6,
+      "unit": "%",
+      "previous": 0.5,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.7,
+      "unit": "%",
+      "previous": 8.7,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.5,
+      "unit": "%",
+      "previous": 1.8,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 105.7,
+      "unit": "% du PIB",
+      "previous": 106.6,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -2.5,
+      "unit": "% du PIB",
+      "previous": -3.2,
+      "change": 0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "lockdown-bruxelles",
+    "operation-verviers",
+    "parc-maximilien"
+  ]
+}

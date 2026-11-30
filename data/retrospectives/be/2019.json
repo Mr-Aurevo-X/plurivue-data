@@ -1,0 +1,219 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 2019,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 2019",
+  "moments": [
+    {
+      "id": "marches-climat",
+      "date": "2019-01-24",
+      "title": "Les marches des jeunes pour le climat rassemblent 35 000 personnes à Bruxelles",
+      "summary": "Chaque jeudi depuis début janvier 2019, des élèves font grève pour le climat à l'appel de Youth for Climate. Le 24 janvier, environ 35 000 jeunes défilent à Bruxelles. La mobilisation dure plusieurs mois.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/youth-for-climate-35-000-jeunes-ont-marche-a-bruxelles-10127008"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/marches-pour-le-climat-retour-sur-quatre-mois-de-mobilisation-10229329"
+        }
+      ]
+    },
+    {
+      "id": "elections-26-mai-2019",
+      "date": "2019-05-26",
+      "title": "Élections du 26 mai 2019 : forte poussée du Vlaams Belang",
+      "summary": "La N-VA reste le premier parti à la Chambre avec 25 sièges, mais recule. Le Vlaams Belang passe de 3 à 18 sièges, le PS obtient 20 sièges, le PTB-PVDA 12 et Ecolo 13. Une longue formation fédérale commence.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/223373"
+        }
+      ]
+    },
+    {
+      "id": "michel-conseil-europeen",
+      "date": "2019-07-02",
+      "title": "Charles Michel élu président du Conseil européen",
+      "summary": "Le 2 juillet 2019, les dirigeants européens élisent le Premier ministre belge Charles Michel à la présidence du Conseil européen, pour un mandat débutant le 1er décembre 2019.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2019/07/02/european-council-appoints-new-eu-leaders/"
+        }
+      ]
+    },
+    {
+      "id": "record-chaleur",
+      "date": "2019-07-25",
+      "title": "Record absolu de chaleur en Belgique",
+      "summary": "Le 25 juillet 2019, l'Institut royal météorologique relève 39,7 °C à Uccle, record de la station de référence, et 41,8 °C à Begijnendijk, nouveau record absolu pour le pays.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Institut royal météorologique",
+          "language": "fr",
+          "url": "https://www.meteo.be/fr/infos/actualite/juillet-2019-record-absolu-de-temperature-battu"
+        },
+        {
+          "outlet": "IRM, bilan climatologique de juillet 2019",
+          "language": "fr",
+          "url": "https://www.meteo.be/resources/climatology/pdf/bilan_climatologique_mensuel_201907.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wilmes-premiere-ministre",
+      "date": "2019-10-27",
+      "title": "Sophie Wilmès, première femme Première ministre",
+      "summary": "Le 27 octobre 2019, Charles Michel quitte le gouvernement pour devenir président du Conseil européen. Le Roi nomme Sophie Wilmès (MR) Première ministre du gouvernement en affaires courantes ; c'est la première femme à occuper la fonction.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2019/10/27/le-roi-philippe-a-nomme-sophie-wilmes-premiere-ministre/"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/sophie-wilmes-a-ete-nommee-premiere-ministre-par-le-roi-10352158"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2020",
+      "value": 11522440,
+      "unit": "habitants",
+      "previous": 11455519,
+      "change": 66921,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.2,
+      "unit": "%",
+      "previous": 2.3,
+      "change": -1.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, Belgique)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 5.5,
+      "unit": "%",
+      "previous": 6.0,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.4,
+      "unit": "%",
+      "previous": 1.9,
+      "change": 0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 97.7,
+      "unit": "% du PIB",
+      "previous": 100.2,
+      "change": -2.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -2.0,
+      "unit": "% du PIB",
+      "previous": -1.0,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-2019",
+      "date": "2019-05-26",
+      "kind": "election",
+      "title": "Élections législatives fédérales du 26 mai 2019",
+      "summary": "Premier parti : N-VA, 25 sièges sur 150. Suivent le PS (20), le Vlaams Belang (18), le MR (14), Ecolo (13), le CD&V, l'Open VLD et le PTB-PVDA (12 chacun).",
+      "sources": [
+        {
+          "label": "Résultats officiels, Chambre 2019",
+          "url": "https://resultatselection.belgium.be/fr/election-results/223373"
+        }
+      ]
+    },
+    {
+      "id": "wilmes-pm",
+      "date": "2019-10-27",
+      "kind": "government",
+      "title": "Sophie Wilmès remplace Charles Michel à la tête du gouvernement en affaires courantes",
+      "summary": "Le gouvernement démissionnaire MR, CD&V et Open VLD poursuit sous la direction de Sophie Wilmès, sans nouvelle déclaration gouvernementale.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/michelii"
+        },
+        {
+          "label": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/fr/2019/10/27/le-roi-philippe-a-nomme-sophie-wilmes-premiere-ministre/"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-26-mai-2019",
+    "wilmes-premiere-ministre",
+    "marches-climat"
+  ]
+}

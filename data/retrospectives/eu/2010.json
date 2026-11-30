@@ -1,0 +1,167 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 2010,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — rétrospective 2010",
+  "moments": [
+    {
+      "id": "grece-premier-programme",
+      "date": "2010-05-02",
+      "title": "Zone euro et FMI : 110 milliards d'euros de prêts à la Grèce",
+      "summary": "Le 2 mai 2010, l'Eurogroupe active un plan d'aide à la Grèce de 110 milliards d'euros sur trois ans : 80 milliards de prêts bilatéraux des pays de la zone euro et 30 milliards du FMI, sous condition d'un programme de réformes et d'ajustement budgétaire.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Eurogroupe",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/media/25673/20100502-eurogroup_statement_greece.pdf"
+        },
+        {
+          "outlet": "Fonds monétaire international",
+          "language": "fr",
+          "url": "https://www.imf.org/external/french/pubs/ft/survey/so/2010/car050210af.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mecanisme-stabilisation",
+      "date": "2010-05-09",
+      "title": "Création d'un filet de sécurité de 500 milliards d'euros pour la zone euro",
+      "summary": "Réunis en urgence les 9 et 10 mai 2010, les ministres des Finances décident un mécanisme européen de stabilisation financière plafonné à 500 milliards d'euros : 60 milliards garantis par le budget de l'UE (MESF) et 440 milliards via une nouvelle entité, le Fonds européen de stabilité financière (FESF).",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "CVCE, Université du Luxembourg",
+          "language": "fr",
+          "url": "https://www.cvce.eu/obj/conclusions_du_conseil_extraordinaire_affaires_economiques_et_financieres_9_et_10_mai_2010-fr-1742f67d-f777-4645-89f0-ba5a537d9b83.html"
+        },
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/summary/european-financial-stabilisation-mechanism.html"
+        }
+      ]
+    },
+    {
+      "id": "strategie-europe-2020",
+      "date": "2010-06-17",
+      "title": "Le Conseil européen adopte la stratégie Europe 2020",
+      "summary": "Le 17 juin 2010, les dirigeants adoptent la stratégie Europe 2020 pour l'emploi et une croissance « intelligente, durable et inclusive », avec des objectifs chiffrés : 75 % d'emploi chez les 20-64 ans, 3 % du PIB pour la recherche, objectifs climat-énergie, décrochage scolaire et pauvreté.",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil européen",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/uedocs/cms_data/docs/pressdata/fr/ec/115348.pdf"
+        },
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/summary/europe-2020-the-european-union-strategy-for-growth-and-employment.html"
+        }
+      ]
+    },
+    {
+      "id": "aide-irlande",
+      "date": "2010-11-28",
+      "title": "Programme d'aide de 85 milliards d'euros pour l'Irlande",
+      "summary": "Le 28 novembre 2010, l'Eurogroupe et le Conseil Ecofin approuvent un programme de 85 milliards d'euros sur trois ans pour l'Irlande, financé par les mécanismes européens, des prêts bilatéraux, le FMI et une contribution irlandaise.",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Eurogroupe et Ecofin",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/media/25727/118051.pdf"
+        },
+        {
+          "outlet": "Europaforum Luxembourg",
+          "language": "fr",
+          "url": "https://europaforum.public.lu/fr/actualites/2010/11/ecofin-eurogroupe-extra/index.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-zone-euro-2010",
+      "label": "Inflation moyenne, zone euro (IPCH)",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 0.3,
+      "change": 1.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), zone euro de composition évolutive",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ue-2010",
+      "label": "Inflation moyenne, UE à 27 (IPCH)",
+      "value": 1.8,
+      "unit": "%",
+      "previous": 0.8,
+      "change": 1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (prc_hicp_aind), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "croissance-pib-ue-2010",
+      "label": "Croissance du PIB réel, UE à 27",
+      "value": 2.1,
+      "unit": "%",
+      "previous": -4.3,
+      "change": 6.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (nama_10_gdp), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "chomage-ue-2010",
+      "label": "Taux de chômage, UE à 27 (15-74 ans)",
+      "value": 10.1,
+      "unit": "%",
+      "previous": 9.3,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Eurostat (une_rt_a), agrégat UE à 27 recalculé",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "van-rompuy-president",
+      "date": "2010-01-01",
+      "kind": "government",
+      "title": "Herman Van Rompuy, premier président permanent du Conseil européen",
+      "summary": "Élu en novembre 2009, l'ancien Premier ministre belge exerce depuis le 1er décembre 2009, date d'entrée en vigueur du traité de Lisbonne, la nouvelle fonction de président stable du Conseil européen.",
+      "sources": [
+        {
+          "label": "Consilium, biographie",
+          "url": "https://www.consilium.europa.eu/en/european-council/former-euco-presidents/herman-van-rompuy/biography/"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "grece-premier-programme",
+    "mecanisme-stabilisation",
+    "strategie-europe-2020"
+  ]
+}
