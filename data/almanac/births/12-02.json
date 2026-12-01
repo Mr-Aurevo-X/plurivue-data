@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "12-02",
+  "people": [
+    {
+      "id": "britney-spears",
+      "name": "Britney Spears",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Britney Spears",
+        "url": "https://fr.wikipedia.org/wiki/Britney_Spears"
+      }
+    },
+    {
+      "id": "maria-callas",
+      "name": "Maria Callas",
+      "year": 1923,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Cantatrice américaine d'origine grecque.",
+      "source": {
+        "label": "Wikipédia : Maria Callas",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Callas"
+      }
+    },
+    {
+      "id": "nelly-furtado",
+      "name": "Nelly Furtado",
+      "year": 1978,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse, auteure-compositrice-interprète canadienne.",
+      "source": {
+        "label": "Wikipédia : Nelly Furtado",
+        "url": "https://fr.wikipedia.org/wiki/Nelly_Furtado"
+      }
+    },
+    {
+      "id": "lucy-liu",
+      "name": "Lucy Liu",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lucy Liu",
+        "url": "https://fr.wikipedia.org/wiki/Lucy_Liu"
+      }
+    },
+    {
+      "id": "monica-seles",
+      "name": "Monica Seles",
+      "year": 1973,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de tennis américaine d'origine serbe.",
+      "source": {
+        "label": "Wikipédia : Monica Seles",
+        "url": "https://fr.wikipedia.org/wiki/Monica_Seles"
+      }
+    },
+    {
+      "id": "ibrahim-rugova",
+      "name": "Ibrahim Rugova",
+      "year": 1944,
+      "country": "rs",
+      "domain": "politique",
+      "summary": "Écrivain et homme politique kosovar, président de la République du Kosovo de 1992 à 2006.",
+      "source": {
+        "label": "Wikipédia : Ibrahim Rugova",
+        "url": "https://fr.wikipedia.org/wiki/Ibrahim_Rugova"
+      }
+    },
+    {
+      "id": "gianni-versace",
+      "name": "Gianni Versace",
+      "year": 1946,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Couturier italien.",
+      "source": {
+        "label": "Wikipédia : Gianni Versace",
+        "url": "https://fr.wikipedia.org/wiki/Gianni_Versace"
+      }
+    },
+    {
+      "id": "charlie-puth",
+      "name": "Charlie Puth",
+      "year": 1991,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Charlie Puth",
+        "url": "https://fr.wikipedia.org/wiki/Charlie_Puth"
+      }
+    },
+    {
+      "id": "tarcisio-bertone",
+      "name": "Tarcisio Bertone",
+      "year": 1934,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Religieux italien, cardinal secrétaire d'État de la Curie romaine du 15 septembre 2006 au 15 octobre 2013.",
+      "source": {
+        "label": "Wikipédia : Tarcisio Bertone",
+        "url": "https://fr.wikipedia.org/wiki/Tarcisio_Bertone"
+      }
+    },
+    {
+      "id": "jan-ullrich",
+      "name": "Jan Ullrich",
+      "year": 1973,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Coureur cycliste allemand.",
+      "source": {
+        "label": "Wikipédia : Jan Ullrich",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Ullrich"
+      }
+    },
+    {
+      "id": "kalvin-phillips",
+      "name": "Kalvin Phillips",
+      "year": 1995,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur britannique.",
+      "source": {
+        "label": "Wikipédia : Kalvin Phillips",
+        "url": "https://fr.wikipedia.org/wiki/Kalvin_Phillips"
+      }
+    },
+    {
+      "id": "johny-thio",
+      "name": "Johny Thio",
+      "year": 1944,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Johny Thio",
+        "url": "https://fr.wikipedia.org/wiki/Johny_Thio"
+      }
+    }
+  ]
+}

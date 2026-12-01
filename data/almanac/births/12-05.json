@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-05",
+  "people": [
+    {
+      "id": "rama-ix",
+      "name": "Rama IX",
+      "year": 1927,
+      "country": "th",
+      "domain": "politique",
+      "summary": "Roi de Thaïlande de 1946 à 2016.",
+      "source": {
+        "label": "Wikipédia : Rama IX",
+        "url": "https://fr.wikipedia.org/wiki/Rama_IX"
+      }
+    },
+    {
+      "id": "werner-heisenberg",
+      "name": "Werner Heisenberg",
+      "year": 1901,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien allemand, prix Nobel de physique en 1932.",
+      "source": {
+        "label": "Wikipédia : Werner Heisenberg",
+        "url": "https://fr.wikipedia.org/wiki/Werner_Heisenberg"
+      }
+    },
+    {
+      "id": "cecil-frank-powell",
+      "name": "Cecil Frank Powell",
+      "year": 1903,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien britannique, prix Nobel de physique en 1950.",
+      "source": {
+        "label": "Wikipédia : Cecil Frank Powell",
+        "url": "https://fr.wikipedia.org/wiki/Cecil_Frank_Powell"
+      }
+    },
+    {
+      "id": "jose-carreras",
+      "name": "José Carreras",
+      "year": 1946,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Artiste lyrique espagnol.",
+      "source": {
+        "label": "Wikipédia : José Carreras",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Carreras"
+      }
+    },
+    {
+      "id": "little-richard",
+      "name": "Little Richard",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Little Richard",
+        "url": "https://fr.wikipedia.org/wiki/Little_Richard"
+      }
+    },
+    {
+      "id": "joan-didion",
+      "name": "Joan Didion",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivaine américaine.",
+      "source": {
+        "label": "Wikipédia : Joan Didion",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Didion"
+      }
+    },
+    {
+      "id": "amy-acker",
+      "name": "Amy Acker",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Amy Acker",
+        "url": "https://fr.wikipedia.org/wiki/Amy_Acker"
+      }
+    },
+    {
+      "id": "w-adys-aw-szpilman",
+      "name": "Władysław Szpilman",
+      "year": 1911,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Compositeur polonais.",
+      "source": {
+        "label": "Wikipédia : Władysław Szpilman",
+        "url": "https://fr.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Szpilman"
+      }
+    },
+    {
+      "id": "andre-pierre-gignac",
+      "name": "André-Pierre Gignac",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : André-Pierre Gignac",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9-Pierre_Gignac"
+      }
+    },
+    {
+      "id": "anastasio-somoza-debayle",
+      "name": "Anastasio Somoza Debayle",
+      "year": 1925,
+      "country": "ni",
+      "domain": "politique",
+      "summary": "Homme politique nicaraguayen président de la République.",
+      "source": {
+        "label": "Wikipédia : Anastasio Somoza Debayle",
+        "url": "https://fr.wikipedia.org/wiki/Anastasio_Somoza_Debayle"
+      }
+    },
+    {
+      "id": "randal-kolo-muani",
+      "name": "Randal Kolo Muani",
+      "year": 1998,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Randal Kolo Muani",
+        "url": "https://fr.wikipedia.org/wiki/Randal_Kolo_Muani"
+      }
+    },
+    {
+      "id": "timothy-castagne",
+      "name": "Timothy Castagne",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Timothy Castagne",
+        "url": "https://fr.wikipedia.org/wiki/Timothy_Castagne"
+      }
+    },
+    {
+      "id": "milton-erickson",
+      "name": "Milton Erickson",
+      "year": 1901,
+      "country": "us",
+      "domain": "sante",
+      "summary": "Psychiatre et psychologue américain.",
+      "source": {
+        "label": "Wikipédia : Milton Erickson",
+        "url": "https://fr.wikipedia.org/wiki/Milton_Erickson"
+      }
+    },
+    {
+      "id": "gianni-meersman",
+      "name": "Gianni Meersman",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Gianni Meersman",
+        "url": "https://fr.wikipedia.org/wiki/Gianni_Meersman"
+      }
+    },
+    {
+      "id": "patrick-ouchene",
+      "name": "Patrick Ouchène",
+      "year": 1966,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur belge.",
+      "source": {
+        "label": "Wikipédia : Patrick Ouchène",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Ouch%C3%A8ne"
+      }
+    }
+  ]
+}

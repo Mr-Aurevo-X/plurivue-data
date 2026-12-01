@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-21",
+  "people": [
+    {
+      "id": "emmanuel-macron",
+      "name": "Emmanuel Macron",
+      "year": 1977,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Haut fonctionnaire et banquier d'affaires français, conseiller, ministre puis président de la République.",
+      "source": {
+        "label": "Wikipédia : Emmanuel Macron",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuel_Macron"
+      }
+    },
+    {
+      "id": "hu-jintao",
+      "name": "Hu Jintao",
+      "year": 1942,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Homme politique chinois, président de la République populaire de Chine de 2003 à 2013.",
+      "source": {
+        "label": "Wikipédia : Hu Jintao",
+        "url": "https://fr.wikipedia.org/wiki/Hu_Jintao"
+      }
+    },
+    {
+      "id": "jane-fonda",
+      "name": "Jane Fonda",
+      "year": 1937,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Actrice et militante américaine.",
+      "source": {
+        "label": "Wikipédia : Jane Fonda",
+        "url": "https://fr.wikipedia.org/wiki/Jane_Fonda"
+      }
+    },
+    {
+      "id": "heinrich-boll",
+      "name": "Heinrich Böll",
+      "year": 1917,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Écrivain allemand.",
+      "source": {
+        "label": "Wikipédia : Heinrich Böll",
+        "url": "https://fr.wikipedia.org/wiki/Heinrich_B%C3%B6ll"
+      }
+    },
+    {
+      "id": "frank-zappa",
+      "name": "Frank Zappa",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : Frank Zappa",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Zappa"
+      }
+    },
+    {
+      "id": "thomas-sankara",
+      "name": "Thomas Sankara",
+      "year": 1949,
+      "country": "bf",
+      "domain": "politique",
+      "summary": "Révolutionnaire tiers-mondiste et président du Burkina Faso de 1983 à 1987.",
+      "source": {
+        "label": "Wikipédia : Thomas Sankara",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Sankara"
+      }
+    },
+    {
+      "id": "kurt-waldheim",
+      "name": "Kurt Waldheim",
+      "year": 1918,
+      "country": "at",
+      "domain": "politique",
+      "summary": "Diplomate autrichien, secrétaire général de l'ONU puis président de la République d'Autriche.",
+      "source": {
+        "label": "Wikipédia : Kurt Waldheim",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_Waldheim"
+      }
+    },
+    {
+      "id": "charles-michel",
+      "name": "Charles Michel",
+      "year": 1975,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Premier ministre et homme d'État belge puis président du Conseil européen de l'Union européenne.",
+      "source": {
+        "label": "Wikipédia : Charles Michel",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Michel"
+      }
+    },
+    {
+      "id": "kiefer-sutherland",
+      "name": "Kiefer Sutherland",
+      "year": 1966,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique et canadien.",
+      "source": {
+        "label": "Wikipédia : Kiefer Sutherland",
+        "url": "https://fr.wikipedia.org/wiki/Kiefer_Sutherland"
+      }
+    },
+    {
+      "id": "paco-de-lucia",
+      "name": "Paco de Lucía",
+      "year": 1947,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Musicien espagnol.",
+      "source": {
+        "label": "Wikipédia : Paco de Lucía",
+        "url": "https://fr.wikipedia.org/wiki/Paco_de_Luc%C3%ADa"
+      }
+    },
+    {
+      "id": "julie-delpy",
+      "name": "Julie Delpy",
+      "year": 1969,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Julie Delpy",
+        "url": "https://fr.wikipedia.org/wiki/Julie_Delpy"
+      }
+    },
+    {
+      "id": "florence-griffith-joyner",
+      "name": "Florence Griffith-Joyner",
+      "year": 1959,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américaine.",
+      "source": {
+        "label": "Wikipédia : Florence Griffith-Joyner",
+        "url": "https://fr.wikipedia.org/wiki/Florence_Griffith-Joyner"
+      }
+    },
+    {
+      "id": "bart-de-wever",
+      "name": "Bart De Wever",
+      "year": 1970,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Homme politique belge flamand.",
+      "source": {
+        "label": "Wikipédia : Bart De Wever",
+        "url": "https://fr.wikipedia.org/wiki/Bart_De_Wever"
+      }
+    },
+    {
+      "id": "steven-yeun",
+      "name": "Steven Yeun",
+      "year": 1983,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur américano-sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Steven Yeun",
+        "url": "https://fr.wikipedia.org/wiki/Steven_Yeun"
+      }
+    },
+    {
+      "id": "iljo-keisse",
+      "name": "Iljo Keisse",
+      "year": 1982,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Iljo Keisse",
+        "url": "https://fr.wikipedia.org/wiki/Iljo_Keisse"
+      }
+    }
+  ]
+}

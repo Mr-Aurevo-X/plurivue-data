@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "12-11",
+  "people": [
+    {
+      "id": "naguib-mahfoud",
+      "name": "Naguib Mahfoud",
+      "year": 1911,
+      "country": "eg",
+      "domain": "culture",
+      "summary": "Naguib Mahfouz (نجيب محفوظ), écrivain égyptien, prix Nobel de littérature en 1988.",
+      "source": {
+        "label": "Wikipédia : Naguib Mahfouz",
+        "url": "https://fr.wikipedia.org/wiki/Naguib_Mahfouz"
+      }
+    },
+    {
+      "id": "alexandre-soljenitsyne",
+      "name": "Alexandre Soljenitsyne",
+      "year": 1918,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Écrivain russe, dissident face au régime soviétique, prix Nobel de littérature en 1970.",
+      "source": {
+        "label": "Wikipédia : Alexandre Soljenitsyne",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Soljenitsyne"
+      }
+    },
+    {
+      "id": "john-kerry",
+      "name": "John Kerry",
+      "year": 1943,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, candidat à la présidence contre George W.",
+      "source": {
+        "label": "Wikipédia : John Kerry",
+        "url": "https://fr.wikipedia.org/wiki/John_Kerry"
+      }
+    },
+    {
+      "id": "viswanathan-anand",
+      "name": "Viswanathan Anand",
+      "year": 1969,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Grand maître d'échecs indien.",
+      "source": {
+        "label": "Wikipédia : Viswanathan Anand",
+        "url": "https://fr.wikipedia.org/wiki/Viswanathan_Anand"
+      }
+    },
+    {
+      "id": "pranab-mukherjee",
+      "name": "Pranab Mukherjee",
+      "year": 1935,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme politique, assistant social, journaliste et écrivain indien, président de l'Inde de 2012 à 2017.",
+      "source": {
+        "label": "Wikipédia : Pranab Mukherjee",
+        "url": "https://fr.wikipedia.org/wiki/Pranab_Mukherjee"
+      }
+    },
+    {
+      "id": "osho",
+      "name": "Osho",
+      "year": 1931,
+      "country": "in",
+      "domain": "education",
+      "summary": "Gourou indien et leader du mouvement Rajneesh.",
+      "source": {
+        "label": "Wikipédia : Osho",
+        "url": "https://fr.wikipedia.org/wiki/Osho"
+      }
+    },
+    {
+      "id": "emmanuelle-charpentier",
+      "name": "Emmanuelle Charpentier",
+      "year": 1968,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Microbiologiste, généticienne et biochimiste française, prix Nobel de chimie en 2020.",
+      "source": {
+        "label": "Wikipédia : Emmanuelle Charpentier",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuelle_Charpentier"
+      }
+    },
+    {
+      "id": "jean-marais",
+      "name": "Jean Marais",
+      "year": 1913,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur, écrivain, peintre et sculpteur français.",
+      "source": {
+        "label": "Wikipédia : Jean Marais",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Marais"
+      }
+    },
+    {
+      "id": "macky-sall",
+      "name": "Macky Sall",
+      "year": 1961,
+      "country": "sn",
+      "domain": "politique",
+      "summary": "Géologue et homme politique sénégalais, premier ministre puis président de la République depuis 2012.",
+      "source": {
+        "label": "Wikipédia : Macky Sall",
+        "url": "https://fr.wikipedia.org/wiki/Macky_Sall"
+      }
+    },
+    {
+      "id": "rita-moreno",
+      "name": "Rita Moreno",
+      "year": 1931,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, danseuse et chanteuse portoricaine.",
+      "source": {
+        "label": "Wikipédia : Rita Moreno",
+        "url": "https://fr.wikipedia.org/wiki/Rita_Moreno"
+      }
+    },
+    {
+      "id": "jean-louis-trintignant",
+      "name": "Jean-Louis Trintignant",
+      "year": 1930,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Louis Trintignant",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Louis_Trintignant"
+      }
+    },
+    {
+      "id": "fabrizio-ravanelli",
+      "name": "Fabrizio Ravanelli",
+      "year": 1968,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Fabrizio Ravanelli",
+        "url": "https://fr.wikipedia.org/wiki/Fabrizio_Ravanelli"
+      }
+    },
+    {
+      "id": "timmy-simons",
+      "name": "Timmy Simons",
+      "year": 1976,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Timmy Simons",
+        "url": "https://fr.wikipedia.org/wiki/Timmy_Simons"
+      }
+    },
+    {
+      "id": "robert-van-lancker",
+      "name": "Robert Van Lancker",
+      "year": 1946,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge sur piste.",
+      "source": {
+        "label": "Wikipédia : Robert Van Lancker",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Van_Lancker"
+      }
+    }
+  ]
+}

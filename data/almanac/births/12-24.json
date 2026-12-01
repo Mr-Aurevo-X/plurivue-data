@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "month_day": "12-24",
+  "people": [
+    {
+      "id": "hamid-karzai",
+      "name": "Hamid Karzai",
+      "year": 1957,
+      "country": "af",
+      "domain": "politique",
+      "summary": "Homme politique afghan, président de la république islamique d'Afghanistan de 2001 à 2014.",
+      "source": {
+        "label": "Wikipédia : Hamid Karzai",
+        "url": "https://fr.wikipedia.org/wiki/Hamid_Karzai"
+      }
+    },
+    {
+      "id": "tarja-halonen",
+      "name": "Tarja Halonen",
+      "year": 1943,
+      "country": "fi",
+      "domain": "politique",
+      "summary": "Femme politique et avocate finlandaise, présidente de la république de Finlande de 2000 à 2012.",
+      "source": {
+        "label": "Wikipédia : Tarja Halonen",
+        "url": "https://fr.wikipedia.org/wiki/Tarja_Halonen"
+      }
+    },
+    {
+      "id": "ava-gardner",
+      "name": "Ava Gardner",
+      "year": 1922,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Ava Gardner",
+        "url": "https://fr.wikipedia.org/wiki/Ava_Gardner"
+      }
+    },
+    {
+      "id": "ricky-martin",
+      "name": "Ricky Martin",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur portoricain.",
+      "source": {
+        "label": "Wikipédia : Ricky Martin",
+        "url": "https://fr.wikipedia.org/wiki/Ricky_Martin"
+      }
+    },
+    {
+      "id": "dima-bilan",
+      "name": "Dima Bilan",
+      "year": 1981,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Chanteur russe.",
+      "source": {
+        "label": "Wikipédia : Dima Bilan",
+        "url": "https://fr.wikipedia.org/wiki/Dima_Bilan"
+      }
+    },
+    {
+      "id": "stephenie-meyer",
+      "name": "Stephenie Meyer",
+      "year": 1973,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Femme de lettres américaine.",
+      "source": {
+        "label": "Wikipédia : Stephenie Meyer",
+        "url": "https://fr.wikipedia.org/wiki/Stephenie_Meyer"
+      }
+    },
+    {
+      "id": "howard-hughes",
+      "name": "Howard Hughes",
+      "year": 1905,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Aviateur, industriel et producteur de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Howard Hughes",
+        "url": "https://fr.wikipedia.org/wiki/Howard_Hughes"
+      }
+    },
+    {
+      "id": "louis-tomlinson",
+      "name": "Louis Tomlinson",
+      "year": 1991,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique du groupe One Direction.",
+      "source": {
+        "label": "Wikipédia : Louis Tomlinson",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Tomlinson"
+      }
+    },
+    {
+      "id": "mary-higgins-clark",
+      "name": "Mary Higgins Clark",
+      "year": 1927,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Femme de lettres américaine.",
+      "source": {
+        "label": "Wikipédia : Mary Higgins Clark",
+        "url": "https://fr.wikipedia.org/wiki/Mary_Higgins_Clark"
+      }
+    },
+    {
+      "id": "serge-aurier",
+      "name": "Serge Aurier",
+      "year": 1992,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Serge Aurier",
+        "url": "https://fr.wikipedia.org/wiki/Serge_Aurier"
+      }
+    },
+    {
+      "id": "thomas-van-der-plaetsen",
+      "name": "Thomas Van der Plaetsen",
+      "year": 1990,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète belge.",
+      "source": {
+        "label": "Wikipédia : Thomas Van der Plaetsen",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Van_der_Plaetsen"
+      }
+    }
+  ]
+}

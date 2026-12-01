@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-30",
+  "people": [
+    {
+      "id": "lebron-james",
+      "name": "LeBron James",
+      "year": 1984,
+      "country": "us",
+      "domain": "sport",
+      "summary": "LeBron James.",
+      "source": {
+        "label": "Wikipédia : LeBron James",
+        "url": "https://fr.wikipedia.org/wiki/LeBron_James"
+      }
+    },
+    {
+      "id": "tiger-woods",
+      "name": "Tiger Woods",
+      "year": 1975,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Golfeur américain.",
+      "source": {
+        "label": "Wikipédia : Tiger Woods",
+        "url": "https://fr.wikipedia.org/wiki/Tiger_Woods"
+      }
+    },
+    {
+      "id": "kersti-kaljulaid",
+      "name": "Kersti Kaljulaid",
+      "year": 1969,
+      "country": "ee",
+      "domain": "politique",
+      "summary": "Femme politique estonienne.",
+      "source": {
+        "label": "Wikipédia : Kersti Kaljulaid",
+        "url": "https://fr.wikipedia.org/wiki/Kersti_Kaljulaid"
+      }
+    },
+    {
+      "id": "tu-youyou",
+      "name": "Tu Youyou",
+      "year": 1930,
+      "country": "cn",
+      "domain": "science",
+      "summary": "Chercheuse chinoise.",
+      "source": {
+        "label": "Wikipédia : Tu Youyou",
+        "url": "https://fr.wikipedia.org/wiki/Tu_Youyou"
+      }
+    },
+    {
+      "id": "mike-pompeo",
+      "name": "Mike Pompeo",
+      "year": 1963,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, directeur de la CIA puis secrétaire d'État des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Mike Pompeo",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Pompeo"
+      }
+    },
+    {
+      "id": "ellie-goulding",
+      "name": "Ellie Goulding",
+      "year": 1986,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse, compositrice et guitariste anglaise.",
+      "source": {
+        "label": "Wikipédia : Ellie Goulding",
+        "url": "https://fr.wikipedia.org/wiki/Ellie_Goulding"
+      }
+    },
+    {
+      "id": "patti-smith",
+      "name": "Patti Smith",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Patti Smith",
+        "url": "https://fr.wikipedia.org/wiki/Patti_Smith"
+      }
+    },
+    {
+      "id": "omar-bongo",
+      "name": "Omar Bongo",
+      "year": 1935,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'état gabonais.",
+      "source": {
+        "label": "Wikipédia : Omar Bongo",
+        "url": "https://fr.wikipedia.org/wiki/Omar_Bongo"
+      }
+    },
+    {
+      "id": "bjarne-stroustrup",
+      "name": "Bjarne Stroustrup",
+      "year": 1950,
+      "country": "dk",
+      "domain": "science",
+      "summary": "Informaticien danois, auteur du langage de programmation C++.",
+      "source": {
+        "label": "Wikipédia : Bjarne Stroustrup",
+        "url": "https://fr.wikipedia.org/wiki/Bjarne_Stroustrup"
+      }
+    },
+    {
+      "id": "gordon-banks",
+      "name": "Gordon Banks",
+      "year": 1937,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Gordon Banks",
+        "url": "https://fr.wikipedia.org/wiki/Gordon_Banks"
+      }
+    },
+    {
+      "id": "eliza-dushku",
+      "name": "Eliza Dushku",
+      "year": 1980,
+      "country": "al",
+      "domain": "culture",
+      "summary": "Actrice américano-albanaise.",
+      "source": {
+        "label": "Wikipédia : Eliza Dushku",
+        "url": "https://fr.wikipedia.org/wiki/Eliza_Dushku"
+      }
+    },
+    {
+      "id": "berti-vogts",
+      "name": "Berti Vogts",
+      "year": 1946,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Berti Vogts",
+        "url": "https://fr.wikipedia.org/wiki/Berti_Vogts"
+      }
+    },
+    {
+      "id": "kristin-kreuk",
+      "name": "Kristin Kreuk",
+      "year": 1982,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Kristin Kreuk",
+        "url": "https://fr.wikipedia.org/wiki/Kristin_Kreuk"
+      }
+    },
+    {
+      "id": "tyrese-gibson",
+      "name": "Tyrese Gibson",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, mannequin et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Tyrese Gibson",
+        "url": "https://fr.wikipedia.org/wiki/Tyrese_Gibson"
+      }
+    },
+    {
+      "id": "henri-debehogne",
+      "name": "Henri Debehogne",
+      "year": 1928,
+      "country": "be",
+      "domain": "science",
+      "summary": "Astronome belge.",
+      "source": {
+        "label": "Wikipédia : Henri Debehogne",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Debehogne"
+      }
+    }
+  ]
+}

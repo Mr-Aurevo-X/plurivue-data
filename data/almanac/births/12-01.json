@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-01",
+  "people": [
+    {
+      "id": "woody-allen",
+      "name": "Woody Allen",
+      "year": 1935,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Homme de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Woody Allen",
+        "url": "https://fr.wikipedia.org/wiki/Woody_Allen"
+      }
+    },
+    {
+      "id": "sebastian-pinera",
+      "name": "Sebastián Piñera",
+      "year": 1949,
+      "country": "cl",
+      "domain": "politique",
+      "summary": "Homme d'affaires et politique chilien, président de la république du Chili de 2010 à 2014, puis de 2018 à 2022.",
+      "source": {
+        "label": "Wikipédia : Sebastián Piñera",
+        "url": "https://fr.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era"
+      }
+    },
+    {
+      "id": "salvatore-schillaci",
+      "name": "Salvatore Schillaci",
+      "year": 1964,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Salvatore Schillaci",
+        "url": "https://fr.wikipedia.org/wiki/Salvatore_Schillaci"
+      }
+    },
+    {
+      "id": "vaira-vike-freiberga",
+      "name": "Vaira Vīķe-Freiberga",
+      "year": 1937,
+      "country": "lv",
+      "domain": "politique",
+      "summary": "Psychologue et femme politique letton, présidente de la république de Lettonie de 1999 à 2007.",
+      "source": {
+        "label": "Wikipédia : Vaira Vīķe-Freiberga",
+        "url": "https://fr.wikipedia.org/wiki/Vaira_V%C4%AB%C4%B7e-Freiberga"
+      }
+    },
+    {
+      "id": "zoe-kravitz",
+      "name": "Zoë Kravitz",
+      "year": 1988,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Zoë Kravitz",
+        "url": "https://fr.wikipedia.org/wiki/Zo%C3%AB_Kravitz"
+      }
+    },
+    {
+      "id": "john-clauser",
+      "name": "John Clauser",
+      "year": 1942,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : John Clauser",
+        "url": "https://fr.wikipedia.org/wiki/John_Clauser"
+      }
+    },
+    {
+      "id": "richard-pryor",
+      "name": "Richard Pryor",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et humoriste américain.",
+      "source": {
+        "label": "Wikipédia : Richard Pryor",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Pryor"
+      }
+    },
+    {
+      "id": "sarah-silverman",
+      "name": "Sarah Silverman",
+      "year": 1970,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Humoriste satirique américaine.",
+      "source": {
+        "label": "Wikipédia : Sarah Silverman",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Silverman"
+      }
+    },
+    {
+      "id": "alfred-moisiu",
+      "name": "Alfred Moisiu",
+      "year": 1929,
+      "country": "al",
+      "domain": "politique",
+      "summary": "Militaire et homme politique albanais, président de la république d’Albanie de 2002 à 2007.",
+      "source": {
+        "label": "Wikipédia : Alfred Moisiu",
+        "url": "https://fr.wikipedia.org/wiki/Alfred_Moisiu"
+      }
+    },
+    {
+      "id": "ueli-maurer",
+      "name": "Ueli Maurer",
+      "year": 1950,
+      "country": "ch",
+      "domain": "politique",
+      "summary": "Homme politique suisse, président de la Confédération suisse en 2013.",
+      "source": {
+        "label": "Wikipédia : Ueli Maurer",
+        "url": "https://fr.wikipedia.org/wiki/Ueli_Maurer"
+      }
+    },
+    {
+      "id": "shinji-murai",
+      "name": "Shinji Murai",
+      "year": 1979,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Shinji Murai",
+        "url": "https://fr.wikipedia.org/wiki/Shinji_Murai"
+      }
+    },
+    {
+      "id": "otto-perez-molina",
+      "name": "Otto Pérez Molina",
+      "year": 1950,
+      "country": "gt",
+      "domain": "politique",
+      "summary": "Militaire et homme politique guatémaltèque, président de la république du Guatemala de 2012 à 2015.",
+      "source": {
+        "label": "Wikipédia : Otto Pérez Molina",
+        "url": "https://fr.wikipedia.org/wiki/Otto_P%C3%A9rez_Molina"
+      }
+    },
+    {
+      "id": "morris",
+      "name": "Morris",
+      "year": 1923,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Dessinateur de bandes dessinées belge.",
+      "source": {
+        "label": "Wikipédia : Morris (auteur)",
+        "url": "https://fr.wikipedia.org/wiki/Morris_(auteur)"
+      }
+    },
+    {
+      "id": "francois-van-der-elst",
+      "name": "François Van Der Elst",
+      "year": 1954,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : François Van der Elst",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Van_der_Elst"
+      }
+    },
+    {
+      "id": "bjorn-vleminckx",
+      "name": "Björn Vleminckx",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Björn Vleminckx",
+        "url": "https://fr.wikipedia.org/wiki/Bj%C3%B6rn_Vleminckx"
+      }
+    }
+  ]
+}

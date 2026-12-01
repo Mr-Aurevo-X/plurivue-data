@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-27",
+  "people": [
+    {
+      "id": "salman-khan",
+      "name": "Salman Khan",
+      "year": 1965,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Acteur indien.",
+      "source": {
+        "label": "Wikipédia : Salman Khan",
+        "url": "https://fr.wikipedia.org/wiki/Salman_Khan"
+      }
+    },
+    {
+      "id": "gerard-depardieu",
+      "name": "Gérard Depardieu",
+      "year": 1948,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Gérard Depardieu",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Depardieu"
+      }
+    },
+    {
+      "id": "timothee-chalamet",
+      "name": "Timothée Chalamet",
+      "year": 1995,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur franco-américain.",
+      "source": {
+        "label": "Wikipédia : Timothée Chalamet",
+        "url": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+      }
+    },
+    {
+      "id": "hayley-williams",
+      "name": "Hayley Williams",
+      "year": 1988,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine du groupe Paramore.",
+      "source": {
+        "label": "Wikipédia : Hayley Williams",
+        "url": "https://fr.wikipedia.org/wiki/Hayley_Williams"
+      }
+    },
+    {
+      "id": "larissa-latynina",
+      "name": "Larissa Latynina",
+      "year": 1934,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Gymnaste russe, première athlète féminine à avoir remporté neuf titres olympiques.",
+      "source": {
+        "label": "Wikipédia : Larissa Latynina",
+        "url": "https://fr.wikipedia.org/wiki/Larissa_Latynina"
+      }
+    },
+    {
+      "id": "guido-westerwelle",
+      "name": "Guido Westerwelle",
+      "year": 1961,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme politique allemand.",
+      "source": {
+        "label": "Wikipédia : Guido Westerwelle",
+        "url": "https://fr.wikipedia.org/wiki/Guido_Westerwelle"
+      }
+    },
+    {
+      "id": "shelly-ann-fraser-pryce",
+      "name": "Shelly-Ann Fraser-Pryce",
+      "year": 1986,
+      "country": "jm",
+      "domain": "sport",
+      "summary": "Athlète jamaïcaine.",
+      "source": {
+        "label": "Wikipédia : Shelly-Ann Fraser-Pryce",
+        "url": "https://fr.wikipedia.org/wiki/Shelly-Ann_Fraser-Pryce"
+      }
+    },
+    {
+      "id": "adil-rami",
+      "name": "Adil Rami",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur international français.",
+      "source": {
+        "label": "Wikipédia : Adil Rami",
+        "url": "https://fr.wikipedia.org/wiki/Adil_Rami"
+      }
+    },
+    {
+      "id": "michel-piccoli",
+      "name": "Michel Piccoli",
+      "year": 1925,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Comédien français.",
+      "source": {
+        "label": "Wikipédia : Michel Piccoli",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Piccoli"
+      }
+    },
+    {
+      "id": "emilie-de-ravin",
+      "name": "Émilie de Ravin",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Emilie de Ravin, actrice australo-américaine.",
+      "source": {
+        "label": "Wikipédia : Emilie de Ravin",
+        "url": "https://fr.wikipedia.org/wiki/Emilie_de_Ravin"
+      }
+    },
+    {
+      "id": "ernesto-zedillo",
+      "name": "Ernesto Zedillo",
+      "year": 1951,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Ernesto Zedillo Ponce de León, homme politique et économiste mexicain.",
+      "source": {
+        "label": "Wikipédia : Ernesto Zedillo",
+        "url": "https://fr.wikipedia.org/wiki/Ernesto_Zedillo"
+      }
+    },
+    {
+      "id": "naoko-yamazaki",
+      "name": "Naoko Yamazaki",
+      "year": 1970,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Spationaute japonaise.",
+      "source": {
+        "label": "Wikipédia : Naoko Yamazaki",
+        "url": "https://fr.wikipedia.org/wiki/Naoko_Yamazaki"
+      }
+    },
+    {
+      "id": "jerome-d-ambrosio",
+      "name": "Jérôme d'Ambrosio",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pilote automobile belge.",
+      "source": {
+        "label": "Wikipédia : Jérôme d'Ambrosio",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_d'Ambrosio"
+      }
+    },
+    {
+      "id": "logan-bailly",
+      "name": "Logan Bailly",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur international belge.",
+      "source": {
+        "label": "Wikipédia : Logan Bailly",
+        "url": "https://fr.wikipedia.org/wiki/Logan_Bailly"
+      }
+    },
+    {
+      "id": "raymond-mommens",
+      "name": "Raymond Mommens",
+      "year": 1958,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Raymond Mommens",
+        "url": "https://fr.wikipedia.org/wiki/Raymond_Mommens"
+      }
+    }
+  ]
+}

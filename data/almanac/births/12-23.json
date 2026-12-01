@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-23",
+  "people": [
+    {
+      "id": "akihito",
+      "name": "Akihito",
+      "year": 1933,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Ancien empereur du Japon.",
+      "source": {
+        "label": "Wikipédia : Akihito",
+        "url": "https://fr.wikipedia.org/wiki/Akihito"
+      }
+    },
+    {
+      "id": "helmut-schmidt",
+      "name": "Helmut Schmidt",
+      "year": 1918,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme politique allemand, chancelier fédéral d'Allemagne de 1974 à 1982.",
+      "source": {
+        "label": "Wikipédia : Helmut Schmidt",
+        "url": "https://fr.wikipedia.org/wiki/Helmut_Schmidt"
+      }
+    },
+    {
+      "id": "carla-bruni",
+      "name": "Carla Bruni",
+      "year": 1967,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Mannequin et chanteuse italo-française, épouse du président français Nicolas Sarkozy depuis son quinquennat.",
+      "source": {
+        "label": "Wikipédia : Carla Bruni",
+        "url": "https://fr.wikipedia.org/wiki/Carla_Bruni"
+      }
+    },
+    {
+      "id": "vicente-del-bosque",
+      "name": "Vicente del Bosque",
+      "year": 1950,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur espagnol.",
+      "source": {
+        "label": "Wikipédia : Vicente del Bosque",
+        "url": "https://fr.wikipedia.org/wiki/Vicente_del_Bosque"
+      }
+    },
+    {
+      "id": "charan-singh",
+      "name": "Charan Singh",
+      "year": 1902,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme politique indien, Premier ministre de l'Inde de 1979 à 1980.",
+      "source": {
+        "label": "Wikipédia : Charan Singh",
+        "url": "https://fr.wikipedia.org/wiki/Charan_Singh"
+      }
+    },
+    {
+      "id": "finn-wolfhard",
+      "name": "Finn Wolfhard",
+      "year": 2002,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur, musicien et réalisateur canadien.",
+      "source": {
+        "label": "Wikipédia : Finn Wolfhard",
+        "url": "https://fr.wikipedia.org/wiki/Finn_Wolfhard"
+      }
+    },
+    {
+      "id": "silvia-sommerlath",
+      "name": "Silvia Sommerlath",
+      "year": 1943,
+      "country": "se",
+      "domain": "politique",
+      "summary": "Silvia Sommerlath de Suède (Silvia Renate av Sverige en suédois), reine de Suède consort (et fête au pays ci-après).",
+      "source": {
+        "label": "Wikipédia : Silvia Sommerlath",
+        "url": "https://fr.wikipedia.org/wiki/Silvia_Sommerlath"
+      }
+    },
+    {
+      "id": "eddie-vedder",
+      "name": "Eddie Vedder",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain, chanteur et guitariste du groupe Pearl Jam.",
+      "source": {
+        "label": "Wikipédia : Eddie Vedder",
+        "url": "https://fr.wikipedia.org/wiki/Eddie_Vedder"
+      }
+    },
+    {
+      "id": "luka-jovic",
+      "name": "Luka Jović",
+      "year": 1997,
+      "country": "rs",
+      "domain": "sport",
+      "summary": "Footballeur international serbe.",
+      "source": {
+        "label": "Wikipédia : Luka Jović",
+        "url": "https://fr.wikipedia.org/wiki/Luka_Jovi%C4%87"
+      }
+    },
+    {
+      "id": "dino-risi",
+      "name": "Dino Risi",
+      "year": 1916,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Cinéaste italien.",
+      "source": {
+        "label": "Wikipédia : Dino Risi",
+        "url": "https://fr.wikipedia.org/wiki/Dino_Risi"
+      }
+    },
+    {
+      "id": "yousuf-karsh",
+      "name": "Yousuf Karsh",
+      "year": 1908,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Photographe canadien d’origine arménienne.",
+      "source": {
+        "label": "Wikipédia : Yousuf Karsh",
+        "url": "https://fr.wikipedia.org/wiki/Yousuf_Karsh"
+      }
+    },
+    {
+      "id": "manuel-rivera-ortiz",
+      "name": "Manuel Rivera-Ortiz",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Photographe américain.",
+      "source": {
+        "label": "Wikipédia : Manuel Rivera-Ortiz",
+        "url": "https://fr.wikipedia.org/wiki/Manuel_Rivera-Ortiz"
+      }
+    },
+    {
+      "id": "pierre-beregovoy",
+      "name": "Pierre Bérégovoy",
+      "year": 1925,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Ouvrier et cadre français, syndicaliste, homme politique, ministre puis Premier ministre.",
+      "source": {
+        "label": "Wikipédia : Pierre Bérégovoy",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_B%C3%A9r%C3%A9govoy"
+      }
+    },
+    {
+      "id": "wim-vansevenant",
+      "name": "Wim Vansevenant",
+      "year": 1971,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Wim Vansevenant",
+        "url": "https://fr.wikipedia.org/wiki/Wim_Vansevenant"
+      }
+    },
+    {
+      "id": "noel-fore",
+      "name": "Noël Foré",
+      "year": 1932,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Noël Foré",
+        "url": "https://fr.wikipedia.org/wiki/No%C3%ABl_For%C3%A9"
+      }
+    }
+  ]
+}

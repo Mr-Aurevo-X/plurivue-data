@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-28",
+  "people": [
+    {
+      "id": "linus-torvalds",
+      "name": "Linus Torvalds",
+      "year": 1969,
+      "country": "fi",
+      "domain": "science",
+      "summary": "Informaticien finlandais, créateur de Linux.",
+      "source": {
+        "label": "Wikipédia : Linus Torvalds",
+        "url": "https://fr.wikipedia.org/wiki/Linus_Torvalds"
+      }
+    },
+    {
+      "id": "john-von-neumann",
+      "name": "John von Neumann",
+      "year": 1903,
+      "country": "us",
+      "domain": "science",
+      "summary": "Mathématicien et physicien américain d'origine hongroise.",
+      "source": {
+        "label": "Wikipédia : John von Neumann",
+        "url": "https://fr.wikipedia.org/wiki/John_von_Neumann"
+      }
+    },
+    {
+      "id": "liu-xiaobo",
+      "name": "Liu Xiaobo",
+      "year": 1955,
+      "country": "cn",
+      "domain": "societe",
+      "summary": "Intellectuel, écrivain et militant des droits de l'homme chinois.",
+      "source": {
+        "label": "Wikipédia : Liu Xiaobo",
+        "url": "https://fr.wikipedia.org/wiki/Liu_Xiaobo"
+      }
+    },
+    {
+      "id": "denzel-washington",
+      "name": "Denzel Washington",
+      "year": 1954,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Denzel Washington",
+        "url": "https://fr.wikipedia.org/wiki/Denzel_Washington"
+      }
+    },
+    {
+      "id": "maggie-smith",
+      "name": "Maggie Smith",
+      "year": 1934,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Maggie Smith",
+        "url": "https://fr.wikipedia.org/wiki/Maggie_Smith"
+      }
+    },
+    {
+      "id": "sienna-miller",
+      "name": "Sienna Miller",
+      "year": 1981,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice, styliste et mannequin américano-britannique.",
+      "source": {
+        "label": "Wikipédia : Sienna Miller",
+        "url": "https://fr.wikipedia.org/wiki/Sienna_Miller"
+      }
+    },
+    {
+      "id": "kary-mullis",
+      "name": "Kary Mullis",
+      "year": 1944,
+      "country": "us",
+      "domain": "science",
+      "summary": "Biochimiste américain, prix Nobel de chimie 1993.",
+      "source": {
+        "label": "Wikipédia : Kary Mullis",
+        "url": "https://fr.wikipedia.org/wiki/Kary_Mullis"
+      }
+    },
+    {
+      "id": "milton-obote",
+      "name": "Milton Obote",
+      "year": 1925,
+      "country": "ug",
+      "domain": "politique",
+      "summary": "Homme politique ougandais.",
+      "source": {
+        "label": "Wikipédia : Milton Obote",
+        "url": "https://fr.wikipedia.org/wiki/Milton_Obote"
+      }
+    },
+    {
+      "id": "salvador-sobral",
+      "name": "Salvador Sobral",
+      "year": 1989,
+      "country": "pt",
+      "domain": "culture",
+      "summary": "Chanteur portugais.",
+      "source": {
+        "label": "Wikipédia : Salvador Sobral",
+        "url": "https://fr.wikipedia.org/wiki/Salvador_Sobral"
+      }
+    },
+    {
+      "id": "kaliopi",
+      "name": "Kaliopi",
+      "year": 1966,
+      "country": "mk",
+      "domain": "culture",
+      "summary": "Chanteuse macédonienne.",
+      "source": {
+        "label": "Wikipédia : Kaliopi",
+        "url": "https://fr.wikipedia.org/wiki/Kaliopi"
+      }
+    },
+    {
+      "id": "john-legend",
+      "name": "John Legend",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Compositeur, pianiste et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : John Legend",
+        "url": "https://fr.wikipedia.org/wiki/John_Legend"
+      }
+    },
+    {
+      "id": "dhirubhai-ambani",
+      "name": "Dhirubhai Ambani",
+      "year": 1932,
+      "country": "in",
+      "domain": "macro",
+      "summary": "Magnat indien.",
+      "source": {
+        "label": "Wikipédia : Dhirubhai Ambani",
+        "url": "https://fr.wikipedia.org/wiki/Dhirubhai_Ambani"
+      }
+    },
+    {
+      "id": "birendra-bir-bikram-shah-dev",
+      "name": "Birendra Bir Bikram Shah Dev",
+      "year": 1945,
+      "country": "np",
+      "domain": "societe",
+      "summary": "Roi du Népal de 1972 à 2001.",
+      "source": {
+        "label": "Wikipédia : Birendra Bir Bikram Shah Dev",
+        "url": "https://fr.wikipedia.org/wiki/Birendra_Bir_Bikram_Shah_Dev"
+      }
+    },
+    {
+      "id": "nelly-adamson",
+      "name": "Nelly Adamson",
+      "year": 1916,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Nelly Adamson",
+        "url": "https://fr.wikipedia.org/wiki/Nelly_Adamson"
+      }
+    },
+    {
+      "id": "roger-swerts",
+      "name": "Roger Swerts",
+      "year": 1942,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Roger Swerts",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Swerts"
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "month_day": "12-08",
+  "people": [
+    {
+      "id": "nicki-minaj",
+      "name": "Nicki Minaj",
+      "year": 1982,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et rappeuse trinidado-américaine.",
+      "source": {
+        "label": "Wikipédia : Nicki Minaj",
+        "url": "https://fr.wikipedia.org/wiki/Nicki_Minaj"
+      }
+    },
+    {
+      "id": "maximilian-schell",
+      "name": "Maximilian Schell",
+      "year": 1930,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Acteur, producteur, réalisateur et scénariste suisse et autrichien.",
+      "source": {
+        "label": "Wikipédia : Maximilian Schell",
+        "url": "https://fr.wikipedia.org/wiki/Maximilian_Schell"
+      }
+    },
+    {
+      "id": "ian-somerhalder",
+      "name": "Ian Somerhalder",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, modèle et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Ian Somerhalder",
+        "url": "https://fr.wikipedia.org/wiki/Ian_Somerhalder"
+      }
+    },
+    {
+      "id": "teri-hatcher",
+      "name": "Teri Hatcher",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Teri Hatcher",
+        "url": "https://fr.wikipedia.org/wiki/Teri_Hatcher"
+      }
+    },
+    {
+      "id": "dominic-monaghan",
+      "name": "Dominic Monaghan",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Dominic Monaghan",
+        "url": "https://fr.wikipedia.org/wiki/Dominic_Monaghan"
+      }
+    },
+    {
+      "id": "dwight-howard",
+      "name": "Dwight Howard",
+      "year": 1985,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Dwight Howard",
+        "url": "https://fr.wikipedia.org/wiki/Dwight_Howard"
+      }
+    },
+    {
+      "id": "john-banville",
+      "name": "John Banville",
+      "year": 1945,
+      "country": "ie",
+      "domain": "societe",
+      "summary": "Journaliste et écrivain irlandais.",
+      "source": {
+        "label": "Wikipédia : John Banville",
+        "url": "https://fr.wikipedia.org/wiki/John_Banville"
+      }
+    },
+    {
+      "id": "matthias-schoenaerts",
+      "name": "Matthias Schoenaerts",
+      "year": 1977,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Acteur belge.",
+      "source": {
+        "label": "Wikipédia : Matthias Schoenaerts",
+        "url": "https://fr.wikipedia.org/wiki/Matthias_Schoenaerts"
+      }
+    },
+    {
+      "id": "cyriel-dessers",
+      "name": "Cyriel Dessers",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Cyriel Dessers",
+        "url": "https://fr.wikipedia.org/wiki/Cyriel_Dessers"
+      }
+    }
+  ]
+}

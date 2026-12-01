@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "month_day": "12-16",
+  "people": [
+    {
+      "id": "margaret-mead",
+      "name": "Margaret Mead",
+      "year": 1901,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Anthropologue et ethnologue américaine.",
+      "source": {
+        "label": "Wikipédia : Margaret Mead",
+        "url": "https://fr.wikipedia.org/wiki/Margaret_Mead"
+      }
+    },
+    {
+      "id": "mats-hummels",
+      "name": "Mats Hummels",
+      "year": 1988,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur international allemand.",
+      "source": {
+        "label": "Wikipédia : Mats Hummels",
+        "url": "https://fr.wikipedia.org/wiki/Mats_Hummels"
+      }
+    },
+    {
+      "id": "liv-ullmann",
+      "name": "Liv Ullmann",
+      "year": 1938,
+      "country": "no",
+      "domain": "culture",
+      "summary": "Actrice, réalisatrice et scénariste norvégienne.",
+      "source": {
+        "label": "Wikipédia : Liv Ullmann",
+        "url": "https://fr.wikipedia.org/wiki/Liv_Ullmann"
+      }
+    },
+    {
+      "id": "zara-larsson",
+      "name": "Zara Larsson",
+      "year": 1997,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Chanteuse suédoise.",
+      "source": {
+        "label": "Wikipédia : Zara Larsson",
+        "url": "https://fr.wikipedia.org/wiki/Zara_Larsson"
+      }
+    },
+    {
+      "id": "anna-popplewell",
+      "name": "Anna Popplewell",
+      "year": 1988,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Anna Popplewell",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Popplewell"
+      }
+    },
+    {
+      "id": "rafael-alberti",
+      "name": "Rafael Alberti",
+      "year": 1902,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Poète espagnol.",
+      "source": {
+        "label": "Wikipédia : Rafael Alberti",
+        "url": "https://fr.wikipedia.org/wiki/Rafael_Alberti"
+      }
+    },
+    {
+      "id": "theo-james",
+      "name": "Theo James",
+      "year": 1984,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur et musicien britannique.",
+      "source": {
+        "label": "Wikipédia : Theo James",
+        "url": "https://fr.wikipedia.org/wiki/Theo_James"
+      }
+    },
+    {
+      "id": "piet-hein",
+      "name": "Piet Hein",
+      "year": 1905,
+      "country": "dk",
+      "domain": "science",
+      "summary": "Poète et scientifique danois.",
+      "source": {
+        "label": "Wikipédia : Piet Hein (physicien)",
+        "url": "https://fr.wikipedia.org/wiki/Piet_Hein_(physicien)"
+      }
+    },
+    {
+      "id": "donovan-bailey",
+      "name": "Donovan Bailey",
+      "year": 1967,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Athlète canadien, d'origine jamaïcaine.",
+      "source": {
+        "label": "Wikipédia : Donovan Bailey",
+        "url": "https://fr.wikipedia.org/wiki/Donovan_Bailey"
+      }
+    },
+    {
+      "id": "heike-drechsler",
+      "name": "Heike Drechsler",
+      "year": 1964,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Athlète allemande.",
+      "source": {
+        "label": "Wikipédia : Heike Drechsler",
+        "url": "https://fr.wikipedia.org/wiki/Heike_Drechsler"
+      }
+    },
+    {
+      "id": "niko-eeckhout",
+      "name": "Niko Eeckhout",
+      "year": 1970,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge et directeur sportif.",
+      "source": {
+        "label": "Wikipédia : Niko Eeckhout",
+        "url": "https://fr.wikipedia.org/wiki/Niko_Eeckhout"
+      }
+    }
+  ]
+}

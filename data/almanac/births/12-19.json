@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-19",
+  "people": [
+    {
+      "id": "edith-piaf",
+      "name": "Édith Piaf",
+      "year": 1915,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse française.",
+      "source": {
+        "label": "Wikipédia : Édith Piaf",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf"
+      }
+    },
+    {
+      "id": "leonid-brejnev",
+      "name": "Léonid Brejnev",
+      "year": 1906,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Homme politique soviétique chef d'État de 1964 à sa mort.",
+      "source": {
+        "label": "Wikipédia : Léonid Brejnev",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9onid_Brejnev"
+      }
+    },
+    {
+      "id": "karim-benzema",
+      "name": "Karim Benzema",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Karim Benzema",
+        "url": "https://fr.wikipedia.org/wiki/Karim_Benzema"
+      }
+    },
+    {
+      "id": "jake-gyllenhaal",
+      "name": "Jake Gyllenhaal",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jake Gyllenhaal",
+        "url": "https://fr.wikipedia.org/wiki/Jake_Gyllenhaal"
+      }
+    },
+    {
+      "id": "alexis-sanchez",
+      "name": "Alexis Sánchez",
+      "year": 1988,
+      "country": "cl",
+      "domain": "sport",
+      "summary": "Footballeur chilien.",
+      "source": {
+        "label": "Wikipédia : Alexis Sánchez",
+        "url": "https://fr.wikipedia.org/wiki/Alexis_S%C3%A1nchez"
+      }
+    },
+    {
+      "id": "alyssa-milano",
+      "name": "Alyssa Milano",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Alyssa Milano",
+        "url": "https://fr.wikipedia.org/wiki/Alyssa_Milano"
+      }
+    },
+    {
+      "id": "jean-genet",
+      "name": "Jean Genet",
+      "year": 1910,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Homme de lettres français.",
+      "source": {
+        "label": "Wikipédia : Jean Genet",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Genet"
+      }
+    },
+    {
+      "id": "gary-cahill",
+      "name": "Gary Cahill",
+      "year": 1985,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Gary Cahill",
+        "url": "https://fr.wikipedia.org/wiki/Gary_Cahill"
+      }
+    },
+    {
+      "id": "ryan-babel",
+      "name": "Ryan Babel",
+      "year": 1986,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Ryan Babel",
+        "url": "https://fr.wikipedia.org/wiki/Ryan_Babel"
+      }
+    },
+    {
+      "id": "cicely-tyson",
+      "name": "Cicely Tyson",
+      "year": 1924,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Cicely Tyson",
+        "url": "https://fr.wikipedia.org/wiki/Cicely_Tyson"
+      }
+    },
+    {
+      "id": "arvydas-sabonis",
+      "name": "Arvydas Sabonis",
+      "year": 1964,
+      "country": "lt",
+      "domain": "sport",
+      "summary": "Basketteur lituanien.",
+      "source": {
+        "label": "Wikipédia : Arvydas Sabonis",
+        "url": "https://fr.wikipedia.org/wiki/Arvydas_Sabonis"
+      }
+    },
+    {
+      "id": "jennifer-beals",
+      "name": "Jennifer Beals",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Beals",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Beals"
+      }
+    },
+    {
+      "id": "richard-leakey",
+      "name": "Richard Leakey",
+      "year": 1944,
+      "country": "ke",
+      "domain": "education",
+      "summary": "Paléoanthropologue kényan.",
+      "source": {
+        "label": "Wikipédia : Richard Leakey",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Leakey"
+      }
+    },
+    {
+      "id": "mbaye-niang",
+      "name": "Mbaye Niang",
+      "year": 1994,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : M'Baye Niang",
+        "url": "https://fr.wikipedia.org/wiki/M'Baye_Niang"
+      }
+    },
+    {
+      "id": "julien-schepens",
+      "name": "Julien Schepens",
+      "year": 1935,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge (1935-2006).",
+      "source": {
+        "label": "Wikipédia : Julien Schepens",
+        "url": "https://fr.wikipedia.org/wiki/Julien_Schepens"
+      }
+    }
+  ]
+}

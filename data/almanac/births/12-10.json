@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "month_day": "12-10",
+  "people": [
+    {
+      "id": "michael-clarke-duncan",
+      "name": "Michael Clarke Duncan",
+      "year": 1957,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Clarke Duncan",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Clarke_Duncan"
+      }
+    },
+    {
+      "id": "gonzalo-higuain",
+      "name": "Gonzalo Higuaín",
+      "year": 1987,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur franco-argentin.",
+      "source": {
+        "label": "Wikipédia : Gonzalo Higuaín",
+        "url": "https://fr.wikipedia.org/wiki/Gonzalo_Higua%C3%ADn"
+      }
+    },
+    {
+      "id": "kenneth-branagh",
+      "name": "Kenneth Branagh",
+      "year": 1960,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Kenneth Branagh",
+        "url": "https://fr.wikipedia.org/wiki/Kenneth_Branagh"
+      }
+    },
+    {
+      "id": "olivier-messiaen",
+      "name": "Olivier Messiaen",
+      "year": 1908,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français académicien ès beaux-arts.",
+      "source": {
+        "label": "Wikipédia : Olivier Messiaen",
+        "url": "https://fr.wikipedia.org/wiki/Olivier_Messiaen"
+      }
+    },
+    {
+      "id": "clarice-lispector",
+      "name": "Clarice Lispector",
+      "year": 1920,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Écrivaine brésilienne.",
+      "source": {
+        "label": "Wikipédia : Clarice Lispector",
+        "url": "https://fr.wikipedia.org/wiki/Clarice_Lispector"
+      }
+    },
+    {
+      "id": "marek-grechuta",
+      "name": "Marek Grechuta",
+      "year": 1945,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Chanteur, compositeur et parolier polonais.",
+      "source": {
+        "label": "Wikipédia : Marek Grechuta",
+        "url": "https://fr.wikipedia.org/wiki/Marek_Grechuta"
+      }
+    },
+    {
+      "id": "cornelia-funke",
+      "name": "Cornelia Funke",
+      "year": 1958,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Écrivain allemand.",
+      "source": {
+        "label": "Wikipédia : Cornelia Funke",
+        "url": "https://fr.wikipedia.org/wiki/Cornelia_Funke"
+      }
+    },
+    {
+      "id": "antonin-novotny",
+      "name": "Antonín Novotný",
+      "year": 1904,
+      "country": "cz",
+      "domain": "politique",
+      "summary": "Homme politique tchécoslovaque, président de la Tchécoslovaquie de 1957 à 1968.",
+      "source": {
+        "label": "Wikipédia : Antonín Novotný",
+        "url": "https://fr.wikipedia.org/wiki/Anton%C3%ADn_Novotn%C3%BD"
+      }
+    },
+    {
+      "id": "lucien-laurent",
+      "name": "Lucien Laurent",
+      "year": 1907,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur et entraîneur de football français.",
+      "source": {
+        "label": "Wikipédia : Lucien Laurent",
+        "url": "https://fr.wikipedia.org/wiki/Lucien_Laurent"
+      }
+    },
+    {
+      "id": "marion-marechal",
+      "name": "Marion Maréchal",
+      "year": 1989,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Marion Maréchal",
+        "url": "https://fr.wikipedia.org/wiki/Marion_Mar%C3%A9chal"
+      }
+    },
+    {
+      "id": "sander-armee",
+      "name": "Sander Armée",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Sander Armée",
+        "url": "https://fr.wikipedia.org/wiki/Sander_Arm%C3%A9e"
+      }
+    }
+  ]
+}

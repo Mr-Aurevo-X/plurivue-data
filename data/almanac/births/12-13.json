@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "12-13",
+  "people": [
+    {
+      "id": "taylor-swift",
+      "name": "Taylor Swift",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Taylor Swift",
+        "url": "https://fr.wikipedia.org/wiki/Taylor_Swift"
+      }
+    },
+    {
+      "id": "christopher-plummer",
+      "name": "Christopher Plummer",
+      "year": 1929,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Christopher Plummer",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Plummer"
+      }
+    },
+    {
+      "id": "jamie-foxx",
+      "name": "Jamie Foxx",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et musicien américain.",
+      "source": {
+        "label": "Wikipédia : Jamie Foxx",
+        "url": "https://fr.wikipedia.org/wiki/Jamie_Foxx"
+      }
+    },
+    {
+      "id": "steve-buscemi",
+      "name": "Steve Buscemi",
+      "year": 1957,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Steve Buscemi",
+        "url": "https://fr.wikipedia.org/wiki/Steve_Buscemi"
+      }
+    },
+    {
+      "id": "amy-lee",
+      "name": "Amy Lee",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et musicienne américaine.",
+      "source": {
+        "label": "Wikipédia : Amy Lee",
+        "url": "https://fr.wikipedia.org/wiki/Amy_Lee"
+      }
+    },
+    {
+      "id": "trygve-haavelmo",
+      "name": "Trygve Haavelmo",
+      "year": 1911,
+      "country": "no",
+      "domain": "macro",
+      "summary": "Économiste et statisticien norvégien.",
+      "source": {
+        "label": "Wikipédia : Trygve Haavelmo",
+        "url": "https://fr.wikipedia.org/wiki/Trygve_Haavelmo"
+      }
+    },
+    {
+      "id": "dick-van-dyke",
+      "name": "Dick Van Dyke",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, producteur, scénariste et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Dick Van Dyke",
+        "url": "https://fr.wikipedia.org/wiki/Dick_Van_Dyke"
+      }
+    },
+    {
+      "id": "john-vorster",
+      "name": "John Vorster",
+      "year": 1915,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Homme politique et avocat sud-africain, président de la République d'Afrique du Sud de 1978 à 1979.",
+      "source": {
+        "label": "Wikipédia : John Vorster",
+        "url": "https://fr.wikipedia.org/wiki/John_Vorster"
+      }
+    },
+    {
+      "id": "kaysone-phomvihane",
+      "name": "Kaysone Phomvihane",
+      "year": 1920,
+      "country": "la",
+      "domain": "politique",
+      "summary": "Homme politique laotien, président du Laos de 1991 à 1992.",
+      "source": {
+        "label": "Wikipédia : Kaysone Phomvihane",
+        "url": "https://fr.wikipedia.org/wiki/Kaysone_Phomvihane"
+      }
+    },
+    {
+      "id": "jacky-peeters",
+      "name": "Jacky Peeters",
+      "year": 1969,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jacky Peeters",
+        "url": "https://fr.wikipedia.org/wiki/Jacky_Peeters"
+      }
+    },
+    {
+      "id": "roger-ilegems",
+      "name": "Roger Ilegems",
+      "year": 1962,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge champion olympique.",
+      "source": {
+        "label": "Wikipédia : Roger Ilegems",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Ilegems"
+      }
+    },
+    {
+      "id": "desire-bourgeois",
+      "name": "Désiré Bourgeois",
+      "year": 1908,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Désiré Bourgeois",
+        "url": "https://fr.wikipedia.org/wiki/D%C3%A9sir%C3%A9_Bourgeois"
+      }
+    }
+  ]
+}

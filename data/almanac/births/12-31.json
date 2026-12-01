@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-31",
+  "people": [
+    {
+      "id": "anthony-hopkins",
+      "name": "Anthony Hopkins",
+      "year": 1937,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur américain d'origine britannique.",
+      "source": {
+        "label": "Wikipédia : Anthony Hopkins",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Hopkins"
+      }
+    },
+    {
+      "id": "alex-ferguson",
+      "name": "Alex Ferguson",
+      "year": 1941,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Entraîneur de football écossais anobli.",
+      "source": {
+        "label": "Wikipédia : Alex Ferguson",
+        "url": "https://fr.wikipedia.org/wiki/Alex_Ferguson"
+      }
+    },
+    {
+      "id": "salmane-ben-abdelaziz-al-saoud",
+      "name": "Salmane ben Abdelaziz Al Saoud",
+      "year": 1935,
+      "country": "sa",
+      "domain": "societe",
+      "summary": "Monarque saoudien.",
+      "source": {
+        "label": "Wikipédia : Salmane ben Abdelaziz Al Saoud",
+        "url": "https://fr.wikipedia.org/wiki/Salmane_ben_Abdelaziz_Al_Saoud"
+      }
+    },
+    {
+      "id": "psy",
+      "name": "PSY",
+      "year": 1977,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Psy (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Psy_(chanteur)"
+      }
+    },
+    {
+      "id": "ben-kingsley",
+      "name": "Ben Kingsley",
+      "year": 1943,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Ben Kingsley",
+        "url": "https://fr.wikipedia.org/wiki/Ben_Kingsley"
+      }
+    },
+    {
+      "id": "val-kilmer",
+      "name": "Val Kilmer",
+      "year": 1959,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Val Kilmer",
+        "url": "https://fr.wikipedia.org/wiki/Val_Kilmer"
+      }
+    },
+    {
+      "id": "donna-summer",
+      "name": "Donna Summer",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine de disco.",
+      "source": {
+        "label": "Wikipédia : Donna Summer",
+        "url": "https://fr.wikipedia.org/wiki/Donna_Summer"
+      }
+    },
+    {
+      "id": "gong-li",
+      "name": "Gong Li",
+      "year": 1965,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Actrice chinoise.",
+      "source": {
+        "label": "Wikipédia : Gong Li",
+        "url": "https://fr.wikipedia.org/wiki/Gong_Li"
+      }
+    },
+    {
+      "id": "alex-salmond",
+      "name": "Alex Salmond",
+      "year": 1954,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique écossais et Premier ministre d'Écosse de 2007 à 2014.",
+      "source": {
+        "label": "Wikipédia : Alex Salmond",
+        "url": "https://fr.wikipedia.org/wiki/Alex_Salmond"
+      }
+    },
+    {
+      "id": "donald-trump-jr",
+      "name": "Donald Trump, Jr.",
+      "year": 1977,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Entrepreneur américain.",
+      "source": {
+        "label": "Wikipédia : Donald Trump, Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Trump,_Jr."
+      }
+    },
+    {
+      "id": "hunter-schafer",
+      "name": "Hunter Schafer",
+      "year": 1998,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Actrice, mannequin et militante américaine pour les droits LGBT.",
+      "source": {
+        "label": "Wikipédia : Hunter Schafer",
+        "url": "https://fr.wikipedia.org/wiki/Hunter_Schafer"
+      }
+    },
+    {
+      "id": "amir-karic",
+      "name": "Amir Karič",
+      "year": 1973,
+      "country": "si",
+      "domain": "sport",
+      "summary": "Footballeur slovène.",
+      "source": {
+        "label": "Wikipédia : Amir Karić",
+        "url": "https://fr.wikipedia.org/wiki/Amir_Kari%C4%87"
+      }
+    },
+    {
+      "id": "craig-gordon",
+      "name": "Craig Gordon",
+      "year": 1982,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur écossais.",
+      "source": {
+        "label": "Wikipédia : Craig Gordon",
+        "url": "https://fr.wikipedia.org/wiki/Craig_Gordon"
+      }
+    },
+    {
+      "id": "diane-von-furstenberg",
+      "name": "Diane von Fürstenberg",
+      "year": 1946,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Créatrice de mode, femme d'affaires et philanthrope belgo-américaine.",
+      "source": {
+        "label": "Wikipédia : Diane von Fürstenberg",
+        "url": "https://fr.wikipedia.org/wiki/Diane_von_F%C3%BCrstenberg"
+      }
+    },
+    {
+      "id": "mario-aerts",
+      "name": "Mario Aerts",
+      "year": 1974,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Mario Aerts",
+        "url": "https://fr.wikipedia.org/wiki/Mario_Aerts"
+      }
+    }
+  ]
+}

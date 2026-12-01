@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-04",
+  "people": [
+    {
+      "id": "jay-z",
+      "name": "Jay-Z",
+      "year": 1969,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Rappeur et homme d'affaires américain.",
+      "source": {
+        "label": "Wikipédia : Jay-Z",
+        "url": "https://fr.wikipedia.org/wiki/Jay-Z"
+      }
+    },
+    {
+      "id": "tyra-banks",
+      "name": "Tyra Banks",
+      "year": 1973,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Tyra Banks",
+        "url": "https://fr.wikipedia.org/wiki/Tyra_Banks"
+      }
+    },
+    {
+      "id": "diogo-jota",
+      "name": "Diogo Jota",
+      "year": 1996,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur portugais.",
+      "source": {
+        "label": "Wikipédia : Diogo Jota",
+        "url": "https://fr.wikipedia.org/wiki/Diogo_Jota"
+      }
+    },
+    {
+      "id": "serguei-bubka",
+      "name": "Sergueï Bubka",
+      "year": 1963,
+      "country": "ua",
+      "domain": "societe",
+      "summary": "Perchiste ukrainien.",
+      "source": {
+        "label": "Wikipédia : Sergueï Bubka",
+        "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Bubka"
+      }
+    },
+    {
+      "id": "marisa-tomei",
+      "name": "Marisa Tomei",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Marisa Tomei",
+        "url": "https://fr.wikipedia.org/wiki/Marisa_Tomei"
+      }
+    },
+    {
+      "id": "gerard-philipe",
+      "name": "Gérard Philipe",
+      "year": 1922,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Gérard Philipe",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Philipe"
+      }
+    },
+    {
+      "id": "albert-bandura",
+      "name": "Albert Bandura",
+      "year": 1925,
+      "country": "ca",
+      "domain": "education",
+      "summary": "Psychologue canadien et professeur émérite.",
+      "source": {
+        "label": "Wikipédia : Albert Bandura",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Bandura"
+      }
+    },
+    {
+      "id": "sertab-erener",
+      "name": "Sertab Erener",
+      "year": 1964,
+      "country": "tr",
+      "domain": "culture",
+      "summary": "Chanteuse de musique pop turque.",
+      "source": {
+        "label": "Wikipédia : Sertab Erener",
+        "url": "https://fr.wikipedia.org/wiki/Sertab_Erener"
+      }
+    },
+    {
+      "id": "ramaswamy-venkataraman",
+      "name": "Ramaswamy Venkataraman",
+      "year": 1910,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme politique indien, ancien président de l'Inde.",
+      "source": {
+        "label": "Wikipédia : Ramaswamy Venkataraman",
+        "url": "https://fr.wikipedia.org/wiki/Ramaswamy_Venkataraman"
+      }
+    },
+    {
+      "id": "jin",
+      "name": "Jin",
+      "year": 1992,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Jin (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Jin_(chanteur)"
+      }
+    },
+    {
+      "id": "roh-tae-woo",
+      "name": "Roh Tae-woo",
+      "year": 1932,
+      "country": "kr",
+      "domain": "politique",
+      "summary": "Général et homme d'État sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Roh Tae-woo",
+        "url": "https://fr.wikipedia.org/wiki/Roh_Tae-woo"
+      }
+    },
+    {
+      "id": "leandro-trossard",
+      "name": "Leandro Trossard",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Leandro Trossard",
+        "url": "https://fr.wikipedia.org/wiki/Leandro_Trossard"
+      }
+    },
+    {
+      "id": "jean-marie-pfaff",
+      "name": "Jean-Marie Pfaff",
+      "year": 1953,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean-Marie Pfaff",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Marie_Pfaff"
+      }
+    },
+    {
+      "id": "horst-buchholz",
+      "name": "Horst Buchholz",
+      "year": 1933,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Acteur allemand.",
+      "source": {
+        "label": "Wikipédia : Horst Buchholz",
+        "url": "https://fr.wikipedia.org/wiki/Horst_Buchholz"
+      }
+    },
+    {
+      "id": "mbo-mpenza",
+      "name": "Mbo Mpenza",
+      "year": 1976,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Mbo Mpenza",
+        "url": "https://fr.wikipedia.org/wiki/Mbo_Mpenza"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "12-18",
+  "people": [
+    {
+      "id": "steven-spielberg",
+      "name": "Steven Spielberg",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Steven Spielberg",
+        "url": "https://fr.wikipedia.org/wiki/Steven_Spielberg"
+      }
+    },
+    {
+      "id": "brad-pitt",
+      "name": "Brad Pitt",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Brad Pitt",
+        "url": "https://fr.wikipedia.org/wiki/Brad_Pitt"
+      }
+    },
+    {
+      "id": "christina-aguilera",
+      "name": "Christina Aguilera",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Christina Aguilera",
+        "url": "https://fr.wikipedia.org/wiki/Christina_Aguilera"
+      }
+    },
+    {
+      "id": "billie-eilish",
+      "name": "Billie Eilish",
+      "year": 2001,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Billie Eilish",
+        "url": "https://fr.wikipedia.org/wiki/Billie_Eilish"
+      }
+    },
+    {
+      "id": "willy-brandt",
+      "name": "Willy Brandt",
+      "year": 1913,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Journaliste puis chancelier allemand, prix Nobel de la paix.",
+      "source": {
+        "label": "Wikipédia : Willy Brandt",
+        "url": "https://fr.wikipedia.org/wiki/Willy_Brandt"
+      }
+    },
+    {
+      "id": "yoon-suk-yeol",
+      "name": "Yoon Suk-yeol",
+      "year": 1960,
+      "country": "kr",
+      "domain": "politique",
+      "summary": "Avocat et homme d'État sud-coréen, président de la république de Corée du 10 mai 2022 au 4 avril 2025.",
+      "source": {
+        "label": "Wikipédia : Yoon Suk-yeol",
+        "url": "https://fr.wikipedia.org/wiki/Yoon_Suk-yeol"
+      }
+    },
+    {
+      "id": "keith-richards",
+      "name": "Keith Richards",
+      "year": 1943,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique, guitariste du groupe The Rolling Stones.",
+      "source": {
+        "label": "Wikipédia : Keith Richards",
+        "url": "https://fr.wikipedia.org/wiki/Keith_Richards"
+      }
+    },
+    {
+      "id": "steve-biko",
+      "name": "Steve Biko",
+      "year": 1946,
+      "country": "za",
+      "domain": "societe",
+      "summary": "Militant anti-apartheid sud-africain.",
+      "source": {
+        "label": "Wikipédia : Steve Biko",
+        "url": "https://fr.wikipedia.org/wiki/Steve_Biko"
+      }
+    },
+    {
+      "id": "pierre-nkurunziza",
+      "name": "Pierre Nkurunziza",
+      "year": 1964,
+      "country": "bi",
+      "domain": "politique",
+      "summary": "Enseignant burundais devenu président de la République.",
+      "source": {
+        "label": "Wikipédia : Pierre Nkurunziza",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Nkurunziza"
+      }
+    },
+    {
+      "id": "arantxa-sanchez-vicario",
+      "name": "Arantxa Sánchez Vicario",
+      "year": 1971,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Joueuse de tennis espagnole.",
+      "source": {
+        "label": "Wikipédia : Arantxa Sánchez Vicario",
+        "url": "https://fr.wikipedia.org/wiki/Arantxa_S%C3%A1nchez_Vicario"
+      }
+    },
+    {
+      "id": "santiago-canizares",
+      "name": "Santiago Cañizares",
+      "year": 1969,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Santiago Cañizares",
+        "url": "https://fr.wikipedia.org/wiki/Santiago_Ca%C3%B1izares"
+      }
+    },
+    {
+      "id": "rob-van-dam",
+      "name": "Rob Van Dam",
+      "year": 1970,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Catcheur américain.",
+      "source": {
+        "label": "Wikipédia : Rob Van Dam",
+        "url": "https://fr.wikipedia.org/wiki/Rob_Van_Dam"
+      }
+    },
+    {
+      "id": "jean-francois-de-sart",
+      "name": "Jean-François De Sart",
+      "year": 1961,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean-François De Sart",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_De_Sart"
+      }
+    },
+    {
+      "id": "xandee",
+      "name": "Xandee",
+      "year": 1978,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Xandee",
+        "url": "https://fr.wikipedia.org/wiki/Xandee"
+      }
+    },
+    {
+      "id": "jos-huysmans",
+      "name": "Jos Huysmans",
+      "year": 1941,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge et directeur sportif.",
+      "source": {
+        "label": "Wikipédia : Jos Huysmans",
+        "url": "https://fr.wikipedia.org/wiki/Jos_Huysmans"
+      }
+    }
+  ]
+}
