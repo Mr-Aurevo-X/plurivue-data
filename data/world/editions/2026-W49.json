@@ -8,11 +8,11 @@
   },
   "country": "world",
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T11:07:30+01:00",
+  "generated_at": "2026-12-01T12:07:17+01:00",
   "sample": false,
   "language": "fr",
   "title": "Monde — édition du mardi 1er décembre 2026 (semaine 49)",
-  "sources_note": "Édition de milieu de semaine publiée le 1er décembre 2026. Elle reprend aussi des faits du 23 au 29 novembre absents de l'édition précédente ; l'édition du dimanche 6 décembre remplacera ce fichier de semaine. Marchés : clôtures du 30 novembre (Yahoo Finance, taux de référence BCE via Frankfurter, portail de données BCE) et cryptomonnaies au 1er décembre à 09 h 26, heure de Bruxelles (CoinGecko). L'inflation éclair de novembre de la zone euro n'était pas encore publiée au moment de la rédaction. Certains sites (AP, Conseil de l'UE, OCDE, Axios, Bloomberg) bloquent les vérifications automatiques ; leurs liens ont été repérés par recherche et recoupés avec d'autres médias. Les affirmations des parties en conflit sont attribuées et n'ont pas toujours été vérifiées de façon indépendante.",
+  "sources_note": "Édition de milieu de semaine publiée le 1er décembre 2026. Elle reprend aussi des faits du 23 au 29 novembre absents de l'édition précédente. Ce fichier de semaine est mis à jour chaque soir vers 22 h 30 (heure de Bruxelles) jusqu'au dimanche 6 décembre. Marchés : clôtures du 30 novembre (Yahoo Finance, taux de référence BCE via Frankfurter, portail de données BCE) et cryptomonnaies au 1er décembre à 09 h 26, heure de Bruxelles (CoinGecko). Mise à jour du 1er décembre à midi : inflation éclair de novembre de la zone euro (Eurostat), visite de Kim Jong Un à Pékin, dates de publication des sources et statut de recoupement de chaque sujet. Certains sites (AP, Conseil de l'UE, OCDE, Axios, Bloomberg) bloquent les vérifications automatiques ; leurs liens ont été repérés par recherche et recoupés avec d'autres médias. Les dates de publication (published_at) figurent sur chaque article cité quand la page la donne ; elles sont omises pour les pages d'accueil du registre des sources et pour les articles dont la date n'a pas pu être vérifiée. Les affirmations des parties en conflit sont attribuées et n'ont pas toujours été vérifiées de façon indépendante.",
   "sources": [
     {
       "id": "afp",
@@ -331,7 +331,7 @@
     {
       "id": "kim-jong-un-visite-etat-pekin",
       "title": "Kim Jong Un à Pékin pour sa première visite d'État en Chine",
-      "summary": "Le dirigeant nord-coréen est arrivé à Pékin le 1er décembre en train blindé pour sa première visite d'État en Chine, à l'invitation de Xi Jinping. Les deux hommes se sont déjà rencontrés sept fois depuis 2018, mais jamais dans ce cadre. La visite intervient deux semaines après la rencontre à trois entre Xi Jinping, Donald Trump et Vladimir Poutine à Shenzhen, à laquelle Kim Jong Un n'assistait pas.",
+      "summary": "Le dirigeant nord-coréen est arrivé à Pékin le 1er décembre en train blindé pour sa première visite d'État en Chine, à l'invitation de Xi Jinping, qui l'a reçu le jour même au Grand Palais du peuple pour une cérémonie d'accueil et des entretiens, selon la télévision d'État CCTV citée par AP. Les deux hommes se sont déjà rencontrés sept fois depuis 2018, mais jamais dans ce cadre. La visite intervient deux semaines après la rencontre à trois entre Xi Jinping, Donald Trump et Vladimir Poutine à Shenzhen, à laquelle Kim Jong Un n'assistait pas.",
       "summary_simple": "Kim Jong Un, qui dirige la Corée du Nord, est en visite officielle en Chine. C'est la première visite d'État de ce type pour lui. La Chine est le principal partenaire commercial de la Corée du Nord.",
       "why": "La Chine pèse sur la question nucléaire nord-coréenne et se pose en intermédiaire avant le G20 de Miami.",
       "category": "geopolitique",
@@ -352,6 +352,11 @@
           "kind": "statement",
           "text": "Selon le porte-parole de la diplomatie chinoise Guo Jiakun, Xi Jinping donnera un banquet et aura des entretiens sur des « questions d'intérêt commun ».",
           "source_id": "nbc"
+        },
+        {
+          "kind": "fact",
+          "text": "La Chine représentait 98,2 % du commerce extérieur enregistré de la Corée du Nord en 2025, selon l'agence sud-coréenne KOTRA citée par Al Jazeera.",
+          "source_id": "aljazeera"
         }
       ],
       "covering_sources": [
@@ -359,22 +364,33 @@
           "outlet_id": "nbc",
           "outlet": "NBC News",
           "language": "en",
-          "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+          "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
+          "published_at": "2026-12-01T07:24:19Z"
         },
         {
           "outlet_id": "bbc",
           "outlet": "BBC",
           "language": "en",
-          "url": "https://www.bbc.com/news/live/cxj0572756gyt"
+          "url": "https://www.bbc.com/news/live/cxj0572756gyt",
+          "published_at": "2026-12-01T04:21:13Z"
         },
         {
           "outlet_id": "ap",
           "outlet": "Associated Press",
           "language": "en",
-          "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+          "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "aljazeera",
+          "outlet": "Al Jazeera",
+          "language": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+          "published_at": "2026-12-01"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "estonie-ferme-frontiere-russie",
@@ -407,28 +423,33 @@
           "outlet_id": "ppa",
           "outlet": "Police et garde-frontières d’Estonie",
           "language": "en",
-          "url": "https://www.politsei.ee/en/news/estonia-closed-land-border-crossing-points-with-russia-13981"
+          "url": "https://www.politsei.ee/en/news/estonia-closed-land-border-crossing-points-with-russia-13981",
+          "published_at": "2026-11-30T19:19:00+02:00"
         },
         {
           "outlet_id": "rferl",
           "outlet": "RFE/RL",
           "language": "en",
-          "url": "https://www.rferl.org/a/estonia-russia-border-closure-security/33908698.html"
+          "url": "https://www.rferl.org/a/estonia-russia-border-closure-security/33908698.html",
+          "published_at": "2026-11-30T22:48:30Z"
         },
         {
           "outlet_id": "ap",
           "outlet": "Associated Press",
           "language": "en",
-          "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
+          "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b",
+          "published_at": "2026-12-01"
         },
         {
           "outlet_id": "nbc",
           "outlet": "NBC News",
           "language": "en",
-          "url": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926"
+          "url": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926",
+          "published_at": "2026-11-30T23:23:09Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "proces-duterte-cpi",
@@ -461,7 +482,8 @@
           "outlet_id": "cpi",
           "outlet": "Cour pénale internationale",
           "language": "en",
-          "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court"
+          "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "afp",
@@ -473,10 +495,12 @@
           "outlet_id": "reuters",
           "outlet": "Reuters",
           "language": "en",
-          "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/"
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/",
+          "published_at": "2026-11-30T00:02:44Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "espagne-elections-pp-vox-majorite",
@@ -504,13 +528,15 @@
           "outlet_id": "bbc",
           "outlet": "BBC",
           "language": "en",
-          "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+          "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt",
+          "published_at": "2026-11-29T15:05:59Z"
         },
         {
           "outlet_id": "guardian",
           "outlet": "The Guardian",
           "language": "en",
-          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
+          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+          "published_at": "2026-11-29"
         },
         {
           "outlet_id": "ap",
@@ -519,7 +545,8 @@
           "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "suede-kristersson-reconduit",
@@ -547,22 +574,26 @@
           "outlet_id": "riksdag",
           "outlet": "Riksdag (Parlement suédois)",
           "language": "en",
-          "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/"
+          "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+          "published_at": "2026-11-30T14:20:00+01:00"
         },
         {
           "outlet_id": "guardian",
           "outlet": "The Guardian",
           "language": "en",
-          "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+          "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "euronews",
           "outlet": "Euronews",
           "language": "en",
-          "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister"
+          "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister",
+          "published_at": "2026-11-30T15:12:46+01:00"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "taiwan-elections-locales",
@@ -590,16 +621,19 @@
           "outlet_id": "cfr",
           "outlet": "Council on Foreign Relations",
           "language": "en",
-          "url": "https://www.cfr.org/articles/taiwans-ruling-party-emerges-stronger-from-local-elections"
+          "url": "https://www.cfr.org/articles/taiwans-ruling-party-emerges-stronger-from-local-elections",
+          "published_at": "2026-11-30T18:35:38-05:00"
         },
         {
           "outlet_id": "focustaiwan",
           "outlet": "Focus Taiwan (CNA)",
           "language": "en",
-          "url": "https://focustaiwan.tw/politics/202611285002"
+          "url": "https://focustaiwan.tw/politics/202611285002",
+          "published_at": "2026-11-28T16:08:00+08:00"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "guinee-bissau-report-elections",
@@ -627,22 +661,26 @@
           "outlet_id": "ua",
           "outlet": "Union africaine",
           "language": "en",
-          "url": "https://www.au.int/en/pressreleases/20261130/auc-chairperson-deep-concern-over-postponement-elections-guinea-bissau"
+          "url": "https://www.au.int/en/pressreleases/20261130/auc-chairperson-deep-concern-over-postponement-elections-guinea-bissau",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "cedeao",
           "outlet": "CEDEAO",
           "language": "en",
-          "url": "https://www.ecowas.int/wp-content/uploads/2026/11/ENG_ECOWAS-STATEMENT-ON-GUINEA-BISSAU_27.11.26_DPA.pdf"
+          "url": "https://www.ecowas.int/wp-content/uploads/2026/11/ENG_ECOWAS-STATEMENT-ON-GUINEA-BISSAU_27.11.26_DPA.pdf",
+          "published_at": "2026-11-27"
         },
         {
           "outlet_id": "reuters",
           "outlet": "Reuters",
           "language": "en",
-          "url": "https://www.reuters.com/5f374b32b07b/world/africa/guinea-bissau-delays-elections-extending-military-led-transition-year-after-coup-2026-11-26/"
+          "url": "https://www.reuters.com/5f374b32b07b/world/africa/guinea-bissau-delays-elections-extending-military-led-transition-year-after-coup-2026-11-26/",
+          "published_at": "2026-11-26T17:13:40Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "ukraine-frappes-reseau-electrique",
@@ -675,22 +713,26 @@
           "outlet_id": "reuters",
           "outlet": "Reuters",
           "language": "en",
-          "url": "https://www.reuters.com/3fec1b0a85a0/business/energy/russia-hits-energy-sites-six-ukrainian-regions-officials-say-2026-11-30/"
+          "url": "https://www.reuters.com/3fec1b0a85a0/business/energy/russia-hits-energy-sites-six-ukrainian-regions-officials-say-2026-11-30/",
+          "published_at": "2026-11-30T13:17:44Z"
         },
         {
           "outlet_id": "ap",
           "outlet": "Associated Press",
           "language": "en",
-          "url": "https://apnews.com/article/russia-ukraine-war-energy-attacks-8cc882d6e15214e161dbd3990936a6f3"
+          "url": "https://apnews.com/article/russia-ukraine-war-energy-attacks-8cc882d6e15214e161dbd3990936a6f3",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "kyivindependent",
           "outlet": "The Kyiv Independent",
           "language": "en",
-          "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-57-across-ukraine-over-past-day-as-russian-drone-strikes-7-kilometers-from-polish-border/"
+          "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-57-across-ukraine-over-past-day-as-russian-drone-strikes-7-kilometers-from-polish-border/",
+          "published_at": "2026-11-30T11:01:46Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "zelensky-cessez-le-feu-ligne-de-front",
@@ -718,19 +760,22 @@
           "outlet_id": "kyivindependent",
           "outlet": "The Kyiv Independent",
           "language": "en",
-          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"
+          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+          "published_at": "2026-11-29T10:25:29Z"
         },
         {
           "outlet_id": "rferl",
           "outlet": "RFE/RL",
           "language": "en",
-          "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html"
+          "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html",
+          "published_at": "2026-11-30T00:27:17Z"
         },
         {
           "outlet_id": "aljazeera",
           "outlet": "Al Jazeera",
           "language": "en",
-          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
+          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
+          "published_at": "2026-11-29T08:30:03Z"
         }
       ],
       "image": null,
@@ -757,7 +802,8 @@
             ]
           }
         ]
-      }
+      },
+      "verification": "cross_checked"
     },
     {
       "id": "ormuz-mines-blocus",
@@ -790,7 +836,8 @@
           "outlet_id": "cnbc",
           "outlet": "CNBC",
           "language": "en",
-          "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+          "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+          "published_at": "2026-11-30T02:18:03Z"
         },
         {
           "outlet_id": "thehill",
@@ -802,16 +849,19 @@
           "outlet_id": "npr",
           "outlet": "NPR",
           "language": "en",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6057210/iran-saudi-yemen"
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6057210/iran-saudi-yemen",
+          "published_at": "2026-11-30T04:37:04-05:00"
         },
         {
           "outlet_id": "iranintl",
           "outlet": "Iran International",
           "language": "en",
-          "url": "https://www.iranintl.com/en/202611306282"
+          "url": "https://www.iranintl.com/en/202611306282",
+          "published_at": "2026-11-30T09:21:32Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "gaza-force-stabilisation-pilote",
@@ -844,28 +894,33 @@
           "outlet_id": "onu",
           "outlet": "Nations unies (couverture des réunions)",
           "language": "en",
-          "url": "https://press.un.org/en/2026/sc16520.doc.htm"
+          "url": "https://press.un.org/en/2026/sc16520.doc.htm",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "aljazeera",
           "outlet": "Al Jazeera",
           "language": "en",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next",
+          "published_at": "2026-11-30T13:22:22Z"
         },
         {
           "outlet_id": "nbc",
           "outlet": "NBC News",
           "language": "en",
-          "url": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378"
+          "url": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378",
+          "published_at": "2026-11-30T23:34:35Z"
         },
         {
           "outlet_id": "aa",
           "outlet": "Anadolu Agency",
           "language": "en",
-          "url": "https://www.aa.com.tr/en/middle-east/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/4142566"
+          "url": "https://www.aa.com.tr/en/middle-east/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/4142566",
+          "published_at": "2026-11-30"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "soudan-defections-fsr-el-fasher",
@@ -898,7 +953,8 @@
           "outlet_id": "rfi",
           "outlet": "RFI",
           "language": "fr",
-          "url": "https://www.rfi.fr/fr/afrique/20261126-soudan-il-y-a-des-fosses-communes-avec-des-milliers-de-corps-%C3%A0-el-fasher-accuse-un-g%C3%A9n%C3%A9ral-ayant-d%C3%A9sert%C3%A9-les-fsr"
+          "url": "https://www.rfi.fr/fr/afrique/20261126-soudan-il-y-a-des-fosses-communes-avec-des-milliers-de-corps-%C3%A0-el-fasher-accuse-un-g%C3%A9n%C3%A9ral-ayant-d%C3%A9sert%C3%A9-les-fsr",
+          "published_at": "2026-11-26"
         },
         {
           "outlet_id": "ap",
@@ -913,7 +969,8 @@
           "url": "https://www.criticalthreats.org/analysis/rsf-saf-sudan-frn-fardc-drc"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "opep-plus-reporte-capacites",
@@ -941,22 +998,26 @@
           "outlet_id": "afp",
           "outlet": "AFP",
           "language": "fr",
-          "url": "https://www.afp.com/en/opec-puts-contentious-production-capacity-decision"
+          "url": "https://www.afp.com/en/opec-puts-contentious-production-capacity-decision",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "reuters",
           "outlet": "Reuters",
           "language": "en",
-          "url": "https://www.reuters.com/5f374b32b07b/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+          "url": "https://www.reuters.com/5f374b32b07b/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+          "published_at": "2026-11-29T08:28:25Z"
         },
         {
           "outlet_id": "bloomberg",
           "outlet": "Bloomberg",
           "language": "en",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-continue-consultations-to-decide-output-levels"
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-continue-consultations-to-decide-output-levels",
+          "published_at": "2026-11-29"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "chine-pmi-manufacturier-novembre",
@@ -989,22 +1050,26 @@
           "outlet_id": "govcn",
           "outlet": "Gouvernement chinois (Xinhua)",
           "language": "en",
-          "url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+          "url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "nbs",
           "outlet": "Bureau national des statistiques de Chine",
           "language": "zh",
-          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "cnbc",
           "outlet": "CNBC",
           "language": "en",
-          "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html"
+          "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+          "published_at": "2026-11-30T01:39:12Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "fed-reunion-decembre-hausse-anticipee",
@@ -1043,16 +1108,19 @@
           "outlet_id": "cfodive",
           "outlet": "CFO Dive",
           "language": "en",
-          "url": "https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/"
+          "url": "https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "cnbc",
           "outlet": "CNBC",
           "language": "en",
-          "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html"
+          "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html",
+          "published_at": "2026-11-10T13:31:08Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "bourses-rebond-fin-novembre",
@@ -1080,22 +1148,26 @@
           "outlet_id": "investing",
           "outlet": "Reuters via Investing.com",
           "language": "en",
-          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995"
+          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "investing",
           "outlet": "Reuters via Investing.com",
           "language": "en",
-          "url": "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790"
+          "url": "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790",
+          "published_at": "2026-11-29"
         },
         {
           "outlet_id": "cnbc",
           "outlet": "CNBC",
           "language": "en",
-          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+          "published_at": "2026-11-29T23:03:28Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "novembre-2c-premier-mois",
@@ -1128,13 +1200,15 @@
           "outlet_id": "newscientist",
           "outlet": "New Scientist",
           "language": "en",
-          "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/"
+          "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/",
+          "published_at": "2026-12-01"
         },
         {
           "outlet_id": "insideclimate",
           "outlet": "Inside Climate News",
           "language": "en",
-          "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/"
+          "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/",
+          "published_at": "2026-11-30T23:40:32Z"
         },
         {
           "outlet_id": "copernicus",
@@ -1143,7 +1217,8 @@
           "url": "https://sites.ecmwf.int/data/climatepulse/data/series/era5_daily_series_2t_global.csv"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "el-nino-secheresse-amazonie-froid-europe",
@@ -1181,22 +1256,26 @@
           "outlet_id": "guardian",
           "outlet": "The Guardian",
           "language": "en",
-          "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap"
+          "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
+          "published_at": "2026-11-30T05:22:00-05:00"
         },
         {
           "outlet_id": "g1",
           "outlet": "G1 (Globo)",
           "language": "pt",
-          "url": "https://g1.globo.com/rr/roraima/noticia/2026/11/30/principal-rio-vira-tapete-de-areia-falta-dagua-peixes-mortos-e-fogo-como-el-nino-afeta-roraima.ghtml"
+          "url": "https://g1.globo.com/rr/roraima/noticia/2026/11/30/principal-rio-vira-tapete-de-areia-falta-dagua-peixes-mortos-e-fogo-como-el-nino-afeta-roraima.ghtml",
+          "published_at": "2026-11-30T17:42:05-03:00"
         },
         {
           "outlet_id": "mongabay",
           "outlet": "Mongabay",
           "language": "en",
-          "url": "https://news.mongabay.com/short-article/2026/11/severe-drought-dries-up-rivers-cuts-off-communities-in-brazils-amazon/"
+          "url": "https://news.mongabay.com/short-article/2026/11/severe-drought-dries-up-rivers-cuts-off-communities-in-brazils-amazon/",
+          "published_at": "2026-11-25T09:49:01Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "apres-cop31-reculs-climatiques",
@@ -1224,16 +1303,19 @@
           "outlet_id": "semafor",
           "outlet": "Semafor",
           "language": "en",
-          "url": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments"
+          "url": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments",
+          "published_at": "2026-11-30T22:29:35Z"
         },
         {
           "outlet_id": "carbonbrief",
           "outlet": "Carbon Brief",
           "language": "en",
-          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims"
+          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims",
+          "published_at": "2026-11-27T13:46:48Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "ue-royaume-uni-marches-carbone",
@@ -1261,16 +1343,19 @@
           "outlet_id": "semafor",
           "outlet": "Semafor",
           "language": "en",
-          "url": "https://www.semafor.com/article/11/24/2026/the-uk-and-eu-link-their-carbon-markets"
+          "url": "https://www.semafor.com/article/11/24/2026/the-uk-and-eu-link-their-carbon-markets",
+          "published_at": "2026-11-24T16:42:49Z"
         },
         {
           "outlet_id": "carbonbrief",
           "outlet": "Carbon Brief",
           "language": "en",
-          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims"
+          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims",
+          "published_at": "2026-11-27T13:46:48Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "omi-net-zero-reporte-2027",
@@ -1298,22 +1383,26 @@
           "outlet_id": "splash",
           "outlet": "Splash247",
           "language": "en",
-          "url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/"
+          "url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/",
+          "published_at": "2026-12-01T08:22:15Z"
         },
         {
           "outlet_id": "spglobal",
           "outlet": "S&P Global",
           "language": "en",
-          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/113026-imo-green-bunker-prospects-diminish-with-net-zero-framework-facing-more-delays"
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/113026-imo-green-bunker-prospects-diminish-with-net-zero-framework-facing-more-delays",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "semafor",
           "outlet": "Semafor",
           "language": "en",
-          "url": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments"
+          "url": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments",
+          "published_at": "2026-11-30T22:29:35Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "cygnus-xl-ravitaillement-iss",
@@ -1341,16 +1430,19 @@
           "outlet_id": "nasa",
           "outlet": "NASA",
           "language": "en",
-          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/"
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
+          "published_at": "2026-11-29T15:16:31-05:00"
         },
         {
           "outlet_id": "spacenews",
           "outlet": "SpaceNews",
           "language": "en",
-          "url": "https://spacenews.com/falcon-9-launches-cygnus-cargo-spacecraft-to-space-station-2/"
+          "url": "https://spacenews.com/falcon-9-launches-cygnus-cargo-spacecraft-to-space-station-2/",
+          "published_at": "2026-11-29T20:19:18Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "genes-rares-taille-17-cm",
@@ -1388,22 +1480,26 @@
           "outlet_id": "nature",
           "outlet": "Nature",
           "language": "en",
-          "url": "https://www.nature.com/articles/d41586-026-03872-9"
+          "url": "https://www.nature.com/articles/d41586-026-03872-9",
+          "published_at": "2026-11-25"
         },
         {
           "outlet_id": "sciencealert",
           "outlet": "ScienceAlert",
           "language": "en",
-          "url": "https://www.sciencealert.com/rare-genetic-variants-linked-to-human-height-differences-of-almost-7-inches-study-finds"
+          "url": "https://www.sciencealert.com/rare-genetic-variants-linked-to-human-height-differences-of-almost-7-inches-study-finds",
+          "published_at": "2026-11-30T08:00:00Z"
         },
         {
           "outlet_id": "dongascience",
           "outlet": "DongA Science",
           "language": "en",
-          "url": "https://www.dongascience.com/en/news/81114"
+          "url": "https://www.dongascience.com/en/news/81114",
+          "published_at": "2026-11-27T17:45:00+09:00"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "aire-wernicke-production-parole",
@@ -1431,16 +1527,19 @@
           "outlet_id": "nature",
           "outlet": "Nature",
           "language": "en",
-          "url": "https://www.nature.com/articles/d41586-026-03800-x"
+          "url": "https://www.nature.com/articles/d41586-026-03800-x",
+          "published_at": "2026-11-27"
         },
         {
           "outlet_id": "natgeo",
           "outlet": "National Geographic",
           "language": "en",
-          "url": "https://www.nationalgeographic.com/science/article/brain-wernicke-speech-listening-neurons"
+          "url": "https://www.nationalgeographic.com/science/article/brain-wernicke-speech-listening-neurons",
+          "published_at": "2026-11-19"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "fosse-mariannes-eruptions-explosives",
@@ -1473,16 +1572,19 @@
           "outlet_id": "nature",
           "outlet": "Nature",
           "language": "en",
-          "url": "https://www.nature.com/articles/d41586-026-03802-9"
+          "url": "https://www.nature.com/articles/d41586-026-03802-9",
+          "published_at": "2026-11-23"
         },
         {
           "outlet_id": "sciencenews",
           "outlet": "Science News",
           "language": "en",
-          "url": "https://www.sciencenews.org/article/ocean-deepest-spot-explained-challenger"
+          "url": "https://www.sciencenews.org/article/ocean-deepest-spot-explained-challenger",
+          "published_at": "2026-11-23"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "anthropic-retarde-entrainement-modele",
@@ -1510,22 +1612,26 @@
           "outlet_id": "ars",
           "outlet": "Ars Technica",
           "language": "en",
-          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "published_at": "2026-11-30T17:22:08Z"
         },
         {
           "outlet_id": "ap",
           "outlet": "Associated Press",
           "language": "en",
-          "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81"
+          "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "cnbc",
           "outlet": "CNBC",
           "language": "en",
-          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+          "published_at": "2026-11-30T15:32:21Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "openai-contre-attaque-apple",
@@ -1553,19 +1659,22 @@
           "outlet_id": "bbc",
           "outlet": "BBC",
           "language": "en",
-          "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
+          "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+          "published_at": "2026-11-28T11:35:34Z"
         },
         {
           "outlet_id": "reuters",
           "outlet": "Reuters",
           "language": "en",
-          "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+          "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
+          "published_at": "2026-11-27T18:28:36Z"
         },
         {
           "outlet_id": "verge",
           "outlet": "The Verge",
           "language": "en",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "published_at": "2026-11-30T19:14:07Z"
         }
       ],
       "image": null,
@@ -1592,7 +1701,8 @@
             ]
           }
         ]
-      }
+      },
+      "verification": "cross_checked"
     },
     {
       "id": "fbi-countershift-cyberattaques-ia",
@@ -1620,16 +1730,19 @@
           "outlet_id": "axios",
           "outlet": "Axios",
           "language": "en",
-          "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
+          "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "cisa",
           "outlet": "CISA",
           "language": "en",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+          "published_at": "2026-11-30"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "iran-menace-data-centers-americains",
@@ -1657,7 +1770,8 @@
           "outlet_id": "aa",
           "outlet": "Anadolu Agency",
           "language": "en",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449",
+          "published_at": "2026-12-01"
         },
         {
           "outlet_id": "thehill",
@@ -1669,10 +1783,12 @@
           "outlet_id": "iranintl",
           "outlet": "Iran International",
           "language": "en",
-          "url": "https://www.iranintl.com/en/202611306282"
+          "url": "https://www.iranintl.com/en/202611306282",
+          "published_at": "2026-11-30T09:21:32Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     }
   ],
   "regulations": [
@@ -1738,23 +1854,6 @@
         {
           "label": "OMS, 13 novembre 2026",
           "url": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027"
-        }
-      ],
-      "belgium_impact": null
-    },
-    {
-      "id": "reg-ue-simplification-produits-chimiques",
-      "title": "Simplification des règles européennes sur les produits chimiques",
-      "issuer": "Conseil de l’UE",
-      "issuer_kind": "eu",
-      "summary": "Le Conseil de l'UE a donné le 19 novembre son feu vert final à une nouvelle loi qui simplifie et rationalise les règles applicables aux produits chimiques, dans le cadre de l'effort de simplification de la législation européenne.",
-      "adopted_on": "2026-11-19",
-      "entry_into_force": [],
-      "status": "adopted",
-      "sources": [
-        {
-          "label": "Conseil de l’UE, communiqué du 19 novembre 2026",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/simplification-council-signs-off-on-new-law-simplifying-and-streamlining-rules-on-chemical-products/"
         }
       ],
       "belgium_impact": null
@@ -3247,19 +3346,6 @@
       ]
     },
     {
-      "id": "ag-conseil-europeen-decembre",
-      "date": "2026-12-17",
-      "kind": "summit",
-      "title": "Conseil européen des 17 et 18 décembre",
-      "summary": "Les chefs d'État et de gouvernement de l'UE se réunissent à Bruxelles pour leur dernier sommet de l'année.",
-      "sources": [
-        {
-          "label": "Conseil européen",
-          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/"
-        }
-      ]
-    },
-    {
       "id": "ag-cpi-vacances-proces-duterte",
       "date": "2026-12-18",
       "kind": "meeting",
@@ -3345,16 +3431,16 @@
     },
     {
       "id": "zone-euro-inflation-ipch",
-      "label": "Zone euro : inflation IPCH (octobre)",
-      "value": 4.0,
+      "label": "Zone euro : inflation IPCH, estimation rapide (novembre)",
+      "value": 3.7,
       "unit": "% sur un an",
-      "previous": 3.8,
-      "previous_label": "septembre 2026",
-      "change": 0.2,
+      "previous": 4.0,
+      "previous_label": "octobre 2026",
+      "change": -0.3,
       "sense": "up_is_worse",
-      "released_on": "2026-11-18",
+      "released_on": "2026-12-01",
       "source": "Eurostat",
-      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
     },
     {
       "id": "bce-taux-depot",
