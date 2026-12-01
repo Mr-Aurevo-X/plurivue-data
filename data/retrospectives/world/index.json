@@ -1,6 +1,6 @@
 {
   "scope": "world",
-  "generated_at": "2026-12-01T00:43:40+01:00",
+  "generated_at": "2026-12-01T08:40:20+01:00",
   "years": [
     2025,
     2024,
@@ -37,7 +37,11 @@
     1993,
     1992,
     1991,
-    1990
+    1990,
+    1969,
+    1968,
+    1967,
+    1966
   ],
   "files": {
     "2025": "data/retrospectives/world/2025.json",
@@ -75,6 +79,10 @@
     "1993": "data/retrospectives/world/1993.json",
     "1992": "data/retrospectives/world/1992.json",
     "1991": "data/retrospectives/world/1991.json",
-    "1990": "data/retrospectives/world/1990.json"
+    "1990": "data/retrospectives/world/1990.json",
+    "1969": "data/retrospectives/world/1969.json",
+    "1968": "data/retrospectives/world/1968.json",
+    "1967": "data/retrospectives/world/1967.json",
+    "1966": "data/retrospectives/world/1966.json"
   }
 }

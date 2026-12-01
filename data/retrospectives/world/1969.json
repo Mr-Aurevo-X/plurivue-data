@@ -1,0 +1,183 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1969,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1969",
+  "moments": [
+    {
+      "id": "premier-vol-concorde",
+      "date": "1969-03-02",
+      "title": "Premier vol du supersonique Concorde",
+      "summary": "Le prototype franco-britannique 001 décolle de Toulouse. L'appareil entre en service commercial en 1976.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Concorde_(avion)"
+        }
+      ]
+    },
+    {
+      "id": "conflit-sino-sovietique",
+      "date": "1969-03-02",
+      "title": "Affrontements armés à la frontière sino-soviétique",
+      "summary": "Des combats sur l'île Damanski (Zhenbao) le long de l'Oussouri font des dizaines de morts et portent à son paroxysme la rupture entre Pékin et Moscou.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conflit_frontalier_sino-sovi%C3%A9tique"
+        }
+      ]
+    },
+    {
+      "id": "apollo-11",
+      "date": "1969-07-20",
+      "title": "Apollo 11 : les premiers humains marchent sur la Lune",
+      "summary": "Neil Armstrong et Buzz Aldrin se posent dans la mer de la Tranquillité tandis que Michael Collins reste en orbite. Des centaines de millions de téléspectateurs suivent l'événement.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Apollo_11"
+        },
+        {
+          "outlet": "NASA",
+          "language": "en",
+          "url": "https://www.nasa.gov/mission/apollo-11/"
+        }
+      ]
+    },
+    {
+      "id": "coup-etat-libye-kadhafi",
+      "date": "1969-09-01",
+      "title": "Mouammar Kadhafi prend le pouvoir en Libye",
+      "summary": "Un groupe d'officiers mené par le capitaine Kadhafi renverse le roi Idris Ier sans combat et proclame la République arabe libyenne.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mouammar_Kadhafi"
+        }
+      ]
+    },
+    {
+      "id": "arpanet-premier-message",
+      "date": "1969-10-29",
+      "title": "Premier message échangé sur ARPANET, ancêtre d'Internet",
+      "summary": "Un message est transmis entre l'université de Californie à Los Angeles et l'institut de recherche de Stanford sur le réseau financé par l'agence américaine ARPA, précurseur d'Internet.",
+      "category": "technologie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/ARPANET"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-vienne-traites",
+      "title": "Convention de Vienne sur le droit des traités",
+      "summary": "Adoptée à Vienne, elle codifie les règles de conclusion, d'interprétation et d'extinction des traités entre États. Elle entre en vigueur en 1980.",
+      "adopted_on": "1969-05-23",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention de Vienne sur le droit des traités",
+          "url": "https://fr.wikipedia.org/wiki/Convention_de_Vienne_sur_le_droit_des_trait%C3%A9s"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1969",
+      "label": "Croissance du PIB mondial",
+      "value": 6.0,
+      "unit": "%",
+      "previous": 5.9,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1969",
+      "label": "Population mondiale",
+      "value": 3.605,
+      "unit": "milliards",
+      "previous": 3.531,
+      "change": 2.1,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "golda-meir",
+      "date": "1969-03-17",
+      "kind": "government",
+      "title": "Golda Meir devient Première ministre d'Israël",
+      "summary": "Après la mort de Levi Eshkol, Golda Meir prend la tête du gouvernement israélien, qu'elle dirige jusqu'en 1974.",
+      "sources": [
+        {
+          "label": "Wikipédia : Golda Meir",
+          "url": "https://fr.wikipedia.org/wiki/Golda_Meir"
+        }
+      ]
+    },
+    {
+      "id": "depart-de-gaulle",
+      "date": "1969-04-28",
+      "kind": "government",
+      "title": "Charles de Gaulle quitte la présidence française",
+      "summary": "Après l'échec de son référendum sur la régionalisation et la réforme du Sénat, le général de Gaulle démissionne ; Georges Pompidou est élu président le 15 juin.",
+      "sources": [
+        {
+          "label": "Wikipédia : Référendum français de 1969",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_fran%C3%A7ais_de_1969"
+        }
+      ]
+    },
+    {
+      "id": "willy-brandt-chancelier",
+      "date": "1969-10-21",
+      "kind": "government",
+      "title": "Willy Brandt devient chancelier de la RFA",
+      "summary": "Premier chancelier social-démocrate de l'après-guerre, il lance l'Ostpolitik de rapprochement avec l'Est.",
+      "sources": [
+        {
+          "label": "Wikipédia : Willy Brandt",
+          "url": "https://fr.wikipedia.org/wiki/Willy_Brandt"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "apollo-11",
+    "arpanet-premier-message",
+    "conflit-sino-sovietique"
+  ]
+}

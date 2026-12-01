@@ -1,0 +1,165 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1966,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1966",
+  "moments": [
+    {
+      "id": "luna-9-alunissage",
+      "date": "1966-02-03",
+      "title": "La sonde soviétique Luna 9 réussit le premier atterrissage en douceur sur la Lune",
+      "summary": "Luna 9 se pose dans l'océan des Tempêtes et transmet les premières images prises depuis la surface lunaire, une étape majeure de la course à l'espace entre l'URSS et les États-Unis.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Luna_9"
+        }
+      ]
+    },
+    {
+      "id": "france-quitte-commandement-otan",
+      "date": "1966-03-07",
+      "title": "La France annonce son retrait du commandement militaire intégré de l'OTAN",
+      "summary": "Le général de Gaulle informe le président américain Lyndon Johnson que la France quitte la structure militaire intégrée de l'Alliance atlantique tout en restant membre de l'OTAN ; le siège de l'organisation quitte la France pour la Belgique en 1967.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Relations_entre_la_France_et_l'OTAN"
+        }
+      ]
+    },
+    {
+      "id": "revolution-culturelle-chine",
+      "date": "1966-05-16",
+      "title": "Mao Zedong lance la Révolution culturelle en Chine",
+      "summary": "La « circulaire du 16 mai » ouvre une décennie de mobilisation politique de masse, de purges et de violences menées notamment par les Gardes rouges, qui bouleverse la société chinoise jusqu'à la mort de Mao en 1976.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_culturelle"
+        }
+      ]
+    },
+    {
+      "id": "crue-florence-1966",
+      "date": "1966-11-04",
+      "title": "Une crue de l'Arno dévaste Florence",
+      "summary": "Le débordement de l'Arno inonde le centre historique de Florence, fait des dizaines de morts et endommage des milliers d'œuvres d'art et de livres anciens, mobilisant des restaurateurs du monde entier.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Inondations_de_1966_de_Florence"
+        }
+      ]
+    },
+    {
+      "id": "onu-pactes-droits-humains",
+      "date": "1966-12-16",
+      "title": "L'ONU adopte les deux Pactes internationaux relatifs aux droits de l'homme",
+      "summary": "L'Assemblée générale adopte le Pacte relatif aux droits civils et politiques et le Pacte relatif aux droits économiques, sociaux et culturels, qui forment avec la Déclaration universelle la « Charte internationale des droits de l'homme ».",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_international_relatif_aux_droits_civils_et_politiques"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "pidcp-1966",
+      "title": "Pacte international relatif aux droits civils et politiques",
+      "summary": "Adopté par l'Assemblée générale des Nations unies, le pacte garantit notamment le droit à la vie, l'interdiction de la torture, les libertés d'expression et de religion et le droit à un procès équitable. Il entre en vigueur en 1976.",
+      "adopted_on": "1966-12-16",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Pacte international relatif aux droits civils et politiques",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_international_relatif_aux_droits_civils_et_politiques"
+        }
+      ]
+    },
+    {
+      "id": "pidesc-1966",
+      "title": "Pacte international relatif aux droits économiques, sociaux et culturels",
+      "summary": "Adopté le même jour, il consacre notamment le droit au travail, à la sécurité sociale, à la santé et à l'éducation. Il entre lui aussi en vigueur en 1976.",
+      "adopted_on": "1966-12-16",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Pacte international relatif aux droits économiques, sociaux et culturels",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_international_relatif_aux_droits_%C3%A9conomiques,_sociaux_et_culturels"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1966",
+      "label": "Croissance du PIB mondial",
+      "value": 5.4,
+      "unit": "%",
+      "previous": 5.6,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1966",
+      "label": "Population mondiale",
+      "value": 3.389,
+      "unit": "milliards",
+      "previous": 3.319,
+      "change": 2.11,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "indira-gandhi-premiere-ministre",
+      "date": "1966-01-24",
+      "kind": "government",
+      "title": "Indira Gandhi devient Première ministre de l'Inde",
+      "summary": "Après la mort de Lal Bahadur Shastri, Indira Gandhi, fille de Jawaharlal Nehru, prend la tête du gouvernement indien ; elle est la première femme à occuper ce poste.",
+      "sources": [
+        {
+          "label": "Wikipédia : Indira Gandhi",
+          "url": "https://fr.wikipedia.org/wiki/Indira_Gandhi"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "revolution-culturelle-chine",
+    "france-quitte-commandement-otan",
+    "luna-9-alunissage"
+  ]
+}

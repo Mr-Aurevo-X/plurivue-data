@@ -1,0 +1,206 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1968,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1968",
+  "moments": [
+    {
+      "id": "offensive-du-tet",
+      "date": "1968-01-30",
+      "title": "L'offensive du Têt frappe le Sud-Vietnam",
+      "summary": "Le Viêt Cong et l'armée nord-vietnamienne attaquent simultanément de nombreuses villes du Sud-Vietnam, dont Saïgon et Hué. Militairement repoussée, l'offensive ébranle le soutien de l'opinion américaine à la guerre.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Offensive_du_T%C3%AAt"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-martin-luther-king",
+      "date": "1968-04-04",
+      "title": "Martin Luther King est assassiné à Memphis",
+      "summary": "Le pasteur, figure du mouvement pour les droits civiques et prix Nobel de la paix 1964, est tué par balle. Des émeutes éclatent dans plus d'une centaine de villes américaines.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Assassinat_de_Martin_Luther_King"
+        }
+      ]
+    },
+    {
+      "id": "mai-68",
+      "date": "1968-05-13",
+      "title": "Mai 68 : révolte étudiante et grève générale en France",
+      "summary": "Parti des universités, le mouvement débouche sur l'une des plus grandes grèves de l'histoire française, puis sur les accords de Grenelle et des élections législatives anticipées. 1968 est aussi marquée par des mouvements étudiants dans de nombreux pays.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mai_68"
+        }
+      ]
+    },
+    {
+      "id": "tnp-ouverture-signature",
+      "date": "1968-07-01",
+      "title": "Le traité sur la non-prolifération nucléaire est ouvert à la signature",
+      "summary": "Le TNP distingue les États dotés de l'arme nucléaire et les autres, qui renoncent à l'acquérir en échange de l'accès au nucléaire civil, tandis que les premiers s'engagent à négocier le désarmement. Il entre en vigueur en 1970.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_la_non-prolif%C3%A9ration_des_armes_nucl%C3%A9aires"
+        }
+      ]
+    },
+    {
+      "id": "grippe-hong-kong",
+      "date": "1968-07-13",
+      "title": "La grippe de Hong Kong se propage dans le monde",
+      "summary": "Identifiée à Hong Kong à l'été 1968, la pandémie de grippe A(H3N2) cause environ un million de morts dans le monde entre 1968 et 1970, selon les estimations des autorités sanitaires américaines.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Grippe_de_Hong_Kong"
+        },
+        {
+          "outlet": "CDC",
+          "language": "en",
+          "url": "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1968-pandemic.html"
+        }
+      ]
+    },
+    {
+      "id": "fin-printemps-de-prague",
+      "date": "1968-08-21",
+      "title": "Les troupes du pacte de Varsovie mettent fin au Printemps de Prague",
+      "summary": "Dans la nuit du 20 au 21 août, l'URSS et plusieurs alliés envahissent la Tchécoslovaquie pour stopper les réformes libérales d'Alexander Dubček.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Printemps_de_Prague"
+        }
+      ]
+    },
+    {
+      "id": "massacre-tlatelolco",
+      "date": "1968-10-02",
+      "title": "Massacre de Tlatelolco à Mexico",
+      "summary": "Dix jours avant les Jeux olympiques, l'armée et la police ouvrent le feu sur un rassemblement étudiant place des Trois-Cultures ; le nombre de morts, longtemps minimisé, reste débattu.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_Tlatelolco"
+        }
+      ]
+    },
+    {
+      "id": "apollo-8",
+      "date": "1968-12-24",
+      "title": "Apollo 8 : premiers humains en orbite autour de la Lune",
+      "summary": "Frank Borman, James Lovell et William Anders effectuent dix orbites lunaires et photographient le célèbre « lever de Terre ».",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Apollo_8"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "tnp-1968",
+      "title": "Traité sur la non-prolifération des armes nucléaires (TNP)",
+      "summary": "Ouvert à la signature à Londres, Moscou et Washington, il devient le pilier du régime international de non-prolifération ; il entre en vigueur le 5 mars 1970.",
+      "adopted_on": "1968-07-01",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité sur la non-prolifération des armes nucléaires",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_la_non-prolif%C3%A9ration_des_armes_nucl%C3%A9aires"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1968",
+      "label": "Croissance du PIB mondial",
+      "value": 5.9,
+      "unit": "%",
+      "previous": 3.7,
+      "change": 2.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1968",
+      "label": "Population mondiale",
+      "value": 3.531,
+      "unit": "milliards",
+      "previous": 3.459,
+      "change": 2.07,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-us-1968",
+      "date": "1968-11-05",
+      "kind": "election",
+      "title": "Richard Nixon élu président des États-Unis",
+      "summary": "Le républicain Richard Nixon devance le démocrate Hubert Humphrey et le ségrégationniste George Wallace, dans une année marquée par la guerre du Viêt Nam et l'assassinat de Robert Kennedy.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1968",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1968"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "offensive-du-tet",
+    "fin-printemps-de-prague",
+    "assassinat-martin-luther-king",
+    "tnp-ouverture-signature"
+  ]
+}
