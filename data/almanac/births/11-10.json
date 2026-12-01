@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-10",
+  "people": [
+    {
+      "id": "mikhail-kalachnikov",
+      "name": "Mikhaïl Kalachnikov",
+      "year": 1919,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Militaire soviétique.",
+      "source": {
+        "label": "Wikipédia : Mikhaïl Kalachnikov",
+        "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Kalachnikov"
+      }
+    },
+    {
+      "id": "ennio-morricone",
+      "name": "Ennio Morricone",
+      "year": 1928,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Compositeur italien.",
+      "source": {
+        "label": "Wikipédia : Ennio Morricone",
+        "url": "https://fr.wikipedia.org/wiki/Ennio_Morricone"
+      }
+    },
+    {
+      "id": "richard-burton",
+      "name": "Richard Burton",
+      "year": 1925,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Richard Burton",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Burton"
+      }
+    },
+    {
+      "id": "neil-gaiman",
+      "name": "Neil Gaiman",
+      "year": 1960,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Neil Gaiman",
+        "url": "https://fr.wikipedia.org/wiki/Neil_Gaiman"
+      }
+    },
+    {
+      "id": "taron-egerton",
+      "name": "Taron Egerton",
+      "year": 1989,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur anglais.",
+      "source": {
+        "label": "Wikipédia : Taron Egerton",
+        "url": "https://fr.wikipedia.org/wiki/Taron_Egerton"
+      }
+    },
+    {
+      "id": "brittany-murphy",
+      "name": "Brittany Murphy",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Brittany Murphy",
+        "url": "https://fr.wikipedia.org/wiki/Brittany_Murphy"
+      }
+    },
+    {
+      "id": "jens-lehmann",
+      "name": "Jens Lehmann",
+      "year": 1969,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Jens Lehmann (football)",
+        "url": "https://fr.wikipedia.org/wiki/Jens_Lehmann_(football)"
+      }
+    },
+    {
+      "id": "magnus-scheving",
+      "name": "Magnús Scheving",
+      "year": 1964,
+      "country": "is",
+      "domain": "sport",
+      "summary": "Acteur, producteur et gymnaste islandais.",
+      "source": {
+        "label": "Wikipédia : Magnús Scheving",
+        "url": "https://fr.wikipedia.org/wiki/Magn%C3%BAs_Scheving"
+      }
+    },
+    {
+      "id": "roland-emmerich",
+      "name": "Roland Emmerich",
+      "year": 1955,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste allemand.",
+      "source": {
+        "label": "Wikipédia : Roland Emmerich",
+        "url": "https://fr.wikipedia.org/wiki/Roland_Emmerich"
+      }
+    },
+    {
+      "id": "eduardo-camavinga",
+      "name": "Eduardo Camavinga",
+      "year": 2002,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Eduardo Camavinga",
+        "url": "https://fr.wikipedia.org/wiki/Eduardo_Camavinga"
+      }
+    },
+    {
+      "id": "takuma-asano",
+      "name": "Takuma Asano",
+      "year": 1994,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Takuma Asano",
+        "url": "https://fr.wikipedia.org/wiki/Takuma_Asano"
+      }
+    },
+    {
+      "id": "askar-akaiev",
+      "name": "Askar Akaïev",
+      "year": 1944,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Mathématicien et homme politique kirghize, président du Kirghizistan de 1990 à 2005.",
+      "source": {
+        "label": "Wikipédia : Askar Akaïev",
+        "url": "https://fr.wikipedia.org/wiki/Askar_Aka%C3%AFev"
+      }
+    },
+    {
+      "id": "lotte-kopecky",
+      "name": "Lotte Kopecky",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureuse cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Lotte Kopecky",
+        "url": "https://fr.wikipedia.org/wiki/Lotte_Kopecky"
+      }
+    },
+    {
+      "id": "freddy-loix",
+      "name": "Freddy Loix",
+      "year": 1970,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Pilote de rallye belge.",
+      "source": {
+        "label": "Wikipédia : Freddy Loix",
+        "url": "https://fr.wikipedia.org/wiki/Freddy_Loix"
+      }
+    },
+    {
+      "id": "kenny-dehaes",
+      "name": "Kenny Dehaes",
+      "year": 1984,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Kenny Dehaes",
+        "url": "https://fr.wikipedia.org/wiki/Kenny_Dehaes"
+      }
+    }
+  ]
+}

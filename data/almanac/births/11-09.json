@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "11-09",
+  "people": [
+    {
+      "id": "carl-sagan",
+      "name": "Carl Sagan",
+      "year": 1934,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronome et écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Carl Sagan",
+        "url": "https://fr.wikipedia.org/wiki/Carl_Sagan"
+      }
+    },
+    {
+      "id": "imre-kertesz",
+      "name": "Imre Kertész",
+      "year": 1929,
+      "country": "hu",
+      "domain": "culture",
+      "summary": "Écrivain hongrois, prix Nobel de littérature en 2002.",
+      "source": {
+        "label": "Wikipédia : Imre Kertész",
+        "url": "https://fr.wikipedia.org/wiki/Imre_Kert%C3%A9sz"
+      }
+    },
+    {
+      "id": "hedy-lamarr",
+      "name": "Hedy Lamarr",
+      "year": 1914,
+      "country": "at",
+      "domain": "science",
+      "summary": "Actrice, productrice et scientifique américaine d'origine autrichienne.",
+      "source": {
+        "label": "Wikipédia : Hedy Lamarr",
+        "url": "https://fr.wikipedia.org/wiki/Hedy_Lamarr"
+      }
+    },
+    {
+      "id": "alessandro-del-piero",
+      "name": "Alessandro Del Piero",
+      "year": 1974,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Alessandro Del Piero",
+        "url": "https://fr.wikipedia.org/wiki/Alessandro_Del_Piero"
+      }
+    },
+    {
+      "id": "mikhail-tal",
+      "name": "Mikhaïl Tal",
+      "year": 1936,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Joueur d'échecs russe.",
+      "source": {
+        "label": "Wikipédia : Mikhaïl Tal",
+        "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Tal"
+      }
+    },
+    {
+      "id": "spiro-agnew",
+      "name": "Spiro Agnew",
+      "year": 1918,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, vice-président des États-Unis de 1969 à 1973.",
+      "source": {
+        "label": "Wikipédia : Spiro Agnew",
+        "url": "https://fr.wikipedia.org/wiki/Spiro_Agnew"
+      }
+    },
+    {
+      "id": "imre-lakatos",
+      "name": "Imre Lakatos",
+      "year": 1922,
+      "country": "hu",
+      "domain": "science",
+      "summary": "Épistémologue hongrois.",
+      "source": {
+        "label": "Wikipédia : Imre Lakatos",
+        "url": "https://fr.wikipedia.org/wiki/Imre_Lakatos"
+      }
+    },
+    {
+      "id": "eric-dane",
+      "name": "Eric Dane",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Eric Dane",
+        "url": "https://fr.wikipedia.org/wiki/Eric_Dane"
+      }
+    },
+    {
+      "id": "chris-jericho",
+      "name": "Chris Jericho",
+      "year": 1970,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Catcheur canadien.",
+      "source": {
+        "label": "Wikipédia : Chris Jericho",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Jericho"
+      }
+    },
+    {
+      "id": "ingvar-carlsson",
+      "name": "Ingvar Carlsson",
+      "year": 1934,
+      "country": "se",
+      "domain": "politique",
+      "summary": "Homme politique suédois, Premier ministre de Suède de 1986 à 1991 puis de 1994 à 1996.",
+      "source": {
+        "label": "Wikipédia : Ingvar Carlsson (homme politique)",
+        "url": "https://fr.wikipedia.org/wiki/Ingvar_Carlsson_(homme_politique)"
+      }
+    },
+    {
+      "id": "dorothy-dandridge",
+      "name": "Dorothy Dandridge",
+      "year": 1922,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Dorothy Dandridge",
+        "url": "https://fr.wikipedia.org/wiki/Dorothy_Dandridge"
+      }
+    },
+    {
+      "id": "delta-goodrem",
+      "name": "Delta Goodrem",
+      "year": 1984,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteuse australienne.",
+      "source": {
+        "label": "Wikipédia : Delta Goodrem",
+        "url": "https://fr.wikipedia.org/wiki/Delta_Goodrem"
+      }
+    },
+    {
+      "id": "lei-clijsters",
+      "name": "Lei Clijsters",
+      "year": 1956,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Lei Clijsters",
+        "url": "https://fr.wikipedia.org/wiki/Lei_Clijsters"
+      }
+    },
+    {
+      "id": "danzel",
+      "name": "Danzel",
+      "year": 1976,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Musicien belge.",
+      "source": {
+        "label": "Wikipédia : Danzel",
+        "url": "https://fr.wikipedia.org/wiki/Danzel"
+      }
+    }
+  ]
+}

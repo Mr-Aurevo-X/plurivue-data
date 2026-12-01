@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-05",
+  "people": [
+    {
+      "id": "vivien-leigh",
+      "name": "Vivien Leigh",
+      "year": 1913,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Vivien Leigh",
+        "url": "https://fr.wikipedia.org/wiki/Vivien_Leigh"
+      }
+    },
+    {
+      "id": "bryan-adams",
+      "name": "Bryan Adams",
+      "year": 1959,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur canadien.",
+      "source": {
+        "label": "Wikipédia : Bryan Adams",
+        "url": "https://fr.wikipedia.org/wiki/Bryan_Adams"
+      }
+    },
+    {
+      "id": "vandana-shiva",
+      "name": "Vandana Shiva",
+      "year": 1952,
+      "country": "in",
+      "domain": "science",
+      "summary": "Philosophe indienne.",
+      "source": {
+        "label": "Wikipédia : Vandana Shiva",
+        "url": "https://fr.wikipedia.org/wiki/Vandana_Shiva"
+      }
+    },
+    {
+      "id": "famke-janssen",
+      "name": "Famke Janssen",
+      "year": 1964,
+      "country": "nl",
+      "domain": "culture",
+      "summary": "Actrice néerlandaise.",
+      "source": {
+        "label": "Wikipédia : Famke Janssen",
+        "url": "https://fr.wikipedia.org/wiki/Famke_Janssen"
+      }
+    },
+    {
+      "id": "tilda-swinton",
+      "name": "Tilda Swinton",
+      "year": 1960,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Tilda Swinton",
+        "url": "https://fr.wikipedia.org/wiki/Tilda_Swinton"
+      }
+    },
+    {
+      "id": "oleg-blokhine",
+      "name": "Oleg Blokhine",
+      "year": 1952,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur soviétique puis ukrainien.",
+      "source": {
+        "label": "Wikipédia : Oleg Blokhine",
+        "url": "https://fr.wikipedia.org/wiki/Oleg_Blokhine"
+      }
+    },
+    {
+      "id": "sam-rockwell",
+      "name": "Sam Rockwell",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Sam Rockwell",
+        "url": "https://fr.wikipedia.org/wiki/Sam_Rockwell"
+      }
+    },
+    {
+      "id": "marco-verratti",
+      "name": "Marco Verratti",
+      "year": 1992,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Marco Verratti",
+        "url": "https://fr.wikipedia.org/wiki/Marco_Verratti"
+      }
+    },
+    {
+      "id": "bernard-henri-levy",
+      "name": "Bernard-Henri Lévy",
+      "year": 1948,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, philosophe, cinéaste, homme d’affaires, intellectuel et chroniqueur français.",
+      "source": {
+        "label": "Wikipédia : Bernard-Henri Lévy",
+        "url": "https://fr.wikipedia.org/wiki/Bernard-Henri_L%C3%A9vy"
+      }
+    },
+    {
+      "id": "jean-pierre-papin",
+      "name": "Jean-Pierre Papin",
+      "year": 1963,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Pierre Papin",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Papin"
+      }
+    },
+    {
+      "id": "kris-jenner",
+      "name": "Kris Jenner",
+      "year": 1955,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Femme d'affaires et célébrité médiatique américaine.",
+      "source": {
+        "label": "Wikipédia : Kris Jenner",
+        "url": "https://fr.wikipedia.org/wiki/Kris_Jenner"
+      }
+    },
+    {
+      "id": "faouzia-fouad",
+      "name": "Faouzia Fouad",
+      "year": 1921,
+      "country": "eg",
+      "domain": "politique",
+      "summary": "Princesse égyptienne et reine d'Iran.",
+      "source": {
+        "label": "Wikipédia : Faouzia Fouad",
+        "url": "https://fr.wikipedia.org/wiki/Faouzia_Fouad"
+      }
+    },
+    {
+      "id": "loena-hendrickx",
+      "name": "Loena Hendrickx",
+      "year": 1999,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Patineuse artistique belge.",
+      "source": {
+        "label": "Wikipédia : Loena Hendrickx",
+        "url": "https://fr.wikipedia.org/wiki/Loena_Hendrickx"
+      }
+    },
+    {
+      "id": "jules-pappaert",
+      "name": "Jules Pappaert",
+      "year": 1905,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jules Pappaert",
+        "url": "https://fr.wikipedia.org/wiki/Jules_Pappaert"
+      }
+    },
+    {
+      "id": "ruud-boffin",
+      "name": "Ruud Boffin",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Ruud Boffin",
+        "url": "https://fr.wikipedia.org/wiki/Ruud_Boffin"
+      }
+    }
+  ]
+}

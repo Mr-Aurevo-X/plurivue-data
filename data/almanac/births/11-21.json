@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "11-21",
+  "people": [
+    {
+      "id": "bjork",
+      "name": "Björk",
+      "year": 1965,
+      "country": "is",
+      "domain": "culture",
+      "summary": "Chanteuse et comédienne islandaise.",
+      "source": {
+        "label": "Wikipédia : Björk",
+        "url": "https://fr.wikipedia.org/wiki/Bj%C3%B6rk"
+      }
+    },
+    {
+      "id": "goldie-hawn",
+      "name": "Goldie Hawn",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Goldie Hawn",
+        "url": "https://fr.wikipedia.org/wiki/Goldie_Hawn"
+      }
+    },
+    {
+      "id": "jesus-navas",
+      "name": "Jesús Navas",
+      "year": 1985,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Jesús Navas",
+        "url": "https://fr.wikipedia.org/wiki/Jes%C3%BAs_Navas"
+      }
+    },
+    {
+      "id": "carly-rae-jepsen",
+      "name": "Carly Rae Jepsen",
+      "year": 1985,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Carly Rae Jepsen",
+        "url": "https://fr.wikipedia.org/wiki/Carly_Rae_Jepsen"
+      }
+    },
+    {
+      "id": "mikhail-souslov",
+      "name": "Mikhaïl Souslov",
+      "year": 1902,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Homme politique soviétique, idéologue du PCUS.",
+      "source": {
+        "label": "Wikipédia : Mikhaïl Souslov",
+        "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Souslov"
+      }
+    },
+    {
+      "id": "saul-niguez",
+      "name": "Saúl Ñíguez",
+      "year": 1994,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Saúl Ñíguez",
+        "url": "https://fr.wikipedia.org/wiki/Sa%C3%BAl_%C3%91%C3%ADguez"
+      }
+    },
+    {
+      "id": "harold-ramis",
+      "name": "Harold Ramis",
+      "year": 1944,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Harold Ramis",
+        "url": "https://fr.wikipedia.org/wiki/Harold_Ramis"
+      }
+    },
+    {
+      "id": "christopher-tolkien",
+      "name": "Christopher Tolkien",
+      "year": 1924,
+      "country": "gb",
+      "domain": "education",
+      "summary": "Éditeur britannique.",
+      "source": {
+        "label": "Wikipédia : Christopher Tolkien",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Tolkien"
+      }
+    },
+    {
+      "id": "jena-malone",
+      "name": "Jena Malone",
+      "year": 1984,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jena Malone",
+        "url": "https://fr.wikipedia.org/wiki/Jena_Malone"
+      }
+    },
+    {
+      "id": "dick-durbin",
+      "name": "Dick Durbin",
+      "year": 1944,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Dick Durbin",
+        "url": "https://fr.wikipedia.org/wiki/Dick_Durbin"
+      }
+    },
+    {
+      "id": "mustii",
+      "name": "Mustii",
+      "year": 1990,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur et acteur belge.",
+      "source": {
+        "label": "Wikipédia : Mustii",
+        "url": "https://fr.wikipedia.org/wiki/Mustii"
+      }
+    },
+    {
+      "id": "serge-pauwels",
+      "name": "Serge Pauwels",
+      "year": 1983,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Serge Pauwels",
+        "url": "https://fr.wikipedia.org/wiki/Serge_Pauwels"
+      }
+    },
+    {
+      "id": "kristof-goddaert",
+      "name": "Kristof Goddaert",
+      "year": 1986,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Kristof Goddaert",
+        "url": "https://fr.wikipedia.org/wiki/Kristof_Goddaert"
+      }
+    }
+  ]
+}

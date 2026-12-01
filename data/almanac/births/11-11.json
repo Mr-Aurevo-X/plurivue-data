@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-11",
+  "people": [
+    {
+      "id": "leonardo-dicaprio",
+      "name": "Leonardo DiCaprio",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Leonardo DiCaprio",
+        "url": "https://fr.wikipedia.org/wiki/Leonardo_DiCaprio"
+      }
+    },
+    {
+      "id": "kurt-vonnegut",
+      "name": "Kurt Vonnegut",
+      "year": 1922,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Kurt Vonnegut",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_Vonnegut"
+      }
+    },
+    {
+      "id": "demi-moore",
+      "name": "Demi Moore",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Demi Moore",
+        "url": "https://fr.wikipedia.org/wiki/Demi_Moore"
+      }
+    },
+    {
+      "id": "benedicta-boccoli",
+      "name": "Benedicta Boccoli",
+      "year": 1966,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice et animatrice de télévision italienne.",
+      "source": {
+        "label": "Wikipédia : Benedicta Boccoli",
+        "url": "https://fr.wikipedia.org/wiki/Benedicta_Boccoli"
+      }
+    },
+    {
+      "id": "friedrich-merz",
+      "name": "Friedrich Merz",
+      "year": 1955,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme d'affaires et homme d'État allemand, chancelier fédéral d'Allemagne depuis 2025.",
+      "source": {
+        "label": "Wikipédia : Friedrich Merz",
+        "url": "https://fr.wikipedia.org/wiki/Friedrich_Merz"
+      }
+    },
+    {
+      "id": "daniel-ortega",
+      "name": "Daniel Ortega",
+      "year": 1945,
+      "country": "ni",
+      "domain": "politique",
+      "summary": "Homme politique nicaraguayen, président du Nicaragua de 1985 à 1990 et depuis 2007.",
+      "source": {
+        "label": "Wikipédia : Daniel Ortega",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Ortega"
+      }
+    },
+    {
+      "id": "philipp-lahm",
+      "name": "Philipp Lahm",
+      "year": 1983,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Philipp Lahm",
+        "url": "https://fr.wikipedia.org/wiki/Philipp_Lahm"
+      }
+    },
+    {
+      "id": "carlos-fuentes",
+      "name": "Carlos Fuentes",
+      "year": 1928,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Écrivain mexicain.",
+      "source": {
+        "label": "Wikipédia : Carlos Fuentes",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Fuentes"
+      }
+    },
+    {
+      "id": "jonathan-winters",
+      "name": "Jonathan Winters",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jonathan Winters",
+        "url": "https://fr.wikipedia.org/wiki/Jonathan_Winters"
+      }
+    },
+    {
+      "id": "georginio-wijnaldum",
+      "name": "Georginio Wijnaldum",
+      "year": 1990,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Georginio Wijnaldum",
+        "url": "https://fr.wikipedia.org/wiki/Georginio_Wijnaldum"
+      }
+    },
+    {
+      "id": "magda-goebbels",
+      "name": "Magda Goebbels",
+      "year": 1901,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Femme de Joseph Goebbels, le ministre de la Propagande du Troisième Reich.",
+      "source": {
+        "label": "Wikipédia : Magda Goebbels",
+        "url": "https://fr.wikipedia.org/wiki/Magda_Goebbels"
+      }
+    },
+    {
+      "id": "hans-magnus-enzensberger",
+      "name": "Hans Magnus Enzensberger",
+      "year": 1929,
+      "country": "de",
+      "domain": "societe",
+      "summary": "Poète, écrivain, traducteur et journaliste allemand.",
+      "source": {
+        "label": "Wikipédia : Hans Magnus Enzensberger",
+        "url": "https://fr.wikipedia.org/wiki/Hans_Magnus_Enzensberger"
+      }
+    },
+    {
+      "id": "robin-le-normand",
+      "name": "Robin Le Normand",
+      "year": 1996,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Robin Le Normand",
+        "url": "https://fr.wikipedia.org/wiki/Robin_Le_Normand"
+      }
+    },
+    {
+      "id": "birkir-s-varsson",
+      "name": "Birkir Sævarsson",
+      "year": 1984,
+      "country": "is",
+      "domain": "sport",
+      "summary": "Footballeur islandais.",
+      "source": {
+        "label": "Wikipédia : Birkir Sævarsson",
+        "url": "https://fr.wikipedia.org/wiki/Birkir_S%C3%A6varsson"
+      }
+    },
+    {
+      "id": "frans-schoubben",
+      "name": "Frans Schoubben",
+      "year": 1933,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Frans Schoubben",
+        "url": "https://fr.wikipedia.org/wiki/Frans_Schoubben"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-07",
+  "people": [
+    {
+      "id": "albert-camus",
+      "name": "Albert Camus",
+      "year": 1913,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Homme de lettres français, prix Nobel de littérature en 1957.",
+      "source": {
+        "label": "Wikipédia : Albert Camus",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Camus"
+      }
+    },
+    {
+      "id": "konrad-lorenz",
+      "name": "Konrad Lorenz",
+      "year": 1903,
+      "country": "at",
+      "domain": "science",
+      "summary": "Biologiste autrichien, prix Nobel de physiologie ou médecine en 1973.",
+      "source": {
+        "label": "Wikipédia : Konrad Lorenz",
+        "url": "https://fr.wikipedia.org/wiki/Konrad_Lorenz"
+      }
+    },
+    {
+      "id": "david-guetta",
+      "name": "David Guetta",
+      "year": 1967,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Musicien français.",
+      "source": {
+        "label": "Wikipédia : David Guetta",
+        "url": "https://fr.wikipedia.org/wiki/David_Guetta"
+      }
+    },
+    {
+      "id": "david-de-gea",
+      "name": "David de Gea",
+      "year": 1990,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : David de Gea",
+        "url": "https://fr.wikipedia.org/wiki/David_de_Gea"
+      }
+    },
+    {
+      "id": "joni-mitchell",
+      "name": "Joni Mitchell",
+      "year": 1943,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse, instrumentiste et compositrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Joni Mitchell",
+        "url": "https://fr.wikipedia.org/wiki/Joni_Mitchell"
+      }
+    },
+    {
+      "id": "michael-spence",
+      "name": "Michael Spence",
+      "year": 1943,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain, prix Nobel d’économie en 2001.",
+      "source": {
+        "label": "Wikipédia : Michael Spence (économiste)",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Spence_(%C3%A9conomiste)"
+      }
+    },
+    {
+      "id": "joan-sutherland",
+      "name": "Joan Sutherland",
+      "year": 1926,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Cantatrice australienne.",
+      "source": {
+        "label": "Wikipédia : Joan Sutherland",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Sutherland"
+      }
+    },
+    {
+      "id": "angelo-scola",
+      "name": "Angelo Scola",
+      "year": 1941,
+      "country": "it",
+      "domain": "education",
+      "summary": "Prélat italien.",
+      "source": {
+        "label": "Wikipédia : Angelo Scola",
+        "url": "https://fr.wikipedia.org/wiki/Angelo_Scola"
+      }
+    },
+    {
+      "id": "dean-jagger",
+      "name": "Dean Jagger",
+      "year": 1903,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Dean Jagger",
+        "url": "https://fr.wikipedia.org/wiki/Dean_Jagger"
+      }
+    },
+    {
+      "id": "yunjin-kim",
+      "name": "Yunjin Kim",
+      "year": 1973,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Kim Yoon-jin (김윤진), actrice américano-sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Kim Yoon-jin",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Yoon-jin"
+      }
+    },
+    {
+      "id": "tinie-tempah",
+      "name": "Tinie Tempah",
+      "year": 1988,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : Tinie Tempah",
+        "url": "https://fr.wikipedia.org/wiki/Tinie_Tempah"
+      }
+    },
+    {
+      "id": "helen-suzman",
+      "name": "Helen Suzman",
+      "year": 1917,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Femme politique sud-africaine.",
+      "source": {
+        "label": "Wikipédia : Helen Suzman",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Suzman"
+      }
+    },
+    {
+      "id": "benito-raman",
+      "name": "Benito Raman",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Benito Raman",
+        "url": "https://fr.wikipedia.org/wiki/Benito_Raman"
+      }
+    },
+    {
+      "id": "laurens-de-bock",
+      "name": "Laurens De Bock",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Laurens De Bock",
+        "url": "https://fr.wikipedia.org/wiki/Laurens_De_Bock"
+      }
+    },
+    {
+      "id": "mahinur-ozdemir",
+      "name": "Mahinur Özdemir",
+      "year": 1982,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Femme politique belge et turque.",
+      "source": {
+        "label": "Wikipédia : Mahinur Özdemir",
+        "url": "https://fr.wikipedia.org/wiki/Mahinur_%C3%96zdemir"
+      }
+    }
+  ]
+}

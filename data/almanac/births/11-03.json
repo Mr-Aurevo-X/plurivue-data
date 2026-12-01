@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-03",
+  "people": [
+    {
+      "id": "kendall-jenner",
+      "name": "Kendall Jenner",
+      "year": 1995,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Mannequin américain.",
+      "source": {
+        "label": "Wikipédia : Kendall Jenner",
+        "url": "https://fr.wikipedia.org/wiki/Kendall_Jenner"
+      }
+    },
+    {
+      "id": "amartya-sen",
+      "name": "Amartya Sen",
+      "year": 1933,
+      "country": "in",
+      "domain": "macro",
+      "summary": "Économiste indien, prix Nobel d'économie en 1998.",
+      "source": {
+        "label": "Wikipédia : Amartya Sen",
+        "url": "https://fr.wikipedia.org/wiki/Amartya_Sen"
+      }
+    },
+    {
+      "id": "andre-malraux",
+      "name": "André Malraux",
+      "year": 1901,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique et écrivain français plusieurs fois ministre, prix Goncourt en 1933.",
+      "source": {
+        "label": "Wikipédia : André Malraux",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Malraux"
+      }
+    },
+    {
+      "id": "charles-bronson",
+      "name": "Charles Bronson",
+      "year": 1921,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Charles Bronson",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Bronson"
+      }
+    },
+    {
+      "id": "leopold-iii-de-belgique",
+      "name": "Léopold III de Belgique",
+      "year": 1901,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Roi des Belges de 1934 à 1951.",
+      "source": {
+        "label": "Wikipédia : Léopold III (roi des Belges)",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_III_(roi_des_Belges)"
+      }
+    },
+    {
+      "id": "alfredo-stroessner",
+      "name": "Alfredo Stroessner",
+      "year": 1912,
+      "country": "py",
+      "domain": "politique",
+      "summary": "Militaire et homme politique paraguayen, président de la république du Paraguay de 1954 à 1989.",
+      "source": {
+        "label": "Wikipédia : Alfredo Stroessner",
+        "url": "https://fr.wikipedia.org/wiki/Alfredo_Stroessner"
+      }
+    },
+    {
+      "id": "osamu-tezuka",
+      "name": "Osamu Tezuka",
+      "year": 1928,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Mangaka, animateur et producteur japonais, père du manga moderne.",
+      "source": {
+        "label": "Wikipédia : Osamu Tezuka",
+        "url": "https://fr.wikipedia.org/wiki/Osamu_Tezuka"
+      }
+    },
+    {
+      "id": "valdas-adamkus",
+      "name": "Valdas Adamkus",
+      "year": 1926,
+      "country": "lt",
+      "domain": "politique",
+      "summary": "Homme politique et ingénieur lituanien, ancien président de la république de Lituanie.",
+      "source": {
+        "label": "Wikipédia : Valdas Adamkus",
+        "url": "https://fr.wikipedia.org/wiki/Valdas_Adamkus"
+      }
+    },
+    {
+      "id": "alexander-de-croo",
+      "name": "Alexander De Croo",
+      "year": 1975,
+      "country": "be",
+      "domain": "macro",
+      "summary": "Homme d'État belge.",
+      "source": {
+        "label": "Wikipédia : Alexander De Croo",
+        "url": "https://fr.wikipedia.org/wiki/Alexander_De_Croo"
+      }
+    },
+    {
+      "id": "monica-vitti",
+      "name": "Monica Vitti",
+      "year": 1931,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice italienne.",
+      "source": {
+        "label": "Wikipédia : Monica Vitti",
+        "url": "https://fr.wikipedia.org/wiki/Monica_Vitti"
+      }
+    },
+    {
+      "id": "giovanni-leone",
+      "name": "Giovanni Leone",
+      "year": 1908,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Avocat, juriste et homme d'État italien, président de la République italienne de 1971 à 1978.",
+      "source": {
+        "label": "Wikipédia : Giovanni Leone",
+        "url": "https://fr.wikipedia.org/wiki/Giovanni_Leone"
+      }
+    },
+    {
+      "id": "gabe-newell",
+      "name": "Gabe Newell",
+      "year": 1962,
+      "country": "us",
+      "domain": "science",
+      "summary": "Développeur et homme d’affaires américain, P-DG de l'entreprise de jeux vidéo VALVe.",
+      "source": {
+        "label": "Wikipédia : Gabe Newell",
+        "url": "https://fr.wikipedia.org/wiki/Gabe_Newell"
+      }
+    },
+    {
+      "id": "john-barry",
+      "name": "John Barry",
+      "year": 1933,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Compositeur britannique.",
+      "source": {
+        "label": "Wikipédia : John Barry (compositeur)",
+        "url": "https://fr.wikipedia.org/wiki/John_Barry_(compositeur)"
+      }
+    },
+    {
+      "id": "anna-wintour",
+      "name": "Anna Wintour",
+      "year": 1949,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Journaliste et éditrice britannique.",
+      "source": {
+        "label": "Wikipédia : Anna Wintour",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Wintour"
+      }
+    },
+    {
+      "id": "michel-renquin",
+      "name": "Michel Renquin",
+      "year": 1955,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Michel Renquin",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Renquin"
+      }
+    }
+  ]
+}

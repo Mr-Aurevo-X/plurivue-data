@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-27",
+  "people": [
+    {
+      "id": "bruce-lee",
+      "name": "Bruce Lee",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur, acteur, producteur, scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Bruce Lee",
+        "url": "https://fr.wikipedia.org/wiki/Bruce_Lee"
+      }
+    },
+    {
+      "id": "ioulia-tymochenko",
+      "name": "Ioulia Tymochenko",
+      "year": 1960,
+      "country": "ua",
+      "domain": "politique",
+      "summary": "Femme politique ukrainienne, Première ministre en Ukraine de 2007 à 2010.",
+      "source": {
+        "label": "Wikipédia : Ioulia Tymochenko",
+        "url": "https://fr.wikipedia.org/wiki/Ioulia_Tymochenko"
+      }
+    },
+    {
+      "id": "alexander-dubcek",
+      "name": "Alexander Dubček",
+      "year": 1921,
+      "country": "sk",
+      "domain": "politique",
+      "summary": "Homme politique tchéco-Slovaque réformateur du PC puis dissident au régime communiste à parti unique.",
+      "source": {
+        "label": "Wikipédia : Alexander Dubček",
+        "url": "https://fr.wikipedia.org/wiki/Alexander_Dub%C4%8Dek"
+      }
+    },
+    {
+      "id": "kathryn-bigelow",
+      "name": "Kathryn Bigelow",
+      "year": 1951,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisatrice, productrice et scénariste américaine.",
+      "source": {
+        "label": "Wikipédia : Kathryn Bigelow",
+        "url": "https://fr.wikipedia.org/wiki/Kathryn_Bigelow"
+      }
+    },
+    {
+      "id": "lars-onsager",
+      "name": "Lars Onsager",
+      "year": 1903,
+      "country": "no",
+      "domain": "science",
+      "summary": "Chimiste et physicien norvégien, prix Nobel de chimie en 1968.",
+      "source": {
+        "label": "Wikipédia : Lars Onsager",
+        "url": "https://fr.wikipedia.org/wiki/Lars_Onsager"
+      }
+    },
+    {
+      "id": "laurent-desire-kabila",
+      "name": "Laurent-Désiré Kabila",
+      "year": 1939,
+      "country": "cd",
+      "domain": "politique",
+      "summary": "Homme d'État congolais, président de la République démocratique du Congo de 1997 à 2001.",
+      "source": {
+        "label": "Wikipédia : Laurent-Désiré Kabila",
+        "url": "https://fr.wikipedia.org/wiki/Laurent-D%C3%A9sir%C3%A9_Kabila"
+      }
+    },
+    {
+      "id": "roberto-mancini",
+      "name": "Roberto Mancini",
+      "year": 1964,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur italien.",
+      "source": {
+        "label": "Wikipédia : Roberto Mancini",
+        "url": "https://fr.wikipedia.org/wiki/Roberto_Mancini"
+      }
+    },
+    {
+      "id": "aleksandr-kerjakov",
+      "name": "Aleksandr Kerjakov",
+      "year": 1982,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Footballeur russe.",
+      "source": {
+        "label": "Wikipédia : Aleksandr Kerjakov",
+        "url": "https://fr.wikipedia.org/wiki/Aleksandr_Kerjakov"
+      }
+    },
+    {
+      "id": "bruno-alves",
+      "name": "Bruno Alves",
+      "year": 1981,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur portugais.",
+      "source": {
+        "label": "Wikipédia : Bruno Alves",
+        "url": "https://fr.wikipedia.org/wiki/Bruno_Alves"
+      }
+    },
+    {
+      "id": "ismail-omar-guelleh",
+      "name": "Ismail Omar Guelleh",
+      "year": 1947,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Ismaïl Omar Guelleh (إسماعيل عمر جليه), avocat et homme politique djiboutien, président de Djibouti depuis 1999.",
+      "source": {
+        "label": "Wikipédia : Ismaïl Omar Guelleh",
+        "url": "https://fr.wikipedia.org/wiki/Isma%C3%AFl_Omar_Guelleh"
+      }
+    },
+    {
+      "id": "sanna-nielsen",
+      "name": "Sanna Nielsen",
+      "year": 1984,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Chanteuse suédoise.",
+      "source": {
+        "label": "Wikipédia : Sanna Nielsen",
+        "url": "https://fr.wikipedia.org/wiki/Sanna_Nielsen"
+      }
+    },
+    {
+      "id": "james-avery",
+      "name": "James Avery",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : James Avery (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/James_Avery_(acteur)"
+      }
+    },
+    {
+      "id": "tatsuya-tanaka",
+      "name": "Tatsuya Tanaka",
+      "year": 1982,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Tatsuya Tanaka (football, 1982)",
+        "url": "https://fr.wikipedia.org/wiki/Tatsuya_Tanaka_(football,_1982)"
+      }
+    },
+    {
+      "id": "caroline-kennedy",
+      "name": "Caroline Kennedy",
+      "year": 1957,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Fille de John Fitzgerald Kennedy et de Jacqueline Kennedy-Onassis.",
+      "source": {
+        "label": "Wikipédia : Caroline Kennedy",
+        "url": "https://fr.wikipedia.org/wiki/Caroline_Kennedy"
+      }
+    },
+    {
+      "id": "cedric-charlier",
+      "name": "Cédric Charlier",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur gazon belge.",
+      "source": {
+        "label": "Wikipédia : Cédric Charlier",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Charlier"
+      }
+    }
+  ]
+}

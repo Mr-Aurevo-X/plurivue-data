@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-29",
+  "people": [
+    {
+      "id": "jacques-chirac",
+      "name": "Jacques Chirac",
+      "year": 1932,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, maire de Paris puis président de la République de France.",
+      "source": {
+        "label": "Wikipédia : Jacques Chirac",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Chirac"
+      }
+    },
+    {
+      "id": "ryan-giggs",
+      "name": "Ryan Giggs",
+      "year": 1973,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur gallois.",
+      "source": {
+        "label": "Wikipédia : Ryan Giggs",
+        "url": "https://fr.wikipedia.org/wiki/Ryan_Giggs"
+      }
+    },
+    {
+      "id": "chadwick-boseman",
+      "name": "Chadwick Boseman",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Chadwick Boseman",
+        "url": "https://fr.wikipedia.org/wiki/Chadwick_Boseman"
+      }
+    },
+    {
+      "id": "anna-faris",
+      "name": "Anna Faris",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Anna Faris",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Faris"
+      }
+    },
+    {
+      "id": "beji-caid-essebsi",
+      "name": "Béji Caïd Essebsi",
+      "year": 1926,
+      "country": "tn",
+      "domain": "politique",
+      "summary": "Homme politique et avocat tunisien, président de la République tunisienne, de 2014 à sa mort.",
+      "source": {
+        "label": "Wikipédia : Béji Caïd Essebsi",
+        "url": "https://fr.wikipedia.org/wiki/B%C3%A9ji_Ca%C3%AFd_Essebsi"
+      }
+    },
+    {
+      "id": "the-game",
+      "name": "The Game",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : The Game (rappeur)",
+        "url": "https://fr.wikipedia.org/wiki/The_Game_(rappeur)"
+      }
+    },
+    {
+      "id": "diane-ladd",
+      "name": "Diane Ladd",
+      "year": 1935,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Diane Ladd",
+        "url": "https://fr.wikipedia.org/wiki/Diane_Ladd"
+      }
+    },
+    {
+      "id": "goncalo-guedes",
+      "name": "Gonçalo Guedes",
+      "year": 1996,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur portugais.",
+      "source": {
+        "label": "Wikipédia : Gonçalo Guedes",
+        "url": "https://fr.wikipedia.org/wiki/Gon%C3%A7alo_Guedes"
+      }
+    },
+    {
+      "id": "marcel-lefebvre",
+      "name": "Marcel Lefebvre",
+      "year": 1905,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Évêque français, chef spirituel des catholiques traditionalistes.",
+      "source": {
+        "label": "Wikipédia : Marcel Lefebvre",
+        "url": "https://fr.wikipedia.org/wiki/Marcel_Lefebvre"
+      }
+    },
+    {
+      "id": "hector-castro",
+      "name": "Héctor Castro",
+      "year": 1904,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Joueur de football uruguayen.",
+      "source": {
+        "label": "Wikipédia : Héctor Castro",
+        "url": "https://fr.wikipedia.org/wiki/H%C3%A9ctor_Castro"
+      }
+    },
+    {
+      "id": "madeleine-l-engle",
+      "name": "Madeleine L'Engle",
+      "year": 1918,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivaine américaine.",
+      "source": {
+        "label": "Wikipédia : Madeleine L'Engle",
+        "url": "https://fr.wikipedia.org/wiki/Madeleine_L'Engle"
+      }
+    },
+    {
+      "id": "nicephore-soglo",
+      "name": "Nicéphore Soglo",
+      "year": 1934,
+      "country": "bj",
+      "domain": "politique",
+      "summary": "Homme politique béninois, président de la République du Bénin de 1991 à 1996.",
+      "source": {
+        "label": "Wikipédia : Nicéphore Soglo",
+        "url": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_Soglo"
+      }
+    },
+    {
+      "id": "jean-philippe-toussaint",
+      "name": "Jean-Philippe Toussaint",
+      "year": 1957,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Écrivain et réalisateur belge de langue française.",
+      "source": {
+        "label": "Wikipédia : Jean-Philippe Toussaint",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Philippe_Toussaint"
+      }
+    },
+    {
+      "id": "andre-noyelle",
+      "name": "André Noyelle",
+      "year": 1931,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge, champion olympique.",
+      "source": {
+        "label": "Wikipédia : André Noyelle",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Noyelle"
+      }
+    },
+    {
+      "id": "philippe-desmet",
+      "name": "Philippe Desmet",
+      "year": 1958,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Philippe Desmet",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Desmet"
+      }
+    }
+  ]
+}

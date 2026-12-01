@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-22",
+  "people": [
+    {
+      "id": "scarlett-johansson",
+      "name": "Scarlett Johansson",
+      "year": 1984,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Scarlett Johansson",
+        "url": "https://fr.wikipedia.org/wiki/Scarlett_Johansson"
+      }
+    },
+    {
+      "id": "mark-ruffalo",
+      "name": "Mark Ruffalo",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Mark Ruffalo",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Ruffalo"
+      }
+    },
+    {
+      "id": "paolo-gentiloni",
+      "name": "Paolo Gentiloni",
+      "year": 1954,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien, président du Conseil italien des ministres puis commissaire européen à partir de 2019.",
+      "source": {
+        "label": "Wikipédia : Paolo Gentiloni",
+        "url": "https://fr.wikipedia.org/wiki/Paolo_Gentiloni"
+      }
+    },
+    {
+      "id": "terry-gilliam",
+      "name": "Terry Gilliam",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Terry Gilliam",
+        "url": "https://fr.wikipedia.org/wiki/Terry_Gilliam"
+      }
+    },
+    {
+      "id": "jamie-lee-curtis",
+      "name": "Jamie Lee Curtis",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jamie Lee Curtis",
+        "url": "https://fr.wikipedia.org/wiki/Jamie_Lee_Curtis"
+      }
+    },
+    {
+      "id": "boris-becker",
+      "name": "Boris Becker",
+      "year": 1967,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Joueur de tennis germano-monégasque.",
+      "source": {
+        "label": "Wikipédia : Boris Becker",
+        "url": "https://fr.wikipedia.org/wiki/Boris_Becker"
+      }
+    },
+    {
+      "id": "billie-jean-king",
+      "name": "Billie Jean King",
+      "year": 1943,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de tennis américaine.",
+      "source": {
+        "label": "Wikipédia : Billie Jean King",
+        "url": "https://fr.wikipedia.org/wiki/Billie_Jean_King"
+      }
+    },
+    {
+      "id": "mads-mikkelsen",
+      "name": "Mads Mikkelsen",
+      "year": 1965,
+      "country": "dk",
+      "domain": "culture",
+      "summary": "Acteur de cinéma et de télévision danois.",
+      "source": {
+        "label": "Wikipédia : Mads Mikkelsen",
+        "url": "https://fr.wikipedia.org/wiki/Mads_Mikkelsen"
+      }
+    },
+    {
+      "id": "louis-neel",
+      "name": "Louis Néel",
+      "year": 1904,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français, prix Nobel de physique en 1970.",
+      "source": {
+        "label": "Wikipédia : Louis Néel",
+        "url": "https://fr.wikipedia.org/wiki/Louis_N%C3%A9el"
+      }
+    },
+    {
+      "id": "oscar-pistorius",
+      "name": "Oscar Pistorius",
+      "year": 1986,
+      "country": "za",
+      "domain": "sport",
+      "summary": "Athlète sud-africain de sprint « paralympique » (emprisonné et condamné).",
+      "source": {
+        "label": "Wikipédia : Oscar Pistorius",
+        "url": "https://fr.wikipedia.org/wiki/Oscar_Pistorius"
+      }
+    },
+    {
+      "id": "marjane-satrapi",
+      "name": "Marjane Satrapi",
+      "year": 1969,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Auteure de bande dessinée française d'origine iranienne.",
+      "source": {
+        "label": "Wikipédia : Marjane Satrapi",
+        "url": "https://fr.wikipedia.org/wiki/Marjane_Satrapi"
+      }
+    },
+    {
+      "id": "andrew-huxley",
+      "name": "Andrew Huxley",
+      "year": 1917,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Biophysicien et physiologiste britannique lauréat du prix Nobel de physiologie ou médecine en 1963.",
+      "source": {
+        "label": "Wikipédia : Andrew Huxley",
+        "url": "https://fr.wikipedia.org/wiki/Andrew_Huxley"
+      }
+    },
+    {
+      "id": "asamoah-gyan",
+      "name": "Asamoah Gyan",
+      "year": 1985,
+      "country": "gh",
+      "domain": "sport",
+      "summary": "Footballeur ghanéen.",
+      "source": {
+        "label": "Wikipédia : Asamoah Gyan",
+        "url": "https://fr.wikipedia.org/wiki/Asamoah_Gyan"
+      }
+    },
+    {
+      "id": "marouane-fellaini",
+      "name": "Marouane Fellaini",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Marouane Fellaini",
+        "url": "https://fr.wikipedia.org/wiki/Marouane_Fellaini"
+      }
+    },
+    {
+      "id": "chris-smalling",
+      "name": "Chris Smalling",
+      "year": 1989,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Chris Smalling",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Smalling"
+      }
+    }
+  ]
+}

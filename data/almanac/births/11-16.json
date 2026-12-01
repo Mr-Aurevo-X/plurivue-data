@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-16",
+  "people": [
+    {
+      "id": "jose-saramago",
+      "name": "José Saramago",
+      "year": 1922,
+      "country": "pt",
+      "domain": "societe",
+      "summary": "Écrivain et journaliste portugais, prix Nobel de littérature en 1998.",
+      "source": {
+        "label": "Wikipédia : José Saramago",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Saramago"
+      }
+    },
+    {
+      "id": "chinua-achebe",
+      "name": "Chinua Achebe",
+      "year": 1930,
+      "country": "ng",
+      "domain": "culture",
+      "summary": "Romancier et poète nigérian.",
+      "source": {
+        "label": "Wikipédia : Chinua Achebe",
+        "url": "https://fr.wikipedia.org/wiki/Chinua_Achebe"
+      }
+    },
+    {
+      "id": "sanna-marin",
+      "name": "Sanna Marin",
+      "year": 1985,
+      "country": "fi",
+      "domain": "politique",
+      "summary": "Femme politique finlandaise, ancienne première ministre de la Finlande (2019-2023).",
+      "source": {
+        "label": "Wikipédia : Sanna Marin",
+        "url": "https://fr.wikipedia.org/wiki/Sanna_Marin"
+      }
+    },
+    {
+      "id": "paul-scholes",
+      "name": "Paul Scholes",
+      "year": 1974,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Paul Scholes",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Scholes"
+      }
+    },
+    {
+      "id": "shigeru-miyamoto",
+      "name": "Shigeru Miyamoto",
+      "year": 1952,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Concepteur de jeux vidéo japonais.",
+      "source": {
+        "label": "Wikipédia : Shigeru Miyamoto",
+        "url": "https://fr.wikipedia.org/wiki/Shigeru_Miyamoto"
+      }
+    },
+    {
+      "id": "robert-nozick",
+      "name": "Robert Nozick",
+      "year": 1938,
+      "country": "us",
+      "domain": "education",
+      "summary": "Philosophe américain.",
+      "source": {
+        "label": "Wikipédia : Robert Nozick",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Nozick"
+      }
+    },
+    {
+      "id": "nnamdi-azikiwe",
+      "name": "Nnamdi Azikiwe",
+      "year": 1904,
+      "country": "ng",
+      "domain": "politique",
+      "summary": "Homme politique et journaliste nigérian, président du Nigeria de 1963 à 1966.",
+      "source": {
+        "label": "Wikipédia : Nnamdi Azikiwe",
+        "url": "https://fr.wikipedia.org/wiki/Nnamdi_Azikiwe"
+      }
+    },
+    {
+      "id": "diana-krall",
+      "name": "Diana Krall",
+      "year": 1964,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Diana Krall",
+        "url": "https://fr.wikipedia.org/wiki/Diana_Krall"
+      }
+    },
+    {
+      "id": "toto-riina",
+      "name": "Toto Riina",
+      "year": 1930,
+      "country": "it",
+      "domain": "societe",
+      "summary": "Mafieux sicilien.",
+      "source": {
+        "label": "Wikipédia : Salvatore Riina",
+        "url": "https://fr.wikipedia.org/wiki/Salvatore_Riina"
+      }
+    },
+    {
+      "id": "valeria-bruni-tedeschi",
+      "name": "Valeria Bruni Tedeschi",
+      "year": 1964,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice, scénariste et réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Valeria Bruni Tedeschi",
+        "url": "https://fr.wikipedia.org/wiki/Valeria_Bruni_Tedeschi"
+      }
+    },
+    {
+      "id": "henri-charriere",
+      "name": "Henri Charrière",
+      "year": 1906,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Bagnard et écrivain.",
+      "source": {
+        "label": "Wikipédia : Henri Charrière",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Charri%C3%A8re"
+      }
+    },
+    {
+      "id": "lisa-bonet",
+      "name": "Lisa Bonet",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et réalisatrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lisa Bonet",
+        "url": "https://fr.wikipedia.org/wiki/Lisa_Bonet"
+      }
+    },
+    {
+      "id": "amar-e-stoudemire",
+      "name": "Amar'e Stoudemire",
+      "year": 1982,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Amar'e Stoudemire",
+        "url": "https://fr.wikipedia.org/wiki/Amar'e_Stoudemire"
+      }
+    },
+    {
+      "id": "mustapha-hadji",
+      "name": "Mustapha Hadji",
+      "year": 1971,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur marocain.",
+      "source": {
+        "label": "Wikipédia : Mustapha Hadji",
+        "url": "https://fr.wikipedia.org/wiki/Mustapha_Hadji"
+      }
+    },
+    {
+      "id": "s-ur-emmanuelle",
+      "name": "Sœur Emmanuelle",
+      "year": 1908,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Religieuse belge francophone.",
+      "source": {
+        "label": "Wikipédia : Sœur Emmanuelle",
+        "url": "https://fr.wikipedia.org/wiki/S%C5%93ur_Emmanuelle"
+      }
+    }
+  ]
+}

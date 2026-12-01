@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-17",
+  "people": [
+    {
+      "id": "martin-scorsese",
+      "name": "Martin Scorsese",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Martin Scorsese",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Scorsese"
+      }
+    },
+    {
+      "id": "eugene-wigner",
+      "name": "Eugène Wigner",
+      "year": 1902,
+      "country": "us",
+      "domain": "science",
+      "summary": "Mathématicien américain, prix Nobel de physique en 1963.",
+      "source": {
+        "label": "Wikipédia : Eugene Wigner",
+        "url": "https://fr.wikipedia.org/wiki/Eugene_Wigner"
+      }
+    },
+    {
+      "id": "rachel-mcadams",
+      "name": "Rachel McAdams",
+      "year": 1978,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Rachel McAdams",
+        "url": "https://fr.wikipedia.org/wiki/Rachel_McAdams"
+      }
+    },
+    {
+      "id": "danny-devito",
+      "name": "Danny DeVito",
+      "year": 1944,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Danny DeVito",
+        "url": "https://fr.wikipedia.org/wiki/Danny_DeVito"
+      }
+    },
+    {
+      "id": "abdelmadjid-tebboune",
+      "name": "Abdelmadjid Tebboune",
+      "year": 1945,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme politique algérien, président de la république depuis fin 2019.",
+      "source": {
+        "label": "Wikipédia : Abdelmadjid Tebboune",
+        "url": "https://fr.wikipedia.org/wiki/Abdelmadjid_Tebboune"
+      }
+    },
+    {
+      "id": "sophie-marceau",
+      "name": "Sophie Marceau",
+      "year": 1966,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Sophie Marceau",
+        "url": "https://fr.wikipedia.org/wiki/Sophie_Marceau"
+      }
+    },
+    {
+      "id": "nani",
+      "name": "Nani",
+      "year": 1986,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur international portugais.",
+      "source": {
+        "label": "Wikipédia : Nani",
+        "url": "https://fr.wikipedia.org/wiki/Nani"
+      }
+    },
+    {
+      "id": "rock-hudson",
+      "name": "Rock Hudson",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Rock Hudson",
+        "url": "https://fr.wikipedia.org/wiki/Rock_Hudson"
+      }
+    },
+    {
+      "id": "soichiro-honda",
+      "name": "Soichiro Honda",
+      "year": 1906,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Ingénieur et industriel japonais.",
+      "source": {
+        "label": "Wikipédia : Soichiro Honda",
+        "url": "https://fr.wikipedia.org/wiki/Soichiro_Honda"
+      }
+    },
+    {
+      "id": "rem-koolhaas",
+      "name": "Rem Koolhaas",
+      "year": 1944,
+      "country": "nl",
+      "domain": "culture",
+      "summary": "Architecte et urbaniste néerlandais.",
+      "source": {
+        "label": "Wikipédia : Rem Koolhaas",
+        "url": "https://fr.wikipedia.org/wiki/Rem_Koolhaas"
+      }
+    },
+    {
+      "id": "astrid-de-suede",
+      "name": "Astrid de Suède",
+      "year": 1905,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Reine des Belges.",
+      "source": {
+        "label": "Wikipédia : Astrid de Suède",
+        "url": "https://fr.wikipedia.org/wiki/Astrid_de_Su%C3%A8de"
+      }
+    },
+    {
+      "id": "pierre-nora",
+      "name": "Pierre Nora",
+      "year": 1931,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Historien français.",
+      "source": {
+        "label": "Wikipédia : Pierre Nora",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Nora"
+      }
+    },
+    {
+      "id": "kang-kek-ieu",
+      "name": "Kang Kek Ieu",
+      "year": 1942,
+      "country": "kh",
+      "domain": "politique",
+      "summary": "Khmer rouge, tortionnaire et criminel de guerre cambodgien responsable de prison et de la police politique).",
+      "source": {
+        "label": "Wikipédia : Kang Kek Ieu",
+        "url": "https://fr.wikipedia.org/wiki/Kang_Kek_Ieu"
+      }
+    },
+    {
+      "id": "elise-mertens",
+      "name": "Elise Mertens",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Elise Mertens",
+        "url": "https://fr.wikipedia.org/wiki/Elise_Mertens"
+      }
+    },
+    {
+      "id": "jean-michel-saive",
+      "name": "Jean-Michel Saive",
+      "year": 1969,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pongiste belge.",
+      "source": {
+        "label": "Wikipédia : Jean-Michel Saive",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Michel_Saive"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-12",
+  "people": [
+    {
+      "id": "grace-kelly",
+      "name": "Grace Kelly",
+      "year": 1929,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Actrice américaine puis princesse de Monaco.",
+      "source": {
+        "label": "Wikipédia : Grace Kelly",
+        "url": "https://fr.wikipedia.org/wiki/Grace_Kelly"
+      }
+    },
+    {
+      "id": "anne-hathaway",
+      "name": "Anne Hathaway",
+      "year": 1982,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Anne Hathaway",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Hathaway"
+      }
+    },
+    {
+      "id": "charles-manson",
+      "name": "Charles Manson",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Criminel américain.",
+      "source": {
+        "label": "Wikipédia : Charles Manson",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Manson"
+      }
+    },
+    {
+      "id": "nadia-comaneci",
+      "name": "Nadia Comăneci",
+      "year": 1961,
+      "country": "ro",
+      "domain": "sport",
+      "summary": "Gymnaste roumaine, quintuple championne olympique.",
+      "source": {
+        "label": "Wikipédia : Nadia Comăneci",
+        "url": "https://fr.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+      }
+    },
+    {
+      "id": "ryan-gosling",
+      "name": "Ryan Gosling",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Ryan Gosling",
+        "url": "https://fr.wikipedia.org/wiki/Ryan_Gosling"
+      }
+    },
+    {
+      "id": "roland-barthes",
+      "name": "Roland Barthes",
+      "year": 1915,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain et sémiologue français.",
+      "source": {
+        "label": "Wikipédia : Roland Barthes",
+        "url": "https://fr.wikipedia.org/wiki/Roland_Barthes"
+      }
+    },
+    {
+      "id": "neil-young",
+      "name": "Neil Young",
+      "year": 1945,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur canadien.",
+      "source": {
+        "label": "Wikipédia : Neil Young",
+        "url": "https://fr.wikipedia.org/wiki/Neil_Young"
+      }
+    },
+    {
+      "id": "jalal-talabani",
+      "name": "Jalal Talabani",
+      "year": 1933,
+      "country": "iq",
+      "domain": "politique",
+      "summary": "Homme politique kurdo-irakien, président de la République irakienne de 2005 à 2014.",
+      "source": {
+        "label": "Wikipédia : Jalal Talabani",
+        "url": "https://fr.wikipedia.org/wiki/Jalal_Talabani"
+      }
+    },
+    {
+      "id": "hiroshi-kiyotake",
+      "name": "Hiroshi Kiyotake",
+      "year": 1989,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Hiroshi Kiyotake",
+        "url": "https://fr.wikipedia.org/wiki/Hiroshi_Kiyotake"
+      }
+    },
+    {
+      "id": "jules-kounde",
+      "name": "Jules Koundé",
+      "year": 1998,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Jules Koundé",
+        "url": "https://fr.wikipedia.org/wiki/Jules_Kound%C3%A9"
+      }
+    },
+    {
+      "id": "russell-westbrook",
+      "name": "Russell Westbrook",
+      "year": 1988,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Russell Westbrook",
+        "url": "https://fr.wikipedia.org/wiki/Russell_Westbrook"
+      }
+    },
+    {
+      "id": "ignazio-abate",
+      "name": "Ignazio Abate",
+      "year": 1986,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Ignazio Abate",
+        "url": "https://fr.wikipedia.org/wiki/Ignazio_Abate"
+      }
+    },
+    {
+      "id": "edward-schillebeeckx",
+      "name": "Edward Schillebeeckx",
+      "year": 1914,
+      "country": "be",
+      "domain": "education",
+      "summary": "Prêtre dominicain et théologien catholique belge.",
+      "source": {
+        "label": "Wikipédia : Edward Schillebeeckx",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Schillebeeckx"
+      }
+    },
+    {
+      "id": "maurane",
+      "name": "Maurane",
+      "year": 1960,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Maurane",
+        "url": "https://fr.wikipedia.org/wiki/Maurane"
+      }
+    },
+    {
+      "id": "gijs-van-hoecke",
+      "name": "Gijs Van Hoecke",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Gijs Van Hoecke",
+        "url": "https://fr.wikipedia.org/wiki/Gijs_Van_Hoecke"
+      }
+    }
+  ]
+}

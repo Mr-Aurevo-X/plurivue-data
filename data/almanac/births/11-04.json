@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "11-04",
+  "people": [
+    {
+      "id": "laura-bush",
+      "name": "Laura Bush",
+      "year": 1946,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Un temps première dame des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Laura Bush",
+        "url": "https://fr.wikipedia.org/wiki/Laura_Bush"
+      }
+    },
+    {
+      "id": "matthew-mcconaughey",
+      "name": "Matthew McConaughey",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Matthew McConaughey",
+        "url": "https://fr.wikipedia.org/wiki/Matthew_McConaughey"
+      }
+    },
+    {
+      "id": "traian-basescu",
+      "name": "Traian Băsescu",
+      "year": 1951,
+      "country": "ro",
+      "domain": "politique",
+      "summary": "Chef d'État roumain.",
+      "source": {
+        "label": "Wikipédia : Traian Băsescu",
+        "url": "https://fr.wikipedia.org/wiki/Traian_B%C4%83sescu"
+      }
+    },
+    {
+      "id": "luis-figo",
+      "name": "Luís Figo",
+      "year": 1972,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur portugais.",
+      "source": {
+        "label": "Wikipédia : Luís Figo",
+        "url": "https://fr.wikipedia.org/wiki/Lu%C3%ADs_Figo"
+      }
+    },
+    {
+      "id": "amadou-toumani-toure",
+      "name": "Amadou Toumani Touré",
+      "year": 1948,
+      "country": "ml",
+      "domain": "politique",
+      "summary": "Chef d'État malien.",
+      "source": {
+        "label": "Wikipédia : Amadou Toumani Touré",
+        "url": "https://fr.wikipedia.org/wiki/Amadou_Toumani_Tour%C3%A9"
+      }
+    },
+    {
+      "id": "walter-cronkite",
+      "name": "Walter Cronkite",
+      "year": 1916,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste américain.",
+      "source": {
+        "label": "Wikipédia : Walter Cronkite",
+        "url": "https://fr.wikipedia.org/wiki/Walter_Cronkite"
+      }
+    },
+    {
+      "id": "thomas-klestil",
+      "name": "Thomas Klestil",
+      "year": 1932,
+      "country": "at",
+      "domain": "politique",
+      "summary": "Chef d'État autrichien.",
+      "source": {
+        "label": "Wikipédia : Thomas Klestil",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Klestil"
+      }
+    },
+    {
+      "id": "art-carney",
+      "name": "Art Carney",
+      "year": 1918,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Art Carney",
+        "url": "https://fr.wikipedia.org/wiki/Art_Carney"
+      }
+    },
+    {
+      "id": "shakuntala-devi",
+      "name": "Shakuntala Devi",
+      "year": 1929,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Calculateur prodige.",
+      "source": {
+        "label": "Wikipédia : Shakuntala Devi",
+        "url": "https://fr.wikipedia.org/wiki/Shakuntala_Devi"
+      }
+    },
+    {
+      "id": "ruth-handler",
+      "name": "Ruth Handler",
+      "year": 1916,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Femme d’affaires américaine, créatrice de la poupée Barbie.",
+      "source": {
+        "label": "Wikipédia : Ruth Handler",
+        "url": "https://fr.wikipedia.org/wiki/Ruth_Handler"
+      }
+    },
+    {
+      "id": "didier-ratsiraka",
+      "name": "Didier Ratsiraka",
+      "year": 1936,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Chef d'État malgache.",
+      "source": {
+        "label": "Wikipédia : Didier Ratsiraka",
+        "url": "https://fr.wikipedia.org/wiki/Didier_Ratsiraka"
+      }
+    },
+    {
+      "id": "t-o-p",
+      "name": "T.O.P.",
+      "year": 1987,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "T. O. P (Choi Seung-hyun dit), chanteur et acteur sud-coréen du groupe BIGBANG.",
+      "source": {
+        "label": "Wikipédia : T.O.P",
+        "url": "https://fr.wikipedia.org/wiki/T.O.P"
+      }
+    },
+    {
+      "id": "kamila-skolimowska",
+      "name": "Kamila Skolimowska",
+      "year": 1982,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Athlète polonaise, championne olympique du lancer du marteau.",
+      "source": {
+        "label": "Wikipédia : Kamila Skolimowska",
+        "url": "https://fr.wikipedia.org/wiki/Kamila_Skolimowska"
+      }
+    },
+    {
+      "id": "marlene-jobert",
+      "name": "Marlène Jobert",
+      "year": 1940,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice puis conteuse française pour enfants.",
+      "source": {
+        "label": "Wikipédia : Marlène Jobert",
+        "url": "https://fr.wikipedia.org/wiki/Marl%C3%A8ne_Jobert"
+      }
+    },
+    {
+      "id": "dirk-demol",
+      "name": "Dirk Demol",
+      "year": 1959,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge et directeur sportif.",
+      "source": {
+        "label": "Wikipédia : Dirk Demol",
+        "url": "https://fr.wikipedia.org/wiki/Dirk_Demol"
+      }
+    }
+  ]
+}

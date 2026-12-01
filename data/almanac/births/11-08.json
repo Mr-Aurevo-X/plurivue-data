@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "11-08",
+  "people": [
+    {
+      "id": "alain-delon",
+      "name": "Alain Delon",
+      "year": 1935,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Alain Delon",
+        "url": "https://fr.wikipedia.org/wiki/Alain_Delon"
+      }
+    },
+    {
+      "id": "kazuo-ishiguro",
+      "name": "Kazuo Ishiguro",
+      "year": 1954,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Kazuo Ishiguro",
+        "url": "https://fr.wikipedia.org/wiki/Kazuo_Ishiguro"
+      }
+    },
+    {
+      "id": "margaret-mitchell",
+      "name": "Margaret Mitchell",
+      "year": 1900,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancière américaine.",
+      "source": {
+        "label": "Wikipédia : Margaret Mitchell",
+        "url": "https://fr.wikipedia.org/wiki/Margaret_Mitchell"
+      }
+    },
+    {
+      "id": "aaron-swartz",
+      "name": "Aaron Swartz",
+      "year": 1986,
+      "country": "us",
+      "domain": "science",
+      "summary": "Informaticien américain et militant de l'Internet.",
+      "source": {
+        "label": "Wikipédia : Aaron Swartz",
+        "url": "https://fr.wikipedia.org/wiki/Aaron_Swartz"
+      }
+    },
+    {
+      "id": "jack-kilby",
+      "name": "Jack Kilby",
+      "year": 1923,
+      "country": "us",
+      "domain": "science",
+      "summary": "Ingénieur en électronique américain.",
+      "source": {
+        "label": "Wikipédia : Jack Kilby",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Kilby"
+      }
+    },
+    {
+      "id": "christiaan-barnard",
+      "name": "Christiaan Barnard",
+      "year": 1922,
+      "country": "za",
+      "domain": "sante",
+      "summary": "Médecin sud-africain.",
+      "source": {
+        "label": "Wikipédia : Christiaan Barnard",
+        "url": "https://fr.wikipedia.org/wiki/Christiaan_Barnard"
+      }
+    },
+    {
+      "id": "masashi-kishimoto",
+      "name": "Masashi Kishimoto",
+      "year": 1974,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Mangaka japonais.",
+      "source": {
+        "label": "Wikipédia : Masashi Kishimoto",
+        "url": "https://fr.wikipedia.org/wiki/Masashi_Kishimoto"
+      }
+    },
+    {
+      "id": "gordon-ramsay",
+      "name": "Gordon Ramsay",
+      "year": 1966,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chef cuisinier et restaurateur écossais.",
+      "source": {
+        "label": "Wikipédia : Gordon Ramsay",
+        "url": "https://fr.wikipedia.org/wiki/Gordon_Ramsay"
+      }
+    },
+    {
+      "id": "virna-lisi",
+      "name": "Virna Lisi",
+      "year": 1936,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice italienne.",
+      "source": {
+        "label": "Wikipédia : Virna Lisi",
+        "url": "https://fr.wikipedia.org/wiki/Virna_Lisi"
+      }
+    },
+    {
+      "id": "blanka-vlasic",
+      "name": "Blanka Vlašić",
+      "year": 1983,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Athlète croate.",
+      "source": {
+        "label": "Wikipédia : Blanka Vlašić",
+        "url": "https://fr.wikipedia.org/wiki/Blanka_Vla%C5%A1i%C4%87"
+      }
+    },
+    {
+      "id": "jose-manuel-pinto",
+      "name": "José Manuel Pinto",
+      "year": 1975,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : José Manuel Pinto",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Manuel_Pinto"
+      }
+    },
+    {
+      "id": "morgan-schneiderlin",
+      "name": "Morgan Schneiderlin",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Morgan Schneiderlin",
+        "url": "https://fr.wikipedia.org/wiki/Morgan_Schneiderlin"
+      }
+    },
+    {
+      "id": "louise-de-wessex",
+      "name": "Louise de Wessex",
+      "year": 2003,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Princesse britannique.",
+      "source": {
+        "label": "Wikipédia : Louise Mountbatten-Windsor",
+        "url": "https://fr.wikipedia.org/wiki/Louise_Mountbatten-Windsor"
+      }
+    },
+    {
+      "id": "rene-ledent",
+      "name": "René Ledent",
+      "year": 1907,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : René Ledent",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Ledent"
+      }
+    }
+  ]
+}
