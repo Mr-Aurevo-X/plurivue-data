@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1982,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1982",
+  "moments": [
+    {
+      "id": "pouvoirs-speciaux",
+      "date": "1982-02-02",
+      "title": "Pouvoirs spéciaux pour le gouvernement Martens V",
+      "summary": "Le 2 février 1982, le Parlement accorde des pouvoirs spéciaux au gouvernement pour mener par arrêtés royaux une politique de redressement, dont la suspension partielle de l'indexation des salaires.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Encyclopædia Universalis",
+          "language": "fr",
+          "url": "https://www.universalis.fr/evenement/2-9-fevrier-1982-pouvoirs-speciaux-pour-le-gouvernement-martens/"
+        },
+        {
+          "outlet": "Justel, SPF Justice",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/1982/02/02/1982000133/justel"
+        }
+      ]
+    },
+    {
+      "id": "devaluation-1982",
+      "date": "1982-02-22",
+      "title": "Dévaluation du franc belge de 8,5 %",
+      "summary": "Les 21 et 22 février 1982, le franc belge est dévalué de 8,5 % au sein du Système monétaire européen.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Encyclopædia Universalis",
+          "language": "fr",
+          "url": "https://www.universalis.fr/evenement/21-22-fevrier-1982-devaluation-du-franc-belge-et-de-la-couronne-danoise/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-pouvoirs-speciaux-1982",
+      "title": "Loi du 2 février 1982 attribuant certains pouvoirs spéciaux au Roi",
+      "summary": "Autorise le gouvernement à prendre par arrêtés royaux des mesures de redressement économique et financier.",
+      "adopted_on": "1982-02-02",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, SPF Justice",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/1982/02/02/1982000133/justel"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1983",
+      "value": 9858017,
+      "unit": "habitants",
+      "previous": 9854589,
+      "change": 3428,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "devaluation-1982",
+    "pouvoirs-speciaux"
+  ]
+}

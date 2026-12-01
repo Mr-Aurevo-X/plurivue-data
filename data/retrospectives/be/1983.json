@@ -1,0 +1,69 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1983,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1983",
+  "moments": [
+    {
+      "id": "greve-services-publics",
+      "date": "1983-09-09",
+      "title": "Grande grève des services publics",
+      "summary": "Du 9 au 23 septembre 1983, partie des cheminots de Charleroi, une grève contre les mesures d'austérité du budget 1984 s'étend à l'ensemble des services publics.",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Encyclopædia Universalis",
+          "language": "fr",
+          "url": "https://www.universalis.fr/evenement/9-23-septembre-1983-greve-des-services-publics/"
+        }
+      ]
+    },
+    {
+      "id": "tueurs-nivelles",
+      "date": "1983-09-17",
+      "title": "Tueurs du Brabant : trois morts au Colruyt de Nivelles",
+      "summary": "Le 17 septembre 1983, lors d'une attaque des « tueurs du Brabant » au Colruyt de Nivelles, un gendarme et un couple sont tués. Les tueries de la bande feront 28 morts entre 1982 et 1985.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Tueries_du_Brabant"
+        },
+        {
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/faits/2014/05/16/tueries-du-brabant-rappel-des-faits-hypotheses-et-fantasmes-E6HAHW3R6VBW5M6FCHJRHQPL2I/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1984",
+      "value": 9853023,
+      "unit": "habitants",
+      "previous": 9858017,
+      "change": -4994,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "tueurs-nivelles",
+    "greve-services-publics"
+  ]
+}

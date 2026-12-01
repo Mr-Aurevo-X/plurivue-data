@@ -1,0 +1,69 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1967,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1967",
+  "moments": [
+    {
+      "id": "shape-casteau",
+      "date": "1967-03-31",
+      "title": "Le quartier général militaire de l'OTAN s'installe à Casteau",
+      "summary": "Le 31 mars 1967, après le retrait de la France du commandement militaire intégré de l'OTAN, le SHAPE est officiellement inauguré à Casteau, près de Mons.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "OTAN",
+          "language": "fr",
+          "url": "https://www.nato.int/fr/news-and-events/articles/news/1967/03/31/official-opening-ceremony-of-shape"
+        }
+      ]
+    },
+    {
+      "id": "incendie-innovation",
+      "date": "1967-05-22",
+      "title": "Incendie de l'Innovation : 251 morts",
+      "summary": "Le 22 mai 1967, un incendie ravage le grand magasin À l'Innovation, rue Neuve à Bruxelles. Il fait 251 morts et 62 blessés : c'est l'incendie le plus meurtrier de l'histoire du pays.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/il-y-a-50-ans-un-incendie-detruisait-l-innovation-a-bruxelles-9612192"
+        },
+        {
+          "outlet": "Sécurité civile",
+          "language": "fr",
+          "url": "https://securitecivile.be/fr/actualites/50-ans-apres-lincendie-de-linnovation"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1968",
+      "value": 9605601,
+      "unit": "habitants",
+      "previous": 9556380,
+      "change": 49221,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "incendie-innovation",
+    "shape-casteau"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1989,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1989",
+  "moments": [
+    {
+      "id": "pe-1989",
+      "date": "1989-06-18",
+      "title": "Troisièmes élections directes du Parlement européen",
+      "summary": "Du 15 au 18 juin 1989, les citoyens des douze pays élisent le Parlement européen pour la troisième fois au suffrage direct.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "chute-mur",
+      "date": "1989-11-09",
+      "title": "Chute du mur de Berlin",
+      "summary": "Le 9 novembre 1989, le mur de Berlin tombe et la frontière entre l'Est et l'Ouest s'ouvre pour la première fois en 28 ans. L'Allemagne sera réunifiée en octobre 1990.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1980-89",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_fr"
+        },
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "strasbourg-cig",
+      "date": "1989-12-09",
+      "title": "Strasbourg : feu vert à une conférence sur l'union économique et monétaire",
+      "summary": "Le 9 décembre 1989, le Conseil européen de Strasbourg décide de convoquer une conférence intergouvernementale pour approfondir la construction politique et monétaire européenne.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "pe-1989",
+      "date": "1989-06-18",
+      "kind": "election",
+      "title": "Élections du Parlement européen (15-18 juin 1989)",
+      "summary": "Troisièmes élections du Parlement européen au suffrage universel direct, dans les douze pays membres.",
+      "sources": [
+        {
+          "label": "Union européenne, chronologie de la construction européenne",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "chute-mur",
+    "strasbourg-cig",
+    "pe-1989"
+  ]
+}

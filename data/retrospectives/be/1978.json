@@ -1,0 +1,96 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1978,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1978",
+  "moments": [
+    {
+      "id": "demission-tindemans",
+      "date": "1978-10-11",
+      "title": "Léo Tindemans démissionne",
+      "summary": "Le 11 octobre 1978, face aux oppositions au pacte d'Egmont, Léo Tindemans démissionne.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/l-abc-des-elections-pacte-d-egmont-8129587"
+        },
+        {
+          "outlet": "CRISP, Vocabulaire politique",
+          "language": "fr",
+          "url": "https://www.vocabulairepolitique.be/pacte-degmont/"
+        }
+      ]
+    },
+    {
+      "id": "elections-1978",
+      "date": "1978-12-17",
+      "title": "Élections législatives du 17 décembre 1978",
+      "summary": "Le 17 décembre 1978, le CVP reste le premier parti (57 sièges sur 212).",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/163055"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1979",
+      "value": 9841654,
+      "unit": "habitants",
+      "previous": 9837413,
+      "change": 4241,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "vanden-boeynants-ii",
+      "date": "1978-10-20",
+      "kind": "government",
+      "title": "Gouvernement Vanden Boeynants II",
+      "summary": "Gouvernement de transition du 20 octobre 1978 au 3 avril 1979.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vandenboeynantsii"
+        }
+      ]
+    },
+    {
+      "id": "elections-1978",
+      "date": "1978-12-17",
+      "kind": "election",
+      "title": "Élections législatives du 17 décembre 1978",
+      "summary": "212 sièges ; CVP 57, PSB 31, BSP 26, PSC 25, PVV 22, VU 14.",
+      "sources": [
+        {
+          "label": "Résultats officiels, SPF Intérieur",
+          "url": "https://resultatselection.belgium.be/fr/election-results/163055"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "demission-tindemans",
+    "elections-1978"
+  ]
+}

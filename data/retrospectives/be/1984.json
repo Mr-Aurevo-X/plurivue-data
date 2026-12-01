@@ -1,0 +1,52 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1984,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1984",
+  "moments": [
+    {
+      "id": "ccc",
+      "date": "1984-10-02",
+      "title": "Premier attentat des Cellules communistes combattantes",
+      "summary": "Le 2 octobre 1984, les CCC font exploser une bombe contre les locaux de Litton à Evere. Jusqu'en 1985, le groupe commettra une série d'attentats qui feront deux morts.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/les-ccc-posaient-leur-premiere-bombe-il-y-a-pile-40-ans-a-evere-puis-a-dilbeek-11442406"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/2008/06/06/de-1984-a-1985-2-morts-et-28-attentats-WFF3HE4HQJGT3KV3K5QRXGCDNU/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1985",
+      "value": 9857721,
+      "unit": "habitants",
+      "previous": 9853023,
+      "change": 4698,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "ccc"
+  ]
+}

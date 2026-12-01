@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1971,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1971",
+  "moments": [
+    {
+      "id": "elections-1971",
+      "date": "1971-11-07",
+      "title": "Élections législatives du 7 novembre 1971",
+      "summary": "Le 7 novembre 1971, le CVP reste premier (40 sièges sur 212). Les partis communautaires progressent : la Volksunie obtient 21 sièges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157366"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1972",
+      "value": 9695379,
+      "unit": "habitants",
+      "previous": 9650944,
+      "change": 44435,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-1971",
+      "date": "1971-11-07",
+      "kind": "election",
+      "title": "Élections législatives du 7 novembre 1971",
+      "summary": "212 sièges ; CVP 40, BSP 25, PSB 25, Volksunie 21, PVV 16, PSC 15.",
+      "sources": [
+        {
+          "label": "Résultats officiels, SPF Intérieur",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157366"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1971"
+  ]
+}

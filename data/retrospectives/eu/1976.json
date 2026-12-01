@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1976,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1976",
+  "moments": [
+    {
+      "id": "acte-election-directe",
+      "date": "1976-09-20",
+      "title": "Acte sur l'élection du Parlement européen au suffrage universel direct",
+      "summary": "Le 20 septembre 1976 est adopté l'acte qui prévoit l'élection des membres du Parlement européen au suffrage universel direct, pour un mandat de cinq ans.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A41976X1008%2801%29"
+        },
+        {
+          "outlet": "CVCE (Université du Luxembourg)",
+          "language": "fr",
+          "url": "https://www.cvce.eu/content/publication/2003/1/9/3897868f-a751-4111-a799-e7c1f1811bac/publishable_fr.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "acte-1976",
+      "title": "Acte du 20 septembre 1976 portant élection du Parlement européen au suffrage universel direct",
+      "summary": "Fixe un mandat de cinq ans, une période électorale commune, l'interdiction du double vote et des incompatibilités.",
+      "adopted_on": "1976-09-20",
+      "level": "international",
+      "sources": [
+        {
+          "label": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A41976X1008%2801%29"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "acte-election-directe"
+  ]
+}

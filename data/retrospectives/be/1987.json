@@ -1,0 +1,113 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1987,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1987",
+  "moments": [
+    {
+      "id": "herald-zeebrugge",
+      "date": "1987-03-06",
+      "title": "Naufrage du Herald of Free Enterprise à Zeebrugge : 193 morts",
+      "summary": "Le 6 mars 1987, le ferry Herald of Free Enterprise chavire à la sortie du port de Zeebrugge, ses portes avant restées ouvertes. Le naufrage fait 193 morts.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement britannique, MAIB",
+          "language": "en",
+          "url": "https://www.gov.uk/maib-reports/flooding-and-subsequent-capsize-of-ro-ro-passenger-ferry-herald-of-free-enterprise-off-the-port-of-zeebrugge-belgium-with-loss-of-193-lives"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/herald-of-free-enterprise-il-y-a-30-ans-193-personnes-mourraient-au-large-de-zeebruge-9546611"
+        }
+      ]
+    },
+    {
+      "id": "chute-martens-vi",
+      "date": "1987-10-19",
+      "title": "Les Fourons font tomber le gouvernement Martens VI",
+      "summary": "Le 19 octobre 1987, faute de compromis sur le cas de José Happart, le Roi accepte la démission du gouvernement Martens VI.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Los Angeles Times",
+          "language": "en",
+          "url": "https://www.latimes.com/archives/la-xpm-1987-10-20-mn-14726-story.html"
+        }
+      ]
+    },
+    {
+      "id": "elections-1987",
+      "date": "1987-12-13",
+      "title": "Élections législatives du 13 décembre 1987",
+      "summary": "Le 13 décembre 1987, le PS progresse à 40 sièges sur 212 ; le CVP reste premier avec 43 sièges.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/154962"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1988",
+      "value": 9875716,
+      "unit": "habitants",
+      "previous": 9864751,
+      "change": 10965,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "martens-vii",
+      "date": "1987-10-21",
+      "kind": "government",
+      "title": "Gouvernement Martens VII",
+      "summary": "Gouvernement de transition du 21 octobre 1987 au 9 mai 1988.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/martensvii"
+        }
+      ]
+    },
+    {
+      "id": "elections-1987",
+      "date": "1987-12-13",
+      "kind": "election",
+      "title": "Élections législatives du 13 décembre 1987",
+      "summary": "212 sièges ; CVP 43, PS 40, SP 32, PVV 25, PRL 23, VU 16.",
+      "sources": [
+        {
+          "label": "Résultats officiels, SPF Intérieur",
+          "url": "https://resultatselection.belgium.be/fr/election-results/154962"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "herald-zeebrugge",
+    "chute-martens-vi",
+    "elections-1987"
+  ]
+}

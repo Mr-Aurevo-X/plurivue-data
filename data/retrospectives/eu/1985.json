@@ -1,0 +1,98 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1985,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1985",
+  "moments": [
+    {
+      "id": "delors",
+      "date": "1985-01-07",
+      "title": "Jacques Delors prend la tête de la Commission",
+      "summary": "Le 7 janvier 1985, le Français Jacques Delors devient président de la Commission européenne, poste qu'il occupera jusqu'en 1995.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "adhesion-espagne-portugal-signee",
+      "date": "1985-06-12",
+      "title": "Signature de l'adhésion de l'Espagne et du Portugal",
+      "summary": "Le 12 juin 1985, l'Espagne et le Portugal signent leurs actes d'adhésion.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "accord-schengen",
+      "date": "1985-06-14",
+      "title": "Signature de l'accord de Schengen",
+      "summary": "Le 14 juin 1985, la Belgique, la France, l'Allemagne, le Luxembourg et les Pays-Bas signent à Schengen un accord pour supprimer progressivement les contrôles à leurs frontières communes.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "EUR-Lex",
+          "language": "fr",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/glossary/schengen-agreement-and-convention.html"
+        }
+      ]
+    },
+    {
+      "id": "conseil-luxembourg-1985",
+      "date": "1985-12-04",
+      "title": "Accord sur l'Acte unique européen",
+      "summary": "Du 2 au 4 décembre 1985, au Conseil européen de Luxembourg, les Dix s'accordent pour réviser le traité de Rome par un « Acte unique européen » qui prévoit le marché unique avant 1993.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "commission-delors",
+      "date": "1985-01-07",
+      "kind": "government",
+      "title": "Jacques Delors président de la Commission",
+      "summary": "Le Français Jacques Delors préside la Commission européenne de janvier 1985 à 1995.",
+      "sources": [
+        {
+          "label": "Union européenne, chronologie de la construction européenne",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "conseil-luxembourg-1985",
+    "accord-schengen",
+    "delors"
+  ]
+}

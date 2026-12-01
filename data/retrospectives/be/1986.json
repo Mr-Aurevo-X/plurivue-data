@@ -1,0 +1,47 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1986,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1986",
+  "moments": [
+    {
+      "id": "carrousel-fouronnais",
+      "date": "1986-09-30",
+      "title": "Début du « carrousel fouronnais »",
+      "summary": "À partir du 30 septembre 1986, la nomination du francophone José Happart comme bourgmestre des Fourons est contestée faute de connaissance du néerlandais ; il sera sans cesse réélu premier échevin. La crise fera tomber le gouvernement en 1987.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Connaître la Wallonie",
+          "language": "fr",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/30-septembre-1986-debut-du-carrousel-fouronnais"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1987",
+      "value": 9864751,
+      "unit": "habitants",
+      "previous": 9858895,
+      "change": 5856,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "carrousel-fouronnais"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1972,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1972",
+  "moments": [
+    {
+      "id": "eyskens-v",
+      "date": "1972-01-21",
+      "title": "Gouvernement Gaston Eyskens V",
+      "summary": "Le 21 janvier 1972, Gaston Eyskens forme son cinquième gouvernement, qui durera un an.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/eyskensgastonv"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1973",
+      "value": 9726850,
+      "unit": "habitants",
+      "previous": 9695379,
+      "change": 31471,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "eyskens-v",
+      "date": "1972-01-21",
+      "kind": "government",
+      "title": "Gouvernement Gaston Eyskens V",
+      "summary": "En fonction du 21 janvier 1972 au 26 janvier 1973.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/eyskensgastonv"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "eyskens-v"
+  ]
+}

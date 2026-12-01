@@ -1,0 +1,75 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1986,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1986",
+  "moments": [
+    {
+      "id": "espagne-portugal",
+      "date": "1986-01-01",
+      "title": "L'Espagne et le Portugal rejoignent les Communautés",
+      "summary": "Le 1er janvier 1986, l'Espagne et le Portugal adhèrent aux Communautés européennes, qui comptent désormais douze membres.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1980-89",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_fr"
+        },
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "acte-unique",
+      "date": "1986-02-17",
+      "title": "Signature de l'Acte unique européen",
+      "summary": "Les 17 et 28 février 1986, l'Acte unique européen est signé à Luxembourg et à La Haye. Il ouvre la voie au marché unique et entre en vigueur le 1er juillet 1987.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 1980-89",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "acte-unique",
+      "title": "Acte unique européen",
+      "summary": "Révise les traités pour achever le marché intérieur avant 1993 et étendre le vote à la majorité qualifiée. En vigueur le 1er juillet 1987.",
+      "adopted_on": "1986-02-17",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Union européenne, chronologie de la construction européenne",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "espagne-portugal",
+    "acte-unique"
+  ]
+}

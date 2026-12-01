@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1973,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1973",
+  "moments": [
+    {
+      "id": "premier-elargissement",
+      "date": "1973-01-01",
+      "title": "Premier élargissement : de 6 à 9 membres",
+      "summary": "Le 1er janvier 1973, le Danemark, l'Irlande et le Royaume-Uni rejoignent les Communautés européennes, qui comptent désormais neuf membres.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1970-79",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_fr"
+        },
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "choc-petrolier",
+      "date": "1973-10-17",
+      "title": "La crise pétrolière frappe l'Europe",
+      "summary": "Après la guerre israélo-arabe d'octobre 1973, les pays producteurs du Moyen-Orient imposent de fortes hausses de prix et des restrictions de livraisons de pétrole, qui plongent l'Europe dans la crise.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1970-79",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "premier-elargissement",
+    "choc-petrolier"
+  ]
+}

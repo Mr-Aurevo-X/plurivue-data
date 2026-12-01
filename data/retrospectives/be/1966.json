@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1966,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1966",
+  "moments": [
+    {
+      "id": "zwartberg",
+      "date": "1966-01-31",
+      "title": "Fermeture de la mine de Zwartberg : deux morts à Genk",
+      "summary": "Le 31 janvier 1966, des mineurs en grève contre la fermeture du charbonnage de Zwartberg affrontent la police à Genk. Deux hommes, Jan Latos et Valère Sclep, sont tués.",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/01/28/60-jaar-geleden-2-doden-bij-opstand-tegen-sluiting-mijn-zwartber/"
+        },
+        {
+          "outlet": "Nieuwe Encyclopedie van de Vlaamse Beweging",
+          "language": "nl",
+          "url": "https://tekst.devb.be/nevb/005580.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vanden-boeynants-i",
+      "date": "1966-03-19",
+      "title": "Gouvernement Vanden Boeynants I",
+      "summary": "Le 19 mars 1966, Paul Vanden Boeynants (PSC) forme un gouvernement social-chrétien et libéral.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vandenboeynantsi"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1967",
+      "value": 9556380,
+      "unit": "habitants",
+      "previous": 9499234,
+      "change": 57146,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "vanden-boeynants-i",
+      "date": "1966-03-19",
+      "kind": "government",
+      "title": "Gouvernement Vanden Boeynants I",
+      "summary": "En fonction du 19 mars 1966 au 17 juin 1968.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vandenboeynantsi"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "zwartberg",
+    "vanden-boeynants-i"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1980,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1980",
+  "moments": [
+    {
+      "id": "loi-speciale-1980",
+      "date": "1980-08-08",
+      "title": "Deuxième réforme de l'État : naissance des Régions wallonne et flamande",
+      "summary": "La loi spéciale du 8 août 1980 crée officiellement la Région wallonne et la Région flamande, avec leur parlement et leur gouvernement. En Flandre, Région et Communauté fusionnent leurs organes.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium.be",
+          "language": "fr",
+          "url": "https://www.belgium.be/fr/la_belgique/connaitre_le_pays/histoire/la_belgique_a_partir_de_1830/constitution_de_l_etat_federal/premiere_et_deuxieme_reformes_de_l_etat"
+        },
+        {
+          "outlet": "Connaître la Wallonie",
+          "language": "fr",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/creation-de-la-wallonie"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-speciale-1980",
+      "title": "Loi spéciale de réformes institutionnelles du 8 août 1980",
+      "summary": "Organise les Communautés et crée les Régions wallonne et flamande.",
+      "adopted_on": "1980-08-08",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, SPF Justice",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/1980/08/08/1980080801/justel"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1981",
+      "value": 9863374,
+      "unit": "habitants",
+      "previous": 9855110,
+      "change": 8264,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "martens-iv",
+      "date": "1980-10-22",
+      "kind": "government",
+      "title": "Gouvernement Martens IV",
+      "summary": "En fonction du 22 octobre 1980 au 6 avril 1981.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/martensiv"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "loi-speciale-1980"
+  ]
+}

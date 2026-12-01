@@ -1,0 +1,66 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1970,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1970",
+  "moments": [
+    {
+      "id": "premiere-reforme",
+      "date": "1970-12-24",
+      "title": "Première réforme de l'État : communautés culturelles et régions",
+      "summary": "La révision constitutionnelle du 24 décembre 1970 crée trois communautés culturelles et inscrit trois régions (wallonne, flamande et bruxelloise) dans la Constitution, dont les compétences seront fixées par une loi spéciale.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium.be",
+          "language": "fr",
+          "url": "https://www.belgium.be/fr/la_belgique/connaitre_le_pays/histoire/la_belgique_a_partir_de_1830/constitution_de_l_etat_federal/premiere_et_deuxieme_reformes_de_l_etat"
+        },
+        {
+          "outlet": "La Constitution belge",
+          "language": "fr",
+          "url": "https://www.laconstitution.be/fr/texte/1970-12-24"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "revision-1970",
+      "title": "Révision constitutionnelle du 24 décembre 1970",
+      "summary": "Crée les communautés culturelles et l'article 107 quater sur les régions.",
+      "adopted_on": "1970-12-24",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Belgium.be",
+          "url": "https://www.belgium.be/fr/la_belgique/connaitre_le_pays/histoire/la_belgique_a_partir_de_1830/constitution_de_l_etat_federal/premiere_et_deuxieme_reformes_de_l_etat"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1971",
+      "value": 9650944,
+      "unit": "habitants",
+      "previous": 9660154,
+      "change": -9210,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "premiere-reforme"
+  ]
+}

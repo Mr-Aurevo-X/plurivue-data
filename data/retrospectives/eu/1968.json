@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1968,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1968",
+  "moments": [
+    {
+      "id": "union-douaniere",
+      "date": "1968-07-01",
+      "title": "Naissance de l'union douanière",
+      "summary": "Le 1er juillet 1968, avec un an et demi d'avance, les Six suppriment les derniers droits de douane entre eux sur les produits industriels et appliquent un tarif extérieur commun.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1960-69",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1960-69_fr"
+        },
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "mai-68-prague",
+      "date": "1968-08-21",
+      "title": "Mai 68 et écrasement du printemps de Prague",
+      "summary": "En mai 1968, la révolte d'étudiants et de travailleurs ébranle la France. En août, les chars soviétiques écrasent le « printemps de Prague » en Tchécoslovaquie.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1960-69",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1960-69_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "union-douaniere",
+    "mai-68-prague"
+  ]
+}

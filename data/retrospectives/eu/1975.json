@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1975,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1975",
+  "moments": [
+    {
+      "id": "lome-i",
+      "date": "1975-02-28",
+      "title": "Convention de Lomé avec 46 pays d'Afrique, des Caraïbes et du Pacifique",
+      "summary": "Le 28 février 1975, la CEE signe à Lomé une convention de coopération et de commerce avec quarante-six États d'Afrique, des Caraïbes et du Pacifique.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "cour-des-comptes",
+      "date": "1975-07-22",
+      "title": "Traité créant la Cour des comptes européenne",
+      "summary": "Le 22 juillet 1975 est signé le traité qui renforce les pouvoirs budgétaires du Parlement européen et crée la Cour des comptes européenne. Il entre en vigueur le 1er juin 1977.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "lome-i",
+    "cour-des-comptes"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1969,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1969",
+  "moments": [
+    {
+      "id": "merckx-tour",
+      "date": "1969-07-20",
+      "title": "Eddy Merckx remporte son premier Tour de France",
+      "summary": "Le 20 juillet 1969, Eddy Merckx gagne le Tour de France avec près de 18 minutes d'avance, ainsi que les classements par points et de la montagne. Il est le premier Belge vainqueur depuis 30 ans.",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "The New York Times",
+          "language": "en",
+          "url": "https://www.nytimes.com/1969/07/21/archives/merckx-takes-56th-tour-de-france-cyclist-first-belgian-in-30-years.html"
+        },
+        {
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/replay-radio/la-vie-en-jaune/la-vie-en-jaune-tour-de-france-1969-eddy-merckx-un-maillot-jaune-sur-la-lune_3517507.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1970",
+      "value": 9660154,
+      "unit": "habitants",
+      "previous": 9631910,
+      "change": 28244,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "merckx-tour"
+  ]
+}

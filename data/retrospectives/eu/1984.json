@@ -1,0 +1,87 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1984,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1984",
+  "moments": [
+    {
+      "id": "esprit",
+      "date": "1984-02-28",
+      "title": "Programme Esprit : premier programme européen de recherche",
+      "summary": "Le 28 février 1984, la Communauté adopte Esprit, programme de recherche et de développement dans les technologies de l'information.",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 1980-89",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_fr"
+        }
+      ]
+    },
+    {
+      "id": "pe-1984",
+      "date": "1984-06-17",
+      "title": "Deuxièmes élections directes du Parlement européen",
+      "summary": "Du 14 au 17 juin 1984, les citoyens des dix pays élisent le Parlement européen pour la deuxième fois au suffrage direct.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "fontainebleau",
+      "date": "1984-06-26",
+      "title": "Fontainebleau : le « chèque britannique »",
+      "summary": "Les 25 et 26 juin 1984, le Conseil européen de Fontainebleau accorde au Royaume-Uni une correction de sa contribution : 1 milliard d'écus pour 1984, puis 66 % de l'écart entre ses paiements TVA et les dépenses dont il bénéficie.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Conseil de l'UE",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/media/20670/1984_juin_-_fontainebleau__fr_.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "pe-1984",
+      "date": "1984-06-17",
+      "kind": "election",
+      "title": "Élections du Parlement européen (14-17 juin 1984)",
+      "summary": "Deuxièmes élections du Parlement européen au suffrage universel direct, dans les dix pays membres.",
+      "sources": [
+        {
+          "label": "Union européenne, chronologie de la construction européenne",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "fontainebleau",
+    "esprit",
+    "pe-1984"
+  ]
+}

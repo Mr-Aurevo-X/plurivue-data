@@ -1,0 +1,100 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1989,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1989",
+  "moments": [
+    {
+      "id": "loi-bruxelles",
+      "date": "1989-01-12",
+      "title": "Loi spéciale sur les institutions bruxelloises",
+      "summary": "La loi spéciale du 12 janvier 1989 met en place la Région de Bruxelles-Capitale, avec son propre parlement et son gouvernement.",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Justel, SPF Justice",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/1989/01/12/1989021006/justel"
+        }
+      ]
+    },
+    {
+      "id": "enlevement-vdb",
+      "date": "1989-01-14",
+      "title": "Enlèvement de Paul Vanden Boeynants",
+      "summary": "Le 14 janvier 1989, l'ancien Premier ministre Paul Vanden Boeynants est enlevé à Bruxelles par la bande de Patrick Haemers. Il est libéré le 13 février près de Tournai contre une rançon.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Encyclopædia Universalis",
+          "language": "fr",
+          "url": "https://www.universalis.fr/evenement/14-janvier-1989-enlevement-de-paul-vanden-boeynants/"
+        },
+        {
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/faits/2009/02/09/vdb-le-plus-celebre-enlevement-LFF5BOR6GZEXNDTLJIEQMGSQYE/"
+        }
+      ]
+    },
+    {
+      "id": "elections-bruxelles-1989",
+      "date": "1989-06-18",
+      "title": "Premières élections régionales bruxelloises",
+      "summary": "Le 18 juin 1989, le même jour que les élections européennes, les Bruxellois élisent pour la première fois le Conseil de la Région de Bruxelles-Capitale.",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Parlement bruxellois",
+          "language": "fr",
+          "url": "https://www.parlement.brussels/les-elections/"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-speciale-bruxelles",
+      "title": "Loi spéciale du 12 janvier 1989 relative aux institutions bruxelloises",
+      "summary": "Organise la Région de Bruxelles-Capitale et ses institutions.",
+      "adopted_on": "1989-01-12",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, SPF Justice",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/1989/01/12/1989021006/justel"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1990",
+      "value": 9947782,
+      "unit": "habitants",
+      "previous": 9927612,
+      "change": 20170,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "loi-bruxelles",
+    "elections-bruxelles-1989",
+    "enlevement-vdb"
+  ]
+}

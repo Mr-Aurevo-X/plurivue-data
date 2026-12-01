@@ -1,0 +1,34 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1970,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1970",
+  "moments": [
+    {
+      "id": "ressources-propres",
+      "date": "1970-04-22",
+      "title": "Traité de Luxembourg : ressources propres et pouvoirs budgétaires",
+      "summary": "Le 22 avril 1970, les Six signent à Luxembourg le traité qui permet le financement progressif des Communautés par des ressources propres et élargit les pouvoirs de contrôle du Parlement européen.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "ressources-propres"
+  ]
+}

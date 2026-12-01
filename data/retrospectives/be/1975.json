@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1975,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1975",
+  "moments": [
+    {
+      "id": "contrat-siecle",
+      "date": "1975-06-07",
+      "title": "« Contrat du siècle » : la Belgique choisit le F-16",
+      "summary": "Le 7 juin 1975, le gouvernement annonce l'achat du chasseur américain F-16 plutôt que du Mirage français, rejoignant le choix des Pays-Bas, du Danemark et de la Norvège.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Hangar Flying",
+          "language": "fr",
+          "url": "https://www.hangarflying.eu/2015/07/il-y-a-40-ans-le-contrat-du-siecle/"
+        },
+        {
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/entreprises-startup/2024/02/13/le-fighting-falcon-remplacant-mythique-du-faiseur-de-veuves-retour-sur-le-contrat-du-siecle-pour-la-belgique-et-lechec-des-francais-WGNOOZQU6FDZ3IDGABSTCG7D6U/"
+        }
+      ]
+    },
+    {
+      "id": "loi-fusion-communes",
+      "date": "1975-12-30",
+      "title": "Loi sur la fusion des communes",
+      "summary": "Le 30 décembre 1975, la loi ratifie l'arrêté royal du 17 septembre 1975 qui fusionne les communes, à partir du 1er janvier 1977.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Connaître la Wallonie",
+          "language": "fr",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/30-decembre-1975-loi-ratifiant-larrete-royal-sur-la-fusion-des-communes-262"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-fusion-communes",
+      "title": "Loi du 30 décembre 1975 sur la fusion des communes",
+      "summary": "Ratifie l'arrêté royal du 17 septembre 1975 : le nombre de communes passe de 2 359 à 596 au 1er janvier 1977.",
+      "adopted_on": "1975-12-30",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Connaître la Wallonie",
+          "url": "https://connaitrelawallonie.wallonie.be/histoire/timeline/30-decembre-1975-loi-ratifiant-larrete-royal-sur-la-fusion-des-communes-262"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1976",
+      "value": 9813152,
+      "unit": "habitants",
+      "previous": 9788248,
+      "change": 24904,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "contrat-siecle",
+    "loi-fusion-communes"
+  ]
+}

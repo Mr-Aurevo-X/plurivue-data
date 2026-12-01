@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1973,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1973",
+  "moments": [
+    {
+      "id": "leburton",
+      "date": "1973-01-26",
+      "title": "Edmond Leburton Premier ministre",
+      "summary": "Le 26 janvier 1973, le socialiste Edmond Leburton forme un gouvernement tripartite.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/leburton"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1974",
+      "value": 9756590,
+      "unit": "habitants",
+      "previous": 9726850,
+      "change": 29740,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "leburton",
+      "date": "1973-01-26",
+      "kind": "government",
+      "title": "Gouvernement Leburton",
+      "summary": "En fonction du 26 janvier 1973 au 25 avril 1974.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/leburton"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "leburton"
+  ]
+}

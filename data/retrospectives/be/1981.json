@@ -1,0 +1,121 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1981,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1981",
+  "moments": [
+    {
+      "id": "mark-eyskens",
+      "date": "1981-04-06",
+      "title": "Mark Eyskens Premier ministre",
+      "summary": "Le 6 avril 1981, Mark Eyskens (CVP) succède à Wilfried Martens.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/eyskensmark"
+        }
+      ]
+    },
+    {
+      "id": "elections-1981",
+      "date": "1981-11-08",
+      "title": "Élections du 8 novembre 1981 : recul du CVP",
+      "summary": "Le 8 novembre 1981, le CVP tombe à 43 sièges sur 212 ; les libéraux progressent (PVV 28, PRL 24).",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/158110"
+        }
+      ]
+    },
+    {
+      "id": "martens-v",
+      "date": "1981-12-17",
+      "title": "Gouvernement Martens V, social-chrétien et libéral",
+      "summary": "Le 17 décembre 1981, Wilfried Martens forme une coalition sociale-chrétienne et libérale.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/martensv"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1982",
+      "value": 9854589,
+      "unit": "habitants",
+      "previous": 9863374,
+      "change": -8785,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "mark-eyskens",
+      "date": "1981-04-06",
+      "kind": "government",
+      "title": "Gouvernement Mark Eyskens",
+      "summary": "En fonction du 6 avril au 17 décembre 1981.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/eyskensmark"
+        }
+      ]
+    },
+    {
+      "id": "elections-1981",
+      "date": "1981-11-08",
+      "kind": "election",
+      "title": "Élections législatives du 8 novembre 1981",
+      "summary": "212 sièges ; CVP 43, PS 35, PVV 28, SP 26, PRL 24, VU 20.",
+      "sources": [
+        {
+          "label": "Résultats officiels, SPF Intérieur",
+          "url": "https://resultatselection.belgium.be/fr/election-results/158110"
+        }
+      ]
+    },
+    {
+      "id": "martens-v",
+      "date": "1981-12-17",
+      "kind": "government",
+      "title": "Gouvernement Martens V",
+      "summary": "En fonction du 17 décembre 1981 au 28 novembre 1985.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/martensv"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1981",
+    "martens-v",
+    "mark-eyskens"
+  ]
+}

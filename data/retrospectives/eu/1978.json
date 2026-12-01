@@ -1,0 +1,34 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1978,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1978",
+  "moments": [
+    {
+      "id": "sommet-breme",
+      "date": "1978-07-07",
+      "title": "Sommet de Brême : projet de Système monétaire européen",
+      "summary": "Les 6 et 7 juillet 1978, la France et l'Allemagne proposent de relancer la coopération monétaire en créant un Système monétaire européen (SME) pour remplacer le « serpent ».",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "sommet-breme"
+  ]
+}

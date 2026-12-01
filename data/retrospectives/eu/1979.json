@@ -1,0 +1,87 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1979,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1979",
+  "moments": [
+    {
+      "id": "sme",
+      "date": "1979-03-13",
+      "title": "Le Système monétaire européen entre en fonction",
+      "summary": "Le 13 mars 1979, le Système monétaire européen commence à fonctionner.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "adhesion-grece-signee",
+      "date": "1979-05-28",
+      "title": "Signature de l'acte d'adhésion de la Grèce",
+      "summary": "Le 28 mai 1979, la Grèce signe son acte d'adhésion aux Communautés européennes.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "premieres-europeennes",
+      "date": "1979-06-10",
+      "title": "Premières élections du Parlement européen au suffrage direct",
+      "summary": "Du 7 au 10 juin 1979, les citoyens élisent pour la première fois au suffrage universel direct les 410 membres du Parlement européen, jusqu'alors délégués par les parlements nationaux.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 1970-79",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "pe-1979",
+      "date": "1979-06-10",
+      "kind": "election",
+      "title": "Premières élections directes du Parlement européen (7-10 juin 1979)",
+      "summary": "410 députés élus dans les neuf pays membres.",
+      "sources": [
+        {
+          "label": "Union européenne, chronologie de la construction européenne",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "premieres-europeennes",
+    "sme",
+    "adhesion-grece-signee"
+  ]
+}

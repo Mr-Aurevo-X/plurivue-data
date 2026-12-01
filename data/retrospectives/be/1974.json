@@ -1,0 +1,104 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1974,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1974",
+  "moments": [
+    {
+      "id": "elections-1974",
+      "date": "1974-03-10",
+      "title": "Élections législatives du 10 mars 1974",
+      "summary": "Le 10 mars 1974, les socialistes BSP/PSB obtiennent 59 sièges sur 212, devant le CVP (50) et les libéraux (30).",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157634"
+        }
+      ]
+    },
+    {
+      "id": "tindemans-i",
+      "date": "1974-04-25",
+      "title": "Léo Tindemans Premier ministre",
+      "summary": "Le 25 avril 1974, Léo Tindemans (CVP) forme un gouvernement social-chrétien et libéral.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/tindemansi"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1975",
+      "value": 9788248,
+      "unit": "habitants",
+      "previous": 9756590,
+      "change": 31658,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-1974",
+      "date": "1974-03-10",
+      "kind": "election",
+      "title": "Élections législatives du 10 mars 1974",
+      "summary": "212 sièges ; BSP/PSB 59, CVP 50, PVV/PLP 30, VU 22, PSC 22, FDF-PLDP 14.",
+      "sources": [
+        {
+          "label": "Résultats officiels, SPF Intérieur",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157634"
+        }
+      ]
+    },
+    {
+      "id": "tindemans-i",
+      "date": "1974-04-25",
+      "kind": "government",
+      "title": "Gouvernement Tindemans I",
+      "summary": "En fonction du 25 avril au 11 juin 1974.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/tindemansi"
+        }
+      ]
+    },
+    {
+      "id": "tindemans-ii",
+      "date": "1974-06-11",
+      "kind": "government",
+      "title": "Gouvernement Tindemans II",
+      "summary": "Élargi au Rassemblement wallon ; en fonction du 11 juin 1974 au 6 mars 1977.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/tindemansii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1974",
+    "tindemans-i"
+  ]
+}

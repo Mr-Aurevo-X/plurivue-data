@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1981,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1981",
+  "moments": [
+    {
+      "id": "adhesion-grece",
+      "date": "1981-01-01",
+      "title": "La Grèce devient le 10e membre",
+      "summary": "Le 1er janvier 1981, la Grèce rejoint les Communautés européennes, après la chute de son régime militaire et le retour de la démocratie en 1974.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1980-89",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_fr"
+        },
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "adhesion-grece"
+  ]
+}

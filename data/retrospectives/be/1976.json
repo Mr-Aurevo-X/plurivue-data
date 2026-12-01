@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1976,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1976",
+  "moments": [
+    {
+      "id": "loi-cpas",
+      "date": "1976-07-08",
+      "title": "Création des CPAS",
+      "summary": "La loi organique du 8 juillet 1976 crée un centre public d'aide sociale dans chaque commune et reconnaît à chacun le droit à l'aide sociale pour mener une vie conforme à la dignité humaine.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Justel, SPF Justice",
+          "language": "fr",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/1976/07/08/1976070810/justel"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-cpas",
+      "title": "Loi organique du 8 juillet 1976 des centres publics d'aide sociale",
+      "summary": "Remplace les commissions d'assistance publique par les CPAS et consacre le droit à l'aide sociale.",
+      "adopted_on": "1976-07-08",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Justel, SPF Justice",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/1976/07/08/1976070810/justel"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1977",
+      "value": 9823302,
+      "unit": "habitants",
+      "previous": 9813152,
+      "change": 10150,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "loi-cpas"
+  ]
+}

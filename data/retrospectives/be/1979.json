@@ -1,0 +1,78 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1979,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1979",
+  "moments": [
+    {
+      "id": "martens-i",
+      "date": "1979-04-03",
+      "title": "Wilfried Martens Premier ministre pour la première fois",
+      "summary": "Le 3 avril 1979, Wilfried Martens (CVP) forme son premier gouvernement.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/martensi"
+        }
+      ]
+    },
+    {
+      "id": "premieres-europeennes-be",
+      "date": "1979-06-10",
+      "title": "Premières élections européennes en Belgique",
+      "summary": "Du 7 au 10 juin 1979, les Belges participent à la première élection du Parlement européen au suffrage universel direct.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1980",
+      "value": 9855110,
+      "unit": "habitants",
+      "previous": 9841654,
+      "change": 13456,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "martens-i",
+      "date": "1979-04-03",
+      "kind": "government",
+      "title": "Gouvernement Martens I",
+      "summary": "En fonction du 3 avril 1979 au 23 janvier 1980.",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/martensi"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "martens-i",
+    "premieres-europeennes-be"
+  ]
+}
