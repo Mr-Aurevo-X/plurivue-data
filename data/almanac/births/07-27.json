@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-27",
+  "people": [
+    {
+      "id": "jean-baudrillard",
+      "name": "Jean Baudrillard",
+      "year": 1929,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Jean Baudrillard",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Baudrillard"
+      }
+    },
+    {
+      "id": "donnie-yen",
+      "name": "Donnie Yen",
+      "year": 1963,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Acteur et chorégraphe d'action hongkongais.",
+      "source": {
+        "label": "Wikipédia : Donnie Yen",
+        "url": "https://fr.wikipedia.org/wiki/Donnie_Yen"
+      }
+    },
+    {
+      "id": "demis-hassabis",
+      "name": "Demis Hassabis",
+      "year": 1976,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Entrepreneur et chercheur britannique en intelligence artificielle, prix nobel de chimie 2024.",
+      "source": {
+        "label": "Wikipédia : Demis Hassabis",
+        "url": "https://fr.wikipedia.org/wiki/Demis_Hassabis"
+      }
+    },
+    {
+      "id": "jonathan-rhys-meyers",
+      "name": "Jonathan Rhys-Meyers",
+      "year": 1977,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Acteur irlandais.",
+      "source": {
+        "label": "Wikipédia : Jonathan Rhys-Meyers",
+        "url": "https://fr.wikipedia.org/wiki/Jonathan_Rhys-Meyers"
+      }
+    },
+    {
+      "id": "nikolaj-coster-waldau",
+      "name": "Nikolaj Coster-Waldau",
+      "year": 1970,
+      "country": "dk",
+      "domain": "culture",
+      "summary": "Acteur danois.",
+      "source": {
+        "label": "Wikipédia : Nikolaj Coster-Waldau",
+        "url": "https://fr.wikipedia.org/wiki/Nikolaj_Coster-Waldau"
+      }
+    },
+    {
+      "id": "bourvil",
+      "name": "Bourvil",
+      "year": 1917,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Comédien et chanteur français.",
+      "source": {
+        "label": "Wikipédia : Bourvil",
+        "url": "https://fr.wikipedia.org/wiki/Bourvil"
+      }
+    },
+    {
+      "id": "jose-luis-chilavert",
+      "name": "José Luis Chilavert",
+      "year": 1965,
+      "country": "py",
+      "domain": "sport",
+      "summary": "Footballeur paraguayen.",
+      "source": {
+        "label": "Wikipédia : José Luis Chilavert",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Luis_Chilavert"
+      }
+    },
+    {
+      "id": "pina-bausch",
+      "name": "Pina Bausch",
+      "year": 1940,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Danseuse et chorégraphe contemporaine et de danse-théâtre allemande.",
+      "source": {
+        "label": "Wikipédia : Pina Bausch",
+        "url": "https://fr.wikipedia.org/wiki/Pina_Bausch"
+      }
+    },
+    {
+      "id": "lorik-cana",
+      "name": "Lorik Cana",
+      "year": 1983,
+      "country": "al",
+      "domain": "sport",
+      "summary": "Footballeur albanais.",
+      "source": {
+        "label": "Wikipédia : Lorik Cana",
+        "url": "https://fr.wikipedia.org/wiki/Lorik_Cana"
+      }
+    },
+    {
+      "id": "sidney-govou",
+      "name": "Sidney Govou",
+      "year": 1979,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Sidney Govou",
+        "url": "https://fr.wikipedia.org/wiki/Sidney_Govou"
+      }
+    },
+    {
+      "id": "maya-rudolph",
+      "name": "Maya Rudolph",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Maya Rudolph",
+        "url": "https://fr.wikipedia.org/wiki/Maya_Rudolph"
+      }
+    },
+    {
+      "id": "sheikh-muszaphar-shukor",
+      "name": "Sheikh Muszaphar Shukor",
+      "year": 1972,
+      "country": "my",
+      "domain": "sante",
+      "summary": "Spationaute malaisien.",
+      "source": {
+        "label": "Wikipédia : Sheikh Muszaphar Shukor",
+        "url": "https://fr.wikipedia.org/wiki/Sheikh_Muszaphar_Shukor"
+      }
+    },
+    {
+      "id": "khieu-samphan",
+      "name": "Khieu Samphân",
+      "year": 1931,
+      "country": "kh",
+      "domain": "politique",
+      "summary": "Homme politique et chef d'État cambodgien, criminel d'État khmer rouge condamné à la prison à vie.",
+      "source": {
+        "label": "Wikipédia : Khieu Samphân",
+        "url": "https://fr.wikipedia.org/wiki/Khieu_Samph%C3%A2n"
+      }
+    },
+    {
+      "id": "joseph-kittinger",
+      "name": "Joseph Kittinger",
+      "year": 1928,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Pilote américain.",
+      "source": {
+        "label": "Wikipédia : Joseph Kittinger",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Kittinger"
+      }
+    },
+    {
+      "id": "omer-taverne",
+      "name": "Omer Taverne",
+      "year": 1904,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Omer Taverne",
+        "url": "https://fr.wikipedia.org/wiki/Omer_Taverne"
+      }
+    }
+  ]
+}

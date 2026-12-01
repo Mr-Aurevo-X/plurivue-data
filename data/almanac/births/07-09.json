@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-09",
+  "people": [
+    {
+      "id": "tom-hanks",
+      "name": "Tom Hanks",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur et producteur de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Tom Hanks",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Hanks"
+      }
+    },
+    {
+      "id": "donald-rumsfeld",
+      "name": "Donald Rumsfeld",
+      "year": 1932,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, secrétaire à la Défense des États-Unis de 1975 à 1977 puis de 2001 à 2006.",
+      "source": {
+        "label": "Wikipédia : Donald Rumsfeld",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Rumsfeld"
+      }
+    },
+    {
+      "id": "courtney-love",
+      "name": "Courtney Love",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Courtney Love",
+        "url": "https://fr.wikipedia.org/wiki/Courtney_Love"
+      }
+    },
+    {
+      "id": "edward-heath",
+      "name": "Edward Heath",
+      "year": 1916,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique britannique, 68e premier ministre du Royaume-Uni de 1970 à 1974.",
+      "source": {
+        "label": "Wikipédia : Edward Heath",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Heath"
+      }
+    },
+    {
+      "id": "amelie-nothomb",
+      "name": "Amélie Nothomb",
+      "year": 1966,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Romancière belge.",
+      "source": {
+        "label": "Wikipédia : Amélie Nothomb",
+        "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lie_Nothomb"
+      }
+    },
+    {
+      "id": "hassan-ii",
+      "name": "Hassan II",
+      "year": 1929,
+      "country": "ma",
+      "domain": "politique",
+      "summary": "Roi du Maroc de 1961 à 1999.",
+      "source": {
+        "label": "Wikipédia : Hassan II",
+        "url": "https://fr.wikipedia.org/wiki/Hassan_II"
+      }
+    },
+    {
+      "id": "ashley-young",
+      "name": "Ashley Young",
+      "year": 1985,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Ashley Young",
+        "url": "https://fr.wikipedia.org/wiki/Ashley_Young"
+      }
+    },
+    {
+      "id": "david-hockney",
+      "name": "David Hockney",
+      "year": 1937,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Peintre, décorateur et photographe britannique.",
+      "source": {
+        "label": "Wikipédia : David Hockney",
+        "url": "https://fr.wikipedia.org/wiki/David_Hockney"
+      }
+    },
+    {
+      "id": "o-j-simpson",
+      "name": "O. J. Simpson",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Joueur américain de football américain.",
+      "source": {
+        "label": "Wikipédia : O. J. Simpson",
+        "url": "https://fr.wikipedia.org/wiki/O._J._Simpson"
+      }
+    },
+    {
+      "id": "john-wheeler",
+      "name": "John Wheeler",
+      "year": 1911,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : John Wheeler",
+        "url": "https://fr.wikipedia.org/wiki/John_Wheeler"
+      }
+    },
+    {
+      "id": "barbara-cartland",
+      "name": "Barbara Cartland",
+      "year": 1901,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Romancière britannique.",
+      "source": {
+        "label": "Wikipédia : Barbara Cartland",
+        "url": "https://fr.wikipedia.org/wiki/Barbara_Cartland"
+      }
+    },
+    {
+      "id": "rafael",
+      "name": "Rafael",
+      "year": 1990,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Rafael da Silva, footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Rafael (football, 1990)",
+        "url": "https://fr.wikipedia.org/wiki/Rafael_(football,_1990)"
+      }
+    },
+    {
+      "id": "gianluca-vialli",
+      "name": "Gianluca Vialli",
+      "year": 1964,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Gianluca Vialli",
+        "url": "https://fr.wikipedia.org/wiki/Gianluca_Vialli"
+      }
+    },
+    {
+      "id": "hugo-siquet",
+      "name": "Hugo Siquet",
+      "year": 2002,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Hugo Siquet",
+        "url": "https://fr.wikipedia.org/wiki/Hugo_Siquet"
+      }
+    },
+    {
+      "id": "jan-verheyen",
+      "name": "Jan Verheyen",
+      "year": 1944,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jan Verheyen (football)",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Verheyen_(football)"
+      }
+    }
+  ]
+}

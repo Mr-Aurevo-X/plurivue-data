@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-13",
+  "people": [
+    {
+      "id": "harrison-ford",
+      "name": "Harrison Ford",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Harrison Ford",
+        "url": "https://fr.wikipedia.org/wiki/Harrison_Ford"
+      }
+    },
+    {
+      "id": "wole-soyinka",
+      "name": "Wole Soyinka",
+      "year": 1934,
+      "country": "ng",
+      "domain": "culture",
+      "summary": "Écrivain nigérian, prix Nobel de littérature 1986.",
+      "source": {
+        "label": "Wikipédia : Wole Soyinka",
+        "url": "https://fr.wikipedia.org/wiki/Wole_Soyinka"
+      }
+    },
+    {
+      "id": "lamine-yamal",
+      "name": "Lamine Yamal",
+      "year": 2007,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Lamine Yamal",
+        "url": "https://fr.wikipedia.org/wiki/Lamine_Yamal"
+      }
+    },
+    {
+      "id": "patrick-stewart",
+      "name": "Patrick Stewart",
+      "year": 1940,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Patrick Stewart",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Stewart"
+      }
+    },
+    {
+      "id": "ma-ying-jeou",
+      "name": "Ma Ying-jeou",
+      "year": 1950,
+      "country": "tw",
+      "domain": "societe",
+      "summary": "Homme d'État taïwanais.",
+      "source": {
+        "label": "Wikipédia : Ma Ying-jeou",
+        "url": "https://fr.wikipedia.org/wiki/Ma_Ying-jeou"
+      }
+    },
+    {
+      "id": "simone-veil",
+      "name": "Simone Veil",
+      "year": 1927,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française, rescapée et témoin des camps nazis, magistrate, ministre de la Santé de 1974 à 1979 puis de 1993 à 1995, députée européenne de 1979 à 1993, présidente du Parlement européen de 1979 à 1982, membre du Conseil constitutionnel de 1998 à 2007 et de l'Académie française, transférée post-mortem au Panthéon avec son mari.",
+      "source": {
+        "label": "Wikipédia : Simone Veil",
+        "url": "https://fr.wikipedia.org/wiki/Simone_Veil"
+      }
+    },
+    {
+      "id": "alberto-ascari",
+      "name": "Alberto Ascari",
+      "year": 1918,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Pilote de F1 italien.",
+      "source": {
+        "label": "Wikipédia : Alberto Ascari",
+        "url": "https://fr.wikipedia.org/wiki/Alberto_Ascari"
+      }
+    },
+    {
+      "id": "erno-rubik",
+      "name": "Ernő Rubik",
+      "year": 1944,
+      "country": "hu",
+      "domain": "science",
+      "summary": "Inventeur et architecte hongrois.",
+      "source": {
+        "label": "Wikipédia : Ernő Rubik",
+        "url": "https://fr.wikipedia.org/wiki/Ern%C5%91_Rubik"
+      }
+    },
+    {
+      "id": "jarno-trulli",
+      "name": "Jarno Trulli",
+      "year": 1974,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Pilote de F1 italien.",
+      "source": {
+        "label": "Wikipédia : Jarno Trulli",
+        "url": "https://fr.wikipedia.org/wiki/Jarno_Trulli"
+      }
+    },
+    {
+      "id": "liu-xiang",
+      "name": "Liu Xiang",
+      "year": 1983,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Athlète chinois spécialiste du 110m haies, champion olympique.",
+      "source": {
+        "label": "Wikipédia : Liu Xiang (athlétisme)",
+        "url": "https://fr.wikipedia.org/wiki/Liu_Xiang_(athl%C3%A9tisme)"
+      }
+    },
+    {
+      "id": "marc-guehi",
+      "name": "Marc Guéhi",
+      "year": 2000,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur international anglais.",
+      "source": {
+        "label": "Wikipédia : Marc Guéhi",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Gu%C3%A9hi"
+      }
+    },
+    {
+      "id": "robert-forster",
+      "name": "Robert Forster",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Robert Forster (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Forster_(acteur)"
+      }
+    },
+    {
+      "id": "cheech-marin",
+      "name": "Cheech Marin",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Cheech Marin",
+        "url": "https://fr.wikipedia.org/wiki/Cheech_Marin"
+      }
+    },
+    {
+      "id": "ken-jeong",
+      "name": "Ken Jeong",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Ken Jeong",
+        "url": "https://fr.wikipedia.org/wiki/Ken_Jeong"
+      }
+    },
+    {
+      "id": "thierry-boutsen",
+      "name": "Thierry Boutsen",
+      "year": 1957,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pilote de F1 belge.",
+      "source": {
+        "label": "Wikipédia : Thierry Boutsen",
+        "url": "https://fr.wikipedia.org/wiki/Thierry_Boutsen"
+      }
+    }
+  ]
+}

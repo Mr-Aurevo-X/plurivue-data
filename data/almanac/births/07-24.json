@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "month_day": "07-24",
+  "people": [
+    {
+      "id": "jennifer-lopez",
+      "name": "Jennifer Lopez",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine latina.",
+      "source": {
+        "label": "Wikipédia : Jennifer Lopez",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Lopez"
+      }
+    },
+    {
+      "id": "anna-paquin",
+      "name": "Anna Paquin",
+      "year": 1982,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Anna Paquin",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Paquin"
+      }
+    },
+    {
+      "id": "michael-richards",
+      "name": "Michael Richards",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Richards",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Richards"
+      }
+    },
+    {
+      "id": "karl-malone",
+      "name": "Karl Malone",
+      "year": 1963,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Karl Malone",
+        "url": "https://fr.wikipedia.org/wiki/Karl_Malone"
+      }
+    },
+    {
+      "id": "joan-enric-vives-i-sicilia",
+      "name": "Joan Enric Vives i Sicília",
+      "year": 1949,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Joan-Enric Vives i Sicília, prélat espagnol et coprince d'Andorre.",
+      "source": {
+        "label": "Wikipédia : Joan-Enric Vives i Sicília",
+        "url": "https://fr.wikipedia.org/wiki/Joan-Enric_Vives_i_Sic%C3%ADlia"
+      }
+    },
+    {
+      "id": "gus-van-sant",
+      "name": "Gus Van Sant",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Gus Van Sant",
+        "url": "https://fr.wikipedia.org/wiki/Gus_Van_Sant"
+      }
+    },
+    {
+      "id": "rose-byrne",
+      "name": "Rose Byrne",
+      "year": 1979,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Rose Byrne",
+        "url": "https://fr.wikipedia.org/wiki/Rose_Byrne"
+      }
+    },
+    {
+      "id": "elisabeth-moss",
+      "name": "Elisabeth Moss",
+      "year": 1982,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Elisabeth Moss",
+        "url": "https://fr.wikipedia.org/wiki/Elisabeth_Moss"
+      }
+    },
+    {
+      "id": "marianne-thyssen",
+      "name": "Marianne Thyssen",
+      "year": 1956,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Femme politique belge.",
+      "source": {
+        "label": "Wikipédia : Marianne Thyssen",
+        "url": "https://fr.wikipedia.org/wiki/Marianne_Thyssen"
+      }
+    },
+    {
+      "id": "marc-baecke",
+      "name": "Marc Baecke",
+      "year": 1956,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Marc Baecke",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Baecke"
+      }
+    },
+    {
+      "id": "michael-goolaerts",
+      "name": "Michael Goolaerts",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Michael Goolaerts",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Goolaerts"
+      }
+    }
+  ]
+}

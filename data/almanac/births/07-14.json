@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-14",
+  "people": [
+    {
+      "id": "gerald-ford",
+      "name": "Gerald Ford",
+      "year": 1913,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique et avocat américain, président des États-Unis de 1974 à 1977.",
+      "source": {
+        "label": "Wikipédia : Gerald Ford",
+        "url": "https://fr.wikipedia.org/wiki/Gerald_Ford"
+      }
+    },
+    {
+      "id": "ingmar-bergman",
+      "name": "Ingmar Bergman",
+      "year": 1918,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Metteur en scène de théâtre, scénariste et réalisateur de cinéma suédois.",
+      "source": {
+        "label": "Wikipédia : Ingmar Bergman",
+        "url": "https://fr.wikipedia.org/wiki/Ingmar_Bergman"
+      }
+    },
+    {
+      "id": "isaac-bashevis-singer",
+      "name": "Isaac Bashevis Singer",
+      "year": 1904,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain de langue yiddish né en Pologne.",
+      "source": {
+        "label": "Wikipédia : Isaac Bashevis Singer",
+        "url": "https://fr.wikipedia.org/wiki/Isaac_Bashevis_Singer"
+      }
+    },
+    {
+      "id": "victoria-de-suede",
+      "name": "Victoria de Suède",
+      "year": 1977,
+      "country": "se",
+      "domain": "politique",
+      "summary": "Princesse de Suède.",
+      "source": {
+        "label": "Wikipédia : Victoria de Suède",
+        "url": "https://fr.wikipedia.org/wiki/Victoria_de_Su%C3%A8de"
+      }
+    },
+    {
+      "id": "angelique-kidjo",
+      "name": "Angélique Kidjo",
+      "year": 1960,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse béninoise.",
+      "source": {
+        "label": "Wikipédia : Angélique Kidjo",
+        "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_Kidjo"
+      }
+    },
+    {
+      "id": "woody-guthrie",
+      "name": "Woody Guthrie",
+      "year": 1912,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur, compositeur et guitariste américain du groupe The Almanac Singers.",
+      "source": {
+        "label": "Wikipédia : Woody Guthrie",
+        "url": "https://fr.wikipedia.org/wiki/Woody_Guthrie"
+      }
+    },
+    {
+      "id": "matthew-fox",
+      "name": "Matthew Fox",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Matthew Fox",
+        "url": "https://fr.wikipedia.org/wiki/Matthew_Fox"
+      }
+    },
+    {
+      "id": "yoshiro-mori",
+      "name": "Yoshirō Mori",
+      "year": 1937,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Homme politique japonais, premier ministre de 2000 à 2001.",
+      "source": {
+        "label": "Wikipédia : Yoshirō Mori",
+        "url": "https://fr.wikipedia.org/wiki/Yoshir%C5%8D_Mori"
+      }
+    },
+    {
+      "id": "javier-solana",
+      "name": "Javier Solana",
+      "year": 1942,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Homme politique et diplomate espagnol, trois fois ministre, Secrétaire général de l'OTAN de 1995 à 1999 et Haut représentant pour la politique étrangère et de sécurité commune de l'Union européenne de 1999 à 2009.",
+      "source": {
+        "label": "Wikipédia : Javier Solana",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Solana"
+      }
+    },
+    {
+      "id": "howard-webb",
+      "name": "Howard Webb",
+      "year": 1971,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Arbitre anglais.",
+      "source": {
+        "label": "Wikipédia : Howard Webb",
+        "url": "https://fr.wikipedia.org/wiki/Howard_Webb"
+      }
+    },
+    {
+      "id": "geoffrey-wilkinson",
+      "name": "Geoffrey Wilkinson",
+      "year": 1921,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste anglais, colauréat du prix Nobel de chimie 1973.",
+      "source": {
+        "label": "Wikipédia : Geoffrey Wilkinson",
+        "url": "https://fr.wikipedia.org/wiki/Geoffrey_Wilkinson"
+      }
+    },
+    {
+      "id": "sixto-duran-ballen",
+      "name": "Sixto Durán-Ballén",
+      "year": 1921,
+      "country": "ec",
+      "domain": "politique",
+      "summary": "Homme politique équatorien, président de l’Équateur de 1992 à 1996.",
+      "source": {
+        "label": "Wikipédia : Sixto Durán-Ballén",
+        "url": "https://fr.wikipedia.org/wiki/Sixto_Dur%C3%A1n-Ball%C3%A9n"
+      }
+    },
+    {
+      "id": "igor-andreev",
+      "name": "Igor Andreev",
+      "year": 1983,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Igor Andreev",
+        "url": "https://fr.wikipedia.org/wiki/Igor_Andreev"
+      }
+    },
+    {
+      "id": "milow",
+      "name": "Milow",
+      "year": 1981,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur belge.",
+      "source": {
+        "label": "Wikipédia : Milow (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Milow_(chanteur)"
+      }
+    },
+    {
+      "id": "assita-kanko",
+      "name": "Assita Kanko",
+      "year": 1980,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Femme politique belge.",
+      "source": {
+        "label": "Wikipédia : Assita Kanko",
+        "url": "https://fr.wikipedia.org/wiki/Assita_Kanko"
+      }
+    }
+  ]
+}

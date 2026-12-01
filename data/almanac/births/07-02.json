@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-02",
+  "people": [
+    {
+      "id": "wis-awa-szymborska",
+      "name": "Wisława Szymborska",
+      "year": 1923,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Poétesse polonaise, Prix Nobel de littérature en 1996.",
+      "source": {
+        "label": "Wikipédia : Wisława Szymborska",
+        "url": "https://fr.wikipedia.org/wiki/Wis%C5%82awa_Szymborska"
+      }
+    },
+    {
+      "id": "patrice-lumumba",
+      "name": "Patrice Lumumba",
+      "year": 1925,
+      "country": "cd",
+      "domain": "politique",
+      "summary": "Homme politique congolais.",
+      "source": {
+        "label": "Wikipédia : Patrice Lumumba",
+        "url": "https://fr.wikipedia.org/wiki/Patrice_Lumumba"
+      }
+    },
+    {
+      "id": "imelda-marcos",
+      "name": "Imelda Marcos",
+      "year": 1929,
+      "country": "ph",
+      "domain": "politique",
+      "summary": "Figure politique des Philippines, épouse de Ferdinand Marcos de 1965 à 1986.",
+      "source": {
+        "label": "Wikipédia : Imelda Marcos",
+        "url": "https://fr.wikipedia.org/wiki/Imelda_Marcos"
+      }
+    },
+    {
+      "id": "lindsay-lohan",
+      "name": "Lindsay Lohan",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Lindsay Lohan",
+        "url": "https://fr.wikipedia.org/wiki/Lindsay_Lohan"
+      }
+    },
+    {
+      "id": "margot-robbie",
+      "name": "Margot Robbie",
+      "year": 1990,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice et productrice australienne.",
+      "source": {
+        "label": "Wikipédia : Margot Robbie",
+        "url": "https://fr.wikipedia.org/wiki/Margot_Robbie"
+      }
+    },
+    {
+      "id": "alec-douglas-home",
+      "name": "Alec Douglas-Home",
+      "year": 1903,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique britannique.",
+      "source": {
+        "label": "Wikipédia : Alec Douglas-Home",
+        "url": "https://fr.wikipedia.org/wiki/Alec_Douglas-Home"
+      }
+    },
+    {
+      "id": "ashley-tisdale",
+      "name": "Ashley Tisdale",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Ashley Tisdale",
+        "url": "https://fr.wikipedia.org/wiki/Ashley_Tisdale"
+      }
+    },
+    {
+      "id": "carlos-menem",
+      "name": "Carlos Menem",
+      "year": 1930,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Homme d'État argentin, gouverneur puis président de l'Argentine de 1989 à 1999 et sénateur.",
+      "source": {
+        "label": "Wikipédia : Carlos Menem",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Menem"
+      }
+    },
+    {
+      "id": "vicente-fox",
+      "name": "Vicente Fox",
+      "year": 1942,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Ancien président du Mexique.",
+      "source": {
+        "label": "Wikipédia : Vicente Fox",
+        "url": "https://fr.wikipedia.org/wiki/Vicente_Fox"
+      }
+    },
+    {
+      "id": "olav-v-de-norvege",
+      "name": "Olav V de Norvège",
+      "year": 1903,
+      "country": "no",
+      "domain": "politique",
+      "summary": "Roi de Norvège.",
+      "source": {
+        "label": "Wikipédia : Olav V",
+        "url": "https://fr.wikipedia.org/wiki/Olav_V"
+      }
+    },
+    {
+      "id": "alex-morgan",
+      "name": "Alex Morgan",
+      "year": 1989,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Footballeuse internationale américaine.",
+      "source": {
+        "label": "Wikipédia : Alex Morgan",
+        "url": "https://fr.wikipedia.org/wiki/Alex_Morgan"
+      }
+    },
+    {
+      "id": "pierre-cardin",
+      "name": "Pierre Cardin",
+      "year": 1922,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Couturier et homme d'affaires français.",
+      "source": {
+        "label": "Wikipédia : Pierre Cardin",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Cardin"
+      }
+    },
+    {
+      "id": "walter-godefroot",
+      "name": "Walter Godefroot",
+      "year": 1943,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Walter Godefroot",
+        "url": "https://fr.wikipedia.org/wiki/Walter_Godefroot"
+      }
+    },
+    {
+      "id": "maarten-martens",
+      "name": "Maarten Martens",
+      "year": 1984,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Maarten Martens",
+        "url": "https://fr.wikipedia.org/wiki/Maarten_Martens"
+      }
+    },
+    {
+      "id": "jurgen-roelandts",
+      "name": "Jürgen Roelandts",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Jürgen Roelandts",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%BCrgen_Roelandts"
+      }
+    }
+  ]
+}

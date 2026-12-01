@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-05",
+  "people": [
+    {
+      "id": "georges-pompidou",
+      "name": "Georges Pompidou",
+      "year": 1911,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Banquier puis homme politique français, premier ministre de 1962 à 1968, président de la République de 1969 à sa mort.",
+      "source": {
+        "label": "Wikipédia : Georges Pompidou",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Pompidou"
+      }
+    },
+    {
+      "id": "hernan-crespo",
+      "name": "Hernán Crespo",
+      "year": 1975,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Hernán Crespo",
+        "url": "https://fr.wikipedia.org/wiki/Hern%C3%A1n_Crespo"
+      }
+    },
+    {
+      "id": "gerard-t-hooft",
+      "name": "Gerard 't Hooft",
+      "year": 1946,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Physicien néerlandais, prix Nobel de physique en 1999.",
+      "source": {
+        "label": "Wikipédia : Gerard 't Hooft",
+        "url": "https://fr.wikipedia.org/wiki/Gerard_'t_Hooft"
+      }
+    },
+    {
+      "id": "amelie-mauresmo",
+      "name": "Amélie Mauresmo",
+      "year": 1979,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueuse de tennis française.",
+      "source": {
+        "label": "Wikipédia : Amélie Mauresmo",
+        "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lie_Mauresmo"
+      }
+    },
+    {
+      "id": "dejan-lovren",
+      "name": "Dejan Lovren",
+      "year": 1989,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Footballeur croate.",
+      "source": {
+        "label": "Wikipédia : Dejan Lovren",
+        "url": "https://fr.wikipedia.org/wiki/Dejan_Lovren"
+      }
+    },
+    {
+      "id": "horacio-cartes",
+      "name": "Horacio Cartes",
+      "year": 1956,
+      "country": "py",
+      "domain": "politique",
+      "summary": "Homme politique paraguayen, président du Paraguay depuis 2013.",
+      "source": {
+        "label": "Wikipédia : Horacio Cartes",
+        "url": "https://fr.wikipedia.org/wiki/Horacio_Cartes"
+      }
+    },
+    {
+      "id": "alberto-gilardino",
+      "name": "Alberto Gilardino",
+      "year": 1982,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Alberto Gilardino",
+        "url": "https://fr.wikipedia.org/wiki/Alberto_Gilardino"
+      }
+    },
+    {
+      "id": "ernst-mayr",
+      "name": "Ernst Mayr",
+      "year": 1904,
+      "country": "de",
+      "domain": "science",
+      "summary": "Ornithologue, biologiste et généticien allemand.",
+      "source": {
+        "label": "Wikipédia : Ernst Mayr",
+        "url": "https://fr.wikipedia.org/wiki/Ernst_Mayr"
+      }
+    },
+    {
+      "id": "pierre-mauroy",
+      "name": "Pierre Mauroy",
+      "year": 1928,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, Premier ministre de 1981 à 1984.",
+      "source": {
+        "label": "Wikipédia : Pierre Mauroy",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Mauroy"
+      }
+    },
+    {
+      "id": "avigdor-liberman",
+      "name": "Avigdor Liberman",
+      "year": 1958,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Homme politique israélien, ministre.",
+      "source": {
+        "label": "Wikipédia : Avigdor Liberman",
+        "url": "https://fr.wikipedia.org/wiki/Avigdor_Liberman"
+      }
+    },
+    {
+      "id": "james-mirrlees",
+      "name": "James Mirrlees",
+      "year": 1936,
+      "country": "gb",
+      "domain": "macro",
+      "summary": "Économiste écossais.",
+      "source": {
+        "label": "Wikipédia : James Mirrlees",
+        "url": "https://fr.wikipedia.org/wiki/James_Mirrlees"
+      }
+    },
+    {
+      "id": "edie-falco",
+      "name": "Edie Falco",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Edie Falco",
+        "url": "https://fr.wikipedia.org/wiki/Edie_Falco"
+      }
+    },
+    {
+      "id": "philippe-gilbert",
+      "name": "Philippe Gilbert",
+      "year": 1982,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Philippe Gilbert (cyclisme)",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Gilbert_(cyclisme)"
+      }
+    },
+    {
+      "id": "stef-caers",
+      "name": "Stef Caers",
+      "year": 1980,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur belge.",
+      "source": {
+        "label": "Wikipédia : Gustaph",
+        "url": "https://fr.wikipedia.org/wiki/Gustaph"
+      }
+    },
+    {
+      "id": "filip-de-wilde",
+      "name": "Filip De Wilde",
+      "year": 1964,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Filip De Wilde",
+        "url": "https://fr.wikipedia.org/wiki/Filip_De_Wilde"
+      }
+    }
+  ]
+}

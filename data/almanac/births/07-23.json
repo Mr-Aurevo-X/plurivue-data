@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-23",
+  "people": [
+    {
+      "id": "sergio-mattarella",
+      "name": "Sergio Mattarella",
+      "year": 1941,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien, président de la République italienne depuis 2015.",
+      "source": {
+        "label": "Wikipédia : Sergio Mattarella",
+        "url": "https://fr.wikipedia.org/wiki/Sergio_Mattarella"
+      }
+    },
+    {
+      "id": "daniel-radcliffe",
+      "name": "Daniel Radcliffe",
+      "year": 1989,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Daniel Radcliffe",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Radcliffe"
+      }
+    },
+    {
+      "id": "philip-seymour-hoffman",
+      "name": "Philip Seymour Hoffman",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Philip Seymour Hoffman",
+        "url": "https://fr.wikipedia.org/wiki/Philip_Seymour_Hoffman"
+      }
+    },
+    {
+      "id": "woody-harrelson",
+      "name": "Woody Harrelson",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Woody Harrelson",
+        "url": "https://fr.wikipedia.org/wiki/Woody_Harrelson"
+      }
+    },
+    {
+      "id": "vera-rubin",
+      "name": "Vera Rubin",
+      "year": 1928,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronome américaine.",
+      "source": {
+        "label": "Wikipédia : Vera Rubin",
+        "url": "https://fr.wikipedia.org/wiki/Vera_Rubin"
+      }
+    },
+    {
+      "id": "judit-polgar",
+      "name": "Judit Polgár",
+      "year": 1976,
+      "country": "hu",
+      "domain": "sport",
+      "summary": "Championne hongroise d'échecs.",
+      "source": {
+        "label": "Wikipédia : Judit Polgár",
+        "url": "https://fr.wikipedia.org/wiki/Judit_Polg%C3%A1r"
+      }
+    },
+    {
+      "id": "monica-lewinsky",
+      "name": "Monica Lewinsky",
+      "year": 1973,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Femme d'affaires américaine, secrétaire à la Maison-Blanche, connue pour avoir révélé ou confirmé des relations sexuelles extra-conjugales du président Bill Clinton.",
+      "source": {
+        "label": "Wikipédia : Monica Lewinsky",
+        "url": "https://fr.wikipedia.org/wiki/Monica_Lewinsky"
+      }
+    },
+    {
+      "id": "slash",
+      "name": "Slash",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Guitariste anglo-américain du groupe Guns N' Roses.",
+      "source": {
+        "label": "Wikipédia : Slash (guitariste)",
+        "url": "https://fr.wikipedia.org/wiki/Slash_(guitariste)"
+      }
+    },
+    {
+      "id": "vladimir-prelog",
+      "name": "Vladimir Prelog",
+      "year": 1906,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Chimiste suisse, lauréat du prix Nobel de chimie en 1975.",
+      "source": {
+        "label": "Wikipédia : Vladimir Prelog",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Prelog"
+      }
+    },
+    {
+      "id": "theo-van-gogh",
+      "name": "Theo van Gogh",
+      "year": 1957,
+      "country": "nl",
+      "domain": "culture",
+      "summary": "Réalisateur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Theo van Gogh (réalisateur)",
+        "url": "https://fr.wikipedia.org/wiki/Theo_van_Gogh_(r%C3%A9alisateur)"
+      }
+    },
+    {
+      "id": "amalia-rodrigues",
+      "name": "Amália Rodrigues",
+      "year": 1920,
+      "country": "pt",
+      "domain": "culture",
+      "summary": "Chanteuse de fado portugaise.",
+      "source": {
+        "label": "Wikipédia : Amália Rodrigues",
+        "url": "https://fr.wikipedia.org/wiki/Am%C3%A1lia_Rodrigues"
+      }
+    },
+    {
+      "id": "ketumile-masire",
+      "name": "Ketumile Masire",
+      "year": 1925,
+      "country": "bw",
+      "domain": "education",
+      "summary": "Homme d'État botswanais.",
+      "source": {
+        "label": "Wikipédia : Ketumile Masire",
+        "url": "https://fr.wikipedia.org/wiki/Ketumile_Masire"
+      }
+    },
+    {
+      "id": "valentin-barco",
+      "name": "Valentín Barco",
+      "year": 2004,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Valentín Barco",
+        "url": "https://fr.wikipedia.org/wiki/Valent%C3%ADn_Barco"
+      }
+    },
+    {
+      "id": "rik-verbrugghe",
+      "name": "Rik Verbrugghe",
+      "year": 1974,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Rik Verbrugghe",
+        "url": "https://fr.wikipedia.org/wiki/Rik_Verbrugghe"
+      }
+    },
+    {
+      "id": "ann-sophie-duyck",
+      "name": "Ann-Sophie Duyck",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureuse cycliste féminine belge.",
+      "source": {
+        "label": "Wikipédia : Ann-Sophie Duyck",
+        "url": "https://fr.wikipedia.org/wiki/Ann-Sophie_Duyck"
+      }
+    }
+  ]
+}

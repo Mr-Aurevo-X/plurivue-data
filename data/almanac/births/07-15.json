@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-15",
+  "people": [
+    {
+      "id": "jacques-derrida",
+      "name": "Jacques Derrida",
+      "year": 1930,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Jacques Derrida",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Derrida"
+      }
+    },
+    {
+      "id": "hassanal-bolkiah",
+      "name": "Hassanal Bolkiah",
+      "year": 1946,
+      "country": "bn",
+      "domain": "societe",
+      "summary": "Sultan de Brunei depuis 1967.",
+      "source": {
+        "label": "Wikipédia : Hassanal Bolkiah",
+        "url": "https://fr.wikipedia.org/wiki/Hassanal_Bolkiah"
+      }
+    },
+    {
+      "id": "diane-kruger",
+      "name": "Diane Kruger",
+      "year": 1976,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Actrice allemande.",
+      "source": {
+        "label": "Wikipédia : Diane Kruger",
+        "url": "https://fr.wikipedia.org/wiki/Diane_Kruger"
+      }
+    },
+    {
+      "id": "forest-whitaker",
+      "name": "Forest Whitaker",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Forest Whitaker",
+        "url": "https://fr.wikipedia.org/wiki/Forest_Whitaker"
+      }
+    },
+    {
+      "id": "iris-murdoch",
+      "name": "Iris Murdoch",
+      "year": 1919,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Romancière et philosophe britannique.",
+      "source": {
+        "label": "Wikipédia : Iris Murdoch",
+        "url": "https://fr.wikipedia.org/wiki/Iris_Murdoch"
+      }
+    },
+    {
+      "id": "anibal-cavaco-silva",
+      "name": "Aníbal Cavaco Silva",
+      "year": 1939,
+      "country": "pt",
+      "domain": "politique",
+      "summary": "Homme politique portugais, président de la République portugaise de 2006 à 2016.",
+      "source": {
+        "label": "Wikipédia : Aníbal Cavaco Silva",
+        "url": "https://fr.wikipedia.org/wiki/An%C3%ADbal_Cavaco_Silva"
+      }
+    },
+    {
+      "id": "linda-ronstadt",
+      "name": "Linda Ronstadt",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Linda Ronstadt",
+        "url": "https://fr.wikipedia.org/wiki/Linda_Ronstadt"
+      }
+    },
+    {
+      "id": "danilo-luiz-da-silva",
+      "name": "Danilo Luiz da Silva",
+      "year": 1991,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Danilo (football, 1991)",
+        "url": "https://fr.wikipedia.org/wiki/Danilo_(football,_1991)"
+      }
+    },
+    {
+      "id": "joe-satriani",
+      "name": "Joe Satriani",
+      "year": 1956,
+      "country": "us",
+      "domain": "education",
+      "summary": "Guitariste de rock américain.",
+      "source": {
+        "label": "Wikipédia : Joe Satriani",
+        "url": "https://fr.wikipedia.org/wiki/Joe_Satriani"
+      }
+    },
+    {
+      "id": "leopoldo-galtieri",
+      "name": "Leopoldo Galtieri",
+      "year": 1926,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Ancien chef d'État argentin.",
+      "source": {
+        "label": "Wikipédia : Leopoldo Galtieri",
+        "url": "https://fr.wikipedia.org/wiki/Leopoldo_Galtieri"
+      }
+    },
+    {
+      "id": "ian-curtis",
+      "name": "Ian Curtis",
+      "year": 1956,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique du groupe Joy Division.",
+      "source": {
+        "label": "Wikipédia : Ian Curtis",
+        "url": "https://fr.wikipedia.org/wiki/Ian_Curtis"
+      }
+    },
+    {
+      "id": "burak-y-lmaz",
+      "name": "Burak Yılmaz",
+      "year": 1985,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Burak Yılmaz",
+        "url": "https://fr.wikipedia.org/wiki/Burak_Y%C4%B1lmaz"
+      }
+    },
+    {
+      "id": "jean-rey",
+      "name": "Jean Rey",
+      "year": 1902,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Homme politique belge.",
+      "source": {
+        "label": "Wikipédia : Jean Rey (homme politique)",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Rey_(homme_politique)"
+      }
+    },
+    {
+      "id": "anthony-limbombe",
+      "name": "Anthony Limbombe",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Anthony Limbombe",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Limbombe"
+      }
+    },
+    {
+      "id": "sebastien-rosseler",
+      "name": "Sébastien Rosseler",
+      "year": 1981,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Sébastien Rosseler",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Rosseler"
+      }
+    }
+  ]
+}

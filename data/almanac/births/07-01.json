@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-01",
+  "people": [
+    {
+      "id": "diana-spencer",
+      "name": "Diana Spencer",
+      "year": 1961,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Princesse de Galles.",
+      "source": {
+        "label": "Wikipédia : Diana Spencer",
+        "url": "https://fr.wikipedia.org/wiki/Diana_Spencer"
+      }
+    },
+    {
+      "id": "pamela-anderson",
+      "name": "Pamela Anderson",
+      "year": 1967,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne animaliste.",
+      "source": {
+        "label": "Wikipédia : Pamela Anderson",
+        "url": "https://fr.wikipedia.org/wiki/Pamela_Anderson"
+      }
+    },
+    {
+      "id": "olivia-de-havilland",
+      "name": "Olivia de Havilland",
+      "year": 1916,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine hollywoodienne devenue française puis centenaire.",
+      "source": {
+        "label": "Wikipédia : Olivia de Havilland",
+        "url": "https://fr.wikipedia.org/wiki/Olivia_de_Havilland"
+      }
+    },
+    {
+      "id": "liv-tyler",
+      "name": "Liv Tyler",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Liv Tyler",
+        "url": "https://fr.wikipedia.org/wiki/Liv_Tyler"
+      }
+    },
+    {
+      "id": "sydney-pollack",
+      "name": "Sydney Pollack",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain de cinéma.",
+      "source": {
+        "label": "Wikipédia : Sydney Pollack",
+        "url": "https://fr.wikipedia.org/wiki/Sydney_Pollack"
+      }
+    },
+    {
+      "id": "ruud-van-nistelrooy",
+      "name": "Ruud van Nistelrooy",
+      "year": 1976,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Ruud van Nistelrooy",
+        "url": "https://fr.wikipedia.org/wiki/Ruud_van_Nistelrooy"
+      }
+    },
+    {
+      "id": "carl-lewis",
+      "name": "Carl Lewis",
+      "year": 1961,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américain.",
+      "source": {
+        "label": "Wikipédia : Carl Lewis",
+        "url": "https://fr.wikipedia.org/wiki/Carl_Lewis"
+      }
+    },
+    {
+      "id": "william-wyler",
+      "name": "William Wyler",
+      "year": 1902,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur et producteur américain de naissance alsacienne.",
+      "source": {
+        "label": "Wikipédia : William Wyler",
+        "url": "https://fr.wikipedia.org/wiki/William_Wyler"
+      }
+    },
+    {
+      "id": "lea-seydoux",
+      "name": "Léa Seydoux",
+      "year": 1985,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et égérie française glamour de marque(s) de luxe.",
+      "source": {
+        "label": "Wikipédia : Léa Seydoux",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9a_Seydoux"
+      }
+    },
+    {
+      "id": "patrick-kluivert",
+      "name": "Patrick Kluivert",
+      "year": 1976,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Patrick Kluivert",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Kluivert"
+      }
+    },
+    {
+      "id": "daniel-ricciardo",
+      "name": "Daniel Ricciardo",
+      "year": 1989,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Pilote automobile australien.",
+      "source": {
+        "label": "Wikipédia : Daniel Ricciardo",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Ricciardo"
+      }
+    },
+    {
+      "id": "seretse-khama",
+      "name": "Seretse Khama",
+      "year": 1921,
+      "country": "bw",
+      "domain": "politique",
+      "summary": "Homme d'État botswanais, premier président du pays commémoré infra.",
+      "source": {
+        "label": "Wikipédia : Seretse Khama",
+        "url": "https://fr.wikipedia.org/wiki/Seretse_Khama"
+      }
+    },
+    {
+      "id": "frank-de-bleeckere",
+      "name": "Frank De Bleeckere",
+      "year": 1966,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Arbitre belge de football.",
+      "source": {
+        "label": "Wikipédia : Frank De Bleeckere",
+        "url": "https://fr.wikipedia.org/wiki/Frank_De_Bleeckere"
+      }
+    },
+    {
+      "id": "bjorn-leukemans",
+      "name": "Björn Leukemans",
+      "year": 1977,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Björn Leukemans",
+        "url": "https://fr.wikipedia.org/wiki/Bj%C3%B6rn_Leukemans"
+      }
+    },
+    {
+      "id": "gabriella-willems",
+      "name": "Gabriella Willems",
+      "year": 1997,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Judokate belge.",
+      "source": {
+        "label": "Wikipédia : Gabriella Willems",
+        "url": "https://fr.wikipedia.org/wiki/Gabriella_Willems"
+      }
+    }
+  ]
+}

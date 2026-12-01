@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-26",
+  "people": [
+    {
+      "id": "stanley-kubrick",
+      "name": "Stanley Kubrick",
+      "year": 1928,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Stanley Kubrick",
+        "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+      }
+    },
+    {
+      "id": "sandra-bullock",
+      "name": "Sandra Bullock",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sandra Bullock",
+        "url": "https://fr.wikipedia.org/wiki/Sandra_Bullock"
+      }
+    },
+    {
+      "id": "liz-truss",
+      "name": "Liz Truss",
+      "year": 1975,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Première ministre du Royaume-Uni de septembre à octobre 2022.",
+      "source": {
+        "label": "Wikipédia : Liz Truss",
+        "url": "https://fr.wikipedia.org/wiki/Liz_Truss"
+      }
+    },
+    {
+      "id": "jacinda-ardern",
+      "name": "Jacinda Ardern",
+      "year": 1980,
+      "country": "nz",
+      "domain": "politique",
+      "summary": "Femme d'État néo-zélandaise, première ministre depuis le 26 octobre 2017.",
+      "source": {
+        "label": "Wikipédia : Jacinda Ardern",
+        "url": "https://fr.wikipedia.org/wiki/Jacinda_Ardern"
+      }
+    },
+    {
+      "id": "helen-mirren",
+      "name": "Helen Mirren",
+      "year": 1945,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Helen Mirren",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Mirren"
+      }
+    },
+    {
+      "id": "mick-jagger",
+      "name": "Mick Jagger",
+      "year": 1943,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique du groupe des \"Rolling Stones\".",
+      "source": {
+        "label": "Wikipédia : Mick Jagger",
+        "url": "https://fr.wikipedia.org/wiki/Mick_Jagger"
+      }
+    },
+    {
+      "id": "jason-statham",
+      "name": "Jason Statham",
+      "year": 1967,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Jason Statham",
+        "url": "https://fr.wikipedia.org/wiki/Jason_Statham"
+      }
+    },
+    {
+      "id": "asif-ali-zardari",
+      "name": "Asif Ali Zardari",
+      "year": 1955,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Homme politique pakistanais, président de la République islamique du Pakistan de 2008 à 2013.",
+      "source": {
+        "label": "Wikipédia : Asif Ali Zardari",
+        "url": "https://fr.wikipedia.org/wiki/Asif_Ali_Zardari"
+      }
+    },
+    {
+      "id": "kevin-spacey",
+      "name": "Kevin Spacey",
+      "year": 1959,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Kevin Spacey",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Spacey"
+      }
+    },
+    {
+      "id": "francesco-cossiga",
+      "name": "Francesco Cossiga",
+      "year": 1928,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien, président du Conseil, du Sénat, puis de la République italienne.",
+      "source": {
+        "label": "Wikipédia : Francesco Cossiga",
+        "url": "https://fr.wikipedia.org/wiki/Francesco_Cossiga"
+      }
+    },
+    {
+      "id": "john-howard",
+      "name": "John Howard",
+      "year": 1939,
+      "country": "au",
+      "domain": "politique",
+      "summary": "Homme politique australien, 25e premier ministre d’Australie de 1996 à 2007.",
+      "source": {
+        "label": "Wikipédia : John Howard (homme politique)",
+        "url": "https://fr.wikipedia.org/wiki/John_Howard_(homme_politique)"
+      }
+    },
+    {
+      "id": "james-lovelock",
+      "name": "James Lovelock",
+      "year": 1919,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste britannique.",
+      "source": {
+        "label": "Wikipédia : James Lovelock",
+        "url": "https://fr.wikipedia.org/wiki/James_Lovelock"
+      }
+    },
+    {
+      "id": "gael-clichy",
+      "name": "Gaël Clichy",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Gaël Clichy",
+        "url": "https://fr.wikipedia.org/wiki/Ga%C3%ABl_Clichy"
+      }
+    },
+    {
+      "id": "teddy-pilette",
+      "name": "Teddy Pilette",
+      "year": 1942,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pilote automobile belge.",
+      "source": {
+        "label": "Wikipédia : Teddy Pilette",
+        "url": "https://fr.wikipedia.org/wiki/Teddy_Pilette"
+      }
+    },
+    {
+      "id": "julien-vermote",
+      "name": "Julien Vermote",
+      "year": 1989,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge, né en 1989.",
+      "source": {
+        "label": "Wikipédia : Julien Vermote",
+        "url": "https://fr.wikipedia.org/wiki/Julien_Vermote"
+      }
+    }
+  ]
+}

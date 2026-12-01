@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "07-30",
+  "people": [
+    {
+      "id": "arnold-schwarzenegger",
+      "name": "Arnold Schwarzenegger",
+      "year": 1947,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Acteur, culturiste et homme politique américain, gouverneur de l'État de Californie de 2003 à 2011.",
+      "source": {
+        "label": "Wikipédia : Arnold Schwarzenegger",
+        "url": "https://fr.wikipedia.org/wiki/Arnold_Schwarzenegger"
+      }
+    },
+    {
+      "id": "christopher-nolan",
+      "name": "Christopher Nolan",
+      "year": 1970,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Réalisateur, producteur et scénariste britannique.",
+      "source": {
+        "label": "Wikipédia : Christopher Nolan",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Nolan"
+      }
+    },
+    {
+      "id": "patrick-modiano",
+      "name": "Patrick Modiano",
+      "year": 1945,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français, prix Nobel de littérature en 2014.",
+      "source": {
+        "label": "Wikipédia : Patrick Modiano",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Modiano"
+      }
+    },
+    {
+      "id": "hilary-swank",
+      "name": "Hilary Swank",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Hilary Swank",
+        "url": "https://fr.wikipedia.org/wiki/Hilary_Swank"
+      }
+    },
+    {
+      "id": "jean-reno",
+      "name": "Jean Reno",
+      "year": 1948,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Jean Reno",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Reno"
+      }
+    },
+    {
+      "id": "lisa-kudrow",
+      "name": "Lisa Kudrow",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lisa Kudrow",
+        "url": "https://fr.wikipedia.org/wiki/Lisa_Kudrow"
+      }
+    },
+    {
+      "id": "jurgen-klinsmann",
+      "name": "Jürgen Klinsmann",
+      "year": 1964,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur et sélectionneur allemand.",
+      "source": {
+        "label": "Wikipédia : Jürgen Klinsmann",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%BCrgen_Klinsmann"
+      }
+    },
+    {
+      "id": "kate-bush",
+      "name": "Kate Bush",
+      "year": 1958,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteure-compositrice-interprète et danseuse britannique.",
+      "source": {
+        "label": "Wikipédia : Kate Bush",
+        "url": "https://fr.wikipedia.org/wiki/Kate_Bush"
+      }
+    },
+    {
+      "id": "clive-sinclair",
+      "name": "Clive Sinclair",
+      "year": 1940,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Entrepreneur et inventeur britannique, créateur de l'entreprise Sinclair Research.",
+      "source": {
+        "label": "Wikipédia : Clive Sinclair",
+        "url": "https://fr.wikipedia.org/wiki/Clive_Sinclair"
+      }
+    },
+    {
+      "id": "nicky-hayden",
+      "name": "Nicky Hayden",
+      "year": 1981,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Pilote de vitesse moto américain.",
+      "source": {
+        "label": "Wikipédia : Nicky Hayden",
+        "url": "https://fr.wikipedia.org/wiki/Nicky_Hayden"
+      }
+    },
+    {
+      "id": "chris-mullin",
+      "name": "Chris Mullin",
+      "year": 1963,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Chris Mullin",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Mullin"
+      }
+    },
+    {
+      "id": "robert-korzeniowski",
+      "name": "Robert Korzeniowski",
+      "year": 1968,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Athlète polonais spécialiste de la marche sportive, quadruple champion olympique.",
+      "source": {
+        "label": "Wikipédia : Robert Korzeniowski",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Korzeniowski"
+      }
+    },
+    {
+      "id": "olivier-pardini",
+      "name": "Olivier Pardini",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Olivier Pardini",
+        "url": "https://fr.wikipedia.org/wiki/Olivier_Pardini"
+      }
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "07-06",
+  "people": [
+    {
+      "id": "george-w-bush",
+      "name": "George W. Bush",
+      "year": 1946,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, gouverneur du Texas de 1995 à 2000 puis président des États-Unis de 2001 à 2009.",
+      "source": {
+        "label": "Wikipédia : George W. Bush",
+        "url": "https://fr.wikipedia.org/wiki/George_W._Bush"
+      }
+    },
+    {
+      "id": "frida-kahlo",
+      "name": "Frida Kahlo",
+      "year": 1907,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Peintre mexicaine.",
+      "source": {
+        "label": "Wikipédia : Frida Kahlo",
+        "url": "https://fr.wikipedia.org/wiki/Frida_Kahlo"
+      }
+    },
+    {
+      "id": "tenzin-gyatso",
+      "name": "Tenzin Gyatso",
+      "year": 1935,
+      "country": "cn",
+      "domain": "societe",
+      "summary": "14e dalaï-lama en titre, chef spirituel et temporel du Tibet, exilé en Inde du nord en 1959 à la suite de l'invasion du Tibet par la Chine communiste.",
+      "source": {
+        "label": "Wikipédia : Tenzin Gyatso",
+        "url": "https://fr.wikipedia.org/wiki/Tenzin_Gyatso"
+      }
+    },
+    {
+      "id": "sylvester-stallone",
+      "name": "Sylvester Stallone",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Sylvester Stallone",
+        "url": "https://fr.wikipedia.org/wiki/Sylvester_Stallone"
+      }
+    },
+    {
+      "id": "50-cent",
+      "name": "50 Cent",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeur américain.",
+      "source": {
+        "label": "Wikipédia : 50 Cent",
+        "url": "https://fr.wikipedia.org/wiki/50_Cent"
+      }
+    },
+    {
+      "id": "nancy-reagan",
+      "name": "Nancy Reagan",
+      "year": 1921,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et première dame des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Nancy Reagan",
+        "url": "https://fr.wikipedia.org/wiki/Nancy_Reagan"
+      }
+    },
+    {
+      "id": "eva-green",
+      "name": "Eva Green",
+      "year": 1980,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Eva Green",
+        "url": "https://fr.wikipedia.org/wiki/Eva_Green"
+      }
+    },
+    {
+      "id": "wojciech-jaruzelski",
+      "name": "Wojciech Jaruzelski",
+      "year": 1923,
+      "country": "pl",
+      "domain": "politique",
+      "summary": "Militaire polonais, président de la République de Pologne de 1985 à 1990.",
+      "source": {
+        "label": "Wikipédia : Wojciech Jaruzelski",
+        "url": "https://fr.wikipedia.org/wiki/Wojciech_Jaruzelski"
+      }
+    },
+    {
+      "id": "geoffrey-rush",
+      "name": "Geoffrey Rush",
+      "year": 1951,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Geoffrey Rush",
+        "url": "https://fr.wikipedia.org/wiki/Geoffrey_Rush"
+      }
+    },
+    {
+      "id": "peter-singer",
+      "name": "Peter Singer",
+      "year": 1946,
+      "country": "au",
+      "domain": "education",
+      "summary": "Philosophe australien.",
+      "source": {
+        "label": "Wikipédia : Peter Singer",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Singer"
+      }
+    },
+    {
+      "id": "luigi-di-maio",
+      "name": "Luigi Di Maio",
+      "year": 1986,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien, député, puis ministre du gouvernement depuis 2018.",
+      "source": {
+        "label": "Wikipédia : Luigi Di Maio",
+        "url": "https://fr.wikipedia.org/wiki/Luigi_Di_Maio"
+      }
+    },
+    {
+      "id": "pau-gasol",
+      "name": "Pau Gasol",
+      "year": 1980,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Basketteur espagnol.",
+      "source": {
+        "label": "Wikipédia : Pau Gasol",
+        "url": "https://fr.wikipedia.org/wiki/Pau_Gasol"
+      }
+    },
+    {
+      "id": "geert-bourgeois",
+      "name": "Geert Bourgeois",
+      "year": 1951,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Ministre-président de Flandre.",
+      "source": {
+        "label": "Wikipédia : Geert Bourgeois",
+        "url": "https://fr.wikipedia.org/wiki/Geert_Bourgeois"
+      }
+    },
+    {
+      "id": "philip-milanov",
+      "name": "Philip Milanov",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète belge.",
+      "source": {
+        "label": "Wikipédia : Philip Milanov",
+        "url": "https://fr.wikipedia.org/wiki/Philip_Milanov"
+      }
+    }
+  ]
+}

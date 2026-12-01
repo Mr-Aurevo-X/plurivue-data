@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-12",
+  "people": [
+    {
+      "id": "pablo-neruda",
+      "name": "Pablo Neruda",
+      "year": 1904,
+      "country": "cl",
+      "domain": "politique",
+      "summary": "Poète, écrivain, diplomate, homme politique et penseur chilien, prix Nobel de littérature en 1971.",
+      "source": {
+        "label": "Wikipédia : Pablo Neruda",
+        "url": "https://fr.wikipedia.org/wiki/Pablo_Neruda"
+      }
+    },
+    {
+      "id": "malala-yousafzai",
+      "name": "Malala Yousafzai",
+      "year": 1997,
+      "country": "pk",
+      "domain": "societe",
+      "summary": "Militante des droits de la femme pakistanaise, prix Nobel de la paix 2014.",
+      "source": {
+        "label": "Wikipédia : Malala Yousafzai",
+        "url": "https://fr.wikipedia.org/wiki/Malala_Yousafzai"
+      }
+    },
+    {
+      "id": "james-rodriguez",
+      "name": "James Rodríguez",
+      "year": 1991,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Footballeur colombien.",
+      "source": {
+        "label": "Wikipédia : James Rodríguez",
+        "url": "https://fr.wikipedia.org/wiki/James_Rodr%C3%ADguez"
+      }
+    },
+    {
+      "id": "bill-cosby",
+      "name": "Bill Cosby",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Bill Cosby",
+        "url": "https://fr.wikipedia.org/wiki/Bill_Cosby"
+      }
+    },
+    {
+      "id": "richard-simmons",
+      "name": "Richard Simmons",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Richard Simmons",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Simmons"
+      }
+    },
+    {
+      "id": "willis-lamb",
+      "name": "Willis Lamb",
+      "year": 1913,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique 1955.",
+      "source": {
+        "label": "Wikipédia : Willis Eugene Lamb",
+        "url": "https://fr.wikipedia.org/wiki/Willis_Eugene_Lamb"
+      }
+    },
+    {
+      "id": "lionel-jospin",
+      "name": "Lionel Jospin",
+      "year": 1937,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, premier secrétaire du Parti socialiste français de 1981 à 1988 puis de 1995 à 1997, élu à Cintegabelle, ministre de l'Éducation nationale, candidat malheureux aux élections présidentielles de 1995 puis de 2002, Premier ministre de gauche plurielle sous une troisième cohabitation entre 1997 et 2002.",
+      "source": {
+        "label": "Wikipédia : Lionel Jospin",
+        "url": "https://fr.wikipedia.org/wiki/Lionel_Jospin"
+      }
+    },
+    {
+      "id": "luke-shaw",
+      "name": "Luke Shaw",
+      "year": 1995,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Luke Shaw",
+        "url": "https://fr.wikipedia.org/wiki/Luke_Shaw"
+      }
+    },
+    {
+      "id": "satoshi-omura",
+      "name": "Satoshi Ōmura",
+      "year": 1935,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Biochimiste japonais, prix Nobel de physiologie ou médecine 2015.",
+      "source": {
+        "label": "Wikipédia : Satoshi Ōmura",
+        "url": "https://fr.wikipedia.org/wiki/Satoshi_%C5%8Cmura"
+      }
+    },
+    {
+      "id": "lioudmila-pavlitchenko",
+      "name": "Lioudmila Pavlitchenko",
+      "year": 1916,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Tireuse d'élite soviétique.",
+      "source": {
+        "label": "Wikipédia : Lioudmila Pavlitchenko",
+        "url": "https://fr.wikipedia.org/wiki/Lioudmila_Pavlitchenko"
+      }
+    },
+    {
+      "id": "antonio-cassano",
+      "name": "Antonio Cassano",
+      "year": 1982,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Antonio Cassano",
+        "url": "https://fr.wikipedia.org/wiki/Antonio_Cassano"
+      }
+    },
+    {
+      "id": "irina-bokova",
+      "name": "Irina Bokova",
+      "year": 1952,
+      "country": "bg",
+      "domain": "politique",
+      "summary": "Femme politique bulgare, ministre des Affaires étrangères de 1996 à 1997, directrice générale de l'UNESCO depuis 2009.",
+      "source": {
+        "label": "Wikipédia : Irina Bokova",
+        "url": "https://fr.wikipedia.org/wiki/Irina_Bokova"
+      }
+    },
+    {
+      "id": "yari-verschaeren",
+      "name": "Yari Verschaeren",
+      "year": 2001,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Yari Verschaeren",
+        "url": "https://fr.wikipedia.org/wiki/Yari_Verschaeren"
+      }
+    },
+    {
+      "id": "eddy-wally",
+      "name": "Eddy Wally",
+      "year": 1932,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Auteur-compositeur, chanteur et acteur belge.",
+      "source": {
+        "label": "Wikipédia : Eddy Wally",
+        "url": "https://fr.wikipedia.org/wiki/Eddy_Wally"
+      }
+    },
+    {
+      "id": "jean-brankart",
+      "name": "Jean Brankart",
+      "year": 1930,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge (1930-2020).",
+      "source": {
+        "label": "Wikipédia : Jean Brankart",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Brankart"
+      }
+    }
+  ]
+}

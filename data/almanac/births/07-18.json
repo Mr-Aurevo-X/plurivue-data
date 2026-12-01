@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-18",
+  "people": [
+    {
+      "id": "nelson-mandela",
+      "name": "Nelson Mandela",
+      "year": 1918,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Homme politique, avocat et militant sud-africain 27 ans emprisonné, prix Nobel de la paix ex æquo avec son prédécesseur blanc Frederik de Klerk, premier président élu de la République post-apartheid de 1994 à 1999, leader mondial charismatique.",
+      "source": {
+        "label": "Wikipédia : Nelson Mandela",
+        "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela"
+      }
+    },
+    {
+      "id": "vin-diesel",
+      "name": "Vin Diesel",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Vin Diesel",
+        "url": "https://fr.wikipedia.org/wiki/Vin_Diesel"
+      }
+    },
+    {
+      "id": "kristen-bell",
+      "name": "Kristen Bell",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kristen Bell",
+        "url": "https://fr.wikipedia.org/wiki/Kristen_Bell"
+      }
+    },
+    {
+      "id": "richard-branson",
+      "name": "Richard Branson",
+      "year": 1950,
+      "country": "gb",
+      "domain": "macro",
+      "summary": "Homme d'affaires britannique.",
+      "source": {
+        "label": "Wikipédia : Richard Branson",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Branson"
+      }
+    },
+    {
+      "id": "john-glenn",
+      "name": "John Glenn",
+      "year": 1921,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : John Glenn",
+        "url": "https://fr.wikipedia.org/wiki/John_Glenn"
+      }
+    },
+    {
+      "id": "hunter-s-thompson",
+      "name": "Hunter S. Thompson",
+      "year": 1937,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Écrivain et journaliste américain.",
+      "source": {
+        "label": "Wikipédia : Hunter S. Thompson",
+        "url": "https://fr.wikipedia.org/wiki/Hunter_S._Thompson"
+      }
+    },
+    {
+      "id": "andrei-gromyko",
+      "name": "Andreï Gromyko",
+      "year": 1909,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Homme politique et diplomate soviétique, président de l'URSS de 1985 à 1988.",
+      "source": {
+        "label": "Wikipédia : Andreï Gromyko",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Gromyko"
+      }
+    },
+    {
+      "id": "elio-di-rupo",
+      "name": "Elio Di Rupo",
+      "year": 1951,
+      "country": "be",
+      "domain": "science",
+      "summary": "Homme d'État belge.",
+      "source": {
+        "label": "Wikipédia : Elio Di Rupo",
+        "url": "https://fr.wikipedia.org/wiki/Elio_Di_Rupo"
+      }
+    },
+    {
+      "id": "paul-verhoeven",
+      "name": "Paul Verhoeven",
+      "year": 1938,
+      "country": "nl",
+      "domain": "culture",
+      "summary": "Réalisateur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Paul Verhoeven",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Verhoeven"
+      }
+    },
+    {
+      "id": "virginia-raggi",
+      "name": "Virginia Raggi",
+      "year": 1978,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Avocate puis femme politique italienne, maire de Rome de 2016 à 2021 issue du Mouvement 5 étoiles.",
+      "source": {
+        "label": "Wikipédia : Virginia Raggi",
+        "url": "https://fr.wikipedia.org/wiki/Virginia_Raggi"
+      }
+    },
+    {
+      "id": "m-i-a",
+      "name": "M.I.A.",
+      "year": 1975,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur-compositrice-interprète, rappeuse, chanteuse, productrice, activiste, mannequin et styliste britannique d'origine tamoule du Sri Lanka.",
+      "source": {
+        "label": "Wikipédia : M.I.A.",
+        "url": "https://fr.wikipedia.org/wiki/M.I.A."
+      }
+    },
+    {
+      "id": "giacinto-facchetti",
+      "name": "Giacinto Facchetti",
+      "year": 1942,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Giacinto Facchetti",
+        "url": "https://fr.wikipedia.org/wiki/Giacinto_Facchetti"
+      }
+    },
+    {
+      "id": "nathalie-sarraute",
+      "name": "Nathalie Sarraute",
+      "year": 1900,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Femme de lettres française.",
+      "source": {
+        "label": "Wikipédia : Nathalie Sarraute",
+        "url": "https://fr.wikipedia.org/wiki/Nathalie_Sarraute"
+      }
+    },
+    {
+      "id": "alexandre-de-saxe-cobourg",
+      "name": "Alexandre de Saxe-Cobourg",
+      "year": 1942,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Prince de belgique.",
+      "source": {
+        "label": "Wikipédia : Alexandre de Belgique",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_de_Belgique"
+      }
+    },
+    {
+      "id": "siebe-schrijvers",
+      "name": "Siebe Schrijvers",
+      "year": 1996,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Siebe Schrijvers",
+        "url": "https://fr.wikipedia.org/wiki/Siebe_Schrijvers"
+      }
+    }
+  ]
+}

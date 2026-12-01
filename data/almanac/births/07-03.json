@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "07-03",
+  "people": [
+    {
+      "id": "tom-cruise",
+      "name": "Tom Cruise",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Tom Cruise",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Cruise"
+      }
+    },
+    {
+      "id": "sebastian-vettel",
+      "name": "Sebastian Vettel",
+      "year": 1987,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Pilote de Formule 1 allemand.",
+      "source": {
+        "label": "Wikipédia : Sebastian Vettel",
+        "url": "https://fr.wikipedia.org/wiki/Sebastian_Vettel"
+      }
+    },
+    {
+      "id": "laura-branigan",
+      "name": "Laura Branigan",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Laura Branigan",
+        "url": "https://fr.wikipedia.org/wiki/Laura_Branigan"
+      }
+    },
+    {
+      "id": "jean-claude-duvalier",
+      "name": "Jean-Claude Duvalier",
+      "year": 1951,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Homme politique haïtien, président de 1971 à 1986.",
+      "source": {
+        "label": "Wikipédia : Jean-Claude Duvalier",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Claude_Duvalier"
+      }
+    },
+    {
+      "id": "patrick-wilson",
+      "name": "Patrick Wilson",
+      "year": 1973,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Patrick Wilson",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Wilson"
+      }
+    },
+    {
+      "id": "mike-maignan",
+      "name": "Mike Maignan",
+      "year": 1995,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Mike Maignan",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Maignan"
+      }
+    },
+    {
+      "id": "george-sanders",
+      "name": "George Sanders",
+      "year": 1906,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : George Sanders",
+        "url": "https://fr.wikipedia.org/wiki/George_Sanders"
+      }
+    },
+    {
+      "id": "harrison-schmitt",
+      "name": "Harrison Schmitt",
+      "year": 1935,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Géologue, astronaute de la mission Apollo 17 et homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Harrison Schmitt",
+        "url": "https://fr.wikipedia.org/wiki/Harrison_Schmitt"
+      }
+    },
+    {
+      "id": "ken-russell",
+      "name": "Ken Russell",
+      "year": 1927,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Cinéaste et acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Ken Russell",
+        "url": "https://fr.wikipedia.org/wiki/Ken_Russell"
+      }
+    },
+    {
+      "id": "ludivine-sagnier",
+      "name": "Ludivine Sagnier",
+      "year": 1979,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Ludivine Sagnier",
+        "url": "https://fr.wikipedia.org/wiki/Ludivine_Sagnier"
+      }
+    },
+    {
+      "id": "benoit-costil",
+      "name": "Benoît Costil",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Benoît Costil",
+        "url": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Costil"
+      }
+    },
+    {
+      "id": "liamine-zeroual",
+      "name": "Liamine Zéroual",
+      "year": 1941,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme d'État algérien, président de 1994 à 1999.",
+      "source": {
+        "label": "Wikipédia : Liamine Zéroual",
+        "url": "https://fr.wikipedia.org/wiki/Liamine_Z%C3%A9roual"
+      }
+    },
+    {
+      "id": "tom-de-sutter",
+      "name": "Tom De Sutter",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Tom De Sutter",
+        "url": "https://fr.wikipedia.org/wiki/Tom_De_Sutter"
+      }
+    },
+    {
+      "id": "henri-de-deken",
+      "name": "Henri De Deken",
+      "year": 1907,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Henri De Deken",
+        "url": "https://fr.wikipedia.org/wiki/Henri_De_Deken"
+      }
+    },
+    {
+      "id": "stephan-van-der-heyden",
+      "name": "Stephan Van der Heyden",
+      "year": 1969,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Stephan Van der Heyden",
+        "url": "https://fr.wikipedia.org/wiki/Stephan_Van_der_Heyden"
+      }
+    }
+  ]
+}
