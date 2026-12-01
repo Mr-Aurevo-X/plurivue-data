@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1982,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1982",
+  "moments": [
+    {
+      "id": "guerre-malouines",
+      "date": "1982-04-02",
+      "title": "Guerre des Malouines",
+      "summary": "L'Argentine envahit l'archipel britannique ; le Royaume-Uni le reprend le 14 juin après des combats qui font plus de 900 morts.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_des_Malouines"
+        }
+      ]
+    },
+    {
+      "id": "invasion-liban-1982",
+      "date": "1982-06-06",
+      "title": "Israël envahit le Liban",
+      "summary": "L'offensive vise l'OLP, contrainte de quitter Beyrouth en août ; en septembre, des miliciens chrétiens alliés d'Israël massacrent des civils dans les camps de Sabra et Chatila.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Invasion_isra%C3%A9lienne_du_Liban_de_1982"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_Sabra_et_Chatila"
+        }
+      ]
+    },
+    {
+      "id": "crise-dette-mexique",
+      "date": "1982-08-12",
+      "title": "Le Mexique annonce ne plus pouvoir rembourser sa dette",
+      "summary": "L'annonce déclenche la crise de la dette des pays en développement, qui frappe surtout l'Amérique latine durant la « décennie perdue ».",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_de_la_dette_des_pays_en_voie_de_d%C3%A9veloppement"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "cnudm",
+      "title": "Convention des Nations unies sur le droit de la mer",
+      "summary": "Signée à Montego Bay (Jamaïque), elle définit mer territoriale, zone économique exclusive et statut des fonds marins. Elle entre en vigueur en 1994.",
+      "adopted_on": "1982-12-10",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention des Nations unies sur le droit de la mer",
+          "url": "https://fr.wikipedia.org/wiki/Convention_des_Nations_unies_sur_le_droit_de_la_mer"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1982",
+      "label": "Croissance du PIB mondial",
+      "value": 0.4,
+      "unit": "%",
+      "previous": 1.9,
+      "change": -1.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1982",
+      "label": "Population mondiale",
+      "value": 4.599,
+      "unit": "milliards",
+      "previous": 4.517,
+      "change": 1.83,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "kohl-chancelier",
+      "date": "1982-10-01",
+      "kind": "government",
+      "title": "Helmut Kohl devient chancelier de la RFA",
+      "summary": "Une motion de censure constructive renverse Helmut Schmidt.",
+      "sources": [
+        {
+          "label": "Wikipédia : Helmut Kohl",
+          "url": "https://fr.wikipedia.org/wiki/Helmut_Kohl"
+        }
+      ]
+    },
+    {
+      "id": "andropov",
+      "date": "1982-11-12",
+      "kind": "government",
+      "title": "Iouri Andropov succède à Léonid Brejnev en URSS",
+      "summary": "L'ancien chef du KGB devient secrétaire général du Parti communiste après la mort de Brejnev.",
+      "sources": [
+        {
+          "label": "Wikipédia : Iouri Andropov",
+          "url": "https://fr.wikipedia.org/wiki/Iouri_Andropov"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "guerre-malouines",
+    "invasion-liban-1982",
+    "crise-dette-mexique"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1987,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1987",
+  "moments": [
+    {
+      "id": "cinq-milliards",
+      "date": "1987-07-11",
+      "title": "La population mondiale atteint 5 milliards",
+      "summary": "L'ONU marque symboliquement ce seuil, à l'origine de la Journée mondiale de la population.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_mondiale_de_la_population"
+        }
+      ]
+    },
+    {
+      "id": "krach-1987",
+      "date": "1987-10-19",
+      "title": "Krach boursier du « lundi noir »",
+      "summary": "Le Dow Jones perd 22,6 % en une séance, la plus forte baisse en une journée de son histoire ; la panique gagne les places mondiales.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Krach_d'octobre_1987"
+        }
+      ]
+    },
+    {
+      "id": "premiere-intifada",
+      "date": "1987-12-09",
+      "title": "Début de la première Intifada",
+      "summary": "Un soulèvement palestinien éclate à Gaza puis en Cisjordanie contre l'occupation israélienne.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_intifada"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "protocole-montreal",
+      "title": "Protocole de Montréal sur les substances qui appauvrissent la couche d'ozone",
+      "summary": "Il organise l'élimination progressive des CFC ; il devient le premier traité de l'ONU ratifié par tous les États.",
+      "adopted_on": "1987-09-16",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Protocole de Montréal",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_de_Montr%C3%A9al"
+        }
+      ]
+    },
+    {
+      "id": "traite-fni",
+      "title": "Traité sur les forces nucléaires à portée intermédiaire (FNI)",
+      "summary": "Signé par Ronald Reagan et Mikhaïl Gorbatchev, il élimine toute une catégorie de missiles nucléaires ; les États-Unis s'en retireront en 2019.",
+      "adopted_on": "1987-12-08",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité sur les forces nucléaires à portée intermédiaire",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_les_forces_nucl%C3%A9aires_%C3%A0_port%C3%A9e_interm%C3%A9diaire"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1987",
+      "label": "Croissance du PIB mondial",
+      "value": 3.8,
+      "unit": "%",
+      "previous": 3.3,
+      "change": 0.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1987",
+      "label": "Population mondiale",
+      "value": 5.027,
+      "unit": "milliards",
+      "previous": 4.937,
+      "change": 1.81,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "krach-1987",
+    "premiere-intifada"
+  ]
+}

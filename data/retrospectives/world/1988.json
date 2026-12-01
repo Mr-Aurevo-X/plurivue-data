@@ -1,0 +1,197 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1988,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1988",
+  "moments": [
+    {
+      "id": "halabja",
+      "date": "1988-03-16",
+      "title": "Attaque chimique contre Halabja",
+      "summary": "Les forces irakiennes bombardent la ville kurde avec des armes chimiques, tuant des milliers de civils.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_Halabja"
+        }
+      ]
+    },
+    {
+      "id": "retrait-sovietique-afghanistan",
+      "date": "1988-05-15",
+      "title": "L'URSS commence à retirer ses troupes d'Afghanistan",
+      "summary": "Conformément aux accords de Genève signés en avril, le retrait s'achève le 15 février 1989.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Afghanistan_(1979-1989)"
+        }
+      ]
+    },
+    {
+      "id": "cessez-le-feu-iran-irak",
+      "date": "1988-08-20",
+      "title": "Cessez-le-feu dans la guerre Iran-Irak",
+      "summary": "L'Iran accepte la résolution 598 du Conseil de sécurité ; huit ans de guerre n'ont pas modifié les frontières.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_Iran-Irak"
+        }
+      ]
+    },
+    {
+      "id": "plebiscite-chili",
+      "date": "1988-10-05",
+      "title": "Les Chiliens disent « non » au maintien de Pinochet",
+      "summary": "Le « non » l'emporte avec environ 56 % des voix lors du plébiscite, ouvrant la transition démocratique.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_chilien_de_1988"
+        }
+      ]
+    },
+    {
+      "id": "creation-giec",
+      "date": "1988-11-09",
+      "title": "Première réunion du GIEC",
+      "summary": "Créé par l'Organisation météorologique mondiale et le PNUE, le Groupe d'experts intergouvernemental sur l'évolution du climat tient sa première session à Genève.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Groupe_d'experts_intergouvernemental_sur_l'%C3%A9volution_du_climat"
+        }
+      ]
+    },
+    {
+      "id": "seisme-armenie",
+      "date": "1988-12-07",
+      "title": "Séisme de Spitak en Arménie",
+      "summary": "Le tremblement de terre fait au moins 25 000 morts ; Moscou accepte une aide occidentale.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1988_en_Arm%C3%A9nie"
+        }
+      ]
+    },
+    {
+      "id": "attentat-lockerbie",
+      "date": "1988-12-21",
+      "title": "Attentat de Lockerbie",
+      "summary": "L'explosion d'une bombe à bord du vol Pan Am 103 au-dessus de l'Écosse tue 270 personnes ; un agent libyen sera condamné.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attentat_de_Lockerbie"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-stupefiants-1988",
+      "title": "Convention des Nations unies contre le trafic illicite de stupéfiants et de substances psychotropes",
+      "summary": "Adoptée à Vienne, elle renforce la coopération contre le trafic de drogue et le blanchiment.",
+      "adopted_on": "1988-12-20",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention contre le trafic illicite de stupéfiants et de substances psychotropes",
+          "url": "https://fr.wikipedia.org/wiki/Convention_contre_le_trafic_illicite_de_stup%C3%A9fiants_et_de_substances_psychotropes"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1988",
+      "label": "Croissance du PIB mondial",
+      "value": 4.5,
+      "unit": "%",
+      "previous": 3.8,
+      "change": 0.7,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1988",
+      "label": "Population mondiale",
+      "value": 5.117,
+      "unit": "milliards",
+      "previous": 5.027,
+      "change": 1.79,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "bush-elu-1988",
+      "date": "1988-11-08",
+      "kind": "election",
+      "title": "George H. W. Bush élu président des États-Unis",
+      "summary": "Le vice-président républicain bat le démocrate Michael Dukakis.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1988",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1988"
+        }
+      ]
+    },
+    {
+      "id": "benazir-bhutto-1988",
+      "date": "1988-12-02",
+      "kind": "government",
+      "title": "Benazir Bhutto devient Première ministre du Pakistan",
+      "summary": "Elle est la première femme à diriger le gouvernement d'un pays à majorité musulmane.",
+      "sources": [
+        {
+          "label": "Wikipédia : Benazir Bhutto",
+          "url": "https://fr.wikipedia.org/wiki/Benazir_Bhutto"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "cessez-le-feu-iran-irak",
+    "halabja",
+    "creation-giec"
+  ]
+}

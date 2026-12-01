@@ -1,0 +1,140 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1986,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1986",
+  "moments": [
+    {
+      "id": "challenger",
+      "date": "1986-01-28",
+      "title": "Explosion de la navette Challenger",
+      "summary": "La navette se désintègre 73 secondes après son décollage ; les sept membres d'équipage sont tués.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accident_de_la_navette_spatiale_Challenger"
+        }
+      ]
+    },
+    {
+      "id": "revolution-edsa",
+      "date": "1986-02-25",
+      "title": "La révolution du « pouvoir du peuple » chasse Ferdinand Marcos",
+      "summary": "Des manifestations massives et pacifiques à Manille contraignent le dictateur philippin à l'exil ; Corazon Aquino devient présidente.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_philippine_de_1986"
+        }
+      ]
+    },
+    {
+      "id": "tchernobyl",
+      "date": "1986-04-26",
+      "title": "Catastrophe nucléaire de Tchernobyl",
+      "summary": "L'explosion d'un réacteur en Ukraine soviétique provoque le plus grave accident nucléaire de l'histoire ; un nuage radioactif se répand sur l'Europe et des zones entières sont évacuées.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Catastrophe_nucl%C3%A9aire_de_Tchernobyl"
+        }
+      ]
+    },
+    {
+      "id": "cycle-uruguay",
+      "date": "1986-09-20",
+      "title": "Lancement du cycle d'Uruguay du GATT",
+      "summary": "Ces négociations commerciales aboutiront en 1994 à la création de l'Organisation mondiale du commerce.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cycle_d'Uruguay"
+        }
+      ]
+    },
+    {
+      "id": "sommet-reykjavik",
+      "date": "1986-10-12",
+      "title": "Sommet de Reykjavik entre Reagan et Gorbatchev",
+      "summary": "Les deux dirigeants envisagent une élimination des armes nucléaires, sans accord final ; le sommet prépare le traité FNI.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Sommet_de_Reykjavik"
+        }
+      ]
+    },
+    {
+      "id": "iran-contra",
+      "date": "1986-11-03",
+      "title": "Révélation de l'affaire Iran-Contra",
+      "summary": "Il apparaît que des responsables américains ont vendu secrètement des armes à l'Iran et financé avec les recettes les rebelles nicaraguayens, malgré l'interdiction du Congrès.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_Iran-Contra"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1986",
+      "label": "Croissance du PIB mondial",
+      "value": 3.3,
+      "unit": "%",
+      "previous": 3.7,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1986",
+      "label": "Population mondiale",
+      "value": 4.937,
+      "unit": "milliards",
+      "previous": 4.85,
+      "change": 1.79,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "tchernobyl",
+    "sommet-reykjavik",
+    "revolution-edsa"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1984,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1984",
+  "moments": [
+    {
+      "id": "famine-ethiopie",
+      "date": "1984-10-23",
+      "title": "Le monde découvre la famine en Éthiopie",
+      "summary": "Un reportage de la BBC révèle l'ampleur de la famine de 1983-1985, qui fait des centaines de milliers de morts et suscite une mobilisation mondiale.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Famine_de_1984-1985_en_%C3%89thiopie"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-indira-gandhi",
+      "date": "1984-10-31",
+      "title": "Indira Gandhi est assassinée",
+      "summary": "La Première ministre indienne est tuée par deux de ses gardes du corps sikhs ; des violences antisikhs font des milliers de morts.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Assassinat_d'Indira_Gandhi"
+        }
+      ]
+    },
+    {
+      "id": "catastrophe-bhopal",
+      "date": "1984-12-03",
+      "title": "Catastrophe industrielle de Bhopal en Inde",
+      "summary": "Une fuite de gaz toxique dans une usine d'Union Carbide tue des milliers de personnes ; c'est l'une des pires catastrophes industrielles de l'histoire.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Catastrophe_de_Bhopal"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-contre-torture",
+      "title": "Convention des Nations unies contre la torture",
+      "summary": "Adoptée par l'Assemblée générale, elle interdit la torture en toutes circonstances et crée un comité de suivi.",
+      "adopted_on": "1984-12-10",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants",
+          "url": "https://fr.wikipedia.org/wiki/Convention_contre_la_torture_et_autres_peines_ou_traitements_cruels,_inhumains_ou_d%C3%A9gradants"
+        }
+      ]
+    },
+    {
+      "id": "declaration-sino-britannique",
+      "title": "Déclaration commune sino-britannique sur Hong Kong",
+      "summary": "Signée à Pékin, elle prévoit la rétrocession de Hong Kong en 1997 selon le principe « un pays, deux systèmes ».",
+      "adopted_on": "1984-12-19",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Déclaration commune sino-britannique",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_commune_sino-britannique"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1984",
+      "label": "Croissance du PIB mondial",
+      "value": 4.7,
+      "unit": "%",
+      "previous": 2.6,
+      "change": 2.1,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1984",
+      "label": "Population mondiale",
+      "value": 4.766,
+      "unit": "milliards",
+      "previous": 4.683,
+      "change": 1.77,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "reagan-reelu",
+      "date": "1984-11-06",
+      "kind": "election",
+      "title": "Ronald Reagan réélu président des États-Unis",
+      "summary": "Il bat le démocrate Walter Mondale en remportant 49 États.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1984",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1984"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "catastrophe-bhopal",
+    "famine-ethiopie",
+    "assassinat-indira-gandhi"
+  ]
+}

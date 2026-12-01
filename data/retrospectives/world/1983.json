@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1983,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1983",
+  "moments": [
+    {
+      "id": "tcp-ip",
+      "date": "1983-01-01",
+      "title": "ARPANET adopte le protocole TCP/IP",
+      "summary": "Le passage au protocole TCP/IP est souvent considéré comme la naissance technique d'Internet.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Suite_des_protocoles_Internet"
+        }
+      ]
+    },
+    {
+      "id": "decouverte-vih",
+      "date": "1983-05-20",
+      "title": "Des chercheurs de l'Institut Pasteur décrivent le virus responsable du sida",
+      "summary": "L'équipe de Luc Montagnier et Françoise Barré-Sinoussi publie l'isolement du virus plus tard nommé VIH ; tous deux reçoivent le Nobel de médecine 2008.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Virus_de_l'immunod%C3%A9ficience_humaine"
+        }
+      ]
+    },
+    {
+      "id": "intox-operation-infektion",
+      "date": "1983-07-16",
+      "title": "Le KGB lance une campagne de désinformation sur l'origine du sida",
+      "summary": "En juillet 1983, le journal indien Patriot publie une lettre anonyme affirmant que le virus du sida a été créé par l'armée américaine. Cette « opération INFEKTION » est relayée dans le monde entier ; les autorités russes reconnaîtront en 1992 le rôle des services soviétiques, et l'origine naturelle du virus est établie.",
+      "category": "desinformation",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_INFEKTION"
+        }
+      ]
+    },
+    {
+      "id": "vol-kal-007",
+      "date": "1983-09-01",
+      "title": "L'URSS abat un avion de ligne sud-coréen",
+      "summary": "Le vol 007 de Korean Air Lines, qui avait dévié dans l'espace aérien soviétique, est abattu ; ses 269 occupants sont tués.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Vol_Korean_Air_Lines_007"
+        }
+      ]
+    },
+    {
+      "id": "invasion-grenade",
+      "date": "1983-10-25",
+      "title": "Les États-Unis envahissent la Grenade",
+      "summary": "Après un coup d'État sur l'île, une intervention américaine renverse le gouvernement militaire ; l'Assemblée générale de l'ONU la déplore.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Invasion_de_la_Grenade_par_les_%C3%89tats-Unis"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1983",
+      "label": "Croissance du PIB mondial",
+      "value": 2.6,
+      "unit": "%",
+      "previous": 0.4,
+      "change": 2.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1983",
+      "label": "Population mondiale",
+      "value": 4.683,
+      "unit": "milliards",
+      "previous": 4.599,
+      "change": 1.81,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "alfonsin-elu",
+      "date": "1983-10-30",
+      "kind": "election",
+      "title": "Raúl Alfonsín élu président de l'Argentine",
+      "summary": "Son élection marque le retour de la démocratie après la dictature militaire.",
+      "sources": [
+        {
+          "label": "Wikipédia : Raúl Alfonsín",
+          "url": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "decouverte-vih",
+    "vol-kal-007",
+    "intox-operation-infektion"
+  ]
+}

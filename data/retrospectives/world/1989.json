@@ -1,0 +1,183 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1989,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1989",
+  "moments": [
+    {
+      "id": "fatwa-rushdie",
+      "date": "1989-02-14",
+      "title": "L'ayatollah Khomeini lance une fatwa contre Salman Rushdie",
+      "summary": "Le guide suprême iranien appelle au meurtre de l'auteur des « Versets sataniques », qui vit dès lors sous protection.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Salman_Rushdie"
+        }
+      ]
+    },
+    {
+      "id": "exxon-valdez",
+      "date": "1989-03-24",
+      "title": "Marée noire de l'Exxon Valdez en Alaska",
+      "summary": "Le pétrolier s'échoue et déverse environ 40 000 tonnes de brut dans le détroit du Prince-William.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Exxon_Valdez"
+        }
+      ]
+    },
+    {
+      "id": "tiananmen",
+      "date": "1989-06-04",
+      "title": "Répression sanglante place Tian'anmen à Pékin",
+      "summary": "L'armée chinoise écrase le mouvement de protestation étudiant ; le nombre de morts, jamais établi officiellement, se compte en centaines voire en milliers selon les estimations.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Manifestations_de_la_place_Tian'anmen"
+        }
+      ]
+    },
+    {
+      "id": "elections-pologne-1989",
+      "date": "1989-06-04",
+      "title": "Solidarność triomphe aux élections semi-libres en Pologne",
+      "summary": "Le syndicat remporte presque tous les sièges ouverts à la compétition ; Tadeusz Mazowiecki devient en août le premier chef de gouvernement non communiste du bloc de l'Est.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lections_l%C3%A9gislatives_polonaises_de_1989"
+        }
+      ]
+    },
+    {
+      "id": "chute-mur-berlin",
+      "date": "1989-11-09",
+      "title": "Chute du mur de Berlin",
+      "summary": "L'ouverture de la frontière entre Berlin-Est et Berlin-Ouest symbolise la fin de la guerre froide en Europe.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Chute_du_mur_de_Berlin"
+        }
+      ]
+    },
+    {
+      "id": "revolution-velours",
+      "date": "1989-11-17",
+      "title": "Révolution de Velours en Tchécoslovaquie",
+      "summary": "Des manifestations pacifiques mettent fin au régime communiste ; Václav Havel est élu président le 29 décembre.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_de_Velours"
+        }
+      ]
+    },
+    {
+      "id": "revolution-roumaine",
+      "date": "1989-12-22",
+      "title": "Chute de Nicolae Ceaușescu en Roumanie",
+      "summary": "Un soulèvement renverse le dictateur, exécuté le 25 décembre après un procès expéditif ; les violences font plus d'un millier de morts.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_roumaine_de_1989"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-bale",
+      "title": "Convention de Bâle sur les déchets dangereux",
+      "summary": "Elle contrôle les mouvements transfrontières de déchets dangereux et leur élimination.",
+      "adopted_on": "1989-03-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention de Bâle (1989)",
+          "url": "https://fr.wikipedia.org/wiki/Convention_de_B%C3%A2le_(1989)"
+        }
+      ]
+    },
+    {
+      "id": "convention-droits-enfant",
+      "title": "Convention relative aux droits de l'enfant",
+      "summary": "Adoptée par l'Assemblée générale des Nations unies, elle devient le traité relatif aux droits de l'homme le plus ratifié au monde.",
+      "adopted_on": "1989-11-20",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention relative aux droits de l'enfant",
+          "url": "https://fr.wikipedia.org/wiki/Convention_relative_aux_droits_de_l'enfant"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1989",
+      "label": "Croissance du PIB mondial",
+      "value": 3.6,
+      "unit": "%",
+      "previous": 4.5,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1989",
+      "label": "Population mondiale",
+      "value": 5.207,
+      "unit": "milliards",
+      "previous": 5.117,
+      "change": 1.77,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "chute-mur-berlin",
+    "tiananmen",
+    "elections-pologne-1989"
+  ]
+}

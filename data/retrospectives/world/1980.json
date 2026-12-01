@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1980,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1980",
+  "moments": [
+    {
+      "id": "independance-zimbabwe",
+      "date": "1980-04-18",
+      "title": "Indépendance du Zimbabwe",
+      "summary": "L'ancienne Rhodésie du Sud devient indépendante après une guerre de libération ; Robert Mugabe devient Premier ministre.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Zimbabwe"
+        }
+      ]
+    },
+    {
+      "id": "variole-eradiquee",
+      "date": "1980-05-08",
+      "title": "L'Assemblée mondiale de la santé déclare la variole éradiquée",
+      "summary": "C'est la première maladie humaine éradiquée grâce à la vaccination.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Variole"
+        }
+      ]
+    },
+    {
+      "id": "mont-saint-helens",
+      "date": "1980-05-18",
+      "title": "Éruption du mont Saint Helens aux États-Unis",
+      "summary": "L'éruption explosive du volcan de l'État de Washington fait 57 morts.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mont_Saint_Helens"
+        }
+      ]
+    },
+    {
+      "id": "accords-gdansk-solidarnosc",
+      "date": "1980-08-31",
+      "title": "Les accords de Gdańsk reconnaissent le syndicat Solidarność",
+      "summary": "Les grèves des chantiers navals arrachent au régime communiste polonais la création d'un syndicat indépendant, mené par Lech Wałęsa.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Solidarno%C5%9B%C4%87"
+        }
+      ]
+    },
+    {
+      "id": "guerre-iran-irak",
+      "date": "1980-09-22",
+      "title": "Début de la guerre Iran-Irak",
+      "summary": "L'Irak de Saddam Hussein envahit l'Iran ; le conflit, qui durera huit ans, fait des centaines de milliers de morts.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_Iran-Irak"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1980",
+      "label": "Croissance du PIB mondial",
+      "value": 1.8,
+      "unit": "%",
+      "previous": 4.1,
+      "change": -2.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1980",
+      "label": "Population mondiale",
+      "value": 4.437,
+      "unit": "milliards",
+      "previous": 4.36,
+      "change": 1.78,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "reagan-elu",
+      "date": "1980-11-04",
+      "kind": "election",
+      "title": "Ronald Reagan élu président des États-Unis",
+      "summary": "Le républicain bat le président sortant Jimmy Carter.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1980",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1980"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "guerre-iran-irak",
+    "variole-eradiquee",
+    "accords-gdansk-solidarnosc"
+  ]
+}

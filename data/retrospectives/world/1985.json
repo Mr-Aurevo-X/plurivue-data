@@ -1,0 +1,168 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1985,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1985",
+  "moments": [
+    {
+      "id": "trou-couche-ozone",
+      "date": "1985-05-16",
+      "title": "Découverte du trou dans la couche d'ozone au-dessus de l'Antarctique",
+      "summary": "Des chercheurs du British Antarctic Survey publient dans Nature des mesures montrant un fort appauvrissement printanier de l'ozone, lié aux chlorofluorocarbures.",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trou_dans_la_couche_d'ozone"
+        }
+      ]
+    },
+    {
+      "id": "rainbow-warrior",
+      "date": "1985-07-10",
+      "title": "Les services secrets français coulent le Rainbow Warrior",
+      "summary": "Le navire de Greenpeace, qui s'apprêtait à protester contre les essais nucléaires français, est saboté à Auckland ; un photographe est tué.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Affaire_du_Rainbow_Warrior"
+        }
+      ]
+    },
+    {
+      "id": "seisme-mexico",
+      "date": "1985-09-19",
+      "title": "Séisme de Mexico",
+      "summary": "Le tremblement de terre de magnitude 8,0 fait des milliers de morts dans la capitale mexicaine.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1985_%C3%A0_Mexico"
+        }
+      ]
+    },
+    {
+      "id": "accords-plaza",
+      "date": "1985-09-22",
+      "title": "Accords du Plaza sur le dollar",
+      "summary": "Les ministres des finances du G5 s'accordent pour faire baisser le dollar face au yen et au mark.",
+      "category": "economie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_du_Plaza"
+        }
+      ]
+    },
+    {
+      "id": "tragedie-armero",
+      "date": "1985-11-13",
+      "title": "Tragédie d'Armero en Colombie",
+      "summary": "Une coulée de boue provoquée par l'éruption du Nevado del Ruiz ensevelit la ville et fait plus de 20 000 morts.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_du_Nevado_del_Ruiz_en_1985"
+        }
+      ]
+    },
+    {
+      "id": "sommet-geneve-1985",
+      "date": "1985-11-19",
+      "title": "Premier sommet Reagan-Gorbatchev à Genève",
+      "summary": "Les dirigeants américain et soviétique affirment qu'« une guerre nucléaire ne peut être gagnée et ne doit jamais être menée ».",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Sommet_de_Gen%C3%A8ve_(1985)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-vienne-ozone",
+      "title": "Convention de Vienne pour la protection de la couche d'ozone",
+      "summary": "Cadre de coopération internationale qui ouvrira la voie au protocole de Montréal de 1987.",
+      "adopted_on": "1985-03-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention de Vienne sur la protection de la couche d'ozone",
+          "url": "https://fr.wikipedia.org/wiki/Convention_de_Vienne_sur_la_protection_de_la_couche_d'ozone"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1985",
+      "label": "Croissance du PIB mondial",
+      "value": 3.7,
+      "unit": "%",
+      "previous": 4.7,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1985",
+      "label": "Population mondiale",
+      "value": 4.85,
+      "unit": "milliards",
+      "previous": 4.766,
+      "change": 1.78,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "gorbatchev",
+      "date": "1985-03-11",
+      "kind": "government",
+      "title": "Mikhaïl Gorbatchev devient secrétaire général du Parti communiste de l'URSS",
+      "summary": "Il engage la perestroïka et la glasnost.",
+      "sources": [
+        {
+          "label": "Wikipédia : Mikhaïl Gorbatchev",
+          "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Gorbatchev"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "sommet-geneve-1985",
+    "trou-couche-ozone",
+    "seisme-mexico"
+  ]
+}
