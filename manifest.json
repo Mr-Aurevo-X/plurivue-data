@@ -1,0 +1,45 @@
+{
+  "schema_version": "1",
+  "editions": [
+    {
+      "id": "be",
+      "cadence": "daily",
+      "latest": "data/be/latest.json",
+      "editions": "data/be/editions/",
+      "retrospectives": "data/be/retrospectives/",
+      "almanac": "data/be/almanac/births/"
+    },
+    {
+      "id": "fr",
+      "cadence": "daily",
+      "latest": "data/fr/latest.json",
+      "editions": "data/fr/editions/",
+      "retrospectives": "data/fr/retrospectives/",
+      "almanac": "data/fr/almanac/births/"
+    },
+    {
+      "id": "lu",
+      "cadence": "daily",
+      "latest": "data/lu/latest.json",
+      "editions": "data/lu/editions/",
+      "retrospectives": "data/lu/retrospectives/",
+      "almanac": "data/lu/almanac/births/"
+    },
+    {
+      "id": "eu",
+      "cadence": "weekly",
+      "latest": "data/eu/latest.json",
+      "editions": "data/eu/editions/",
+      "retrospectives": "data/eu/retrospectives/",
+      "almanac": "data/eu/almanac/births/"
+    },
+    {
+      "id": "world",
+      "cadence": "weekly",
+      "latest": "data/world/latest.json",
+      "editions": "data/world/editions/",
+      "retrospectives": "data/world/retrospectives/",
+      "almanac": "data/world/almanac/births/"
+    }
+  ]
+}

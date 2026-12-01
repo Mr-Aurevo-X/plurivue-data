@@ -166,7 +166,8 @@
       "id": "liese",
       "outlet": "Peter Liese, rapporteur ETS au Parlement européen",
       "language": "en",
-      "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/"
+      "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/",
+      "published_at": "2026-10-28T12:20:54+01:00"
     },
     {
       "id": "lalibre",
@@ -220,7 +221,8 @@
       "id": "eurostat-flash",
       "outlet": "Eurostat — estimation rapide de novembre 2026",
       "language": "fr",
-      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "published_at": "2026-12-01T11:00:00+01:00"
     },
     {
       "id": "oireachtas",
@@ -275,7 +277,8 @@
           "outlet_id": "ep",
           "outlet": "Parlement européen — salle de presse",
           "language": "en",
-          "url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/"
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "oireachtas",
@@ -284,7 +287,8 @@
           "url": "https://www.oireachtas.ie/en/press-centre/news-and-features/20261130-european-update-the-oireachtas-national-parliament-office-for-the-european-union/"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "cfp-2028-2034-pas-d-accord",
@@ -350,7 +354,8 @@
           "outlet_id": "nv",
           "outlet": "The New Voice of Ukraine",
           "language": "en",
-          "url": "https://english.nv.ua/business/twenty-four-eu-nations-back-european-commission-plan-for-45-billion-ukraine-loan-in-2027-50663135.html"
+          "url": "https://english.nv.ua/business/twenty-four-eu-nations-back-european-commission-plan-for-45-billion-ukraine-loan-in-2027-50663135.html",
+          "published_at": "2026-11-27T13:50:00+02:00"
         },
         {
           "outlet_id": "consilium",
@@ -360,7 +365,8 @@
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "budget-ue-2027-adopte",
@@ -402,17 +408,20 @@
           "outlet_id": "epvotes",
           "outlet": "EP Votes (résultats des votes du Parlement)",
           "language": "en",
-          "url": "https://epvotes.com/week/2026-W48"
+          "url": "https://epvotes.com/week/2026-W48",
+          "published_at": "2026-11-23"
         },
         {
           "outlet_id": "2eu",
           "outlet": "2eu.brussels",
           "language": "en",
-          "url": "https://2eu.brussels/en/news/european-parliament-adopts-2027-eu-budget-with-199-7-billion-in-commitments-and-211-5-billion-in-payments"
+          "url": "https://2eu.brussels/en/news/european-parliament-adopts-2027-eu-budget-with-199-7-billion-in-commitments-and-211-5-billion-in-payments",
+          "published_at": "2026-12-01"
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "frr-paiements-finaux-30-novembre",
@@ -448,40 +457,47 @@
           "outlet_id": "commission",
           "outlet": "Commission européenne",
           "language": "en",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2619"
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2619",
+          "published_at": "2026-11-30T09:37:47Z"
         },
         {
           "outlet_id": "commission",
           "outlet": "Commission européenne",
           "language": "en",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2622"
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2622",
+          "published_at": "2026-11-30T09:43:07Z"
         },
         {
           "outlet_id": "commission",
           "outlet": "Commission européenne",
           "language": "en",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2621"
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2621",
+          "published_at": "2026-11-30T09:41:04Z"
         },
         {
           "outlet_id": "commission",
           "outlet": "Commission européenne",
           "language": "en",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2620"
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2620",
+          "published_at": "2026-11-30T09:39:21Z"
         },
         {
           "outlet_id": "ansa",
           "outlet": "ANSA",
           "language": "en",
-          "url": "https://www.ansa.it/europa/en/news/2026/11/30/fitto-green-light-for-the-positive-assessment-of-the-final-installment_583e6a54-2b04-4a44-966b-04236576a661.html"
+          "url": "https://www.ansa.it/europa/en/news/2026/11/30/fitto-green-light-for-the-positive-assessment-of-the-final-installment_583e6a54-2b04-4a44-966b-04236576a661.html",
+          "published_at": "2026-11-30T12:49:00+0100"
         },
         {
           "outlet_id": "governo-it",
           "outlet": "Gouvernement italien",
           "language": "en",
-          "url": "https://www.governo.it/en/articolo/green-light-final-nrrp-instalment-worth-eur-284-billion/33221"
+          "url": "https://www.governo.it/en/articolo/green-light-final-nrrp-instalment-worth-eur-284-billion/33221",
+          "published_at": "2026-11-30T15:49:36+01:00"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "lagarde-derniere-audition-pe",
@@ -510,22 +526,26 @@
           "outlet_id": "politico",
           "outlet": "Politico Europe",
           "language": "en",
-          "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/"
+          "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/",
+          "published_at": "2026-11-30T20:01:04+00:00"
         },
         {
           "outlet_id": "bce",
           "outlet": "Banque centrale européenne",
           "language": "en",
-          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "2eu",
           "outlet": "2eu.brussels",
           "language": "en",
-          "url": "https://2eu.brussels/en/news/lagarde-acknowledges-that-ecb-could-have-acted-three-to-six-months-earlier-against-inflation"
+          "url": "https://2eu.brussels/en/news/lagarde-acknowledges-that-ecb-could-have-acted-three-to-six-months-earlier-against-inflation",
+          "published_at": "2026-12-01"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "bce-hernandez-de-cos-propose",
@@ -583,7 +603,8 @@
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "inflation-zone-euro-4-pour-cent",
@@ -617,11 +638,13 @@
           "outlet_id": "eurostat",
           "outlet": "Eurostat",
           "language": "en",
-          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap",
+          "published_at": "2026-11-18T10:00:00Z"
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "single_source"
     },
     {
       "id": "conseil-commerce-30-novembre",
@@ -657,7 +680,8 @@
           "outlet_id": "commission",
           "outlet": "Commission européenne",
           "language": "en",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633",
+          "published_at": "2026-11-30T15:30:30Z"
         },
         {
           "outlet_id": "presidence-ie",
@@ -669,10 +693,12 @@
           "outlet_id": "2eu",
           "outlet": "2eu.brussels",
           "language": "en",
-          "url": "https://2eu.brussels/en/news/commission-estimates-eur22-billion-in-eu-steel-and-aluminium-derivative-exports-still-face-us-tariffs-above-15"
+          "url": "https://2eu.brussels/en/news/commission-estimates-eur22-billion-in-eu-steel-and-aluminium-derivative-exports-still-face-us-tariffs-above-15",
+          "published_at": "2026-12-01"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "ukraine-pret-45-milliards-2027",
@@ -713,7 +739,8 @@
           "outlet_id": "nv",
           "outlet": "The New Voice of Ukraine",
           "language": "en",
-          "url": "https://english.nv.ua/business/twenty-four-eu-nations-back-european-commission-plan-for-45-billion-ukraine-loan-in-2027-50663135.html"
+          "url": "https://english.nv.ua/business/twenty-four-eu-nations-back-european-commission-plan-for-45-billion-ukraine-loan-in-2027-50663135.html",
+          "published_at": "2026-11-27T13:50:00+02:00"
         },
         {
           "outlet_id": "consilium",
@@ -723,7 +750,8 @@
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "russie-15-entites-exportations",
@@ -745,7 +773,8 @@
           "outlet_id": "eulawlive",
           "outlet": "EU Law Live",
           "language": "en",
-          "url": "https://eulawlive.com/council-adds-15-entities-linked-to-russias-military-and-industrial-complex-to-export-restrictions-list/"
+          "url": "https://eulawlive.com/council-adds-15-entities-linked-to-russias-military-and-industrial-complex-to-export-restrictions-list/",
+          "published_at": "2026-11-25T13:00:45+00:00"
         },
         {
           "outlet_id": "consilium",
@@ -755,7 +784,8 @@
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "droits-douane-etats-unis-surcapacites",
@@ -783,17 +813,20 @@
           "outlet_id": "eunews",
           "outlet": "Eunews",
           "language": "en",
-          "url": "https://www.eunews.it/en/2026/11/25/threats-of-new-tariffs-from-the-us-the-commission-responds-overcapacity-is-affecting-us-we-are-not-the-cause/"
+          "url": "https://www.eunews.it/en/2026/11/25/threats-of-new-tariffs-from-the-us-the-commission-responds-overcapacity-is-affecting-us-we-are-not-the-cause/",
+          "published_at": "2026-11-25T17:04:15+01:00"
         },
         {
           "outlet_id": "agenceeurope",
           "outlet": "Agence Europe",
           "language": "fr",
-          "url": "https://agenceurope.eu/fr/bulletin/sommaire/13990"
+          "url": "https://agenceurope.eu/fr/bulletin/sommaire/13990",
+          "published_at": "2026-11-26"
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "ets-reforme-conseil-11-decembre",
@@ -822,7 +855,8 @@
           "outlet_id": "liese",
           "outlet": "Peter Liese, rapporteur ETS au Parlement européen",
           "language": "en",
-          "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/"
+          "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/",
+          "published_at": "2026-10-28T12:20:54+01:00"
         },
         {
           "outlet_id": "agenceeurope",
@@ -831,7 +865,8 @@
           "url": "https://agenceurope.eu/fr/bulletin/article/13991/22/reseau-rte-e-redevances-de-reseau-systeme-ets-les-etats-membres-de-lue-sapprochent-dun-accord"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "aide-etat-gnl-italie",
@@ -854,7 +889,8 @@
           "outlet_id": "eunews",
           "outlet": "Eunews",
           "language": "en",
-          "url": "https://www.eunews.it/en/2026/11/30/lng-eu-approves-e330-million-in-italian-state-aid-for-regasification-terminals-in-piombino-and-ravenna/"
+          "url": "https://www.eunews.it/en/2026/11/30/lng-eu-approves-e330-million-in-italian-state-aid-for-regasification-terminals-in-piombino-and-ravenna/",
+          "published_at": "2026-11-30T14:37:28+01:00"
         },
         {
           "outlet_id": "2eu",
@@ -863,7 +899,8 @@
           "url": "https://2eu.brussels/en/news/commission-approves-330-million-in-italian-state-aid-for-piombino-and-ravenna-lng-terminals"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "methane-report-deux-ans",
@@ -897,7 +934,8 @@
           "outlet_id": "epvotes",
           "outlet": "EP Votes (résultats des votes du Parlement)",
           "language": "en",
-          "url": "https://epvotes.com/week/2026-W48"
+          "url": "https://epvotes.com/week/2026-W48",
+          "published_at": "2026-11-23"
         },
         {
           "outlet_id": "eprs",
@@ -907,7 +945,8 @@
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "cop31-sans-accord-debat",
@@ -951,7 +990,8 @@
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "meta-dsa-engagements",
@@ -974,16 +1014,19 @@
           "outlet_id": "commission",
           "outlet": "Commission européenne",
           "language": "en",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2616"
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2616",
+          "published_at": "2026-11-30T07:57:22Z"
         },
         {
           "outlet_id": "politico",
           "outlet": "Politico Europe",
           "language": "en",
-          "url": "https://www.politico.eu/article/meta-to-let-users-report-illegal-content-in-two-clicks-in-agreement-with-eu/"
+          "url": "https://www.politico.eu/article/meta-to-let-users-report-illegal-content-in-two-clicks-in-agreement-with-eu/",
+          "published_at": "2026-11-30T11:00:00+00:00"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "ia-industrielle-plan-snabe",
@@ -1006,16 +1049,19 @@
           "outlet_id": "commission",
           "outlet": "Commission européenne",
           "language": "en",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2617"
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2617",
+          "published_at": "2026-11-30T08:27:09Z"
         },
         {
           "outlet_id": "eunews",
           "outlet": "Eunews",
           "language": "en",
-          "url": "https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/"
+          "url": "https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/",
+          "published_at": "2026-11-30T15:07:04+01:00"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "quantum-act-propose",
@@ -1049,11 +1095,13 @@
           "outlet_id": "agenceeurope",
           "outlet": "Agence Europe",
           "language": "fr",
-          "url": "https://agenceurope.eu/fr/bulletin/sommaire/13990"
+          "url": "https://agenceurope.eu/fr/bulletin/sommaire/13990",
+          "published_at": "2026-11-26"
         }
       ],
       "image": null,
-      "region": "europe"
+      "region": "europe",
+      "verification": "cross_checked"
     },
     {
       "id": "conseil-jai-3-decembre-migration",
@@ -1097,7 +1145,8 @@
           "url": "https://www.europescope.eu/council/meetings/2026-12-03-jha"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "meloni-albanie-attente-cjue",
@@ -1120,16 +1169,19 @@
           "outlet_id": "lapresse",
           "outlet": "LaPresse",
           "language": "fr",
-          "url": "https://fr.lapresse.it/politique-fr/2026/11/30/migrants-meloni-concernant-les-centres-en-albanie-nous-attendons-la-decision-de-la-cour-europeenne/"
+          "url": "https://fr.lapresse.it/politique-fr/2026/11/30/migrants-meloni-concernant-les-centres-en-albanie-nous-attendons-la-decision-de-la-cour-europeenne/",
+          "published_at": "2026-11-30T14:58:41+00:00"
         },
         {
           "outlet_id": "ilmessaggero",
           "outlet": "Il Messaggero",
           "language": "it",
-          "url": "https://www.ilmessaggero.it/video/invista/meloni_i_centri_in_albania_non_operano_a_piena_capienza_attendiamo_la_sentenza_della_corte_europea-9922753.html"
+          "url": "https://www.ilmessaggero.it/video/invista/meloni_i_centri_in_albania_non_operano_a_piena_capienza_attendiamo_la_sentenza_della_corte_europea-9922753.html",
+          "published_at": "2026-11-30T16:16:48+0100"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "frontex-reforme-proposition",
@@ -1161,7 +1213,8 @@
           "url": "https://home-affairs.ec.europa.eu/news/commission-proposes-stronger-frontex-more-resources-greater-role-returns-and-effective-crisis-2026-10-27_en"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "ruanda-centre-retour-cinq-etats",
@@ -1190,16 +1243,19 @@
           "outlet_id": "dw",
           "outlet": "Deutsche Welle",
           "language": "de",
-          "url": "https://www.dw.com/de/abgelehnte-asylbewerber-sollen-nach-ruanda-abgeschoben-werden/a-79962582"
+          "url": "https://www.dw.com/de/abgelehnte-asylbewerber-sollen-nach-ruanda-abgeschoben-werden/a-79962582",
+          "published_at": "2026-11-16T18:07:19.111Z"
         },
         {
           "outlet_id": "gov-nl",
           "outlet": "Gouvernement néerlandais",
           "language": "en",
-          "url": "https://www.government.nl/latest/news/2026/11/16/the-netherlands-and-european-partners-working-with-rwanda-to-establish-a-return-hub"
+          "url": "https://www.government.nl/latest/news/2026/11/16/the-netherlands-and-european-partners-working-with-rwanda-to-establish-a-return-hub",
+          "published_at": "2026-11-16T15:08:35.645Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "belgique-banque-defense-dsrb",
@@ -1229,22 +1285,26 @@
           "outlet_id": "eunews",
           "outlet": "Eunews",
           "language": "en",
-          "url": "https://www.eunews.it/en/2026/11/30/canada-and-eight-european-countries-launch-the-new-international-defence-investment-bank/"
+          "url": "https://www.eunews.it/en/2026/11/30/canada-and-eight-european-countries-launch-the-new-international-defence-investment-bank/",
+          "published_at": "2026-11-30T17:20:43+01:00"
         },
         {
           "outlet_id": "belga",
           "outlet": "Belga News Agency",
           "language": "en",
-          "url": "https://www.belganewsagency.eu/press-releases/39260/belgium-helps-launch-new-international-bank-for-defence-investment/"
+          "url": "https://www.belganewsagency.eu/press-releases/39260/belgium-helps-launch-new-international-bank-for-defence-investment/",
+          "published_at": "2026-11-30"
         },
         {
           "outlet_id": "gouv-lu",
           "outlet": "Gouvernement luxembourgeois",
           "language": "fr",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html",
+          "published_at": "2026-11-30"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "belgique-frr-derniere-tranche",
@@ -1273,7 +1333,8 @@
           "outlet_id": "lalibre",
           "outlet": "La Libre",
           "language": "fr",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/20/la-derniere-tranche-du-grand-plan-de-relance-post-covid-presque-entierement-validee-ZUVUY52X7VC4TL3IHBCT2GYRQY/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/20/la-derniere-tranche-du-grand-plan-de-relance-post-covid-presque-entierement-validee-ZUVUY52X7VC4TL3IHBCT2GYRQY/",
+          "published_at": "2026-11-20T12:45:32.822Z"
         },
         {
           "outlet_id": "vanpeteghem",
@@ -1282,7 +1343,8 @@
           "url": "https://vanpeteghem.belgium.be/fr/actualites/approbation-de-la-commission-europeenne-de-la-sixieme-et-derniere-demande-de-paiement"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "belgique-quotas-hybrides-chinoises",
@@ -1311,16 +1373,19 @@
           "outlet_id": "rtbf",
           "outlet": "RTBF",
           "language": "fr",
-          "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+          "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959",
+          "published_at": "2026-11-30T16:49:47+01:00"
         },
         {
           "outlet_id": "lavenir",
           "outlet": "L'Avenir",
           "language": "fr",
-          "url": "https://www.lavenir.net/actu/2026/12/04/credit-voitures-chinoises-cryptomonnaies-prisons-voici-tout-ce-qui-change-ce-mardi-1er-decembre-2026-videos-54X4VWRSCZBBZDD4DKHQTMFE2Q/"
+          "url": "https://www.lavenir.net/actu/2026/12/04/credit-voitures-chinoises-cryptomonnaies-prisons-voici-tout-ce-qui-change-ce-mardi-1er-decembre-2026-videos-54X4VWRSCZBBZDD4DKHQTMFE2Q/",
+          "published_at": "2026-12-01T03:00:00.000Z"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "belgique-deficit-excessif-en-suspens",
@@ -1357,16 +1422,19 @@
           "outlet_id": "rtbf",
           "outlet": "RTBF",
           "language": "fr",
-          "url": "https://www.rtbf.be/article/la-commission-europeenne-maintient-en-suspens-la-procedure-pour-deficit-excessif-visant-la-belgique-11820481"
+          "url": "https://www.rtbf.be/article/la-commission-europeenne-maintient-en-suspens-la-procedure-pour-deficit-excessif-visant-la-belgique-11820481",
+          "published_at": "2026-11-24T16:31:21+01:00"
         },
         {
           "outlet_id": "rep-be",
           "outlet": "Représentation de la Commission en Belgique",
           "language": "fr",
-          "url": "https://belgium.representation.ec.europa.eu/actualites-et-evenements/actualites/semestre-europeen-le-bilan-economique-de-la-belgique-2026-11-24_fr"
+          "url": "https://belgium.representation.ec.europa.eu/actualites-et-evenements/actualites/semestre-europeen-le-bilan-economique-de-la-belgique-2026-11-24_fr",
+          "published_at": "2026-11-25T16:42:46+01:00"
         }
       ],
-      "image": null
+      "image": null,
+      "verification": "cross_checked"
     },
     {
       "id": "inflation-flash-novembre",
@@ -1408,9 +1476,11 @@
           "outlet_id": "eurostat-flash",
           "outlet": "Eurostat — estimation rapide de novembre 2026",
           "language": "fr",
-          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+          "published_at": "2026-12-01T11:00:00+01:00"
         }
-      ]
+      ],
+      "verification": "single_source"
     }
   ],
   "regulations": [
