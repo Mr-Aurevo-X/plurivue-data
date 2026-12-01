@@ -1,0 +1,3995 @@
+{
+  "schema_version": "2",
+  "scope": "country",
+  "cadence": "daily",
+  "country": "lu",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T22:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — édition du mardi 1er décembre 2026",
+  "title_i18n": {
+    "en": "Luxembourg — edition of Tuesday 1 December 2026"
+  },
+  "sources_note": "Brouillon de la première édition Luxembourg : sujets publiés entre le 26 novembre et le 1er décembre 2026 au matin par des rédactions luxembourgeoises (RTL, L'essentiel, groupe Wort, Tageblatt, Reporter.lu, Paperjam, Agefi, Les Frontaliers), quelques médias étrangers (ORF, Moneyweb) et des sources officielles (gouvernement, Chambre des Députés, STATEC, BCL, CNFP). Les titres du groupe Wort (Wort, Virgule, Luxembourg Times) appartiennent au même éditeur et comptent pour une seule source indépendante ; leurs pages refusent les robots, seules leurs descriptions RSS sont reprises. Pas d'estimation rapide de l'inflation de novembre disponible au moment de la rédaction : les chiffres STATEC sont ceux d'octobre. Les sujets qu'une seule source indépendante couvre sont conservés et signalés comme non recoupés.",
+  "sources": [
+    {
+      "id": "rtllu",
+      "outlet": "RTL Lëtzebuerg",
+      "language": "lb",
+      "url": "https://www.rtl.lu/"
+    },
+    {
+      "id": "rtlinfos",
+      "outlet": "RTL Infos",
+      "language": "fr",
+      "url": "https://infos.rtl.lu/"
+    },
+    {
+      "id": "rtltoday",
+      "outlet": "RTL Today",
+      "language": "en",
+      "url": "https://today.rtl.lu/"
+    },
+    {
+      "id": "wort",
+      "outlet": "Luxemburger Wort",
+      "language": "de",
+      "url": "https://www.wort.lu/"
+    },
+    {
+      "id": "virgule",
+      "outlet": "Virgule (groupe Wort)",
+      "language": "fr",
+      "url": "https://www.virgule.lu/"
+    },
+    {
+      "id": "luxtimes",
+      "outlet": "Luxembourg Times (groupe Wort)",
+      "language": "en",
+      "url": "https://www.luxtimes.lu/"
+    },
+    {
+      "id": "lessentiel",
+      "outlet": "L'essentiel",
+      "language": "fr",
+      "url": "https://www.lessentiel.lu/fr"
+    },
+    {
+      "id": "lessentielde",
+      "outlet": "L'essentiel (allemand)",
+      "language": "de",
+      "url": "https://www.lessentiel.lu/de"
+    },
+    {
+      "id": "tageblatt",
+      "outlet": "Tageblatt",
+      "language": "de",
+      "url": "https://www.tageblatt.lu/"
+    },
+    {
+      "id": "reporter",
+      "outlet": "Reporter.lu",
+      "language": "de",
+      "url": "https://www.reporter.lu/"
+    },
+    {
+      "id": "paperjam",
+      "outlet": "Paperjam",
+      "language": "fr",
+      "url": "https://paperjam.lu/"
+    },
+    {
+      "id": "gouv",
+      "outlet": "gouvernement.lu",
+      "language": "fr",
+      "url": "https://gouvernement.lu/fr.html"
+    },
+    {
+      "id": "chd",
+      "outlet": "Chambre des Députés",
+      "language": "fr",
+      "url": "https://www.chd.lu/fr"
+    },
+    {
+      "id": "statec",
+      "outlet": "STATEC",
+      "language": "fr",
+      "url": "https://statistiques.public.lu/fr.html"
+    },
+    {
+      "id": "bcl",
+      "outlet": "Banque centrale du Luxembourg",
+      "language": "fr",
+      "url": "https://www.bcl.lu/fr/"
+    },
+    {
+      "id": "cgfp",
+      "outlet": "CGFP",
+      "language": "fr",
+      "url": "https://www.cgfp.lu/"
+    },
+    {
+      "id": "cnfp",
+      "outlet": "Conseil national des finances publiques",
+      "language": "fr",
+      "url": "https://cnfp.public.lu/"
+    },
+    {
+      "id": "minieco",
+      "outlet": "Ministère de l'Économie (réponse parlementaire)",
+      "language": "fr",
+      "url": "https://meco.gouvernement.lu/"
+    },
+    {
+      "id": "orf",
+      "outlet": "ORF",
+      "language": "de",
+      "url": "https://orf.at/"
+    },
+    {
+      "id": "frontaliers",
+      "outlet": "Les Frontaliers",
+      "language": "fr",
+      "url": "https://www.lesfrontaliers.lu/"
+    },
+    {
+      "id": "agefi",
+      "outlet": "Agefi Luxembourg",
+      "language": "fr",
+      "url": "https://www.agefi.lu/"
+    },
+    {
+      "id": "moneyweb",
+      "outlet": "Moneyweb",
+      "language": "en",
+      "url": "https://www.moneyweb.co.za/"
+    },
+    {
+      "id": "idea",
+      "outlet": "Fondation Idea",
+      "language": "fr",
+      "url": "https://www.fondation-idea.lu/"
+    },
+    {
+      "id": "deloitte",
+      "outlet": "Deloitte Luxembourg (communiqué)",
+      "language": "en",
+      "url": "https://www.deloitte.com/lu/en.html"
+    }
+  ],
+  "stories": [
+    {
+      "id": "dsrb-statuts-signes",
+      "category": "politique",
+      "region": "luxembourg-commune",
+      "importance": "important",
+      "verification": "cross_checked",
+      "title": "Banque pour la défense (DSRB) : neuf États signent les statuts à Luxembourg",
+      "summary": "Lundi 30 novembre, à la Philharmonie, les ministres de neuf pays fondateurs (Albanie, Belgique, Canada, Grèce, Lettonie, Luxembourg, Roumanie, Turquie, Ukraine) ont signé les statuts de la Banque pour la défense, la sécurité et la résilience (DSRB), initiative du Canada et du Luxembourg. La Lituanie veut adhérer. Selon Paperjam, la banque vise un démarrage en 2027 et doit encore réunir ses moyens et obtenir la note AAA. Le Wort relève l'absence d'alliés importants et cite des critiques sur la transparence.",
+      "summary_simple": "Neuf pays, dont le Luxembourg et le Canada, ont créé une banque pour financer la défense. Elle doit commencer en 2027.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Statuts signés le 30 novembre 2026 par neuf États fondateurs ; la Lituanie a l'intention d'adhérer.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Luc Frieden : une banque comme la BEI ne peut consacrer qu'une petite partie de ses moyens à la défense ; la DSRB doit orienter les capitaux vers la sécurité et la résilience.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Démarrage visé en 2027 ; la banque doit obtenir la note AAA.",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Des critiques cités par le Wort dénoncent un manque de transparence et mettent en garde contre une économie de guerre durable.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/nei-bank-setzt-op-finanzeierung-vun-defense-projeten-2026033624",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/luxembourg-la-finance-fait-partie-de-la-strategie-pour-maintenir-la-paix-103676525",
+          "published_at": "2026-11-30T13:15:12.773Z"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/banque-de-defense-les-signatures-acquises-le-plus-dur-commence",
+          "published_at": "2026-11-30T13:36:08Z"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/politik/neue-verteidigungsbank-wichtige-verbuendete-fehlen-bei-zeremonie-in-luxemburg/165353489.html",
+          "published_at": "2026-12-01T08:40:08+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "vote-internet-frieden",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Vote par Internet : le gouvernement n'en veut pas pour les prochaines législatives",
+      "summary": "En commission des Institutions de la Chambre lundi, le Premier ministre Luc Frieden (CSV) a déclaré que le gouvernement n'était pas d'avis d'introduire le vote par Internet pour les prochaines élections législatives, invoquant la sécurité et le contrôle du scrutin, et a plaidé pour un « consensus » plutôt qu'une simple majorité. Selon le Wort, les partis restent sceptiques mais une phase de test doit tout de même avoir lieu. Le droit de vote des Luxembourgeois de l'étranger était aussi à l'ordre du jour.",
+      "summary_simple": "Le Premier ministre ne veut pas de vote par Internet aux prochaines élections. Il veut d'abord un large accord des partis.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Luc Frieden : « Le gouvernement n'est pas d'avis qu'il faille introduire un vote par Internet pour les prochaines élections législatives ».",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Les partis restent sceptiques ; une phase de test doit néanmoins être menée.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le vote des Luxembourgeois résidant à l'étranger figurait aussi à l'ordre du jour de la commission.",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/elections-au-luxembourg-pas-de-vote-par-internet-pour-les-prochaines-elections-103676479",
+          "published_at": "2026-11-30T15:40:07.631Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/luxemburg-regierung-will-bei-den-naechsten-wahlen-keine-online-stimmabgabe-103676527",
+          "published_at": "2026-11-30T16:43:08.481Z"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/politik/online-voting-und-stimmen-aus-dem-ausland-werfen-fragen-auf/165295787.html",
+          "published_at": "2026-11-30T15:35:00+00:00"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/accord-sur-la-dsrb-et-votes-decisifs-marqueront-la-semaine",
+          "published_at": "2026-11-27T17:20:03Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "journaliste-kahn-cisjordanie",
+      "category": "politique",
+      "region": "federal",
+      "importance": "important",
+      "verification": "cross_checked",
+      "title": "Journaliste luxembourgeois agressé en Cisjordanie : le gouvernement condamne une attaque « inacceptable »",
+      "summary": "Le journaliste Léonardo Kahn, qui travaille pour le Tageblatt, a été violemment agressé dimanche 29 novembre par des colons israéliens en Cisjordanie, alors qu'il se rendait dans une école pour enfants palestiniens soutenue par le Luxembourg et auparavant détruite par des colons. Le ministère des Affaires étrangères a condamné lundi une attaque « inacceptable » et demandé que les auteurs rendent des comptes. Xavier Bettel a demandé un échange urgent avec l'ambassadeur d'Israël. Le ministère israélien des Affaires étrangères a condamné l'incident et la police israélienne a ouvert une enquête.",
+      "summary_simple": "Un journaliste luxembourgeois a été frappé par des colons israéliens. Le gouvernement luxembourgeois condamne et demande des comptes à Israël.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Gouvernement luxembourgeois : « Le Luxembourg condamne fermement cette attaque, qui est inacceptable. »",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Xavier Bettel : son équipe a demandé un échange urgent avec l'ambassadeur d'Israël au Luxembourg.",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le ministère israélien des Affaires étrangères a condamné l'incident ; la police israélienne a ouvert une enquête.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Éditorial du Tageblatt : ce qu'a vécu son journaliste fait partie du quotidien de nombreux Palestiniens.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-bettel-journaliste.html",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/une-attaque-inacceptable-reagit-le-gouvernement-luxembourgeois-1586072353",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/journaliste-agresse-echange-urgent-entre-bettel-et-l-ambassadeur-d-israel-103676524",
+          "published_at": "2026-11-30T12:38:28.368Z"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/le-luxembourg-reagit-a-lagression-dun-journaliste-en-cisjordanie",
+          "published_at": "2026-11-30T13:56:07Z"
+        },
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Meinung/Angriff-im-Westjordanland-Fuer-unseren-Kollegen-ein-schrecklicher-Arbeitstag-fuer-Palaestinenser-Allt-115148.html",
+          "published_at": "2026-12-01T05:49:07+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "gaza-evacuation-enfants",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Gaza : le Luxembourg s'associe à une initiative d'évacuation d'enfants malades",
+      "summary": "Sept pays européens, dont le Luxembourg, l'Allemagne, les Pays-Bas, le Danemark, la Suède, l'Irlande et la Suisse, ont annoncé une initiative pour évacuer des enfants de la bande de Gaza. Selon le ministre néerlandais du Développement, Sjoerd Sjoerdsma, environ 4.000 enfants attendent une évacuation ; la coalition prévoit d'abord d'en faire sortir 700 pour qu'ils reçoivent des soins médicaux à Amman. Selon l'ORF, 15 millions d'euros sont prévus et l'objectif est de porter ce nombre à 1.000.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Sjoerd Sjoerdsma (Pays-Bas) : environ 4.000 enfants attendent leur évacuation de la bande de Gaza.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Première étape prévue : 700 enfants soignés à Amman.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "15 millions d'euros prévus ; objectif de porter le nombre d'enfants à 1.000.",
+          "source_id": "orf",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/international/initiativ-fir-devakueierung-vu-kanner-an-der-gazastraif-1470443015",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/news/world/seven-european-countries-launch-initiative-to-evacuate-children-from-gaza-1314514112",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "orf",
+          "outlet": "ORF",
+          "language": "de",
+          "url": "https://orf.at/stories/3449765/"
+        },
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/International/Luxemburg-und-sechs-weitere-Laender-wollen-Kinder-aus-Gaza-evakuieren-115165.html",
+          "published_at": "2026-12-01T10:24:10+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "loi-droit-reparation",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Droit à la réparation : la nouvelle loi prolonge la garantie d'un an en cas de réparation",
+      "summary": "La Chambre des députés a adopté le 17 novembre une loi pour promouvoir la réparation des biens de consommation. Selon le gouvernement, lorsqu'un consommateur choisit de faire réparer un produit défectueux plutôt que de le remplacer pendant la garantie légale de conformité, cette garantie est prolongée d'un an. La Direction de la protection des consommateurs et la Chambre des métiers ont lancé la campagne LëtzFixit.lu pour orienter vers les réparateurs. Le Wort souligne que fabricants et ateliers sont davantage mis à contribution.",
+      "summary_simple": "Une nouvelle loi encourage à réparer plutôt qu'à jeter. Si on fait réparer un objet sous garantie, la garantie dure un an de plus.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Loi adoptée par la Chambre le 17 novembre 2026.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Réparation choisie pendant la garantie légale : garantie prolongée d'une année.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Les fabricants et les ateliers sont davantage responsabilisés en cas de panne.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/26-hansen-repairing.html",
+          "published_at": "2026-11-26"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/panorama/in-luxemburg-gilt-jetzt-ein-recht-auf-reparatur-was-bedeutet-das/165297469.html",
+          "published_at": "2026-11-30T15:20:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pl-8847-salaire-minimum-employeurs",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Salaire minimum +3,8 % : un projet de loi prévoit 48 millions d'euros pour les employeurs",
+      "summary": "Le projet de loi 8847 prévoit une contribution d'environ 48 millions d'euros à la Mutualité des employeurs pour amortir la hausse du salaire social minimum (+3,8 %) prévue au 1er janvier 2027, dont le surcoût annuel total pour les entreprises est estimé à 113 millions. L'État prendrait en charge 1,3 point de la hausse, de façon dégressive jusqu'aux salaires de 130 % du SSM, selon la ministre Martine Deprez. Le texte a été présenté lundi en commission ; des députés de l'opposition ont interrogé le mode de calcul.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Contribution prévue : environ 48 millions d'euros ; surcoût total estimé de la hausse du SSM : 113 millions par an.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Martine Deprez : il s'agit d'atténuer la pression jusqu'aux salaires correspondant à 130 % du SSM.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Paperjam chiffre la contribution à 48,3 millions d'euros ; la hausse du SSM elle-même est encore examinée en commission.",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "chd",
+          "outlet": "Chambre des Députés",
+          "language": "fr",
+          "url": "https://www.chd.lu/fr/node/4049"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/accord-sur-la-dsrb-et-votes-decisifs-marqueront-la-semaine",
+          "published_at": "2026-11-27T17:20:03Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pl-8429-police-communale",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Police communale : le gouvernement amende le projet de loi sur l'ordre public dans les communes",
+      "summary": "Le ministre des Affaires intérieures Léon Gloden a présenté lundi aux députés des amendements au projet de loi 8429, qui doit clarifier les compétences du conseil communal, du collège échevinal et du bourgmestre en matière d'ordre public, de sécurité et de salubrité. Les amendements répondent à des oppositions formelles du Conseil d'État et portent notamment sur le bruit, le nourrissage des animaux, la publicité et les feux d'artifice, ainsi que sur l'usage de l'espace public, les marchés et les terrasses.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Amendements gouvernementaux en réponse à des oppositions formelles du Conseil d'État.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Sujets visés : nuisances sonores, nourrissage des animaux, publicité, feux d'artifice.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le texte porte aussi sur l'usage des espaces publics, les marchés et les terrasses.",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "chd",
+          "outlet": "Chambre des Députés",
+          "language": "fr",
+          "url": "https://www.chd.lu/fr/node/4046"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/accord-sur-la-dsrb-et-votes-decisifs-marqueront-la-semaine",
+          "published_at": "2026-11-27T17:20:03Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pl-8782-stock-options-startups",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Start-up : la Chambre doit voter l'imposition allégée des stock-options des salariés",
+      "summary": "Selon Paperjam, les députés doivent se prononcer cette semaine sur le projet de loi 8782 : les salariés qui revendent des actions acquises via un plan d'options d'une start-up éligible seraient imposés sur la plus-value à un quart de leur taux global d'impôt sur le revenu. Le même jour doit être voté le projet 8705 sur l'indépendance et la gouvernance des autorités de surveillance bancaire et des assurances. Le dossier 8782 modifie la loi de 1967 sur l'impôt sur le revenu.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Plus-values sur stock-options de start-up éligibles imposées au quart du taux global (projet 8782).",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le projet 8782 modifie la loi modifiée du 4 décembre 1967 concernant l'impôt sur le revenu.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/accord-sur-la-dsrb-et-votes-decisifs-marqueront-la-semaine",
+          "published_at": "2026-11-27T17:20:03Z"
+        },
+        {
+          "outlet_id": "chd",
+          "outlet": "Chambre des Députés",
+          "language": "fr",
+          "url": "https://www.chd.lu/fr/dossier/8782"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "drones-cadre-juridique",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Drones : le gouvernement veut donner à la police et à l'armée les moyens juridiques d'intervenir",
+      "summary": "Selon Virgule, le gouvernement veut doter la police et l'armée luxembourgeoises de moyens juridiques pour agir contre des drones malveillants, alliés compris, et déployer de nouveaux équipements, même si le pays semble jusqu'ici épargné par des intrusions. Dans un podcast de Reporter.lu, le journaliste Laurent Schmit relève que le gouvernement dit ne pas disposer de preuve technique que des drones aient réellement survolé le pays mi-septembre, et lui reproche de taire certains détails.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le gouvernement veut allouer aux forces policières et militaires les moyens juridiques d'agir contre les drones.",
+          "source_id": "virgule",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Laurent Schmit (Reporter.lu) : le gouvernement tait volontairement certains détails sur les signalements de septembre.",
+          "source_id": "reporter",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/luxembourg/le-luxembourg-organise-sa-riposte-contre-les-drones-la-police-larmee-et-les-allies-du-pays-pourront-intervenir/165157666.html",
+          "published_at": "2026-11-30T10:56:05+00:00"
+        },
+        {
+          "outlet_id": "reporter",
+          "outlet": "Reporter.lu",
+          "language": "de",
+          "url": "https://www.reporter.lu/podcast-on-the-record-dronen-iwwer-letzebuerg-oder-awer-net/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "coordinateurs-sportifs-communaux",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Coordinateurs sportifs communaux : Martine Hansen propose un cadre légal",
+      "summary": "Selon Reporter.lu, la ministre des Sports Martine Hansen a présenté un avant-projet de loi pour donner un cadre légal aux coordinateurs sportifs des communes. Le site, qui parle d'une correction des erreurs des prédécesseurs de la ministre, estime que le texte met fin à un financement de ces postes jusqu'ici contraire à la loi. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Reporter.lu : le financement des coordinateurs sportifs communaux était jusqu'ici dépourvu de base légale.",
+          "source_id": "reporter",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "reporter",
+          "outlet": "Reporter.lu",
+          "language": "de",
+          "url": "https://www.reporter.lu/luxemburg-politik-kommunale-sportkoordinatoren-ministerin-korrigiert-fehler-der-vorgaenger/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "marches-noel-police-treves",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Alerte à Trèves : présence policière renforcée sur les marchés de Noël luxembourgeois",
+      "summary": "Après la fermeture du marché de Noël de Trèves lundi en raison d'une menace, la police grand-ducale a renforcé à titre préventif sa présence sur les principaux marchés de Noël du pays. Selon la police, rien n'indiquait un danger concret au Luxembourg et la situation est revenue à la normale. Elle avait aussi envoyé à Trèves deux chiens et leurs maîtres-chiens. Un étudiant de 22 ans a été arrêté en Allemagne.",
+      "summary_simple": "Après une menace à Trèves, la police a été plus présente sur les marchés de Noël au Luxembourg. Il n'y avait pas de danger connu ici.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Police grand-ducale : pas d'indice concret d'un danger au Luxembourg, renfort décidé à titre préventif.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La police luxembourgeoise a envoyé deux chiens et deux maîtres-chiens en renfort à Trèves.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Police : « Nous avons renforcé notre présence sur les principaux marchés de Noël ».",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/police-verstaerkt-prasens-huet-awer-keng-konkret-hiweiser-op-gefor-288150215",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/presence-renforcee-de-la-police-autour-des-marches-de-noel-761957204",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/luxembourgtreves-la-police-renforce-sa-presence-au-niveau-des-marches-de-noel-103676652",
+          "published_at": "2026-11-30T15:35:34.286Z"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/zentrum/wegen-grosseinsatz-in-trier-zeitweise-erhoehte-polizeipraesenz-auf-luxemburger-weihnachtsmaerkten/165338465.html",
+          "published_at": "2026-11-30T18:08:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "findel-tentative-effraction-police",
+      "category": "police-justice",
+      "region": "luxembourg-commune",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Findel : nouvelle tentative d'effraction dans un bâtiment de la police, un suspect arrêté",
+      "summary": "Dimanche vers 13 heures, un homme a brisé la vitre d'une porte d'entrée et deux autres fenêtres d'un bâtiment de la police grand-ducale, rue de Trèves au Findel, sans parvenir à entrer. La police a identifié comme suspect un homme sans domicile fixe déjà connu de ses services, arrêté sur ordre du parquet. Selon L'essentiel, c'est la deuxième fois en deux semaines que le site policier du Findel est visé.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Tentative d'effraction le 29 novembre vers 13 h, rue de Trèves au Findel ; trois vitres brisées.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le site de la police au Findel a été visé deux fois en deux semaines.",
+          "source_id": "lessentielde",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/nees-gouf-probeiert-an-e-policegebai-um-findel-anzebriechen-2019573949",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-il-tente-de-s-introduire-dans-un-batiment-de-la-police-103676510",
+          "published_at": "2026-11-30T11:49:47.900Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/luxemburg-erneut-nimmt-einbrecher-polizeigebaeude-in-findel-ins-visier-103676512",
+          "published_at": "2026-11-30T12:09:31.475Z"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/zentrum/erneuter-versuchter-einbruch-in-ein-polizeigebaeude-tatverdaechtiger-festgenommen/165326252.html",
+          "published_at": "2026-11-30T15:55:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "findel-vol-londres-milan",
+      "category": "police-justice",
+      "region": "luxembourg-commune",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Un vol Londres-Milan se déroute au Findel à cause d'un passager agressif",
+      "summary": "Dimanche matin, un avion reliant Londres à Milan a fait une escale imprévue à l'aéroport de Luxembourg. Selon la police, un passager avait agressé verbalement l'équipage et d'autres passagers. Les policiers l'ont fait descendre et conduit au commissariat ; les autres passagers ont poursuivi leur voyage vers l'Italie.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Passager débarqué au Findel et conduit au commissariat le 29 novembre.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Police : l'homme a agressé verbalement le personnel de cabine et d'autres passagers.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/e-vol-vu-london-op-mailand-e-sonndeg-de-moien-huet-zu-letzebuerg-missen-teschelanden-957427080",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/luxembourg-un-fauteur-de-trouble-force-un-avion-a-atterrir-au-findel-103676499",
+          "published_at": "2026-11-30T11:28:47.332Z"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/zentrum/poebeleien-im-flugzeug-ungeplante-landung-am-findel/165308486.html",
+          "published_at": "2026-11-30T11:40:45+00:00"
+        },
+        {
+          "outlet_id": "luxtimes",
+          "outlet": "Luxembourg Times (groupe Wort)",
+          "language": "en",
+          "url": "https://www.luxtimes.lu/luxembourg/disruptive-passenger-forces-london-milan-flight-to-land-in-luxembourg/165310582.html",
+          "published_at": "2026-11-30T13:15:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wasserbillig-mere-paie-amende",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Recherché en Allemagne, un Luxembourgeois de 24 ans évite la prison grâce à sa mère",
+      "summary": "La police fédérale allemande a contrôlé samedi un Luxembourgeois de 24 ans à la frontière de Wasserbilligerbrück. Il était recherché par mandat d'arrêt après une condamnation du tribunal de Wittlich pour coups et blessures ; il pouvait éviter la prison en payant 4.500 euros, ce qu'il n'avait pas fait. Libéré sous condition au Luxembourg avec interdiction de quitter le pays, il a vu sa mère régler la somme. Le Wort évoque 45 jours de détention évités.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Amende de 4.500 euros payée par sa mère ; interpellation à Wasserbilligerbrück (Allemagne).",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le jeune homme ne devait pas quitter le Grand-Duché, selon les conditions de sa libération.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "45 jours de détention évités.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/panorama/24-joer-ale-letzebuerger-per-haftbefeel-gesicht-mamm-bezilt-seng-strof-1991912576",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/police-federale-de-treves-interpelle-un-luxembourgeois-de-24-ans-recherche-788015175",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/haftbefehl-in-deutschland-mutter-bewahrt-luxemburger-mit-4500-euro-vor-dem-gefaengnis-103676580",
+          "published_at": "2026-11-30T13:38:53.183Z"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/luxemburger-kann-geldstrafe-nicht-bezahlen-mutter-bewahrt-ihn-vor-45-tagen-haft/165343906.html",
+          "published_at": "2026-11-30T19:04:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "hollerich-cimetiere-vols",
+      "category": "police-justice",
+      "region": "luxembourg-commune",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Cimetière de Hollerich : environ 90 plaintes après les vols de croix, auteurs toujours inconnus",
+      "summary": "Fin juin, 108 tombes ont été endommagées au cimetière de Hollerich et des croix et objets métalliques ont été volés. Selon le service de presse de la justice cité par le Tageblatt, environ 90 plaintes sont parvenues au parquet. Un vol similaire a eu lieu peu après à Bettembourg ; dans les deux cas, les auteurs ne sont toujours pas identifiés. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Environ 90 plaintes enregistrées ; 108 tombes endommagées fin juin.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Luxemburg/Etwa-90-Anzeigen-wurden-wegen-Diebstaehlen-auf-dem-Friedhof-in-Hollerich-registriert-115159.html",
+          "published_at": "2026-12-01T07:10:40+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ettelbruck-controle-gare",
+      "category": "police-justice",
+      "region": "ettelbruck",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Ettelbruck : importante présence de police et de douane près de la gare",
+      "summary": "Lundi en fin d'après-midi, une demi-douzaine de véhicules de police et deux véhicules des douanes ont été vus avenue John F. Kennedy et rue Prince Henri, près de la gare d'Ettelbruck ; une ambulance est aussi intervenue. La police a bloqué une voie à hauteur de la gare. Le motif de l'intervention n'était pas précisé. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Six véhicules de police et deux de la douane sur place le 30 novembre.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/greisser-policepresenz-am-beraich-vun-der-ettelbrecker-gare-943183769",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/importante-presence-policiere-dans-le-secteur-de-la-gare-dettelbruck-1333924579",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bommeleeer-bis-reporte",
+      "category": "police-justice",
+      "region": "luxembourg-commune",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Affaire « Bommeleeër bis » : l'audience d'appel reportée, date de reprise à confirmer",
+      "summary": "Le procès en appel de l'affaire dite « Bommeleeër bis », sur de présumés faux témoignages lors du procès Bommeleeër, n'a pas pu se conclure mardi : l'avocat d'Aloyse Harpes, André Harpes, n'a pas pu se présenter pour raisons de santé. Les médias divergent sur la date de reprise : RTL indique le 12 février, le Wort le 12 janvier 2027. Mardi a aussi été rendu public le décès de l'ancien chef-enquêteur Paul Haan, mort le 8 octobre à 90 ans selon RTL ; il devait être poursuivi pour faux témoignage, mais sa procédure avait été disjointe en raison de son état de santé.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Audience reportée, l'avocat de la défense étant malade ; reprise annoncée au 12 février.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Procès renvoyé au 12 janvier 2027 ; décès de l'ancien enquêteur Paul Haan annoncé mardi.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Paul Haan, ancien chef-enquêteur, est mort le 8 octobre 2026 à 90 ans ; sa procédure avait été disjointe pour raisons de santé.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/setzung-vun-desem-denschdeg-op-den-12-februar-verreckelt-1474047232",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/de-paul-haan-freiere-chef-enqueteur-ass-am-alter-vun-90-joer-gestuerwen-2123851982",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/stadaland/bommeleeer-bis-prozess-auf-den-12.-januar-2027-vertagt/165356565.html",
+          "published_at": "2026-12-01T09:50:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "siden-detournement",
+      "category": "police-justice",
+      "region": "diekirch",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Siden : un ancien receveur soupçonné d'avoir détourné plus que prévu",
+      "summary": "Selon Reporter.lu, un ancien receveur du syndicat intercommunal d'assainissement des eaux usées Siden aurait détourné davantage d'argent que ce qui était connu jusqu'ici. L'enquête pénale est toujours en cours, mais l'intéressé a déjà perdu son emploi, ce qu'il conteste devant la justice. L'essentiel avait auparavant fait état d'un détournement présumé de 73.000 euros.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Enquête pénale en cours ; l'ancien receveur, licencié, conteste son licenciement en justice.",
+          "source_id": "reporter",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Contexte : L'essentiel avait déjà rapporté qu'un employé du Siden aurait détourné 73.000 euros.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "reporter",
+          "outlet": "Reporter.lu",
+          "language": "de",
+          "url": "https://www.reporter.lu/luxemburg-betruegerische-uebwerweisungen-der-dubiose-geldabfluss-beim-siden/"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/nord-du-luxembourg-un-employe-du-siden-aurait-detourne-73-000-euros-103526195",
+          "published_at": "2026-03-14T11:09:40.244Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "petange-bagarre-cafe",
+      "category": "police-justice",
+      "region": "petange",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Pétange : une dispute dans un café tourne à la bagarre, un blessé à la tête",
+      "summary": "Dimanche soir, une dispute entre plusieurs personnes a dégénéré dans un café de la place du Marché à Pétange. Selon la police, un homme frappé par un autre a perdu l'équilibre et chuté dans un escalier ; il a été blessé à la tête. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Police : un homme a été frappé, a perdu l'équilibre et a chuté dans un escalier.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/dans-un-cafe-a-petange-il-se-fait-frapper-et-tombe-dans-l-escalier-lors-d-une-bagarre-103676500",
+          "published_at": "2026-11-30T11:27:54.751Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "aides-etudes-faux-certificats",
+      "category": "education",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Aides aux études : plus de 70 plaintes pour faux certificats, près de 45.000 euros indûment versés",
+      "summary": "Depuis l'année académique 2021/2022, 44.947,91 euros d'aides financières pour études supérieures ont été versés sur la base de documents falsifiés, selon Virgule. Plus de 70 plaintes sont en cours de traitement et 306 cas ont été recensés, d'après la réponse du ministère de l'Enseignement supérieur relayée par le Luxembourg Times. Selon L'essentiel, la ministre Stéphanie Obertin précise que seuls 19 paiements ont été effectués sur la base de faux, dans une réponse au député Sven Clement (Pirates).",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "44.947,91 euros versés indûment depuis 2021/2022 ; 306 cas recensés.",
+          "source_id": "virgule",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Plus de 70 plaintes pour documents de bourse falsifiés en cours de traitement.",
+          "source_id": "luxtimes",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "19 paiements sur base de faux documents sur 306 cas recensés jusqu'au 23 novembre 2026.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/luxembourg/faux-certificats-de-demandes-de-bourses-detudes-plus-de-70-plaintes-et-306-cas-recenses/165159430.html",
+          "published_at": "2026-11-30T05:55:00+00:00"
+        },
+        {
+          "outlet_id": "luxtimes",
+          "outlet": "Luxembourg Times (groupe Wort)",
+          "language": "en",
+          "url": "https://www.luxtimes.lu/luxembourg/luxembourg-pays-out-almost-50000-in-false-higher-education-aid-claims-since-2021/165324903.html",
+          "published_at": "2026-11-30T16:00:00+00:00"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-306-tentatives-de-fraudes-aux-bourses-d-etudes-en-six-ans-103674186",
+          "published_at": "2026-11-27T09:21:10.393Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "maths-groupe-langue",
+      "category": "education",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Mathématiques en groupe de langue ou en classe mixte : le ministère ne veut rien imposer",
+      "summary": "Dès la prochaine rentrée, les écoles pourront enseigner les mathématiques en groupe de langue d'alphabétisation ou en classe mixte, sans prescription du ministère. En réponse à la députée Djuna Bernard (déi gréng), le ministre Claude Meisch indique que l'école pilote rapporte des résultats très positifs et ne voit pas de problème en cas de changement d'école, les objectifs pédagogiques étant partout les mêmes. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Claude Meisch : les objectifs pédagogiques sont les mêmes partout, pas de problème en cas de changement d'école.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/mathe-a-sproochegrupp-oder-a-gemeschter-klass-ministere-well-naischt-virschreiwen-179598493",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "allemand-secondaire-classique-critiques",
+      "category": "education",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Allemand au lycée classique : les plans de Claude Meisch divisent syndicat et partis",
+      "summary": "Après l'avis d'une commission sur l'allemand, les projets du ministre Claude Meisch pour le secondaire classique suscitent des réactions opposées, rapporte le Tageblatt. Le syndicat d'enseignants SEW/OGBL craint une nouvelle érosion du niveau de langue et voit le modèle trilingue en danger, le LSAP regrette l'absence de concept d'ensemble, tandis que la députée verte Djuna Bernard y voit un moyen de réduire la frustration des élèves. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "SEW/OGBL : le modèle trilingue du secondaire est en danger.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "LSAP : il manque un concept global.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Djuna Bernard (déi gréng) : possibilité de réduire la frustration des élèves.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Nachrichten/Zwischen-Frustabbau-Klientelpolitik-und-einem-fehlenden-Gesamtkonzept-Meischs-Deutsch-Plaene-in-115149.html",
+          "published_at": "2026-12-01T05:54:37+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "statec-competences-numeriques",
+      "category": "education",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Près de 4 personnes sur 10 sans compétences numériques de base au Luxembourg",
+      "summary": "Selon une infographie récente du STATEC, près de 4 résidents sur 10 ne possédaient pas en 2025 les compétences numériques de base, avec de forts écarts selon l'âge et le niveau d'éducation. Ces personnes renoncent plus souvent aux démarches en ligne, mais 50,2 % d'entre elles estiment avoir des compétences satisfaisantes. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Près de 40 % des personnes sans compétences numériques de base en 2025 ; 50,2 % d'entre elles s'estiment pourtant compétentes.",
+          "source_id": "statec",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "statec",
+          "outlet": "STATEC",
+          "language": "fr",
+          "url": "https://statistiques.public.lu/fr/publications/series/infographie/2026/infographie-07-26.html",
+          "published_at": "2026-11-23"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "reforme-cheque-service-accueil-2027",
+      "category": "petite-enfance",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Crèches : ce que la réforme du chèque-service accueil changera en avril 2027",
+      "summary": "La réforme du chèque-service accueil doit entrer en vigueur le 1er avril 2027, avec un encadrement renforcé des enfants, de nouvelles règles pour les structures privées et un contrôle accru des fonds publics. Sur RTL Radio, la rapporteure Barbara Agostino (DP) veut réduire l'écart entre structures conventionnées et non conventionnées ; Djuna Bernard (déi gréng) insiste sur le contrôle de l'usage des fonds ; Paolo Fiorucci (FELSEA) dit le secteur privé prêt mais demande plus de flexibilité pour le personnel.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Entrée en vigueur prévue le 1er avril 2027.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Projet de loi n° 8686 : avis complémentaire du Conseil d'État du 18 novembre 2026 sur les amendements parlementaires.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Paolo Fiorucci (FELSEA) : les parents ne pourront plus déposer les enfants à 7 h et les reprendre à 19 h sans tenir compte des horaires prévus.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Barbara Agostino (DP) : réduire l'écart entre structures conventionnées et non conventionnées.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/ce-qui-va-changer-pour-les-parents-des-avril-2027-914967866",
+          "published_at": "2026-11-28"
+        },
+        {
+          "outlet_id": "chd",
+          "outlet": "Chambre des Députés",
+          "language": "fr",
+          "url": "https://www.chd.lu/fr/dossier/8686"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pension-progressive-premiers-beneficiaires",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Pension progressive : 90 bénéficiaires dix mois après son lancement",
+      "summary": "Au 10 novembre, 90 personnes percevaient la nouvelle pension progressive introduite au 1er janvier 2026, selon des chiffres de la CNAP communiqués à Paperjam : 14 allocations définitives et 76 avances en attendant les calculs définitifs. La caisse avait reçu 215 demandes d'attestation d'éligibilité et 91 demandes d'allocation. Le salarié doit obtenir l'accord de son employeur pour réduire son temps de travail ; la CNAP estime trop tôt pour juger la demande. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "90 bénéficiaires au 10 novembre 2026 (14 allocations définitives, 76 avances).",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Malik Djebbar (CNAP) : si l'employeur refuse, la caisse ne peut pas intervenir.",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/la-retraite-progressive-est-versee-a-ses-premiers-beneficiaires",
+          "published_at": "2026-11-27T16:48:02Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "reforme-retraites-debat-idea",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Réforme des retraites : un débat de la Fondation Idea plus indulgent envers le gouvernement",
+      "summary": "Lors d'un débat organisé le 26 novembre par la Fondation Idea à la Chambre de commerce, l'économiste français Hippolyte d'Albis a souligné l'incertitude des projections démographiques à long terme, rapporte RTL Infos. La réforme adoptée en 2025 ajoute progressivement huit mois de cotisation d'ici 2030 pour la pension anticipée et porte le taux de cotisation de 24 % à 25,5 % ; le gouvernement issu des élections de 2028 devra préparer une nouvelle réforme.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Huit mois de cotisation ajoutés progressivement d'ici 2030 ; taux de cotisation porté à 25,5 %.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Hippolyte d'Albis : l'Insee a échoué en 2021 à prévoir l'évolution de la population française.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Débat « Vieillissement des actifs : quo vadis ? » organisé par la Fondation Idea à la Chambre de commerce.",
+          "source_id": "idea",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/a-t-on-juge-trop-durement-la-reforme-des-retraites-du-luxembourg-86479652",
+          "published_at": "2026-11-27"
+        },
+        {
+          "outlet_id": "idea",
+          "outlet": "Fondation Idea",
+          "language": "fr",
+          "url": "https://www.fondation-idea.lu/2026/11/03/debat-de-midi-didea-vieillissement-des-actifs-quo-vadis/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "aca-pensions-complementaires",
+      "category": "pensions",
+      "region": "luxembourg-commune",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Assurances : l'ACA veut ouvrir le chantier des pensions complémentaires",
+      "summary": "L'Association des compagnies d'assurances et de réassurance (ACA) a réuni environ 750 participants lundi au Kirchberg pour son Insurance Day, à l'occasion de ses 70 ans. Selon L'essentiel, l'association y a plaidé pour ouvrir le chantier des pensions complémentaires, aux côtés de débats sur l'assurance vie, la transmission de patrimoine et l'intelligence artificielle. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Environ 750 participants à l'ACA Insurance Day le 30 novembre.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/assurances-au-luxembourg-ouvrir-le-chantier-des-pensions-complementaires-103676602",
+          "published_at": "2026-11-30T19:50:42.423Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "paquet-independants",
+      "category": "travail",
+      "region": "federal",
+      "importance": "important",
+      "verification": "cross_checked",
+      "title": "Indépendants : chômage après un an d'activité, forfait de frais et fin des droits de donation en ligne directe",
+      "summary": "Le gouvernement a présenté mardi 1er décembre un paquet de mesures pour les plus de 30.000 indépendants du pays. L'accès au chômage complet sera ouvert après un an d'affiliation au lieu de deux ; le chômage partiel pour force majeure et le chômage pour intempéries ou technique leur seront étendus. Une déduction forfaitaire optionnelle de 25 % des frais (chiffre d'affaires jusqu'à 100.000 euros, plafond 12.500 euros) est prévue, ainsi que l'abrogation des droits de donation en ligne directe dès 2028 et une aide « Ready4Transfer » pour la transmission d'entreprise.",
+      "summary_simple": "Le gouvernement veut mieux protéger les indépendants : chômage plus facile à obtenir, impôts simplifiés et transmission d'entreprise facilitée.",
+      "why": "Les indépendants avaient jusqu'ici un accès plus restreint aux protections sociales que les salariés.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Plus de 30.000 travailleurs indépendants au Luxembourg.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Période d'affiliation pour le chômage complet réduite de deux ans à un an.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Luc Frieden : « L'indépendant veut sa liberté, mais a aussi droit à un peu de sécurité. »",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon le ministère de l'Économie cité par RTL, environ 250 entreprises par an seront à reprendre entre 2025 et 2035.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Déduction forfaitaire de 25 % du chiffre d'affaires (jusqu'à 100.000 €), au maximum 12.500 € par an.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Droits de donation en ligne directe abrogés dès 2028, y compris entre conjoints et partenaires enregistrés depuis plus de trois ans.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/01-gouv-independants.html",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/video-conference-presse/2026/12-decembre/01-presentation-paquet-independants.html",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/regierung-well-selbststanneger-entlaaschten-2033424216",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/travail-luxembourg-chomage-transmission-retraite-des-aides-pour-les-independants-103676920",
+          "published_at": "2026-12-01T10:04:42.608Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "adem-50-ans",
+      "category": "travail",
+      "region": "luxembourg-commune",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "L'ADEM fête ses 50 ans face à un marché du travail transformé",
+      "summary": "L'Agence pour le développement de l'emploi (ADEM) a célébré lundi ses 50 ans lors d'une séance académique à Hollerich, en présence du Grand-Duc, du président de la Chambre et du Premier ministre. Créée par la loi du 21 février 1976 sous le nom d'Administration de l'emploi, elle opérait alors dans un pays proche du plein emploi : en moyenne, 456 personnes cherchaient un travail chaque mois et le taux de chômage était de 0,3 %, selon RTL. Fin octobre 2026, 20.435 demandeurs d'emploi résidents étaient inscrits.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "ADEM créée par la loi du 21 février 1976 ; 456 demandeurs d'emploi en moyenne par mois à l'époque.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "20.435 demandeurs d'emploi résidents disponibles au 31 octobre 2026.",
+          "source_id": "statec",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/adem-feiert-50-joer-a-steet-virun-neien-erausfuerderungen-303900743",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/news/luxembourg/adem-celebrates-50-years-and-prepares-for-future-challenges-499002950",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/01-anniversaire-adem.html",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "statec",
+          "outlet": "STATEC",
+          "language": "fr",
+          "url": "https://statistiques.public.lu/fr/actualites/2026/adem-10-26.html",
+          "published_at": "2026-11-20"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "chomage-revenus-locatifs",
+      "category": "travail",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Chômage : des revenus locatifs peuvent priver un demandeur d'emploi de toute indemnité",
+      "summary": "Un homme qui avait en principe droit à 2.303 euros d'indemnités de chômage par mois n'a rien perçu, rapportent L'essentiel et Virgule, à la suite d'une enquête du Wort. L'article L.521-18 du Code du travail impose de déclarer à l'ADEM tous ses revenus, y compris non professionnels comme les loyers ; au-delà d'un certain seuil, ces revenus sont déduits de l'indemnité.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Article L.521-18 du Code du travail : obligation de déclarer à l'ADEM tous les revenus, y compris locatifs.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Indemnité théorique de 2.303 euros par mois entièrement absorbée.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/chomage-au-luxembourg-une-personne-perdant-son-emploi-peut-se-retrouver-sans-indemnites-103676643",
+          "published_at": "2026-11-30T20:04:32.210Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/luxemburg-warum-manche-arbeitslose-keinen-cent-von-der-adem-bekommen-103676687",
+          "published_at": "2026-11-30T20:14:16.971Z"
+        },
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/luxembourg/quand-les-revenus-locatifs-absorbent-les-indemnites-de-chomage/165272516.html",
+          "published_at": "2026-11-30T16:55:21+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "artisanat-15000-departs",
+      "category": "travail",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Artisanat : plus de 15.000 salariés partiront à la retraite d'ici cinq ans",
+      "summary": "Plus de 15.000 salariés de l'artisanat luxembourgeois atteindront l'âge de la retraite dans les cinq prochaines années, alerte la Chambre des Métiers dans sa note de conjoncture publiée lundi 30 novembre. Selon elle, la formation ne suffira pas à compenser ces départs, le chômage restant très faible dans les métiers artisanaux ; elle réclame une meilleure orientation vers ces professions. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Plus de 15.000 départs à la retraite attendus en cinq ans dans l'artisanat.",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/15-000-salaries-de-lartisanat-bientot-en-age-de-partir",
+          "published_at": "2026-11-30T14:36:47Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ssm-methode-calcul-impasse",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Salaire minimum : syndicats et patronat toujours divisés sur la méthode de calcul",
+      "summary": "Réunis jeudi 26 novembre au Comité permanent du travail et de l'emploi, syndicats et patronat ne se sont pas accordés sur le calcul du revenu médian servant de référence (60 %) au salaire social minimum. Les syndicats veulent y intégrer le 13e mois et d'autres suppléments, le patronat défend la méthode d'Eurostat. Le ministre du Travail Marc Spautz présentera une proposition au gouvernement début 2027 et dit avoir « très peu d'espoir » de rapprocher les positions. Le Tageblatt rappelle qu'une procédure d'infraction de la Commission européenne est en cours depuis juillet.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Marc Spautz : « très peu d'espoir » de rapprocher les partenaires sociaux ; « la politique » devra alors prendre ses responsabilités.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Nora Back (OGBL) : on ne peut pas attendre que la crise du logement soit résolue pour agir.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Charlotte Junck (UEL) met en avant « la réalité économique des entreprises ».",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon le Tageblatt, la Commission européenne a engagé une procédure d'infraction en juillet ; le ministre doit élaborer un compromis.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/le-ministre-a-tres-peu-despoir-de-parvenir-a-rapprocher-les-positions-des-partenaires-sociaux-1298412309",
+          "published_at": "2026-11-26"
+        },
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/nach-net-dkugel-fonnt-fir-dberechnungsmethod-vum-mindestloun-1212370921",
+          "published_at": "2026-11-26"
+        },
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Nachrichten/Arbeitsminister-muss-Kompromissloesung-zum-Mindestlohn-ausarbeiten-115023.html",
+          "published_at": "2026-11-26T16:03:32+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "fonction-publique-accord-salarial",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Fonction publique : l'OGBL réclame une place à la table, la CGFP reste seul partenaire",
+      "summary": "L'OGBL réclame de participer aux négociations du prochain accord salarial 2027-2028 de la fonction publique, jusqu'ici menées avec la seule CGFP, et demande une hausse de 5 % sur les 200 premiers points indiciaires. Selon le syndicat, plus de 75.000 salariés sont concernés par ces accords. La CGFP indique que le ministre Serge Wilmes a confirmé qu'elle restait le partenaire exclusif du gouvernement, forte de 23 des 24 sièges à la Chambre des fonctionnaires et employés publics.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "OGBL : hausse demandée de 5 % sur les 200 premiers points indiciaires ; plus de 75.000 salariés concernés selon le syndicat.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "CGFP : le ministre Serge Wilmes confirme qu'elle demeure le partenaire de négociation exclusif du gouvernement.",
+          "source_id": "cgfp",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La CGFP détient 23 des 24 sièges à la Chambre des fonctionnaires et employés publics.",
+          "source_id": "cgfp",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Nachrichten/OGBL-will-Mitsprache-bei-Gehaelterabkommen-im-oeffentlichen-Dienst-114685.html",
+          "published_at": "2026-11-16T19:02:12+00:00"
+        },
+        {
+          "outlet_id": "cgfp",
+          "outlet": "CGFP",
+          "language": "fr",
+          "url": "https://www.cgfp.lu/actualites/2026/la-cgfp-exigeait-des-clarifications-et-le-gouvernement-repond"
+        },
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/nach-net-dkugel-fonnt-fir-dberechnungsmethod-vum-mindestloun-1212370921",
+          "published_at": "2026-11-26"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cour-des-comptes-dette",
+      "category": "budget",
+      "region": "federal",
+      "importance": "important",
+      "verification": "single_source",
+      "title": "Budget 2027 : la trajectoire de la dette inquiète la Cour des comptes",
+      "summary": "Devant la commission des Finances le 24 novembre, le vice-président de la Cour des comptes Patrick Graffé a appelé à plus de rigueur : la dette est passée de 8 % du PIB en 2007 à près de 30 % en 2026, et le FMI prévoit 39,7 % en 2031. Les intérêts devraient passer de 316 à 959 millions d'euros entre 2025 et 2030. Des députés de la majorité ont répondu que l'avis sous-estimait l'importance des investissements publics. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Patrick Graffé : être encore sous 30 % du PIB ne doit pas donner un faux sentiment de sécurité.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Intérêts de la dette : 453 M€ en 2026 ; de 316 à 959 M€ entre 2025 et 2030 selon la programmation pluriannuelle.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "chd",
+          "outlet": "Chambre des Députés",
+          "language": "fr",
+          "url": "https://www.chd.lu/fr/node/4026"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cnfp-reforme-fiscale",
+      "category": "budget",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Réforme fiscale de 900 millions : selon le CNFP, les contribuables en financent près de la moitié",
+      "summary": "Le président du Conseil national des finances publiques (CNFP), Romain Bausch, calcule que l'État économise environ 420 millions d'euros en n'adaptant pas le barème de l'impôt à l'inflation, rapporte le Wort. Selon lui, les contribuables financent ainsi eux-mêmes près de la moitié de la réforme fiscale d'environ 900 millions d'euros, la non-adaptation portant sur les barèmes 2026 et 2027, précise le Luxembourg Times. Dans son évaluation de novembre, le CNFP chiffre le coût de la réforme à environ un milliard d'euros par an et note que les recettes liées à la non-adaptation du barème figurent déjà dans les prévisions.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Romain Bausch (CNFP) : la non-adaptation du barème à l'inflation rapporte environ 420 millions d'euros à l'État.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Évaluation CNFP de novembre 2026 : coût de la réforme fiscale estimé à environ 1 milliard d'euros par an.",
+          "source_id": "cnfp",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/wirtschaft/romain-bausch-steuerzahler-finanzieren-die-reform-zur-haelfte-selbst/165312274.html",
+          "published_at": "2026-12-01T04:00:00+00:00"
+        },
+        {
+          "outlet_id": "luxtimes",
+          "outlet": "Luxembourg Times (groupe Wort)",
+          "language": "en",
+          "url": "https://www.luxtimes.lu/businessandfinance/taxpayers-will-foot-close-to-half-the-bill-for-luxembourgs-900m-tax-reform-cnfp-says/165299685.html",
+          "published_at": "2026-12-01T04:00:00+00:00"
+        },
+        {
+          "outlet_id": "cnfp",
+          "outlet": "Conseil national des finances publiques",
+          "language": "fr",
+          "url": "https://cnfp.public.lu/fr/evaluations/2026/evaluation-novembre2026.html",
+          "published_at": "2026-11-17"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "echanges-fiscaux-36-millions",
+      "category": "budget",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Échanges d'informations fiscales : 36 millions d'euros de redressements depuis 2020",
+      "summary": "Depuis 2020, 120.319 contrôles ont été menés à partir de données transmises par des administrations fiscales étrangères, a indiqué le ministre des Finances Gilles Roth (CSV) en réponse au député Marc Hansen (DP). 8.465 dossiers ont été rectifiés, soit 7 %, pour 36,17 millions d'euros de redressements entre début 2020 et septembre 2026.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "120.319 contrôles, 8.465 dossiers rectifiés, 36,17 M€ de redressements (2020 à septembre 2026).",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/impots-au-luxembourg-36-millions-d-euros-les-echanges-fiscaux-peuvent-rapporter-gros-103676440",
+          "published_at": "2026-11-30T09:38:36.435Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/luxemburg-internationaler-steueraustausch-fuehrt-zu-millionenforderungen-103676455",
+          "published_at": "2026-11-30T10:05:28.202Z"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/le-fisc-decouvre-36-millions-deuros-dimpots-a-payer",
+          "published_at": "2026-11-30T09:31:39Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "budget-justice-2027",
+      "category": "budget",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Budget 2027 : 401,9 millions d'euros pour la Justice, en hausse de 11,46 %",
+      "summary": "Le budget 2027 prévoit 401,9 millions d'euros pour la Justice, soit 1,22 % du budget de l'État et environ 41 millions de plus qu'en 2026 (+11,46 %), a expliqué la ministre Elisabeth Margue aux députés. La hausse s'explique surtout par le plan de recrutement de magistrats (environ 38 millions), la digitalisation et la préparation d'un droit pénal des mineurs. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "401,9 M€ pour la Justice en 2027, +11,46 %.",
+          "source_id": "chd",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "chd",
+          "outlet": "Chambre des Députés",
+          "language": "fr",
+          "url": "https://www.chd.lu/fr/node/4036"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "inflation-octobre-2-7",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Inflation : 2,7 % sur un an en octobre, l'énergie reste en forte hausse",
+      "summary": "Selon le STATEC, l'inflation annuelle a reculé de 2,9 % en septembre à 2,7 % en octobre, grâce à une contribution moindre des services (baisse saisonnière des tarifs des crèches et maisons relais). L'énergie reste en hausse de 13,2 % sur un an : +64,8 % pour le mazout, +45,1 % pour le diesel et +24,6 % pour l'essence. L'alimentation progresse de 1,5 %. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Inflation annuelle : 2,7 % en octobre 2026 contre 2,9 % en septembre.",
+          "source_id": "statec",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Mazout de chauffage +64,8 % sur un an ; diesel +45,1 % ; essence +24,6 %.",
+          "source_id": "statec",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "statec",
+          "outlet": "STATEC",
+          "language": "fr",
+          "url": "https://statistiques.public.lu/fr/actualites/2026/stn42-26-ipc.html",
+          "published_at": "2026-11-04"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "chomage-octobre-6-4",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Chômage stable à 6,4 %, mais 9,2 % de demandeurs d'emploi en plus sur un an",
+      "summary": "Au 31 octobre, 20.435 demandeurs d'emploi résidents étaient inscrits à l'ADEM, soit 9,2 % de plus qu'un an plus tôt ; le taux de chômage corrigé des variations saisonnières reste stable à 6,4 %. La hausse est plus forte chez les plus qualifiés (+12,9 %) et chez les 16-29 ans (+15,3 %). 9.653 personnes percevaient l'indemnité de chômage complet. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Taux de chômage : 6,4 % (octobre 2026), 20.435 demandeurs d'emploi (+9,2 % sur un an).",
+          "source_id": "statec",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "statec",
+          "outlet": "STATEC",
+          "language": "fr",
+          "url": "https://statistiques.public.lu/fr/actualites/2026/adem-10-26.html",
+          "published_at": "2026-11-20"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "agriculture-2025-exceptionnelle",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Agriculture : 2025, une année exceptionnelle pour les exploitations",
+      "summary": "Le Service d'économie rurale (SER) a présenté lundi, lors de la Journée de l'agriculture, des résultats exceptionnels pour 2025 : le résultat moyen par travailleur non salarié a atteint 92.500 euros, grâce à de bonnes conditions météo et aux prix élevés du lait et de la viande. RTL et RTL Today notent toutefois que des inquiétudes pèsent déjà sur 2026.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Résultat moyen de 92.500 euros par unité de travail non salariée en 2025.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Roger Barthelmy (SER) : la météo et les prix du marché, notamment du lait et de la viande, ont joué.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/2025-aussergeweinlech-gutt-joer-fir-baueren-freed-awer-och-scho-rem-riwwer-564335333",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/news/luxembourg/2025-brings-record-income-for-luxembourg-farmers-but-worries-loom-for-2026-827576665",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites.gouvernement2024%2Bde%2Bactualites%2Btoutes_actualites%2Bcommuniques%2B2026%2B11-novembre%2B30-hansen-dag-landwirtschaft.html",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "deloitte-revenus-545m",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Deloitte Luxembourg : 545 millions d'euros de revenus, une croissance ralentie",
+      "summary": "Deloitte Luxembourg a publié des revenus de 545 millions d'euros pour son dernier exercice, en hausse de 2 %, une croissance plus lente qu'un an plus tôt, rapportent le Luxembourg Times et Paperjam. Selon son rapport d'impact, le cabinet comptait 2.504 collaborateurs au 31 mai.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Revenus de 545 millions d'euros, +2 %.",
+          "source_id": "luxtimes",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "2.504 collaborateurs au 31 mai 2026 (rapport d'impact de Deloitte Luxembourg).",
+          "source_id": "deloitte",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "luxtimes",
+          "outlet": "Luxembourg Times (groupe Wort)",
+          "language": "en",
+          "url": "https://www.luxtimes.lu/businessandfinance/deloitte-posts-545-million-in-luxembourg-revenue-up-2/165320963.html",
+          "published_at": "2026-11-30T15:30:00+00:00"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/les-revenus-de-deloitte-luxembourg-progressent-moins-vite",
+          "published_at": "2026-11-30T14:58:00Z"
+        },
+        {
+          "outlet_id": "agefi",
+          "outlet": "Agefi Luxembourg",
+          "language": "fr",
+          "url": "https://www.agefi.lu/Fax-Article.aspx?art=91374&date=30-11-2026&fax=6397&rubr=6352"
+        },
+        {
+          "outlet_id": "deloitte",
+          "outlet": "Deloitte Luxembourg (communiqué)",
+          "language": "en",
+          "url": "https://www.deloitte.com/lu/en/about/press-room/deloitte-luxembourg-releases-8th-impact-report.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "vih-37-nouvelles-infections",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "VIH : 37 nouvelles infections en 2025 au Luxembourg, troisième baisse consécutive",
+      "summary": "À l'occasion de la Journée mondiale de lutte contre le sida, le ministère de la Santé indique que 37 nouvelles infections au VIH ont été diagnostiquées en 2025, contre 39 en 2024, une troisième année de légère baisse. Parmi elles figurent 16 femmes, 20 hommes et une femme transgenre ; 59 % des transmissions sont hétérosexuelles et les plus de 44 ans sont de plus en plus concernés. Environ 1.700 personnes vivraient avec le VIH au Luxembourg, selon RTL.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "37 nouvelles infections au VIH en 2025, contre 39 en 2024.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "59 % des nouvelles infections par transmission hétérosexuelle.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Environ 1.700 personnes vivent avec le VIH au Luxembourg (estimation).",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/01-journee-mondiale-sida.html",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/international/zejoert-goufe-37-neiinfektiounen-zu-letzebuerg-gemellt-1438306586",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-les-infections-baissent-mais-la-maladie-n-a-pas-disparu-103676692",
+          "published_at": "2026-12-01T07:00:00.000Z"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/le-luxembourg-rappelle-quindetectable-intransmissible-707973465",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "gutt-versuergt-faillite",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Faillite du réseau de soins Gutt Versuergt : le ministère dit avoir eu des garanties de continuité",
+      "summary": "Le réseau de soins à domicile Gutt Versuergt a cessé brutalement son activité fin novembre. Selon L'essentiel, qui a révélé l'affaire, plus de 40 salariés et plus de 300 clients sont touchés ; sa directrice Lynn Nothar dit avoir « tout essayé ». Le ministre de la Famille Max Hahn (DP) assure sur RTL que la direction avait garanti la continuité des soins ; RTL fait état de 90 clients et d'environ 40 salariés au moment de l'arrêt. L'ADEM doit aider à réorienter le personnel.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Max Hahn : la direction a assuré que la continuité des soins était garantie, avec d'autres réseaux.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Plus de 40 salariés et plus de 300 clients touchés, selon L'essentiel.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "90 clients et environ 40 salariés à la fin, selon RTL.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/kontinuiteit-vun-der-fleeg-war-eis-garanteiert-ginn-2104587435",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/la-continuite-des-soins-nous-a-ete-garantie-assure-le-ministere-39005798",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-faillite-d-un-reseau-de-soins-j-ai-tout-essaye-jusqu-au-bout-103676262",
+          "published_at": "2026-11-30T07:00:00.000Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "chdn-panne-informatique",
+      "category": "sante",
+      "region": "diekirch",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Panne informatique au CHdN : plus de 150 patients concernés",
+      "summary": "Plus de 150 patients ont été concernés par la panne informatique qui a frappé le Centre hospitalier du Nord (CHdN) le 23 novembre, indique la ministre de la Santé Martine Deprez (CSV) dans une réponse parlementaire. La panne a surtout touché les consultations externes, notamment l'imagerie médicale ; la plupart des rendez-vous prévus ce jour-là jusqu'à 18 heures ont été annulés ou reprogrammés.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Plus de 150 patients concernés par la panne du 23 novembre.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-plus-de-150-patients-ont-ete-impactes-par-la-panne-au-chdn-103676750",
+          "published_at": "2026-11-30T21:26:16.072Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/luxemburg-das-steckt-hinter-der-stundenlangen-itpanne-im-chdn-103676753",
+          "published_at": "2026-11-30T21:35:26.161Z"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/une-faille-technique-a-lorigine-de-la-panne-informatique-au-chdn-990142192",
+          "published_at": "2026-11-24"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "maison-medicale-nord",
+      "category": "sante",
+      "region": "ettelbruck",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Une seule maison médicale dans le Nord : pas assez de généralistes, selon la ministre",
+      "summary": "Il n'y aura pour l'instant qu'une seule maison médicale dans le nord du pays, à Ettelbruck. La ministre de la Santé Martine Deprez ne conteste pas le besoin d'un second site, mais avec seulement quelque 120 médecins généralistes dans la région, la garde ne pourrait pas être assurée durablement, explique-t-elle selon RTL. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Martine Deprez : environ 120 généralistes dans la région ne permettent pas d'assurer une garde durable sur un second site.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/et-bleift-bei-enger-maison-medicale-am-norden-862901024",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "howald-incendie-trois-blesses",
+      "category": "regions",
+      "region": "hesperange",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Howald : un incendie de maison fait trois blessés",
+      "summary": "Lundi peu avant 18 heures, les pompiers de Hesperange et de Luxembourg-Ville sont intervenus pour un incendie dans une maison de la route de Thionville à Howald. Selon le CGDIS, trois personnes ont été blessées et hospitalisées, dont deux pour un simple contrôle. La propagation à la maison voisine s'est finalement limitée à la fumée.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Trois blessés, dont deux hospitalisés pour un simple contrôle.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Incendie route de Thionville à Howald, lundi soir.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/fotoe-brand-houwald-130779427",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/trois-blesses-dans-un-incendie-a-howald-1590481472",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/luxembourg-un-incendie-fait-trois-blesses-dans-une-maison-a-howald-103676712",
+          "published_at": "2026-11-30T17:49:20.400Z"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/brand-und-unfall-fordern-vier-verletzte-am-montagabend/165350670.html",
+          "published_at": "2026-12-01T05:36:38+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "odeurs-papeterie-virton",
+      "category": "regions",
+      "region": "esch-sur-alzette",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Odeurs dans le sud du pays : une papeterie belge près de Virton mise en cause",
+      "summary": "Depuis dimanche, de nombreux habitants du sud du Luxembourg ont signalé une odeur désagréable, comparée à des « œufs pourris ». Le CGDIS a reçu des appels mais n'a mené aucune intervention liée. Selon L'essentiel, citant TV Lux, un incident à la papeterie Burgo Ardennes de Virton, en Belgique, à environ 25 km de la frontière, en serait à l'origine ; RTL indique qu'aucune anomalie de la qualité de l'air n'a été relevée.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le CGDIS a reçu plusieurs appels, sans intervention liée.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Dominique Poncelet (Burgo Ardennes) : la délignification dégage des odeurs soufrées proches du mercaptan du gaz de ville.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/kee-pompjeesasaz-als-ursaach-cgdis-mat-belschen-a-franseischen-autoriteiten-a-kontakt-1139413737",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/une-forte-odeur-intrigue-les-habitants-du-sud-du-pays-480242963",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/gaz-odorants-incident-dans-une-usine-belge-des-odeurs-jusqu-au-grand-duche-103676553",
+          "published_at": "2026-11-30T13:25:53.822Z"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/sueden/gas-und-faule-eier-gestank-im-suedwesten-luxemburgs/165302814.html",
+          "published_at": "2026-11-30T11:00:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sanem-sangliers",
+      "category": "regions",
+      "region": "sanem",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Sanem : des sangliers ravagent des jardins, les riverains se sentent abandonnés",
+      "summary": "Rue Emmanuel Servais à Sanem, des jardins privés ont été entièrement retournés par des sangliers. Les riverains regrettent de ne pouvoir prétendre à aucune indemnisation et dénoncent un manque de soutien de l'État et de la commune. L'Administration de la nature et des forêts mise sur la chasse pour réguler la population, selon RTL. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Aucune indemnisation possible pour les propriétaires touchés.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "L'Administration de la nature et des forêts mise sur la chasse.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/life/deiererubrik/news/zu-suessem-maache-wellschwai-grousse-schued-a-private-gaert-1354953843",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/des-habitants-demunis-face-aux-degats-causes-par-les-sangliers-1126247880",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/news/luxembourg/wild-boar-ravage-private-gardens-in-sanem-as-residents-left-without-aid-1231826424",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "fusion-boulaide-haute-sure",
+      "category": "regions",
+      "region": "wiltz",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Boulaide et Lac de la Haute-Sûre votent pour une fusion",
+      "summary": "Les conseils communaux de Boulaide et du Lac de la Haute-Sûre se sont prononcés jeudi pour une fusion : 7 conseillers sur 9 à Boulaide et 6 sur 9 au Lac de la Haute-Sûre. Les deux bourgmestres se disent optimistes quant au référendum prévu l'an prochain dans les deux communes. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Votes favorables : 7 sur 9 à Boulaide, 6 sur 9 au Lac de la Haute-Sûre.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/bauschelt-a-stauseigemeng-schaffe-lo-voll-op-dfusioun-hin-1168416366",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wiltz-wunne-mat-der-wooltz",
+      "category": "regions",
+      "region": "wiltz-commune",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Wiltz : le quartier « Wunne mat der Wooltz » doit accueillir 2.500 habitants",
+      "summary": "Le Fonds du Logement construit à Wiltz le quartier « Wunne mat der Wooltz », sur 34 hectares de l'ancien site de l'usine de cuir : plus de 1.000 logements pour environ 2.500 personnes. Les premières familles sont arrivées en septembre ; les 76 unités du quartier « Géitz » doivent être occupées d'ici au printemps. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "34 hectares, plus de 1.000 logements pour environ 2.500 habitants.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/wann-de-projet-bis-ganz-emgesat-ass-sollen-2-500-leit-mei-an-der-gemeng-wolz-liewen-1144157689",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "syvicol-40-ans",
+      "category": "regions",
+      "region": "walferdange",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Le Syvicol fête ses 40 ans à Walferdange",
+      "summary": "Le Syndicat des villes et communes luxembourgeoises (Syvicol) a célébré lundi soir ses 40 ans au Centre Prince Henri de Walferdange, la salle où sa création avait été décidée le 25 juin 1985. Son président, le député CSV Emile Eicher, s'est félicité de la présence de trois quarts des communes du pays. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Création du Syvicol décidée le 25 juin 1985 au Centre Prince Henri de Walferdange.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/vum-gemengevertrieder-zum-politesche-partner-1729399127",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/news/luxembourg/syvicol-celebrates-40-years-of-representing-and-strengthening-luxembourgs-communes-1186556057",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "esch-four-electrique-poussiere",
+      "category": "regions",
+      "region": "esch-sur-alzette",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Esch : le four électrique de la Metzeschmelz dynamité, un nuage de poussière sur la ville",
+      "summary": "Dimanche matin, le four électrique de 40 mètres de haut de l'ancienne usine Metzeschmelz, à Esch/Schifflange, a été dynamité, couvrant Esch-sur-Alzette d'un nuage de poussière. Agora y prépare un nouveau quartier sur environ 63 hectares. Selon Claire Faber, chargée de communication d'Agora, les personnes présentes avaient été prévenues de s'éloigner en cas de poussière ; l'installation avait été contrôlée et nettoyée au préalable et les pompiers portaient une protection respiratoire.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Claire Faber (Agora) : l'installation avait été contrôlée, nettoyée et vidée au préalable.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Reconversion d'un site d'environ 63 hectares en quartier urbain, selon la Ville d'Esch.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/extreem-stebswollek-1014224537",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-esch-dans-un-nuage-de-fumee-un-four-electrique-dynamite-103675649",
+          "published_at": "2026-11-29T12:11:37.616Z"
+        },
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/luxembourg/les-impressionnantes-images-de-la-demolition-du-four-electrique-desch/165269980.html",
+          "published_at": "2026-11-29T12:45:24+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "csat-bousch-amenagement",
+      "category": "regions",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Aménagement du territoire : Patrick Bousch veut plus d'activités hors de la capitale",
+      "summary": "Invité de RTL mardi, le président du Conseil supérieur de l'aménagement du territoire (CSAT), Patrick Bousch, a estimé que le Luxembourg avait grandi plus vite que le logement et les infrastructures depuis 20 ans. Il plaide pour installer davantage d'activités hors de la capitale, par exemple dans la Nordstad ou le Sud, pour coopérer davantage avec les régions frontalières et accélérer les fusions de communes. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Patrick Bousch : l'État et les communes doivent réaliser plus vite les projets prévus.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/patrick-bousch-president-vum-csat-293581974",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bertrange-sentier-confort",
+      "category": "regions",
+      "region": "bertrange",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Bertrange inaugure un « sentier confort » de 2,5 km en forêt",
+      "summary": "Un nouveau sentier facile d'accès de 2,5 kilomètres a été inauguré lundi à Bertrange. Ces « sentiers confort » de la Direction générale du tourisme visent les familles avec poussette, les personnes à mobilité réduite et les personnes âgées. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Boucle d'environ 2,5 km inaugurée le 30 novembre.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Luxemburg/In-Bartringen-fuehrt-ein-neuer-Komfortwanderweg-durch-den-Wald-115151.html",
+          "published_at": "2026-12-01T05:59:37+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "remerschen-marche-hiver",
+      "category": "regions",
+      "region": "schengen",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Remerschen : marché d'hiver autour du lac du 4 au 6 décembre",
+      "summary": "Le marché d'hiver de Remerschen, dans la commune de Schengen, se tient du 4 au 6 décembre autour des étangs (Baggerweiher), avec plus de 60 associations et exposants, rapporte le Tageblatt. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Plus de 60 associations et exposants, du 4 au 6 décembre.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Luxemburg/Wintermarkt-rund-um-den-Baggerweiher-115150.html",
+          "published_at": "2026-12-01T05:57:38+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "stolzembourg-stollen-mine",
+      "category": "regions",
+      "region": "putscheid",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Stolzembourg : des centaines de stollen de Noël mûrissent dans la mine",
+      "summary": "À l'approche de Noël, des centaines de stollen préparés par le maître boulanger Claude Muller sont laissés à mûrir dans la mine de Stolzembourg, rapporte le Luxembourg Times. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Des centaines de stollen du boulanger Claude Muller mûrissent dans la mine.",
+          "source_id": "luxtimes",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "luxtimes",
+          "outlet": "Luxembourg Times (groupe Wort)",
+          "language": "en",
+          "url": "https://www.luxtimes.lu/luxembourg/in-stolzemburg-christmas-pastries-are-left-to-mature-in-the-mine/165247987.html",
+          "published_at": "2026-11-30T09:00:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "natation-mondiaux-records",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Natation : deux records nationaux pour le Luxembourg dès le premier jour des Mondiaux à Pékin",
+      "summary": "Aux championnats du monde en petit bassin à Pékin, le relais masculin 4x100 m nage libre (Rémi Fabiani, Ralph Daleiden Ciuferri, Finn Kemp, Florian Frippiat) a établi lundi un record national en 3'09\"97 et pris la 15e place, sans se qualifier pour la finale. En ouverture du relais, Rémi Fabiani a battu le record national du 100 m nage libre en 46\"10.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Relais 4x100 m nage libre : record national en 3'09\"97, 15e place.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Rémi Fabiani : record national du 100 m nage libre en 46\"10.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/sport/news/zwee-national-rekorder-um-eischten-dag-1231694149",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/natation-deux-records-battus-des-le-premier-jour-des-championnats-du-monde-103676827",
+          "published_at": "2026-12-01T07:41:39.469Z"
+        },
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Sport/Zwei-Rekorde-in-Peking-Diese-vier-Luxemburger-Schwimmer-starteten-mit-Vollgas-in-die-WM-Woche--115160.html",
+          "published_at": "2026-12-01T08:08:09+00:00"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/sport/local/luxembourg-swimmers-make-historic-start-at-swimming-championships-in-beijing-837955175",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "marie-schreiber-coupe-du-monde",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Cyclo-cross : Marie Schreiber prend la tête de la Coupe du monde",
+      "summary": "Marie Schreiber (SD Worx, 23 ans) a remporté vendredi la manche de Coupe du monde de cyclo-cross d'Ostrava, en Tchéquie, puis terminé deuxième dimanche à Tabor. Ces résultats lui donnent la tête du classement général de la Coupe du monde. Elle décrit Ostrava comme l'une des courses « les plus cool » de sa carrière.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Victoire à Ostrava, 2e place à Tabor ; en tête de la Coupe du monde.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Deuxième victoire en Coupe du monde après Hulst (21 décembre 2024).",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/sport/velossport/news/et-war-eng-vun-deene-coolsten-a-flottste-coursen-dei-ech-jee-gefuer-sinn-2067736647",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/sport/local/marie-schreiber-on-cyclocross-world-cup-ambitions-and-her-incredible-form-967716225",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/cyclo-cross-marie-schreiber-plein-cap-sur-les-sommets-mondiaux-103675948",
+          "published_at": "2026-11-29T16:08:59.128Z"
+        },
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/sports/marie-schreiber-dauphine-de-sara-casasola-a-tabor/165271132.html",
+          "published_at": "2026-11-29T13:30:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "flf-dames-chypre",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Football : les Lionnes rouges battues 2-3 par Chypre et finissent l'année sans victoire",
+      "summary": "L'équipe nationale féminine a perdu lundi 2-3 contre Chypre lors de son second match amical sur l'île, trois jours après un nul 2-2. Andreia Faria et Joana Lourenço ont marqué pour le Luxembourg. Selon le Wort, le sélectionneur Daniel Zirbes a exprimé des critiques et la capitaine Laura Miller sa déception.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Défaite 2-3 contre Chypre, après un 2-2 lors du premier test.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "L'équipe termine l'année sans victoire.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/sport/futtball/news/rout-leiwinne-verleiere-mat-2-3-geint-zypern-1056975463",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/sport/flf-frauen-beenden-das-jahr-ohne-sieg/165306388.html",
+          "published_at": "2026-11-30T11:27:00+00:00"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/sport/wieder-ein-nackenschlag-nach-der-verpassten-letzten-chance-wird-der-flf-trainer-deutlich/165329409.html",
+          "published_at": "2026-11-30T16:50:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bgl-ligue-strassen-swift",
+      "category": "sport",
+      "region": "strassen",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "BGL Ligue : le leader Strassen renverse péniblement la lanterne rouge Hesperange (2-1)",
+      "summary": "L'UNA Strassen, leader de la BGL Ligue, a battu dimanche le Swift Hesperange, dernier du classement, 2-1 lors de la 14e journée. Mohamed Morabet avait ouvert le score pour Hesperange (22e) avant les buts de Kino Delorge (71e) et Nicolas Perez (86e). (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "UNA Strassen 2-1 Swift Hesperange, 14e journée.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/football-strassen-a-souffert-face-a-hesperange-le-choc-reporte-103676184",
+          "published_at": "2026-11-29T19:07:07.307Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/bgl-ligue-strassen-dreht-das-spiel-gegen-swift-in-der-schlussphase-103676196",
+          "published_at": "2026-11-29T19:24:57.579Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "mondercange-race-x",
+      "category": "sport",
+      "region": "mondercange",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Sport automobile : la course revient au circuit de Mondercange les 12 et 13 décembre",
+      "summary": "Le circuit de Mondercange, ouvert en 1974, accueillera les 12 et 13 décembre la 2e édition de la Race X-ACL Champions Edition, plus de 20 ans après la dernière course disputée sur place. 24 pilotes s'affronteront en Cross Car ; Justin Flammang remet en jeu son titre gagné en 2025 à Luxexpo. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "24 pilotes en Cross Car les 12 et 13 décembre à Mondercange.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/sport-automobile-le-circuit-de-mondercange-va-retrouver-la-competition-103676585",
+          "published_at": "2026-11-30T15:05:59.881Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/motorsport-rennstrecke-in-monnerich-feiert-nach-ueber-20-jahren-ihr-comeback-103676639",
+          "published_at": "2026-11-30T15:23:17.977Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "handball-diekirch-krstev",
+      "category": "sport",
+      "region": "diekirch-commune",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Handball : Diekirch se sépare de Blagojce Krstev, Joe Faber assure l'intérim",
+      "summary": "Le CHEV Diekirch et son entraîneur Blagojce Krstev ont mis fin d'un commun accord à leur collaboration, a annoncé le club mardi. L'ancien international Joe Faber assure l'intérim, assisté de Tim Junker. Après 9 matches, Diekirch est 7e du championnat avec 2 points.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Joe Faber entraîneur par intérim ; Diekirch 7e avec 2 points après 9 matches.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/sport/handball/news/blagojce-krstev-net-mei-trainer-vun-dikrech-joe-faber-iwwerhelt-als-interim-1203382597",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/sport/diekirchs-handballer-bekommen-einen-neuen-trainer/8414287.html",
+          "published_at": "2026-12-01T08:31:01+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "deces-norbert-reiland",
+      "category": "sport",
+      "region": "esch-sur-alzette-commune",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Football : l'ancien international Norbert Reiland est mort à 82 ans",
+      "summary": "L'ancien milieu de terrain Norbert Reiland est décédé mercredi dernier à 82 ans. Il a porté 12 fois le maillot national entre 1964 et 1970 et joué pour la Fola et la Jeunesse Esch, avec laquelle il a été deux fois champion et a gagné une Coupe. Il avait affronté Liverpool en Coupe des champions en 1973. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "12 sélections entre 1964 et 1970 ; deux titres de champion avec la Jeunesse Esch.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/den-norbert-reiland-ass-dlescht-woch-gestuerwen-1578680103",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "stocks-gaz-allemands",
+      "category": "energie",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Stocks de gaz allemands au plus bas depuis dix ans : quel risque pour le Luxembourg ?",
+      "summary": "Fin novembre, les stocks de gaz allemands sont à leur plus bas niveau depuis dix ans, or le Luxembourg conserve une grande partie de ses réserves en Allemagne, relèvent Virgule et le Wort. Selon le Wort, le Luxembourg voit pourtant « le verre à moitié plein ». Le ministre de l'Énergie Lex Delles indique dans une réponse parlementaire qu'au 1er novembre, les fournisseurs avaient stocké environ 1.310 GWh, soit environ 19 % de la consommation moyenne, au-delà de l'obligation de 15 %.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Stocks allemands au plus bas depuis dix ans fin novembre ; le Luxembourg y stocke une grande partie de ses réserves.",
+          "source_id": "virgule",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Au 1er novembre 2026, environ 1.310 GWh stockés à l'étranger par les fournisseurs, soit environ 19 % de la consommation moyenne (obligation légale : 15 %).",
+          "source_id": "minieco",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/luxembourg/stocks-de-gaz-allemands-au-plus-bas-depuis-dix-ans-quel-risque-pour-le-luxembourg/165333303.html",
+          "published_at": "2026-11-30T17:45:00+00:00"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/wirtschaft/energiespeicher-luxemburg-sieht-das-gas-halb-voll-statt-halb-leer/165295579.html",
+          "published_at": "2026-11-30T12:00:00+00:00"
+        },
+        {
+          "outlet_id": "luxtimes",
+          "outlet": "Luxembourg Times (groupe Wort)",
+          "language": "en",
+          "url": "https://www.luxtimes.lu/europeanunion/what-a-drop-in-german-gas-stores-may-mean-for-luxembourg/165332803.html",
+          "published_at": "2026-12-01T07:00:00+00:00"
+        },
+        {
+          "outlet_id": "minieco",
+          "outlet": "Ministère de l'Économie (réponse parlementaire)",
+          "language": "fr",
+          "url": "https://statistiques.public.lu/dam-assets/fr/statistique-publique/statec/questions-parlementaires/2026/qp-4862-reponse.pdf"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "energie-prix-statec-octobre",
+      "category": "energie",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Énergie : +13,2 % sur un an en octobre, gaz et électricité inchangés",
+      "summary": "Selon l'indice des prix d'octobre du STATEC, l'agrégat de l'énergie est en hausse de 13,2 % sur un an mais recule de 0,2 % sur un mois. Le mazout de chauffage progresse de 64,8 % sur un an, le diesel de 45,1 % et l'essence de 24,6 %. La recharge des voitures électriques sur bornes publiques augmente de 5,9 % par rapport à septembre, tandis que les prix du gaz et de l'électricité restent inchangés. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Énergie +13,2 % sur un an en octobre 2026 ; recharge publique +5,9 % sur un mois.",
+          "source_id": "statec",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "statec",
+          "outlet": "STATEC",
+          "language": "fr",
+          "url": "https://statistiques.public.lu/fr/actualites/2026/stn42-26-ipc.html",
+          "published_at": "2026-11-04"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pellets-hausse-16",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Pellets : +16 % depuis janvier, pas de nouvelle aide prévue",
+      "summary": "En réponse aux députés Michel Wolter et Jeff Boonen (CSV), le ministre de l'Économie Lex Delles (DP) indique que le prix des pellets en Allemagne est passé de 416,90 à 483,20 euros la tonne entre janvier et novembre 2026 (+16 %), faute de relevé au Luxembourg. Pour un ménage consommant cinq tonnes, le surcoût serait de 331,50 euros par an. Environ 3.000 à 3.160 ménages se chaufferaient aux pellets ; aucune nouvelle subvention n'est prévue.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Prix allemand : de 416,90 à 483,20 €/t entre janvier et novembre 2026 (+16 %).",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Aucune nouvelle subvention pour les pellets n'est prévue à ce stade.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/energie-au-luxembourg-pas-de-nouvelle-aide-en-vue-pour-le-chauffage-aux-pellets-103676417",
+          "published_at": "2026-11-30T15:40:18.622Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/energiekosten-luxemburg-plant-keine-neuen-zuschuesse-fuer-holzpellets-103676456",
+          "published_at": "2026-11-30T17:21:47.011Z"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/les-pellets-pourraient-couter-332-euros-de-plus-par-an",
+          "published_at": "2026-11-30T10:38:07Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sapins-noel-prix",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Sapins de Noël : la facture grimpe cet hiver",
+      "summary": "Gel tardif, sécheresse et prix de l'énergie : le sapin naturel coûte plus cher cet hiver, rapporte Virgule. L'approvisionnement n'est pas menacé cette année, mais les consommateurs devraient payer l'addition au cours de la prochaine décennie. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Pas de problème d'approvisionnement en sapins cette année, mais des prix en hausse.",
+          "source_id": "virgule",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/international/sapins-de-noel-la-facture-grimpe-et-lavenir-reserve-bien-des-epines/165292348.html",
+          "published_at": "2026-11-30T06:30:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "croix-rouge-offices-sociaux",
+      "category": "societe",
+      "region": "federal",
+      "importance": "important",
+      "verification": "cross_checked",
+      "title": "La Croix-Rouge quitte 13 offices sociaux, près de 6.000 ménages concernés",
+      "summary": "La Croix-Rouge luxembourgeoise se retirera progressivement des 13 offices sociaux (sur 30) qu'elle gère encore, confirment des réponses parlementaires publiées lundi. Le retrait concerne 40,79 équivalents temps plein et 5.991 ménages suivis en 2025, pour plus de 37.000 demandes d'aide. Le ministre de la Famille Max Hahn se dit confiant : personne ne devrait perdre son emploi et rien ne changerait pour les bénéficiaires, mais les coûts pour les communes ne sont pas chiffrés.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "40,79 ETP et 5.991 ménages suivis en 2025 par les 13 offices concernés.",
+          "source_id": "paperjam",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Plus de 37.000 demandes d'aide enregistrées en 2025 par ces offices.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Max Hahn : la Croix-Rouge a garanti que personne ne perdra son emploi et que rien ne changera pour les bénéficiaires.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/rout-kraiz-zitt-sech-aus-sozialburoen-zereck-ma-minister-mecht-sech-keng-suergen-1251529487",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/news/luxembourg/red-cross-steps-back-from-social-offices-minister-voices-confidence-in-handover-760715105",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/luxembourg-ce-que-change-le-retrait-de-la-croix-rouge-pour-6-000-menages-103676689",
+          "published_at": "2026-11-30T16:42:32.484Z"
+        },
+        {
+          "outlet_id": "paperjam",
+          "outlet": "Paperjam",
+          "language": "fr",
+          "url": "https://paperjam.lu/article/la-croix-rouge-va-quitter-13-offices-sociaux",
+          "published_at": "2026-11-30T15:20:12Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "renla-logement-abordable",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Logement abordable : près de 12.000 ménages inscrits, 3.500 attendent depuis plus d'un an",
+      "summary": "Le Registre national des logements abordables (RENLA) compte 11.800 dossiers, soit près de 12.000 ménages et environ 31.000 personnes, selon une réponse du ministre du Logement Claude Meisch. Le nombre de dossiers a reculé de 600 depuis août, mais environ 3.500 ménages (3.437 selon L'essentiel) attendent depuis plus d'un an un logement à loyer abordable.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "11.800 dossiers au RENLA, environ 31.000 personnes.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "3.437 ménages attendent depuis plus d'un an.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/immo/artikelen/alleguer/knapp-12-000-steit-wellen-eng-bezuelbar-wunneng-lounen-2547129",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-3-437-menages-attendent-un-logement-abordable-depuis-plus-d-un-an-103676741",
+          "published_at": "2026-11-30T20:44:34.494Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "unel-feminicide",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Orange Week : l'UNEL demande que le féminicide devienne une infraction à part entière",
+      "summary": "Dans le cadre de l'Orange Week, l'Union nationale des étudiant·e·s du Luxembourg (UNEL) réclame une définition légale claire du féminicide et sa reconnaissance comme infraction autonome dans le Code pénal luxembourgeois. Selon l'organisation, toutes les formes de féminicide ne sont pas actuellement recensées dans les statistiques.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "UNEL : la reconnaissance comme infraction autonome est essentielle pour reconnaître toutes les victimes.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/unel-fuerdert-eegene-strofdotbestand-fir-feminicide-1015396457",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-l-unel-reclame-la-reconnaissance-juridique-du-feminicide-103676401",
+          "published_at": "2026-11-30T09:12:24.973Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/luxemburg-studentenvereinigung-fordert-rechtliche-anerkennung-von-femiziden-103676428",
+          "published_at": "2026-11-30T09:33:28.578Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "letzshop-figurine-rommel",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Letzshop : une figurine du maréchal Rommel mise en vente provoque la polémique",
+      "summary": "Une figurine du maréchal Erwin Rommel, qui commanda les troupes allemandes en Afrique du Nord pendant la Seconde Guerre mondiale, a été proposée à 15,99 euros sur Letzshop, plateforme dans laquelle le ministère de l'Économie est impliqué via le GIE Luxembourg for Shopping. Les députés LSAP Georges Engel et Ben Streff ont interrogé le gouvernement.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Figurine proposée à 15,99 euros sous l'intitulé « Maréchal Rommel (Afrikakorps allemand) ».",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-une-figurine-du-marechal-rommel-etait-en-vente-sur-letzshop-103676719",
+          "published_at": "2026-11-30T18:55:31.186Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/erwin-rommel-letzshop-verkauft-figur-von-nsfeldmarschall-und-erntet-kritik-103676729",
+          "published_at": "2026-11-30T19:15:54.158Z"
+        },
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/luxembourg/letzshop-polemique-autour-dune-publicite-mettant-en-avant-une-figurine-du-marechal-rommel/165346840.html",
+          "published_at": "2026-11-30T20:02:21+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "voitures-menages-eurostat",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Voitures : seuls 9,1 % des ménages luxembourgeois n'en ont pas",
+      "summary": "Selon des données Eurostat publiées lundi, seuls 9,1 % des ménages luxembourgeois n'avaient pas de voiture en 2025, contre 18,5 % dans l'UE (22,2 % en ville, 2,8 % à la campagne). 52,7 % en possèdent plusieurs et environ 13 % des hommes vivant seuls en ont au moins deux, un record européen. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "9,1 % des ménages sans voiture en 2025 (UE : 18,5 %).",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-13-des-hommes-celibataires-ont-au-moins-deux-voitures-103676511",
+          "published_at": "2026-11-30T19:36:40.507Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/alleinlebend-mehrere-autos-fuer-einen-mann-luxemburg-ist-eu-spitzenreiter-103676736",
+          "published_at": "2026-11-30T19:46:57.408Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "froid-brouillard-givrant",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Froid : jusqu'à -11 °C ce week-end, brouillard givrant attendu",
+      "summary": "Le week-end a été très froid, avec -11 °C relevés samedi vers 4 heures à Syr, près de Boulaide, selon le Tageblatt. MeteoLux met en garde contre le brouillard givrant et le verglas sur les routes, en particulier dans le nord en soirée. La neige pourrait faire son apparition à partir du milieu de la semaine prochaine.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "-11 °C mesurés samedi à Syr (Boulaide).",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Brouillard givrant possible, notamment dans le nord en soirée.",
+          "source_id": "rtlinfos",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/du-brouillard-givrant-avant-un-week-end-froid-et-sec-au-luxembourg-714577766",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-attention-si-vous-prenez-le-volant-du-brouillard-givrant-annonce-103676574",
+          "published_at": "2026-11-30T13:44:51.334Z"
+        },
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Luxemburg/Bis-zu-11-Grad-Wann-Luxemburg-mit-Schnee-rechnen-kann-115154.html",
+          "published_at": "2026-12-01T06:29:38+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cfl-luxembourgeois",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "CFL : plus de luxembourgeois sur les panneaux et l'appli en 2027",
+      "summary": "Les CFL veulent ajouter le luxembourgeois sur les panneaux des gares et dans leur application d'ici 2027. Les informations des écrans d'affichage dans les gares et sur les quais resteront toutefois uniquement en français ; le luxembourgeois est déjà privilégié dans les annonces sonores. La ministre de la Mobilité Yuriko Backes l'a confirmé en réponse à une question parlementaire de députés ADR, rapporte Les Frontaliers.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les écrans d'affichage resteront exclusivement en français.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Yuriko Backes, ministre de la Mobilité, en réponse à trois députés ADR : le français reste la langue des panneaux d'affichage ; des projets sont en cours pour développer le luxembourgeois sur d'autres canaux.",
+          "source_id": "frontaliers",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/cfl-will-bahnhofsschilder-und-app-um-luxemburgisch-ergaenzen/165335582.html",
+          "published_at": "2026-11-30T19:00:00+00:00"
+        },
+        {
+          "outlet_id": "luxtimes",
+          "outlet": "Luxembourg Times (groupe Wort)",
+          "language": "en",
+          "url": "https://www.luxtimes.lu/luxembourg/cfl-to-add-luxembourgish-to-station-signs-and-app-by-2027/165303352.html",
+          "published_at": "2026-11-30T11:30:00+00:00"
+        },
+        {
+          "outlet_id": "virgule",
+          "outlet": "Virgule (groupe Wort)",
+          "language": "fr",
+          "url": "https://www.virgule.lu/luxembourg/chez-les-cfl-les-panneaux-restent-en-francais-mais-le-luxembourgeois-doit-gagner-du-terrain-en-2027/165133237.html",
+          "published_at": "2026-11-30T04:00:00+00:00"
+        },
+        {
+          "outlet_id": "frontaliers",
+          "outlet": "Les Frontaliers",
+          "language": "fr",
+          "url": "https://www.lesfrontaliers.lu/mobilite/transports-aux-cfl-le-francais-domine-toujours-sur-les-panneaux-daffichage-a-destination-des-voyageurs/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "art-week-13000",
+      "category": "culture",
+      "region": "luxembourg-commune",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Luxembourg Art Week : près de 13.000 visiteurs, +6 %",
+      "summary": "La Luxembourg Art Week, close le 22 novembre, a attiré près de 13.000 visiteurs, soit 6 % de plus que l'an dernier, selon les organisateurs. 78 exposants de quinze pays y ont participé, dont 78 % de galeries internationales et 22 % de nouvelles participations. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Près de 13.000 visiteurs (+6 %), 78 exposants de 15 pays.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/art-au-luxembourg-la-frequentation-en-hausse-lors-de-l-art-week-103676362",
+          "published_at": "2026-11-30T07:21:38.389Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/kunst-auf-dem-glacis-luxembourg-art-week-zieht-knapp-13000-besucher-an-103676370",
+          "published_at": "2026-11-30T07:42:02.693Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "deces-nic-nickels",
+      "category": "culture",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Le journaliste Nic Nickels est mort à 69 ans",
+      "summary": "Nic Nickels, journaliste et figure du groupe Editpress pendant 38 ans, est mort subitement le 27 novembre à 69 ans, quelques semaines après son départ à la retraite. Il avait notamment dirigé la rédaction locale du Tageblatt et été secrétaire général d'Editpress.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "38 ans chez Editpress ; ancien chef de la rédaction locale du Tageblatt.",
+          "source_id": "rtllu",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Editpress rend hommage à son ancien secrétaire général.",
+          "source_id": "tageblatt",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/journalist-nic-nickels-onerwaart-gestuerwen-1695530853",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/deces-inopine-du-journaliste-nic-nickels-a-lage-de-69-ans-336884893",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Nachrichten/Editpress-trauert-um-seinen-langjaehrigen-Generalsekretaer-Nic-Nickels-115107.html",
+          "published_at": "2026-11-30T05:57:23+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "deces-isaac-roosevelt",
+      "category": "culture",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Mort d'Isaac Roosevelt, ancien chanteur du groupe luxembourgeois Funky P",
+      "summary": "Le chanteur américain Isaac Roosevelt, ancienne voix du groupe soul-funk luxembourgeois Funky P, est mort, ont annoncé dimanche ses anciens partenaires. Avec Funky P, il avait atteint en 2006 la tête des classements radio luxembourgeois avec « Smile Baby » et chanté en 2012 lors des festivités du mariage de l'actuel Grand-Duc Guillaume. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "« Smile Baby » numéro un des classements radio luxembourgeois en 2006.",
+          "source_id": "lessentielde",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/luxemburgs-musikszene-ehemaliger-funky-p-saenger-isaac-roosevelt-ist-gestorben-103676501",
+          "published_at": "2026-11-30T11:30:52.458Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "aide-presse-50-ans",
+      "category": "culture",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "50 ans d'aide à la presse : une conférence sur le pluralisme des médias",
+      "summary": "Pour les 50 ans de l'aide à la presse, une conférence « Garantir le pluralisme : 50 ans d'engagement, et demain ? » a réuni environ 100 personnes le 25 novembre à la Bibliothèque nationale. Le Premier ministre Luc Frieden a présenté l'aide à la presse, introduite en 1976, comme « un investissement dans la démocratie » ; les débats ont porté sur le financement de l'information et l'intelligence artificielle. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Luc Frieden : l'aide à la presse n'est « pas perçue comme une dépense budgétaire, mais comme un investissement dans la démocratie ».",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/25-margue-presse.html",
+          "published_at": "2026-11-26"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wil-lofy-villa-vauban",
+      "category": "culture",
+      "region": "luxembourg-commune",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "La Villa Vauban consacre une exposition à Wil Lofy",
+      "summary": "La Villa Vauban consacre une exposition individuelle à l'artiste luxembourgeois Wil Lofy, aujourd'hui disparu, centrée sur les aquarelles et sculptures qu'il a réalisées en Patagonie, rapporte le Wort. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Exposition centrée sur des aquarelles et sculptures réalisées en Patagonie.",
+          "source_id": "wort",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/kultur/wil-lofy-zeigt-den-luxemburgern-sein-paradies/165317879.html",
+          "published_at": "2026-12-01T04:00:00+00:00"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "arcelormittal-afrique-du-sud",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "ArcelorMittal cède le contrôle de sa filiale sud-africaine",
+      "summary": "ArcelorMittal, dont le siège est au Luxembourg, va céder le contrôle de son activité sidérurgique en difficulté en Afrique du Sud à l'IDC, organisme public sud-africain, qui en deviendra actionnaire majoritaire. Le groupe conservera une participation de 22 %, rapportent le Luxembourg Times et Moneyweb ; l'IDC, qui détient environ 8,2 %, monterait à environ 78 % et retirerait AMSA de la Bourse de Johannesburg.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "ArcelorMittal conserve 22 % ; l'IDC, public, devient majoritaire.",
+          "source_id": "luxtimes",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "L'IDC veut porter sa participation d'environ 8,2 % à environ 78 % et retirer AMSA de la Bourse de Johannesburg.",
+          "source_id": "moneyweb",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "luxtimes",
+          "outlet": "Luxembourg Times (groupe Wort)",
+          "language": "en",
+          "url": "https://www.luxtimes.lu/businessandfinance/arcelormittal-to-hand-over-control-of-south-african-steel-business/165301707.html",
+          "published_at": "2026-11-30T12:30:00+00:00"
+        },
+        {
+          "outlet_id": "moneyweb",
+          "outlet": "Moneyweb",
+          "language": "en",
+          "url": "https://www.moneyweb.co.za/news/industry/idcs-mini-mill-exposure-raises-conflict-questions-as-it-seeks-to-take-control-of-amsa/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bcl-taux-credit-septembre",
+      "category": "taux",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Crédit immobilier : le taux variable recule à 3,13 % en septembre",
+      "summary": "Selon des chiffres provisoires de la Banque centrale du Luxembourg, le taux variable des nouveaux crédits immobiliers aux ménages a baissé de 6 points de base à 3,13 % en septembre 2026 (3,19 % en août), pour un volume de 265 millions d'euros. Le taux fixe entre 1 et 5 ans a progressé à 3,85 % et celui entre 5 et 10 ans à 3,97 %. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Taux variable des crédits immobiliers : 3,13 % en septembre 2026 contre 3,19 % en août.",
+          "source_id": "bcl",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bcl",
+          "outlet": "Banque centrale du Luxembourg",
+          "language": "fr",
+          "url": "https://www.bcl.lu/fr/media_actualites/communiques/2026/11/Taux/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "niederwampach-faux-facteur",
+      "category": "police-justice",
+      "region": "wincrange",
+      "importance": "standard",
+      "verification": "cross_checked",
+      "title": "Niederwampach : un faux facteur dérobe plusieurs milliers d'euros à une dame âgée",
+      "summary": "Une habitante âgée de Niederwampach a été victime lundi après-midi d'un homme se présentant comme facteur, a indiqué la police mardi. Prétextant un petit montant à régler par virement pour un colis, il l'a incitée à se connecter à sa banque en ligne et a détourné plusieurs milliers d'euros ; il s'est aussi procuré deux cartes bancaires et leurs codes, utilisés ensuite à un distributeur. L'auteur n'a pas été retrouvé et une enquête est ouverte. La police appelle à ne jamais remettre cartes ou codes à des tiers.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Plusieurs milliers d'euros détournés via la banque en ligne ; deux cartes bancaires et leurs codes dérobés ; enquête ouverte.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Police : ne jamais remettre ses cartes bancaires ni ses codes PIN à des tiers ; bloquer ses cartes et prévenir sa banque en cas de fraude.",
+          "source_id": "rtltoday",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-un-faux-facteur-derobe-plusieurs-milliers-d-euros-a-une-dame-agee-103676940",
+          "published_at": "2026-12-01T10:46:48.461Z"
+        },
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/news/luxembourg/man-posing-as-postman-steals-thousands-from-elderly-woman-in-niederwampach-1411263736",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/national/falsche-breifdreier-klaut-e-puer-dausend-euro-830105337",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "plan-renovation-batiments-consultation",
+      "category": "energie",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Rénovation des bâtiments : consultation publique sur le plan national jusqu'au 15 janvier",
+      "summary": "Le ministère de l'Économie a lancé le 1er décembre une consultation publique sur le projet de Plan national de rénovation des bâtiments, ouverte jusqu'au 15 janvier 2027, avant une adoption définitive en 2027. Le plan, qui transpose la directive européenne 2024/1275 sur la performance énergétique des bâtiments, vise un parc immobilier neutre en carbone d'ici 2050. Le ministre Lex Delles (DP) y voit un levier pour l'indépendance énergétique, la maîtrise des dépenses des ménages et l'activité du secteur de la construction. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Consultation publique du 1er décembre 2026 au 15 janvier 2027 ; adoption définitive prévue en 2027.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Lex Delles : la rénovation énergétique renforce l'indépendance énergétique et soutient l'activité du secteur de la construction.",
+          "source_id": "gouv",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/01-delles-renovation.html",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ing-luxembourg-succursale",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "ING Luxembourg deviendra une succursale d'ING Bank N.V. au printemps 2027",
+      "summary": "ING Luxembourg S.A., aujourd'hui filiale d'ING Belgique, prévoit de devenir une succursale de l'entité néerlandaise ING Bank N.V. aux alentours du 2 avril 2027, sous réserve des autorisations réglementaires, selon un communiqué du groupe relayé par L'essentiel. ING Solutions Investment Management et ING Lease Luxembourg deviendront des filiales directes d'ING Bank N.V. Le CEO Michael Burch assure que les activités resteront assurées par les équipes locales et que la grande majorité des clients ne seront pas concernés. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Changement de statut prévu vers le 2 avril 2027, sous réserve des autorisations réglementaires.",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Michael Burch (ING Luxembourg) : le groupe reste « pleinement engagé au Luxembourg ».",
+          "source_id": "lessentiel",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/banque-au-luxembourg-ing-luxembourg-va-devenir-une-succursale-d-ing-bank-nv-103676934",
+          "published_at": "2026-12-01T10:29:59.925Z"
+        },
+        {
+          "outlet_id": "lessentielde",
+          "outlet": "L'essentiel (allemand)",
+          "language": "de",
+          "url": "https://www.lessentiel.lu/de/story/rechtsstatus-ing-luxemburg-wird-zur-zweigniederlassung-der-ing-bank-nv-103676944",
+          "published_at": "2026-12-01T10:49:16.950Z"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "logements-abordables-11800-demandes",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "verification": "single_source",
+      "title": "Logement abordable : 11.800 demandes inscrites, 3.500 ménages attendent depuis plus d'un an",
+      "summary": "Le Registre national des logements abordables (RENLA) compte 11.800 demandes, soit près de 12.000 ménages et environ 31.000 personnes, selon une réponse parlementaire du ministre du Logement Claude Meisch (DP) au député LSAP Mars Di Bartolomeo, rapporte RTL Today. Le nombre de demandes a baissé de 600 depuis août, mais environ 3.500 ménages attendent depuis plus d'un an une location à leur portée. (Information non recoupée : une seule source disponible.)",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "11.800 demandes au RENLA (environ 31.000 personnes) ; −600 depuis août ; environ 3.500 ménages attendent depuis plus d'un an.",
+          "source_id": "rtltoday",
+          "verified_at": "2026-12-01T22:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtltoday",
+          "outlet": "RTL Today",
+          "language": "en",
+          "url": "https://today.rtl.lu/news/luxembourg/nearly-12-000-households-seek-affordable-rentals-1372968633",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null
+    }
+  ],
+  "laws": [
+    {
+      "id": "pl-8800-budget-2027",
+      "title": "Projet de loi 8800 : budget de l'État pour l'exercice 2027",
+      "level": "federal",
+      "status": "committee",
+      "summary": "Budget 2027 présenté par le ministre des Finances Gilles Roth : déficit des administrations publiques prévu à 570 millions d'euros (-0,6 % du PIB) contre -1,1 % estimé en 2026, plus de 4,5 milliards d'investissements publics et hausse de 3,8 % du salaire social minimum intégrée. En examen en commission des Finances, où la Cour des comptes a présenté son avis le 24 novembre.",
+      "timeline": [
+        {
+          "date": "2026-10-07",
+          "label": "Dépôt du projet de budget 2027 à la Chambre",
+          "status": "deposited"
+        },
+        {
+          "date": "2026-11-24",
+          "label": "Commission des Finances : avis de la Cour des comptes",
+          "status": "committee"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "salarie",
+          "text": "La hausse de 3,8 % du salaire social minimum au 1er janvier 2027 est intégrée au budget."
+        },
+        {
+          "profile": "parent",
+          "text": "Près de 1 milliard d'euros pour les structures d'accueil des enfants, selon le gouvernement."
+        }
+      ]
+    },
+    {
+      "id": "loi-droit-reparation",
+      "title": "Loi promouvant la réparation des biens de consommation",
+      "level": "federal",
+      "status": "voted",
+      "summary": "Lorsque le consommateur choisit la réparation d'un bien défectueux pendant la garantie légale de conformité, la garantie est prolongée d'un an. Campagne LëtzFixit.lu pour trouver un réparateur.",
+      "voted_on": "2026-11-17",
+      "timeline": [
+        {
+          "date": "2026-11-17",
+          "label": "Adoption par la Chambre des Députés",
+          "status": "voted"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "salarie",
+          "text": "Garantie légale prolongée d'un an si l'on choisit de faire réparer un produit défectueux."
+        }
+      ]
+    },
+    {
+      "id": "pl-8847-mutualite-employeurs",
+      "title": "Projet de loi 8847 : contribution de l'État à la Mutualité des employeurs (hausse du SSM)",
+      "level": "federal",
+      "status": "committee",
+      "summary": "Contribution d'environ 48 millions d'euros à la Mutualité des employeurs pour compenser une partie (1,3 point) de la hausse de 3,8 % du salaire social minimum au 1er janvier 2027, de façon dégressive jusqu'à 130 % du SSM. Présenté en commission le 30 novembre.",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "label": "Présentation en commission de la Santé et de la Sécurité sociale",
+          "status": "committee"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "independant",
+          "text": "Les employeurs verraient une partie du surcoût de la hausse du SSM prise en charge par l'État."
+        }
+      ]
+    },
+    {
+      "id": "pl-8429-police-communale",
+      "title": "Projet de loi 8429 : compétences des communes en matière d'ordre public",
+      "level": "federal",
+      "status": "committee",
+      "summary": "Clarifie les pouvoirs du conseil communal, du collège échevinal et du bourgmestre en matière d'ordre public, de sécurité et de salubrité. Amendements gouvernementaux présentés le 30 novembre sur le bruit, le nourrissage des animaux, la publicité, les feux d'artifice, les marchés et terrasses.",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "label": "Commission des Affaires intérieures : amendements gouvernementaux",
+          "status": "committee"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "region",
+          "text": "Les communes disposeraient de règles plus claires pour réglementer bruit, terrasses, marchés et feux d'artifice."
+        }
+      ]
+    }
+  ],
+  "key_figures": [
+    {
+      "id": "inflation-ipcn",
+      "title": "Inflation annuelle (indice des prix à la consommation)",
+      "unit": "%",
+      "source": "STATEC",
+      "source_url": "https://statistiques.public.lu/fr/actualites/2026/stn42-26-ipc.html",
+      "series": [
+        {
+          "period": "2026-09",
+          "value": 2.9
+        },
+        {
+          "period": "2026-10",
+          "value": 2.7
+        }
+      ]
+    },
+    {
+      "id": "chomage-taux",
+      "title": "Taux de chômage (corrigé des variations saisonnières)",
+      "unit": "%",
+      "source": "STATEC / ADEM",
+      "source_url": "https://statistiques.public.lu/fr/actualites/2026/adem-10-26.html",
+      "series": [
+        {
+          "period": "2026-10",
+          "value": 6.4
+        }
+      ]
+    },
+    {
+      "id": "vih-nouvelles-infections",
+      "title": "Nouvelles infections au VIH diagnostiquées",
+      "unit": "cas",
+      "source": "Ministère de la Santé (via L'essentiel)",
+      "source_url": "https://www.lessentiel.lu/fr/story/au-luxembourg-les-infections-baissent-mais-la-maladie-n-a-pas-disparu-103676692",
+      "series": [
+        {
+          "period": "2021",
+          "value": 50
+        },
+        {
+          "period": "2022",
+          "value": 68
+        },
+        {
+          "period": "2023",
+          "value": 55
+        },
+        {
+          "period": "2024",
+          "value": 39
+        },
+        {
+          "period": "2025",
+          "value": 37
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "year": 2026,
+    "unit": "% du PIB",
+    "source": "Projet de budget 2027, communiqué du ministère des Finances (7 octobre 2026)",
+    "source_url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/07-roth-budget.html",
+    "regional": [],
+    "federal": {
+      "label": "Administrations publiques — estimation 2026 (2027 prévu : déficit -0,6 % du PIB)",
+      "deficit": -1.1,
+      "debt": 29.3,
+      "series": [
+        {
+          "year": 2026,
+          "deficit": -1.1,
+          "debt": 29.3
+        }
+      ]
+    }
+  },
+  "funfact": {
+    "title": "456 chômeurs par mois en 1976",
+    "text": "Quand l'ADEM (alors Administration de l'emploi) a été créée par la loi du 21 février 1976, le Luxembourg connaissait quasiment le plein emploi : en moyenne, 456 personnes seulement cherchaient un travail chaque mois et le taux de chômage était de 0,3 %. Fin octobre 2026, elles étaient 20.435.",
+    "source": "RTL Lëtzebuerg, 30 novembre 2026",
+    "source_url": "https://www.rtl.lu/news/national/adem-feiert-50-joer-a-steet-virun-neien-erausfuerderungen-303900743"
+  },
+  "agenda": [
+    {
+      "id": "agenda-remerschen-marche",
+      "date": "2026-12-04",
+      "kind": "meeting",
+      "title": "Marché d'hiver de Remerschen (jusqu'au 6 décembre)",
+      "summary": "Plus de 60 associations et exposants autour des étangs de Remerschen, commune de Schengen.",
+      "related_id": "remerschen-marche-hiver",
+      "sources": [
+        {
+          "label": "Tageblatt",
+          "url": "https://www.tageblatt.lu/Luxemburg/Wintermarkt-rund-um-den-Baggerweiher-115150.html"
+        }
+      ]
+    },
+    {
+      "id": "agenda-statec-note-conjoncture",
+      "date": "2026-12-09",
+      "kind": "statistic",
+      "title": "STATEC : présentation de la Note de conjoncture 2-26",
+      "summary": "Séminaire économique hybride à 11 heures au bâtiment Twist du STATEC, sur l'évolution récente et les perspectives de l'économie.",
+      "sources": [
+        {
+          "label": "STATEC",
+          "url": "https://statistiques.public.lu/fr/actualites/2026/seminaire-economique-ndc-2-26.html"
+        }
+      ]
+    },
+    {
+      "id": "agenda-race-x-mondercange",
+      "date": "2026-12-12",
+      "kind": "meeting",
+      "title": "Race X-ACL Champions Edition au circuit de Mondercange (12-13 décembre)",
+      "summary": "24 pilotes de Cross Car ; premier retour de la compétition sur le circuit depuis plus de 20 ans.",
+      "related_id": "mondercange-race-x",
+      "sources": [
+        {
+          "label": "L'essentiel",
+          "url": "https://www.lessentiel.lu/fr/story/sport-automobile-le-circuit-de-mondercange-va-retrouver-la-competition-103676585"
+        }
+      ]
+    },
+    {
+      "id": "agenda-ssm-hausse",
+      "date": "2027-01-01",
+      "kind": "entry_into_force",
+      "title": "Hausse de 3,8 % du salaire social minimum",
+      "summary": "Hausse décidée lors de la tripartite de juin ; l'État en prend près d'un tiers à sa charge via la Mutualité des employeurs.",
+      "related_id": "pl-8847-salaire-minimum-employeurs",
+      "sources": [
+        {
+          "label": "RTL Infos",
+          "url": "https://infos.rtl.lu/news/luxembourg/le-ministre-a-tres-peu-despoir-de-parvenir-a-rapprocher-les-positions-des-partenaires-sociaux-1298412309"
+        },
+        {
+          "label": "Chambre des Députés",
+          "url": "https://www.chd.lu/fr/node/4049"
+        }
+      ]
+    },
+    {
+      "id": "agenda-reforme-csa",
+      "date": "2027-04-01",
+      "kind": "entry_into_force",
+      "title": "Entrée en vigueur prévue de la réforme du chèque-service accueil",
+      "summary": "Encadrement renforcé, nouvelles règles pour les crèches privées (marge plafonnée à 5 %) et contrôle accru des fonds publics.",
+      "related_id": "reforme-cheque-service-accueil-2027",
+      "sources": [
+        {
+          "label": "RTL Infos",
+          "url": "https://infos.rtl.lu/news/luxembourg/ce-qui-va-changer-pour-les-parents-des-avril-2027-914967866"
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "id": "inflation",
+      "label": "Inflation (IPCN, sur un an)",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 2.9,
+      "previous_label": "septembre 2026",
+      "change": -0.2,
+      "sense": "up_is_worse",
+      "released_on": "2026-11-04",
+      "source": "STATEC",
+      "source_url": "https://statistiques.public.lu/fr/actualites/2026/stn42-26-ipc.html"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (cvs)",
+      "value": 6.4,
+      "unit": "%",
+      "previous": 6.4,
+      "previous_label": "mois précédent (« stable », STATEC)",
+      "change": 0.0,
+      "sense": "up_is_worse",
+      "released_on": "2026-11-20",
+      "source": "STATEC / ADEM",
+      "source_url": "https://statistiques.public.lu/fr/actualites/2026/adem-10-26.html"
+    }
+  ]
+}
