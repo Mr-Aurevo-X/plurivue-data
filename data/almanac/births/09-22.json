@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "09-22",
+  "people": [
+    {
+      "id": "ronaldo",
+      "name": "Ronaldo",
+      "year": 1976,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Ronaldo Luis Nazário de Lima, footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Ronaldo",
+        "url": "https://fr.wikipedia.org/wiki/Ronaldo"
+      }
+    },
+    {
+      "id": "andrea-bocelli",
+      "name": "Andrea Bocelli",
+      "year": 1958,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Chanteur italien.",
+      "source": {
+        "label": "Wikipédia : Andrea Bocelli",
+        "url": "https://fr.wikipedia.org/wiki/Andrea_Bocelli"
+      }
+    },
+    {
+      "id": "segolene-royal",
+      "name": "Ségolène Royal",
+      "year": 1953,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française plusieurs fois ministre et finaliste de l'élection présidentielle de 2007.",
+      "source": {
+        "label": "Wikipédia : Ségolène Royal",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9gol%C3%A8ne_Royal"
+      }
+    },
+    {
+      "id": "thiago-silva",
+      "name": "Thiago Silva",
+      "year": 1984,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Thiago Silva",
+        "url": "https://fr.wikipedia.org/wiki/Thiago_Silva"
+      }
+    },
+    {
+      "id": "joan-jett",
+      "name": "Joan Jett",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Joan Jett",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Jett"
+      }
+    },
+    {
+      "id": "nick-cave",
+      "name": "Nick Cave",
+      "year": 1957,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteur australien.",
+      "source": {
+        "label": "Wikipédia : Nick Cave",
+        "url": "https://fr.wikipedia.org/wiki/Nick_Cave"
+      }
+    },
+    {
+      "id": "anna-karina",
+      "name": "Anna Karina",
+      "year": 1940,
+      "country": "dk",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse et femme de lettres franco-danoise.",
+      "source": {
+        "label": "Wikipédia : Anna Karina",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Karina"
+      }
+    },
+    {
+      "id": "david-coverdale",
+      "name": "David Coverdale",
+      "year": 1951,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : David Coverdale",
+        "url": "https://fr.wikipedia.org/wiki/David_Coverdale"
+      }
+    },
+    {
+      "id": "emmanuel-petit",
+      "name": "Emmanuel Petit",
+      "year": 1970,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Emmanuel Petit",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuel_Petit"
+      }
+    },
+    {
+      "id": "charles-brenton-huggins",
+      "name": "Charles Brenton Huggins",
+      "year": 1901,
+      "country": "us",
+      "domain": "sante",
+      "summary": "Médecin américain, prix Nobel de physiologie ou médecine en 1966.",
+      "source": {
+        "label": "Wikipédia : Charles Brenton Huggins",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Brenton_Huggins"
+      }
+    },
+    {
+      "id": "roberto-saviano",
+      "name": "Roberto Saviano",
+      "year": 1979,
+      "country": "it",
+      "domain": "societe",
+      "summary": "Écrivain et journaliste italien.",
+      "source": {
+        "label": "Wikipédia : Roberto Saviano",
+        "url": "https://fr.wikipedia.org/wiki/Roberto_Saviano"
+      }
+    },
+    {
+      "id": "harry-kewell",
+      "name": "Harry Kewell",
+      "year": 1978,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Footballeur international australien.",
+      "source": {
+        "label": "Wikipédia : Harry Kewell",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Kewell"
+      }
+    },
+    {
+      "id": "benoit-poelvoorde",
+      "name": "Benoît Poelvoorde",
+      "year": 1964,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Comédien belge.",
+      "source": {
+        "label": "Wikipédia : Benoît Poelvoorde",
+        "url": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Poelvoorde"
+      }
+    },
+    {
+      "id": "eddy-planckaert",
+      "name": "Eddy Planckaert",
+      "year": 1958,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste sur route belge.",
+      "source": {
+        "label": "Wikipédia : Eddy Planckaert",
+        "url": "https://fr.wikipedia.org/wiki/Eddy_Planckaert"
+      }
+    },
+    {
+      "id": "faris-haroun",
+      "name": "Faris Haroun",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Faris Haroun",
+        "url": "https://fr.wikipedia.org/wiki/Faris_Haroun"
+      }
+    }
+  ]
+}

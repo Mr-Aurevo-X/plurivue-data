@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "09-25",
+  "people": [
+    {
+      "id": "will-smith",
+      "name": "Will Smith",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Will Smith",
+        "url": "https://fr.wikipedia.org/wiki/Will_Smith"
+      }
+    },
+    {
+      "id": "dmitri-chostakovitch",
+      "name": "Dmitri Chostakovitch",
+      "year": 1906,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Compositeur russe.",
+      "source": {
+        "label": "Wikipédia : Dmitri Chostakovitch",
+        "url": "https://fr.wikipedia.org/wiki/Dmitri_Chostakovitch"
+      }
+    },
+    {
+      "id": "catherine-zeta-jones",
+      "name": "Catherine Zeta-Jones",
+      "year": 1969,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique galloise.",
+      "source": {
+        "label": "Wikipédia : Catherine Zeta-Jones",
+        "url": "https://fr.wikipedia.org/wiki/Catherine_Zeta-Jones"
+      }
+    },
+    {
+      "id": "michael-douglas",
+      "name": "Michael Douglas",
+      "year": 1944,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Douglas",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Douglas"
+      }
+    },
+    {
+      "id": "pedro-almodovar",
+      "name": "Pedro Almodóvar",
+      "year": 1949,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Réalisateur de cinéma espagnol.",
+      "source": {
+        "label": "Wikipédia : Pedro Almodóvar",
+        "url": "https://fr.wikipedia.org/wiki/Pedro_Almod%C3%B3var"
+      }
+    },
+    {
+      "id": "christopher-reeve",
+      "name": "Christopher Reeve",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Christopher Reeve",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Reeve"
+      }
+    },
+    {
+      "id": "adolfo-suarez",
+      "name": "Adolfo Suárez",
+      "year": 1932,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Homme politique espagnol, premier ministre de 1976 à 1981.",
+      "source": {
+        "label": "Wikipédia : Adolfo Suárez",
+        "url": "https://fr.wikipedia.org/wiki/Adolfo_Su%C3%A1rez"
+      }
+    },
+    {
+      "id": "karl-heinz-rummenigge",
+      "name": "Karl-Heinz Rummenigge",
+      "year": 1955,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Karl-Heinz Rummenigge",
+        "url": "https://fr.wikipedia.org/wiki/Karl-Heinz_Rummenigge"
+      }
+    },
+    {
+      "id": "barbara-walters",
+      "name": "Barbara Walters",
+      "year": 1929,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste et animatrice de télévision américaine.",
+      "source": {
+        "label": "Wikipédia : Barbara Walters",
+        "url": "https://fr.wikipedia.org/wiki/Barbara_Walters"
+      }
+    },
+    {
+      "id": "ales-bialiatski",
+      "name": "Alès Bialiatski",
+      "year": 1962,
+      "country": "by",
+      "domain": "societe",
+      "summary": "Militant biélorusse, prix Nobel de la Paix en 2022.",
+      "source": {
+        "label": "Wikipédia : Alès Bialiatski",
+        "url": "https://fr.wikipedia.org/wiki/Al%C3%A8s_Bialiatski"
+      }
+    },
+    {
+      "id": "scottie-pippen",
+      "name": "Scottie Pippen",
+      "year": 1965,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Scottie Pippen",
+        "url": "https://fr.wikipedia.org/wiki/Scottie_Pippen"
+      }
+    },
+    {
+      "id": "igor-belanov",
+      "name": "Igor Belanov",
+      "year": 1960,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Footballeur soviétique puis ukrainien.",
+      "source": {
+        "label": "Wikipédia : Igor Belanov",
+        "url": "https://fr.wikipedia.org/wiki/Igor_Belanov"
+      }
+    },
+    {
+      "id": "thomas-foket",
+      "name": "Thomas Foket",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Thomas Foket",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Foket"
+      }
+    },
+    {
+      "id": "ludo-coeck",
+      "name": "Ludo Coeck",
+      "year": 1955,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Ludo Coeck",
+        "url": "https://fr.wikipedia.org/wiki/Ludo_Coeck"
+      }
+    },
+    {
+      "id": "frans-janssens",
+      "name": "Frans Janssens",
+      "year": 1945,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Frans Janssens",
+        "url": "https://fr.wikipedia.org/wiki/Frans_Janssens"
+      }
+    }
+  ]
+}

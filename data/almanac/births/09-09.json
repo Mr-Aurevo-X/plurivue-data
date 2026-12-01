@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "09-09",
+  "people": [
+    {
+      "id": "luka-modric",
+      "name": "Luka Modrić",
+      "year": 1985,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Footballeur international croate.",
+      "source": {
+        "label": "Wikipédia : Luka Modrić",
+        "url": "https://fr.wikipedia.org/wiki/Luka_Modri%C4%87"
+      }
+    },
+    {
+      "id": "adam-sandler",
+      "name": "Adam Sandler",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Homme de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Adam Sandler",
+        "url": "https://fr.wikipedia.org/wiki/Adam_Sandler"
+      }
+    },
+    {
+      "id": "dennis-ritchie",
+      "name": "Dennis Ritchie",
+      "year": 1941,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien et mathématicien américain.",
+      "source": {
+        "label": "Wikipédia : Dennis Ritchie",
+        "url": "https://fr.wikipedia.org/wiki/Dennis_Ritchie"
+      }
+    },
+    {
+      "id": "hugh-grant",
+      "name": "Hugh Grant",
+      "year": 1960,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Hugh Grant",
+        "url": "https://fr.wikipedia.org/wiki/Hugh_Grant"
+      }
+    },
+    {
+      "id": "cesare-pavese",
+      "name": "Cesare Pavese",
+      "year": 1908,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Écrivain italien.",
+      "source": {
+        "label": "Wikipédia : Cesare Pavese",
+        "url": "https://fr.wikipedia.org/wiki/Cesare_Pavese"
+      }
+    },
+    {
+      "id": "michelle-williams",
+      "name": "Michelle Williams",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Michelle Williams (actrice)",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Williams_(actrice)"
+      }
+    },
+    {
+      "id": "michael-buble",
+      "name": "Michael Bublé",
+      "year": 1975,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur canadien.",
+      "source": {
+        "label": "Wikipédia : Michael Bublé",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Bubl%C3%A9"
+      }
+    },
+    {
+      "id": "youssef-al-qaradawi",
+      "name": "Youssef al-Qaradâwî",
+      "year": 1926,
+      "country": "eg",
+      "domain": "societe",
+      "summary": "Théologien, prédicateur et universitaire musulman qatarien d'origine égyptienne.",
+      "source": {
+        "label": "Wikipédia : Youssef al-Qaradâwî",
+        "url": "https://fr.wikipedia.org/wiki/Youssef_al-Qarad%C3%A2w%C3%AE"
+      }
+    },
+    {
+      "id": "otis-redding",
+      "name": "Otis Redding",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Otis Redding",
+        "url": "https://fr.wikipedia.org/wiki/Otis_Redding"
+      }
+    },
+    {
+      "id": "alexandre-song",
+      "name": "Alexandre Song",
+      "year": 1987,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur franco-camerounais.",
+      "source": {
+        "label": "Wikipédia : Alexandre Song",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Song"
+      }
+    },
+    {
+      "id": "andrea-petkovic",
+      "name": "Andrea Petkovic",
+      "year": 1987,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Joueuse de tennis allemande.",
+      "source": {
+        "label": "Wikipédia : Andrea Petkovic",
+        "url": "https://fr.wikipedia.org/wiki/Andrea_Petkovic"
+      }
+    },
+    {
+      "id": "rik-van-steenbergen",
+      "name": "Rik Van Steenbergen",
+      "year": 1924,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Rik Van Steenbergen",
+        "url": "https://fr.wikipedia.org/wiki/Rik_Van_Steenbergen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "09-05",
+  "people": [
+    {
+      "id": "freddie-mercury",
+      "name": "Freddie Mercury",
+      "year": 1946,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète britannique du groupe Queen.",
+      "source": {
+        "label": "Wikipédia : Freddie Mercury",
+        "url": "https://fr.wikipedia.org/wiki/Freddie_Mercury"
+      }
+    },
+    {
+      "id": "michael-keaton",
+      "name": "Michael Keaton",
+      "year": 1951,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Keaton",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Keaton"
+      }
+    },
+    {
+      "id": "werner-herzog",
+      "name": "Werner Herzog",
+      "year": 1942,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Réalisateur allemand.",
+      "source": {
+        "label": "Wikipédia : Werner Herzog",
+        "url": "https://fr.wikipedia.org/wiki/Werner_Herzog"
+      }
+    },
+    {
+      "id": "john-cage",
+      "name": "John Cage",
+      "year": 1912,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Compositeur américain.",
+      "source": {
+        "label": "Wikipédia : John Cage",
+        "url": "https://fr.wikipedia.org/wiki/John_Cage"
+      }
+    },
+    {
+      "id": "raquel-welch",
+      "name": "Raquel Welch",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Raquel Welch",
+        "url": "https://fr.wikipedia.org/wiki/Raquel_Welch"
+      }
+    },
+    {
+      "id": "arthur-koestler",
+      "name": "Arthur Koestler",
+      "year": 1905,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Arthur Koestler",
+        "url": "https://fr.wikipedia.org/wiki/Arthur_Koestler"
+      }
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "year": 2001,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeur anglo-nigérian.",
+      "source": {
+        "label": "Wikipédia : Bukayo Saka",
+        "url": "https://fr.wikipedia.org/wiki/Bukayo_Saka"
+      }
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo",
+      "year": 1969,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Leonardo Nascimento de Araújo, footballeur brésilien devenu dirigeant de club de football.",
+      "source": {
+        "label": "Wikipédia : Leonardo (football)",
+        "url": "https://fr.wikipedia.org/wiki/Leonardo_(football)"
+      }
+    },
+    {
+      "id": "paul-breitner",
+      "name": "Paul Breitner",
+      "year": 1951,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Paul Breitner",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Breitner"
+      }
+    },
+    {
+      "id": "nuri-sahin",
+      "name": "Nuri Şahin",
+      "year": 1988,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Nuri Şahin",
+        "url": "https://fr.wikipedia.org/wiki/Nuri_%C5%9Eahin"
+      }
+    },
+    {
+      "id": "kim-yu-na",
+      "name": "Kim Yu-na",
+      "year": 1990,
+      "country": "kr",
+      "domain": "sport",
+      "summary": "Kim Yuna (김연아), patineuse artistique sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Kim Yuna",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Yuna"
+      }
+    },
+    {
+      "id": "claudette-colvin",
+      "name": "Claudette Colvin",
+      "year": 1939,
+      "country": "us",
+      "domain": "sante",
+      "summary": "Citoyenne (afro-)américaine ayant refusé adolescente de laisser son siège à une concitoyenne (blanco-/euro-)américaine dans un autobus en violation de lois raciales ségrégationnistes, éclipsée par Rosa Parks.",
+      "source": {
+        "label": "Wikipédia : Claudette Colvin",
+        "url": "https://fr.wikipedia.org/wiki/Claudette_Colvin"
+      }
+    },
+    {
+      "id": "annelies-verlinden",
+      "name": "Annelies Verlinden",
+      "year": 1978,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Femme politique belge.",
+      "source": {
+        "label": "Wikipédia : Annelies Verlinden",
+        "url": "https://fr.wikipedia.org/wiki/Annelies_Verlinden"
+      }
+    }
+  ]
+}

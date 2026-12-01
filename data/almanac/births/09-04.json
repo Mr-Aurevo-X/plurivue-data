@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "09-04",
+  "people": [
+    {
+      "id": "beyonce",
+      "name": "Beyoncé",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Beyoncé",
+        "url": "https://fr.wikipedia.org/wiki/Beyonc%C3%A9"
+      }
+    },
+    {
+      "id": "raul-albiol",
+      "name": "Raúl Albiol",
+      "year": 1985,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol, champion du monde 2010.",
+      "source": {
+        "label": "Wikipédia : Raúl Albiol",
+        "url": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Albiol"
+      }
+    },
+    {
+      "id": "ivan-illich",
+      "name": "Ivan Illich",
+      "year": 1926,
+      "country": "at",
+      "domain": "education",
+      "summary": "Penseur autrichien de l'écologie politique.",
+      "source": {
+        "label": "Wikipédia : Ivan Illich",
+        "url": "https://fr.wikipedia.org/wiki/Ivan_Illich"
+      }
+    },
+    {
+      "id": "yannick-carrasco",
+      "name": "Yannick Carrasco",
+      "year": 1993,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Yannick Carrasco",
+        "url": "https://fr.wikipedia.org/wiki/Yannick_Carrasco"
+      }
+    },
+    {
+      "id": "stanford-moore",
+      "name": "Stanford Moore",
+      "year": 1913,
+      "country": "us",
+      "domain": "science",
+      "summary": "Biochimiste américain, prix Nobel de chimie 1972.",
+      "source": {
+        "label": "Wikipédia : Stanford Moore",
+        "url": "https://fr.wikipedia.org/wiki/Stanford_Moore"
+      }
+    },
+    {
+      "id": "louis-aliot",
+      "name": "Louis Aliot",
+      "year": 1969,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, maire de Perpignan depuis 2020.",
+      "source": {
+        "label": "Wikipédia : Louis Aliot",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Aliot"
+      }
+    },
+    {
+      "id": "richard-wright",
+      "name": "Richard Wright",
+      "year": 1908,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Richard Wright (écrivain)",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Wright_(%C3%A9crivain)"
+      }
+    },
+    {
+      "id": "mark-ronson",
+      "name": "Mark Ronson",
+      "year": 1975,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Producteur, guitariste, chanteur et disc jockey britannique.",
+      "source": {
+        "label": "Wikipédia : Mark Ronson",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Ronson"
+      }
+    },
+    {
+      "id": "edouard-khil",
+      "name": "Édouard Khil",
+      "year": 1934,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Chanteur baryton russe.",
+      "source": {
+        "label": "Wikipédia : Édouard Khil",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Khil"
+      }
+    },
+    {
+      "id": "layvin-kurzawa",
+      "name": "Layvin Kurzawa",
+      "year": 1992,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Layvin Kurzawa",
+        "url": "https://fr.wikipedia.org/wiki/Layvin_Kurzawa"
+      }
+    },
+    {
+      "id": "dawn-fraser",
+      "name": "Dawn Fraser",
+      "year": 1937,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Nageuse australienne quatre fois championne olympique.",
+      "source": {
+        "label": "Wikipédia : Dawn Fraser",
+        "url": "https://fr.wikipedia.org/wiki/Dawn_Fraser"
+      }
+    },
+    {
+      "id": "stefania-fernandez",
+      "name": "Stefanía Fernández",
+      "year": 1990,
+      "country": "co",
+      "domain": "culture",
+      "summary": "Miss Venezuela 2008 et Miss Univers 2009.",
+      "source": {
+        "label": "Wikipédia : Stefanía Fernández",
+        "url": "https://fr.wikipedia.org/wiki/Stefan%C3%ADa_Fern%C3%A1ndez"
+      }
+    },
+    {
+      "id": "damon-wayans",
+      "name": "Damon Wayans",
+      "year": 1960,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Damon Wayans",
+        "url": "https://fr.wikipedia.org/wiki/Damon_Wayans"
+      }
+    },
+    {
+      "id": "marc-degryse",
+      "name": "Marc Degryse",
+      "year": 1965,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Marc Degryse",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Degryse"
+      }
+    },
+    {
+      "id": "laurens-de-plus",
+      "name": "Laurens De Plus",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Laurens De Plus",
+        "url": "https://fr.wikipedia.org/wiki/Laurens_De_Plus"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "09-13",
+  "people": [
+    {
+      "id": "roald-dahl",
+      "name": "Roald Dahl",
+      "year": 1916,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Roald Dahl",
+        "url": "https://fr.wikipedia.org/wiki/Roald_Dahl"
+      }
+    },
+    {
+      "id": "thomas-muller",
+      "name": "Thomas Müller",
+      "year": 1989,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Thomas Müller (football)",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_M%C3%BCller_(football)"
+      }
+    },
+    {
+      "id": "claudette-colbert",
+      "name": "Claudette Colbert",
+      "year": 1903,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice franco-américaine.",
+      "source": {
+        "label": "Wikipédia : Claudette Colbert",
+        "url": "https://fr.wikipedia.org/wiki/Claudette_Colbert"
+      }
+    },
+    {
+      "id": "fabio-cannavaro",
+      "name": "Fabio Cannavaro",
+      "year": 1973,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Fabio Cannavaro",
+        "url": "https://fr.wikipedia.org/wiki/Fabio_Cannavaro"
+      }
+    },
+    {
+      "id": "oscar-arias-sanchez",
+      "name": "Óscar Arias Sánchez",
+      "year": 1941,
+      "country": "cr",
+      "domain": "politique",
+      "summary": "Homme politique costaricain, président du Costa Rica de 1986 à 1990 puis de 2006 à 2010, prix Nobel de la paix en 1987.",
+      "source": {
+        "label": "Wikipédia : Óscar Arias Sánchez",
+        "url": "https://fr.wikipedia.org/wiki/%C3%93scar_Arias_S%C3%A1nchez"
+      }
+    },
+    {
+      "id": "jacqueline-bisset",
+      "name": "Jacqueline Bisset",
+      "year": 1944,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Jacqueline Bisset",
+        "url": "https://fr.wikipedia.org/wiki/Jacqueline_Bisset"
+      }
+    },
+    {
+      "id": "dave-mustaine",
+      "name": "Dave Mustaine",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et musicien américain, guitariste des groupes Metallica et Megadeth.",
+      "source": {
+        "label": "Wikipédia : Dave Mustaine",
+        "url": "https://fr.wikipedia.org/wiki/Dave_Mustaine"
+      }
+    },
+    {
+      "id": "maurice-jarre",
+      "name": "Maurice Jarre",
+      "year": 1924,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Maurice Jarre",
+        "url": "https://fr.wikipedia.org/wiki/Maurice_Jarre"
+      }
+    },
+    {
+      "id": "richard-kiel",
+      "name": "Richard Kiel",
+      "year": 1939,
+      "country": "us",
+      "domain": "education",
+      "summary": "Professeur de mathématiques puis acteur américain.",
+      "source": {
+        "label": "Wikipédia : Richard Kiel",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Kiel"
+      }
+    },
+    {
+      "id": "niall-horan",
+      "name": "Niall Horan",
+      "year": 1993,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Musicien et chanteur irlandais du groupe One Direction.",
+      "source": {
+        "label": "Wikipédia : Niall Horan",
+        "url": "https://fr.wikipedia.org/wiki/Niall_Horan"
+      }
+    },
+    {
+      "id": "goran-ivanisevic",
+      "name": "Goran Ivanišević",
+      "year": 1971,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Joueur de tennis croate.",
+      "source": {
+        "label": "Wikipédia : Goran Ivanišević",
+        "url": "https://fr.wikipedia.org/wiki/Goran_Ivani%C5%A1evi%C4%87"
+      }
+    },
+    {
+      "id": "jordan-bardella",
+      "name": "Jordan Bardella",
+      "year": 1995,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français.",
+      "source": {
+        "label": "Wikipédia : Jordan Bardella",
+        "url": "https://fr.wikipedia.org/wiki/Jordan_Bardella"
+      }
+    },
+    {
+      "id": "michael-johnson",
+      "name": "Michael Johnson",
+      "year": 1967,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américain.",
+      "source": {
+        "label": "Wikipédia : Michael Johnson",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Johnson"
+      }
+    },
+    {
+      "id": "kamui-kobayashi",
+      "name": "Kamui Kobayashi",
+      "year": 1986,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Pilote automobile.",
+      "source": {
+        "label": "Wikipédia : Kamui Kobayashi",
+        "url": "https://fr.wikipedia.org/wiki/Kamui_Kobayashi"
+      }
+    },
+    {
+      "id": "noel-godin",
+      "name": "Noël Godin",
+      "year": 1945,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Entarteur belge.",
+      "source": {
+        "label": "Wikipédia : Noël Godin",
+        "url": "https://fr.wikipedia.org/wiki/No%C3%ABl_Godin"
+      }
+    }
+  ]
+}

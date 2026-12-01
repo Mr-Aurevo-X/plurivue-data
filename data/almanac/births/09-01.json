@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "09-01",
+  "people": [
+    {
+      "id": "zendaya",
+      "name": "Zendaya",
+      "year": 1996,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, danseuse, chanteuse et mannequin américaine.",
+      "source": {
+        "label": "Wikipédia : Zendaya",
+        "url": "https://fr.wikipedia.org/wiki/Zendaya"
+      }
+    },
+    {
+      "id": "annie-ernaux",
+      "name": "Annie Ernaux",
+      "year": 1940,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivaine française et prix Nobel de littérature en 2022.",
+      "source": {
+        "label": "Wikipédia : Annie Ernaux",
+        "url": "https://fr.wikipedia.org/wiki/Annie_Ernaux"
+      }
+    },
+    {
+      "id": "gloria-estefan",
+      "name": "Gloria Estefan",
+      "year": 1957,
+      "country": "cu",
+      "domain": "culture",
+      "summary": "Chanteuse et auteure-compositrice américano-cubaine.",
+      "source": {
+        "label": "Wikipédia : Gloria Estefan",
+        "url": "https://fr.wikipedia.org/wiki/Gloria_Estefan"
+      }
+    },
+    {
+      "id": "roy-jay-glauber",
+      "name": "Roy Jay Glauber",
+      "year": 1925,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Roy J. Glauber",
+        "url": "https://fr.wikipedia.org/wiki/Roy_J._Glauber"
+      }
+    },
+    {
+      "id": "jeon-jungkook",
+      "name": "Jeon Jungkook",
+      "year": 1997,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur, danseur, sud-coréen du groupe Bangtan Boys.",
+      "source": {
+        "label": "Wikipédia : Jeon Jungkook",
+        "url": "https://fr.wikipedia.org/wiki/Jeon_Jungkook"
+      }
+    },
+    {
+      "id": "lily-tomlin",
+      "name": "Lily Tomlin",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, scénariste et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lily Tomlin",
+        "url": "https://fr.wikipedia.org/wiki/Lily_Tomlin"
+      }
+    },
+    {
+      "id": "rocky-marciano",
+      "name": "Rocky Marciano",
+      "year": 1923,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Boxeur américain.",
+      "source": {
+        "label": "Wikipédia : Rocky Marciano",
+        "url": "https://fr.wikipedia.org/wiki/Rocky_Marciano"
+      }
+    },
+    {
+      "id": "hakan-sukur",
+      "name": "Hakan Şükür",
+      "year": 1971,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Hakan Şükür",
+        "url": "https://fr.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr"
+      }
+    },
+    {
+      "id": "carlos-sainz-jr",
+      "name": "Carlos Sainz Jr.",
+      "year": 1994,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Pilote automobile espagnol.",
+      "source": {
+        "label": "Wikipédia : Carlos Sainz Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Sainz_Jr."
+      }
+    },
+    {
+      "id": "jose-antonio-reyes",
+      "name": "José Antonio Reyes",
+      "year": 1983,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : José Antonio Reyes",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Antonio_Reyes"
+      }
+    },
+    {
+      "id": "maryana-iskander",
+      "name": "Maryana Iskander",
+      "year": 1975,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Entrepreneuse sociale américaine.",
+      "source": {
+        "label": "Wikipédia : Maryana Iskander",
+        "url": "https://fr.wikipedia.org/wiki/Maryana_Iskander"
+      }
+    },
+    {
+      "id": "michel-serres",
+      "name": "Michel Serres",
+      "year": 1930,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe et académicien français.",
+      "source": {
+        "label": "Wikipédia : Michel Serres",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Serres"
+      }
+    },
+    {
+      "id": "landry-dimata",
+      "name": "Landry Dimata",
+      "year": 1997,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Landry Dimata",
+        "url": "https://fr.wikipedia.org/wiki/Landry_Dimata"
+      }
+    },
+    {
+      "id": "emile-masson-junior",
+      "name": "Émile Masson junior",
+      "year": 1915,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Émile Masson junior",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Masson_junior"
+      }
+    },
+    {
+      "id": "hubert-lampo",
+      "name": "Hubert Lampo",
+      "year": 1920,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Écrivain belge néerlandophone.",
+      "source": {
+        "label": "Wikipédia : Hubert Lampo",
+        "url": "https://fr.wikipedia.org/wiki/Hubert_Lampo"
+      }
+    }
+  ]
+}

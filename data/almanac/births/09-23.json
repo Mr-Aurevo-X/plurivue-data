@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "09-23",
+  "people": [
+    {
+      "id": "bruce-springsteen",
+      "name": "Bruce Springsteen",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur, compositeur et guitariste américain.",
+      "source": {
+        "label": "Wikipédia : Bruce Springsteen",
+        "url": "https://fr.wikipedia.org/wiki/Bruce_Springsteen"
+      }
+    },
+    {
+      "id": "ray-charles",
+      "name": "Ray Charles",
+      "year": 1930,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et pianiste de jazz américain.",
+      "source": {
+        "label": "Wikipédia : Ray Charles",
+        "url": "https://fr.wikipedia.org/wiki/Ray_Charles"
+      }
+    },
+    {
+      "id": "jaroslav-seifert",
+      "name": "Jaroslav Seifert",
+      "year": 1901,
+      "country": "cz",
+      "domain": "culture",
+      "summary": "Poète tchèque.",
+      "source": {
+        "label": "Wikipédia : Jaroslav Seifert",
+        "url": "https://fr.wikipedia.org/wiki/Jaroslav_Seifert"
+      }
+    },
+    {
+      "id": "aldo-moro",
+      "name": "Aldo Moro",
+      "year": 1916,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien, président du Conseil des ministres par deux fois.",
+      "source": {
+        "label": "Wikipédia : Aldo Moro",
+        "url": "https://fr.wikipedia.org/wiki/Aldo_Moro"
+      }
+    },
+    {
+      "id": "julio-iglesias",
+      "name": "Julio Iglesias",
+      "year": 1943,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Joueur de football puis chanteur de charme espagnol.",
+      "source": {
+        "label": "Wikipédia : Julio Iglesias",
+        "url": "https://fr.wikipedia.org/wiki/Julio_Iglesias"
+      }
+    },
+    {
+      "id": "john-coltrane",
+      "name": "John Coltrane",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Saxophoniste de jazz américain.",
+      "source": {
+        "label": "Wikipédia : John Coltrane",
+        "url": "https://fr.wikipedia.org/wiki/John_Coltrane"
+      }
+    },
+    {
+      "id": "paolo-rossi",
+      "name": "Paolo Rossi",
+      "year": 1956,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien champion du monde en 1982.",
+      "source": {
+        "label": "Wikipédia : Paolo Rossi (football)",
+        "url": "https://fr.wikipedia.org/wiki/Paolo_Rossi_(football)"
+      }
+    },
+    {
+      "id": "romy-schneider",
+      "name": "Romy Schneider",
+      "year": 1938,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française d'origine allemande.",
+      "source": {
+        "label": "Wikipédia : Romy Schneider",
+        "url": "https://fr.wikipedia.org/wiki/Romy_Schneider"
+      }
+    },
+    {
+      "id": "mickey-rooney",
+      "name": "Mickey Rooney",
+      "year": 1920,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Mickey Rooney",
+        "url": "https://fr.wikipedia.org/wiki/Mickey_Rooney"
+      }
+    },
+    {
+      "id": "juan-martin-del-potro",
+      "name": "Juan Martín del Potro",
+      "year": 1988,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Joueur de tennis argentin.",
+      "source": {
+        "label": "Wikipédia : Juan Martín del Potro",
+        "url": "https://fr.wikipedia.org/wiki/Juan_Mart%C3%ADn_del_Potro"
+      }
+    },
+    {
+      "id": "william-cameron-mccool",
+      "name": "William Cameron McCool",
+      "year": 1961,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : William Cameron McCool",
+        "url": "https://fr.wikipedia.org/wiki/William_Cameron_McCool"
+      }
+    },
+    {
+      "id": "mark-woodforde",
+      "name": "Mark Woodforde",
+      "year": 1965,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de tennis australien.",
+      "source": {
+        "label": "Wikipédia : Mark Woodforde",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Woodforde"
+      }
+    },
+    {
+      "id": "sam-bettens",
+      "name": "Sam Bettens",
+      "year": 1972,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur belge du groupe K's Choice.",
+      "source": {
+        "label": "Wikipédia : Sam Bettens",
+        "url": "https://fr.wikipedia.org/wiki/Sam_Bettens"
+      }
+    }
+  ]
+}

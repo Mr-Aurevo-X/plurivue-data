@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "09-27",
+  "people": [
+    {
+      "id": "avril-lavigne",
+      "name": "Avril Lavigne",
+      "year": 1984,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Avril Lavigne",
+        "url": "https://fr.wikipedia.org/wiki/Avril_Lavigne"
+      }
+    },
+    {
+      "id": "gwyneth-paltrow",
+      "name": "Gwyneth Paltrow",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Gwyneth Paltrow",
+        "url": "https://fr.wikipedia.org/wiki/Gwyneth_Paltrow"
+      }
+    },
+    {
+      "id": "francesco-totti",
+      "name": "Francesco Totti",
+      "year": 1976,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Francesco Totti",
+        "url": "https://fr.wikipedia.org/wiki/Francesco_Totti"
+      }
+    },
+    {
+      "id": "lil-wayne",
+      "name": "Lil Wayne",
+      "year": 1982,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Lil Wayne",
+        "url": "https://fr.wikipedia.org/wiki/Lil_Wayne"
+      }
+    },
+    {
+      "id": "jenna-ortega",
+      "name": "Jenna Ortega",
+      "year": 2002,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jenna Ortega",
+        "url": "https://fr.wikipedia.org/wiki/Jenna_Ortega"
+      }
+    },
+    {
+      "id": "simona-halep",
+      "name": "Simona Halep",
+      "year": 1991,
+      "country": "ro",
+      "domain": "sport",
+      "summary": "Joueuse de tennis roumaine.",
+      "source": {
+        "label": "Wikipédia : Simona Halep",
+        "url": "https://fr.wikipedia.org/wiki/Simona_Halep"
+      }
+    },
+    {
+      "id": "meat-loaf",
+      "name": "Meat Loaf",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et acteur américain.",
+      "source": {
+        "label": "Wikipédia : Meat Loaf",
+        "url": "https://fr.wikipedia.org/wiki/Meat_Loaf"
+      }
+    },
+    {
+      "id": "oliver-williamson",
+      "name": "Oliver Williamson",
+      "year": 1932,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Prix dit Nobel d'économie américain ex æquo en 2009.",
+      "source": {
+        "label": "Wikipédia : Oliver Williamson",
+        "url": "https://fr.wikipedia.org/wiki/Oliver_Williamson"
+      }
+    },
+    {
+      "id": "claudio-gentile",
+      "name": "Claudio Gentile",
+      "year": 1953,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur italien.",
+      "source": {
+        "label": "Wikipédia : Claudio Gentile",
+        "url": "https://fr.wikipedia.org/wiki/Claudio_Gentile"
+      }
+    },
+    {
+      "id": "andy-lau",
+      "name": "Andy Lau",
+      "year": 1961,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Acteur et chanteur hong-kongais.",
+      "source": {
+        "label": "Wikipédia : Andy Lau",
+        "url": "https://fr.wikipedia.org/wiki/Andy_Lau"
+      }
+    },
+    {
+      "id": "mata-amritanandamayi",
+      "name": "Mata Amritanandamayi",
+      "year": 1953,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Figure spirituelle indienne.",
+      "source": {
+        "label": "Wikipédia : Mata Amritanandamayi",
+        "url": "https://fr.wikipedia.org/wiki/Mata_Amritanandamayi"
+      }
+    },
+    {
+      "id": "wouter-weylandt",
+      "name": "Wouter Weylandt",
+      "year": 1984,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste sur route belge.",
+      "source": {
+        "label": "Wikipédia : Wouter Weylandt",
+        "url": "https://fr.wikipedia.org/wiki/Wouter_Weylandt"
+      }
+    },
+    {
+      "id": "charles-simons",
+      "name": "Charles Simons",
+      "year": 1906,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Charles Simons",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Simons"
+      }
+    },
+    {
+      "id": "benoni-beheyt",
+      "name": "Benoni Beheyt",
+      "year": 1940,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Benoni Beheyt",
+        "url": "https://fr.wikipedia.org/wiki/Benoni_Beheyt"
+      }
+    }
+  ]
+}

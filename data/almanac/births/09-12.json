@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "09-12",
+  "people": [
+    {
+      "id": "paul-walker",
+      "name": "Paul Walker",
+      "year": 1973,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Paul Walker",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Walker"
+      }
+    },
+    {
+      "id": "emmy-rossum",
+      "name": "Emmy Rossum",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Emmy Rossum",
+        "url": "https://fr.wikipedia.org/wiki/Emmy_Rossum"
+      }
+    },
+    {
+      "id": "jesse-owens",
+      "name": "Jesse Owens",
+      "year": 1913,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américain.",
+      "source": {
+        "label": "Wikipédia : Jesse Owens",
+        "url": "https://fr.wikipedia.org/wiki/Jesse_Owens"
+      }
+    },
+    {
+      "id": "hans-zimmer",
+      "name": "Hans Zimmer",
+      "year": 1957,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Compositeur allemand.",
+      "source": {
+        "label": "Wikipédia : Hans Zimmer",
+        "url": "https://fr.wikipedia.org/wiki/Hans_Zimmer"
+      }
+    },
+    {
+      "id": "jennifer-hudson",
+      "name": "Jennifer Hudson",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Hudson",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Hudson"
+      }
+    },
+    {
+      "id": "akira-suzuki",
+      "name": "Akira Suzuki",
+      "year": 1930,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Chimiste japonais corécipiendaire du prix Nobel de chimie de 2010 avec deux autres lauréats.",
+      "source": {
+        "label": "Wikipédia : Akira Suzuki",
+        "url": "https://fr.wikipedia.org/wiki/Akira_Suzuki"
+      }
+    },
+    {
+      "id": "yao-ming",
+      "name": "Yao Ming",
+      "year": 1980,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Basketteur chinois.",
+      "source": {
+        "label": "Wikipédia : Yao Ming",
+        "url": "https://fr.wikipedia.org/wiki/Yao_Ming"
+      }
+    },
+    {
+      "id": "anousheh-ansari",
+      "name": "Anousheh Ansari",
+      "year": 1966,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Spationaute et femme d'affaires américaine d'origine iranienne.",
+      "source": {
+        "label": "Wikipédia : Anousheh Ansari",
+        "url": "https://fr.wikipedia.org/wiki/Anousheh_Ansari"
+      }
+    },
+    {
+      "id": "mylene-farmer",
+      "name": "Mylène Farmer",
+      "year": 1961,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse française.",
+      "source": {
+        "label": "Wikipédia : Mylène Farmer",
+        "url": "https://fr.wikipedia.org/wiki/Myl%C3%A8ne_Farmer"
+      }
+    },
+    {
+      "id": "thomas-meunier",
+      "name": "Thomas Meunier",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Thomas Meunier",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Meunier"
+      }
+    },
+    {
+      "id": "rafa-majka",
+      "name": "Rafał Majka",
+      "year": 1989,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Coureur cycliste sur route polonais.",
+      "source": {
+        "label": "Wikipédia : Rafał Majka",
+        "url": "https://fr.wikipedia.org/wiki/Rafa%C5%82_Majka"
+      }
+    },
+    {
+      "id": "michel-qissi",
+      "name": "Michel Qissi",
+      "year": 1962,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Acteur maroco-belge.",
+      "source": {
+        "label": "Wikipédia : Michel Qissi",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Qissi"
+      }
+    },
+    {
+      "id": "kevin-seeldraeyers",
+      "name": "Kevin Seeldraeyers",
+      "year": 1986,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Kevin Seeldraeyers",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Seeldraeyers"
+      }
+    }
+  ]
+}
