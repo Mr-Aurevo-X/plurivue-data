@@ -247,6 +247,24 @@
       "outlet": "EuropeScope",
       "language": "en",
       "url": "https://www.europescope.eu/"
+    },
+    {
+      "id": "ecb",
+      "outlet": "Banque centrale européenne — calendrier",
+      "language": "en",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "id": "nbb",
+      "outlet": "Banque nationale de Belgique",
+      "language": "fr",
+      "url": "https://www.nbb.be/fr/actualites/decisions-de-politique-monetaire-octobre-2026"
+    },
+    {
+      "id": "cnbc",
+      "outlet": "CNBC",
+      "language": "en",
+      "url": "https://www.cnbc.com/"
     }
   ],
   "stories": [
@@ -542,6 +560,55 @@
           "language": "en",
           "url": "https://2eu.brussels/en/news/lagarde-acknowledges-that-ecb-could-have-acted-three-to-six-months-earlier-against-inflation",
           "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "bce-taux-decembre",
+      "category": "economie-bce",
+      "region": "europe",
+      "importance": "standard",
+      "title": "BCE : taux de dépôt à 2,50 % avant la réunion des 16 et 17 décembre",
+      "summary": "Le 29 octobre, le Conseil des gouverneurs de la BCE a laissé ses trois taux directeurs inchangés : 2,50 % pour la facilité de dépôt, 2,65 % pour les opérations principales de refinancement et 2,90 % pour la facilité de prêt marginal. La prochaine réunion de politique monétaire se tient les 16 et 17 décembre.",
+      "summary_simple": "La Banque centrale européenne n'a pas changé ses taux en octobre. Son taux de dépôt est de 2,50 %. Elle décidera à nouveau le 17 décembre.",
+      "summary_detailed": "Dans son communiqué d'octobre, la BCE indique que la hausse des prix de l'énergie fait peser des risques à la hausse sur l'inflation et à la baisse sur la croissance, et que les conditions de financement se sont durcies. Elle dit suivre une approche fondée sur les données, réunion par réunion, sans s'engager à l'avance sur une trajectoire. Information, pas un conseil financier.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Taux directeurs inchangés le 29 octobre 2026 : dépôt 2,50 %, refinancement 2,65 %, prêt marginal 2,90 %.",
+          "source_id": "nbb",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Réunion de politique monétaire du Conseil des gouverneurs les 16 et 17 décembre 2026.",
+          "source_id": "ecb",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ecb",
+          "outlet": "Banque centrale européenne — calendrier",
+          "language": "en",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+          "published_at": "2026-10-29"
+        },
+        {
+          "outlet_id": "nbb",
+          "outlet": "Banque nationale de Belgique",
+          "language": "fr",
+          "url": "https://www.nbb.be/en/news/monetary-policy-decisions-october-2026",
+          "published_at": "2026-10-29"
+        },
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/10/29/european-central-bank-interest-rates.html",
+          "published_at": "2026-10-29T13:18:31+0000"
         }
       ],
       "image": null,
@@ -1908,6 +1975,20 @@
         {
           "label": "Parlement européen",
           "url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-lagarde-depart",
+      "date": "2027-02-07",
+      "kind": "bce",
+      "title": "Fin du mandat de Christine Lagarde à la tête de la BCE",
+      "summary": "Christine Lagarde quitte la présidence de la BCE le 7 février.",
+      "related_id": "lagarde-derniere-audition-pe",
+      "sources": [
+        {
+          "label": "Politico Europe",
+          "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/"
         }
       ]
     },

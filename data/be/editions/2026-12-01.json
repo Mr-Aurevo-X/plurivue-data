@@ -804,7 +804,7 @@
     {
       "id": "wallonie-hebergements-touristiques",
       "category": "lois",
-      "region": "luxembourg",
+      "region": "wallonie",
       "importance": "standard",
       "title": "Wallonie : un projet de décret renforce le contrôle de tous les hébergements touristiques",
       "summary": "Le projet de décret de la ministre wallonne du Tourisme Valérie Lescrenier (Les Engagés), adopté en commission du Tourisme du Parlement de Wallonie, prévoit un numéro d'enregistrement et des contrôles renforcés pour tous les hébergements touristiques : gîtes, chambres d'hôtes, hôtels, campings et aires de motor-home. Il vise notamment les locations de courte durée proposées sur des plateformes comme Airbnb ou Booking.com.",
@@ -1178,7 +1178,7 @@
     {
       "id": "enseignement-fwb-concertation",
       "category": "education",
-      "region": "wallonie",
+      "region": "communaute-francaise",
       "importance": "standard",
       "title": "Enseignement francophone : syndicats et gouvernement de la FWB se revoient le 7 décembre",
       "summary": "Après une reprise du dialogue le 10 novembre, les syndicats de l'enseignement et le gouvernement de la Fédération Wallonie-Bruxelles ont fixé une nouvelle rencontre au 7 décembre. Les syndicats contestent notamment les deux périodes supplémentaires « face classe » imposées aux enseignants du secondaire supérieur.",
@@ -3621,104 +3621,6 @@
       "verification": "cross_checked"
     },
     {
-      "id": "bitcoin-60000-anthropic",
-      "category": "crypto",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Bitcoin : retour au-dessus de 60.000 dollars après une brève inquiétude sur la cryptographie",
-      "summary": "Le bitcoin gagnait 0,7 % à 60.496,5 dollars mardi à 6 h 34, selon Investing.com. Il était passé sous 60.000 dollars après qu'Anthropic a averti que des avancées en cryptographie assistées par l'IA, combinées à l'informatique quantique, pourraient exposer des failles ; l'entreprise a ensuite précisé que ces travaux ne menaçaient pas les normes de sécurité actuelles. Information, pas un conseil financier. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "Le bitcoin est remonté au-dessus de 60.000 dollars. Il avait baissé après une annonce sur la sécurité informatique.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Bitcoin à 60.496,5 dollars le 1er décembre à 6 h 34 (+0,7 %).",
-          "source_id": "investing",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "investing",
-          "outlet": "Investing.com",
-          "language": "fr",
-          "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-remonte-audessus-de-60-000--apres-des-craintes-cryptographiques-liees-a-anthropic-3716878"
-        }
-      ],
-      "image": null,
-      "verification": "single_source"
-    },
-    {
-      "id": "bitcoin-sous-59000",
-      "category": "crypto",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Crypto : le bitcoin passe sous 59.000 dollars le jour de la sortie de Strategy des indices MSCI",
-      "summary": "Le bitcoin s'échangeait à 58.873 dollars lundi à 16 h 49 selon CoinGecko, en baisse de 1,8 % sur 24 heures et de 7,4 % sur sept jours. Strategy, premier détenteur coté de bitcoins, sort des indices MSCI à la clôture du 30 novembre. L'ether cédait 1,5 % à 1.635 dollars. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "Le bitcoin vaut moins de 59.000 dollars. Il a perdu environ un quart de sa valeur en novembre. Une grande entreprise qui en possède beaucoup quitte des indices boursiers.",
-      "summary_detailed": "Selon CryptoTicker, la clôture du 1er novembre était de 77.521 dollars, soit un recul d'environ 24 % sur le mois. Strategy a déclaré à la SEC l'achat de 1.195 bitcoins entre le 23 et le 29 novembre, pour un portefeuille de 852.500 BTC. MSCI l'exclut en vertu d'une nouvelle règle sur les sociétés « non opérationnelles ». L'indice Fear & Greed était à 19, zone de « peur extrême ». Information, pas un conseil financier.",
-      "why": "La baisse touche les épargnants exposés aux cryptoactifs et aux fonds liés au bitcoin.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Bitcoin à 58.873 dollars le 30 novembre à 16 h 49 (CoinGecko), -1,8 % sur 24 heures.",
-          "source_id": "cryptoticker",
-          "verified_at": "2026-11-30T23:45:00+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "Strategy sort des indices MSCI à la clôture du 30 novembre.",
-          "source_id": "cryptoticker",
-          "verified_at": "2026-11-30T23:45:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "cryptoticker",
-          "outlet": "CryptoTicker",
-          "language": "fr",
-          "url": "https://cryptoticker.io/fr/cours-du-bitcoin-sous-59000-dollars-strategy-msci/",
-          "published_at": "2026-11-30T20:23:13+01:00"
-        }
-      ],
-      "image": null,
-      "verification": "single_source"
-    },
-    {
-      "id": "or-recul-2026",
-      "category": "matieres",
-      "region": "federal",
-      "importance": "standard",
-      "title": "L'or a perdu plus d'un tiers de sa valeur depuis son record de janvier",
-      "summary": "Après un record historique autour de 5.600 dollars l'once fin janvier, l'or se négocie autour de 3.600 dollars, soit environ 2.000 dollars de moins qu'en début d'année, selon la RTBF. Le recul intervient malgré les tensions géopolitiques, l'inflation et la hausse des taux longs. Information, pas un conseil financier.",
-      "summary_simple": "Le prix de l'or a beaucoup baissé cette année, malgré les crises. Il vaut environ 3.600 dollars l'once.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Record autour de 5.600 dollars l'once fin janvier 2026 ; environ 3.600 dollars fin novembre.",
-          "source_id": "rtbf",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "rtbf",
-          "outlet": "RTBF",
-          "language": "fr",
-          "url": "https://www.rtbf.be/article/le-prix-de-l-or-en-chute-libre-malgre-les-multiples-incertitudes-du-moment-le-grand-paradoxe-de-la-valeur-refuge-11823544",
-          "published_at": "2026-12-01T08:44:17+01:00"
-        },
-        {
-          "outlet_id": "bdor",
-          "outlet": "BDOR",
-          "language": "fr",
-          "url": "https://www.bdor.fr/actualites-or/l-or-perd-34-sous-la-pression-de-la-fed-mais-l-epargnant-patient-a-triple-sa-mise-en-dix-ans",
-          "published_at": "2026-11-28T05:00:00+01:00"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked"
-    },
-    {
       "id": "inflation-novembre",
       "category": "macro",
       "region": "federal",
@@ -3768,104 +3670,6 @@
       "verification": "cross_checked"
     },
     {
-      "id": "lagarde-derniere-audition",
-      "category": "taux",
-      "region": "federal",
-      "importance": "standard",
-      "title": "BCE : dernière audition de Christine Lagarde au Parlement européen avant son départ le 7 février",
-      "summary": "Christine Lagarde a défendu son bilan lundi lors de sa dernière audition devant les eurodéputés comme présidente de la BCE, avant son départ le 7 février. Elle a dit vouloir transmettre « une institution forte et résiliente ». Le taux de dépôt reste à 2,50 % ; la prochaine décision de politique monétaire est attendue le 17 décembre.",
-      "summary_simple": "La présidente de la Banque centrale européenne a été entendue une dernière fois par les députés européens. Elle part en février.",
-      "tags": [
-        {
-          "kind": "statement",
-          "text": "Christine Lagarde : « I will be working as hard as I can up until the last day ».",
-          "source_id": "politico",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "Départ de Christine Lagarde le 7 février 2027.",
-          "source_id": "politico",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "politico",
-          "outlet": "Politico Europe",
-          "language": "en",
-          "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/",
-          "published_at": "2026-11-30T20:01:04+00:00"
-        },
-        {
-          "outlet_id": "bce",
-          "outlet": "Banque centrale européenne",
-          "language": "en",
-          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-          "published_at": "2026-11-30"
-        },
-        {
-          "outlet_id": "2eu",
-          "outlet": "2eu.brussels",
-          "language": "en",
-          "url": "https://2eu.brussels/en/news/lagarde-acknowledges-that-ecb-could-have-acted-three-to-six-months-earlier-against-inflation",
-          "published_at": "2026-12-01"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked"
-    },
-    {
-      "id": "bce-taux-decembre",
-      "category": "taux",
-      "region": "federal",
-      "importance": "standard",
-      "title": "BCE : taux de dépôt à 2,50 % avant la réunion des 16 et 17 décembre",
-      "summary": "Le 29 octobre, le Conseil des gouverneurs de la BCE a laissé ses trois taux directeurs inchangés : 2,50 % pour la facilité de dépôt, 2,65 % pour les opérations principales de refinancement et 2,90 % pour la facilité de prêt marginal. La prochaine réunion de politique monétaire se tient les 16 et 17 décembre.",
-      "summary_simple": "La Banque centrale européenne n'a pas changé ses taux en octobre. Son taux de dépôt est de 2,50 %. Elle décidera à nouveau le 17 décembre.",
-      "summary_detailed": "Dans son communiqué d'octobre, la BCE indique que la hausse des prix de l'énergie fait peser des risques à la hausse sur l'inflation et à la baisse sur la croissance, et que les conditions de financement se sont durcies. Elle dit suivre une approche fondée sur les données, réunion par réunion, sans s'engager à l'avance sur une trajectoire. Information, pas un conseil financier.",
-      "why": "Les taux de la BCE influencent les taux des crédits hypothécaires, de l'épargne et le coût de la dette publique belge.",
-      "tags": [
-        {
-          "kind": "official_figure",
-          "text": "Taux directeurs inchangés le 29 octobre 2026 : dépôt 2,50 %, refinancement 2,65 %, prêt marginal 2,90 %.",
-          "source_id": "nbb",
-          "verified_at": "2026-11-30T23:45:00+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "Réunion de politique monétaire du Conseil des gouverneurs les 16 et 17 décembre 2026.",
-          "source_id": "ecb",
-          "verified_at": "2026-11-30T23:45:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "ecb",
-          "outlet": "Banque centrale européenne — calendrier",
-          "language": "en",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
-          "published_at": "2026-10-29"
-        },
-        {
-          "outlet_id": "nbb",
-          "outlet": "Banque nationale de Belgique",
-          "language": "fr",
-          "url": "https://www.nbb.be/en/news/monetary-policy-decisions-october-2026",
-          "published_at": "2026-10-29"
-        },
-        {
-          "outlet_id": "cnbc",
-          "outlet": "CNBC",
-          "language": "en",
-          "url": "https://www.cnbc.com/2026/10/29/european-central-bank-interest-rates.html",
-          "published_at": "2026-10-29T13:18:31+0000"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked"
-    },
-    {
       "id": "bourses-mondiales-optimisme",
       "category": "bourse",
       "region": "federal",
@@ -3895,40 +3699,6 @@
           "language": "fr",
           "url": "https://www.lalibre.be/economie/placements/2026/11/30/un-vent-doptimisme-souffle-a-nouveau-sur-les-bourses-mondiales-R2P753ZGHVGTXC76G72KTI7BPA/",
           "published_at": "2026-11-30T08:39:08.273Z"
-        }
-      ],
-      "image": null,
-      "verification": "single_source"
-    },
-    {
-      "id": "liebreich-pic-petrolier",
-      "category": "matieres",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Pétrole : pour l'analyste Michael Liebreich, le pic de consommation mondiale « n'est pas loin »",
-      "summary": "Dans une interview à La Libre, l'analyste de la transition énergétique Michael Liebreich estime que le pic de consommation mondiale de pétrole « n'est pas loin », grâce à l'essor de la mobilité électrique. Il rappelle que les ventes mondiales de véhicules thermiques ont culminé en 2017 et ont chuté d'un tiers depuis, et juge que le pic de consommation de gaz est plus proche qu'on ne le pense. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "Un spécialiste de l'énergie pense que le monde consommera bientôt moins de pétrole, grâce aux voitures électriques. C'est son avis.",
-      "tags": [
-        {
-          "kind": "statement",
-          "text": "Michael Liebreich : « le pic de consommation n'est pas loin, grâce au boom de la mobilité électrique ».",
-          "source_id": "lalibre",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        },
-        {
-          "kind": "statement",
-          "text": "Selon lui, 20 % de l'électricité mondiale vient aujourd'hui du vent et du soleil.",
-          "source_id": "lalibre",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "lalibre",
-          "outlet": "La Libre",
-          "language": "fr",
-          "url": "https://www.lalibre.be/economie/conjoncture/2026/12/01/michael-liebreich-le-pic-petrolier-nest-plus-loin-DQQOGUUUZREYVHBPPGWVF5ADVI/",
-          "published_at": "2026-12-01T08:16:45.763Z"
         }
       ],
       "image": null,
@@ -4846,7 +4616,7 @@
         "source": "Investing.com (1er décembre, 6 h 34) ; point précédent : CoinGecko via CryptoTicker, 30 novembre 16 h 49"
       },
       {
-        "id": "bce-depot",
+        "id": "ecb-deposit",
         "kind": "rate",
         "symbol": "DFR",
         "name": "BCE — taux de la facilité de dépôt",
@@ -5009,20 +4779,6 @@
       ]
     },
     {
-      "id": "agenda-bce-decembre",
-      "date": "2026-12-17",
-      "kind": "bce",
-      "title": "BCE : décision de politique monétaire",
-      "summary": "Réunion du Conseil des gouverneurs les 16 et 17 décembre ; décision annoncée le 17 décembre.",
-      "related_id": "bce-taux-decembre",
-      "sources": [
-        {
-          "label": "BCE — calendrier",
-          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
-        }
-      ]
-    },
-    {
       "id": "agenda-budget-bruxelles",
       "date": "2026-12-18",
       "kind": "budget",
@@ -5075,20 +4831,6 @@
         {
           "label": "VRT NWS",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/sint-truiden-wil-vanaf-2027-nieuwe-regels-voor-handelszaken-du/"
-        }
-      ]
-    },
-    {
-      "id": "agenda-lagarde-depart",
-      "date": "2027-02-07",
-      "kind": "bce",
-      "title": "Fin du mandat de Christine Lagarde à la tête de la BCE",
-      "summary": "Christine Lagarde quitte la présidence de la BCE le 7 février.",
-      "related_id": "lagarde-derniere-audition",
-      "sources": [
-        {
-          "label": "Politico Europe",
-          "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/"
         }
       ]
     },
