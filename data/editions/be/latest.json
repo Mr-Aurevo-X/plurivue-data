@@ -12,7 +12,7 @@
     "nl": "België — editie van dinsdag 1 december 2026",
     "en": "Belgium — edition of Tuesday 1 December 2026"
   },
-  "sources_note": "Édition complète du 1er décembre 2026 : chaque catégorie de l'application est couverte par deux dépêches, le maximum permis par le format (40 dépêches par édition). Quelques sujets de l'édition du 30 novembre sont repris tels quels lorsqu'ils restent d'actualité (effort budgétaire fédéral, Groupe des Dix, accueil de la petite enfance en Wallonie, urgences de Grammont, inflation, BCE). Les chiffres régionaux du budget proviennent de sources différentes (budget initial, projet de budget, budget ajusté) et ne sont pas directement comparables entre entités. Pas de cotation boursière intrajournalière : le BEL 20 est celui de la clôture du 30 novembre.",
+  "sources_note": "Édition complète du 1er décembre 2026 : chaque catégorie de l'application compte au moins trois dépêches. Quelques sujets de l'édition du 30 novembre sont repris tels quels lorsqu'ils restent d'actualité (crise budgétaire fédérale, budgets régionaux, Skeyes, Groupe des Dix, prisons, accueil de la petite enfance, urgences de Grammont, inflation, BCE). Les chiffres régionaux du budget proviennent de sources différentes (budget initial, projet de budget, budget ajusté) et ne sont pas directement comparables entre entités. Pas de cotation boursière intrajournalière : le BEL 20 est celui de la clôture du 30 novembre.",
   "sources": [
     {
       "id": "rtbf",
@@ -75,6 +75,12 @@
       "url": "https://www.politico.eu/"
     },
     {
+      "id": "eunews",
+      "outlet": "Eunews",
+      "language": "en",
+      "url": "https://www.eunews.it/en/"
+    },
+    {
       "id": "globenewswire",
       "outlet": "GlobeNewswire (communiqué AvH)",
       "language": "fr",
@@ -135,6 +141,30 @@
       "url": "https://www.demorgen.be/"
     },
     {
+      "id": "bx1",
+      "outlet": "BX1",
+      "language": "fr",
+      "url": "https://bx1.be/"
+    },
+    {
+      "id": "euronews",
+      "outlet": "Euronews",
+      "language": "fr",
+      "url": "https://fr.euronews.com/"
+    },
+    {
+      "id": "airjournal",
+      "outlet": "Air Journal",
+      "language": "fr",
+      "url": "https://www.air-journal.fr/"
+    },
+    {
+      "id": "cryptoticker",
+      "outlet": "CryptoTicker",
+      "language": "fr",
+      "url": "https://cryptoticker.io/fr/"
+    },
+    {
       "id": "statbel-ipc",
       "outlet": "Statbel — indice des prix de novembre 2026",
       "language": "fr",
@@ -145,6 +175,36 @@
       "outlet": "BOSA — Comité de monitoring (juillet 2026)",
       "language": "fr",
       "url": "https://bosa.belgium.be/fr/news/comite-de-monitoring-actualisation-2026-estimation-2027-et-estimation-pluriannuelle-2028-2031"
+    },
+    {
+      "id": "moniteur",
+      "outlet": "Moniteur belge (Justel)",
+      "language": "fr",
+      "url": "https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008468/justel"
+    },
+    {
+      "id": "chambre-1405",
+      "outlet": "Chambre — dossier 56K1405",
+      "language": "fr",
+      "url": "https://www.lachambre.be/FLWB/html/56/F/56K1405.html"
+    },
+    {
+      "id": "emn",
+      "outlet": "EMN Belgium",
+      "language": "fr",
+      "url": "https://emnbelgium.be/fr/nouvelles/la-chambre-des-representants-adopte-le-projet-de-loi-autorisant-les-visites-domiciliaires"
+    },
+    {
+      "id": "constcourt",
+      "outlet": "Cour constitutionnelle — arrêt 96/2026",
+      "language": "fr",
+      "url": "https://fr.const-court.be/press/96/2026.pdf"
+    },
+    {
+      "id": "onem",
+      "outlet": "ONEM",
+      "language": "fr",
+      "url": "https://www.onem.be/page/quest-ce-qui-change-apres-larret-de-la-cour-constitutionnelle-"
     },
     {
       "id": "nbb",
@@ -159,10 +219,22 @@
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
     },
     {
+      "id": "wallonie",
+      "outlet": "Gouvernement de Wallonie",
+      "language": "fr",
+      "url": "https://www.wallonie.be/fr/acteurs-et-institutions/wallonie/gouvernement-de-wallonie/communiques-presse/2026-10-12"
+    },
+    {
       "id": "lescrenier",
       "outlet": "Ministre V. Lescrenier (Wallonie/FWB)",
       "language": "fr",
       "url": "https://lescrenier.wallonie.be/home/communiques-de-presse/presses/petite-enfance-creer-de-nouvelles-places-sauver-celles-qui-existent-et-soutenir-le-secteur-le-plan-d-action-de-la-ministre-lescrenier-s-accelere.html"
+    },
+    {
+      "id": "vlaanderen",
+      "outlet": "Vlaamse Regering (via KennisWest)",
+      "language": "nl",
+      "url": "https://www.kenniswest.be/publicatie/ontwerpdecreten-middelen-en-uitgavenbegroting-vlaamse-gemeenschap-2027/305323"
     }
   ],
   "stories": [
@@ -213,6 +285,72 @@
       "image": null
     },
     {
+      "id": "f35-inspection-finances",
+      "category": "politique",
+      "region": "federal",
+      "importance": "important",
+      "title": "F-35 supplémentaires : l'Inspection des finances émet des réserves avant l'examen en commission mercredi",
+      "summary": "L'Inspection des finances s'interroge sur l'achat de onze F-35 supplémentaires, selon un rapport consulté par L'Echo et De Tijd et relayé par La Libre. Elle estime le marché à un peu moins de 2,4 milliards d'euros entre 2026 et 2035, dont 1,38 milliard pour les appareils. Le dossier doit être examiné mercredi par la commission des achats militaires de la Chambre.",
+      "summary_simple": "Le gouvernement veut acheter onze avions de chasse en plus. Un organe de contrôle des dépenses a des doutes. Les députés en parlent mercredi.",
+      "why": "La décision engage le budget de la Défense jusqu'en 2035, en pleine crise budgétaire.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Coût estimé : un peu moins de 2,4 milliards d'euros étalés entre 2026 et 2035, dont 1,38 milliard (euros de 2026) pour les 11 appareils.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Examen par la commission des achats militaires de la Chambre le mercredi 2 décembre.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/conjoncture/2026/12/01/achat-de-11-avions-f-35-supplementaires-linspection-des-finances-doute-du-choix-du-gouvernement-et-demande-NDIA7LLVSVADPPH4UUAFJYMQGQ/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "defense-banque-dsrb-belgique",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Défense : la Belgique membre fondateur d'une banque d'investissement lancée avec le Canada, 250 millions d'euros engagés",
+      "summary": "La Belgique figure parmi les neuf pays (avec le Canada, l'Ukraine, la Turquie, l'Albanie, la Grèce, la Lettonie, le Luxembourg et la Roumanie) qui ont formalisé le 30 novembre à Luxembourg la création de la Defence Security and Resilience Bank, destinée à prêter à faible coût aux entreprises de défense et de sécurité. La Belgique engage 250 millions d'euros via le fonds défense de la SFPIM.",
+      "summary_simple": "La Belgique participe à une nouvelle banque qui prêtera de l'argent aux entreprises de défense. Elle y met 250 millions d'euros.",
+      "summary_detailed": "La banque doit à terme disposer de 100 milliards d'euros de capital, dont 20 milliards libérés, et démarrer avec un peu plus de 4 milliards. Elle deviendra opérationnelle après ratification par cinq pays. Le ministre des Finances Jan Jambon dit avoir voulu être « à la table des décisions dès le départ » pour faciliter l'accès des entreprises belges à ces financements.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Contribution belge : 250 millions d'euros via le fonds défense de la SFPIM.",
+          "source_id": "eunews",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Création formalisée le 30 novembre 2026 à Luxembourg par neuf pays.",
+          "source_id": "eunews",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eunews",
+          "outlet": "Eunews",
+          "language": "en",
+          "url": "https://www.eunews.it/en/2026/11/30/canada-and-eight-european-countries-launch-the-new-international-defence-investment-bank/"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "gravy-quitte-engages",
       "category": "politique",
       "region": "namur",
@@ -246,6 +384,39 @@
       "image": null
     },
     {
+      "id": "dg-vivant-plafond-dette",
+      "category": "politique",
+      "region": "germanophone",
+      "importance": "standard",
+      "title": "Communauté germanophone : Vivant réclame un plafond contraignant pour la dette",
+      "summary": "Le groupe Vivant au Parlement de la Communauté germanophone demande un plafond d'endettement contraignant. Il s'appuie sur une projection de la Cour des comptes selon laquelle la dette atteindrait 1,772 milliard d'euros en 2030, et les charges d'intérêts annuelles passeraient de 38,9 à 58,9 millions d'euros sur la même période.",
+      "summary_simple": "Un parti d'opposition de la Communauté germanophone veut limiter la dette par une règle. Il cite des prévisions de la Cour des comptes.",
+      "why": "La dette de la Communauté germanophone pèse sur ses budgets d'enseignement et de soins.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Vivant cite une projection de la Cour des comptes : dette de 1,772 milliard d'euros en 2030.",
+          "source_id": "brf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Charges d'intérêts annuelles de 38,9 à 58,9 millions d'euros sur la période, selon Vivant.",
+          "source_id": "brf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "brf",
+          "outlet": "BRF",
+          "language": "de",
+          "url": "https://brf.be/regional/2129974/"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "prison-depistage-arrete",
       "category": "lois",
       "region": "federal",
@@ -264,6 +435,33 @@
         {
           "kind": "fact",
           "text": "Un refus entraîne les mêmes conséquences qu'un test positif ; 24 heures pour demander un réexamen.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "credit-conso-plafonds",
+      "category": "taux",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Crédit à la consommation : les taux maximaux légaux augmentent d'un point au 1er décembre",
+      "summary": "Plusieurs taux annuels effectifs globaux maximaux augmentent d'un point de pourcentage le 1er décembre : prêts et ventes à tempérament, et crédit-bail au-delà de 5.000 euros. Les nouveaux plafonds s'appliquent aux contrats conclus à partir de cette date et aux contrats en cours à taux variable, au moment où le taux peut être revu.",
+      "summary_simple": "Le crédit pour acheter une voiture ou un objet peut coûter un peu plus cher. Le taux maximum autorisé monte d'un point. Cela vaut pour les nouveaux contrats.",
+      "why": "Le plafond fixe le coût maximum qu'un prêteur peut facturer aux ménages.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Hausse d'un point des TAEG maximaux pour prêts et ventes à tempérament et crédit-bail au-delà de 5.000 euros.",
           "source_id": "rtbf",
           "verified_at": "2026-12-01T12:00:00+01:00"
         }
@@ -312,6 +510,52 @@
       "image": null
     },
     {
+      "id": "visites-domiciliaires-publiee",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Visites domiciliaires : la loi du 12 novembre entrera en vigueur au plus tard le 1er mars 2027",
+      "summary": "La loi autorisant, sous conditions, des visites domiciliaires pour exécuter certaines mesures d'éloignement porte la date du 12 novembre 2026. Adoptée par la Chambre le 5 novembre au terme d'un débat nocturne, elle entre en vigueur le 1er mars 2027, sauf date antérieure fixée par le Roi. Une autorisation préalable d'un juge d'instruction est exigée.",
+      "summary_simple": "Une nouvelle loi permet à la police d'entrer chez quelqu'un pour exécuter une expulsion, avec l'accord d'un juge. Cela ne vise que des personnes jugées dangereuses. Elle s'appliquera au plus tard en mars 2027.",
+      "summary_detailed": "Le texte insère un article 74/7/1 dans la loi du 15 décembre 1980 sur les étrangers. Six conditions cumulatives sont prévues, dont un danger pour l'ordre public ou la sécurité nationale, une mesure d'éloignement exécutoire et l'absence de coopération. Le séjour irrégulier seul ne constitue pas un tel danger. Aucune autorisation ne peut viser un mineur. Les visites ne peuvent avoir lieu qu'entre 5 h et 21 h. Selon EMN Belgium, le texte a été adopté par 80 voix pour, 35 contre et 12 abstentions ; des organisations de défense des droits humains et des professionnels du droit l'ont critiqué.",
+      "why": "La loi encadre une nouvelle possibilité d'entrer dans un domicile privé, y compris celui de tiers, pour exécuter un éloignement.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Art. 7 : la loi entre en vigueur le 1er mars 2027 ; le Roi peut fixer une date antérieure.",
+          "source_id": "moniteur",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Vote en séance plénière : 80 voix pour, 35 contre et 12 abstentions.",
+          "source_id": "emn",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La majorité Arizona, rejointe par Anders, a soutenu le texte ; le Vlaams Belang s'est abstenu ; PS, PTB, Ecolo-Groen et DéFI ont voté contre.",
+          "source_id": "vrt",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/fr/2026/11/06/la-chambre-a-approuve-une-loi-controversee-sur-les-visites-domic/"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/visites-domiciliaires-la-chambre-a-approuve-la-loi-sur-les-visites-domiciliaires-11811589"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "assises-liege-verjans",
       "category": "police-justice",
       "region": "liege",
@@ -344,6 +588,32 @@
       "image": null
     },
     {
+      "id": "gand-sint-pieters-couteau",
+      "category": "police-justice",
+      "region": "flandre-orientale",
+      "importance": "standard",
+      "title": "Gand : un homme en danger de mort après une bagarre au couteau près de la gare Sint-Pieters",
+      "summary": "Lundi vers 17 heures, une dispute entre plusieurs hommes a dégénéré sur la Prinses Clementinalaan, près de la gare de Gand-Sint-Pieters : l'un d'eux a sorti un couteau. Deux hommes ont été blessés, dont un se trouve en danger de mort, selon le parquet de Flandre orientale. Personne n'a encore été arrêté, mais « quelqu'un est dans le viseur ».",
+      "summary_simple": "Deux hommes ont été blessés au couteau près d'une gare à Gand. L'un est en danger de mort. L'enquête continue.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Parquet de Flandre orientale : deux blessés, dont un en danger de mort ; aucune arrestation pour l'instant.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/steekpartij-gent-sint-pieters-gewonde/"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "brabant-wallon-tentatives-meurtre",
       "category": "police-justice",
       "region": "brabant-wallon",
@@ -371,6 +641,82 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/regions/brabant/2026/12/01/une-tentative-de-meurtre-toutes-les-deux-semaines-en-brabant-wallon-P57A3G2AW5BHDKFR6VOQELPBUY/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "prisons-agents-manquants",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Prisons : 438 équivalents temps plein manquent dans les équipes de surveillance",
+      "summary": "Les prisons belges comptent 7.452,86 équivalents temps plein (ETP) d'agents de surveillance pour un cadre de 7.891, soit 438,14 ETP manquants, selon un recensement arrêté au 20 novembre et consulté par Le Soir. La Flandre concentre 242,73 ETP manquants, devant la Wallonie (114,76) et Bruxelles (80,65).",
+      "summary_simple": "Il manque environ 440 agents à temps plein pour surveiller les prisons. Le manque est le plus grand en Flandre. Il manque aussi du personnel soignant.",
+      "summary_detailed": "Selon ce recensement, l'ancienne prison d'Anvers ne dispose que de 54,6 % des effectifs de surveillance prévus ; elle devait fermer après l'ouverture d'un nouvel établissement en septembre, mais reste en service en raison de la surpopulation. La prison de Haren affiche à elle seule un déficit de 100,95 ETP. Le personnel soignant manque de 91,33 ETP au total, dont 43,15 ETP sur 128 pour les soins infirmiers psychiatriques.",
+      "why": "Le manque de personnel pèse sur la sécurité, les conditions de détention et les soins dans des prisons déjà surpeuplées.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Cadre théorique de 7.891 ETP de surveillance pour 7.452,86 ETP effectifs, soit 438,14 ETP manquants (recensement au 20 novembre).",
+          "source_id": "lalibre",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Répartition des postes manquants : Flandre 242,73 ETP, Wallonie 114,76 ETP, Bruxelles 80,65 ETP.",
+          "source_id": "lalibre",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Soins infirmiers psychiatriques : 43,15 ETP manquants sur 128 au niveau national.",
+          "source_id": "lalibre",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/30/surpopulation-carcerale-pres-de-440-postes-dagents-penitentiaires-a-temps-plein-manquent-dans-les-prisons-ZYVFW4MLNFAHZFT7JGXQH6S6OA/"
+        }
+      ],
+      "image": {
+        "url": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+        "credit": "La Libre — image de l'article",
+        "source_url": "https://www.lalibre.be/dernieres-depeches/2026/11/30/surpopulation-carcerale-pres-de-440-postes-dagents-penitentiaires-a-temps-plein-manquent-dans-les-prisons-ZYVFW4MLNFAHZFT7JGXQH6S6OA/"
+      }
+    },
+    {
+      "id": "genk-don-bosco-directeur",
+      "category": "education",
+      "region": "limbourg",
+      "importance": "standard",
+      "title": "Genk : après la fermeture temporaire, la direction de Don Bosco dit manquer d'outils face aux élèves en grande difficulté",
+      "summary": "L'école Don Bosco de Genk a rouvert lundi après plusieurs jours d'enseignement à distance consécutifs à des troubles et des violences ; six élèves ont été suspendus. Son directeur, Bert Vermaanen, estime que les écoles disposent de trop peu de moyens « quand cela tourne vraiment mal avec un élève » et qu'une exclusion définitive doit être vue comme l'échec de tous les autres moyens.",
+      "summary_simple": "Une école de Genk a rouvert après des violences. Six élèves ont été suspendus. Le directeur dit que les écoles manquent d'aide.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Six élèves suspendus ; école rouverte le lundi 30 novembre.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Bert Vermaanen : « Même une exclusion définitive, nous devons la voir comme un échec de tous les autres moyens. »",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/na-geweldincident-don-bosco-in-genk-scholen-hebben-te-weinig-to/"
         }
       ],
       "image": null
@@ -428,6 +774,52 @@
       "image": null
     },
     {
+      "id": "enseignement-fwb-concertation",
+      "category": "education",
+      "region": "wallonie",
+      "importance": "standard",
+      "title": "Enseignement francophone : syndicats et gouvernement de la FWB se revoient le 7 décembre",
+      "summary": "Après une reprise du dialogue le 10 novembre, les syndicats de l'enseignement et le gouvernement de la Fédération Wallonie-Bruxelles ont fixé une nouvelle rencontre au 7 décembre. Les syndicats contestent notamment les deux périodes supplémentaires « face classe » imposées aux enseignants du secondaire supérieur.",
+      "summary_simple": "Les syndicats des profs francophones et le gouvernement se reparlent. Une réunion est prévue le 7 décembre. Les profs contestent surtout des heures de cours en plus.",
+      "summary_detailed": "Le 10 novembre, la ministre-présidente Elisabeth Degryse (Les Engagés) et la ministre de l'Éducation Valérie Glatigny (MR) ont reçu les syndicats ; la ministre-présidente a parlé d'une réunion « sereine, apaisée et constructive ». Les syndicats demandent des chiffres sur l'impact des deux périodes supplémentaires sur l'emploi. Ils ont participé à la manifestation étudiante du 17 novembre et à la manifestation nationale du 23 novembre. La FEF réclame aussi un retour en arrière sur la hausse du minerval dans l'enseignement supérieur. La Communauté française couvre la Wallonie et Bruxelles.",
+      "why": "Les décisions attendues touchent l'organisation des cours et l'emploi des enseignants dans les écoles francophones.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Une nouvelle rencontre entre les syndicats et le gouvernement de la Fédération Wallonie-Bruxelles est programmée le 7 décembre.",
+          "source_id": "rtbf",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Luc Toussaint (CGSP Enseignement) : « On n'a encore absolument rien obtenu […] mais on voit un changement d'attitude. »",
+          "source_id": "dhnet",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "La CSC-Enseignement chiffre à près de 15.000 personnes la manifestation du 17 novembre.",
+          "source_id": "csc",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/federation-wallonie-bruxelles-reprise-du-dialogue-social-entre-les-syndicats-des-enseignants-et-le-gouvernement-11813486"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/belgique/2026/11/16/greves-dans-lenseignement-ce-mardi-a-quoi-faut-il-sattendre-on-maintient-la-pression-pour-que-les-discussions-aillent-dans-le-bon-sens-KBDAF2B2TNGINIJOWJ7YXRFXAM/"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "flandre-onthaalouders-economie-annulee",
       "category": "petite-enfance",
       "region": "flandre",
@@ -462,6 +854,32 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/de-sector-van-kinderopvang-vreest-dat-20-000-kinderopvangplaatse/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "kruibeke-accueil-extrascolaire-fuite",
+      "category": "petite-enfance",
+      "region": "flandre-orientale",
+      "importance": "standard",
+      "title": "Beveren-Kruibeke-Zwijndrecht : le site d'inscription à l'accueil extrascolaire hors ligne après une possible fuite de données",
+      "summary": "Les parents de Rupelmonde, Kruibeke et Bazel ne peuvent provisoirement plus inscrire leurs enfants en ligne à l'accueil extrascolaire : la commune a mis hors ligne la boutique en ligne Recreatex après une possible fuite de données. Selon la commune, rien n'indique pour l'instant que des données de clients ont été volées.",
+      "summary_simple": "Un site pour inscrire les enfants à la garderie est fermé par prudence. Il y a peut-être eu une fuite de données. Rien n'a été volé selon la commune.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Commune de Beveren-Kruibeke-Zwijndrecht : pas d'indication de vol de données clients à ce stade.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/website-naschoolse-kinderopvang-kruibeke-offline-door-mogelijk-d/"
         }
       ],
       "image": null
@@ -584,6 +1002,50 @@
       "image": null
     },
     {
+      "id": "pensions-reforme-rappel",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Réforme des pensions : ce que prévoient le malus et le bonus votés en mai",
+      "summary": "La Chambre a adopté le 28 mai 2026 la réforme des pensions du gouvernement De Wever. Elle introduit un malus pour les personnes qui n'ont pas travaillé au moins 156 jours par an pendant 35 ans, et un bonus de 5 % par année supplémentaire après l'âge légal pour les personnes nées en 1973 ou après. Le PTB et la FGTB ont annoncé des recours devant la Cour constitutionnelle.",
+      "summary_simple": "Avec la réforme votée en mai, partir tôt sans assez d'années de travail fait baisser la pension. Travailler après l'âge légal l'augmente. Des recours en justice sont annoncés.",
+      "summary_detailed": "Le texte a été adopté majorité contre opposition, avec l'abstention d'Anders. Le malus vise les personnes qui n'atteignent pas 35 années d'au moins 156 jours, avec cinq jours de flexibilité sur la carrière ; maternité, aidants proches, maladie et chômage temporaire restent assimilés. Le bonus s'applique après 35 années de travail effectif. L'âge de départ des militaires et des conducteurs de train est progressivement relevé à 67 ans. Pour les fonctionnaires, le calcul s'étendra progressivement à l'ensemble de la carrière et la péréquation est supprimée. Une pension anticipée dès 60 ans est créée après 42 ans de travail effectif. Selon la FGTB, un arrêt est attendu vers la mi-2028.",
+      "why": "La réforme modifie le montant de pension et l'âge de départ possible pour une grande partie des travailleurs.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le texte (dossier 56K1405) a été adopté en séance plénière de la Chambre le 28 mai 2026.",
+          "source_id": "chambre-1405",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Bonus de 5 % par année travaillée après l'âge légal pour les personnes nées en 1973 ou après, sous condition de 35 années d'au moins 156 jours.",
+          "source_id": "rtbf",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "La FEB a salué une réforme « nécessaire » ; la FGTB juge la loi « juridiquement fragile ».",
+          "source_id": "rtbf",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/la-chambre-adopte-la-reforme-des-pensions-un-des-chantiers-phares-de-la-coalition-arizona-11731605"
+        }
+      ],
+      "image": {
+        "url": "https://static-content.rtbf.be/article/image/1920x1080/0/c/f/1d499422744e8cd6984b71b15507daf9.jpg",
+        "credit": "RTBF — image de l'article",
+        "source_url": "https://www.rtbf.be/article/la-chambre-adopte-la-reforme-des-pensions-un-des-chantiers-phares-de-la-coalition-arizona-11731605"
+      }
+    },
+    {
       "id": "malades-longue-duree-1er-decembre",
       "category": "travail",
       "region": "federal",
@@ -645,6 +1107,46 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/regions/bruxelles/2026/12/01/700-emplois-menaces-dans-leconomie-sociale-bruxelloise-laurent-hublet-assure-travailler-a-des-ajustements-6UKMU55P3ZC7RECGRIXIDBJPAU/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "chomage-limite-arret-cour",
+      "category": "travail",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Chômage limité dans le temps : l'ONEM recalcule certains droits après l'arrêt de la Cour constitutionnelle",
+      "summary": "Le 10 septembre 2026, la Cour constitutionnelle a validé la limitation des allocations de chômage à 12 mois, prolongeables de 12 mois au maximum, mais a annulé une partie du régime transitoire. L'ONEM doit recalculer la date de fin de droit de certaines personnes indemnisées au forfait.",
+      "summary_simple": "La règle qui limite le chômage dans le temps reste valable. Mais la Cour a annulé une partie des règles de transition. Certaines personnes vont recevoir une nouvelle date de fin de droit.",
+      "summary_detailed": "La loi-programme du 18 juillet 2025 limite le droit aux allocations de chômage et réduit de 36 à 12 mois les allocations d'insertion des jeunes. La Cour estime que cette limitation constitue un recul significatif de la protection sociale, mais qu'il est raisonnablement justifié au vu des mesures d'atténuation et du contexte budgétaire. Elle annule la partie du régime transitoire qui réduisait plus fortement la durée des droits de certains chômeurs déjà indemnisés. Selon des milieux syndicaux cités par La Libre, environ 100.000 personnes seraient concernées.",
+      "why": "Le calendrier des fins de droit touche directement les revenus de chômeurs et la charge des CPAS.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Arrêt n° 96/2026 du 10 septembre 2026 : la limitation dans le temps est validée, une partie du régime transitoire est annulée.",
+          "source_id": "constcourt",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "L'ONEM indique devoir recalculer la date de fin de droit de certaines personnes.",
+          "source_id": "onem",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon des milieux syndicaux cités par La Libre, le régime transitoire concernerait environ 100.000 personnes.",
+          "source_id": "lalibre",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/09/10/la-cour-constitutionnelle-valide-la-reforme-du-chomage-a-lexception-dune-disposition-53QD4RS7LZDH3HYGMUKK4BYCY4/"
         }
       ],
       "image": null
@@ -747,6 +1249,58 @@
       "image": null
     },
     {
+      "id": "skeyes-preavis-decembre",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Contrôle aérien : un préavis de grève couvre la période du 9 décembre au 9 janvier chez Skeyes",
+      "summary": "Les syndicats CSC-Transcom et SLFP/VSOA ont déposé un préavis de grève pour l'ensemble du personnel de Skeyes, du 9 décembre 2026 au 9 janvier 2027, selon Air Journal. La direction juge ce préavis « disproportionné ». Lors de la grève nationale du 23 novembre, l'espace aérien belge avait été fermé de 7 h à 21 h.",
+      "summary_simple": "Les syndicats des contrôleurs aériens ont prévenu qu'ils pourraient faire grève entre le 9 décembre et le 9 janvier. Les dates exactes ne sont pas fixées. Des vols pourraient être touchés.",
+      "summary_detailed": "Le préavis autorise des arrêts de travail totaux ou partiels, successifs ou échelonnés, sans dates précises à ce stade. Les syndicats évoquent le dialogue social, l'organisation du travail, les indemnités de nuit et les mesures de fin de carrière ; ils disent vouloir préserver les vacances de fin d'année. Skeyes rappelle un accord de médiation du 14 octobre 2026 prévoyant une paix sociale et plaide pour des préavis plus longs et un service minimum. Le 23 novembre, la grève nationale contre les mesures d'austérité avait cloué les vols au sol.",
+      "why": "Des actions dans le contrôle aérien peuvent annuler des vols dans tous les aéroports belges pendant la période des fêtes.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Préavis déposé par CSC-Transcom et SLFP/VSOA pour le personnel de Skeyes, du 9 décembre 2026 à 0 h au 9 janvier 2027 à 0 h.",
+          "source_id": "airjournal",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Skeyes estime qu'un préavis d'un mois est « disproportionné ».",
+          "source_id": "airjournal",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le 23 novembre, l'espace aérien belge a été fermé de 7 h à 21 h en raison de la grève des contrôleurs aériens.",
+          "source_id": "rtbf",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "airjournal",
+          "outlet": "Air Journal",
+          "language": "fr",
+          "url": "https://www.air-journal.fr/2026-11-27-belgique-le-controle-aerien-sous-la-menace-dun-preavis-de-greve-dun-mois-du-9-decembre-au-9-janvier-5279343.html"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/manifestation-nationale-et-greve-du-23-novembre-a-quoi-s-attendre-dans-les-trains-bus-et-metros-11817872"
+        },
+        {
+          "outlet_id": "euronews",
+          "outlet": "Euronews",
+          "language": "fr",
+          "url": "https://fr.euronews.com/2026/11/23/belgique-greve-nationale-contre-lausterite-lavenir-du-gouvernement-en-jeu"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "effort-budgetaire-index",
       "category": "budget",
       "region": "federal",
@@ -811,24 +1365,17 @@
       "image": null
     },
     {
-      "id": "f35-inspection-finances",
+      "id": "wallonie-budget-dolimont-debat",
       "category": "budget",
-      "region": "federal",
-      "importance": "important",
-      "title": "F-35 supplémentaires : l'Inspection des finances émet des réserves avant l'examen en commission mercredi",
-      "summary": "L'Inspection des finances s'interroge sur l'achat de onze F-35 supplémentaires, selon un rapport consulté par L'Echo et De Tijd et relayé par La Libre. Elle estime le marché à un peu moins de 2,4 milliards d'euros entre 2026 et 2035, dont 1,38 milliard pour les appareils. Le dossier doit être examiné mercredi par la commission des achats militaires de la Chambre.",
-      "summary_simple": "Le gouvernement veut acheter onze avions de chasse en plus. Un organe de contrôle des dépenses a des doutes. Les députés en parlent mercredi.",
-      "why": "La décision engage le budget de la Défense jusqu'en 2035, en pleine crise budgétaire.",
+      "region": "wallonie",
+      "importance": "standard",
+      "title": "Budget wallon 2027 : Adrien Dolimont défend au Parlement un budget « pas parfait » mais nécessaire",
+      "summary": "Lors du débat budgétaire au Parlement de Wallonie lundi, le ministre-président Adrien Dolimont (MR) a reconnu que le budget 2027 n'était « évidemment » pas parfait, tout en le présentant comme nécessaire pour « remettre sur les rails » les finances wallonnes. Il a répondu à l'opposition, dont le PS, qui dénonce le calendrier et un manque de transparence.",
+      "summary_simple": "Le chef du gouvernement wallon défend son budget 2027 au parlement. Il dit qu'il n'est pas parfait mais nécessaire. L'opposition le critique.",
       "tags": [
         {
-          "kind": "fact",
-          "text": "Coût estimé : un peu moins de 2,4 milliards d'euros étalés entre 2026 et 2035, dont 1,38 milliard (euros de 2026) pour les 11 appareils.",
-          "source_id": "lalibre",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "Examen par la commission des achats militaires de la Chambre le mercredi 2 décembre.",
+          "kind": "statement",
+          "text": "Adrien Dolimont : « Est-ce que ce budget est parfait ? Évidemment que non et je ne l'ai jamais caché. »",
           "source_id": "lalibre",
           "verified_at": "2026-12-01T12:00:00+01:00"
         }
@@ -838,59 +1385,152 @@
           "outlet_id": "lalibre",
           "outlet": "La Libre",
           "language": "fr",
-          "url": "https://www.lalibre.be/economie/conjoncture/2026/12/01/achat-de-11-avions-f-35-supplementaires-linspection-des-finances-doute-du-choix-du-gouvernement-et-demande-NDIA7LLVSVADPPH4UUAFJYMQGQ/"
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/30/budget-wallon-adrien-dolimont-defend-un-exercice-pas-parfait-mais-necessaire-AZQ3KEW6UZCPPHOIOVKO4A2J6Q/"
         }
       ],
       "image": null
     },
     {
-      "id": "sint-truiden-regles-commerces",
+      "id": "bruxelles-budget-2027",
       "category": "regions",
-      "region": "limbourg",
+      "region": "bruxelles",
       "importance": "standard",
-      "title": "Saint-Trond impose de nouvelles règles aux commerces, plus strictes pour les night-shops et librairies",
-      "summary": "Le conseil communal de Saint-Trond a décidé lundi qu'à partir du 1er janvier, tout nouveau commerce accessible au public devra d'abord se déclarer à la ville. Des règles plus strictes s'appliqueront aux minimarkets et aux librairies. La ville dit vouloir mieux informer les exploitants sur les permis, la sécurité incendie et les assurances, et veiller à la qualité de vie.",
-      "summary_simple": "À Saint-Trond, les nouveaux magasins devront s'inscrire à la ville. Les petites épiceries auront plus de règles.",
+      "title": "Budget bruxellois 2027 : la Cour des comptes estime le déficit à 735,9 millions, le gouvernement vise 719 millions",
+      "summary": "Le gouvernement bruxellois prévoit un déficit de 719 millions d'euros en 2027, contre 957 millions au budget ajusté 2026, avec un retour à l'équilibre visé en 2029. Dans son rapport, la Cour des comptes estime le déficit 2027 à 735,9 millions et relève plusieurs incertitudes. Le vote en séance plénière est envisagé le 18 décembre.",
+      "summary_simple": "Bruxelles veut réduire son déficit à 719 millions d'euros en 2027. La Cour des comptes pense qu'il sera un peu plus élevé. Le parlement doit voter en décembre.",
+      "summary_detailed": "Le budget prévoit 563 millions d'euros d'économies, dont le maintien du gel des recrutements, des fusions de services et la vente de la résidence officielle du ministre-président, selon BX1. Les charges d'intérêts passeraient de 437 millions d'euros en 2026 à 528,6 millions en 2027. La Cour pointe le traitement comptable de la recapitalisation de la SLRB (400 millions) et ne peut pas confirmer la stabilité de la dette, qui atteint 14,5 milliards d'euros de dette directe en 2026. Le ministre du Budget, Dirk De Smedt (Anders), affirme que la trajectoire vers l'équilibre est respectée.",
+      "why": "Le niveau du déficit et de la dette conditionne les marges de la Région pour ses services publics, le logement et la mobilité.",
       "tags": [
         {
           "kind": "fact",
-          "text": "Obligation de déclaration préalable pour les nouveaux commerces à partir du 1er janvier.",
-          "source_id": "vrt",
-          "verified_at": "2026-12-01T12:00:00+01:00"
+          "text": "Déficit visé : 719 millions d'euros en 2027, après 957 millions au budget ajusté 2026.",
+          "source_id": "lesoir",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon BX1, la Cour des comptes estime le déficit 2027 à 735,9 millions d'euros.",
+          "source_id": "bx1",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Dirk De Smedt (Anders) : « Nous avons convenu d'une trajectoire claire qui exige de la discipline budgétaire, jour après jour. »",
+          "source_id": "lesoir",
+          "verified_at": "2026-11-30T23:45:00+01:00"
         }
       ],
       "covering_sources": [
         {
-          "outlet_id": "vrt",
-          "outlet": "VRT NWS",
-          "language": "nl",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/sint-truiden-wil-vanaf-2027-nieuwe-regels-voor-handelszaken-du/"
-        }
-      ],
-      "image": null
-    },
-    {
-      "id": "beloeil-taxe-friches",
-      "category": "regions",
-      "region": "hainaut",
-      "importance": "standard",
-      "title": "Beloeil : une taxe sur les friches industrielles de plus de 1.000 m² dès 2027",
-      "summary": "Le conseil communal de Beloeil a voté à l'unanimité un règlement-taxe visant, de 2027 à 2032, les propriétaires de sites d'activité économique désaffectés de plus de 1.000 m². La commune veut les inciter à entretenir, rénover ou assainir leurs bâtiments et éviter l'apparition de nouveaux chancres.",
-      "summary_simple": "Beloeil va taxer les vieux sites industriels abandonnés. Le but est que les propriétaires les entretiennent ou les rénovent.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Taxe votée à l'unanimité ; période 2027-2032 ; sites de plus de 1.000 m².",
-          "source_id": "dhnet",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "dhnet",
-          "outlet": "La DH",
+          "outlet_id": "lesoir",
+          "outlet": "Le Soir",
           "language": "fr",
-          "url": "https://www.dhnet.be/regions/tournai-ath-mouscron/beloeil-peruwelz-leuze/2026/12/01/beloeil-une-nouvelle-taxe-pour-lutter-contre-les-friches-industrielles-des-2027-CCNPCIUZNJDVJJYCJBTHMCHCIU/"
+          "url": "https://www.lesoir.be/783794/article/2026-11-19/budget-le-gouvernement-bruxellois-respecte-sa-trajectoire-vers-lequilibre-assure"
+        },
+        {
+          "outlet_id": "bx1",
+          "outlet": "BX1",
+          "language": "fr",
+          "url": "https://bx1.be/categories/news/budget-2027-lopposition-et-la-cour-des-comptes-mettent-en-doute-les-previsions-du-gouvernement/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "flandre-budget-2027",
+      "category": "regions",
+      "region": "flandre",
+      "importance": "standard",
+      "title": "Budget flamand 2027 : un déficit de 991,5 millions, ramené à 26,4 millions hors Oosterweel",
+      "summary": "Le projet de budget 2027 de la Communauté flamande estime les recettes consolidées à 65,5 milliards d'euros et les crédits de paiement à 68 milliards. Le déficit de financement attendu est de 991,5 millions d'euros, ou 26,4 millions hors travaux principaux de la liaison Oosterweel. Le Parlement flamand doit l'approuver au plus tard le 31 décembre.",
+      "summary_simple": "La Flandre prévoit un déficit d'environ un milliard d'euros en 2027. Sans le grand chantier Oosterweel à Anvers, il serait presque nul. Le parlement flamand doit voter avant la fin de l'année.",
+      "summary_detailed": "Le budget combine des économies sur l'administration, les subsides et les nouvelles politiques avec des recettes supplémentaires et des investissements ciblés. Il prévoit notamment un prix plus élevé pour les titres-services à partir de 2027, l'extinction progressive du congé-éducation flamand et la limitation à 1 % de la croissance annuelle du Fonds des communes, au lieu de 3,5 %. La contribution flamande à la dette brute consolidée est estimée à 60,1 milliards d'euros fin 2027.",
+      "why": "Les choix du budget flamand touchent les titres-services, les communes et les politiques d'emploi et de formation en Flandre.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Projet de budget 2027 : recettes de 65,5 milliards d'euros, crédits de paiement de 68 milliards, déficit de 991,5 millions (26,4 millions hors Oosterweel).",
+          "source_id": "vlaanderen",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le Parlement flamand doit approuver le budget au plus tard le 31 décembre 2026.",
+          "source_id": "vlaanderen",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [],
+      "image": null
+    },
+    {
+      "id": "wallonie-budget-2027-dette",
+      "category": "regions",
+      "region": "wallonie",
+      "importance": "standard",
+      "title": "Budget wallon 2027 : la Cour des comptes met en garde contre un « effet boule de neige » de la dette",
+      "summary": "Au début des débats budgétaires au Parlement de Wallonie, la Cour des comptes a averti que la Région se trouve dans des conditions propices à un « effet boule de neige », avec une dette de 36 milliards d'euros en 2027 et 40 milliards en 2029, selon Le Soir. Le budget initial 2027 prévoit un solde SEC de -1,351 milliard d'euros, contre -2,016 milliards en 2026.",
+      "summary_simple": "La Wallonie réduit son déficit, mais sa dette continue de monter. La Cour des comptes avertit que les intérêts peuvent faire grossir la dette. Certaines recettes sont jugées optimistes.",
+      "summary_detailed": "Le gouvernement MR-Les Engagés vise l'équilibre en 2029 avec une trajectoire de -1,351 milliard en 2027 et -855 millions en 2028. Il prévoit une diminution de 2 % des indexations et des sauts d'index ciblés sur certains dispositifs en 2027, 2028 et 2029, en préservant le secteur du handicap. Le conseiller à la Cour des comptes Pierre Rion a jugé certaines recettes, comme les droits d'enregistrement, « optimistes », voire « incertaines » pour le remboursement par le fédéral du précompte immobilier lié à la recherche.",
+      "why": "La trajectoire de la dette wallonne détermine la charge d'intérêts et les marges budgétaires des prochaines années.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Budget initial 2027 : recettes de 18,441 milliards, dépenses de 21,080 milliards, solde SEC de -1,351 milliard d'euros.",
+          "source_id": "wallonie",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon Le Soir, la Cour des comptes chiffre la dette à 36 milliards d'euros en 2027 et 40 milliards en 2029.",
+          "source_id": "lesoir",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Pierre Rion (Cour des comptes) : « La Région se trouve dans des conditions propices à la survenance d'un effet boule de neige. »",
+          "source_id": "lesoir",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lesoir",
+          "outlet": "Le Soir",
+          "language": "fr",
+          "url": "https://www.lesoir.be/785802/article/2026-11-30/dans-le-budget-wallon-le-diable-se-cache-dans-les-details"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "verviers-douziemes-provisoires",
+      "category": "budget",
+      "region": "liege",
+      "importance": "standard",
+      "title": "Verviers entamera 2027 sans budget régulier, sous le régime des douzièmes provisoires",
+      "summary": "La séance spéciale du conseil communal de Verviers prévue le 15 décembre pour le budget a été annulée. La ville fonctionnera début 2027 en douzièmes provisoires : chaque mois, elle pourra dépenser un douzième du budget 2026. Elle doit trouver environ dix millions d'euros d'économies pour atteindre l'équilibre.",
+      "summary_simple": "Verviers n'a pas de budget pour 2027. Elle dépensera chaque mois un douzième du budget de 2026. Elle doit économiser environ dix millions d'euros.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Séance spéciale du 15 décembre annulée ; recours aux douzièmes provisoires.",
+          "source_id": "brf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Économies nécessaires d'environ dix millions d'euros pour l'équilibre.",
+          "source_id": "brf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "brf",
+          "outlet": "BRF",
+          "language": "de",
+          "url": "https://brf.be/regional/2130064/"
         }
       ],
       "image": null
@@ -961,6 +1601,90 @@
       "image": null
     },
     {
+      "id": "negociations-prix-agro-distribution",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Prix alimentaires 2027 : négociations tendues entre l'industrie agroalimentaire et la grande distribution",
+      "summary": "Les centrales d'achat de la distribution négocient avec leurs fournisseurs de l'agroalimentaire les prix des produits vendus en rayon l'an prochain. Selon la RTBF, ces discussions sont plus difficiles que d'habitude : les fabricants veulent répercuter la hausse de leurs coûts d'énergie, de transport et de salaires, tandis que les distributeurs disent vouloir préserver leurs marges et tenir compte du pouvoir d'achat.",
+      "summary_simple": "Les supermarchés et les fabricants discutent des prix de 2027. Les fabricants veulent augmenter leurs prix. Les magasins résistent.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Négociations annuelles en cours entre centrales d'achat et industrie agroalimentaire.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/negociations-entre-le-secteur-agroalimentaire-et-la-distribution-augmentation-des-prix-en-vue-pour-le-consommateur-11823403"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "moustique-tigre-22-communes",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Moustique tigre : détecté dans 22 communes belges cette année, dont 11 pour la première fois",
+      "summary": "Le moustique tigre a été détecté dans 22 communes belges entre mai et octobre, dont 11 pour la première fois, signalent Sciensano et l'Institut de médecine tropicale. Les deux institutions demandent d'agir aussi en hiver pour empêcher la survie des œufs et ralentir la propagation de cette espèce, vectrice de maladies.",
+      "summary_simple": "Le moustique tigre est présent dans plus de communes belges. Il peut transmettre des maladies. Il faut détruire ses œufs aussi en hiver.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "22 communes concernées entre mai et octobre 2026, dont 11 nouvelles.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/sciensano-declare-ouverte-la-chasse-au-moustique-tigre-son-territoire-s-est-elargi-il-faut-detruire-ses-oeufs-11823279"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "journee-mondiale-sida-idees-recues",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Journée mondiale de lutte contre le sida : plusieurs idées reçues sur le VIH restent tenaces",
+      "summary": "À l'occasion de la Journée mondiale du 1er décembre, VRT NWS rappelle que le VIH ne touche pas que les hommes homosexuels : en 2025, 53 % des personnes vivant avec le VIH dans le monde étaient des femmes ou des filles. Aucun vaccin préventif n'est approuvé, notamment parce que le virus change constamment. Le sida a causé plus de 40 millions de décès en plus de 40 ans.",
+      "summary_simple": "Le VIH peut toucher tout le monde. Il n'existe pas encore de vaccin. Le 1er décembre est la journée mondiale contre le sida.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "En 2025, 53 % des personnes vivant avec le VIH dans le monde étaient des femmes ou des filles.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Aucun vaccin préventif contre le VIH n'est approuvé.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/factcheck-hiv-is-geen-homoziekte-of-doodvonnis-maar-waarom-bl/"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "geraardsbergen-urgences",
       "category": "sante",
       "region": "flandre-orientale",
@@ -1005,17 +1729,17 @@
       }
     },
     {
-      "id": "moustique-tigre-22-communes",
-      "category": "sante",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Moustique tigre : détecté dans 22 communes belges cette année, dont 11 pour la première fois",
-      "summary": "Le moustique tigre a été détecté dans 22 communes belges entre mai et octobre, dont 11 pour la première fois, signalent Sciensano et l'Institut de médecine tropicale. Les deux institutions demandent d'agir aussi en hiver pour empêcher la survie des œufs et ralentir la propagation de cette espèce, vectrice de maladies.",
-      "summary_simple": "Le moustique tigre est présent dans plus de communes belges. Il peut transmettre des maladies. Il faut détruire ses œufs aussi en hiver.",
+      "id": "namur-hotel-de-ville-incendie",
+      "category": "regions",
+      "region": "namur",
+      "importance": "important",
+      "title": "Incendie de l'hôtel de ville de Namur : pas de guichet d'urgence ce mardi, le bâtiment reste inaccessible",
+      "summary": "Aucun guichet temporaire n'a pu ouvrir ce mardi malgré le travail des équipes communales après l'incendie de l'hôtel de ville de Namur. La Ville espère organiser un accueil dans les prochains jours, probablement au centre sportif Tabora, à condition de disposer d'un système informatique opérationnel. Le bâtiment reste inaccessible dans l'attente d'un rapport de stabilité ; l'enquête sur les causes se poursuit.",
+      "summary_simple": "L'hôtel de ville de Namur a brûlé. Les habitants ne peuvent pas encore faire leurs démarches sur place. Un guichet provisoire est prévu dans les prochains jours.",
       "tags": [
         {
-          "kind": "official_figure",
-          "text": "22 communes concernées entre mai et octobre 2026, dont 11 nouvelles.",
+          "kind": "fact",
+          "text": "Guichet temporaire envisagé au centre sportif Tabora, sous réserve d'un système informatique fonctionnel.",
           "source_id": "rtbf",
           "verified_at": "2026-12-01T12:00:00+01:00"
         }
@@ -1025,7 +1749,149 @@
           "outlet_id": "rtbf",
           "outlet": "RTBF",
           "language": "fr",
-          "url": "https://www.rtbf.be/article/sciensano-declare-ouverte-la-chasse-au-moustique-tigre-son-territoire-s-est-elargi-il-faut-detruire-ses-oeufs-11823279"
+          "url": "https://www.rtbf.be/article/incendie-de-l-hotel-de-ville-de-namur-il-n-y-aura-pas-d-ouverture-d-un-service-d-urgence-aux-citoyens-ce-mardi-11823362"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "lln-athena-lauzelle",
+      "category": "regions",
+      "region": "brabant-wallon",
+      "importance": "standard",
+      "title": "Louvain-la-Neuve : le futur quartier Athéna-Lauzelle prévoit jusqu'à 1.100 logements",
+      "summary": "Le schéma d'orientation local (SOL) du quartier Athéna-Lauzelle, entre la N4 et le boulevard de Lauzelle, était présenté lundi au conseil communal d'Ottignies-Louvain-la-Neuve. Il prévoit au maximum 1.100 logements. L'UCLouvain le décrit comme le dernier quartier à urbaniser de la ville nouvelle et « le plus grand projet résidentiel » de Wallonie.",
+      "summary_simple": "Un nouveau quartier de 1.100 logements est prévu à Louvain-la-Neuve. C'est le dernier grand terrain libre de la ville.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "SOL présenté au conseil communal le lundi 30 novembre ; maximum de 1.100 logements.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "UCLouvain : « le plus grand projet résidentiel qui va se développer en Wallonie ».",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/brabant/2026/12/01/louvain-la-neuve-un-nouveau-quartier-de-1-100-logements-va-sortir-de-terre-a-athena-lauzelle-C3FW5N3ASRBPVJ2PT5ATRSIVLA/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "beloeil-taxe-friches",
+      "category": "regions",
+      "region": "hainaut",
+      "importance": "standard",
+      "title": "Beloeil : une taxe sur les friches industrielles de plus de 1.000 m² dès 2027",
+      "summary": "Le conseil communal de Beloeil a voté à l'unanimité un règlement-taxe visant, de 2027 à 2032, les propriétaires de sites d'activité économique désaffectés de plus de 1.000 m². La commune veut les inciter à entretenir, rénover ou assainir leurs bâtiments et éviter l'apparition de nouveaux chancres.",
+      "summary_simple": "Beloeil va taxer les vieux sites industriels abandonnés. Le but est que les propriétaires les entretiennent ou les rénovent.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Taxe votée à l'unanimité ; période 2027-2032 ; sites de plus de 1.000 m².",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/tournai-ath-mouscron/beloeil-peruwelz-leuze/2026/12/01/beloeil-une-nouvelle-taxe-pour-lutter-contre-les-friches-industrielles-des-2027-CCNPCIUZNJDVJJYCJBTHMCHCIU/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sint-truiden-regles-commerces",
+      "category": "regions",
+      "region": "limbourg",
+      "importance": "standard",
+      "title": "Saint-Trond impose de nouvelles règles aux commerces, plus strictes pour les night-shops et librairies",
+      "summary": "Le conseil communal de Saint-Trond a décidé lundi qu'à partir du 1er janvier, tout nouveau commerce accessible au public devra d'abord se déclarer à la ville. Des règles plus strictes s'appliqueront aux minimarkets et aux librairies. La ville dit vouloir mieux informer les exploitants sur les permis, la sécurité incendie et les assurances, et veiller à la qualité de vie.",
+      "summary_simple": "À Saint-Trond, les nouveaux magasins devront s'inscrire à la ville. Les petites épiceries auront plus de règles.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Obligation de déclaration préalable pour les nouveaux commerces à partir du 1er janvier.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/sint-truiden-wil-vanaf-2027-nieuwe-regels-voor-handelszaken-du/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "anvers-ia-collecte-dechets",
+      "category": "regions",
+      "region": "anvers",
+      "importance": "standard",
+      "title": "Anvers teste l'intelligence artificielle pour optimiser la collecte des déchets",
+      "summary": "La ville d'Anvers et l'Université d'Anvers mènent un projet pilote de trois mois pour voir si l'intelligence artificielle peut améliorer les tournées de collecte des déchets : moins de kilomètres parcourus et une affectation plus souple du personnel. Les tournées actuelles reposent sur l'expérience des chauffeurs, selon l'échevin Ken Casier (N-VA).",
+      "summary_simple": "Anvers essaie un logiciel d'intelligence artificielle pour mieux organiser le ramassage des poubelles. Le test dure trois mois.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Projet pilote de trois mois avec l'Université d'Anvers.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/afvalophaling-stad-antwerpen-ai-artificiele-intelligentie-ua/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "tubize-parc-batteries-enquete",
+      "category": "energie",
+      "region": "brabant-wallon",
+      "importance": "standard",
+      "title": "Tubize : enquête publique jusqu'au 9 décembre sur un parc de batteries de 350 MW",
+      "summary": "Les habitants de Tubize peuvent donner leur avis jusqu'au 9 décembre sur le projet de la société Bstor : un parc de batteries de stockage d'électricité de 350 mégawatts et 820 mégawattheures, rue du Canal. La Ville négocie avec l'entreprise et veut imposer une charge d'urbanisme d'un million d'euros et un phasage du projet, selon le bourgmestre Samuel D'Orazio (MR).",
+      "summary_simple": "Une entreprise veut installer de grandes batteries électriques à Tubize. Les habitants peuvent donner leur avis jusqu'au 9 décembre.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Capacité de 350 MW et 820 MWh ; enquête publique jusqu'au 9 décembre.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "La Ville veut une charge d'urbanisme d'un million d'euros et un phasage.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/brabantwallon/tubize/2026/12/01/le-parc-des-batteries-a-lenquete-publique-tubize-et-bstor-en-pleines-negociations-5PJ5WLABNNHG3ITMLL5CWC5QCE/"
         }
       ],
       "image": null
@@ -1096,6 +1962,38 @@
       "image": null
     },
     {
+      "id": "carburants-diesel-mazout-baisse",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Carburants : le diesel baisse de 4 centimes mercredi, le mazout aussi",
+      "summary": "Le prix maximum du diesel B7 passe de 2,2410 à 2,2010 euros le litre à partir du mercredi 2 décembre, son plus bas niveau depuis fin juillet. Le prix de l'essence reste stable. Pour le mazout de chauffage (commande d'au moins 2.000 litres), le prix maximum passe de 1,3021 à 1,2823 euro le litre.",
+      "summary_simple": "Le diesel coûte 4 centimes de moins à partir de mercredi. Le mazout baisse aussi. L'essence ne change pas.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Diesel B7 : prix maximum de 2,2410 à 2,2010 euros/litre au 2 décembre.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Mazout (≥ 2.000 l) : de 1,3021 à 1,2823 euro/litre.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/conso/2026/12/01/bonne-nouvelle-a-la-pompe-le-prix-du-diesel-en-baisse-de-4-centimes-ce-mercredi-le-mazout-egalement-moins-cher-infographies-HWUUXLPC7RF4XAPGNRQMV7VSQY/"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "nationalite-belge-record-2025",
       "category": "societe",
       "region": "federal",
@@ -1161,6 +2059,149 @@
       "image": null
     },
     {
+      "id": "debris-spatiaux-alerte-levee",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Débris de lanceur spatial : l'alerte est levée, rien n'est tombé en Belgique",
+      "summary": "La Politique scientifique fédérale (Belspo) a levé mardi matin l'alerte concernant la retombée possible de débris d'un lanceur spatial, dont la zone d'impact prévue par le système européen EU SST incluait la Belgique avec une probabilité très faible. Aucun débris n'est tombé sur le territoire. Le lieu de retombée n'est pas confirmé officiellement : la RTBF évoque l'Atlantique comme piste la plus probable.",
+      "summary_simple": "Des morceaux de fusée devaient retomber sur Terre. La Belgique était dans la zone possible. Rien n'est tombé chez nous.",
+      "summary_detailed": "Lundi soir vers 19 h 30, plusieurs personnes en Flandre ont observé dans le ciel un objet très lumineux à traînée verte, que des astronomes amateurs ont rapproché d'un débris de satellite ou de fusée, sans confirmation (La DH). Le lieu exact de la rentrée atmosphérique n'avait pas été communiqué par Belspo mardi matin.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Belspo : « Aucun débris n'est tombé à l'intérieur de nos frontières ».",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Phénomène lumineux à traînée verte observé lundi vers 19 h 30 en Flandre.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/alerte-levee-les-debris-d-une-fusee-spatiale-ne-sont-pas-tombes-sur-le-territoire-belge-11823394"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/belgique/2026/11/30/une-trainee-verte-tres-vive-des-debris-spatiaux-visibles-dans-le-ciel-belge-ce-lundi-soir-V2OLVVEARJCVJOVC7JU2PKFRAA/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "net-brussel-arnaque-voeux",
+      "category": "societe",
+      "region": "bruxelles",
+      "importance": "standard",
+      "title": "Bruxelles-Propreté met en garde contre de faux agents demandant un paiement pour les vœux de fin d'année",
+      "summary": "Du 5 au 18 décembre, des agents de Bruxelles-Propreté (Net Brussel) passent traditionnellement présenter leurs vœux de nouvel an. L'agence prévient qu'ils ne demandent jamais de paiement via Payconiq ou par QR-code : toute personne qui le fait est suspecte.",
+      "summary_simple": "Des escrocs peuvent se faire passer pour des éboueurs bruxellois en décembre. Les vrais ne demandent jamais de payer avec un QR-code.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Net Brussel : ses agents ne demandent « jamais » de paiement via Payconiq ou QR-code.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/net-brussel-waarschuwt-brusselaars-voor-oplichters-die-bij-nieuw/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "vielsalm-violences-femmes",
+      "category": "societe",
+      "region": "luxembourg",
+      "importance": "standard",
+      "title": "Vielsalm : une vingtaine de femmes rassemblées contre les violences faites aux femmes",
+      "summary": "Une vingtaine de membres de l'ACRF – Femmes en milieu rural, venues d'Houffalize, Gouvy, Trois-Ponts, Lierneux, Grand-Halleux et Vielsalm, se sont rassemblées au parc communal de Vielsalm dans le cadre de la Journée internationale de lutte contre les violences faites aux femmes et de la campagne « 1 000 violences, tout un système à dénoncer ! ».",
+      "summary_simple": "En Ardenne, des femmes se sont réunies pour dénoncer les violences faites aux femmes.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Rassemblement d'une vingtaine de femmes au parc communal de Vielsalm.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/luxembourg/2026/12/01/une-vingtaine-de-femmes-reunies-a-vielsalm-pour-dire-stop-aux-violences-faites-aux-femmes-IP3OM4FYXVCYXP6XDX3NA4Q544/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "kanal-ouverture-frequentation",
+      "category": "culture",
+      "region": "bruxelles",
+      "importance": "important",
+      "title": "Kanal-Centre Pompidou : près de 100.000 visiteurs pour la semaine d'ouverture à Bruxelles",
+      "summary": "Près de 100.000 personnes ont fréquenté Kanal-Centre Pompidou durant sa semaine d'ouverture, dont 75.000 pendant le week-end inaugural organisé 36 heures sans interruption, selon la Fondation Kanal. Environ 30.000 personnes avaient réservé un billet pour les salles d'exposition ; quelque 45.000 autres sont venues découvrir le bâtiment.",
+      "summary_simple": "Le nouveau musée Kanal à Bruxelles a accueilli près de 100.000 visiteurs la première semaine.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Fondation Kanal : près de 100.000 visiteurs la première semaine, dont 75.000 le week-end.",
+          "source_id": "vrtfr",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrtfr",
+          "outlet": "VRT NWS (français)",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2026/11/30/pres-de-75-000-visiteurs-a-kanal-durant-son-week-end-d-ouverture/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "blazy-fashion-awards",
+      "category": "culture",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le créateur franco-belge Matthieu Blazy (Chanel) sacré designer de l'année aux Fashion Awards",
+      "summary": "Le créateur franco-belge Matthieu Blazy, directeur artistique de Chanel depuis deux ans, a reçu lundi soir à Londres le prix de designer de l'année aux Fashion Awards, des mains de la chanteuse Olivia Dean et de l'actrice Tilda Swinton. Il est le quatrième directeur artistique officiel de la maison.",
+      "summary_simple": "Matthieu Blazy, créateur de mode franco-belge, a reçu un grand prix à Londres. Il dirige la création chez Chanel.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Prix de designer de l'année aux Fashion Awards, Londres, 30 novembre 2026.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/frans-belgische-matthieu-blazy-chanel-wint-fashion-award/"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "bruges-spectacle-beffroi-annule",
       "category": "culture",
       "region": "flandre-occidentale",
@@ -1182,6 +2223,84 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/geen-belfort-vertelt-dan-toch-niet-brugge-burg-karel-de-goede/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "val-saint-lambert-bicentenaire-prix",
+      "category": "culture",
+      "region": "liege",
+      "importance": "standard",
+      "title": "Seraing : le bicentenaire du Val Saint-Lambert remporte trois prix, dont une médaille d'or mondiale à Venise",
+      "summary": "Les festivités des 200 ans de la cristallerie du Val Saint-Lambert, neuf mois et douze événements majeurs organisés par l'agence liégeoise Folks à l'initiative du groupe Uhoda, ont reçu le Grand Prix de la Communication de l'UPMC, le BEA d'Or (B2C Events) aux Belgian Event Awards, puis une médaille d'or aux World Best Events Awards à Venise.",
+      "summary_simple": "La fête des 200 ans de la cristallerie de Seraing a gagné trois prix, dont un prix mondial.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Trois distinctions : Grand Prix UPMC, BEA d'Or, médaille d'or à Venise.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/liege/seraing/2026/12/01/le-bicentenaire-du-val-saint-lambert-a-seraing-decroche-3-recompenses-dont-un-prix-mondial-a-venise-on-peut-rivaliser-avec-les-plus-grands-ZGTIORMDUFAAHE54KQDGA7LX4M/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "vrt-fin-redaction-langues-etrangeres",
+      "category": "culture",
+      "region": "flandre",
+      "importance": "standard",
+      "title": "Médias : la VRT ferme sa rédaction en langues étrangères, flanderninfo.be s'arrête",
+      "summary": "Depuis le 1er décembre, la VRT cesse son offre d'informations sur la Flandre en allemand, en français et en anglais : les derniers articles de flanderninfo.be ont été publiés lundi. Cinq collaborateurs permanents sont concernés, dont le journaliste eupenois Andreas Kockartz, qui travaillait pour la VRT depuis 1996.",
+      "summary_simple": "La télévision publique flamande arrête ses informations en allemand, français et anglais. Cinq personnes perdent ce travail.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Fin de flanderninfo.be au 1er décembre 2026 ; cinq collaborateurs permanents concernés.",
+          "source_id": "brf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "brf",
+          "outlet": "BRF",
+          "language": "de",
+          "url": "https://brf.be/regional/2130027/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cinema-belge-histoire",
+      "category": "culture",
+      "region": "federal",
+      "importance": "standard",
+      "title": "« Coward », « Heysel 85 », « Le faux Soir » : trois films belges reviennent sur l'histoire du pays",
+      "summary": "En 2026, trois films belges s'emparent de pages de l'histoire nationale : la Première Guerre mondiale avec « Coward », le drame du Heysel avec « Heysel 85 » et le journal clandestin de 1943 avec « Le faux Soir ». La RTBF y voit une tendance des cinéastes à replonger dans les archives pour transmettre cette histoire.",
+      "summary_simple": "Plusieurs films belges récents racontent l'histoire de la Belgique : la guerre 14-18, le Heysel et un faux journal de 1943.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Trois films belges de 2026 consacrés à l'histoire du pays.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/coward-heysel-85-le-faux-soir-quand-le-cinema-belge-se-reapproprie-son-histoire-11821397"
         }
       ],
       "image": null
@@ -1272,6 +2391,110 @@
           "outlet": "Sporza",
           "language": "nl",
           "url": "https://sporza.be/nl/2026/11/30/club-brugge-gaat-met-3-1-onderuit-in-luik-union-is-steviger-lei~1796041725326/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "u17-belgique-italie",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Coupe du monde U17 : la Belgique bat l'Arabie saoudite 2-0 et affrontera l'Italie en huitièmes",
+      "summary": "Les Diablotins de Sven Vermant se sont imposés 2-0 face à l'Arabie saoudite lundi en seizièmes de finale de la Coupe du monde des moins de 17 ans, grâce à Jelle Driessen (34e) et Xander Dierckx (57e). Jeudi, ils affronteront l'Italie, qui les avait battus aux tirs au but en finale de l'Euro en juin.",
+      "summary_simple": "Les jeunes footballeurs belges ont gagné 2-0. Jeudi, ils jouent contre l'Italie.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Belgique - Arabie saoudite : 2-0 (Driessen 34e, Dierckx 57e).",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/coupe-du-monde-u17-la-belgique-ecarte-l-arabie-saoudite-et-retrouvera-l-italie-en-1-8es-11823389"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "natation-vanotterdijk-mondiaux",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Mondiaux de natation en petit bassin : débuts prometteurs pour Roos Vanotterdijk",
+      "summary": "Pour son entrée en lice aux Mondiaux de natation en petit bassin, Roos Vanotterdijk a tenu son rang lors de ses deux courses et peut viser une médaille, selon la RTBF. Noah Verreth s'est qualifié pour une demi-finale ; Sarah Dumont et Simon Laviolette ont été éliminés.",
+      "summary_simple": "La nageuse belge Roos Vanotterdijk a bien commencé les championnats du monde. Elle peut espérer une médaille.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Noah Verreth en demi-finale ; Sarah Dumont et Simon Laviolette éliminés.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/en-lice-pour-une-medaille-debuts-tres-prometteurs-pour-roos-vanotterdijk-aux-mondiaux-de-natation-11823570"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "westerlo-charai-limoge",
+      "category": "sport",
+      "region": "anvers",
+      "importance": "standard",
+      "title": "Westerlo se sépare de son entraîneur Issame Charaï après quatre défaites consécutives",
+      "summary": "Westerlo a mis fin lundi à sa collaboration avec Issame Charaï, 44 ans, après une série de quatre défaites, dont la dernière contre la RAAL La Louvière (0-2) samedi.",
+      "summary_simple": "Le club de football de Westerlo a renvoyé son entraîneur après quatre défaites.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Quatrième défaite d'affilée samedi contre la RAAL La Louvière (0-2).",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/westerlo-se-separe-de-son-entraineur-issame-charai-apres-quatre-defaites-de-rang-11823177"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "goffin-premier-marathon",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "David Goffin court son premier marathon en 3 h 15, 38 jours après la fin de sa carrière de tennisman",
+      "summary": "Trente-huit jours après son dernier match comme joueur de tennis professionnel, David Goffin a couru son premier marathon à Florence en 3 heures 15 minutes et 22 secondes, rapporte Sporza.",
+      "summary_simple": "L'ancien joueur de tennis David Goffin a couru un marathon en un peu plus de trois heures.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Temps de 3 h 15 min 22 s au marathon de Florence.",
+          "source_id": "sporza",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "sporza",
+          "outlet": "Sporza",
+          "language": "nl",
+          "url": "https://sporza.be/nl/2026/12/01/amper-38-dagen-na-zijn-afscheid-david-goffin-verrast-meteen-met-sterke-tijd-op-zijn-eerste-marathon~1796110845508/"
         }
       ],
       "image": null
@@ -1400,6 +2623,40 @@
       "image": null
     },
     {
+      "id": "bitcoin-sous-59000",
+      "category": "crypto",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Crypto : le bitcoin passe sous 59.000 dollars le jour de la sortie de Strategy des indices MSCI",
+      "summary": "Le bitcoin s'échangeait à 58.873 dollars lundi à 16 h 49 selon CoinGecko, en baisse de 1,8 % sur 24 heures et de 7,4 % sur sept jours. Strategy, premier détenteur coté de bitcoins, sort des indices MSCI à la clôture du 30 novembre. L'ether cédait 1,5 % à 1.635 dollars.",
+      "summary_simple": "Le bitcoin vaut moins de 59.000 dollars. Il a perdu environ un quart de sa valeur en novembre. Une grande entreprise qui en possède beaucoup quitte des indices boursiers.",
+      "summary_detailed": "Selon CryptoTicker, la clôture du 1er novembre était de 77.521 dollars, soit un recul d'environ 24 % sur le mois. Strategy a déclaré à la SEC l'achat de 1.195 bitcoins entre le 23 et le 29 novembre, pour un portefeuille de 852.500 BTC. MSCI l'exclut en vertu d'une nouvelle règle sur les sociétés « non opérationnelles ». L'indice Fear & Greed était à 19, zone de « peur extrême ». Information, pas un conseil financier.",
+      "why": "La baisse touche les épargnants exposés aux cryptoactifs et aux fonds liés au bitcoin.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Bitcoin à 58.873 dollars le 30 novembre à 16 h 49 (CoinGecko), -1,8 % sur 24 heures.",
+          "source_id": "cryptoticker",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Strategy sort des indices MSCI à la clôture du 30 novembre.",
+          "source_id": "cryptoticker",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cryptoticker",
+          "outlet": "CryptoTicker",
+          "language": "fr",
+          "url": "https://cryptoticker.io/fr/cours-du-bitcoin-sous-59000-dollars-strategy-msci/"
+        }
+      ],
+      "image": null
+    },
+    {
       "id": "or-recul-2026",
       "category": "matieres",
       "region": "federal",
@@ -1427,7 +2684,7 @@
     },
     {
       "id": "inflation-novembre",
-      "category": "matieres",
+      "category": "macro",
       "region": "federal",
       "importance": "standard",
       "title": "Inflation à 5,09 % en novembre, l'énergie en hausse de 33,69 % sur un an",
@@ -1515,6 +2772,103 @@
         }
       ],
       "covering_sources": [],
+      "image": null
+    },
+    {
+      "id": "bourses-mondiales-optimisme",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Les Bourses européennes et asiatiques entament la semaine en hausse après un mois de novembre agité",
+      "summary": "Les Bourses européennes ont ouvert la semaine en hausse lundi, après un mois de novembre marqué par des craintes de bulle autour de l'intelligence artificielle. Dans les premiers échanges, Paris gagnait 0,49 %, Francfort 0,40 % et Londres 0,30 %, tandis qu'à Bruxelles le BEL 20 repassait au-dessus de 6.000 points. Les places asiatiques progressaient aussi, portées par les valeurs des semi-conducteurs.",
+      "summary_simple": "Les marchés boursiers ont repris des couleurs lundi en Europe et en Asie, après un mois de novembre difficile.",
+      "summary_detailed": "À Tokyo, le Nikkei gagnait 1,28 % et à Séoul le Kospi 3,50 %. Les investisseurs surveillent cette semaine les chiffres de l'emploi américain, qui peuvent peser sur les prochaines décisions de la Réserve fédérale, ainsi que l'audition du patron de Nvidia, Jensen Huang, devant une commission du Congrès américain.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Ouverture lundi : Paris +0,49 %, Francfort +0,40 %, Londres +0,30 %.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Nikkei +1,28 %, Kospi +3,50 %.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/placements/2026/11/30/un-vent-doptimisme-souffle-a-nouveau-sur-les-bourses-mondiales-R2P753ZGHVGTXC76G72KTI7BPA/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "liebreich-pic-petrolier",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Pétrole : pour l'analyste Michael Liebreich, le pic de consommation mondiale « n'est pas loin »",
+      "summary": "Dans une interview à La Libre, l'analyste de la transition énergétique Michael Liebreich estime que le pic de consommation mondiale de pétrole « n'est pas loin », grâce à l'essor de la mobilité électrique. Il rappelle que les ventes mondiales de véhicules thermiques ont culminé en 2017 et ont chuté d'un tiers depuis, et juge que le pic de consommation de gaz est plus proche qu'on ne le pense.",
+      "summary_simple": "Un spécialiste de l'énergie pense que le monde consommera bientôt moins de pétrole, grâce aux voitures électriques. C'est son avis.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Michael Liebreich : « le pic de consommation n'est pas loin, grâce au boom de la mobilité électrique ».",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon lui, 20 % de l'électricité mondiale vient aujourd'hui du vent et du soleil.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/conjoncture/2026/12/01/michael-liebreich-le-pic-petrolier-nest-plus-loin-DQQOGUUUZREYVHBPPGWVF5ADVI/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "uz-gent-coeur-qui-bat",
+      "category": "sante",
+      "region": "flandre-orientale",
+      "importance": "standard",
+      "title": "L'UZ Gent fait battre un cœur de donneur pendant son transport, une première en Belgique",
+      "summary": "L'hôpital universitaire de Gand a, pour la première fois en Belgique, fait battre à nouveau un cœur de donneur pendant son transport vers le receveur, grâce à une machine de perfusion (« heart-in-a-box »). La technique permet de mieux contrôler l'organe et de le conserver environ 8 heures au lieu de 4. Selon la chirurgienne Tine Philipsen, 30 à 40 patients de plus par an pourraient être greffés en Belgique.",
+      "summary_simple": "À Gand, des médecins ont gardé un cœur de donneur en train de battre pendant son transport. Plus de malades pourront être greffés.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Tine Philipsen (UZ Gent) : 30 à 40 transplantations cardiaques de plus par an possibles en Belgique.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Conservation portée d'environ 4 heures sur glace à près de 8 heures.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/uz-gent-houdt-donorhart-kloppend-tot-transplantatie/"
+        }
+      ],
       "image": null
     }
   ],
