@@ -1,0 +1,2621 @@
+{
+  "schema_version": "2",
+  "scope": "country",
+  "cadence": "daily",
+  "country": "fr",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T12:01:37+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — édition du mardi 1 décembre 2026",
+  "title_i18n": {
+    "en": "France — edition of Tuesday 1 December 2026"
+  },
+  "sources_note": "Édition France du 1er décembre 2026. Codes de territoire officiels de l'app 1.2.0 (commit 1ef6d63) : federal pour le niveau national, sinon un id de config/countries/fr.yaml. latest.json reprend le même document complet (schéma 2), sans pointeur. published_at n'est indiqué que lorsqu'il a été lu sur la page ou le flux (date-heure avec le fuseau fourni, sinon la date seule YYYY-MM-DD ; jamais inventé). Chaque sujet porte verification=cross_checked ou single_source ; un sujet à une seule source est conservé et son résumé se termine par « (Information non recoupée : une seule source disponible.) ». Filtre : uniquement des sujets français ; une décision européenne relèverait de EU, une affaire internationale de World, sauf angle français direct (exemple : l'appel d'Emmanuel Macron à Donald Trump au sujet de la présidentielle française). Certaines rubriques (crypto, taux) n'ont pas trois dépêches distinctes, faute d'actualité française suffisamment sourcée ce jour-là. Les cours du CAC 40 ne constituent pas un conseil financier.",
+  "sources": [
+    {
+      "id": "franceinfo",
+      "outlet": "franceinfo",
+      "language": "fr",
+      "url": "https://www.francetvinfo.fr/"
+    },
+    {
+      "id": "franceinter",
+      "outlet": "France Inter",
+      "language": "fr",
+      "url": "https://www.radiofrance.fr/franceinter"
+    },
+    {
+      "id": "bfmtv",
+      "outlet": "BFMTV",
+      "language": "fr",
+      "url": "https://www.bfmtv.com/"
+    },
+    {
+      "id": "20minutes",
+      "outlet": "20 Minutes",
+      "language": "fr",
+      "url": "https://www.20minutes.fr/"
+    },
+    {
+      "id": "europe1",
+      "outlet": "Europe 1",
+      "language": "fr",
+      "url": "https://www.europe1.fr/"
+    },
+    {
+      "id": "lefigaro",
+      "outlet": "Le Figaro",
+      "language": "fr",
+      "url": "https://www.lefigaro.fr/"
+    },
+    {
+      "id": "humanite",
+      "outlet": "L'Humanité",
+      "language": "fr",
+      "url": "https://www.humanite.fr/"
+    },
+    {
+      "id": "lacroix",
+      "outlet": "La Croix",
+      "language": "fr",
+      "url": "https://www.la-croix.com/"
+    },
+    {
+      "id": "mediapart",
+      "outlet": "Mediapart",
+      "language": "fr",
+      "url": "https://www.mediapart.fr/"
+    },
+    {
+      "id": "sudouest",
+      "outlet": "Sud Ouest",
+      "language": "fr",
+      "url": "https://www.sudouest.fr/"
+    },
+    {
+      "id": "leprogres",
+      "outlet": "Le Progrès",
+      "language": "fr",
+      "url": "https://www.leprogres.fr/"
+    },
+    {
+      "id": "france3",
+      "outlet": "France 3 Régions",
+      "language": "fr",
+      "url": "https://france3-regions.francetvinfo.fr/"
+    },
+    {
+      "id": "service-public",
+      "outlet": "Service-Public.fr",
+      "language": "fr",
+      "url": "https://www.service-public.gouv.fr/"
+    },
+    {
+      "id": "insee",
+      "outlet": "Insee",
+      "language": "fr",
+      "url": "https://www.insee.fr/"
+    },
+    {
+      "id": "enedis",
+      "outlet": "Enedis",
+      "language": "fr",
+      "url": "https://www.enedis.fr/"
+    },
+    {
+      "id": "assemblee",
+      "outlet": "Assemblée nationale",
+      "language": "fr",
+      "url": "https://www.assemblee-nationale.fr/"
+    },
+    {
+      "id": "challenges",
+      "outlet": "Challenges",
+      "language": "fr",
+      "url": "https://www.challenges.fr/"
+    },
+    {
+      "id": "journaldemayotte",
+      "outlet": "Le Journal de Mayotte",
+      "language": "fr",
+      "url": "https://lejournaldemayotte.yt/"
+    },
+    {
+      "id": "lespros",
+      "outlet": "Les Pros de la petite enfance",
+      "language": "fr",
+      "url": "https://www.lesprosdelapetiteenfance.fr/"
+    },
+    {
+      "id": "snppe",
+      "outlet": "Syndicat national des professionnel·le·s de la petite enfance",
+      "language": "fr",
+      "url": "https://snppe.fr/"
+    },
+    {
+      "id": "yahoo",
+      "outlet": "Yahoo Finance",
+      "language": "fr",
+      "url": "https://fr.finance.yahoo.com/"
+    },
+    {
+      "id": "investing",
+      "outlet": "Investing.com",
+      "language": "fr",
+      "url": "https://fr.investing.com/"
+    },
+    {
+      "id": "midilibre",
+      "outlet": "Midi Libre",
+      "language": "fr",
+      "url": "https://www.midilibre.fr/"
+    },
+    {
+      "id": "mayottehebdo",
+      "outlet": "Mayotte Hebdo",
+      "language": "fr",
+      "url": "https://www.mayottehebdo.com/"
+    }
+  ],
+  "stories": [
+    {
+      "id": "macron-trump-ingerence-presidentielle",
+      "category": "politique",
+      "region": "federal",
+      "importance": "important",
+      "title": "Emmanuel Macron appelle Donald Trump à ne pas s'ingérer dans la présidentielle française",
+      "summary": "Interrogé par Politico, Emmanuel Macron a indiqué préférer que Donald Trump reste en dehors de l'élection présidentielle de 2027 : « oui, je pense que c'est toujours mieux », a-t-il répondu, selon BFMTV et 20 Minutes. Il a fait valoir qu'il ne s'était « jamais ingéré dans la politique américaine », ce qui relève selon lui du « respect » entre pays. Le 20 octobre, Donald Trump avait déclaré à l'AFP, au sujet de Marine Le Pen, qu'il pensait qu'elle avait été « mal traitée », tout en indiquant ne pas la connaître, rapporte BFMTV.",
+      "summary_simple": "Le président français demande à son homologue américain de ne pas intervenir dans la campagne de 2027. Il dit lui-même ne pas s'être ingéré dans la politique des États-Unis.",
+      "why": "La demande porte directement sur le déroulement de l'élection présidentielle française.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Emmanuel Macron à Politico, rapporté par BFMTV : « oui, je pense que c'est toujours mieux » de voir Donald Trump rester en dehors de l'élection française.",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Emmanuel Macron, selon BFMTV : il ne s'est « jamais ingéré dans la politique américaine ». ",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Donald Trump le 20 octobre, cité par BFMTV d'après l'AFP, au sujet de Marine Le Pen : « je ne la connais pas, je ne l'ai pas rencontrée, mais je pense qu'elle a été mal traitée ».",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bfmtv",
+          "outlet": "BFMTV",
+          "language": "fr",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-presidentielle-francaise_AD-202612010102.html",
+          "published_at": "2026-12-01T06:14:55+01:00"
+        },
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/politique/4267007-20261201-presidentielle-2027-macron-demande-trump-rester-ecart-campagne",
+          "published_at": "2026-12-01T00:26:29.135Z"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html",
+          "published_at": "2026-12-01T06:29:17+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "accord-lfi-ecologistes-melenchon",
+      "category": "politique",
+      "region": "federal",
+      "importance": "important",
+      "title": "Les Écologistes et LFI annoncent un accord pour soutenir Jean-Luc Mélenchon en 2027",
+      "summary": "Marine Tondelier a annoncé un projet d'accord entre les Écologistes et La France insoumise en vue de la présidentielle, prévoyant le soutien à Jean-Luc Mélenchon, selon franceinfo et L'Humanité. L'accord doit encore être soumis aux adhérents écologistes entre les 10 et 13 décembre, écrit 20 Minutes. Manuel Bompard a déclaré sur France 2 qu'il s'agissait d'un projet « qui respecte tout le monde ». Yannick Jadot, qui soutient Raphaël Glucksmann, a dénoncé une « allégeance » à Jean-Luc Mélenchon et parlé de « faillite morale », selon franceinfo.",
+      "summary_simple": "Les Écologistes envisagent de soutenir Jean-Luc Mélenchon. Leurs adhérents doivent encore voter en décembre. Yannick Jadot critique cet accord.",
+      "why": "L'accord, s'il est ratifié, retire une candidature écologiste autonome à la présidentielle.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le projet d'accord doit être ratifié par les adhérents écologistes entre les 10 et 13 décembre, selon 20 Minutes.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Manuel Bompard, coordinateur de LFI, sur France 2, cité par franceinfo : un projet d'accord « qui respecte tout le monde », dans lequel « les Insoumis n'ont pas demandé aux Écologistes de se renier, ni l'inverse ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Yannick Jadot, cité par franceinfo, juge que Marine Tondelier trahit « l'engagement historique des écologistes sur la démocratie et l'Europe » et évoque « une faillite morale ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html",
+          "published_at": "2026-12-01T06:29:17+01:00"
+        },
+        {
+          "outlet_id": "humanite",
+          "outlet": "L'Humanité",
+          "language": "fr",
+          "url": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-les-ecologistes-et-lfi-sont-parvenus-a-un-accord-de-gouvernement-derriere-jean-luc-melenchon",
+          "published_at": "2026-11-30T21:00:00+01:00"
+        },
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/politique/4267023-20261201-presidentielle-2027-legislatives-ukraine-concede-lfi-obtenir-soutien-ecologistes-melenchon",
+          "published_at": "2026-12-01T02:48:44.895Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "diner-larcher-droite-sans-accord",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Dîner à droite chez Gérard Larcher : pas d'accord sur une primaire ou un débat",
+      "summary": "Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau ont été reçus par Gérard Larcher pour tenter de se départager en vue d'un candidat unique de la droite et du centre, rapporte franceinfo. Édouard Philippe refuse toujours la primaire envisagée par ses trois rivaux, selon la même source. Les participants n'ont pas trouvé d'accord sur la tenue d'un scrutin ni d'un débat. 20 Minutes et BFMTV font également état d'un dîner infructueux.",
+      "summary_simple": "Les responsables de la droite et du centre n'ont pas réussi à s'entendre, chez le président du Sénat, sur la façon de choisir un candidat unique.",
+      "why": "Sans règle de départage, plusieurs candidatures de droite et du centre restent possibles.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau étaient conviés par Gérard Larcher ; aucun accord n'a été trouvé sur un scrutin ou un débat.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Édouard Philippe refuse toujours la primaire envisagée par ses trois rivaux, selon franceinfo.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html",
+          "published_at": "2026-12-01T06:29:17+01:00"
+        },
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/politique/4267027-20261201-direct-presidentielle-2027-diner-larcher-fait-avancer-question-departage-droite",
+          "published_at": "2026-12-01T05:42:13+01:00"
+        },
+        {
+          "outlet_id": "bfmtv",
+          "outlet": "BFMTV",
+          "language": "fr",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+          "published_at": "2026-12-01T11:08:02+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "barrot-critique-melenchon-allemagne",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Jean-Noël Barrot estime que Jean-Luc Mélenchon « a tout faux » en politique internationale",
+      "summary": "Le ministre de l'Europe et des Affaires étrangères, Jean-Noël Barrot, a tancé Jean-Luc Mélenchon au sujet de ses propos sur l'Allemagne, selon franceinfo et Sud Ouest. Le titre de franceinfo reprend la formule : Jean-Luc Mélenchon « a tout faux en matière de politique internationale ». Sud Ouest cite également le ministre : « La diplomatie version Jean-Luc Mélenchon, c'est toujours la même chose ».",
+      "summary_simple": "Le ministre des Affaires étrangères critique la ligne internationale du candidat insoumis, notamment ses propos sur l'Allemagne.",
+      "why": "L'échange intervient en pleine structuration des candidatures pour 2027.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Jean-Noël Barrot, selon le titre de franceinfo, estime que Jean-Luc Mélenchon « a tout faux en matière de politique internationale ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Jean-Noël Barrot, cité par Sud Ouest : « La diplomatie version Jean-Luc Mélenchon, c'est toujours la même chose ».",
+          "source_id": "sudouest",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/politique/jean-luc-melenchon-a-tout-faux-en-matiere-de-politique-internationale-tacle-jean-noel-barrot_8308269.html",
+          "published_at": "2026-12-01T10:23:13+01:00"
+        },
+        {
+          "outlet_id": "sudouest",
+          "outlet": "Sud Ouest",
+          "language": "fr",
+          "url": "https://www.sudouest.fr/politique/jean-luc-melenchon/presidentielle-2027-la-diplomatie-version-jean-luc-melenchon-c-est-toujours-la-meme-chose-jean-noel-barrot-critique-vivement-jean-luc-melenchon-et-ses-propos-sur-l-allemagne-31739077.php",
+          "published_at": "2026-12-01T10:24:05+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "bardella-melenchon-antilles",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Jordan Bardella est attendu aux Antilles pour défendre le programme présidentiel du RN",
+      "summary": "Jordan Bardella était attendu aux Antilles pour présenter le programme présidentiel du Rassemblement national, a indiqué franceinfo le 30 novembre. France Inter a consacré mardi matin un débat à la présence de Jordan Bardella et de Jean-Luc Mélenchon dans les outre-mer, sous le titre : « Bardella et Mélenchon aux Antilles : qu'est-ce qui se joue en outre-mer ? ».",
+      "summary_simple": "Le président du RN se rend aux Antilles dans le cadre de la campagne. France Inter interroge aussi la venue de Jean-Luc Mélenchon en outre-mer.",
+      "why": "Les outre-mer sont un terrain de campagne distinct de l'Hexagone, avec des enjeux locaux propres.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo, le 30 novembre : Jordan Bardella est attendu aux Antilles pour défendre le programme présidentiel du RN.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "France Inter, 1er décembre : débat « Bardella et Mélenchon aux Antilles : qu'est-ce qui se joue en outre-mer ? ».",
+          "source_id": "franceinter",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/politique/front-national/jordan-bardella-attendu-aux-antilles-pour-defendre-le-programme-presidentiel-du-rn_8306631.html",
+          "published_at": "2026-11-30T10:38:09+01:00"
+        },
+        {
+          "outlet_id": "franceinter",
+          "outlet": "France Inter",
+          "language": "fr",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/le-debat/le-debat-de-la-grand-matinale-du-mardi-01-decembre-2026-3020378",
+          "published_at": "2026-12-01T08:34:20.000Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "smic-revalorisation-1er-decembre",
+      "category": "travail",
+      "region": "federal",
+      "importance": "important",
+      "title": "Le Smic augmente de 1,6 % au 1er décembre, à 1 501,94 euros nets mensuels",
+      "summary": "Service-Public.fr indique qu'au 1er décembre 2026, le Smic horaire brut passe à 12,51 euros (contre 12,31 euros), soit 1 897,35 euros bruts mensuels pour 35 heures, et 1 501,94 euros nets (contre 1 477,93 euros), après une hausse de 1,6 %. Cette revalorisation anticipée a été annoncée par le Premier ministre le 9 novembre, à l'issue d'une conférence sociale, au lieu d'attendre le 1er janvier. À Mayotte, le Smic horaire brut est porté à 9,71 euros, soit 1 472,68 euros bruts mensuels. Europe 1 reprend les mêmes montants.",
+      "summary_simple": "Le salaire minimum augmente de 1,6 % dès ce 1er décembre, un mois plus tôt que d'habitude. Le montant net mensuel passe à 1 501,94 euros, avec un montant distinct à Mayotte.",
+      "why": "La hausse s'applique immédiatement aux salariés rémunérés au minimum légal, y compris dans la plupart des outre-mer.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Service-Public : Smic horaire brut 12,51 € (contre 12,31 €) ; mensuel brut 1 897,35 € ; mensuel net 1 501,94 € (contre 1 477,93 €), soit +1,6 % au 1er décembre 2026.",
+          "source_id": "service-public",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Service-Public : à Mayotte, Smic horaire brut 9,71 € (contre 9,56 €), soit 1 472,68 € bruts mensuels (contre 1 449,93 €).",
+          "source_id": "service-public",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Service-Public : le 9 novembre, à l'issue de la conférence sociale, le Premier ministre a annoncé une augmentation anticipée au 1er décembre.",
+          "source_id": "service-public",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "service-public",
+          "outlet": "Service-Public.fr",
+          "language": "fr",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008",
+          "published_at": "2026-11-26T00:00:00+02:00"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "loi-pension-alimentaire-droit-visite",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Les députés votent une majoration de pension alimentaire en cas de non-respect du droit de visite",
+      "summary": "L'Assemblée nationale a adopté une proposition de loi prévoyant une majoration de la pension alimentaire lorsque le parent renonce volontairement à son droit de visite, rapportent 20 Minutes et Sud Ouest. Le texte adopté en séance porte la référence T.A. n° 379 (17e législature) sur le site de l'Assemblée. Selon 20 Minutes, le montant et les conditions doivent être fixés par le juge ou d'accord entre les parents.",
+      "summary_simple": "Les députés ont voté un texte pour augmenter la pension alimentaire si un parent n'exerce pas volontairement son droit de visite. Le détail du montant reste à fixer.",
+      "why": "La mesure, si elle est confirmée au terme de la navette parlementaire, changerait le calcul de certaines pensions.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes : les députés votent une majoration de pension alimentaire en cas de non-respect du droit de visite.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le texte adopté en séance est publié par l'Assemblée nationale sous la référence T.A. n° 379 (17e législature).",
+          "source_id": "assemblee",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/politique/4267030-20261201-pension-alimentaire-deputes-votent-majoration-cas-non-respect-droit-visite",
+          "published_at": "2026-12-01T06:21:25.151Z"
+        },
+        {
+          "outlet_id": "sudouest",
+          "outlet": "Sud Ouest",
+          "language": "fr",
+          "url": "https://www.sudouest.fr/societe/parentalite/pensions-alimentaires-l-assemblee-vote-une-majoration-pour-les-parents-qui-renoncent-a-leur-droit-de-visite-31738220.php",
+          "published_at": "2026-12-01T07:45:28+01:00"
+        },
+        {
+          "outlet_id": "assemblee",
+          "outlet": "Assemblée nationale",
+          "language": "fr",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0379_texte-adopte-seance"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "decret-microcreches-qualifications",
+      "category": "petite-enfance",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Micro-crèches : un décret accorde un répit de deux ans sur les qualifications, sous conditions",
+      "summary": "Le site Les Pros de la petite enfance indique qu'un décret accorde aux micro-crèches un répit de deux ans sur les exigences de qualification, avec une période transitoire pouvant aller jusqu'au 31 août 2029 sous conditions de validation des acquis de l'expérience. Le Syndicat national des professionnel·le·s de la petite enfance (SNPPE) critique cette orientation, y voyant une gestion de la pénurie plutôt qu'une résolution du manque de personnel, selon le titre de son communiqué.",
+      "summary_simple": "Un décret donne plus de temps aux micro-crèches pour se conformer aux règles de qualification. Un syndicat du secteur estime que cela ne règle pas le manque de personnel.",
+      "why": "Les règles de qualification dans les micro-crèches concernent directement l'accueil des jeunes enfants.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les Pros de la petite enfance : le décret accorde un répit de deux ans sur les qualifications en micro-crèche, avec une transition possible jusqu'au 31 août 2029 sous conditions de VAE.",
+          "source_id": "lespros",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Le SNPPE titre que « le Gouvernement persiste à gérer la pénurie plutôt qu'à la résorber » à propos des micro-crèches.",
+          "source_id": "snppe",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lespros",
+          "outlet": "Les Pros de la petite enfance",
+          "language": "fr",
+          "url": "https://www.lesprosdelapetiteenfance.fr/microcreches-le-nouveau-decret-leur-accorde-un-repit-de-deux-ans-sous-conditions/",
+          "published_at": "2026-11-29T12:09:32+00:00"
+        },
+        {
+          "outlet_id": "snppe",
+          "outlet": "Syndicat national des professionnel·le·s de la petite enfance",
+          "language": "fr",
+          "url": "https://snppe.fr/micro-creches-le-gouvernement-persiste-a-gerer-la-penurie-plutot-qua-la-resorber/"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "sarkozy-condamnation-appel-droit-de-vote",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "important",
+      "title": "Condamné en appel à cinq ans de prison, Nicolas Sarkozy est privé de droit de vote pour cinq ans",
+      "summary": "Lundi, la cour d'appel de Paris a condamné Nicolas Sarkozy à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne de 2007, rapportent franceinfo, Le Figaro et Mediapart. franceinfo et 20 Minutes précisent que la peine d'interdiction du droit de vote pour cinq ans est assortie de l'exécution provisoire : l'ancien président ne pourra pas voter à la présidentielle de 2027, malgré un pourvoi en cassation. Mediapart explique pourquoi cette condamnation n'entraîne pas une incarcération immédiate. franceinfo mentionne aussi une amende de 100 000 euros et une interdiction d'exercer toute fonction publique pendant cinq ans.",
+      "summary_simple": "La cour d'appel confirme une peine de cinq ans de prison et retire à Nicolas Sarkozy le droit de voter pendant cinq ans, avec effet immédiat. Il se pourvoit en cassation et n'est pas écroué tout de suite.",
+      "why": "L'exécution provisoire de l'interdiction de voter a une conséquence directe sur la présidentielle de 2027.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : condamnation en appel à cinq ans de prison ferme, amende de 100 000 euros, interdiction d'exercer toute fonction publique pendant cinq ans, interdiction de droit de vote de cinq ans avec exécution provisoire.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "20 Minutes : l'exécution provisoire de la privation du droit de vote empêche Nicolas Sarkozy de voter à la présidentielle de 2027.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Mediapart : la condamnation ne se traduit pas par une incarcération immédiate ; un pourvoi en cassation a été annoncé.",
+          "source_id": "mediapart",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html",
+          "published_at": "2026-11-30T17:31:23+01:00"
+        },
+        {
+          "outlet_id": "lefigaro",
+          "outlet": "Le Figaro",
+          "language": "fr",
+          "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
+          "published_at": "2026-11-30T16:45:30+01:00"
+        },
+        {
+          "outlet_id": "mediapart",
+          "outlet": "Mediapart",
+          "language": "fr",
+          "url": "https://www.mediapart.fr/journal/france/301126/pourquoi-nicolas-sarkozy-n-ira-pas-en-prison-dans-l-immediat",
+          "published_at": "2026-11-30T19:52:30+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "marion-wagon-enquete-fouilles",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Affaire Marion Wagon : de nouvelles fouilles et un point sur le profil d'un suspect",
+      "summary": "20 Minutes consacre un article, le 1er décembre, à l'enquête sur la disparition de Marion Wagon, avec un point sur de nouvelles fouilles et sur le profil d'un suspect. BFMTV indique qu'un agriculteur de 76 ans, déjà mis en cause pour agressions sexuelles, est dans le viseur des enquêteurs. Europe 1 revient sur trente ans d'enquête, de l'école d'Agen aux fouilles de Sérignac.",
+      "summary_simple": "L'enquête sur la disparition de Marion Wagon se poursuit, avec de nouvelles fouilles et un suspect évoqués par plusieurs rédactions.",
+      "why": "L'affaire reste suivie par la justice et par les médias nationaux.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes, 1er décembre : l'article de une porte sur de nouvelles fouilles dans l'enquête sur la disparition de Marion Wagon et sur le profil d'un suspect.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "BFMTV : un agriculteur de 76 ans, mis en cause pour agressions sexuelles, est dans le viseur des enquêteurs.",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/justice/4267032-20261201-affaire-marion-wagon-fouilles-profil-nouveau-suspect-point-enquete",
+          "published_at": "2026-12-01T07:08:34.887Z"
+        },
+        {
+          "outlet_id": "bfmtv",
+          "outlet": "BFMTV",
+          "language": "fr",
+          "url": "https://www.bfmtv.com/police-justice/affaire-marion-wagon-un-agriculteur-de-76-ans-mis-en-cause-pour-agressions-sexuelles-dans-le-viseur-des-enqueteurs_AV-202612010312.html",
+          "published_at": "2026-12-01T09:23:00+01:00"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/faits-divers/de-lecole-dagen-aux-fouilles-de-serignac-trente-ans-denquete-sur-la-disparition-de-marion-wagon-1247941",
+          "published_at": "2026-11-30T16:46:00+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "echirolles-blesses-par-balles",
+      "category": "police-justice",
+      "region": "isere",
+      "importance": "standard",
+      "title": "Échirolles : deux hommes blessés par balles, « pas de lien avéré » avec le trafic de stupéfiants selon le parquet",
+      "summary": "France 3 Auvergne-Rhône-Alpes rapporte que deux hommes ont été blessés par balles à Échirolles. Le parquet, cité par la chaîne, indique qu'il n'y a « pas de lien avéré à cette heure » avec le trafic de stupéfiants. L'article a été publié le 30 novembre au soir. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Deux hommes ont été blessés par balles en Isère. Pour l'instant, le parquet ne confirme pas de lien avec le trafic de drogue.",
+      "why": "Les faits mobilisent la police et la justice dans l'agglomération grenobloise.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Le parquet, cité par France 3 : « pas de lien avéré à cette heure » avec le trafic de stupéfiants.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "France 3 : deux hommes ont été blessés par balles à Échirolles.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/deux-hommes-blesses-par-balles-a-echirolles-pas-de-lien-avere-a-cette-heure-avec-le-trafic-de-stupefiants-selon-le-parquet-3458723.html",
+          "published_at": "2026-11-30T19:18:56+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "clermont-policiers-municipaux-armes-letales",
+      "category": "police-justice",
+      "region": "puy-de-dome",
+      "importance": "standard",
+      "title": "À Clermont-Ferrand, les policiers municipaux sont équipés d'armes létales",
+      "summary": "France 3 Auvergne-Rhône-Alpes indique, le 30 novembre, que les policiers municipaux de Clermont-Ferrand sont désormais équipés d'armes létales. L'article ne précise pas, dans son titre, le calendrier exact de la mise en œuvre au-delà de cette annonce de la rédaction régionale. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "La police municipale de Clermont-Ferrand dispose d'armes à feu. L'information est rapportée par France 3.",
+      "why": "L'armement des polices municipales est une décision locale aux conséquences concrètes pour la ville.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : les policiers municipaux sont équipés d'armes létales à Clermont-Ferrand.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/les-policiers-municipaux-equipes-d-armes-letales-a-clermont-ferrand-3458732.html",
+          "published_at": "2026-11-30T19:08:13+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "blocus-universite-clermont-partiels-maintenus",
+      "category": "education",
+      "region": "puy-de-dome",
+      "importance": "standard",
+      "title": "Blocus à l'université Clermont Auvergne : les partiels maintenus après l'intervention des forces de l'ordre",
+      "summary": "France 3 Auvergne-Rhône-Alpes rapporte que les examens partiels de l'université Clermont Auvergne ont été maintenus après l'intervention des forces de l'ordre, dans un contexte de blocus étudiant. L'article a été publié le 30 novembre. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "À Clermont-Ferrand, les examens ont eu lieu malgré un blocus, après l'intervention de la police.",
+      "why": "Le maintien des partiels concerne directement les étudiants de l'université.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : les partiels de l'université Clermont Auvergne ont été maintenus après l'intervention des forces de l'ordre, dans le cadre d'un blocus.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/blocus-a-l-universite-clermont-auvergne-les-partiels-maintenus-apres-l-intervention-des-forces-de-l-ordre-3458387.html",
+          "published_at": "2026-11-30T12:46:51+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "isere-absences-enseignante-recours-parents",
+      "category": "education",
+      "region": "isere",
+      "importance": "standard",
+      "title": "Isère : des parents déposent un recours après les absences répétées d'une enseignante",
+      "summary": "France 3 Auvergne-Rhône-Alpes donne la parole à des parents d'élèves inquiets des absences répétées d'une enseignante. L'un d'eux déclare : « Mon fils se remet à pleurer ». Un recours a été déposé, selon le titre de l'article publié le 1er décembre. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "En Isère, des parents d'élèves ont saisi la justice ou l'administration après des absences répétées d'une professeure.",
+      "why": "Les absences non remplacées pèsent sur la scolarité des enfants concernés.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Un parent, cité par France 3 dans le titre de l'article : « Mon fils se remet à pleurer ».",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "France 3 : un recours a été déposé par des parents d'élèves en raison des absences à répétition d'une enseignante.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/mon-fils-se-remet-a-pleurer-des-parents-d-eleves-inquiets-a-cause-des-absences-a-repetition-d-une-enseignante-un-recours-depose-3458570.html",
+          "published_at": "2026-12-01T05:55:01+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "greve-1er-decembre-fonction-publique-prive",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "important",
+      "title": "Grève du 1er décembre : des mobilisations prévues dans plus de 150 villes, à l'appel notamment de la CGT et de la CFDT",
+      "summary": "Les 5,8 millions d'agents publics sont appelés à faire grève pour de meilleurs salaires, indique franceinfo. La CGT et la CFDT recensent quelque 150 villes de rassemblements et ont aussi appelé les salariés du privé à se joindre au mouvement, accusant le patronat de freiner les négociations salariales de branches. Un porte-parole de la SNCF a déclaré à l'AFP, cité par franceinfo, qu'aucun préavis n'avait été remonté pour le trafic TGV et Intercités ; la RATP a également indiqué ne pas attendre d'impact. L'Humanité consacre aussi un article à cette journée.",
+      "summary_simple": "Une journée de grève vise les salaires dans le public et, pour une partie des syndicats, dans le privé. Plus de 150 rassemblements sont annoncés. La SNCF et la RATP n'annoncent pas de perturbation liée à un préavis.",
+      "why": "Le mouvement vise à la fois le point d'indice des fonctionnaires et les négociations salariales du privé.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : 5,8 millions d'agents publics sont appelés à faire grève ; la CGT et la CFDT recensent quelque 150 villes de rassemblements.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Porte-parole de la SNCF à l'AFP, cité par franceinfo : « Nous n'avons pas eu de remontée ou de préavis pour cette journée, donc normalement cela n'aura pas d'impact sur le trafic TGV et Intercités ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Alice de Brito, vice-présidente de l'UNEF, auprès de l'AFP, citée par franceinfo : « La jeunesse sera massivement dans la rue ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
+          "published_at": "2026-12-01T07:40:55+01:00"
+        },
+        {
+          "outlet_id": "humanite",
+          "outlet": "L'Humanité",
+          "language": "fr",
+          "url": "https://www.humanite.fr/social-et-economie/droit-de-greve/greve-du-1er-decembre-pour-les-salaires-a-quoi-faut-il-sattendre-ce-mardi",
+          "published_at": "2026-11-30T19:47:48+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "greve-ecoles-cantines-periscolaire",
+      "category": "petite-enfance",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Grève du 1er décembre : des perturbations possibles dans les écoles, cantines et accueils périscolaires",
+      "summary": "franceinfo indique que des syndicats d'enseignants du premier et du second degré ont appelé à la grève mardi, sans communiquer sur l'ampleur des perturbations. « Dans de nombreuses communes, des conséquences sont aussi attendues dans les cantines et les services périscolaires », écrit la rédaction. L'Humanité indique également que les cours dans les écoles, collèges et lycées seront perturbés en raison de cet appel, et que plusieurs cantines scolaires sont concernées.",
+      "summary_simple": "La grève des enseignants peut aussi toucher les cantines et les accueils périscolaires, selon franceinfo et L'Humanité, sans bilan chiffré au moment de la rédaction.",
+      "why": "Les familles s'organisent en fonction de l'ouverture réelle des écoles et des accueils.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : des syndicats d'enseignants du premier et du second degré ont appelé à la grève, sans communiquer sur les perturbations occasionnées.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "franceinfo : des conséquences sont aussi attendues, dans de nombreuses communes, dans les cantines et les services périscolaires.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "L'Humanité : les cours dans les écoles, collèges et lycées seront perturbés, et plusieurs cantines scolaires sont concernées.",
+          "source_id": "humanite",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
+          "published_at": "2026-12-01T07:40:55+01:00"
+        },
+        {
+          "outlet_id": "humanite",
+          "outlet": "L'Humanité",
+          "language": "fr",
+          "url": "https://www.humanite.fr/social-et-economie/droit-de-greve/greve-du-1er-decembre-pour-les-salaires-a-quoi-faut-il-sattendre-ce-mardi",
+          "published_at": "2026-11-30T19:47:48+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "cfdt-retraites-lfi-rn",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "standard",
+      "title": "CFDT : la réforme des retraites de LFI est « séduisante, mais pas tenable », celle du RN vise la pénibilité",
+      "summary": "Sur BFMTV, la CFDT, par la voix de Marylise Léon, écarte à la fois la réforme des retraites portée par LFI, jugée « séduisante, mais pas tenable », et celle du Rassemblement national, à qui le syndicat reproche de vouloir « supprimer les critères de pénibilité ». Invité de France Inter le même jour, elle juge le programme de LFI sur les retraites « pas économiquement viable » et « pas tenable », et critique la proposition du RN de « supprimer purement et simplement la pénibilité » dans le calcul de la retraite. L'appréciation « séduisante, mais pas tenable » et le rappel du rejet parlementaire de la réforme de l'abattement de 10 % restent attribués à BFMTV.",
+      "summary_simple": "La secrétaire générale de la CFDT, sur BFMTV et France Inter, refuse les projets retraites de LFI et du RN tels qu'elle les décrit.",
+      "why": "Les retraites sont un thème central de la campagne et des revendications syndicales.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "La CFDT, selon le titre de BFMTV, ne veut « ni de la réforme des retraites de LFI « séduisante, mais pas tenable », ni de celle du RN qui veut « supprimer les critères de pénibilité ».",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Marylise Léon, sur France Inter : le programme de LFI sur les retraites n'est « pas économiquement viable » et « pas tenable » ; le RN voudrait « supprimer purement et simplement la pénibilité ».",
+          "source_id": "franceinter",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bfmtv",
+          "outlet": "BFMTV",
+          "language": "fr",
+          "url": "https://www.bfmtv.com/economie/economie-social/social/on-est-lucides-la-cfdt-ne-veut-ni-de-la-reforme-des-retraites-de-lfi-seduisante-mais-pas-tenable-ni-de-celle-du-rn-qui-veut-supprimer-les-criteres-de-penibilite_AV-202612010352.html",
+          "published_at": "2026-12-01T10:01:38+01:00"
+        },
+        {
+          "outlet_id": "franceinter",
+          "outlet": "France Inter",
+          "language": "fr",
+          "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-mardi-01-decembre-2026-7356415",
+          "published_at": "2026-12-01T07:22:10.000Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "cfdt-fonctionnaires-sous-smic-hors-primes",
+      "category": "travail",
+      "region": "federal",
+      "importance": "standard",
+      "title": "CFDT : 1,1 million de fonctionnaires seraient sous le Smic s'ils n'étaient payés que sur leur grille",
+      "summary": "Marylise Léon a déclaré sur BFMTV que, sur 5,8 millions de fonctionnaires, 1,1 million seraient payés sous le salaire minimum s'ils n'étaient indexés que sur leur grille des salaires. « C'est indigne pour les fonctionnaires, c'est une situation honteuse », a-t-elle dit, selon la chaîne. Elle précise que la plupart sont « dédommagés grâce à des primes ». Sur le privé, elle appelle les employeurs à revaloriser les minima de branches encore inférieurs au Smic.",
+      "summary_simple": "La CFDT affirme qu'un grand nombre de fonctionnaires dépendent de primes pour atteindre le niveau du Smic. Elle demande aussi des hausses dans les branches du privé.",
+      "why": "Le débat porte à la fois sur le point d'indice et sur les grilles qui restent en dessous du Smic.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Marylise Léon, citée par BFMTV : sur 5,8 millions de fonctionnaires, 1,1 million seraient payés sous le Smic s'ils n'étaient indexés que sur leur grille ; « C'est indigne pour les fonctionnaires, c'est une situation honteuse ».",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Marylise Léon, citée par BFMTV, appelle les employeurs du privé à revaloriser les salaires dans les branches dont les minimums sont sous le Smic.",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bfmtv",
+          "outlet": "BFMTV",
+          "language": "fr",
+          "url": "https://www.bfmtv.com/economie/economie-social/social/on-est-lucides-la-cfdt-ne-veut-ni-de-la-reforme-des-retraites-de-lfi-seduisante-mais-pas-tenable-ni-de-celle-du-rn-qui-veut-supprimer-les-criteres-de-penibilite_AV-202612010352.html",
+          "published_at": "2026-12-01T10:01:38+01:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
+          "published_at": "2026-12-01T07:40:55+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "patrons-cout-du-travail-550-euros",
+      "category": "travail",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Des patrons dénoncent 550 euros de coût du travail en plus par salarié et par an",
+      "summary": "Challenges titrait le 30 novembre sur le « coup de gueule des patrons contre l'augmentation du coût du travail », chiffrée dans le titre à « 550 € en plus par salarié et par an ». L'article relaye la protestation d'organisations d'employeurs, sans que ce chiffrage soit un chiffre officiel de l'Insee ou du ministère du Travail. Il s'agit d'une revendication patronale rapportée par le magazine. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Des représentants d'employeurs, cités par Challenges, estiment que le coût du travail augmente de 550 euros par salarié et par an. Ce n'est pas un chiffre officiel.",
+      "why": "Cette contestation intervient au moment où les syndicats demandent des hausses de salaires et où le Smic augmente.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Challenges reprend le chiffrage patronal d'un surcoût de 550 euros par salarié et par an, présenté comme une protestation contre l'augmentation du coût du travail.",
+          "source_id": "challenges",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "challenges",
+          "outlet": "Challenges",
+          "language": "fr",
+          "url": "https://www.challenges.fr/economie/550eur-en-plus-par-salarie-et-par-an-le-coup-de-gueule-des-patrons-contre-laugmentation-du-cout-du-travail_647293",
+          "published_at": "2026-11-30T16:58:00.000+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "syndicats-revalorisation-pensions-journee-action",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Les syndicats relient la journée du 1er décembre à une revalorisation des pensions et au dégel du point d'indice",
+      "summary": "France 3 Provence-Alpes indique que les organisations syndicales réclament notamment le dégel du point d'indice, une revalorisation des grilles indiciaires et des pensions, ainsi que davantage de moyens pour les services publics. Elles contestent aussi les orientations budgétaires de l'État et de la Sécurité sociale pour 2027, selon la même rédaction. Ces revendications s'ajoutent à l'appel national rapporté par franceinfo.",
+      "summary_simple": "Dans le cortège du 1er décembre, les syndicats demandent aussi une hausse des pensions et le dégel du point d'indice des fonctionnaires.",
+      "why": "Les pensions et le point d'indice sont au cœur des revendications d'une partie des agents et des retraités mobilisés.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 PACA : les syndicats réclament le dégel du point d'indice, une revalorisation des grilles et des pensions, et davantage de moyens pour les services publics.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "France 3 PACA : les organisations contestent les orientations budgétaires de l'État et de la Sécurité sociale pour 2027.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/greve-et-manifestations-du-1er-decembre-a-quoi-faut-il-s-attendre-a-marseille-avignon-gap-ou-digne-les-bains-3458702.html",
+          "published_at": "2026-11-30T19:35:51+01:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
+          "published_at": "2026-12-01T07:40:55+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "parlement-rejet-abattement-retraites",
+      "category": "budget",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le Parlement a rejeté la réforme de l'abattement de 10 % des retraités, rappelle la CFDT",
+      "summary": "Dans l'entretien accordé à BFMTV, Marylise Léon réagit alors que, précise la chaîne, le Parlement a rejeté la réforme de l'abattement de 10 % sur l'impôt sur le revenu pour les retraités. La secrétaire générale de la CFDT déclare qu'il ne serait « pas juste » que « les retraités soient les seuls à contribuer », tout en acceptant l'idée d'un effort demandé à ceux « qui le peuvent ». Le détail du vote (date, chambre, score) n'est pas repris dans l'extrait vérifié de l'article. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Une réforme fiscale visant l'abattement de 10 % des retraités a été rejetée par le Parlement, selon BFMTV. La CFDT commente cet échec.",
+      "why": "L'abattement de 10 % est un paramètre direct de l'impôt sur le revenu des retraités.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "BFMTV : le Parlement a rejeté la réforme de l'abattement de 10 % sur l'impôt sur le revenu pour les retraités.",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Marylise Léon, citée par BFMTV : « Si les retraités sont les seuls à contribuer, ce n'est pas juste. »",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bfmtv",
+          "outlet": "BFMTV",
+          "language": "fr",
+          "url": "https://www.bfmtv.com/economie/economie-social/social/on-est-lucides-la-cfdt-ne-veut-ni-de-la-reforme-des-retraites-de-lfi-seduisante-mais-pas-tenable-ni-de-celle-du-rn-qui-veut-supprimer-les-criteres-de-penibilite_AV-202612010352.html",
+          "published_at": "2026-12-01T10:01:38+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "impots-locaux-dates-decembre",
+      "category": "budget",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Taxe d'habitation sur les résidences secondaires : échéances les 15, 20 et 28 décembre",
+      "summary": "Europe 1 indique que les contribuables concernés par la taxe d'habitation sur les résidences secondaires ou par les taxes sur les logements vacants doivent respecter plusieurs dates en décembre 2026 : le 15 décembre pour les moyens de paiement non dématérialisés autorisés, le 20 décembre pour le paiement en ligne, et le 28 décembre pour le début des prélèvements bancaires des paiements en ligne. franceinfo retient les mêmes échéances, en précisant que le paiement en ligne sur Impots.gouv.fr est attendu au 20 décembre à minuit et que les prélèvements bancaires seront réalisés à partir du 28 décembre.",
+      "summary_simple": "Trois dates à retenir en décembre pour certaines taxes locales sur les résidences secondaires ou les logements vacants, selon Europe 1 et franceinfo.",
+      "why": "Un retard de paiement expose à des majorations.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Europe 1 et franceinfo : 15 décembre 2026, date limite pour les moyens de paiement non dématérialisés autorisés ; 20 décembre, paiement en ligne ; 28 décembre, début des prélèvements bancaires.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/revalorisation-du-smic-hausse-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre_8305683.html",
+          "published_at": "2026-11-30T05:56:56+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "negociations-branches-minima-sous-smic",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Négociations de branches : la CFDT et franceinfo relaient des retards sur les minima inférieurs au Smic",
+      "summary": "franceinfo rappelle que le gouvernement avait demandé aux branches d'ouvrir rapidement des négociations pour relever leurs minima lorsqu'ils sont inférieurs au Smic, et que la CGT comme la CFDT ont dénoncé ces derniers jours la lenteur de ces discussions. Marylise Léon, sur BFMTV, affirme que malgré la pression du gouvernement, « certaines n'obtempèrent pas », et cite l'exemple des bagagistes du transport aérien, qui « ont obtenu 4,8 %, 90 euros par mois ».",
+      "summary_simple": "Des branches ont encore des grilles sous le Smic. Les syndicats disent que les négociations avancent trop lentement, malgré la demande du gouvernement.",
+      "why": "Ces minima de branche déterminent les salaires d'embauche dans plusieurs secteurs.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : le gouvernement avait demandé aux branches de relever leurs minima inférieurs au Smic ; la CGT et la CFDT ont dénoncé la lenteur des négociations.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Marylise Léon, citée par BFMTV, sur les bagagistes du transport aérien : ils « ont obtenu 4,8 %, 90 euros par mois ».",
+          "source_id": "bfmtv",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
+          "published_at": "2026-12-01T07:40:55+01:00"
+        },
+        {
+          "outlet_id": "bfmtv",
+          "outlet": "BFMTV",
+          "language": "fr",
+          "url": "https://www.bfmtv.com/economie/economie-social/social/on-est-lucides-la-cfdt-ne-veut-ni-de-la-reforme-des-retraites-de-lfi-seduisante-mais-pas-tenable-ni-de-celle-du-rn-qui-veut-supprimer-les-criteres-de-penibilite_AV-202612010352.html",
+          "published_at": "2026-12-01T10:01:38+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "inflation-novembre-2-9-insee",
+      "category": "macro",
+      "region": "federal",
+      "importance": "important",
+      "title": "Inflation : l'Insee estime à 2,9 % sur un an la hausse des prix en novembre, après 3,4 % en octobre",
+      "summary": "franceinfo, avec l'AFP, indique que l'Insee a publié le 27 novembre une première estimation : les prix à la consommation ont ralenti à 2,9 % sur un an en novembre, après 3,4 % en octobre. Sur un mois, les prix ont baissé de 0,7 % après une hausse de 0,4 % en octobre. Le tableau de bord de l'Insee affiche le même glissement annuel de +2,9 % pour novembre 2026, publié le 27 novembre. Le Figaro consacre aussi un article à ce ralentissement, qu'il attribue notamment, en citant l'Insee, à l'énergie et aux produits manufacturés.",
+      "summary_simple": "Selon la première estimation de l'Insee, les prix ont augmenté de 2,9 % sur un an en novembre, moins vite qu'en octobre. Ils ont baissé de 0,7 % par rapport à octobre.",
+      "why": "Ce chiffre oriente le pouvoir d'achat et les revalorisations automatiques, dont celle du Smic.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "franceinfo, citant l'Insee : inflation provisoire de 2,9 % sur un an en novembre, après 3,4 % en octobre ; -0,7 % sur un mois après +0,4 %.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Tableau de bord Insee, paru le 27 novembre 2026 : prix à la consommation de novembre, +2,9 % en glissement annuel.",
+          "source_id": "insee",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/croissance/le-pib-recule-de-0-2-en-france-au-troisieme-trimestre-apres-une-revision-a-la-baisse-de-l-insee_8302671.html",
+          "published_at": "2026-11-27T08:59:19+01:00"
+        },
+        {
+          "outlet_id": "lefigaro",
+          "outlet": "Le Figaro",
+          "language": "fr",
+          "url": "https://www.lefigaro.fr/conjoncture/energie-services-produits-manufactures-l-inflation-a-ralenti-a-2-9-sur-un-an-en-novembre-annonce-l-insee-20261127",
+          "published_at": "2026-11-27T08:57:23+01:00"
+        },
+        {
+          "outlet_id": "insee",
+          "outlet": "Insee",
+          "language": "fr",
+          "url": "https://www.insee.fr/fr/statistiques/2107840"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "pib-troisieme-trimestre-recul-0-2",
+      "category": "macro",
+      "region": "federal",
+      "importance": "important",
+      "title": "Le PIB recule de 0,2 % au troisième trimestre, après une stagnation au deuxième, selon l'Insee",
+      "summary": "franceinfo, avec l'AFP, indique que le produit intérieur brut a reculé de 0,2 % au troisième trimestre 2026, après avoir stagné au deuxième trimestre, selon l'Insee (publication du 27 novembre). L'institut a revu en baisse sa première estimation, qui mesurait un recul de 0,1 % au troisième trimestre. L'acquis de croissance à la fin du troisième trimestre est de 0,1 %, « loin du taux de 0,5 % toujours prononcé » selon la formulation de franceinfo. Le tableau de bord de l'Insee affiche aussi une croissance de –0,2 % au troisième trimestre, et précise : « le PIB recule (-0,2 % après 0,0 %) ».",
+      "summary_simple": "L'économie française a reculé de 0,2 % entre juillet et septembre, après un deuxième trimestre stable. L'Insee a un peu aggravé sa première estimation.",
+      "why": "Ce chiffre nourrit le débat sur la conjoncture et sur les prévisions officielles de croissance.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "franceinfo, citant l'Insee : PIB -0,2 % au 3e trimestre après une stagnation au 2e ; première estimation de -0,1 % revue en baisse ; acquis de croissance de 0,1 %.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Insee : « Au troisième trimestre 2026, le PIB recule (-0,2 % après 0,0 %) ».",
+          "source_id": "insee",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/croissance/le-pib-recule-de-0-2-en-france-au-troisieme-trimestre-apres-une-revision-a-la-baisse-de-l-insee_8302671.html",
+          "published_at": "2026-11-27T08:59:19+01:00"
+        },
+        {
+          "outlet_id": "insee",
+          "outlet": "Insee",
+          "language": "fr",
+          "url": "https://www.insee.fr/fr/statistiques/2107840"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "chomage-troisieme-trimestre-8-2",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Chômage : 8,2 % au troisième trimestre, quasiment stable sur trois mois, en hausse de 0,4 point sur un an",
+      "summary": "Selon franceinfo, qui cite l'Insee, le taux de chômage s'établit à 8,2 % de la population active au troisième trimestre 2026, en recul de 0,1 point par rapport au trimestre précédent, mais en hausse de 0,4 point sur un an. 2,6 millions de personnes sont au chômage au sens du BIT ; leur nombre a diminué de 47 000 par rapport au trimestre précédent. Le tableau de bord de l'Insee, mis à jour le 10 novembre, affiche le même taux de 8,2 %.",
+      "summary_simple": "Le chômage reste proche de 8,2 %. Il baisse un peu sur trois mois, mais il est plus élevé qu'il y a un an. 2,6 millions de personnes sont concernées.",
+      "why": "Le taux de chômage est l'un des indicateurs suivis pour l'emploi et les comptes publics.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "franceinfo, citant l'Insee : chômage à 8,2 % au 3e trimestre, -0,1 point sur un trimestre, +0,4 point sur un an ; 2,6 millions de personnes, -47 000 sur un trimestre.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Insee, tableau de bord (10/11/2026) : taux de chômage du 3e trimestre 2026 à 8,2 %.",
+          "source_id": "insee",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/emploi/chomage/le-taux-de-chomage-en-france-reste-quasiment-stable-au-troisieme-trimestre-a-8-2-selon-l-insee_8275856.html",
+          "published_at": "2026-11-10T07:51:01+01:00"
+        },
+        {
+          "outlet_id": "insee",
+          "outlet": "Insee",
+          "language": "fr",
+          "url": "https://www.insee.fr/fr/statistiques/2107840"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "voitures-electriques-premiere-fois-tete-novembre",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "title": "En novembre, les voitures électriques ont dépassé les hybrides dans les ventes de neuves, une première",
+      "summary": "Europe 1, La Croix et Sud Ouest rapportent les chiffres de la Plateforme automobile (PFA), publiés mardi : en novembre, les électriques ont représenté 47 % des immatriculations de voitures particulières neuves, contre 40 % pour les hybrides, dans un marché en hausse de près de 13 % sur un an (150 184 immatriculations, +12,98 % par rapport à novembre 2025). Il y a un an, les hybrides pesaient 49 % et les électriques 26 %, selon Europe 1. Marie-Laure Nivot, d'AAA Data, citée par Europe 1, attribue cette dynamique à l'offre de modèles et aux incitations (prime, leasing social).",
+      "summary_simple": "Pour la première fois en France, les voitures 100 % électriques se sont vendues davantage que les hybrides en un mois. Le marché du neuf a aussi augmenté.",
+      "why": "Le mix des ventes oriente l'industrie automobile et les politiques d'incitation.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Europe 1, citant la PFA : 47 % d'électriques contre 40 % d'hybrides en novembre ; 150 184 immatriculations, +12,98 % sur un an.",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Marie-Laure Nivot (AAA Data), citée par Europe 1 : « Les voitures électriques représentent près d'un achat sur deux ».",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/economie/les-voitures-electriques-dominent-les-ventes-de-vehicules-neufs-pour-la-premiere-fois-en-france-1248466",
+          "published_at": "2026-12-01T09:28:00+01:00"
+        },
+        {
+          "outlet_id": "lacroix",
+          "outlet": "La Croix",
+          "language": "fr",
+          "url": "https://www.la-croix.com/economie/automobile-les-voitures-electriques-dominent-pour-la-premiere-fois-les-ventes-en-france-20261201",
+          "published_at": "2026-12-01T08:59:05+01:00"
+        },
+        {
+          "outlet_id": "sudouest",
+          "outlet": "Sud Ouest",
+          "language": "fr",
+          "url": "https://www.sudouest.fr/economie/auto-moto/automobile-les-ventes-de-voitures-electriques-ont-domine-le-marche-du-neuf-en-novembre-une-premiere-en-france-31738446.php",
+          "published_at": "2026-12-01T08:36:35+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "prix-reperes-gaz-hausse-5-8",
+      "category": "energie",
+      "region": "federal",
+      "importance": "important",
+      "title": "Le prix repère du gaz augmente de 5,8 % au 1er décembre, à 206,26 euros TTC par MWh",
+      "summary": "Service-Public.fr indique que le prix repère de vente de gaz de la Commission de régulation de l'énergie passe à 206,26 euros TTC par mégawattheure au 1er décembre, contre 194,90 euros en novembre, soit une hausse moyenne de 5,8 % TTC. L'estimation reprise par le site est une augmentation d'environ 16 euros TTC en moyenne sur les factures des offres indexées sur ce prix repère. Les contrats à prix fixe ne sont pas directement concernés, précise aussi Europe 1, qui attribue la hausse à la progression des prix du gaz sur les marchés internationaux.",
+      "summary_simple": "Le tarif de référence du gaz augmente de 5,8 %. Cela se voit surtout sur les contrats indexés, pas sur les contrats à prix bloqué.",
+      "why": "La hausse pèse sur les factures d'une partie des ménages dès ce mois de décembre.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Service-Public : prix repère à 206,26 € TTC/MWh contre 194,90 € en novembre, soit +5,8 % ; impact moyen estimé à 16 € TTC sur les factures indexées.",
+          "source_id": "service-public",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Europe 1 : les personnes disposant d'un contrat à prix fixe ne sont pas directement concernées.",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "service-public",
+          "outlet": "Service-Public.fr",
+          "language": "fr",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17956",
+          "published_at": "2026-11-10T00:00:00+02:00"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "heures-creuses-enedis-nouvelle-phase",
+      "category": "energie",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Enedis lance une nouvelle phase de modification des heures creuses pour 9,3 millions de clients",
+      "summary": "Enedis indique qu'à partir du 1er décembre 2026, une nouvelle phase de modification des horaires d'heures creuses concernera progressivement 9,3 millions de clients supplémentaires, jusqu'à la fin d'octobre 2027. Europe 1 précise que les foyers concernés conserveront huit heures creuses par jour, mais que les horaires pourront varier selon la saison, et que tous les ménages ne changeront pas d'horaire dès le 1er décembre. Les clients doivent être informés par leur fournisseur.",
+      "summary_simple": "Des millions de foyers vont voir changer les horaires de leurs heures creuses, de façon progressive jusqu'en octobre 2027. Ils garderont huit heures par jour.",
+      "why": "Le changement peut modifier le coût du chauffage, du ballon d'eau chaude ou de la recharge d'un véhicule.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Enedis : la nouvelle phase commence le 1er décembre 2026 et concernera progressivement 9,3 millions de clients supplémentaires, jusqu'à fin octobre 2027.",
+          "source_id": "enedis",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Europe 1 : huit heures creuses par jour sont conservées ; les horaires pourront différer selon la saison.",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "enedis",
+          "outlet": "Enedis",
+          "language": "fr",
+          "url": "https://www.enedis.fr/magazine/heures-creuses-ce-qui-change-partir-du-1er-decembre-2026"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "cyberattaques-blackout-electrique",
+      "category": "energie",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Cyberattaques : La Croix décrit comment la France se prépare à la menace d'un « black-out électrique majeur »",
+      "summary": "Dans un article daté du 30 novembre, La Croix interroge la préparation de la France face à la menace d'un « black-out électrique majeur » lié à des cyberattaques. Il s'agit d'un dossier de la rédaction, et non d'une panne en cours. Les éléments techniques détaillés restent ceux de l'article, que le présent résumé ne cherche pas à amplifier. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Un article de La Croix fait le point sur la protection du système électrique français contre des cyberattaques. Il ne décrit pas une coupure en cours.",
+      "why": "La sécurité du réseau électrique est un enjeu d'approvisionnement et de souveraineté.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La Croix, 30 novembre 2026 : article « Cyberattaques : comment la France se prépare à la menace d'un « black-out électrique majeur » ».",
+          "source_id": "lacroix",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lacroix",
+          "outlet": "La Croix",
+          "language": "fr",
+          "url": "https://www.la-croix.com/economie/cyberattaques-comment-la-france-se-prepare-a-la-menace-d-un-black-out-electrique-majeur-20261130",
+          "published_at": "2026-11-30T17:33:43+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "hopital-digne-suppressions-postes",
+      "category": "sante",
+      "region": "alpes-de-haute-provence",
+      "importance": "standard",
+      "title": "Digne-les-Bains : un projet de 29 suppressions de postes à l'hôpital, grève à l'appel de la CGT",
+      "summary": "France 3 Provence-Alpes indique que le centre hospitalier de Digne-les-Bains fait face à un projet de 29 suppressions de postes supplémentaires dès le 1er janvier 2027, que la direction justifie par un plan d'économies réclamé par l'agence régionale de santé, selon des informations attribuées au Dauphiné Libéré. Un préavis de grève illimité a été déposé depuis le 26 novembre. Outre le rassemblement intersyndical de 11 heures, une mobilisation spécifique est prévue à 14 heures à l'appel de la CGT. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "L'hôpital de Digne envisage 29 suppressions de postes en 2027. Les syndicats sont en grève et manifestent ce mardi.",
+      "why": "Le projet concerne l'offre de soins dans un département déjà peu densément doté.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3, d'après des informations du Dauphiné Libéré : la direction voudrait supprimer 29 postes supplémentaires dès le 1er janvier 2027, dans le cadre d'un plan d'économies réclamé par l'ARS.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "France 3 : un préavis de grève illimité a été déposé depuis le 26 novembre ; un rassemblement CGT est prévu mardi à 14 heures.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/greve-et-manifestations-du-1er-decembre-a-quoi-faut-il-s-attendre-a-marseille-avignon-gap-ou-digne-les-bains-3458702.html",
+          "published_at": "2026-11-30T19:35:51+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "grippe-pays-de-la-loire-pre-epidemie",
+      "category": "sante",
+      "region": "pays-de-la-loire",
+      "importance": "standard",
+      "title": "Grippe : les Pays de la Loire en situation de pré-épidémie, consultations en forte hausse",
+      "summary": "France 3 Pays de la Loire indique que la région est en situation de pré-épidémie de grippe, avec des consultations en forte hausse à la fin du mois de novembre. L'article a été publié le 28 novembre. Le présent résumé s'en tient à ce constat régional et n'étend pas la situation au reste du pays, faute de chiffrage national vérifié dans les pages ouvertes pour cette édition. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Dans les Pays de la Loire, les consultations pour grippe ont nettement augmenté. La région est décrite en pré-épidémie par France 3.",
+      "why": "Le stade de pré-épidémie oriente l'organisation des cabinets et des hôpitaux locaux.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : les Pays de la Loire sont en situation de pré-épidémie de grippe, avec des consultations en forte hausse fin novembre.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/grippe-les-pays-de-la-loire-en-situation-de-pre-epidemie-les-consultations-en-forte-hausse-fin-novembre-3457517.html",
+          "published_at": "2026-11-28T10:47:05+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "fauteuils-roulants-remboursement-un-an",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Fauteuils roulants 100 % remboursés : un an après, La Croix interroge si la promesse est tenue",
+      "summary": "La Croix publie, daté du 1er décembre dans le flux mais avec une indication de mise en ligne au 30 novembre, un article intitulé « Fauteuils roulants 100 % remboursés : un an après, la promesse est-elle tenue ? ». Il s'agit d'un bilan journalistique de la mesure de remboursement, et non d'un nouveau décret. Les conclusions détaillées restent celles de l'article. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "La Croix fait le bilan, un an après, de la promesse d'un remboursement intégral des fauteuils roulants.",
+      "why": "La mesure concerne l'accès aux aides techniques pour les personnes en situation de handicap.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La Croix publie un bilan intitulé « Fauteuils roulants 100 % remboursés : un an après, la promesse est-elle tenue ? ».",
+          "source_id": "lacroix",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lacroix",
+          "outlet": "La Croix",
+          "language": "fr",
+          "url": "https://www.la-croix.com/sante/fauteuils-roulants-100-rembourses-un-an-apres-la-promesse-est-elle-tenue-20261130",
+          "published_at": "2026-12-01T06:30:05+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "fete-des-lumieres-lyon-securite",
+      "category": "regions",
+      "region": "rhone",
+      "importance": "standard",
+      "title": "Fête des Lumières à Lyon : deux millions de visiteurs attendus, dispositif de sécurité renforcé",
+      "summary": "France 3 Auvergne-Rhône-Alpes rapporte que près de deux millions de personnes sont attendues pour la Fête des Lumières, du 5 au 8 décembre, et que le préfet et la Ville de Lyon présentent un dispositif de sécurité « adapté ». Le Progrès décrit de son côté comment circuler en tram et métro pendant les festivités. Les deux articles ne chiffrent pas ici, dans les titres contrôlés, le détail du nombre d'agents ; le présent résumé s'en tient aux éléments explicitement repris par ces rédactions dans les pages ouvertes.",
+      "summary_simple": "La Fête des Lumières commence samedi à Lyon, avec un afflux attendu de l'ordre de deux millions de visites et un dispositif de sécurité renforcé. Des changements de circulation sont prévus.",
+      "why": "L'événement concentre un très grand nombre de visiteurs dans le centre de Lyon pendant quatre jours.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : deux millions de personnes attendues ; la Fête des Lumières nécessite, selon le titre, « une réponse adaptée » en matière de sécurité.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le Progrès, 1er décembre : article pratique sur la circulation en tram et métro pendant la Fête des Lumières 2026.",
+          "source_id": "leprogres",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/la-fete-des-lumieres-sous-haute-securite-deux-millions-de-personnes-attendues-ca-necessite-une-reponse-adaptee-3458372.html",
+          "published_at": "2026-12-01T06:00:12+01:00"
+        },
+        {
+          "outlet_id": "leprogres",
+          "outlet": "Le Progrès",
+          "language": "fr",
+          "url": "https://www.leprogres.fr/transport/2026/12/01/fete-des-lumieres-2026-tram-metro-comment-circuler-en-transports-en-commun-pendant-les-festivites",
+          "published_at": "2026-12-01T05:00:00Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "manifestations-paca-1er-decembre",
+      "category": "regions",
+      "region": "provence-alpes-cote-dazur",
+      "importance": "standard",
+      "title": "Manifestations du 1er décembre à Marseille, Avignon, Toulon, Gap et Digne",
+      "summary": "France 3 Provence-Alpes détaille les cortèges prévus : à Marseille, départ à 10 h 30 des Réformés vers la porte d'Aix ; à Avignon, à 10 h 30 du cours Jean-Jaurès vers le Palais des papes ; à Toulon, à 10 heures devant la Bourse du travail ; à Gap, à 10 heures sur l'esplanade Desmichels, avec un itinéraire rapporté d'après le Dauphiné Libéré ; à Digne, à 11 heures, place du Général-de-Gaulle, sur fond de tension à l'hôpital. L'appel local relais l'intersyndicale nationale. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Plusieurs villes de Provence-Alpes-Côte d'Azur ont un cortège ce mardi matin, avec des horaires et des lieux précis annoncés par France 3.",
+      "why": "Le calendrier local permet d'anticiper les coupures de circulation et l'ampleur de la mobilisation.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : à Marseille, le cortège doit s'élancer à 10 h 30 des Réformés en direction de la porte d'Aix.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "France 3 : rassemblements également annoncés à Avignon, Toulon, Gap et Digne-les-Bains.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/greve-et-manifestations-du-1er-decembre-a-quoi-faut-il-s-attendre-a-marseille-avignon-gap-ou-digne-les-bains-3458702.html",
+          "published_at": "2026-11-30T19:35:51+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "nantes-naolib-perturbations-1er-decembre",
+      "category": "regions",
+      "region": "loire-atlantique",
+      "importance": "standard",
+      "title": "Nantes : Naolib annonce des coupures de tram et de busway l'après-midi du 1er décembre",
+      "summary": "France 3 Pays de la Loire indique que Naolib annonce des perturbations sur le réseau nantais de 14 heures à 17 h 30. La ligne 1 du tramway doit être coupée dès 13 h 30 entre Commerce et Duchesse Anne, la ligne 2 ne doit pas circuler entre 50 Otages et Pont Rousseau, la ligne 3 doit être interrompue entre Bretagne et Hôtel Dieu, et la ligne 4 du busway ne doit pas circuler entre Foch Cathédrale et Cité des Congrès dès 13 h 30. Du côté des trains, la rédaction reprend l'absence de préavis rapportée au niveau national. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "À Nantes, plusieurs lignes de tram et le busway doivent être interrompus par tronçons mardi après-midi, selon l'exploitant du réseau.",
+      "why": "Les coupures concernent les déplacements du quotidien dans la métropole.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : Naolib annonce des perturbations de 14 h à 17 h 30, avec des coupures dès 13 h 30 sur les lignes de tram 1, 2 et 3 et sur le busway ligne 4, selon des tronçons précisés par la rédaction.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/mobilisation-du-1er-decembre-manifestations-transports-en-commun-trains-a-quoi-s-attendre-en-pays-de-la-loire-3458204.html",
+          "published_at": "2026-11-30T10:43:31+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "stationnement-paris-visiteurs-ve",
+      "category": "regions",
+      "region": "paris",
+      "importance": "standard",
+      "title": "Stationnement à Paris : les visiteurs paieront plus à partir d'avril, fin de la gratuité pour les voitures électriques",
+      "summary": "France 3 Paris Île-de-France indique que le stationnement des visiteurs à Paris augmentera à partir d'avril, et que la gratuité pour les voitures électriques prendra fin. Un interlocuteur, cité dans le titre, déclare que la mesure « traduit une haine de la voiture, au mépris des personnes qui sont dedans ». Les montants exacts ne sont pas reproduits ici faute d'avoir isolé, dans la page, un tableau officiel complet au moment de la rédaction. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "À Paris, le stationnement des visiteurs doit augmenter en avril et les voitures électriques ne seront plus gratuites, selon France 3.",
+      "why": "La réforme change le coût d'accès en voiture à la capitale, y compris pour les véhicules électriques.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : à partir d'avril, les visiteurs paieront plus cher le stationnement à Paris et la gratuité pour les voitures électriques prendra fin.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/stationnement-a-paris-les-visiteurs-paieront-plus-a-partir-d-avril-et-fin-de-la-gratuite-pour-les-voitures-electriques-3458429.html",
+          "published_at": "2026-11-30T17:06:01+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "mayotte-sans-plomb-sous-deux-euros",
+      "category": "regions",
+      "region": "mayotte",
+      "importance": "standard",
+      "title": "À Mayotte, le prix du sans-plomb passe sous les deux euros au 1er décembre",
+      "summary": "Le Journal de Mayotte indique que le prix du sans-plomb passe sous les deux euros à compter du 1er décembre 2026. L'article a été publié le 30 novembre. Le présent résumé n'ajoute pas de comparaison nationale, le prix des carburants dans l'île suivant des règles de plafonnement distinctes, qui ne sont pas détaillées ici au-delà de ce que le titre et la date de l'article établissent. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le sans-plomb redescend sous les deux euros à Mayotte à partir de ce 1er décembre, selon la presse locale.",
+      "why": "Le prix des carburants pèse fortement sur le coût de la vie dans l'île.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le Journal de Mayotte : le prix du sans-plomb passe sous les deux euros à compter du 1er décembre 2026.",
+          "source_id": "journaldemayotte",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "journaldemayotte",
+          "outlet": "Le Journal de Mayotte",
+          "language": "fr",
+          "url": "https://lejournaldemayotte.yt/articles/a-mayotte-le-prix-du-sans-plomb-passe-sous-les-deux-euros-a-compter-du-1er-decembre-2026",
+          "published_at": "2026-11-30T15:07:00+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "mayotte-prefet-violences",
+      "category": "regions",
+      "region": "mayotte",
+      "importance": "standard",
+      "title": "Mayotte : le préfet Frédéric Poisot s'exprime face à la montée des violences",
+      "summary": "Le Journal de Mayotte titre, le 1er décembre, que le préfet Frédéric Poisot « sort du silence » face à la montée des violences dans le département. Les propos précis du préfet restent ceux de l'article ; ils ne sont pas reconstitués ici au-delà de l'annonce de cette prise de parole publique. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le préfet de Mayotte s'exprime publiquement sur la hausse des violences, selon le journal local.",
+      "why": "La sécurité est un enjeu quotidien pour les habitants de Mayotte.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le Journal de Mayotte : le préfet Frédéric Poisot s'exprime publiquement face à la montée des violences à Mayotte.",
+          "source_id": "journaldemayotte",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "journaldemayotte",
+          "outlet": "Le Journal de Mayotte",
+          "language": "fr",
+          "url": "https://lejournaldemayotte.yt/articles/face-a-la-montee-des-violences-a-mayotte-le-prefet-de-mayotte-frederic-poisot-sort-du-silence",
+          "published_at": "2026-12-01T02:30:00+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "mayotte-engagements-quartiers-2030",
+      "category": "regions",
+      "region": "mayotte",
+      "importance": "standard",
+      "title": "Les 17 communes de Mayotte entrent dans le dispositif « Engagements Quartiers 2030 »",
+      "summary": "Le Journal de Mayotte indique que les 17 communes de l'île entrent dans le dispositif « Engagements Quartiers 2030 ». Mayotte Hebdo précise que l'État, les communes et leurs partenaires ont signé, le lundi 30 novembre, les contrats de ville « Engagements Quartiers 2030 », soit 16 contrats couvrant les 17 communes, et que le préfet Frédéric Poisot appelle à des engagements concrets et durables.",
+      "summary_simple": "Toutes les communes de Mayotte sont désormais dans le dispositif Engagements Quartiers 2030, selon la presse locale.",
+      "why": "Le programme peut conditionner des crédits et des projets locaux.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le Journal de Mayotte : les 17 communes de Mayotte entrent dans le dispositif « Engagements Quartiers 2030 ».",
+          "source_id": "journaldemayotte",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Mayotte Hebdo : 16 contrats de ville « Engagements Quartiers 2030 » couvrant les 17 communes ont été signés le 30 novembre ; le préfet Frédéric Poisot appelle à des engagements concrets.",
+          "source_id": "mayottehebdo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "journaldemayotte",
+          "outlet": "Le Journal de Mayotte",
+          "language": "fr",
+          "url": "https://lejournaldemayotte.yt/articles/a-mayotte-les-17-communes-entrent-dans-le-dispositif-engagements-quartiers-2030",
+          "published_at": "2026-12-01T01:45:00+00:00"
+        },
+        {
+          "outlet_id": "mayottehebdo",
+          "outlet": "Mayotte Hebdo",
+          "language": "fr",
+          "url": "https://www.mayottehebdo.com/actualite/societe/on-nest-pas-juste-ici-pour-une-reunion-le-prefet-veut-des-resultats-concrets-pour-les-nouveaux-contrats-de-ville-2030/",
+          "published_at": "2026-12-01T09:48:44+03:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "leon-marchand-mondiaux-petit-bassin-pekin",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Natation : Léon Marchand est à Pékin pour les championnats du monde en petit bassin",
+      "summary": "20 Minutes consacre un article au déplacement de Léon Marchand aux Mondiaux en petit bassin, à Pékin, en évoquant la piscine et les rivaux qu'il doit affronter. Europe 1 publie de son côté le programme du nageur français à Pékin pour ces championnats du monde. Il s'agit d'une compétition internationale avec un angle français direct, le nageur représentant la France.",
+      "summary_simple": "Le nageur français participe aux championnats du monde en petit bassin, organisés à Pékin.",
+      "why": "Léon Marchand est l'une des têtes d'affiche de l'équipe de France de natation.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes, 1er décembre : Léon Marchand est à Pékin pour les Mondiaux en petit bassin.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/sport/natation/4266924-20261201-piscine-mythique-nouveaux-rivaux-mater-pourquoi-faut-suivre-leon-marchand-mondiaux-petit-bassin",
+          "published_at": "2026-12-01T04:32:36.901Z"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/sport/mondiaux-de-natation-en-petit-bassin-le-programme-de-leon-marchand-a-pekin-1248019",
+          "published_at": "2026-11-30T18:06:16+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "coupe-de-france-tirage-32es",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Coupe de France : un tirage des 32es de finale jugé favorable aux clubs de l'élite",
+      "summary": "Europe 1 indique que le tirage au sort des 32es de finale de la Coupe de France est « favorable pour les clubs de l'élite ». franceinfo décrit le même tirage : le PSG affronte les amateurs de Saint-Pierre-de-Milizac, club de National 2, et un choc de Ligue 1 oppose Nice à Toulouse.",
+      "summary_simple": "Le tirage des 32es de finale de la Coupe de France est connu. Europe 1 le juge favorable aux clubs professionnels de l'élite.",
+      "why": "Ces affiches déterminent le calendrier de janvier pour de nombreux clubs, y compris amateurs.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Europe 1, 30 novembre : « Coupe de France : tirage au sort favorable pour les clubs de l'élite en 32es de finale ».",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/sport/coupe-de-france-tirage-au-sort-favorable-pour-les-clubs-de-lelite-en-32es-de-finale-1248130",
+          "published_at": "2026-11-30T22:25:00+01:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/sports/foot/le-psg-contre-une-equipe-de-n2-choc-de-ligue-1-entre-nice-et-toulouse-decouvrez-le-tirage-au-sort-des-32es-de-finale-de-la-coupe-de-france_8307486.html",
+          "published_at": "2026-11-30T20:58:01+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "ladies-open-calvi-circuit-secondaire",
+      "category": "sport",
+      "region": "haute-corse",
+      "importance": "standard",
+      "title": "Tennis : le Ladies Open de Calvi promu dans la meilleure catégorie du circuit secondaire",
+      "summary": "France 3 Corse indique que le Ladies Open de Calvi est promu dans la meilleure catégorie du circuit secondaire et que « les joueuses sont au cœur des discussions ». L'article, daté du 30 novembre, décrit les défis de cette promotion pour le tournoi haut-corse. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le tournoi féminin de Calvi monte d'un cran sur le circuit secondaire. L'organisation doit s'adapter, selon France 3.",
+      "why": "La promotion change le niveau des joueuses attendues et l'économie du tournoi en Haute-Corse.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : le Ladies Open de Calvi est promu dans la meilleure catégorie du circuit secondaire de tennis.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/corse/haute-corse/calvi/les-joueuses-sont-au-c-ur-des-discussions-les-defis-du-ladies-open-calvi-promu-dans-la-meilleure-categorie-du-circuit-secondaire-de-tennis-3458474.html",
+          "published_at": "2026-11-30T18:00:02+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "prime-de-noel-15-decembre",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "title": "La prime de Noël sera versée à partir du 15 décembre aux bénéficiaires du RSA, de l'ASS et de l'AER",
+      "summary": "Europe 1 indique que la prime de Noël sera versée à partir du 15 décembre, notamment aux bénéficiaires du revenu de solidarité active, de l'allocation de solidarité spécifique et de l'allocation équivalent retraite. franceinfo confirme un versement automatique dès le 15 décembre aux bénéficiaires du RSA, de l'ASS ou de l'AER, et précise que les personnes dont les droits commencent en décembre recevront la prime en janvier 2027.",
+      "summary_simple": "Une aide de fin d'année arrive à partir du 15 décembre pour certaines allocations, sans dossier à déposer si les droits sont déjà ouverts.",
+      "why": "Le calendrier de versement concerne directement les ménages les plus modestes.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Europe 1 : versement à partir du 15 décembre pour les bénéficiaires du RSA, de l'ASS et de l'AER, en principe automatique.",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Europe 1 : les bénéficiaires dont les droits commencent en décembre recevront la prime en janvier 2027.",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/revalorisation-du-smic-hausse-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre_8305683.html",
+          "published_at": "2026-11-30T05:56:56+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "velos-tgv-inoui-nouvelles-regles-13-decembre",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "title": "À partir du 13 décembre, fatbikes et certains vélos ne seront plus admis dans les TGV INOUI et Intercités",
+      "summary": "Europe 1 indique qu'à partir du 13 décembre, les conditions de transport des vélos à bord des TGV INOUI et des trains Intercités évoluent. Ne seront plus autorisés : les fatbikes (pneus larges), les vélos à plus de deux roues, les vélos de plus de 185 cm de long ou dont la largeur des pneus dépasse 6 cm, ainsi que les gyropodes et les hoverboards. franceinfo retient les mêmes interdictions à compter du 13 décembre, sous peine d'une amende de 50 euros, et précise que les vélos classiques restent autorisés.",
+      "summary_simple": "Certaines catégories de vélos, notamment les fatbikes, seront interdites dans les TGV INOUI et les Intercités à partir du 13 décembre. Les vélos classiques restent acceptés selon les règles de la SNCF.",
+      "why": "La règle change concrètement les bagages autorisés dans les trains grandes lignes.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Europe 1 : à compter du 13 décembre, fatbikes, vélos à plus de deux roues, vélos de plus de 185 cm ou à pneus de plus de 6 cm, gyropodes et hoverboards ne seront plus autorisés à bord des TGV INOUI et Intercités.",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/revalorisation-du-smic-hausse-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre_8305683.html",
+          "published_at": "2026-11-30T05:56:56+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "produits-alimentaires-hausses-de-prix",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "title": "20 Minutes interroge quels produits alimentaires vont le plus augmenter",
+      "summary": "20 Minutes publie le 1er décembre un article intitulé « Quels sont les produits alimentaires qui vont le plus augmenter ? ». Il s'agit d'un dossier de la rédaction sur les prix alimentaires, dans un contexte d'inflation encore élevée. Les listes précises de produits et les pourcentages restent ceux de l'article, afin de ne pas les reconstituer de mémoire. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Un article de 20 Minutes fait le point sur les aliments dont les prix sont attendus en plus forte hausse.",
+      "why": "L'alimentation pèse particulièrement sur le budget des ménages modestes.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes, 1er décembre : article « Quels sont les produits alimentaires qui vont le plus augmenter ? ».",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/economie/4266902-20261201-produits-alimentaires-vont-plus-augmenter",
+          "published_at": "2026-12-01T07:30:50.339Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "cite-imperiale-martinetti-lindon-ajaccio",
+      "category": "culture",
+      "region": "corse-du-sud",
+      "importance": "standard",
+      "title": "Cinéma : Toussaint Martinetti tourne « La Cité impériale » à Ajaccio, avec Vincent Lindon",
+      "summary": "France 3 Corse annonce que Toussaint Martinetti réalise son premier long-métrage, « La Cité impériale », avec Vincent Lindon, à Ajaccio. L'article est daté du 30 novembre. Il s'agit d'une information culturelle tournée dans le département de Corse-du-Sud. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Un premier long-métrage se tourne à Ajaccio, avec Vincent Lindon à l'affiche, selon France 3 Corse.",
+      "why": "Le tournage mobilise des équipes et des décors dans la préfecture de la Corse-du-Sud.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : Toussaint Martinetti réalise son premier long-métrage, « La Cité impériale », avec Vincent Lindon, à Ajaccio.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/la-cite-imperiale-toussaint-martinetti-realise-son-premier-long-metrage-avec-vincent-lindon-a-ajaccio-3458138.html",
+          "published_at": "2026-11-30T09:18:35+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "fete-des-lumieres-rendez-vous-culturel",
+      "category": "culture",
+      "region": "rhone",
+      "importance": "standard",
+      "title": "La 27e Fête des Lumières de Lyon, rendez-vous culturel du 5 au 8 décembre",
+      "summary": "Outre le volet sécurité traité par ailleurs, France 3 et Le Progrès présentent la Fête des Lumières comme le rendez-vous culturel majeur de la semaine à Lyon, prévu du 5 au 8 décembre, avec un très fort afflux de visiteurs. Le présent article d'édition le range dans la rubrique culture, distinct du sujet « régions » sur le dispositif de sécurité et les transports.",
+      "summary_simple": "La Fête des Lumières commence samedi. C'est l'un des principaux événements culturels de l'année à Lyon.",
+      "why": "L'événement structure l'agenda culturel et touristique de la métropole.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 présente la Fête des Lumières comme un rendez-vous accueillant un afflux de visiteurs de l'ordre de deux millions de personnes, du 5 au 8 décembre.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/la-fete-des-lumieres-sous-haute-securite-deux-millions-de-personnes-attendues-ca-necessite-une-reponse-adaptee-3458372.html",
+          "published_at": "2026-12-01T06:00:12+01:00"
+        },
+        {
+          "outlet_id": "leprogres",
+          "outlet": "Le Progrès",
+          "language": "fr",
+          "url": "https://www.leprogres.fr/transport/2026/12/01/fete-des-lumieres-2026-tram-metro-comment-circuler-en-transports-en-commun-pendant-les-festivites",
+          "published_at": "2026-12-01T05:00:00Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "cac40-cloture-30-novembre",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le CAC 40 a clôturé lundi à 8 150,11 points, en léger repli par rapport au vendredi 27 novembre",
+      "summary": "Selon les historiques de Yahoo Finance et d'Investing.com, le CAC 40 a terminé la séance du lundi 30 novembre 2026 à 8 150,11 points, après un plus haut à 8 205,96 et un plus bas à 8 149,80, pour une ouverture à 8 189,75. La clôture du vendredi 27 novembre s'établissait à 8 156,09 points, soit un repli d'environ 0,07 % entre les deux séances. Ces cours sont des données de marché, pas un conseil d'investissement.",
+      "summary_simple": "Lundi, la Bourse de Paris a fini très légèrement en baisse, un peu au-dessus de 8 150 points, après avoir dépassé 8 200 points en séance.",
+      "why": "L'indice de référence de la cote parisienne sert de repère aux épargnants et aux entreprises du CAC 40.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Yahoo Finance : clôture du 30 novembre à 8 150,11 (ouverture 8 189,75, plus haut 8 205,96, plus bas 8 149,80) ; clôture du 27 novembre à 8 156,09.",
+          "source_id": "yahoo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Investing.com reprend également la clôture de 8 150,11 points.",
+          "source_id": "investing",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "yahoo",
+          "outlet": "Yahoo Finance",
+          "language": "fr",
+          "url": "https://fr.finance.yahoo.com/quote/%5EFCHI/history/"
+        },
+        {
+          "outlet_id": "investing",
+          "outlet": "Investing.com",
+          "language": "fr",
+          "url": "https://fr.investing.com/indices/france-40"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "cac40-seance-1er-decembre-matin",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Mardi matin, le CAC 40 évoluait au-dessus de sa clôture de lundi, autour de 8 180 points",
+      "summary": "Les flux de marché consultés en matinée du mardi 1er décembre montrent une séance ouverte en hausse par rapport à la clôture de 8 150,11 points. Yahoo Finance affichait une ouverture à 8 205,28 points et un dernier cours relevé à 8 189,64 points au moment de l'interrogation de l'API ; Investing.com affichait un dernier cours de l'ordre de 8 183,55 points. Les deux sources divergent légèrement sur le tick en temps réel, ce qui est habituel en séance. Ce ne sont pas des cours de clôture.",
+      "summary_simple": "Mardi matin, l'indice parisien était en hausse par rapport à la veille, un peu au-dessus de 8 180 points, avec de petits écarts selon les fournisseurs de cours.",
+      "why": "Le début de séance donne un premier aperçu, encore provisoire, de la journée de cote.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Yahoo Finance, données de séance du 1er décembre : ouverture 8 205,28 ; dernier cours relevé 8 189,64 au moment de l'extraction.",
+          "source_id": "yahoo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Investing.com, au même moment de la matinée : dernier cours relevé de l'ordre de 8 183,55 points.",
+          "source_id": "investing",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "yahoo",
+          "outlet": "Yahoo Finance",
+          "language": "fr",
+          "url": "https://fr.finance.yahoo.com/quote/%5EFCHI/history/"
+        },
+        {
+          "outlet_id": "investing",
+          "outlet": "Investing.com",
+          "language": "fr",
+          "url": "https://fr.investing.com/indices/france-40"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "gaz-marches-internationaux-et-prix-reperes",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "title": "La hausse du prix repère du gaz est liée, selon Europe 1, aux marchés internationaux",
+      "summary": "Europe 1 attribue la hausse de 5,8 % du prix repère du gaz, au 1er décembre, « notamment » à « la progression des prix du gaz sur les marchés internationaux ». Service-Public.fr confirme le nouveau niveau du prix repère fixé par la CRE (206,26 euros TTC/MWh). Le présent sujet isole cet angle matières premières, distinct de l'annonce tarifaire grand public traitée dans la rubrique énergie. Aucun cours spot chiffré n'est ajouté ici, faute d'un relevé de clôture de contrat gazier clairement isolé dans les pages ouvertes.",
+      "summary_simple": "Le tarif de référence du gaz pour les ménages suit, en partie, la hausse observée sur les marchés internationaux, selon Europe 1.",
+      "why": "Le lien entre les marchés de gros et le prix repère explique une partie de la facture des ménages.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Europe 1 : la hausse du prix repère « s'explique notamment par la progression des prix du gaz sur les marchés internationaux ».",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Service-Public : le prix repère passe à 206,26 € TTC/MWh au 1er décembre.",
+          "source_id": "service-public",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        },
+        {
+          "outlet_id": "service-public",
+          "outlet": "Service-Public.fr",
+          "language": "fr",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17956",
+          "published_at": "2026-11-10T00:00:00+02:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "carburant-mayotte-matieres",
+      "category": "matieres",
+      "region": "mayotte",
+      "importance": "standard",
+      "title": "Carburants à Mayotte : le sans-plomb repasse sous les deux euros le litre",
+      "summary": "Le Journal de Mayotte annonce que le prix du sans-plomb passe sous les deux euros à compter du 1er décembre 2026. Ce sujet, distinct de l'angle « régions », retient le fait de prix d'un produit pétrolier administré localement. Le journal ne fournit pas, dans le seul titre contrôlé, le prix exact au centime ; aucun chiffre plus précis n'est inventé ici. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le litre de sans-plomb redescend sous les deux euros à Mayotte à partir de ce 1er décembre, selon la presse locale.",
+      "why": "Le prix à la pompe est un indicateur très suivi du coût de l'énergie importée dans l'île.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le Journal de Mayotte : le sans-plomb passe sous les deux euros à compter du 1er décembre 2026.",
+          "source_id": "journaldemayotte",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "journaldemayotte",
+          "outlet": "Le Journal de Mayotte",
+          "language": "fr",
+          "url": "https://lejournaldemayotte.yt/articles/a-mayotte-le-prix-du-sans-plomb-passe-sous-les-deux-euros-a-compter-du-1er-decembre-2026",
+          "published_at": "2026-11-30T15:07:00+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source"
+    },
+    {
+      "id": "decret-smic-entree-en-vigueur",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le décret du 25 novembre portant relèvement du Smic entre en vigueur le 1er décembre",
+      "summary": "Service-Public.fr rappelle que la revalorisation de 1,6 % résulte d'une décision d'anticiper la formule annuelle, formalisée par un décret du 25 novembre 2026. Le site détaille les nouveaux montants applicables à compter du 1er décembre, y compris le minimum garanti et le montant distinct à Mayotte. Légifrance publie le décret n° 2026-1082, mais la page a renvoyé un 403 depuis la box au moment du contrôle ; le résumé s'appuie donc sur le relais officiel de Service-Public.fr et sur Europe 1, sans inventer d'articles du décret non lus.",
+      "summary_simple": "C'est un décret du 25 novembre qui fait entrer en vigueur, dès aujourd'hui, la nouvelle valeur du Smic. Un montant différent s'applique à Mayotte.",
+      "why": "L'entrée en vigueur d'un décret change immédiatement le salaire minimum légal.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Service-Public : comme l'indique un décret du 25 novembre, le Smic est revalorisé au 1er décembre 2026 de 1,6 %.",
+          "source_id": "service-public",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Service-Public : le minimum légal applicable en métropole et dans la plupart des outre-mer est de 12,51 € bruts de l'heure.",
+          "source_id": "service-public",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "service-public",
+          "outlet": "Service-Public.fr",
+          "language": "fr",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008",
+          "published_at": "2026-11-26T00:00:00+02:00"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "regles-velos-trains-mesure-reglementaire",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Règles de transport des vélos dans les trains : un changement annoncé pour le 13 décembre",
+      "summary": "Europe 1 décrit un changement de règles, à compter du 13 décembre, pour l'embarquement des vélos dans les TGV INOUI et les Intercités (exclusion des fatbikes, des vélos à plus de deux roues, des engins trop longs ou à pneus trop larges, des gyropodes et hoverboards). franceinfo confirme ces interdictions à la même date. Ce sujet le range dans la rubrique des normes, distinct du rappel pratique publié en société.",
+      "summary_simple": "Une nouvelle règle de transport, annoncée pour le 13 décembre, restreint les types de vélos acceptés dans certains trains grandes lignes.",
+      "why": "Il s'agit d'une norme applicable aux voyageurs, pas seulement d'une information pratique.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Europe 1 : à partir du 13 décembre, plusieurs catégories d'engins (fatbikes, vélos à plus de deux roues, vélos de plus de 185 cm ou à pneus de plus de 6 cm, gyropodes, hoverboards) ne seront plus autorisées à bord des TGV INOUI et Intercités.",
+          "source_id": "europe1",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929",
+          "published_at": "2026-12-01T05:00:00+01:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/revalorisation-du-smic-hausse-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre_8305683.html",
+          "published_at": "2026-11-30T05:56:56+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "lyceens-etudiants-journee-du-1er-decembre",
+      "category": "education",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Lycéens et étudiants appelés à rejoindre la journée du 1er décembre",
+      "summary": "franceinfo indique que des lycéens restent mobilisés et cite Alice de Brito, vice-présidente de l'UNEF, auprès de l'AFP : « La jeunesse sera massivement dans la rue ». L'Interfac Île-de-France, présentée comme l'assemblée générale des étudiants des facultés franciliennes, a également appelé à participer à cette journée d'action, selon la même rédaction. Midi Libre reprend la déclaration d'Alice de Brito et précise que l'UNEF participera aux côtés de l'intersyndicale de la jeunesse (UNEF, Union syndicale lycéenne, Fage et Union étudiante), ainsi que l'appel de l'Interfac Île-de-France.",
+      "summary_simple": "Des organisations lycéennes et étudiantes appellent à manifester ce mardi, en plus de la grève des enseignants.",
+      "why": "La participation des jeunes élargit le mouvement au-delà de la seule fonction publique.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Alice de Brito, vice-présidente de l'UNEF, auprès de l'AFP, citée par franceinfo et Midi Libre : « La jeunesse sera massivement dans la rue ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Midi Libre : l'UNEF participera aux côtés de l'intersyndicale de la jeunesse (UNEF, USL, Fage et Union étudiante) ; l'Interfac Île-de-France a aussi appelé à cette journée.",
+          "source_id": "midilibre",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
+          "published_at": "2026-12-01T07:40:55+01:00"
+        },
+        {
+          "outlet_id": "midilibre",
+          "outlet": "Midi Libre",
+          "language": "fr",
+          "url": "https://www.midilibre.fr/2026/11/30/manifestations-du-1er-decembre-jeunesse-dans-la-rue-transports-perturbes-cantines-fermees-a-quoi-faut-il-sattendre-ce-mardi-13679258.php",
+          "published_at": "2026-11-30T19:00:04+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    },
+    {
+      "id": "huit-syndicats-fonction-publique-appel",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Huit organisations portent l'appel à la grève dans la fonction publique",
+      "summary": "France 3 Provence-Alpes indique qu'au niveau national, huit organisations portent l'appel à la grève dans la fonction publique : la CGT, FO, la CFDT, l'UNSA, la FSU, Solidaires, la CFE-CGC et la FA-FP. La CFDT et la CGT appellent aussi les salariés du privé, précise la même rédaction, ce que confirme le direct de franceinfo.",
+      "summary_simple": "L'appel dans le public est porté par huit syndicats. Deux d'entre eux, la CGT et la CFDT, demandent aussi au privé de se joindre au mouvement.",
+      "why": "La composition de l'intersyndicale indique le périmètre du mouvement.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "France 3 : huit organisations portent l'appel dans la fonction publique : CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC et FA-FP.",
+          "source_id": "france3",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "France 3 et franceinfo : la CFDT et la CGT appellent aussi les salariés du privé.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-01T12:01:37+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/greve-et-manifestations-du-1er-decembre-a-quoi-faut-il-s-attendre-a-marseille-avignon-gap-ou-digne-les-bains-3458702.html",
+          "published_at": "2026-11-30T19:35:51+01:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
+          "published_at": "2026-12-01T07:40:55+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked"
+    }
+  ],
+  "laws": [],
+  "key_figures": [
+    {
+      "id": "serie-inflation",
+      "title": "Inflation (glissement annuel des prix à la consommation)",
+      "unit": "%",
+      "source": "Insee, via franceinfo (estimation provisoire de novembre)",
+      "source_url": "https://www.franceinfo.fr/economie/croissance/le-pib-recule-de-0-2-en-france-au-troisieme-trimestre-apres-une-revision-a-la-baisse-de-l-insee_8302671.html",
+      "series": [
+        {
+          "period": "2026-10",
+          "value": 3.4
+        },
+        {
+          "period": "2026-11",
+          "value": 2.9
+        }
+      ]
+    },
+    {
+      "id": "serie-chomage",
+      "title": "Taux de chômage au sens du BIT",
+      "unit": "%",
+      "source": "Insee, via franceinfo",
+      "source_url": "https://www.franceinfo.fr/economie/emploi/chomage/le-taux-de-chomage-en-france-reste-quasiment-stable-au-troisieme-trimestre-a-8-2-selon-l-insee_8275856.html",
+      "series": [
+        {
+          "period": "2026-T2",
+          "value": 8.3
+        },
+        {
+          "period": "2026-T3",
+          "value": 8.2
+        }
+      ]
+    },
+    {
+      "id": "serie-pib",
+      "title": "Variation trimestrielle du PIB",
+      "unit": "%",
+      "source": "Insee, via franceinfo",
+      "source_url": "https://www.franceinfo.fr/economie/croissance/le-pib-recule-de-0-2-en-france-au-troisieme-trimestre-apres-une-revision-a-la-baisse-de-l-insee_8302671.html",
+      "series": [
+        {
+          "period": "2026-T2",
+          "value": 0.0
+        },
+        {
+          "period": "2026-T3",
+          "value": -0.2
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "year": 2025,
+    "unit": "% du PIB",
+    "source": "Insee : déficit public 2025 (Informations rapides n° 78, 27 mars 2026) ; dettes de fin 2023 et 2024 d'après les comptes trimestriels.",
+    "source_url": "https://www.insee.fr/fr/statistiques/8956575",
+    "federal": {
+      "label": "Administrations publiques au sens de Maastricht — déficit annuel 2025 ; dette de fin d'année",
+      "unit": "% du PIB",
+      "deficit": -5.1,
+      "debt": 115.6,
+      "series": [
+        {
+          "year": 2023,
+          "deficit": -5.4,
+          "debt": 109.5
+        },
+        {
+          "year": 2024,
+          "deficit": -5.8,
+          "debt": 112.6
+        },
+        {
+          "year": 2025,
+          "deficit": -5.1,
+          "debt": 115.6
+        }
+      ]
+    },
+    "regional": []
+  },
+  "funfact": {
+    "title": "Une première pour l'électrique dans les concessions",
+    "text": "En novembre 2026, les voitures 100 % électriques ont représenté 47 % des immatriculations de voitures particulières neuves en France, devant les hybrides (40 %). Un an plus tôt, les électriques n'en représentaient que 26 %, selon les chiffres de la PFA repris par Europe 1.",
+    "source": "Europe 1, 1er décembre 2026, d'après la Plateforme automobile",
+    "source_url": "https://www.europe1.fr/economie/les-voitures-electriques-dominent-les-ventes-de-vehicules-neufs-pour-la-premiere-fois-en-france-1248466"
+  },
+  "market": {
+    "disclaimer": "information, pas un conseil financier",
+    "recap": {
+      "period": {
+        "start": "2026-11-30",
+        "end": "2026-12-01"
+      },
+      "title": "Marchés au mardi 1er décembre 2026, matin",
+      "summary": "Le CAC 40 a clôturé lundi à 8 150,11 points, en léger repli de 0,07 % par rapport au vendredi 27 novembre (8 156,09 points), selon Yahoo Finance et Investing.com. Mardi matin, l'indice s'échangeait au-dessus de cette clôture, autour de 8 180 à 8 190 points, avec de petits écarts selon les fournisseurs. Pas de cotation détaillée des valeurs individuelles dans cette édition d'essai.",
+      "highlights": [
+        {
+          "instrument_id": "cac40",
+          "label": "CAC 40",
+          "change_pct": -0.07,
+          "note": "Clôture du 30 novembre à 8 150,11 points, après 8 156,09 le 27 novembre (Yahoo Finance, Investing.com)."
+        }
+      ]
+    },
+    "quotes": [
+      {
+        "id": "cac40",
+        "kind": "index",
+        "symbol": "^FCHI",
+        "name": "CAC 40",
+        "currency": "EUR",
+        "price": 8150.11,
+        "change_24h": -0.07,
+        "change_7d": 1.31,
+        "change_1y": null,
+        "change_unit": "percent",
+        "sparkline": [
+          8146.83,
+          8080.74,
+          7927.75,
+          8044.84,
+          8040.49,
+          7980.57,
+          8108.74,
+          8156.09,
+          8150.11
+        ],
+        "as_of": "2026-11-30T17:35:00+01:00",
+        "source": "Yahoo Finance et Investing.com, clôtures jusqu'au 30 novembre 2026"
+      }
+    ]
+  },
+  "agenda": [
+    {
+      "id": "agenda-greve-1er-decembre",
+      "date": "2026-12-01",
+      "kind": "strike",
+      "title": "Journée de grève et de manifestations dans plus de 150 villes",
+      "summary": "Appel notamment de la CGT et de la CFDT, dans le public et, pour ces deux syndicats, dans le privé.",
+      "related_id": "greve-1er-decembre-fonction-publique-prive",
+      "sources": [
+        {
+          "label": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html"
+        }
+      ]
+    },
+    {
+      "id": "agenda-lumieres-lyon",
+      "date": "2026-12-05",
+      "kind": "meeting",
+      "title": "Ouverture de la Fête des Lumières à Lyon (jusqu'au 8 décembre)",
+      "summary": "Afflux de visiteurs attendu ; dispositif de sécurité et changements de circulation.",
+      "related_id": "fete-des-lumieres-lyon-securite",
+      "sources": [
+        {
+          "label": "France 3",
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/la-fete-des-lumieres-sous-haute-securite-deux-millions-de-personnes-attendues-ca-necessite-une-reponse-adaptee-3458372.html"
+        }
+      ]
+    },
+    {
+      "id": "agenda-vote-ecologistes",
+      "date": "2026-12-10",
+      "kind": "vote",
+      "title": "Consultation des adhérents écologistes sur l'accord avec LFI (10-13 décembre)",
+      "summary": "Le projet d'accord de soutien à Jean-Luc Mélenchon doit encore être ratifié.",
+      "related_id": "accord-lfi-ecologistes-melenchon",
+      "sources": [
+        {
+          "label": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4267023-20261201-presidentielle-2027-legislatives-ukraine-concede-lfi-obtenir-soutien-ecologistes-melenchon"
+        }
+      ]
+    },
+    {
+      "id": "agenda-velos-tgv",
+      "date": "2026-12-13",
+      "kind": "entry_into_force",
+      "title": "Nouvelles règles de transport des vélos à bord des TGV INOUI et Intercités",
+      "summary": "Fatbikes, certains vélos longs ou à pneus larges, gyropodes et hoverboards ne seront plus admis.",
+      "related_id": "velos-tgv-inoui-nouvelles-regles-13-decembre",
+      "sources": [
+        {
+          "label": "Europe 1",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929"
+        }
+      ]
+    },
+    {
+      "id": "agenda-prime-noel",
+      "date": "2026-12-15",
+      "kind": "entry_into_force",
+      "title": "Début du versement de la prime de Noël",
+      "summary": "Bénéficiaires du RSA, de l'ASS et de l'AER, en principe sans démarche.",
+      "related_id": "prime-de-noel-15-decembre",
+      "sources": [
+        {
+          "label": "Europe 1",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929"
+        }
+      ]
+    },
+    {
+      "id": "agenda-taxe-15",
+      "date": "2026-12-15",
+      "kind": "budget",
+      "title": "Date limite de paiement non dématérialisé de certaines taxes locales",
+      "summary": "Taxe d'habitation sur les résidences secondaires et taxes sur les logements vacants, selon Europe 1.",
+      "related_id": "impots-locaux-dates-decembre",
+      "sources": [
+        {
+          "label": "Europe 1",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929"
+        }
+      ]
+    },
+    {
+      "id": "agenda-taxe-20",
+      "date": "2026-12-20",
+      "kind": "budget",
+      "title": "Date limite de paiement en ligne de certaines taxes locales",
+      "summary": "Même assiette que l'échéance du 15 décembre, pour le paiement en ligne.",
+      "related_id": "impots-locaux-dates-decembre",
+      "sources": [
+        {
+          "label": "Europe 1",
+          "url": "https://www.europe1.fr/societe/ce-qui-change-en-france-au-1er-decembre-2026-hausse-du-smic-augmentation-du-gaz-nouvelles-heures-creuses-ce-quil-faut-retenir-1247929"
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "id": "inflation-ipc",
+      "label": "Inflation (IPC, glissement annuel)",
+      "value": 2.9,
+      "unit": "%",
+      "previous": 3.4,
+      "previous_label": "octobre 2026",
+      "change": -0.5,
+      "sense": "up_is_worse",
+      "released_on": "2026-11-27",
+      "source": "Insee, estimation provisoire de novembre, reprise par franceinfo",
+      "source_url": "https://www.insee.fr/fr/statistiques/2107840"
+    },
+    {
+      "id": "chomage-bit",
+      "label": "Taux de chômage (BIT)",
+      "value": 8.2,
+      "unit": "%",
+      "previous": 8.3,
+      "previous_label": "2e trimestre 2026",
+      "change": -0.1,
+      "sense": "up_is_worse",
+      "released_on": "2026-11-10",
+      "source": "Insee, 3e trimestre 2026, reprise par franceinfo",
+      "source_url": "https://www.insee.fr/fr/statistiques/2107840"
+    },
+    {
+      "id": "pib-trimestriel",
+      "label": "PIB (variation trimestrielle)",
+      "value": -0.2,
+      "unit": "%",
+      "previous": 0.0,
+      "previous_label": "2e trimestre 2026",
+      "change": -0.2,
+      "sense": "up_is_better",
+      "released_on": "2026-11-27",
+      "source": "Insee, comptes trimestriels, reprise par franceinfo",
+      "source_url": "https://www.insee.fr/fr/statistiques/2107840"
+    }
+  ]
+}
