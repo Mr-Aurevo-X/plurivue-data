@@ -235,6 +235,168 @@
       "outlet": "Vlaamse Regering (via KennisWest)",
       "language": "nl",
       "url": "https://www.kenniswest.be/publicatie/ontwerpdecreten-middelen-en-uitgavenbegroting-vlaamse-gemeenschap-2027/305323"
+    },
+    {
+      "id": "7sur7",
+      "outlet": "7sur7",
+      "language": "fr",
+      "url": "https://www.7sur7.be/"
+    },
+    {
+      "id": "bruzz",
+      "outlet": "BRUZZ",
+      "language": "nl",
+      "url": "https://www.bruzz.be/"
+    },
+    {
+      "id": "demorgen",
+      "outlet": "De Morgen",
+      "language": "nl",
+      "url": "https://www.demorgen.be/"
+    },
+    {
+      "id": "hln",
+      "outlet": "HLN",
+      "language": "nl",
+      "url": "https://www.hln.be/"
+    },
+    {
+      "id": "moustique",
+      "outlet": "Moustique",
+      "language": "fr",
+      "url": "https://www.moustique.be/"
+    },
+    {
+      "id": "vrtde",
+      "outlet": "VRT NWS (Deutsch)",
+      "language": "de",
+      "url": "https://www.vrt.be/vrtnws/de/"
+    },
+    {
+      "id": "belga",
+      "outlet": "Belga News Agency",
+      "language": "en",
+      "url": "https://www.belganewsagency.eu/"
+    },
+    {
+      "id": "gouv-lu",
+      "outlet": "Gouvernement luxembourgeois",
+      "language": "fr",
+      "url": "https://gouvernement.lu/"
+    },
+    {
+      "id": "elia",
+      "outlet": "Elia Group (communiqué)",
+      "language": "fr",
+      "url": "https://investor.eliagroup.eu/"
+    },
+    {
+      "id": "lalibre-dep",
+      "outlet": "La Libre (dépêche Belga)",
+      "language": "fr",
+      "url": "https://www.lalibre.be/dernieres-depeches/"
+    },
+    {
+      "id": "azorg",
+      "outlet": "AZORG (communiqué)",
+      "language": "nl",
+      "url": "https://www.azorg.be/"
+    },
+    {
+      "id": "nuus",
+      "outlet": "NUUS",
+      "language": "nl",
+      "url": "https://www.nuus.be/"
+    },
+    {
+      "id": "statbel",
+      "outlet": "Statbel",
+      "language": "fr",
+      "url": "https://statbel.fgov.be/"
+    },
+    {
+      "id": "kvcwesterlo",
+      "outlet": "KVC Westerlo (communiqué)",
+      "language": "nl",
+      "url": "https://kvcwesterlo.be/"
+    },
+    {
+      "id": "sfp-malus",
+      "outlet": "Service fédéral des Pensions",
+      "language": "fr",
+      "url": "https://www.sfpd.fgov.be/"
+    },
+    {
+      "id": "inasti",
+      "outlet": "INASTI",
+      "language": "fr",
+      "url": "https://www.rsvz-inasti.fgov.be/"
+    },
+    {
+      "id": "vlaamsparlement",
+      "outlet": "Parlement flamand — rapport de la Cour des comptes",
+      "language": "nl",
+      "url": "https://www.vlaamsparlement.be/"
+    },
+    {
+      "id": "sinttruiden",
+      "outlet": "Ville de Saint-Trond",
+      "language": "nl",
+      "url": "https://www.ondernemeninsinttruiden.be/"
+    },
+    {
+      "id": "bof",
+      "outlet": "The Business of Fashion",
+      "language": "en",
+      "url": "https://www.businessoffashion.com/"
+    },
+    {
+      "id": "fashionunited",
+      "outlet": "FashionUnited",
+      "language": "en",
+      "url": "https://fashionunited.com/"
+    },
+    {
+      "id": "bce",
+      "outlet": "Banque centrale européenne",
+      "language": "en",
+      "url": "https://www.ecb.europa.eu/"
+    },
+    {
+      "id": "2eu",
+      "outlet": "2eu.brussels",
+      "language": "en",
+      "url": "https://2eu.brussels/"
+    },
+    {
+      "id": "kw",
+      "outlet": "Krant van West-Vlaanderen",
+      "language": "nl",
+      "url": "https://kw.be/"
+    },
+    {
+      "id": "tubize",
+      "outlet": "Ville de Tubize",
+      "language": "fr",
+      "url": "https://www.tubize.be/"
+    },
+    {
+      "id": "pignons",
+      "outlet": "Pignons.be",
+      "language": "fr",
+      "url": "https://pignons.be/"
+    },
+    {
+      "id": "bdor",
+      "outlet": "BDOR",
+      "language": "fr",
+      "url": "https://www.bdor.fr/"
+    },
+    {
+      "id": "cnbc",
+      "outlet": "CNBC",
+      "language": "en",
+      "url": "https://www.cnbc.com/"
     }
   ],
   "stories": [
@@ -280,6 +442,36 @@
           "outlet": "VRT NWS (français)",
           "language": "fr",
           "url": "https://www.vrt.be/vrtnws/fr/2026/11/30/valerie-van-peel-espere-que-conner-rousseau-participera-finaleme/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/30/crise-gouvernementale-les-presidents-des-quatre-partis-a-nouveau-reunis-autour-du-premier-ministre-ZBXBEK4D6NGCDLEICN4UELDCHQ/"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/belgique/une-proposition-rejetee-en-19-minutes-pourquoi-les-concessions-de-de-wever-ne-suffisent-pas-a-rousseau~a7ba1d67/"
+        },
+        {
+          "outlet_id": "bruzz",
+          "outlet": "BRUZZ",
+          "language": "nl",
+          "url": "https://www.bruzz.be/actua/politiek/de-wever-roept-partijvoorzitters-opnieuw-samen-vooruit-wil-niet-nog-niet-aanschuiven-2026-11-30"
+        },
+        {
+          "outlet_id": "demorgen",
+          "outlet": "De Morgen",
+          "language": "nl",
+          "url": "https://www.demorgen.be/politiek/dit-is-allemaal-een-schijnvertoning-vooruit-blijft-simpele-ja-eisen~b3722165/"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/nieuws/nu-vooruit-opnieuw-weigert-morgen-rond-de-tafel-te-komen-deze-3-opties-heeft-premier-de-wever~abf31fbe/"
         }
       ],
       "image": null
@@ -313,6 +505,18 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/economie/conjoncture/2026/12/01/achat-de-11-avions-f-35-supplementaires-linspection-des-finances-doute-du-choix-du-gouvernement-et-demande-NDIA7LLVSVADPPH4UUAFJYMQGQ/"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/belgique/linspection-des-finances-emet-des-reserves-sur-lachat-de-onze-f-35-en-plus~af182683/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/belgique/2026/12/01/linspection-des-finances-emet-des-reserves-sur-lachat-de-onze-f-35-en-plus-par-le-gouvernement-arizona-SIAHBMNFRJCSDMGBN3C4YFBKW4/"
         }
       ],
       "image": null
@@ -346,6 +550,24 @@
           "outlet": "Eunews",
           "language": "en",
           "url": "https://www.eunews.it/en/2026/11/30/canada-and-eight-european-countries-launch-the-new-international-defence-investment-bank/"
+        },
+        {
+          "outlet_id": "belga",
+          "outlet": "Belga News Agency",
+          "language": "en",
+          "url": "https://www.belganewsagency.eu/press-releases/39260/belgium-helps-launch-new-international-bank-for-defence-investment/"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/30/la-belgique-devient-membre-fondatrice-banque-pour-la-defense-la-securite-et-la-resilience-GJ7RIJV2FZCB7MHITMNXBDDKK4/"
+        },
+        {
+          "outlet_id": "gouv-lu",
+          "outlet": "Gouvernement luxembourgeois",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
         }
       ],
       "image": null
@@ -379,6 +601,18 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/30/inculpe-dans-un-dossier-financier-lavocat-namurois-olivier-gravy-quitte-les-engages-T77U2S3WEVBH3DJ3NCBGP3SHD4/"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/belgique/2026/11/30/inculpe-dans-un-dossier-financier-lavocat-namurois-olivier-gravy-quitte-les-engages-SHZK733URNDQ7A4W3OJ2IUTDME/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/2026/11/30/inquiete-par-la-justice-lavocat-namurois-olivier-gravy-quitte-les-engages-MHYTD7LZ5RDMHGDVEIGHXWOBSE/"
         }
       ],
       "image": null
@@ -445,6 +679,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/2026/12/04/credit-voitures-chinoises-cryptomonnaies-prisons-voici-tout-ce-qui-change-ce-mardi-1er-decembre-2026-videos-54X4VWRSCZBBZDD4DKHQTMFE2Q/"
         }
       ],
       "image": null
@@ -472,6 +712,18 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        },
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/nieuw-vanaf-1-december/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/2026/12/04/credit-voitures-chinoises-cryptomonnaies-prisons-voici-tout-ce-qui-change-ce-mardi-1er-decembre-2026-videos-54X4VWRSCZBBZDD4DKHQTMFE2Q/"
         }
       ],
       "image": null
@@ -505,6 +757,12 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/regions/luxembourg/2026/12/01/en-province-de-luxembourg-comme-partout-ailleurs-la-wallonie-va-controler-davantage-tous-les-hebergements-touristiques-WZVCFWED55FMZG7LSF45LBA334/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/luxembourg/2026/11/30/la-wallonie-va-controler-davantage-tous-les-hebergements-touristiques-SFNGWPWIPVFTBAMDKIHTYWQAXI/"
         }
       ],
       "image": null
@@ -583,6 +841,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/assises-de-liege-thomas-verjans-reconnait-avoir-immole-sa-compagne-a-ans-11823385"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/liege/2026/11/30/assises-de-liege-thomas-verjans-affirme-quil-a-ete-emporte-par-une-sorte-de-pulsion-YQZBWGAFCREB7GHQGNLDYSVWOA/"
         }
       ],
       "image": null
@@ -609,6 +873,24 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/steekpartij-gent-sint-pieters-gewonde/"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/faits-divers/agression-au-couteau-a-la-gare-de-gand-saint-pierre-une-personne-hospitalisee-dans-un-etat-critique~a7cd3acd/"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/faits/2026/11/30/un-homme-grievement-blesse-par-un-coup-de-couteau-pres-de-la-gare-de-gand-saint-pierre-BUFGUWVQ4RHWDCNEQQJNLNWWG4/"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/regions/flandre/2026/11/30/un-homme-grievement-blesse-par-un-coup-de-couteau-pres-de-la-gare-de-gand-saint-pierre-DNN3DJ7BF5EORDMG2M3VHACT2E/"
         }
       ],
       "image": null
@@ -641,6 +923,12 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/regions/brabant/2026/12/01/une-tentative-de-meurtre-toutes-les-deux-semaines-en-brabant-wallon-P57A3G2AW5BHDKFR6VOQELPBUY/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/brabantwallon/2026/12/01/une-tentative-de-meurtre-toutes-les-deux-semaines-en-brabant-wallon-ALBK6YMWDNHLZKWDMEOKRTTQTI/"
         }
       ],
       "image": null
@@ -681,6 +969,12 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/11/30/surpopulation-carcerale-pres-de-440-postes-dagents-penitentiaires-a-temps-plein-manquent-dans-les-prisons-ZYVFW4MLNFAHZFT7JGXQH6S6OA/"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/belgique/pres-de-440-postes-dagents-penitentiaires-a-temps-plein-manquent-dans-les-prisons-belges~a744ba2c/"
         }
       ],
       "image": {
@@ -717,6 +1011,12 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/na-geweldincident-don-bosco-in-genk-scholen-hebben-te-weinig-to/"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/enseignement/2026/11/30/genk-les-cours-reprennent-en-presentiel-a-lecole-don-bosco-apres-trois-jours-a-distance-3GLJ45VQYZBGLHCBEQUHBXCUQI/"
         }
       ],
       "image": null
@@ -743,6 +1043,12 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/sint-jozefscollege-aarschot-klasuitstap/"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/aarschot/mensenrechteninstituut-tikt-sint-jozefscollege-in-aarschot-op-de-vingers-na-uitsluiten-van-leerlinge-voor-klasuitstap-behandeld-op-grond-van-aannames-over-gezondheid~a90af230/"
         }
       ],
       "image": null
@@ -854,6 +1160,12 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/de-sector-van-kinderopvang-vreest-dat-20-000-kinderopvangplaatse/"
+        },
+        {
+          "outlet_id": "vrtfr",
+          "outlet": "VRT NWS (français)",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2026/11/26/la-ministre-zuhal-demir-reconnait-une-erreur-et-annule-une-econo/"
         }
       ],
       "image": null
@@ -880,6 +1192,12 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/website-naschoolse-kinderopvang-kruibeke-offline-door-mogelijk-d/"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/beveren-kruibeke-zwijndrecht/tijdelijk-geen-online-inschrijvingen-voor-kinderopvang-en-kerstactiviteiten-door-mogelijk-datalek~ae8d5ec6/"
         }
       ],
       "image": null
@@ -908,7 +1226,14 @@
           "verified_at": "2026-11-30T23:45:00+01:00"
         }
       ],
-      "covering_sources": [],
+      "covering_sources": [
+        {
+          "outlet_id": "lescrenier",
+          "outlet": "Ministre V. Lescrenier (Wallonie/FWB)",
+          "language": "fr",
+          "url": "https://lescrenier.wallonie.be/home/communiques-de-presse/presses/petite-enfance-creer-de-nouvelles-places-sauver-celles-qui-existent-et-soutenir-le-secteur-le-plan-d-action-de-la-ministre-lescrenier-s-accelere.html"
+        }
+      ],
       "image": null
     },
     {
@@ -941,6 +1266,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/la-reforme-des-pensions-contestee-des-recours-collectifs-en-annulation-depose-devant-la-cour-constitutionnelle-11821582"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/economie/la-reforme-des-pensions-contestee-devant-la-cour-constitutionnelle~a9c7068c/"
         }
       ],
       "opposing_views": {
@@ -997,6 +1328,18 @@
           "outlet": "Service fédéral des Pensions — réforme 2025-2029",
           "language": "fr",
           "url": "https://www.sfpd.fgov.be/fr/changements/reforme-des-pensions"
+        },
+        {
+          "outlet_id": "sfp-malus",
+          "outlet": "Service fédéral des Pensions",
+          "language": "fr",
+          "url": "https://www.sfpd.fgov.be/fr/montant-de-la-pension/calcul/malus-pension"
+        },
+        {
+          "outlet_id": "inasti",
+          "outlet": "INASTI",
+          "language": "fr",
+          "url": "https://www.rsvz-inasti.fgov.be/fr/faq/reformes-des-pensions-2025-2029"
         }
       ],
       "image": null
@@ -1075,6 +1418,12 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/nieuwe-regels-voor-langdurig-zieken-wat-verandert-er/"
+        },
+        {
+          "outlet_id": "brf",
+          "outlet": "BRF",
+          "language": "de",
+          "url": "https://brf.be/national/2130144/"
         }
       ],
       "image": null
@@ -1107,6 +1456,12 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/regions/bruxelles/2026/12/01/700-emplois-menaces-dans-leconomie-sociale-bruxelloise-laurent-hublet-assure-travailler-a-des-ajustements-6UKMU55P3ZC7RECGRIXIDBJPAU/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/bruxelles/2026/12/01/700-emplois-menaces-dans-leconomie-sociale-bruxelloise-le-dialogue-na-pas-ete-rompu-IGO6SS34HNGQVCDZVSUZJAYOSA/"
         }
       ],
       "image": null
@@ -1147,6 +1502,12 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/belgique/politique-belge/2026/09/10/la-cour-constitutionnelle-valide-la-reforme-du-chomage-a-lexception-dune-disposition-53QD4RS7LZDH3HYGMUKK4BYCY4/"
+        },
+        {
+          "outlet_id": "moustique",
+          "outlet": "Moustique",
+          "language": "fr",
+          "url": "https://www.moustique.be/notre-epoque/les-infos/2026/11/30/reforme-du-chomage-en-belgique-letat-devra-indemniser-80000-chomeurs-apres-une-decision-de-justice-pour-un-cout-estime-a-225-millions-deuros-YPF42BOMLNF2LKSPUP7VLLVMBE/"
         }
       ],
       "image": null
@@ -1244,6 +1605,12 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/30/le-groupe-des-dix-nest-pas-parvenu-a-un-accord-sur-la-reforme-des-salaires-HBACFRLWFFFHDM76FUWHWKQYM4/"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/economie/le-groupe-des-dix-cale-encore-toujours-pas-d-accord-sur-la-reforme-des-salaires~aa43ec5a/"
         }
       ],
       "image": null
@@ -1296,6 +1663,12 @@
           "outlet": "Euronews",
           "language": "fr",
           "url": "https://fr.euronews.com/2026/11/23/belgique-greve-nationale-contre-lausterite-lavenir-du-gouvernement-en-jeu"
+        },
+        {
+          "outlet_id": "vrtde",
+          "outlet": "VRT NWS (Deutsch)",
+          "language": "de",
+          "url": "https://www.vrt.be/vrtnws/de/2026/11/24/neue-streikankuendigung-bei-der-flugsicherung-skeyes-ab-dem-9-d/"
         }
       ],
       "image": null
@@ -1386,6 +1759,12 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/30/budget-wallon-adrien-dolimont-defend-un-exercice-pas-parfait-mais-necessaire-AZQ3KEW6UZCPPHOIOVKO4A2J6Q/"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/belgique/budget-wallon-adrien-dolimont-defend-un-exercice-pas-parfait-mais-necessaire~a5cc1d07/"
         }
       ],
       "image": null
@@ -1460,7 +1839,14 @@
           "verified_at": "2026-11-30T23:45:00+01:00"
         }
       ],
-      "covering_sources": [],
+      "covering_sources": [
+        {
+          "outlet_id": "vlaamsparlement",
+          "outlet": "Parlement flamand — rapport de la Cour des comptes",
+          "language": "nl",
+          "url": "https://www.vlaamsparlement.be/sites/default/files/2026-11/3.744.040_Initi%C3%ABle%20begroting%202027_Verslag.pdf"
+        }
+      ],
       "image": null
     },
     {
@@ -1499,6 +1885,12 @@
           "outlet": "Le Soir",
           "language": "fr",
           "url": "https://www.lesoir.be/785802/article/2026-11-30/dans-le-budget-wallon-le-diable-se-cache-dans-les-details"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/economie/budget-wallon-la-cour-des-comptes-pointe-des-recettes-incertaines-ou-optimistes~a8124790/"
         }
       ],
       "image": null
@@ -1648,6 +2040,18 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/sciensano-declare-ouverte-la-chasse-au-moustique-tigre-son-territoire-s-est-elargi-il-faut-detruire-ses-oeufs-11823279"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/belgique/le-moustique-tigre-poursuit-sa-progression-en-belgique~a2ae10aa/"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/planete/environnement/2026/11/30/le-moustique-tigre-progresse-en-belgique-voici-les-communes-ou-il-a-ete-repere-cette-annee-2VE2MG2GNZFGVBY2QDN3EIW34I/"
         }
       ],
       "image": null
@@ -1690,7 +2094,7 @@
       "region": "flandre-orientale",
       "importance": "standard",
       "title": "Grammont : marche blanche contre la fermeture des urgences spécialisées au 1er janvier",
-      "summary": "Plusieurs centaines de personnes ont participé dimanche à Grammont (Geraardsbergen) à une marche blanche contre le projet du groupe hospitalier AZORG de fermer le service d'urgences spécialisées et le SMUR du site au 1er janvier 2027. Un poste de soins plus léger le remplacerait, pour les blessures légères.",
+      "summary": "Plusieurs centaines de personnes ont participé dimanche à Grammont (Geraardsbergen) à une marche blanche contre le projet du groupe hospitalier AZORG de fermer le service d'urgences spécialisées et le SMUR du site au 1er janvier 2027. Un poste de soins plus léger le remplacerait, pour les blessures légères. Selon le Département flamand des Soins, la décision sur l'agrément n'est pas définitive : l'hôpital peut garder le service s'il rétablit la garde en neurologie.",
       "summary_simple": "À Grammont, des centaines de personnes ont marché contre la fermeture des urgences de l'hôpital. La fermeture est prévue le 1er janvier. Les habitants craignent des secours plus lents.",
       "summary_detailed": "La marche était organisée par les communes de Grammont, Pajottegem et Bever. Le bourgmestre Fernand Van Trimpont a mis le groupe hospitalier en demeure. Selon les autorités flamandes citées par VRT NWS, le service ne doit pas nécessairement fermer : le problème est qu'un neurologue n'est pas toujours de garde, et la question peut être réglée en interne. AZORG affirme que la qualité des soins restera assurée. Le personnel indique que le SMUR intervient plus de 1.000 fois par an.",
       "why": "La fermeture modifierait l'accès aux soins urgents pour plusieurs communes du sud de la Flandre-Orientale.",
@@ -1712,6 +2116,12 @@
           "text": "Le personnel des urgences : « Notre SMUR intervient plus de 1.000 fois par an. » (traduction)",
           "source_id": "vrt",
           "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Département flamand des Soins : « Il n'y a pas encore de décision définitive » sur l'agrément des urgences spécialisées.",
+          "source_id": "nuus",
+          "verified_at": "2026-12-01T12:00:00+01:00"
         }
       ],
       "covering_sources": [
@@ -1720,6 +2130,24 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/geraardsbergen-spoed-witte-mars/"
+        },
+        {
+          "outlet_id": "azorg",
+          "outlet": "AZORG (communiqué)",
+          "language": "nl",
+          "url": "https://www.azorg.be/nl/nieuws/gespecialiseerde-spoed-in-geraardsbergen-wordt-op-1-januari-2027-eerste-opvang-spoedgevallen"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/geraardsbergen/duizend-mensen-doen-mee-aan-burgerwandeling-om-spoeddienst-in-geraardsbergen-te-behouden-geef-onze-spoed-een-toekomst~a3095e52/"
+        },
+        {
+          "outlet_id": "nuus",
+          "outlet": "NUUS",
+          "language": "nl",
+          "url": "https://www.nuus.be/2026/11/24/departement-zorg-spreekt-azorg-tegen-sluiting-gespecialiseerde-spoed-nog-niet-definitief-beslist/"
         }
       ],
       "image": {
@@ -1750,6 +2178,30 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/incendie-de-l-hotel-de-ville-de-namur-il-n-y-aura-pas-d-ouverture-d-un-service-d-urgence-aux-citoyens-ce-mardi-11823362"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/belgique/incendie-de-lhotel-de-ville-de-namur-des-guichets-temporaires-installes-dans-la-semaine-au-hall-sportif-tabora~a02dd94a0/"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/regions/namur/2026/11/30/incendie-de-lhotel-de-ville-de-namur-les-pompiers-poursuivent-leur-veille-en-attendant-le-rapport-de-stabilite-du-batiment-YWCXJBCQMBG4VF2XTIWT5N4KZI/"
+        },
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/namen-tijdelijke-loketten-stadhuis/"
+        },
+        {
+          "outlet_id": "vrtde",
+          "outlet": "VRT NWS (Deutsch)",
+          "language": "de",
+          "url": "https://www.vrt.be/vrtnws/de/2026/11/30/schwerer-brand-im-rathaus-der-wallonischen-regionalhauptstadt-na/"
         }
       ],
       "image": null
@@ -1782,6 +2234,12 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/regions/brabant/2026/12/01/louvain-la-neuve-un-nouveau-quartier-de-1-100-logements-va-sortir-de-terre-a-athena-lauzelle-C3FW5N3ASRBPVJ2PT5ATRSIVLA/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/brabantwallon/ottignies-louvain-la-neuve/2026/11/30/athena-lauzelle-un-maximum-de-1-100-logements-pour-le-dernier-quartier-de-louvain-la-neuve-EJGB2YHVKNC6RHWHNW4DZ27KHE/"
         }
       ],
       "image": null
@@ -1834,6 +2292,18 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/sint-truiden-wil-vanaf-2027-nieuwe-regels-voor-handelszaken-du/"
+        },
+        {
+          "outlet_id": "sinttruiden",
+          "outlet": "Ville de Saint-Trond",
+          "language": "nl",
+          "url": "https://www.ondernemeninsinttruiden.be/reglement-vestiging-en-uitbating-nachtwinkels"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/sint-truiden/sociale-woningen-nieuwe-regels-voor-nachtwinkels-en-miljoenen-voor-hulpverlening-op-agenda-van-gemeenteraad-sint-truiden~a2b2eb15/"
         }
       ],
       "image": null
@@ -1892,6 +2362,18 @@
           "outlet": "L'Avenir",
           "language": "fr",
           "url": "https://www.lavenir.net/regions/brabantwallon/tubize/2026/12/01/le-parc-des-batteries-a-lenquete-publique-tubize-et-bstor-en-pleines-negociations-5PJ5WLABNNHG3ITMLL5CWC5QCE/"
+        },
+        {
+          "outlet_id": "tubize",
+          "outlet": "Ville de Tubize",
+          "language": "fr",
+          "url": "https://www.tubize.be/ma-ville/vos-services-administratifs/services-administratifs/urbanisme/avis-et-enquetes/copy3_of_enquete-publique-gestion-integree-de-leau"
+        },
+        {
+          "outlet_id": "pignons",
+          "outlet": "Pignons.be",
+          "language": "fr",
+          "url": "https://pignons.be/permis/tubize-parc-batteries-enquete-publique/"
         }
       ],
       "image": null
@@ -1925,6 +2407,18 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/01/le-groupe-elia-boucle-avec-succes-son-augmentation-de-capital-d1625-milliard-deuros-H63HU5L2FFCT7LPC5DQBIRUZK4/"
+        },
+        {
+          "outlet_id": "elia",
+          "outlet": "Elia Group (communiqué)",
+          "language": "fr",
+          "url": "https://investor.eliagroup.eu/-/media/project/elia/investor-relations/capital-increase/20261201_capital-increase-pricing-press-release_with-disclaimer_fr.pdf"
+        },
+        {
+          "outlet_id": "lalibre-dep",
+          "outlet": "La Libre (dépêche Belga)",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/01/le-groupe-elia-boucle-avec-succes-son-augmentation-de-capital-d1625-milliard-deuros-OQKVMQXUQZHODLZPHH7KA5QVRE/"
         }
       ],
       "image": null
@@ -1957,6 +2451,18 @@
           "outlet": "ENGIE Belgique — communiqué du 4 novembre 2026",
           "language": "fr",
           "url": "https://corporate.engie.be/fr/presse/letat-belge-et-le-groupe-engie-ont-convenu-de-se-donner-un-delai-supplementaire-jusquau-12-decembre-2026-pour-la-conclusion-des-heads-of-terms"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/prolongation-du-nucleaire-l-etat-belge-et-engie-se-donnent-un-delai-supplementaire-11810683"
+        },
+        {
+          "outlet_id": "vrtfr",
+          "outlet": "VRT NWS (français)",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2026/11/05/l_accord-sur-une-reprise-des-centrales-nucleaires-par-letat-belg/"
         }
       ],
       "image": null
@@ -1989,6 +2495,12 @@
           "outlet": "L'Avenir",
           "language": "fr",
           "url": "https://www.lavenir.net/actu/conso/2026/12/01/bonne-nouvelle-a-la-pompe-le-prix-du-diesel-en-baisse-de-4-centimes-ce-mercredi-le-mazout-egalement-moins-cher-infographies-HWUUXLPC7RF4XAPGNRQMV7VSQY/"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/conso/prixenergie/2026/12/01/le-prix-du-diesel-en-baisse-a-la-pompe-PJ5M7S6GDVH6HMDFVXEENOPNEM/"
         }
       ],
       "image": null
@@ -2028,6 +2540,30 @@
           "outlet": "BRF",
           "language": "de",
           "url": "https://brf.be/national/2130133/"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/societe/2026/12/01/record-en-belgique-70000-personnes-ont-acquis-la-nationalite-belge-en-2025-D5UEBJ2XFRGAHKPWIVONL4W6GE/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/belgique/2026/12/01/pres-de-70000-personnes-ont-acquis-la-nationalite-belge-en-2025-un-record-la-hausse-est-particulierement-notable-chez-les-ressortissants-francais-K34L4R2SV5C6JOID4GD64WOUWU/"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/belgique/2026/12/01/pres-de-70000-personnes-ont-acquis-la-nationalite-belge-en-2025-un-record-MQVRCCMA4RGCPJN7SQ2OYSUFDU/"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/binnenland/69-017-nieuwe-belgen-aantal-verwervingen-belgische-nationaliteit-bereikt-ongekend-niveau~a92e097e/"
         }
       ],
       "image": null
@@ -2054,6 +2590,30 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/en-situation-d-urgence-comprendre-et-etre-compris-peut-faire-toute-la-difference-le-112-repond-desormais-dans-les-trois-langues-nationales-11823545"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/belgique/le-112-repond-desormais-dans-les-trois-langues-nationales-partout-en-belgique~a93d56ec/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/societe/2026/12/01/appel-au-numero-durgence-le-112-repond-desormais-dans-les-3-langues-nationales-partout-en-belgique-MW47VKRCTBALBF4XAV5O5UT6PA/"
+        },
+        {
+          "outlet_id": "brf",
+          "outlet": "BRF",
+          "language": "de",
+          "url": "https://brf.be/national/2130145/"
+        },
+        {
+          "outlet_id": "bruzz",
+          "outlet": "BRUZZ",
+          "language": "nl",
+          "url": "https://www.bruzz.be/actua/samenleving/112-antwoordt-voortaan-overal-je-eigen-taal-2026-12-01"
         }
       ],
       "image": null
@@ -2093,6 +2653,12 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/actu/belgique/2026/11/30/une-trainee-verte-tres-vive-des-debris-spatiaux-visibles-dans-le-ciel-belge-ce-lundi-soir-V2OLVVEARJCVJOVC7JU2PKFRAA/"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/sciences/les-debris-de-la-fusee-chinoise-se-sont-probablement-consumes-au-dessus-de-la-russie~abf56622/"
         }
       ],
       "image": null
@@ -2119,6 +2685,12 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/net-brussel-waarschuwt-brusselaars-voor-oplichters-die-bij-nieuw/"
+        },
+        {
+          "outlet_id": "bruzz",
+          "outlet": "BRUZZ",
+          "language": "nl",
+          "url": "https://www.bruzz.be/actua/samenleving/net-brussel-waarschuwt-voor-oplichting-bij-nieuwjaarswensen-niet-betalen-qr-code-2026-12-01"
         }
       ],
       "image": null
@@ -2171,6 +2743,18 @@
           "outlet": "VRT NWS (français)",
           "language": "fr",
           "url": "https://www.vrt.be/vrtnws/fr/2026/11/30/pres-de-75-000-visiteurs-a-kanal-durant-son-week-end-d-ouverture/"
+        },
+        {
+          "outlet_id": "moustique",
+          "outlet": "Moustique",
+          "language": "fr",
+          "url": "https://www.moustique.be/notre-epoque/nos-explications/2026/11/27/kanal-ouvre-enfin-la-meilleure-raison-dy-aller-cest-lun-des-rares-musees-dont-le-centre-ne-sont-pas-les-expos-mais-les-espaces-publics-FUP65DHA2VCJRLKMNLVJLN4MIY/"
+        },
+        {
+          "outlet_id": "bruzz",
+          "outlet": "BRUZZ",
+          "language": "nl",
+          "url": "https://www.bruzz.be/select/expo/bijna-100000-bezoekers-voor-kanal-brussel-tijdens-openingsweek-2026-11-30"
         }
       ],
       "image": null
@@ -2197,6 +2781,18 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/frans-belgische-matthieu-blazy-chanel-wint-fashion-award/"
+        },
+        {
+          "outlet_id": "bof",
+          "outlet": "The Business of Fashion",
+          "language": "en",
+          "url": "https://www.businessoffashion.com/news/creative-class/matthieu-blazy-takes-home-top-prize-at-bfcs-fashion-awards-2026/"
+        },
+        {
+          "outlet_id": "fashionunited",
+          "outlet": "FashionUnited",
+          "language": "en",
+          "url": "https://fashionunited.com/news/culture/chanels-matthieu-blazy-named-designer-of-the-year-at-the-fashion-awards-2026/2026120176023"
         }
       ],
       "image": null
@@ -2223,6 +2819,18 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/geen-belfort-vertelt-dan-toch-niet-brugge-burg-karel-de-goede/"
+        },
+        {
+          "outlet_id": "kw",
+          "outlet": "Krant van West-Vlaanderen",
+          "language": "nl",
+          "url": "https://kw.be/nieuws/cultuur/evenement/geen-derde-editie-van-het-belfort-vertelt-brugs-11-juli-komitee-krijgt-budget-niet-rond/"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/brugge/geen-visueel-spektakel-op-stadhuis-rond-11-juli-financiering-komt-niet-rond~a1fce8bc/"
         }
       ],
       "image": null
@@ -2249,6 +2857,12 @@
           "outlet": "L'Avenir",
           "language": "fr",
           "url": "https://www.lavenir.net/regions/liege/seraing/2026/12/01/le-bicentenaire-du-val-saint-lambert-a-seraing-decroche-3-recompenses-dont-un-prix-mondial-a-venise-on-peut-rivaliser-avec-les-plus-grands-ZGTIORMDUFAAHE54KQDGA7LX4M/"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/liege/2026/11/30/le-bicentenaire-du-val-saint-lambert-a-seraing-decroche-trois-recompenses-dont-un-prix-mondial-a-venise-TGT2SBQOCJEN3CEJQM5RBAJFGU/"
         }
       ],
       "image": null
@@ -2275,6 +2889,18 @@
           "outlet": "BRF",
           "language": "de",
           "url": "https://brf.be/regional/2130027/"
+        },
+        {
+          "outlet_id": "vrtfr",
+          "outlet": "VRT NWS (français)",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2026/11/25/des-le-1er-decembre-vrt-nws-ne-proposera-plus-dactualites-en-fr/"
+        },
+        {
+          "outlet_id": "vrtde",
+          "outlet": "VRT NWS (Deutsch)",
+          "language": "de",
+          "url": "https://www.vrt.be/vrtnws/de/2026/11/26/ab-dem-1-dezember-keine-fremdsprachigen-nachrichten-mehr-bei-vr/"
         }
       ],
       "image": null
@@ -2301,6 +2927,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/coward-heysel-85-le-faux-soir-quand-le-cinema-belge-se-reapproprie-son-histoire-11821397"
+        },
+        {
+          "outlet_id": "vrtde",
+          "outlet": "VRT NWS (Deutsch)",
+          "language": "de",
+          "url": "https://www.vrt.be/vrtnws/de/2026/11/30/le-soir-wuerdigt-den-faux-soir-in-einer-sonderausgabe-ein-spiel/"
         }
       ],
       "image": null
@@ -2359,6 +2991,18 @@
           "outlet": "Union belge de football (RBFA)",
           "language": "fr",
           "url": "https://www.rbfa.be/fr/nouvelles/25-red-flames-pour-affronter-la-coree-du-sud"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/sports/football/redflames/2026/12/01/un-dernier-devoir-en-2026-pour-les-red-flames-contre-la-coree-du-sud-meme-sil-ny-a-pas-denjeu-il-est-important-de-venir-en-equipe-nationale-JAN4SPCWH5CQLPPYIAJEJ6XIQQ/"
+        },
+        {
+          "outlet_id": "sporza",
+          "outlet": "Sporza",
+          "language": "nl",
+          "url": "https://sporza.be/nl/matches/voetbal/2026-11/livestream-1550u-gunnen-red-flames-bondscoach-lenie-onzia-een-geslaagd-debuut-tegen-zuid-korea~1796044835365/"
         }
       ],
       "image": null
@@ -2417,6 +3061,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/coupe-du-monde-u17-la-belgique-ecarte-l-arabie-saoudite-et-retrouvera-l-italie-en-1-8es-11823389"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/sports/football/diablesrouges/2026/11/30/arabie-rime-bien-avec-italie-pour-la-belgique-a-la-coupe-du-monde-u17-ce-sera-une-motivation-en-plus-OEKHOV4JDZGPPJFLZICZIKS7HQ/"
         }
       ],
       "image": null
@@ -2443,6 +3093,24 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/en-lice-pour-une-medaille-debuts-tres-prometteurs-pour-roos-vanotterdijk-aux-mondiaux-de-natation-11823570"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/sports/omnisports/2026/12/01/championnats-du-monde-de-natation-en-petit-bassin-roos-vanotterdijk-nagera-la-finale-du-200-m-quatre-nages-PG3NXMIJHBFCTOAGPNWP7Y25OU/"
+        },
+        {
+          "outlet_id": "sporza",
+          "outlet": "Sporza",
+          "language": "nl",
+          "url": "https://sporza.be/nl/2026/11/30/live-wk-kortebaan-roos-vanotterdijk-begint-veelbelovend-en-mag-vanmiddag-vanaf-1223-uur-al-op-medaillejacht~1796045197802/"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/meer-sport/roos-vanotterdijk-scoort-meteen-en-plaatst-zich-voor-finale-200-meter-wisselslag-en-halve-finale-50-meter-vlinderslag~a8678349/"
         }
       ],
       "image": null
@@ -2469,6 +3137,18 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/westerlo-se-separe-de-son-entraineur-issame-charai-apres-quatre-defaites-de-rang-11823177"
+        },
+        {
+          "outlet_id": "kvcwesterlo",
+          "outlet": "KVC Westerlo (communiqué)",
+          "language": "nl",
+          "url": "https://kvcwesterlo.be/2026/11/30/kvc-westerlo-beeindigt-samenwerking-met-issame-charai/"
+        },
+        {
+          "outlet_id": "hln",
+          "outlet": "HLN",
+          "language": "nl",
+          "url": "https://www.hln.be/kvc-westerlo/al-het-zevende-trainersontslag-in-een-maand-tijd-westerlo-neemt-afscheid-van-coach-issame-charai-na-recente-1-op-15~a887c081/"
         }
       ],
       "image": null
@@ -2495,6 +3175,12 @@
           "outlet": "Sporza",
           "language": "nl",
           "url": "https://sporza.be/nl/2026/12/01/amper-38-dagen-na-zijn-afscheid-david-goffin-verrast-meteen-met-sterke-tijd-op-zijn-eerste-marathon~1796110845508/"
+        },
+        {
+          "outlet_id": "7sur7",
+          "outlet": "7sur7",
+          "language": "fr",
+          "url": "https://www.7sur7.be/tennis/un-premier-marathon-convaincant-pour-david-goffin~a3480cd00/"
         }
       ],
       "image": null
@@ -2592,6 +3278,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/2026/12/04/credit-voitures-chinoises-cryptomonnaies-prisons-voici-tout-ce-qui-change-ce-mardi-1er-decembre-2026-videos-54X4VWRSCZBBZDD4DKHQTMFE2Q/"
         }
       ],
       "image": null
@@ -2678,6 +3370,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/le-prix-de-l-or-en-chute-libre-malgre-les-multiples-incertitudes-du-moment-le-grand-paradoxe-de-la-valeur-refuge-11823544"
+        },
+        {
+          "outlet_id": "bdor",
+          "outlet": "BDOR",
+          "language": "fr",
+          "url": "https://www.bdor.fr/actualites-or/l-or-perd-34-sous-la-pression-de-la-fed-mais-l-epargnant-patient-a-triple-sa-mise-en-dix-ans"
         }
       ],
       "image": null
@@ -2712,7 +3410,20 @@
           "verified_at": "2026-11-30T23:45:00+01:00"
         }
       ],
-      "covering_sources": [],
+      "covering_sources": [
+        {
+          "outlet_id": "statbel",
+          "outlet": "Statbel",
+          "language": "fr",
+          "url": "https://statbel.fgov.be/fr/nouvelles/linflation-seleve-509"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/l-inflation-baisse-legerement-en-belgique-et-s-eleve-a-5-09-en-novembre-11822096"
+        }
+      ],
       "image": null
     },
     {
@@ -2743,6 +3454,18 @@
           "outlet": "Politico Europe",
           "language": "en",
           "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/"
+        },
+        {
+          "outlet_id": "bce",
+          "outlet": "Banque centrale européenne",
+          "language": "en",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+        },
+        {
+          "outlet_id": "2eu",
+          "outlet": "2eu.brussels",
+          "language": "en",
+          "url": "https://2eu.brussels/en/news/lagarde-acknowledges-that-ecb-could-have-acted-three-to-six-months-earlier-against-inflation"
         }
       ],
       "image": null
@@ -2771,7 +3494,26 @@
           "verified_at": "2026-11-30T23:45:00+01:00"
         }
       ],
-      "covering_sources": [],
+      "covering_sources": [
+        {
+          "outlet_id": "ecb",
+          "outlet": "Banque centrale européenne — calendrier",
+          "language": "en",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+        },
+        {
+          "outlet_id": "nbb",
+          "outlet": "Banque nationale de Belgique",
+          "language": "fr",
+          "url": "https://www.nbb.be/en/news/monetary-policy-decisions-october-2026"
+        },
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/10/29/european-central-bank-interest-rates.html"
+        }
+      ],
       "image": null
     },
     {

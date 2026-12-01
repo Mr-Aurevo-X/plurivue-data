@@ -61,6 +61,12 @@
       "url": "https://ec.europa.eu/eurostat"
     },
     {
+      "id": "bce",
+      "outlet": "Banque centrale européenne",
+      "language": "en",
+      "url": "https://www.ecb.europa.eu/"
+    },
+    {
       "id": "euronews",
       "outlet": "Euronews",
       "language": "fr",
@@ -167,6 +173,48 @@
       "outlet": "La Libre",
       "language": "fr",
       "url": "https://www.lalibre.be/"
+    },
+    {
+      "id": "ilmessaggero",
+      "outlet": "Il Messaggero",
+      "language": "it",
+      "url": "https://www.ilmessaggero.it/"
+    },
+    {
+      "id": "ansa",
+      "outlet": "ANSA",
+      "language": "en",
+      "url": "https://www.ansa.it/europa/en/"
+    },
+    {
+      "id": "governo-it",
+      "outlet": "Gouvernement italien",
+      "language": "en",
+      "url": "https://www.governo.it/en"
+    },
+    {
+      "id": "gov-nl",
+      "outlet": "Gouvernement néerlandais",
+      "language": "en",
+      "url": "https://www.government.nl/"
+    },
+    {
+      "id": "belga",
+      "outlet": "Belga News Agency",
+      "language": "en",
+      "url": "https://www.belganewsagency.eu/"
+    },
+    {
+      "id": "gouv-lu",
+      "outlet": "Gouvernement luxembourgeois",
+      "language": "fr",
+      "url": "https://gouvernement.lu/"
+    },
+    {
+      "id": "lavenir",
+      "outlet": "L'Avenir",
+      "language": "fr",
+      "url": "https://www.lavenir.net/"
     }
   ],
   "stories": [
@@ -383,6 +431,18 @@
           "outlet": "Commission européenne",
           "language": "en",
           "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2620"
+        },
+        {
+          "outlet_id": "ansa",
+          "outlet": "ANSA",
+          "language": "en",
+          "url": "https://www.ansa.it/europa/en/news/2026/11/30/fitto-green-light-for-the-positive-assessment-of-the-final-installment_583e6a54-2b04-4a44-966b-04236576a661.html"
+        },
+        {
+          "outlet_id": "governo-it",
+          "outlet": "Gouvernement italien",
+          "language": "en",
+          "url": "https://www.governo.it/en/articolo/green-light-final-nrrp-instalment-worth-eur-284-billion/33221"
         }
       ],
       "image": null
@@ -415,6 +475,18 @@
           "outlet": "Politico Europe",
           "language": "en",
           "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/"
+        },
+        {
+          "outlet_id": "bce",
+          "outlet": "Banque centrale européenne",
+          "language": "en",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+        },
+        {
+          "outlet_id": "2eu",
+          "outlet": "2eu.brussels",
+          "language": "en",
+          "url": "https://2eu.brussels/en/news/lagarde-acknowledges-that-ecb-could-have-acted-three-to-six-months-earlier-against-inflation"
         }
       ],
       "image": null
@@ -550,6 +622,18 @@
           "outlet": "Commission européenne",
           "language": "en",
           "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+        },
+        {
+          "outlet_id": "presidence-ie",
+          "outlet": "Présidence irlandaise du Conseil de l'UE",
+          "language": "en",
+          "url": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-foreign-affairs-council-trade-30-november-2026/"
+        },
+        {
+          "outlet_id": "2eu",
+          "outlet": "2eu.brussels",
+          "language": "en",
+          "url": "https://2eu.brussels/en/news/commission-estimates-eur22-billion-in-eu-steel-and-aluminium-derivative-exports-still-face-us-tariffs-above-15"
         }
       ],
       "image": null
@@ -837,6 +921,12 @@
           "outlet": "Commission européenne",
           "language": "en",
           "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2616"
+        },
+        {
+          "outlet_id": "politico",
+          "outlet": "Politico Europe",
+          "language": "en",
+          "url": "https://www.politico.eu/article/meta-to-let-users-report-illegal-content-in-two-clicks-in-agreement-with-eu/"
         }
       ],
       "image": null
@@ -863,6 +953,12 @@
           "outlet": "Commission européenne",
           "language": "en",
           "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2617"
+        },
+        {
+          "outlet_id": "eunews",
+          "outlet": "Eunews",
+          "language": "en",
+          "url": "https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/"
         }
       ],
       "image": null
@@ -965,6 +1061,12 @@
           "outlet": "LaPresse",
           "language": "fr",
           "url": "https://fr.lapresse.it/politique-fr/2026/11/30/migrants-meloni-concernant-les-centres-en-albanie-nous-attendons-la-decision-de-la-cour-europeenne/"
+        },
+        {
+          "outlet_id": "ilmessaggero",
+          "outlet": "Il Messaggero",
+          "language": "it",
+          "url": "https://www.ilmessaggero.it/video/invista/meloni_i_centri_in_albania_non_operano_a_piena_capienza_attendiamo_la_sentenza_della_corte_europea-9922753.html"
         }
       ],
       "image": null
@@ -1023,6 +1125,12 @@
           "outlet": "Deutsche Welle",
           "language": "de",
           "url": "https://www.dw.com/de/abgelehnte-asylbewerber-sollen-nach-ruanda-abgeschoben-werden/a-79962582"
+        },
+        {
+          "outlet_id": "gov-nl",
+          "outlet": "Gouvernement néerlandais",
+          "language": "en",
+          "url": "https://www.government.nl/latest/news/2026/11/16/the-netherlands-and-european-partners-working-with-rwanda-to-establish-a-return-hub"
         }
       ],
       "image": null
@@ -1056,6 +1164,18 @@
           "outlet": "Eunews",
           "language": "en",
           "url": "https://www.eunews.it/en/2026/11/30/canada-and-eight-european-countries-launch-the-new-international-defence-investment-bank/"
+        },
+        {
+          "outlet_id": "belga",
+          "outlet": "Belga News Agency",
+          "language": "en",
+          "url": "https://www.belganewsagency.eu/press-releases/39260/belgium-helps-launch-new-international-bank-for-defence-investment/"
+        },
+        {
+          "outlet_id": "gouv-lu",
+          "outlet": "Gouvernement luxembourgeois",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
         }
       ],
       "image": null
@@ -1120,6 +1240,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/2026/12/04/credit-voitures-chinoises-cryptomonnaies-prisons-voici-tout-ce-qui-change-ce-mardi-1er-decembre-2026-videos-54X4VWRSCZBBZDD4DKHQTMFE2Q/"
         }
       ],
       "image": null
