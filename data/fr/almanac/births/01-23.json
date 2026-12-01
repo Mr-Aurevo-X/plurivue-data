@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "01-23",
+  "people": [
+    {
+      "id": "stendhal",
+      "name": "Stendhal",
+      "year": 1783,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Stendhal",
+        "url": "https://fr.wikipedia.org/wiki/Stendhal"
+      },
+      "image": null
+    },
+    {
+      "id": "jeanne-moreau",
+      "name": "Jeanne Moreau",
+      "year": 1928,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse, réalisatrice et scénariste française (1928-2017).",
+      "source": {
+        "label": "Wikipédia : Jeanne Moreau",
+        "url": "https://fr.wikipedia.org/wiki/Jeanne_Moreau"
+      },
+      "image": null
+    },
+    {
+      "id": "django-reinhardt",
+      "name": "Django Reinhardt",
+      "year": 1910,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Guitariste de jazz français.",
+      "source": {
+        "label": "Wikipédia : Django Reinhardt",
+        "url": "https://fr.wikipedia.org/wiki/Django_Reinhardt"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-langevin",
+      "name": "Paul Langevin",
+      "year": 1872,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien, philosophe des sciences et pédagogue français.",
+      "source": {
+        "label": "Wikipédia : Paul Langevin",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Langevin"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-mansart",
+      "name": "François Mansart",
+      "year": 1598,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Architecte français.",
+      "source": {
+        "label": "Wikipédia : François Mansart",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mansart"
+      },
+      "image": null
+    },
+    {
+      "id": "malang-sarr",
+      "name": "Malang Sarr",
+      "year": 1999,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais et français.",
+      "source": {
+        "label": "Wikipédia : Malang Sarr",
+        "url": "https://fr.wikipedia.org/wiki/Malang_Sarr"
+      },
+      "image": null
+    },
+    {
+      "id": "alban-lafont",
+      "name": "Alban Lafont",
+      "year": 1999,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Alban Lafont",
+        "url": "https://fr.wikipedia.org/wiki/Alban_Lafont"
+      },
+      "image": null
+    },
+    {
+      "id": "louisa-necib",
+      "name": "Louisa Necib",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeuse française.",
+      "source": {
+        "label": "Wikipédia : Louisa Necib",
+        "url": "https://fr.wikipedia.org/wiki/Louisa_Necib"
+      },
+      "image": null
+    },
+    {
+      "id": "bernard-diomede",
+      "name": "Bernard Diomède",
+      "year": 1974,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Bernard Diomède",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Diom%C3%A8de"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-lambert-tallien",
+      "name": "Jean-Lambert Tallien",
+      "year": 1767,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Révolutionnaire et journaliste français.",
+      "source": {
+        "label": "Wikipédia : Jean-Lambert Tallien",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Lambert_Tallien"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-napoleon",
+      "name": "Louis Napoléon",
+      "year": 1914,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Militaire français.",
+      "source": {
+        "label": "Wikipédia : Louis Napoléon",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Napol%C3%A9on"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-marivin",
+      "name": "Anne Marivin",
+      "year": 1974,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Anne Marivin",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Marivin"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-brousse",
+      "name": "Paul Brousse",
+      "year": 1844,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique socialiste et médecin français.",
+      "source": {
+        "label": "Wikipédia : Paul Brousse",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Brousse"
+      },
+      "image": null
+    },
+    {
+      "id": "marine-fauthoux",
+      "name": "Marine Fauthoux",
+      "year": 2001,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueuse française de basket-ball.",
+      "source": {
+        "label": "Wikipédia : Marine Fauthoux",
+        "url": "https://fr.wikipedia.org/wiki/Marine_Fauthoux"
+      },
+      "image": null
+    }
+  ]
+}

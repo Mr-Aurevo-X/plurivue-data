@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "03-01",
+  "people": [
+    {
+      "id": "tzvetan-todorov",
+      "name": "Tzvetan Todorov",
+      "year": 1939,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Critique littéraire, sémiologue, historien des idées et essayiste français.",
+      "source": {
+        "label": "Wikipédia : Tzvetan Todorov",
+        "url": "https://fr.wikipedia.org/wiki/Tzvetan_Todorov"
+      },
+      "image": null
+    },
+    {
+      "id": "edouard-mendy",
+      "name": "Édouard Mendy",
+      "year": 1992,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais et français.",
+      "source": {
+        "label": "Wikipédia : Édouard Mendy",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Mendy"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-rivette",
+      "name": "Jacques Rivette",
+      "year": 1928,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cinéaste français.",
+      "source": {
+        "label": "Wikipédia : Jacques Rivette",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Rivette"
+      },
+      "image": null
+    },
+    {
+      "id": "jordan-veretout",
+      "name": "Jordan Veretout",
+      "year": 1993,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Jordan Veretout",
+        "url": "https://fr.wikipedia.org/wiki/Jordan_Veretout"
+      },
+      "image": null
+    },
+    {
+      "id": "eugene-antoniadi",
+      "name": "Eugène Antoniadi",
+      "year": 1870,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Astronome français d’origine grecque.",
+      "source": {
+        "label": "Wikipédia : Eugène Antoniadi",
+        "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Antoniadi"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-le-guen",
+      "name": "Paul Le Guen",
+      "year": 1964,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur français.",
+      "source": {
+        "label": "Wikipédia : Paul Le Guen",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Le_Guen"
+      },
+      "image": null
+    },
+    {
+      "id": "blanche-monnier",
+      "name": "Blanche Monnier",
+      "year": 1849,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Femme française, enfermée pendant 25 ans par sa famille.",
+      "source": {
+        "label": "Wikipédia : Blanche Monnier",
+        "url": "https://fr.wikipedia.org/wiki/Blanche_Monnier"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-gensac",
+      "name": "Claude Gensac",
+      "year": 1927,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Claude Gensac",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Gensac"
+      },
+      "image": null
+    },
+    {
+      "id": "delphine-de-vigan",
+      "name": "Delphine de Vigan",
+      "year": 1966,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancière, scénariste et réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Delphine de Vigan",
+        "url": "https://fr.wikipedia.org/wiki/Delphine_de_Vigan"
+      },
+      "image": null
+    },
+    {
+      "id": "theophile-delcasse",
+      "name": "Théophile Delcassé",
+      "year": 1852,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français.",
+      "source": {
+        "label": "Wikipédia : Théophile Delcassé",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ophile_Delcass%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "djimi-traore",
+      "name": "Djimi Traoré",
+      "year": 1980,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur malien et français.",
+      "source": {
+        "label": "Wikipédia : Djimi Traoré",
+        "url": "https://fr.wikipedia.org/wiki/Djimi_Traor%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "nolan-roux",
+      "name": "Nolan Roux",
+      "year": 1988,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Nolan Roux",
+        "url": "https://fr.wikipedia.org/wiki/Nolan_Roux"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-severin-marceau",
+      "name": "François Séverin Marceau",
+      "year": 1769,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Général français (1769-1796).",
+      "source": {
+        "label": "Wikipédia : François Séverin Marceau",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_S%C3%A9verin_Marceau"
+      },
+      "image": null
+    },
+    {
+      "id": "camille-razat",
+      "name": "Camille Razat",
+      "year": 1994,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Camille Razat",
+        "url": "https://fr.wikipedia.org/wiki/Camille_Razat"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "12-14",
+  "people": [
+    {
+      "id": "paul-eluard",
+      "name": "Paul Éluard",
+      "year": 1895,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Poète français.",
+      "source": {
+        "label": "Wikipédia : Paul Éluard",
+        "url": "https://fr.wikipedia.org/wiki/Paul_%C3%89luard"
+      },
+      "image": null
+    },
+    {
+      "id": "jane-birkin",
+      "name": "Jane Birkin",
+      "year": 1946,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse britannico-française.",
+      "source": {
+        "label": "Wikipédia : Jane Birkin",
+        "url": "https://fr.wikipedia.org/wiki/Jane_Birkin"
+      },
+      "image": null
+    },
+    {
+      "id": "stephanie-frappart",
+      "name": "Stéphanie Frappart",
+      "year": 1983,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Arbitre française de football.",
+      "source": {
+        "label": "Wikipédia : Stéphanie Frappart",
+        "url": "https://fr.wikipedia.org/wiki/St%C3%A9phanie_Frappart"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-puvis-de-chavannes",
+      "name": "Pierre Puvis de Chavannes",
+      "year": 1824,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français.",
+      "source": {
+        "label": "Wikipédia : Pierre Puvis de Chavannes",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Puvis_de_Chavannes"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-alain-boumsong",
+      "name": "Jean-Alain Boumsong",
+      "year": 1979,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur camerounais et français.",
+      "source": {
+        "label": "Wikipédia : Jean-Alain Boumsong",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Alain_Boumsong"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolas-batum",
+      "name": "Nicolas Batum",
+      "year": 1988,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball français.",
+      "source": {
+        "label": "Wikipédia : Nicolas Batum",
+        "url": "https://fr.wikipedia.org/wiki/Nicolas_Batum"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-cochet",
+      "name": "Henri Cochet",
+      "year": 1901,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de tennis français (1901-1987).",
+      "source": {
+        "label": "Wikipédia : Henri Cochet",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Cochet"
+      },
+      "image": null
+    },
+    {
+      "id": "noemie-lvovsky",
+      "name": "Noémie Lvovsky",
+      "year": 1964,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice, réalisatrice et scénariste française.",
+      "source": {
+        "label": "Wikipédia : Noémie Lvovsky",
+        "url": "https://fr.wikipedia.org/wiki/No%C3%A9mie_Lvovsky"
+      },
+      "image": null
+    },
+    {
+      "id": "herve-guibert",
+      "name": "Hervé Guibert",
+      "year": 1955,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Hervé Guibert",
+        "url": "https://fr.wikipedia.org/wiki/Herv%C3%A9_Guibert"
+      },
+      "image": null
+    },
+    {
+      "id": "bella-rosenfeld",
+      "name": "Bella Rosenfeld",
+      "year": 1889,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancière et modèle française (russe de naissance), épouse de Marc Chagall.",
+      "source": {
+        "label": "Wikipédia : Bella Rosenfeld",
+        "url": "https://fr.wikipedia.org/wiki/Bella_Rosenfeld"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-michel-henry",
+      "name": "Jean-Michel Henry",
+      "year": 1963,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Michel Henry",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Michel_Henry"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-hubert-drouais",
+      "name": "François-Hubert Drouais",
+      "year": 1727,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français.",
+      "source": {
+        "label": "Wikipédia : François-Hubert Drouais",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Hubert_Drouais"
+      },
+      "image": null
+    },
+    {
+      "id": "elisa-sednaoui",
+      "name": "Elisa Sednaoui",
+      "year": 1987,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et mannequin franco-italienne.",
+      "source": {
+        "label": "Wikipédia : Elisa Sednaoui",
+        "url": "https://fr.wikipedia.org/wiki/Elisa_Sednaoui"
+      },
+      "image": null
+    },
+    {
+      "id": "patrick-deville",
+      "name": "Patrick Deville",
+      "year": 1957,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Patrick Deville",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Deville"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "12-27",
+  "people": [
+    {
+      "id": "louis-pasteur",
+      "name": "Louis Pasteur",
+      "year": 1822,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Chimiste et biologiste français, fondateur de la microbiologie.",
+      "source": {
+        "label": "Wikipédia : Louis Pasteur",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+      },
+      "image": null
+    },
+    {
+      "id": "gerard-depardieu",
+      "name": "Gérard Depardieu",
+      "year": 1948,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur, chanteur, réalisateur et producteur français, condamné pour agressions sexuelles.",
+      "source": {
+        "label": "Wikipédia : Gérard Depardieu",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Depardieu"
+      },
+      "image": null
+    },
+    {
+      "id": "timothee-chalamet",
+      "name": "Timothée Chalamet",
+      "year": 1995,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur franco-américain.",
+      "source": {
+        "label": "Wikipédia : Timothée Chalamet",
+        "url": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+      },
+      "image": null
+    },
+    {
+      "id": "adil-rami",
+      "name": "Adil Rami",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Adil Rami",
+        "url": "https://fr.wikipedia.org/wiki/Adil_Rami"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-piccoli",
+      "name": "Michel Piccoli",
+      "year": 1925,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Michel Piccoli",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Piccoli"
+      },
+      "image": null
+    },
+    {
+      "id": "gilles-simon",
+      "name": "Gilles Simon",
+      "year": 1984,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de tennis français.",
+      "source": {
+        "label": "Wikipédia : Gilles Simon",
+        "url": "https://fr.wikipedia.org/wiki/Gilles_Simon"
+      },
+      "image": null
+    },
+    {
+      "id": "jules-simon",
+      "name": "Jules Simon",
+      "year": 1814,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe et homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Jules Simon",
+        "url": "https://fr.wikipedia.org/wiki/Jules_Simon"
+      },
+      "image": null
+    },
+    {
+      "id": "olivier-blanchard",
+      "name": "Olivier Blanchard",
+      "year": 1948,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Macroéconomiste français.",
+      "source": {
+        "label": "Wikipédia : Olivier Blanchard",
+        "url": "https://fr.wikipedia.org/wiki/Olivier_Blanchard"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-christophe-boullion",
+      "name": "Jean-Christophe Boullion",
+      "year": 1969,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote automobile français.",
+      "source": {
+        "label": "Wikipédia : Jean-Christophe Boullion",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Christophe_Boullion"
+      },
+      "image": null
+    },
+    {
+      "id": "tabatha-cash",
+      "name": "Tabatha Cash",
+      "year": 1973,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice pornographique française.",
+      "source": {
+        "label": "Wikipédia : Tabatha Cash",
+        "url": "https://fr.wikipedia.org/wiki/Tabatha_Cash"
+      },
+      "image": null
+    },
+    {
+      "id": "auguste-vaillant",
+      "name": "Auguste Vaillant",
+      "year": 1861,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Condamné à mort en France.",
+      "source": {
+        "label": "Wikipédia : Auguste Vaillant",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_Vaillant"
+      },
+      "image": null
+    },
+    {
+      "id": "gaetan-charbonnier",
+      "name": "Gaëtan Charbonnier",
+      "year": 1988,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Gaëtan Charbonnier",
+        "url": "https://fr.wikipedia.org/wiki/Ga%C3%ABtan_Charbonnier"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-madeleine-guimard",
+      "name": "Marie-Madeleine Guimard",
+      "year": 1743,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Danseuse française.",
+      "source": {
+        "label": "Wikipédia : Marie-Madeleine Guimard",
+        "url": "https://fr.wikipedia.org/wiki/Marie-Madeleine_Guimard"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-yves-polomat",
+      "name": "Pierre-Yves Polomat",
+      "year": 1993,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Pierre-Yves Polomat",
+        "url": "https://fr.wikipedia.org/wiki/Pierre-Yves_Polomat"
+      },
+      "image": null
+    }
+  ]
+}

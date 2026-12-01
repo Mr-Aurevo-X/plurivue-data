@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "12-22",
+  "people": [
+    {
+      "id": "jean-racine",
+      "name": "Jean Racine",
+      "year": 1639,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Dramaturge, poète et historiographe français (1639-1699).",
+      "source": {
+        "label": "Wikipédia : Jean Racine",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Racine"
+      },
+      "image": null
+    },
+    {
+      "id": "vanessa-paradis",
+      "name": "Vanessa Paradis",
+      "year": 1972,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse, actrice et mannequin français.",
+      "source": {
+        "label": "Wikipédia : Vanessa Paradis",
+        "url": "https://fr.wikipedia.org/wiki/Vanessa_Paradis"
+      },
+      "image": null
+    },
+    {
+      "id": "raphael-guerreiro",
+      "name": "Raphaël Guerreiro",
+      "year": 1993,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur franco-portugais.",
+      "source": {
+        "label": "Wikipédia : Raphaël Guerreiro (football, 1993)",
+        "url": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Guerreiro_(football,_1993)"
+      },
+      "image": null
+    },
+    {
+      "id": "edgard-varese",
+      "name": "Edgard Varèse",
+      "year": 1883,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Edgard Varèse",
+        "url": "https://fr.wikipedia.org/wiki/Edgard_Var%C3%A8se"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-baptiste-maunier",
+      "name": "Jean-Baptiste Maunier",
+      "year": 1990,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur et chanteur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Baptiste Maunier",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Maunier"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-brasseur",
+      "name": "Pierre Brasseur",
+      "year": 1905,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Pierre Brasseur",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Brasseur"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-levegh",
+      "name": "Pierre Levegh",
+      "year": 1905,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote automobile.",
+      "source": {
+        "label": "Wikipédia : Pierre Levegh",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Levegh"
+      },
+      "image": null
+    },
+    {
+      "id": "pauletta-foppa",
+      "name": "Pauletta Foppa",
+      "year": 2000,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Handballeuse française.",
+      "source": {
+        "label": "Wikipédia : Pauletta Foppa",
+        "url": "https://fr.wikipedia.org/wiki/Pauletta_Foppa"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-breguet",
+      "name": "Louis Breguet",
+      "year": 1804,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Horloger et physicien français.",
+      "source": {
+        "label": "Wikipédia : Louis Clément François Breguet",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Cl%C3%A9ment_Fran%C3%A7ois_Breguet"
+      },
+      "image": null
+    },
+    {
+      "id": "melanie-henique",
+      "name": "Mélanie Henique",
+      "year": 1992,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Nageuse française.",
+      "source": {
+        "label": "Wikipédia : Mélanie Henique",
+        "url": "https://fr.wikipedia.org/wiki/M%C3%A9lanie_Henique"
+      },
+      "image": null
+    },
+    {
+      "id": "nathalie-pechalat",
+      "name": "Nathalie Péchalat",
+      "year": 1983,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Patineuse artistique française.",
+      "source": {
+        "label": "Wikipédia : Nathalie Péchalat",
+        "url": "https://fr.wikipedia.org/wiki/Nathalie_P%C3%A9chalat"
+      },
+      "image": null
+    },
+    {
+      "id": "manon-aubry",
+      "name": "Manon Aubry",
+      "year": 1989,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Manon Aubry",
+        "url": "https://fr.wikipedia.org/wiki/Manon_Aubry"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-malaurie",
+      "name": "Jean Malaurie",
+      "year": 1922,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Ethno-historien, géographe français.",
+      "source": {
+        "label": "Wikipédia : Jean Malaurie",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Malaurie"
+      },
+      "image": null
+    },
+    {
+      "id": "edmond-martene",
+      "name": "Edmond Martène",
+      "year": 1654,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Bénédictin de Saint-Maur, historien et liturgiste.",
+      "source": {
+        "label": "Wikipédia : Edmond Martène",
+        "url": "https://fr.wikipedia.org/wiki/Edmond_Mart%C3%A8ne"
+      },
+      "image": null
+    }
+  ]
+}

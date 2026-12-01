@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "10-22",
+  "people": [
+    {
+      "id": "catherine-deneuve",
+      "name": "Catherine Deneuve",
+      "year": 1943,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Catherine Deneuve",
+        "url": "https://fr.wikipedia.org/wiki/Catherine_Deneuve"
+      },
+      "image": null
+    },
+    {
+      "id": "arsene-wenger",
+      "name": "Arsène Wenger",
+      "year": 1949,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Entraîneur français de football.",
+      "source": {
+        "label": "Wikipédia : Arsène Wenger",
+        "url": "https://fr.wikipedia.org/wiki/Ars%C3%A8ne_Wenger"
+      },
+      "image": null
+    },
+    {
+      "id": "leconte-de-lisle",
+      "name": "Leconte de Lisle",
+      "year": 1818,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain et poète français.",
+      "source": {
+        "label": "Wikipédia : Leconte de Lisle",
+        "url": "https://fr.wikipedia.org/wiki/Leconte_de_Lisle"
+      },
+      "image": null
+    },
+    {
+      "id": "bao-ai",
+      "name": "Bảo Đại",
+      "year": 1913,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "13ième et dernier monarque de la dynastie des Nguyễn, dernier du Viêt Nam.",
+      "source": {
+        "label": "Wikipédia : Bảo Đại",
+        "url": "https://fr.wikipedia.org/wiki/B%E1%BA%A3o_%C4%90%E1%BA%A1i"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-brassens",
+      "name": "Georges Brassens",
+      "year": 1921,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Musicien, auteur-compositeur-interprète et poète français (1921–1981).",
+      "source": {
+        "label": "Wikipédia : Georges Brassens",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Brassens"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-joseph-de-france",
+      "name": "Louis-Joseph de France",
+      "year": 1781,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Dauphin de France de 1781 à 1789.",
+      "source": {
+        "label": "Wikipédia : Louis-Joseph de France",
+        "url": "https://fr.wikipedia.org/wiki/Louis-Joseph_de_France"
+      },
+      "image": null
+    },
+    {
+      "id": "antoine-barnave",
+      "name": "Antoine Barnave",
+      "year": 1761,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Personnalité politique de la Révolution française.",
+      "source": {
+        "label": "Wikipédia : Antoine Barnave",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_Barnave"
+      },
+      "image": null
+    },
+    {
+      "id": "laure-boulleau",
+      "name": "Laure Boulleau",
+      "year": 1986,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeuse française.",
+      "source": {
+        "label": "Wikipédia : Laure Boulleau",
+        "url": "https://fr.wikipedia.org/wiki/Laure_Boulleau"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-despeaux",
+      "name": "Jean Despeaux",
+      "year": 1915,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Boxeur et acteur français, XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Jean Despeaux",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Despeaux"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolas-vallar",
+      "name": "Nicolas Vallar",
+      "year": 1983,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Nicolas Vallar",
+        "url": "https://fr.wikipedia.org/wiki/Nicolas_Vallar"
+      },
+      "image": null
+    },
+    {
+      "id": "rene-de-obaldia",
+      "name": "René de Obaldia",
+      "year": 1918,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Dramaturge et poète français.",
+      "source": {
+        "label": "Wikipédia : René de Obaldia",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_de_Obaldia"
+      },
+      "image": null
+    },
+    {
+      "id": "jonathan-kodjia",
+      "name": "Jonathan Kodjia",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien et français.",
+      "source": {
+        "label": "Wikipédia : Jonathan Kodjia",
+        "url": "https://fr.wikipedia.org/wiki/Jonathan_Kodjia"
+      },
+      "image": null
+    },
+    {
+      "id": "marlene-harnois",
+      "name": "Marlène Harnois",
+      "year": 1986,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Taekwondoïste franco-canadienne.",
+      "source": {
+        "label": "Wikipédia : Marlène Nidecker",
+        "url": "https://fr.wikipedia.org/wiki/Marl%C3%A8ne_Nidecker"
+      },
+      "image": null
+    },
+    {
+      "id": "auguste-sabatier",
+      "name": "Auguste Sabatier",
+      "year": 1839,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Théologien protestant et universitaire français.",
+      "source": {
+        "label": "Wikipédia : Auguste Sabatier (théologien)",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_Sabatier_(th%C3%A9ologien)"
+      },
+      "image": null
+    }
+  ]
+}

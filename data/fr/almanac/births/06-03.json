@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-03",
+  "people": [
+    {
+      "id": "josephine-baker",
+      "name": "Joséphine Baker",
+      "year": 1906,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse, danseuse et meneuse de revue française d'origine américaine.",
+      "source": {
+        "label": "Wikipédia : Joséphine Baker",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker"
+      },
+      "image": null
+    },
+    {
+      "id": "alain-resnais",
+      "name": "Alain Resnais",
+      "year": 1922,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Alain Resnais",
+        "url": "https://fr.wikipedia.org/wiki/Alain_Resnais"
+      },
+      "image": null
+    },
+    {
+      "id": "desire-doue",
+      "name": "Désiré Doué",
+      "year": 2005,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Désiré Doué",
+        "url": "https://fr.wikipedia.org/wiki/D%C3%A9sir%C3%A9_Dou%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "julie-gayet",
+      "name": "Julie Gayet",
+      "year": 1972,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice, productrice de cinéma et réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Julie Gayet",
+        "url": "https://fr.wikipedia.org/wiki/Julie_Gayet"
+      },
+      "image": null
+    },
+    {
+      "id": "dan-axel-zagadou",
+      "name": "Dan-Axel Zagadou",
+      "year": 1999,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français et ivoirien.",
+      "source": {
+        "label": "Wikipédia : Dan-Axel Zagadou",
+        "url": "https://fr.wikipedia.org/wiki/Dan-Axel_Zagadou"
+      },
+      "image": null
+    },
+    {
+      "id": "philippe-quinault",
+      "name": "Philippe Quinault",
+      "year": 1635,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Dramaturge français.",
+      "source": {
+        "label": "Wikipédia : Philippe Quinault",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Quinault"
+      },
+      "image": null
+    },
+    {
+      "id": "clementine-d-orleans",
+      "name": "Clémentine d'Orléans",
+      "year": 1817,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Princesse française.",
+      "source": {
+        "label": "Wikipédia : Clémentine d'Orléans",
+        "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9mentine_d%27Orl%C3%A9ans"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-de-morgan",
+      "name": "Jacques de Morgan",
+      "year": 1857,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Explorateur et égyptologue français (1857-1924).",
+      "source": {
+        "label": "Wikipédia : Jacques de Morgan",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_de_Morgan"
+      },
+      "image": null
+    },
+    {
+      "id": "loalwa-braz",
+      "name": "Loalwa Braz",
+      "year": 1953,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse brésilienne.",
+      "source": {
+        "label": "Wikipédia : Loalwa Braz",
+        "url": "https://fr.wikipedia.org/wiki/Loalwa_Braz"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-faidherbe",
+      "name": "Louis Faidherbe",
+      "year": 1818,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Général et administrateur colonial français.",
+      "source": {
+        "label": "Wikipédia : Louis Faidherbe",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Faidherbe"
+      },
+      "image": null
+    },
+    {
+      "id": "faneva-andriatsima",
+      "name": "Faneva Andriatsima",
+      "year": 1984,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur malgache et français.",
+      "source": {
+        "label": "Wikipédia : Faneva Andriatsima",
+        "url": "https://fr.wikipedia.org/wiki/Faneva_Andriatsima"
+      },
+      "image": null
+    },
+    {
+      "id": "marc-vidal",
+      "name": "Marc Vidal",
+      "year": 1991,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Marc Vidal",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Vidal"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-amedee-jaubert",
+      "name": "Pierre Amédée Jaubert",
+      "year": 1779,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Orientaliste, traducteur et voyageur français.",
+      "source": {
+        "label": "Wikipédia : Pierre Amédée Jaubert",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Am%C3%A9d%C3%A9e_Jaubert"
+      },
+      "image": null
+    },
+    {
+      "id": "patrick-blanc",
+      "name": "Patrick Blanc",
+      "year": 1953,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Botaniste français.",
+      "source": {
+        "label": "Wikipédia : Patrick Blanc",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Blanc"
+      },
+      "image": null
+    }
+  ]
+}

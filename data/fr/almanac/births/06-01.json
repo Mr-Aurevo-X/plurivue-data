@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-01",
+  "people": [
+    {
+      "id": "sadi-carnot",
+      "name": "Sadi Carnot",
+      "year": 1796,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien et ingénieur français.",
+      "source": {
+        "label": "Wikipédia : Sadi Carnot (physicien)",
+        "url": "https://fr.wikipedia.org/wiki/Sadi_Carnot_(physicien)"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-marquette",
+      "name": "Jacques Marquette",
+      "year": 1637,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Prêtre, missionnaire jésuite et explorateur français.",
+      "source": {
+        "label": "Wikipédia : Jacques Marquette",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Marquette"
+      },
+      "image": null
+    },
+    {
+      "id": "le-petomane",
+      "name": "Le Pétomane",
+      "year": 1857,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Artiste français de cabaret.",
+      "source": {
+        "label": "Wikipédia : Le Pétomane",
+        "url": "https://fr.wikipedia.org/wiki/Le_P%C3%A9tomane"
+      },
+      "image": null
+    },
+    {
+      "id": "thierry-rey",
+      "name": "Thierry Rey",
+      "year": 1959,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Judoka français.",
+      "source": {
+        "label": "Wikipédia : Thierry Rey",
+        "url": "https://fr.wikipedia.org/wiki/Thierry_Rey"
+      },
+      "image": null
+    },
+    {
+      "id": "louise-francoise-de-bourbon",
+      "name": "Louise-Françoise de Bourbon",
+      "year": 1673,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Duchesse de Bourbon puis princesse de Condé.",
+      "source": {
+        "label": "Wikipédia : Louise-Françoise de Bourbon (1673-1743)",
+        "url": "https://fr.wikipedia.org/wiki/Louise-Fran%C3%A7oise_de_Bourbon_(1673-1743)"
+      },
+      "image": null
+    },
+    {
+      "id": "nathalie-loiseau",
+      "name": "Nathalie Loiseau",
+      "year": 1964,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Haute fonctionnaire et femme politique française.",
+      "source": {
+        "label": "Wikipédia : Nathalie Loiseau",
+        "url": "https://fr.wikipedia.org/wiki/Nathalie_Loiseau"
+      },
+      "image": null
+    },
+    {
+      "id": "gustave-geffroy",
+      "name": "Gustave Geffroy",
+      "year": 1855,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Journaliste, critique d'art, historien et romancier français.",
+      "source": {
+        "label": "Wikipédia : Gustave Geffroy",
+        "url": "https://fr.wikipedia.org/wiki/Gustave_Geffroy"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-deladonchamps",
+      "name": "Pierre Deladonchamps",
+      "year": 1978,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Pierre Deladonchamps",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Deladonchamps"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-souvestre",
+      "name": "Pierre Souvestre",
+      "year": 1874,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Avocat, journaliste et écrivain français.",
+      "source": {
+        "label": "Wikipédia : Pierre Souvestre",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Souvestre"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-lenormant",
+      "name": "Charles Lenormant",
+      "year": 1802,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Archéologue français.",
+      "source": {
+        "label": "Wikipédia : Charles Lenormant",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Lenormant"
+      },
+      "image": null
+    },
+    {
+      "id": "alexis-vuillermoz",
+      "name": "Alexis Vuillermoz",
+      "year": 1988,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste français.",
+      "source": {
+        "label": "Wikipédia : Alexis Vuillermoz",
+        "url": "https://fr.wikipedia.org/wiki/Alexis_Vuillermoz"
+      },
+      "image": null
+    },
+    {
+      "id": "julien-el-fares",
+      "name": "Julien El Fares",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste français.",
+      "source": {
+        "label": "Wikipédia : Julien El Fares",
+        "url": "https://fr.wikipedia.org/wiki/Julien_El_Fares"
+      },
+      "image": null
+    },
+    {
+      "id": "patrick-grainville",
+      "name": "Patrick Grainville",
+      "year": 1947,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Patrick Grainville",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Grainville"
+      },
+      "image": null
+    },
+    {
+      "id": "alexis-renard",
+      "name": "Alexis Renard",
+      "year": 1999,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Cycliste français.",
+      "source": {
+        "label": "Wikipédia : Alexis Renard",
+        "url": "https://fr.wikipedia.org/wiki/Alexis_Renard"
+      },
+      "image": null
+    }
+  ]
+}

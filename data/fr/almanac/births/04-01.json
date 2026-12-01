@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "04-01",
+  "people": [
+    {
+      "id": "milan-kundera",
+      "name": "Milan Kundera",
+      "year": 1929,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancier, essayiste et dramaturge tchèque naturalisé français.",
+      "source": {
+        "label": "Wikipédia : Milan Kundera",
+        "url": "https://fr.wikipedia.org/wiki/Milan_Kundera"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-cohen-tannoudji",
+      "name": "Claude Cohen-Tannoudji",
+      "year": 1933,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français.",
+      "source": {
+        "label": "Wikipédia : Claude Cohen-Tannoudji",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Cohen-Tannoudji"
+      },
+      "image": null
+    },
+    {
+      "id": "sophie-germain",
+      "name": "Sophie Germain",
+      "year": 1776,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicienne et philosophe française.",
+      "source": {
+        "label": "Wikipédia : Sophie Germain",
+        "url": "https://fr.wikipedia.org/wiki/Sophie_Germain"
+      },
+      "image": null
+    },
+    {
+      "id": "edmond-rostand",
+      "name": "Edmond Rostand",
+      "year": 1868,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, dramaturge, poète, et essayiste français.",
+      "source": {
+        "label": "Wikipédia : Edmond Rostand",
+        "url": "https://fr.wikipedia.org/wiki/Edmond_Rostand"
+      },
+      "image": null
+    },
+    {
+      "id": "abbe-prevost",
+      "name": "Abbé Prévost",
+      "year": 1697,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancier, historien, journaliste, traducteur et homme d’Église français.",
+      "source": {
+        "label": "Wikipédia : Antoine François Prévost",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_Fran%C3%A7ois_Pr%C3%A9vost"
+      },
+      "image": null
+    },
+    {
+      "id": "alain-connes",
+      "name": "Alain Connes",
+      "year": 1947,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : Alain Connes",
+        "url": "https://fr.wikipedia.org/wiki/Alain_Connes"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-vladimirovitch-pozner",
+      "name": "Vladimir Vladimirovitch Pozner",
+      "year": 1934,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Journaliste franco-russo-américain.",
+      "source": {
+        "label": "Wikipédia : Vladimir Vladimirovitch Pozner",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Vladimirovitch_Pozner"
+      },
+      "image": null
+    },
+    {
+      "id": "logan-costa",
+      "name": "Logan Costa",
+      "year": 2001,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français et cap-verdien.",
+      "source": {
+        "label": "Wikipédia : Logan Costa",
+        "url": "https://fr.wikipedia.org/wiki/Logan_Costa"
+      },
+      "image": null
+    },
+    {
+      "id": "david-ngog",
+      "name": "David Ngog",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : David Ngog",
+        "url": "https://fr.wikipedia.org/wiki/David_Ngog"
+      },
+      "image": null
+    },
+    {
+      "id": "cecile-duflot",
+      "name": "Cécile Duflot",
+      "year": 1975,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Personnalité politique française.",
+      "source": {
+        "label": "Wikipédia : Cécile Duflot",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9cile_Duflot"
+      },
+      "image": null
+    },
+    {
+      "id": "kadidiatou-diani",
+      "name": "Kadidiatou Diani",
+      "year": 1995,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeuse française.",
+      "source": {
+        "label": "Wikipédia : Kadidiatou Diani",
+        "url": "https://fr.wikipedia.org/wiki/Kadidiatou_Diani"
+      },
+      "image": null
+    },
+    {
+      "id": "gerard-mestrallet",
+      "name": "Gérard Mestrallet",
+      "year": 1949,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Ancien PDG de GDF Suez.",
+      "source": {
+        "label": "Wikipédia : Gérard Mestrallet",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Mestrallet"
+      },
+      "image": null
+    },
+    {
+      "id": "catherine-millet",
+      "name": "Catherine Millet",
+      "year": 1948,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Critique d'art, commissaire d'exposition et écrivain français.",
+      "source": {
+        "label": "Wikipédia : Catherine Millet",
+        "url": "https://fr.wikipedia.org/wiki/Catherine_Millet"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-xavier-fabre",
+      "name": "François-Xavier Fabre",
+      "year": 1766,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français.",
+      "source": {
+        "label": "Wikipédia : François-Xavier Fabre",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Xavier_Fabre"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "04-20",
+  "people": [
+    {
+      "id": "napoleon-iii",
+      "name": "Napoléon III",
+      "year": 1808,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français et dernier monarque de France.",
+      "source": {
+        "label": "Wikipédia : Napoléon III",
+        "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_III"
+      },
+      "image": null
+    },
+    {
+      "id": "henry-de-montherlant",
+      "name": "Henry de Montherlant",
+      "year": 1895,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancier, essayiste, auteur dramatique et académicien français.",
+      "source": {
+        "label": "Wikipédia : Henry de Montherlant",
+        "url": "https://fr.wikipedia.org/wiki/Henry_de_Montherlant"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-maurras",
+      "name": "Charles Maurras",
+      "year": 1868,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Journaliste, essayiste, homme politique d'extrème droite et poète français.",
+      "source": {
+        "label": "Wikipédia : Charles Maurras",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Maurras"
+      },
+      "image": null
+    },
+    {
+      "id": "philippe-pinel",
+      "name": "Philippe Pinel",
+      "year": 1745,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin et psychiatre français.",
+      "source": {
+        "label": "Wikipédia : Philippe Pinel",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Pinel"
+      },
+      "image": null
+    },
+    {
+      "id": "aloysius-bertrand",
+      "name": "Aloysius Bertrand",
+      "year": 1807,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Poète, dramaturge et journaliste français.",
+      "source": {
+        "label": "Wikipédia : Aloysius Bertrand",
+        "url": "https://fr.wikipedia.org/wiki/Aloysius_Bertrand"
+      },
+      "image": null
+    },
+    {
+      "id": "marc-seguin",
+      "name": "Marc Seguin",
+      "year": 1786,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Inventeur, ingénieur et entrepreneur français.",
+      "source": {
+        "label": "Wikipédia : Marc Seguin",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Seguin"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-leiris",
+      "name": "Michel Leiris",
+      "year": 1901,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, poète, ethnologue et critique d'art français.",
+      "source": {
+        "label": "Wikipédia : Michel Leiris",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Leiris"
+      },
+      "image": null
+    },
+    {
+      "id": "nabil-ghilas",
+      "name": "Nabil Ghilas",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Nabil Ghilas",
+        "url": "https://fr.wikipedia.org/wiki/Nabil_Ghilas"
+      },
+      "image": null
+    },
+    {
+      "id": "fabio-quartararo",
+      "name": "Fabio Quartararo",
+      "year": 1999,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Pilote de vitesse moto français.",
+      "source": {
+        "label": "Wikipédia : Fabio Quartararo",
+        "url": "https://fr.wikipedia.org/wiki/Fabio_Quartararo"
+      },
+      "image": null
+    },
+    {
+      "id": "audrey-tcheumeo",
+      "name": "Audrey Tcheuméo",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Judokate française.",
+      "source": {
+        "label": "Wikipédia : Audrey Tcheuméo",
+        "url": "https://fr.wikipedia.org/wiki/Audrey_Tcheum%C3%A9o"
+      },
+      "image": null
+    },
+    {
+      "id": "eric-dupond-moretti",
+      "name": "Éric Dupond-Moretti",
+      "year": 1961,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Avocat et homme politique français.",
+      "source": {
+        "label": "Wikipédia : Éric Dupond-Moretti",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Dupond-Moretti"
+      },
+      "image": null
+    },
+    {
+      "id": "georginio-rutter",
+      "name": "Georginio Rutter",
+      "year": 2002,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Georginio Rutter",
+        "url": "https://fr.wikipedia.org/wiki/Georginio_Rutter"
+      },
+      "image": null
+    },
+    {
+      "id": "fleury-di-nallo",
+      "name": "Fleury Di Nallo",
+      "year": 1943,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Fleury Di Nallo",
+        "url": "https://fr.wikipedia.org/wiki/Fleury_Di_Nallo"
+      },
+      "image": null
+    },
+    {
+      "id": "myriam-bru",
+      "name": "Myriam Bru",
+      "year": 1930,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Myriam Bru",
+        "url": "https://fr.wikipedia.org/wiki/Myriam_Bru"
+      },
+      "image": null
+    }
+  ]
+}

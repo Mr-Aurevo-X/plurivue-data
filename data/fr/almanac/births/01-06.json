@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "01-06",
+  "people": [
+    {
+      "id": "gustave-dore",
+      "name": "Gustave Doré",
+      "year": 1832,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre et illustrateur français (1832-1883).",
+      "source": {
+        "label": "Wikipédia : Gustave Doré",
+        "url": "https://fr.wikipedia.org/wiki/Gustave_Dor%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "capucine",
+      "name": "Capucine",
+      "year": 1928,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Mannequin et actrice française, XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Capucine (actrice)",
+        "url": "https://fr.wikipedia.org/wiki/Capucine_(actrice)"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-ellul",
+      "name": "Jacques Ellul",
+      "year": 1912,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Professeur d'histoire du droit, sociologue et théologien protestant français.",
+      "source": {
+        "label": "Wikipédia : Jacques Ellul",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Ellul"
+      },
+      "image": null
+    },
+    {
+      "id": "alan-stivell",
+      "name": "Alan Stivell",
+      "year": 1944,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Musicien et chanteur breton.",
+      "source": {
+        "label": "Wikipédia : Alan Stivell",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Stivell"
+      },
+      "image": null
+    },
+    {
+      "id": "anselme-payen",
+      "name": "Anselme Payen",
+      "year": 1795,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Chimiste français.",
+      "source": {
+        "label": "Wikipédia : Anselme Payen",
+        "url": "https://fr.wikipedia.org/wiki/Anselme_Payen"
+      },
+      "image": null
+    },
+    {
+      "id": "steed-malbranque",
+      "name": "Steed Malbranque",
+      "year": 1980,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Steed Malbranque",
+        "url": "https://fr.wikipedia.org/wiki/Steed_Malbranque"
+      },
+      "image": null
+    },
+    {
+      "id": "andrea-ferreol",
+      "name": "Andréa Ferréol",
+      "year": 1947,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Andréa Ferréol",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9a_Ferr%C3%A9ol"
+      },
+      "image": null
+    },
+    {
+      "id": "sebastien-faure",
+      "name": "Sébastien Faure",
+      "year": 1858,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain anarchiste et libre-penseur français.",
+      "source": {
+        "label": "Wikipédia : Sébastien Faure",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Faure"
+      },
+      "image": null
+    },
+    {
+      "id": "bafode-diakite",
+      "name": "Bafodé Diakité",
+      "year": 2001,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur guinéen et français.",
+      "source": {
+        "label": "Wikipédia : Bafodé Diakité",
+        "url": "https://fr.wikipedia.org/wiki/Bafod%C3%A9_Diakit%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "jerome-roussillon",
+      "name": "Jérôme Roussillon",
+      "year": 1993,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Jérôme Roussillon",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Roussillon"
+      },
+      "image": null
+    },
+    {
+      "id": "margaux-pinot",
+      "name": "Margaux Pinot",
+      "year": 1994,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Judoka française.",
+      "source": {
+        "label": "Wikipédia : Margaux Pinot",
+        "url": "https://fr.wikipedia.org/wiki/Margaux_Pinot"
+      },
+      "image": null
+    },
+    {
+      "id": "philippe-perrin",
+      "name": "Philippe Perrin",
+      "year": 1963,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Astronaute français.",
+      "source": {
+        "label": "Wikipédia : Philippe Perrin",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Perrin"
+      },
+      "image": null
+    },
+    {
+      "id": "marianne-grunberg-manago",
+      "name": "Marianne Grunberg-Manago",
+      "year": 1921,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Biochimiste française.",
+      "source": {
+        "label": "Wikipédia : Marianne Grunberg-Manago",
+        "url": "https://fr.wikipedia.org/wiki/Marianne_Grunberg-Manago"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-rigal",
+      "name": "Georges Rigal",
+      "year": 1890,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Nageur français.",
+      "source": {
+        "label": "Wikipédia : Georges Rigal",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Rigal"
+      },
+      "image": null
+    }
+  ]
+}

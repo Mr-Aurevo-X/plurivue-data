@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-11",
+  "people": [
+    {
+      "id": "jacques-yves-cousteau",
+      "name": "Jacques-Yves Cousteau",
+      "year": 1910,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Explorateur océanographique français.",
+      "source": {
+        "label": "Wikipédia : Jacques-Yves Cousteau",
+        "url": "https://fr.wikipedia.org/wiki/Jacques-Yves_Cousteau"
+      },
+      "image": null
+    },
+    {
+      "id": "sebastien-lecornu",
+      "name": "Sébastien Lecornu",
+      "year": 1986,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État francais.",
+      "source": {
+        "label": "Wikipédia : Sébastien Lecornu",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Lecornu"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-de-laborde-de-monpezat",
+      "name": "Henri de Laborde de Monpezat",
+      "year": 1934,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Prince consort de Danemark de 1972 à 2018.",
+      "source": {
+        "label": "Wikipédia : Henri de Laborde de Monpezat",
+        "url": "https://fr.wikipedia.org/wiki/Henri_de_Laborde_de_Monpezat"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-alesi",
+      "name": "Jean Alesi",
+      "year": 1964,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote automobile.",
+      "source": {
+        "label": "Wikipédia : Jean Alesi",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Alesi"
+      },
+      "image": null
+    },
+    {
+      "id": "christophe-lemaitre",
+      "name": "Christophe Lemaitre",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Athlète français.",
+      "source": {
+        "label": "Wikipédia : Christophe Lemaitre",
+        "url": "https://fr.wikipedia.org/wiki/Christophe_Lemaitre"
+      },
+      "image": null
+    },
+    {
+      "id": "julian-alaphilippe",
+      "name": "Julian Alaphilippe",
+      "year": 1992,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste français.",
+      "source": {
+        "label": "Wikipédia : Julian Alaphilippe",
+        "url": "https://fr.wikipedia.org/wiki/Julian_Alaphilippe"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-fabry",
+      "name": "Charles Fabry",
+      "year": 1867,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français.",
+      "source": {
+        "label": "Wikipédia : Charles Fabry",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Fabry"
+      },
+      "image": null
+    },
+    {
+      "id": "jessica-fox",
+      "name": "Jessica Fox",
+      "year": 1994,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Céiste australienne d’origine française et britannique.",
+      "source": {
+        "label": "Wikipédia : Jessica Fox",
+        "url": "https://fr.wikipedia.org/wiki/Jessica_Fox"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-bove",
+      "name": "José Bové",
+      "year": 1953,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Agriculteur et homme politique français.",
+      "source": {
+        "label": "Wikipédia : José Bové",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Bov%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "emile-grumiaux",
+      "name": "Émile Grumiaux",
+      "year": 1861,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Archer français.",
+      "source": {
+        "label": "Wikipédia : Émile Grumiaux",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Grumiaux"
+      },
+      "image": null
+    },
+    {
+      "id": "frederick-tristan",
+      "name": "Frédérick Tristan",
+      "year": 1931,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Frédérick Tristan",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9rick_Tristan"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-louis-marie-poiret",
+      "name": "Jean-Louis Marie Poiret",
+      "year": 1755,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Abbé, naturaliste et voyageur (1755-1834).",
+      "source": {
+        "label": "Wikipédia : Jean-Louis Marie Poiret",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Louis_Marie_Poiret"
+      },
+      "image": null
+    },
+    {
+      "id": "roland-moreno",
+      "name": "Roland Moreno",
+      "year": 1945,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Inventeur français.",
+      "source": {
+        "label": "Wikipédia : Roland Moreno",
+        "url": "https://fr.wikipedia.org/wiki/Roland_Moreno"
+      },
+      "image": null
+    },
+    {
+      "id": "narcisse-achille-de-salvandy",
+      "name": "Narcisse-Achille de Salvandy",
+      "year": 1795,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Polémiste, romancier et historien ambassadeur, et politicien français (1795-1856).",
+      "source": {
+        "label": "Wikipédia : Narcisse-Achille de Salvandy",
+        "url": "https://fr.wikipedia.org/wiki/Narcisse-Achille_de_Salvandy"
+      },
+      "image": null
+    }
+  ]
+}

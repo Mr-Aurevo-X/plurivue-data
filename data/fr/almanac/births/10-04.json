@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "10-04",
+  "people": [
+    {
+      "id": "jean-francois-millet",
+      "name": "Jean-François Millet",
+      "year": 1814,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Artiste-peintre réaliste français du XIXe siècle.",
+      "source": {
+        "label": "Wikipédia : Jean-François Millet",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Millet"
+      },
+      "image": null
+    },
+    {
+      "id": "najat-vallaud-belkacem",
+      "name": "Najat Vallaud-Belkacem",
+      "year": 1977,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Najat Vallaud-Belkacem",
+        "url": "https://fr.wikipedia.org/wiki/Najat_Vallaud-Belkacem"
+      },
+      "image": null
+    },
+    {
+      "id": "tcheky-karyo",
+      "name": "Tchéky Karyo",
+      "year": 1953,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur et chanteur franco-turc.",
+      "source": {
+        "label": "Wikipédia : Tchéky Karyo",
+        "url": "https://fr.wikipedia.org/wiki/Tch%C3%A9ky_Karyo"
+      },
+      "image": null
+    },
+    {
+      "id": "felix-gouin",
+      "name": "Félix Gouin",
+      "year": 1884,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Félix Gouin",
+        "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Gouin"
+      },
+      "image": null
+    },
+    {
+      "id": "sara-forestier",
+      "name": "Sara Forestier",
+      "year": 1986,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Sara Forestier",
+        "url": "https://fr.wikipedia.org/wiki/Sara_Forestier"
+      },
+      "image": null
+    },
+    {
+      "id": "andre-salmon",
+      "name": "André Salmon",
+      "year": 1881,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Poète, romancier et critique d'art français.",
+      "source": {
+        "label": "Wikipédia : André Salmon",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Salmon"
+      },
+      "image": null
+    },
+    {
+      "id": "auguste-de-saint-hilaire",
+      "name": "Auguste de Saint-Hilaire",
+      "year": 1779,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Botaniste et explorateur français (1779–1853).",
+      "source": {
+        "label": "Wikipédia : Auguste de Saint-Hilaire",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_de_Saint-Hilaire"
+      },
+      "image": null
+    },
+    {
+      "id": "tessa-worley",
+      "name": "Tessa Worley",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Skieuse française.",
+      "source": {
+        "label": "Wikipédia : Tessa Worley",
+        "url": "https://fr.wikipedia.org/wiki/Tessa_Worley"
+      },
+      "image": null
+    },
+    {
+      "id": "alain-danielou",
+      "name": "Alain Daniélou",
+      "year": 1907,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Musicologue et indianiste français.",
+      "source": {
+        "label": "Wikipédia : Alain Daniélou",
+        "url": "https://fr.wikipedia.org/wiki/Alain_Dani%C3%A9lou"
+      },
+      "image": null
+    },
+    {
+      "id": "adolphe-niel",
+      "name": "Adolphe Niel",
+      "year": 1802,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Général français.",
+      "source": {
+        "label": "Wikipédia : Adolphe Niel",
+        "url": "https://fr.wikipedia.org/wiki/Adolphe_Niel"
+      },
+      "image": null
+    },
+    {
+      "id": "arthur-zagre",
+      "name": "Arthur Zagré",
+      "year": 2001,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur burkinabé et français.",
+      "source": {
+        "label": "Wikipédia : Arthur Zagré",
+        "url": "https://fr.wikipedia.org/wiki/Arthur_Zagr%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "julien-simon",
+      "name": "Julien Simon",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste français.",
+      "source": {
+        "label": "Wikipédia : Julien Simon",
+        "url": "https://fr.wikipedia.org/wiki/Julien_Simon"
+      },
+      "image": null
+    },
+    {
+      "id": "leon-serpollet",
+      "name": "Léon Serpollet",
+      "year": 1858,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote automobile français.",
+      "source": {
+        "label": "Wikipédia : Léon Serpollet",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Serpollet"
+      },
+      "image": null
+    },
+    {
+      "id": "felix-pyat",
+      "name": "Félix Pyat",
+      "year": 1810,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Journaliste, auteur dramatique et homme politique français, personnalité de la Commune de Paris.",
+      "source": {
+        "label": "Wikipédia : Félix Pyat",
+        "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Pyat"
+      },
+      "image": null
+    }
+  ]
+}

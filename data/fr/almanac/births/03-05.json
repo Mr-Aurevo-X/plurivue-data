@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "03-05",
+  "people": [
+    {
+      "id": "bernard-arnault",
+      "name": "Bernard Arnault",
+      "year": 1949,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Chef d'entreprise français.",
+      "source": {
+        "label": "Wikipédia : Bernard Arnault",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Arnault"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-devoret",
+      "name": "Michel Devoret",
+      "year": 1953,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français, prix Nobel de physique 2025.",
+      "source": {
+        "label": "Wikipédia : Michel Devoret",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Devoret"
+      },
+      "image": null
+    },
+    {
+      "id": "laurent-schwartz",
+      "name": "Laurent Schwartz",
+      "year": 1915,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : Laurent Schwartz (mathématicien)",
+        "url": "https://fr.wikipedia.org/wiki/Laurent_Schwartz_(math%C3%A9maticien)"
+      },
+      "image": null
+    },
+    {
+      "id": "etienne-jules-marey",
+      "name": "Étienne-Jules Marey",
+      "year": 1830,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin français, inventeur de la chronophotographie.",
+      "source": {
+        "label": "Wikipédia : Étienne-Jules Marey",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89tienne-Jules_Marey"
+      },
+      "image": null
+    },
+    {
+      "id": "youssouf-sabaly",
+      "name": "Youssouf Sabaly",
+      "year": 1993,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais et français.",
+      "source": {
+        "label": "Wikipédia : Youssouf Sabaly",
+        "url": "https://fr.wikipedia.org/wiki/Youssouf_Sabaly"
+      },
+      "image": null
+    },
+    {
+      "id": "guillaume-hoarau",
+      "name": "Guillaume Hoarau",
+      "year": 1984,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Guillaume Hoarau",
+        "url": "https://fr.wikipedia.org/wiki/Guillaume_Hoarau"
+      },
+      "image": null
+    },
+    {
+      "id": "yoshua-bengio",
+      "name": "Yoshua Bengio",
+      "year": 1964,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Informaticien et chercheur en intelligence artificielle.",
+      "source": {
+        "label": "Wikipédia : Yoshua Bengio",
+        "url": "https://fr.wikipedia.org/wiki/Yoshua_Bengio"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-verges",
+      "name": "Jacques Vergès",
+      "year": 1925,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Avocat, militant politique et écrivain franco-algérien.",
+      "source": {
+        "label": "Wikipédia : Jacques Vergès",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Verg%C3%A8s"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-babinet",
+      "name": "Jacques Babinet",
+      "year": 1794,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien et astronome français.",
+      "source": {
+        "label": "Wikipédia : Jacques Babinet",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Babinet"
+      },
+      "image": null
+    },
+    {
+      "id": "liassine-cadamuro-bentaiba",
+      "name": "Liassine Cadamuro-Bentaïba",
+      "year": 1988,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur franco-algérien.",
+      "source": {
+        "label": "Wikipédia : Liassine Cadamuro",
+        "url": "https://fr.wikipedia.org/wiki/Liassine_Cadamuro"
+      },
+      "image": null
+    },
+    {
+      "id": "elisabeth-badinter",
+      "name": "Élisabeth Badinter",
+      "year": 1944,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe et féministe française.",
+      "source": {
+        "label": "Wikipédia : Élisabeth Badinter",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Badinter"
+      },
+      "image": null
+    },
+    {
+      "id": "amina-annabi",
+      "name": "Amina Annabi",
+      "year": 1962,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice franco-tunisienne.",
+      "source": {
+        "label": "Wikipédia : Amina Annabi",
+        "url": "https://fr.wikipedia.org/wiki/Amina_Annabi"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-dorleans",
+      "name": "Marie d’Orléans",
+      "year": 1625,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Duchesse de Nemours.",
+      "source": {
+        "label": "Wikipédia : Marie de Nemours",
+        "url": "https://fr.wikipedia.org/wiki/Marie_de_Nemours"
+      },
+      "image": null
+    },
+    {
+      "id": "clementine-delait",
+      "name": "Clémentine Delait",
+      "year": 1865,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Femme à barbe française.",
+      "source": {
+        "label": "Wikipédia : Clémentine Delait",
+        "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9mentine_Delait"
+      },
+      "image": null
+    }
+  ]
+}

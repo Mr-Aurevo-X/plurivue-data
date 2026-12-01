@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-27",
+  "people": [
+    {
+      "id": "emma-goldman",
+      "name": "Emma Goldman",
+      "year": 1869,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Anarchiste et féministe d’origine lituanienne.",
+      "source": {
+        "label": "Wikipédia : Emma Goldman",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Goldman"
+      },
+      "image": null
+    },
+    {
+      "id": "isabelle-adjani",
+      "name": "Isabelle Adjani",
+      "year": 1955,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Isabelle Adjani",
+        "url": "https://fr.wikipedia.org/wiki/Isabelle_Adjani"
+      },
+      "image": null
+    },
+    {
+      "id": "gaston-bachelard",
+      "name": "Gaston Bachelard",
+      "year": 1884,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Gaston Bachelard",
+        "url": "https://fr.wikipedia.org/wiki/Gaston_Bachelard"
+      },
+      "image": null
+    },
+    {
+      "id": "alexis-bouvard",
+      "name": "Alexis Bouvard",
+      "year": 1767,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Astronome français.",
+      "source": {
+        "label": "Wikipédia : Alexis Bouvard",
+        "url": "https://fr.wikipedia.org/wiki/Alexis_Bouvard"
+      },
+      "image": null
+    },
+    {
+      "id": "jeanricner-bellegarde",
+      "name": "Jeanricner Bellegarde",
+      "year": 1998,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur franco-haitien.",
+      "source": {
+        "label": "Wikipédia : Jean-Ricner Bellegarde",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Ricner_Bellegarde"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-deval",
+      "name": "Jacques Deval",
+      "year": 1890,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Dramaturge, scénariste et réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Jacques Deval",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Deval"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-certain-de-canrobert",
+      "name": "François Certain de Canrobert",
+      "year": 1809,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Général français, Maréchal de France.",
+      "source": {
+        "label": "Wikipédia : François Certain de Canrobert",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Certain_de_Canrobert"
+      },
+      "image": null
+    },
+    {
+      "id": "jerome-carcopino",
+      "name": "Jérôme Carcopino",
+      "year": 1881,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Archéologue, épigraphiste et historien français (1881-1970).",
+      "source": {
+        "label": "Wikipédia : Jérôme Carcopino",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Carcopino"
+      },
+      "image": null
+    },
+    {
+      "id": "laurent-terzieff",
+      "name": "Laurent Terzieff",
+      "year": 1935,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur et metteur en scène français (1935–2010).",
+      "source": {
+        "label": "Wikipédia : Laurent Terzieff",
+        "url": "https://fr.wikipedia.org/wiki/Laurent_Terzieff"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-montet",
+      "name": "Pierre Montet",
+      "year": 1885,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Égyptologue français.",
+      "source": {
+        "label": "Wikipédia : Pierre Montet",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Montet"
+      },
+      "image": null
+    },
+    {
+      "id": "regine-cavagnoud",
+      "name": "Régine Cavagnoud",
+      "year": 1970,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Skieuse française.",
+      "source": {
+        "label": "Wikipédia : Régine Cavagnoud",
+        "url": "https://fr.wikipedia.org/wiki/R%C3%A9gine_Cavagnoud"
+      },
+      "image": null
+    },
+    {
+      "id": "adil-hermach",
+      "name": "Adil Hermach",
+      "year": 1986,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur marocain et français.",
+      "source": {
+        "label": "Wikipédia : Adil Hermach",
+        "url": "https://fr.wikipedia.org/wiki/Adil_Hermach"
+      },
+      "image": null
+    },
+    {
+      "id": "shumona-sinha",
+      "name": "Shumona Sinha",
+      "year": 1973,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivaine franco-indienne.",
+      "source": {
+        "label": "Wikipédia : Shumona Sinha",
+        "url": "https://fr.wikipedia.org/wiki/Shumona_Sinha"
+      },
+      "image": null
+    },
+    {
+      "id": "laurent-porchier",
+      "name": "Laurent Porchier",
+      "year": 1968,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Rameur français.",
+      "source": {
+        "label": "Wikipédia : Laurent Porchier",
+        "url": "https://fr.wikipedia.org/wiki/Laurent_Porchier"
+      },
+      "image": null
+    }
+  ]
+}

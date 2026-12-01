@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "07-12",
+  "people": [
+    {
+      "id": "claude-bernard",
+      "name": "Claude Bernard",
+      "year": 1813,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin et physiologiste français.",
+      "source": {
+        "label": "Wikipédia : Claude Bernard",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Bernard"
+      },
+      "image": null
+    },
+    {
+      "id": "lionel-jospin",
+      "name": "Lionel Jospin",
+      "year": 1937,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Lionel Jospin",
+        "url": "https://fr.wikipedia.org/wiki/Lionel_Jospin"
+      },
+      "image": null
+    },
+    {
+      "id": "eugene-boudin",
+      "name": "Eugène Boudin",
+      "year": 1824,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français, père de l'impressionnisme (1824-1898).",
+      "source": {
+        "label": "Wikipédia : Eugène Boudin",
+        "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Boudin"
+      },
+      "image": null
+    },
+    {
+      "id": "max-jacob",
+      "name": "Max Jacob",
+      "year": 1876,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Poète, romancier, essayiste, épistolier et peintre français.",
+      "source": {
+        "label": "Wikipédia : Max Jacob",
+        "url": "https://fr.wikipedia.org/wiki/Max_Jacob"
+      },
+      "image": null
+    },
+    {
+      "id": "moussa-dembele",
+      "name": "Moussa Dembélé",
+      "year": 1996,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur malien et français.",
+      "source": {
+        "label": "Wikipédia : Moussa Dembélé (football)",
+        "url": "https://fr.wikipedia.org/wiki/Moussa_Demb%C3%A9l%C3%A9_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "albert-calmette",
+      "name": "Albert Calmette",
+      "year": 1863,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin et bactériologiste français.",
+      "source": {
+        "label": "Wikipédia : Albert Calmette",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Calmette"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-chanel",
+      "name": "Pierre Chanel",
+      "year": 1803,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Saint catholique (1803-1841).",
+      "source": {
+        "label": "Wikipédia : Pierre Chanel",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Chanel"
+      },
+      "image": null
+    },
+    {
+      "id": "amandine-buchard",
+      "name": "Amandine Buchard",
+      "year": 1995,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Judokate française.",
+      "source": {
+        "label": "Wikipédia : Amandine Buchard",
+        "url": "https://fr.wikipedia.org/wiki/Amandine_Buchard"
+      },
+      "image": null
+    },
+    {
+      "id": "valentin-madouas",
+      "name": "Valentin Madouas",
+      "year": 1996,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste français.",
+      "source": {
+        "label": "Wikipédia : Valentin Madouas",
+        "url": "https://fr.wikipedia.org/wiki/Valentin_Madouas"
+      },
+      "image": null
+    },
+    {
+      "id": "guillaume-gille",
+      "name": "Guillaume Gille",
+      "year": 1976,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Handballeur et entraîneur français.",
+      "source": {
+        "label": "Wikipédia : Guillaume Gille",
+        "url": "https://fr.wikipedia.org/wiki/Guillaume_Gille"
+      },
+      "image": null
+    },
+    {
+      "id": "aure-atika",
+      "name": "Aure Atika",
+      "year": 1970,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Aure Atika",
+        "url": "https://fr.wikipedia.org/wiki/Aure_Atika"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-kevin-duverne",
+      "name": "Jean-Kévin Duverne",
+      "year": 1997,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur franco-haitien.",
+      "source": {
+        "label": "Wikipédia : Jean-Kévin Duverne",
+        "url": "https://fr.wikipedia.org/wiki/Jean-K%C3%A9vin_Duverne"
+      },
+      "image": null
+    },
+    {
+      "id": "mylene-jampanoi",
+      "name": "Mylène Jampanoï",
+      "year": 1980,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Mylène Jampanoï",
+        "url": "https://fr.wikipedia.org/wiki/Myl%C3%A8ne_Jampano%C3%AF"
+      },
+      "image": null
+    },
+    {
+      "id": "la-goulue",
+      "name": "La Goulue",
+      "year": 1866,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Danseuse de French-Cancan.",
+      "source": {
+        "label": "Wikipédia : La Goulue",
+        "url": "https://fr.wikipedia.org/wiki/La_Goulue"
+      },
+      "image": null
+    }
+  ]
+}

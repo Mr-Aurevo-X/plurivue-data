@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "10-23",
+  "people": [
+    {
+      "id": "pierre-larousse",
+      "name": "Pierre Larousse",
+      "year": 1817,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Grammairien, lexicographe et encyclopédiste français.",
+      "source": {
+        "label": "Wikipédia : Pierre Larousse",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Larousse"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolas-edme-restif-de-la-bretonne",
+      "name": "Nicolas Edme Restif de La Bretonne",
+      "year": 1734,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Nicolas-Edme Rétif de La Bretonne",
+        "url": "https://fr.wikipedia.org/wiki/Nicolas-Edme_R%C3%A9tif_de_La_Bretonne"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-milne-edwards",
+      "name": "Henri Milne Edwards",
+      "year": 1800,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Zoologiste français (1800-1885).",
+      "source": {
+        "label": "Wikipédia : Henri Milne Edwards",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Milne_Edwards"
+      },
+      "image": null
+    },
+    {
+      "id": "ange-jacques-gabriel",
+      "name": "Ange-Jacques Gabriel",
+      "year": 1698,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Architecte français.",
+      "source": {
+        "label": "Wikipédia : Ange-Jacques Gabriel",
+        "url": "https://fr.wikipedia.org/wiki/Ange-Jacques_Gabriel"
+      },
+      "image": null
+    },
+    {
+      "id": "edouard-branly",
+      "name": "Édouard Branly",
+      "year": 1844,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien et médecin français.",
+      "source": {
+        "label": "Wikipédia : Édouard Branly",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Branly"
+      },
+      "image": null
+    },
+    {
+      "id": "bella-darvi",
+      "name": "Bella Darvi",
+      "year": 1928,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice polonaise.",
+      "source": {
+        "label": "Wikipédia : Bella Darvi",
+        "url": "https://fr.wikipedia.org/wiki/Bella_Darvi"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-louis-forain",
+      "name": "Jean-Louis Forain",
+      "year": 1852,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre, goguettier, illustrateur et graveur français (1852-1931).",
+      "source": {
+        "label": "Wikipédia : Jean-Louis Forain",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Louis_Forain"
+      },
+      "image": null
+    },
+    {
+      "id": "maurice-tillet",
+      "name": "Maurice Tillet",
+      "year": 1903,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Catcheur (lutteur professionnel) français (1903–1954).",
+      "source": {
+        "label": "Wikipédia : Maurice Tillet",
+        "url": "https://fr.wikipedia.org/wiki/Maurice_Tillet"
+      },
+      "image": null
+    },
+    {
+      "id": "felix-ravaisson",
+      "name": "Félix Ravaisson",
+      "year": 1813,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe et archéologue français.",
+      "source": {
+        "label": "Wikipédia : Félix Ravaisson",
+        "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Ravaisson"
+      },
+      "image": null
+    },
+    {
+      "id": "elie-okobo",
+      "name": "Élie Okobo",
+      "year": 1997,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur français de basket-ball.",
+      "source": {
+        "label": "Wikipédia : Élie Okobo",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lie_Okobo"
+      },
+      "image": null
+    },
+    {
+      "id": "gael-touya",
+      "name": "Gaël Touya",
+      "year": 1973,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeur français.",
+      "source": {
+        "label": "Wikipédia : Gaël Touya",
+        "url": "https://fr.wikipedia.org/wiki/Ga%C3%ABl_Touya"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-netter",
+      "name": "Claude Netter",
+      "year": 1924,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeur français.",
+      "source": {
+        "label": "Wikipédia : Claude Netter",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Netter"
+      },
+      "image": null
+    },
+    {
+      "id": "lionel-zinsou",
+      "name": "Lionel Zinsou",
+      "year": 1954,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Économiste franco-béninois et homme d'État béninois.",
+      "source": {
+        "label": "Wikipédia : Lionel Zinsou",
+        "url": "https://fr.wikipedia.org/wiki/Lionel_Zinsou"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-gope-fenepej",
+      "name": "Georges Gope-Fenepej",
+      "year": 1988,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur calédonien.",
+      "source": {
+        "label": "Wikipédia : Georges Gope-Fenepej",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Gope-Fenepej"
+      },
+      "image": null
+    }
+  ]
+}

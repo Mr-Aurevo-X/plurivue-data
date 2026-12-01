@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "10-25",
+  "people": [
+    {
+      "id": "georges-bizet",
+      "name": "Georges Bizet",
+      "year": 1838,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Georges Bizet",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Bizet"
+      },
+      "image": null
+    },
+    {
+      "id": "evariste-galois",
+      "name": "Évariste Galois",
+      "year": 1811,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : Évariste Galois",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89variste_Galois"
+      },
+      "image": null
+    },
+    {
+      "id": "esther-duflo",
+      "name": "Esther Duflo",
+      "year": 1972,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Économiste franco-américaine.",
+      "source": {
+        "label": "Wikipédia : Esther Duflo",
+        "url": "https://fr.wikipedia.org/wiki/Esther_Duflo"
+      },
+      "image": null
+    },
+    {
+      "id": "annie-girardot",
+      "name": "Annie Girardot",
+      "year": 1931,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Annie Girardot",
+        "url": "https://fr.wikipedia.org/wiki/Annie_Girardot"
+      },
+      "image": null
+    },
+    {
+      "id": "abel-gance",
+      "name": "Abel Gance",
+      "year": 1889,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Abel Gance",
+        "url": "https://fr.wikipedia.org/wiki/Abel_Gance"
+      },
+      "image": null
+    },
+    {
+      "id": "mathieu-amalric",
+      "name": "Mathieu Amalric",
+      "year": 1965,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Mathieu Amalric",
+        "url": "https://fr.wikipedia.org/wiki/Mathieu_Amalric"
+      },
+      "image": null
+    },
+    {
+      "id": "clarisse-agbegnenou",
+      "name": "Clarisse Agbegnenou",
+      "year": 1992,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Judokate franco-togolaise.",
+      "source": {
+        "label": "Wikipédia : Clarisse Agbegnenou",
+        "url": "https://fr.wikipedia.org/wiki/Clarisse_Agbegnenou"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-cahun",
+      "name": "Claude Cahun",
+      "year": 1894,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Artiste et résistante française (1894–1954).",
+      "source": {
+        "label": "Wikipédia : Claude Cahun",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Cahun"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-joseph-lefebvre",
+      "name": "François-Joseph Lefebvre",
+      "year": 1755,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Général français.",
+      "source": {
+        "label": "Wikipédia : François Joseph Lefebvre",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Joseph_Lefebvre"
+      },
+      "image": null
+    },
+    {
+      "id": "lionel-charbonnier",
+      "name": "Lionel Charbonnier",
+      "year": 1966,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur français.",
+      "source": {
+        "label": "Wikipédia : Lionel Charbonnier",
+        "url": "https://fr.wikipedia.org/wiki/Lionel_Charbonnier"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-d-orleans",
+      "name": "Louis d'Orléans",
+      "year": 1814,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Général français.",
+      "source": {
+        "label": "Wikipédia : Louis d'Orléans (1814-1896)",
+        "url": "https://fr.wikipedia.org/wiki/Louis_d%27Orl%C3%A9ans_(1814-1896)"
+      },
+      "image": null
+    },
+    {
+      "id": "genevieve-de-gaulle-anthonioz",
+      "name": "Geneviève de Gaulle-Anthonioz",
+      "year": 1920,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Résistante française.",
+      "source": {
+        "label": "Wikipédia : Geneviève de Gaulle-Anthonioz",
+        "url": "https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_de_Gaulle-Anthonioz"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-jouve",
+      "name": "Richard Jouve",
+      "year": 1994,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Fondeur français.",
+      "source": {
+        "label": "Wikipédia : Richard Jouve",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Jouve"
+      },
+      "image": null
+    },
+    {
+      "id": "simon-gauzy",
+      "name": "Simon Gauzy",
+      "year": 1994,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pongiste français.",
+      "source": {
+        "label": "Wikipédia : Simon Gauzy",
+        "url": "https://fr.wikipedia.org/wiki/Simon_Gauzy"
+      },
+      "image": null
+    }
+  ]
+}

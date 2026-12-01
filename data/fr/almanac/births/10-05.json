@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "10-05",
+  "people": [
+    {
+      "id": "denis-diderot",
+      "name": "Denis Diderot",
+      "year": 1713,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, philosophe et encyclopédiste français.",
+      "source": {
+        "label": "Wikipédia : Denis Diderot",
+        "url": "https://fr.wikipedia.org/wiki/Denis_Diderot"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-laforet",
+      "name": "Marie Laforêt",
+      "year": 1939,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice franco-suisse.",
+      "source": {
+        "label": "Wikipédia : Marie Laforêt",
+        "url": "https://fr.wikipedia.org/wiki/Marie_Lafor%C3%AAt"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-bidault",
+      "name": "Georges Bidault",
+      "year": 1899,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Georges Bidault",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Bidault"
+      },
+      "image": null
+    },
+    {
+      "id": "cedric-villani",
+      "name": "Cédric Villani",
+      "year": 1973,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien et homme politique français.",
+      "source": {
+        "label": "Wikipédia : Cédric Villani",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Villani"
+      },
+      "image": null
+    },
+    {
+      "id": "madame-de-montespan",
+      "name": "Madame de Montespan",
+      "year": 1640,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Favorite de Louis XIV.",
+      "source": {
+        "label": "Wikipédia : Madame de Montespan",
+        "url": "https://fr.wikipedia.org/wiki/Madame_de_Montespan"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-d-eon-de-beaumont",
+      "name": "Charles d'Éon de Beaumont",
+      "year": 1728,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Diplomate et homme de lettre français.",
+      "source": {
+        "label": "Wikipédia : Charles d'Éon de Beaumont",
+        "url": "https://fr.wikipedia.org/wiki/Charles_d%27%C3%89on_de_Beaumont"
+      },
+      "image": null
+    },
+    {
+      "id": "fidji-simo",
+      "name": "Fidji Simo",
+      "year": 1985,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Femme d'affaires franco-américaine.",
+      "source": {
+        "label": "Wikipédia : Fidji Simo",
+        "url": "https://fr.wikipedia.org/wiki/Fidji_Simo"
+      },
+      "image": null
+    },
+    {
+      "id": "edouard-detaille",
+      "name": "Édouard Detaille",
+      "year": 1848,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français.",
+      "source": {
+        "label": "Wikipédia : Édouard Detaille",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Detaille"
+      },
+      "image": null
+    },
+    {
+      "id": "edouard-chavannes",
+      "name": "Édouard Chavannes",
+      "year": 1865,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Sinologue français.",
+      "source": {
+        "label": "Wikipédia : Édouard Chavannes",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Chavannes"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-joseph-champollion",
+      "name": "Jacques-Joseph Champollion",
+      "year": 1778,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Archéologue et bibliothécaire français (1778-1867).",
+      "source": {
+        "label": "Wikipédia : Jacques-Joseph Champollion",
+        "url": "https://fr.wikipedia.org/wiki/Jacques-Joseph_Champollion"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-lumiere",
+      "name": "Louis Lumière",
+      "year": 1864,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Inventeur français.",
+      "source": {
+        "label": "Wikipédia : Louis Lumière",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Lumi%C3%A8re"
+      },
+      "image": null
+    },
+    {
+      "id": "lucien-merignac",
+      "name": "Lucien Mérignac",
+      "year": 1873,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeur français.",
+      "source": {
+        "label": "Wikipédia : Lucien Mérignac",
+        "url": "https://fr.wikipedia.org/wiki/Lucien_M%C3%A9rignac"
+      },
+      "image": null
+    },
+    {
+      "id": "corine-petit",
+      "name": "Corine Petit",
+      "year": 1983,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeuse française.",
+      "source": {
+        "label": "Wikipédia : Corine Petit",
+        "url": "https://fr.wikipedia.org/wiki/Corine_Petit"
+      },
+      "image": null
+    },
+    {
+      "id": "dianbobo-balde",
+      "name": "Dianbobo Baldé",
+      "year": 1975,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur guinéen et français.",
+      "source": {
+        "label": "Wikipédia : Dianbobo Baldé",
+        "url": "https://fr.wikipedia.org/wiki/Dianbobo_Bald%C3%A9"
+      },
+      "image": null
+    }
+  ]
+}

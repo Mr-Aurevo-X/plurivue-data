@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-07",
+  "people": [
+    {
+      "id": "paul-gauguin",
+      "name": "Paul Gauguin",
+      "year": 1848,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français (1848-1903).",
+      "source": {
+        "label": "Wikipédia : Paul Gauguin",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Gauguin"
+      },
+      "image": null
+    },
+    {
+      "id": "fred-vargas",
+      "name": "Fred Vargas",
+      "year": 1957,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Archéozoologue et romancière française.",
+      "source": {
+        "label": "Wikipédia : Fred Vargas",
+        "url": "https://fr.wikipedia.org/wiki/Fred_Vargas"
+      },
+      "image": null
+    },
+    {
+      "id": "tanguy-kouassi",
+      "name": "Tanguy Kouassi",
+      "year": 2002,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Tanguy Kouassi",
+        "url": "https://fr.wikipedia.org/wiki/Tanguy_Kouassi"
+      },
+      "image": null
+    },
+    {
+      "id": "roberto-alagna",
+      "name": "Roberto Alagna",
+      "year": 1963,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Ténor franco-italien.",
+      "source": {
+        "label": "Wikipédia : Roberto Alagna",
+        "url": "https://fr.wikipedia.org/wiki/Roberto_Alagna"
+      },
+      "image": null
+    },
+    {
+      "id": "gerard-genette",
+      "name": "Gérard Genette",
+      "year": 1930,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Critique littéraire et théoricien de la littérature français.",
+      "source": {
+        "label": "Wikipédia : Gérard Genette",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Genette"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-marchais",
+      "name": "Georges Marchais",
+      "year": 1920,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français.",
+      "source": {
+        "label": "Wikipédia : Georges Marchais",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Marchais"
+      },
+      "image": null
+    },
+    {
+      "id": "cedric-sorhaindo",
+      "name": "Cédric Sorhaindo",
+      "year": 1984,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Handballeur français.",
+      "source": {
+        "label": "Wikipédia : Cédric Sorhaindo",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Sorhaindo"
+      },
+      "image": null
+    },
+    {
+      "id": "faiza-guene",
+      "name": "Faïza Guène",
+      "year": 1985,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivaine française.",
+      "source": {
+        "label": "Wikipédia : Faïza Guène",
+        "url": "https://fr.wikipedia.org/wiki/Fa%C3%AFza_Gu%C3%A8ne"
+      },
+      "image": null
+    },
+    {
+      "id": "hubert-auriol",
+      "name": "Hubert Auriol",
+      "year": 1952,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote de rallye-raid français.",
+      "source": {
+        "label": "Wikipédia : Hubert Auriol",
+        "url": "https://fr.wikipedia.org/wiki/Hubert_Auriol"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-lataste",
+      "name": "Jacques Lataste",
+      "year": 1922,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeur français.",
+      "source": {
+        "label": "Wikipédia : Jacques Lataste",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Lataste"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-laure-viard",
+      "name": "Anne-Laure Viard",
+      "year": 1981,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Kayakiste française.",
+      "source": {
+        "label": "Wikipédia : Anne-Laure Viard",
+        "url": "https://fr.wikipedia.org/wiki/Anne-Laure_Viard"
+      },
+      "image": null
+    },
+    {
+      "id": "aurelie-muller",
+      "name": "Aurélie Muller",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Nageuse française.",
+      "source": {
+        "label": "Wikipédia : Aurélie Muller",
+        "url": "https://fr.wikipedia.org/wiki/Aur%C3%A9lie_Muller"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-renard",
+      "name": "Alexandre Renard",
+      "year": 1906,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Cardinal de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Alexandre Renard",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Renard"
+      },
+      "image": null
+    },
+    {
+      "id": "yann-samuell",
+      "name": "Yann Samuell",
+      "year": 1965,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cinéaste français.",
+      "source": {
+        "label": "Wikipédia : Yann Samuell",
+        "url": "https://fr.wikipedia.org/wiki/Yann_Samuell"
+      },
+      "image": null
+    }
+  ]
+}

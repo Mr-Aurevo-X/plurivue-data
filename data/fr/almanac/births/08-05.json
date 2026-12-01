@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "08-05",
+  "people": [
+    {
+      "id": "guy-de-maupassant",
+      "name": "Guy de Maupassant",
+      "year": 1850,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain et journaliste littéraire français (1850-1893).",
+      "source": {
+        "label": "Wikipédia : Guy de Maupassant",
+        "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
+      },
+      "image": null
+    },
+    {
+      "id": "marine-le-pen",
+      "name": "Marine Le Pen",
+      "year": 1968,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Marine Le Pen",
+        "url": "https://fr.wikipedia.org/wiki/Marine_Le_Pen"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-hjbjerg",
+      "name": "Pierre Højbjerg",
+      "year": 1995,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur danois et français.",
+      "source": {
+        "label": "Wikipédia : Pierre-Emile Højbjerg",
+        "url": "https://fr.wikipedia.org/wiki/Pierre-Emile_H%C3%B8jbjerg"
+      },
+      "image": null
+    },
+    {
+      "id": "abbe-pierre",
+      "name": "abbé Pierre",
+      "year": 1912,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Prêtre catholique et homme politique français.",
+      "source": {
+        "label": "Wikipédia : Abbé Pierre",
+        "url": "https://fr.wikipedia.org/wiki/Abb%C3%A9_Pierre"
+      },
+      "image": null
+    },
+    {
+      "id": "ambroise-thomas",
+      "name": "Ambroise Thomas",
+      "year": 1811,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Ambroise Thomas",
+        "url": "https://fr.wikipedia.org/wiki/Ambroise_Thomas"
+      },
+      "image": null
+    },
+    {
+      "id": "elisabeth-depardieu",
+      "name": "Élisabeth Depardieu",
+      "year": 1941,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse française.",
+      "source": {
+        "label": "Wikipédia : Élisabeth Depardieu",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Depardieu"
+      },
+      "image": null
+    },
+    {
+      "id": "gregory-sertic",
+      "name": "Grégory Sertic",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur franco-croate.",
+      "source": {
+        "label": "Wikipédia : Grégory Sertic",
+        "url": "https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Sertic"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-d-orleans",
+      "name": "Anne d'Orléans",
+      "year": 1906,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Aristocrate française (1906-1986).",
+      "source": {
+        "label": "Wikipédia : Anne d'Orléans (1906-1986)",
+        "url": "https://fr.wikipedia.org/wiki/Anne_d%27Orl%C3%A9ans_(1906-1986)"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-aitoff",
+      "name": "Vladimir Aïtoff",
+      "year": 1879,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de rugby français.",
+      "source": {
+        "label": "Wikipédia : Vladimir Aïtoff",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_A%C3%AFtoff"
+      },
+      "image": null
+    },
+    {
+      "id": "lucas-gourna-douath",
+      "name": "Lucas Gourna-Douath",
+      "year": 2003,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Lucas Gourna-Douath",
+        "url": "https://fr.wikipedia.org/wiki/Lucas_Gourna-Douath"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-brehier",
+      "name": "Louis Bréhier",
+      "year": 1868,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Historien français.",
+      "source": {
+        "label": "Wikipédia : Louis Bréhier",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Br%C3%A9hier"
+      },
+      "image": null
+    },
+    {
+      "id": "antoine-sibierski",
+      "name": "Antoine Sibierski",
+      "year": 1974,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Antoine Sibierski",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_Sibierski"
+      },
+      "image": null
+    },
+    {
+      "id": "betsy-jolas",
+      "name": "Betsy Jolas",
+      "year": 1926,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositrice française.",
+      "source": {
+        "label": "Wikipédia : Betsy Jolas",
+        "url": "https://fr.wikipedia.org/wiki/Betsy_Jolas"
+      },
+      "image": null
+    },
+    {
+      "id": "jules-petiet",
+      "name": "Jules Petiet",
+      "year": 1813,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Ingénieur français.",
+      "source": {
+        "label": "Wikipédia : Jules Petiet",
+        "url": "https://fr.wikipedia.org/wiki/Jules_Petiet"
+      },
+      "image": null
+    }
+  ]
+}

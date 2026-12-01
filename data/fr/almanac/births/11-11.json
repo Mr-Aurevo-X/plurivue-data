@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "11-11",
+  "people": [
+    {
+      "id": "paul-signac",
+      "name": "Paul Signac",
+      "year": 1863,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre paysagiste français.",
+      "source": {
+        "label": "Wikipédia : Paul Signac",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Signac"
+      },
+      "image": null
+    },
+    {
+      "id": "rene-clair",
+      "name": "René Clair",
+      "year": 1898,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste et écrivain français.",
+      "source": {
+        "label": "Wikipédia : René Clair",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Clair"
+      },
+      "image": null
+    },
+    {
+      "id": "antoine-meillet",
+      "name": "Antoine Meillet",
+      "year": 1866,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Linguiste et grammairien français, spécialiste des langues indo-européennes et plus particulièrement de l'arménien (1866–1936).",
+      "source": {
+        "label": "Wikipédia : Antoine Meillet",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_Meillet"
+      },
+      "image": null
+    },
+    {
+      "id": "robin-le-normand",
+      "name": "Robin Le Normand",
+      "year": 1996,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français et espagnol.",
+      "source": {
+        "label": "Wikipédia : Robin Le Normand",
+        "url": "https://fr.wikipedia.org/wiki/Robin_Le_Normand"
+      },
+      "image": null
+    },
+    {
+      "id": "philippe-buonarroti",
+      "name": "Philippe Buonarroti",
+      "year": 1761,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Révolutionnaire français.",
+      "source": {
+        "label": "Wikipédia : Philippe Buonarroti",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Buonarroti"
+      },
+      "image": null
+    },
+    {
+      "id": "nadine-trintignant",
+      "name": "Nadine Trintignant",
+      "year": 1934,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisatrice, scénariste et écrivaine française.",
+      "source": {
+        "label": "Wikipédia : Nadine Trintignant",
+        "url": "https://fr.wikipedia.org/wiki/Nadine_Trintignant"
+      },
+      "image": null
+    },
+    {
+      "id": "adam-ounas",
+      "name": "Adam Ounas",
+      "year": 1996,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Adam Ounas",
+        "url": "https://fr.wikipedia.org/wiki/Adam_Ounas"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-philippe-durand",
+      "name": "Jean-Philippe Durand",
+      "year": 1960,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Philippe Durand",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Philippe_Durand"
+      },
+      "image": null
+    },
+    {
+      "id": "gilles-grimandi",
+      "name": "Gilles Grimandi",
+      "year": 1970,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Gilles Grimandi",
+        "url": "https://fr.wikipedia.org/wiki/Gilles_Grimandi"
+      },
+      "image": null
+    },
+    {
+      "id": "alice-tumler",
+      "name": "Alice Tumler",
+      "year": 1978,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Présentatrice de télévision autrichienne.",
+      "source": {
+        "label": "Wikipédia : Alice Tumler",
+        "url": "https://fr.wikipedia.org/wiki/Alice_Tumler"
+      },
+      "image": null
+    },
+    {
+      "id": "gil-de-ferran",
+      "name": "Gil de Ferran",
+      "year": 1967,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote automobile brésilo-français.",
+      "source": {
+        "label": "Wikipédia : Gil de Ferran",
+        "url": "https://fr.wikipedia.org/wiki/Gil_de_Ferran"
+      },
+      "image": null
+    },
+    {
+      "id": "auguste-ottin",
+      "name": "Auguste Ottin",
+      "year": 1811,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Sculpteur français (1811-1890).",
+      "source": {
+        "label": "Wikipédia : Auguste Ottin",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_Ottin"
+      },
+      "image": null
+    },
+    {
+      "id": "christian-prudhomme",
+      "name": "Christian Prudhomme",
+      "year": 1960,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Journaliste sportif français et directeur général du Tour de France.",
+      "source": {
+        "label": "Wikipédia : Christian Prudhomme",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Prudhomme"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-de-flesselles",
+      "name": "Jacques de Flesselles",
+      "year": 1730,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Personnalité politique française (1730-1789).",
+      "source": {
+        "label": "Wikipédia : Jacques de Flesselles",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_de_Flesselles"
+      },
+      "image": null
+    }
+  ]
+}

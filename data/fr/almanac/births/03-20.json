@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "03-20",
+  "people": [
+    {
+      "id": "napoleon-ii",
+      "name": "Napoléon II",
+      "year": 1811,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Empereur des Français du 22 juin au 7 juillet 1815 et Grand Aigle de la Légion d'honneur.",
+      "source": {
+        "label": "Wikipédia : Napoléon II",
+        "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_II"
+      },
+      "image": null
+    },
+    {
+      "id": "rene-coty",
+      "name": "René Coty",
+      "year": 1882,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : René Coty",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Coty"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-messmer",
+      "name": "Pierre Messmer",
+      "year": 1916,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Pierre Messmer",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Messmer"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-antoine-houdon",
+      "name": "Jean-Antoine Houdon",
+      "year": 1741,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Sculpteur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Antoine Houdon",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Antoine_Houdon"
+      },
+      "image": null
+    },
+    {
+      "id": "morgan-amalfitano",
+      "name": "Morgan Amalfitano",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Morgan Amalfitano",
+        "url": "https://fr.wikipedia.org/wiki/Morgan_Amalfitano"
+      },
+      "image": null
+    },
+    {
+      "id": "alexis-pinturault",
+      "name": "Alexis Pinturault",
+      "year": 1991,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Skieur alpin français.",
+      "source": {
+        "label": "Wikipédia : Alexis Pinturault",
+        "url": "https://fr.wikipedia.org/wiki/Alexis_Pinturault"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-charles-valladont",
+      "name": "Jean-Charles Valladont",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Archer français.",
+      "source": {
+        "label": "Wikipédia : Jean-Charles Valladont",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Charles_Valladont"
+      },
+      "image": null
+    },
+    {
+      "id": "andree-chedid",
+      "name": "Andrée Chedid",
+      "year": 1920,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Femme de lettres et poétesse française d’origine syro-libanaise.",
+      "source": {
+        "label": "Wikipédia : Andrée Chedid",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9e_Chedid"
+      },
+      "image": null
+    },
+    {
+      "id": "anouk-grinberg",
+      "name": "Anouk Grinberg",
+      "year": 1963,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Anouk Grinberg",
+        "url": "https://fr.wikipedia.org/wiki/Anouk_Grinberg"
+      },
+      "image": null
+    },
+    {
+      "id": "elizabeth-bourgine",
+      "name": "Élizabeth Bourgine",
+      "year": 1957,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Élizabeth Bourgine",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lizabeth_Bourgine"
+      },
+      "image": null
+    },
+    {
+      "id": "jehanne-d-alcy",
+      "name": "Jehanne d'Alcy",
+      "year": 1865,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française du muet.",
+      "source": {
+        "label": "Wikipédia : Jehanne d'Alcy",
+        "url": "https://fr.wikipedia.org/wiki/Jehanne_d%27Alcy"
+      },
+      "image": null
+    },
+    {
+      "id": "eugene-schueller",
+      "name": "Eugène Schueller",
+      "year": 1881,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Chimiste français, fondateur de L'Oréal.",
+      "source": {
+        "label": "Wikipédia : Eugène Schueller",
+        "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Schueller"
+      },
+      "image": null
+    },
+    {
+      "id": "andrei-sokolov",
+      "name": "Andreï Sokolov",
+      "year": 1963,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur d'échecs français.",
+      "source": {
+        "label": "Wikipédia : Andreï Sokolov",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Sokolov"
+      },
+      "image": null
+    },
+    {
+      "id": "desire-nisard",
+      "name": "Désiré Nisard",
+      "year": 1806,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique, écrivain et critique littéraire français.",
+      "source": {
+        "label": "Wikipédia : Désiré Nisard",
+        "url": "https://fr.wikipedia.org/wiki/D%C3%A9sir%C3%A9_Nisard"
+      },
+      "image": null
+    }
+  ]
+}

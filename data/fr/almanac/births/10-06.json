@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "10-06",
+  "people": [
+    {
+      "id": "le-corbusier",
+      "name": "Le Corbusier",
+      "year": 1887,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Architecte, urbaniste, décorateur, peintre, sculpteur et homme de lettres franco-suisse.",
+      "source": {
+        "label": "Wikipédia : Le Corbusier",
+        "url": "https://fr.wikipedia.org/wiki/Le_Corbusier"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-philippe-ier",
+      "name": "Louis-Philippe Ier",
+      "year": 1773,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Roi des Français de 1830 à 1848.",
+      "source": {
+        "label": "Wikipédia : Louis-Philippe Ier",
+        "url": "https://fr.wikipedia.org/wiki/Louis-Philippe_Ier"
+      },
+      "image": null
+    },
+    {
+      "id": "theo-hernandez",
+      "name": "Théo Hernandez",
+      "year": 1997,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Théo Hernandez",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%A9o_Hernandez"
+      },
+      "image": null
+    },
+    {
+      "id": "roland-garros",
+      "name": "Roland Garros",
+      "year": 1888,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Aviateur réunionnais.",
+      "source": {
+        "label": "Wikipédia : Roland Garros",
+        "url": "https://fr.wikipedia.org/wiki/Roland_Garros"
+      },
+      "image": null
+    },
+    {
+      "id": "bruno-cremer",
+      "name": "Bruno Cremer",
+      "year": 1929,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Bruno Cremer",
+        "url": "https://fr.wikipedia.org/wiki/Bruno_Cremer"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-magendie",
+      "name": "François Magendie",
+      "year": 1783,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin et physiologiste français.",
+      "source": {
+        "label": "Wikipédia : François Magendie",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Magendie"
+      },
+      "image": null
+    },
+    {
+      "id": "abdoulaye-meite",
+      "name": "Abdoulaye Meïté",
+      "year": 1980,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien et français.",
+      "source": {
+        "label": "Wikipédia : Abdoulaye Meïté",
+        "url": "https://fr.wikipedia.org/wiki/Abdoulaye_Me%C3%AFt%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-dupin",
+      "name": "Charles Dupin",
+      "year": 1784,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien, ingénieur et homme politique français.",
+      "source": {
+        "label": "Wikipédia : Charles Dupin",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Dupin"
+      },
+      "image": null
+    },
+    {
+      "id": "david-di-tommaso",
+      "name": "David di Tommaso",
+      "year": 1979,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : David di Tommaso",
+        "url": "https://fr.wikipedia.org/wiki/David_di_Tommaso"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-francoise-de-lorraine",
+      "name": "Claude Françoise de Lorraine",
+      "year": 1612,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Aristocrate française.",
+      "source": {
+        "label": "Wikipédia : Claude-Françoise de Lorraine",
+        "url": "https://fr.wikipedia.org/wiki/Claude-Fran%C3%A7oise_de_Lorraine"
+      },
+      "image": null
+    },
+    {
+      "id": "anna-gomis",
+      "name": "Anna Gomis",
+      "year": 1973,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Lutteuse française.",
+      "source": {
+        "label": "Wikipédia : Anna Gomis",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Gomis"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-francois-reubell",
+      "name": "Jean-François Reubell",
+      "year": 1747,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Député du bailliage de Colmar, membre du Conseil des anciens.",
+      "source": {
+        "label": "Wikipédia : Jean-François Reubell",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Reubell"
+      },
+      "image": null
+    },
+    {
+      "id": "sandrine-aubert",
+      "name": "Sandrine Aubert",
+      "year": 1982,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Skieuse française.",
+      "source": {
+        "label": "Wikipédia : Sandrine Aubert",
+        "url": "https://fr.wikipedia.org/wiki/Sandrine_Aubert"
+      },
+      "image": null
+    },
+    {
+      "id": "josee-dayan",
+      "name": "Josée Dayan",
+      "year": 1943,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cinéaste et réalisatrice de films de télévision française.",
+      "source": {
+        "label": "Wikipédia : Josée Dayan",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9e_Dayan"
+      },
+      "image": null
+    }
+  ]
+}

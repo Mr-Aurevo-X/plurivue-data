@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "08-22",
+  "people": [
+    {
+      "id": "claude-debussy",
+      "name": "Claude Debussy",
+      "year": 1862,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Claude Debussy",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Debussy"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-cartier-bresson",
+      "name": "Henri Cartier-Bresson",
+      "year": 1908,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Photographe français.",
+      "source": {
+        "label": "Wikipédia : Henri Cartier-Bresson",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Cartier-Bresson"
+      },
+      "image": null
+    },
+    {
+      "id": "denis-papin",
+      "name": "Denis Papin",
+      "year": 1647,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien, mathématicien et inventeur français.",
+      "source": {
+        "label": "Wikipédia : Denis Papin",
+        "url": "https://fr.wikipedia.org/wiki/Denis_Papin"
+      },
+      "image": null
+    },
+    {
+      "id": "elisa-deroche",
+      "name": "Élisa Deroche",
+      "year": 1882,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Première aviatrice brevetée au monde.",
+      "source": {
+        "label": "Wikipédia : Élisa Deroche",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lisa_Deroche"
+      },
+      "image": null
+    },
+    {
+      "id": "micheline-presle",
+      "name": "Micheline Presle",
+      "year": 1922,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Micheline Presle",
+        "url": "https://fr.wikipedia.org/wiki/Micheline_Presle"
+      },
+      "image": null
+    },
+    {
+      "id": "chaim-jacob-lipchitz",
+      "name": "Chaim Jacob Lipchitz",
+      "year": 1891,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Sculpteur franco-américain.",
+      "source": {
+        "label": "Wikipédia : Chaim Jacob Lipchitz",
+        "url": "https://fr.wikipedia.org/wiki/Chaim_Jacob_Lipchitz"
+      },
+      "image": null
+    },
+    {
+      "id": "ysaora-thibus",
+      "name": "Ysaora Thibus",
+      "year": 1991,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeuse française.",
+      "source": {
+        "label": "Wikipédia : Ysaora Thibus",
+        "url": "https://fr.wikipedia.org/wiki/Ysaora_Thibus"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-percier",
+      "name": "Charles Percier",
+      "year": 1764,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Architecte, décorateur et dessinateur français.",
+      "source": {
+        "label": "Wikipédia : Charles Percier",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Percier"
+      },
+      "image": null
+    },
+    {
+      "id": "adrien-regattin",
+      "name": "Adrien Regattin",
+      "year": 1991,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de football français.",
+      "source": {
+        "label": "Wikipédia : Adrien Regattin",
+        "url": "https://fr.wikipedia.org/wiki/Adrien_Regattin"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-leroux",
+      "name": "Robert Leroux",
+      "year": 1967,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeur français.",
+      "source": {
+        "label": "Wikipédia : Robert Leroux (escrime)",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Leroux_(escrime)"
+      },
+      "image": null
+    },
+    {
+      "id": "gilles-rousset",
+      "name": "Gilles Rousset",
+      "year": 1963,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Gilles Rousset",
+        "url": "https://fr.wikipedia.org/wiki/Gilles_Rousset"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-peron",
+      "name": "François Péron",
+      "year": 1775,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Explorateur, naturaliste et médecin français (1775-1810).",
+      "source": {
+        "label": "Wikipédia : François Péron",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_P%C3%A9ron"
+      },
+      "image": null
+    },
+    {
+      "id": "koumba-larroque",
+      "name": "Koumba Larroque",
+      "year": 1998,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Lutteuse française.",
+      "source": {
+        "label": "Wikipédia : Koumba Larroque",
+        "url": "https://fr.wikipedia.org/wiki/Koumba_Larroque"
+      },
+      "image": null
+    },
+    {
+      "id": "bernard-d-espagnat",
+      "name": "Bernard d'Espagnat",
+      "year": 1921,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français.",
+      "source": {
+        "label": "Wikipédia : Bernard d'Espagnat",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_d%27Espagnat"
+      },
+      "image": null
+    }
+  ]
+}

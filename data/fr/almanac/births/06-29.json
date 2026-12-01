@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-29",
+  "people": [
+    {
+      "id": "antoine-de-saint-exupery",
+      "name": "Antoine de Saint-Exupéry",
+      "year": 1900,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain et aviateur français.",
+      "source": {
+        "label": "Wikipédia : Antoine de Saint-Exupéry",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-schuman",
+      "name": "Robert Schuman",
+      "year": 1886,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Robert Schuman",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Schuman"
+      },
+      "image": null
+    },
+    {
+      "id": "artur-avila",
+      "name": "Artur Avila",
+      "year": 1979,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien brésilo-français.",
+      "source": {
+        "label": "Wikipédia : Artur Ávila",
+        "url": "https://fr.wikipedia.org/wiki/Artur_%C3%81vila"
+      },
+      "image": null
+    },
+    {
+      "id": "yann-m-vila",
+      "name": "Yann M'Vila",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Yann M'Vila",
+        "url": "https://fr.wikipedia.org/wiki/Yann_M%27Vila"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-trousselier",
+      "name": "Louis Trousselier",
+      "year": 1881,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste français.",
+      "source": {
+        "label": "Wikipédia : Louis Trousselier",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Trousselier"
+      },
+      "image": null
+    },
+    {
+      "id": "adrian-mannarino",
+      "name": "Adrian Mannarino",
+      "year": 1988,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de tennis français.",
+      "source": {
+        "label": "Wikipédia : Adrian Mannarino",
+        "url": "https://fr.wikipedia.org/wiki/Adrian_Mannarino"
+      },
+      "image": null
+    },
+    {
+      "id": "eric-perrot",
+      "name": "Éric Perrot",
+      "year": 2001,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Biathlète français.",
+      "source": {
+        "label": "Wikipédia : Éric Perrot (biathlon)",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Perrot_(biathlon)"
+      },
+      "image": null
+    },
+    {
+      "id": "susan-george",
+      "name": "Susan George",
+      "year": 1934,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Politologue, écrivaine et militante altermondialiste franco-américaine.",
+      "source": {
+        "label": "Wikipédia : Susan George (écrivaine)",
+        "url": "https://fr.wikipedia.org/wiki/Susan_George_(%C3%A9crivaine)"
+      },
+      "image": null
+    },
+    {
+      "id": "harry-schell",
+      "name": "Harry Schell",
+      "year": 1921,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote automobile.",
+      "source": {
+        "label": "Wikipédia : Harry Schell",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Schell"
+      },
+      "image": null
+    },
+    {
+      "id": "frederic-dard",
+      "name": "Frédéric Dard",
+      "year": 1921,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Frédéric Dard",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Dard"
+      },
+      "image": null
+    },
+    {
+      "id": "jane-dieulafoy",
+      "name": "Jane Dieulafoy",
+      "year": 1851,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Archéologue, autrice de romans, de nouvelles, de théâtre, journaliste et photographe française.",
+      "source": {
+        "label": "Wikipédia : Jane Dieulafoy",
+        "url": "https://fr.wikipedia.org/wiki/Jane_Dieulafoy"
+      },
+      "image": null
+    },
+    {
+      "id": "lucie-aubrac",
+      "name": "Lucie Aubrac",
+      "year": 1912,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Résistante française (1912-2007).",
+      "source": {
+        "label": "Wikipédia : Lucie Aubrac",
+        "url": "https://fr.wikipedia.org/wiki/Lucie_Aubrac"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-ernest-beule",
+      "name": "Charles Ernest Beulé",
+      "year": 1826,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Archéologue et homme politique français.",
+      "source": {
+        "label": "Wikipédia : Charles Ernest Beulé",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Ernest_Beul%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-francois-guyot-desfontaines",
+      "name": "Pierre-François Guyot Desfontaines",
+      "year": 1685,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Jésuite, journaliste, critique, professeur de rhétorique, traducteur, directeur de revue et vulgarisateur historique français.",
+      "source": {
+        "label": "Wikipédia : Pierre-François Guyot Desfontaines",
+        "url": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Guyot_Desfontaines"
+      },
+      "image": null
+    }
+  ]
+}

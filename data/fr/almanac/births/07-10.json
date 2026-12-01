@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "07-10",
+  "people": [
+    {
+      "id": "marcel-proust",
+      "name": "Marcel Proust",
+      "year": 1871,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, critique et essayiste français.",
+      "source": {
+        "label": "Wikipédia : Marcel Proust",
+        "url": "https://fr.wikipedia.org/wiki/Marcel_Proust"
+      },
+      "image": null
+    },
+    {
+      "id": "camille-pissarro",
+      "name": "Camille Pissarro",
+      "year": 1830,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre franco-danois.",
+      "source": {
+        "label": "Wikipédia : Camille Pissarro",
+        "url": "https://fr.wikipedia.org/wiki/Camille_Pissarro"
+      },
+      "image": null
+    },
+    {
+      "id": "golshifteh-farahani",
+      "name": "Golshifteh Farahani",
+      "year": 1983,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse franco-iranienne.",
+      "source": {
+        "label": "Wikipédia : Golshifteh Farahani",
+        "url": "https://fr.wikipedia.org/wiki/Golshifteh_Farahani"
+      },
+      "image": null
+    },
+    {
+      "id": "ludovic-giuly",
+      "name": "Ludovic Giuly",
+      "year": 1976,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Ludovic Giuly",
+        "url": "https://fr.wikipedia.org/wiki/Ludovic_Giuly"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-gamarra",
+      "name": "Pierre Gamarra",
+      "year": 1919,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français (1919-2009).",
+      "source": {
+        "label": "Wikipédia : Pierre Gamarra",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Gamarra"
+      },
+      "image": null
+    },
+    {
+      "id": "henryk-kasperczak",
+      "name": "Henryk Kasperczak",
+      "year": 1946,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur et entraineur de football polonais et français.",
+      "source": {
+        "label": "Wikipédia : Henryk Kasperczak",
+        "url": "https://fr.wikipedia.org/wiki/Henryk_Kasperczak"
+      },
+      "image": null
+    },
+    {
+      "id": "lili-damita",
+      "name": "Lili Damita",
+      "year": 1904,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice franco-américaine, XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Lili Damita",
+        "url": "https://fr.wikipedia.org/wiki/Lili_Damita"
+      },
+      "image": null
+    },
+    {
+      "id": "francoise-bettencourt-meyers",
+      "name": "Françoise Bettencourt Meyers",
+      "year": 1953,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Femme d'affaires française.",
+      "source": {
+        "label": "Wikipédia : Françoise Bettencourt Meyers",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Bettencourt_Meyers"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-pierre-jarier",
+      "name": "Jean-Pierre Jarier",
+      "year": 1946,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote automobile français.",
+      "source": {
+        "label": "Wikipédia : Jean-Pierre Jarier",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Jarier"
+      },
+      "image": null
+    },
+    {
+      "id": "helene-dutrieu",
+      "name": "Hélène Dutrieu",
+      "year": 1877,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Cycliste et aviatrice française.",
+      "source": {
+        "label": "Wikipédia : Hélène Dutrieu",
+        "url": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Dutrieu"
+      },
+      "image": null
+    },
+    {
+      "id": "christine-caron",
+      "name": "Christine Caron",
+      "year": 1948,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Nageuse française.",
+      "source": {
+        "label": "Wikipédia : Christine Caron",
+        "url": "https://fr.wikipedia.org/wiki/Christine_Caron"
+      },
+      "image": null
+    },
+    {
+      "id": "didier-eribon",
+      "name": "Didier Eribon",
+      "year": 1953,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe et sociologue français.",
+      "source": {
+        "label": "Wikipédia : Didier Eribon",
+        "url": "https://fr.wikipedia.org/wiki/Didier_Eribon"
+      },
+      "image": null
+    },
+    {
+      "id": "alain-krivine",
+      "name": "Alain Krivine",
+      "year": 1941,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Personnalité politique française.",
+      "source": {
+        "label": "Wikipédia : Alain Krivine",
+        "url": "https://fr.wikipedia.org/wiki/Alain_Krivine"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-joseph-ebelmen",
+      "name": "Jacques-Joseph Ebelmen",
+      "year": 1814,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Chimiste français.",
+      "source": {
+        "label": "Wikipédia : Jacques-Joseph Ebelmen",
+        "url": "https://fr.wikipedia.org/wiki/Jacques-Joseph_Ebelmen"
+      },
+      "image": null
+    }
+  ]
+}

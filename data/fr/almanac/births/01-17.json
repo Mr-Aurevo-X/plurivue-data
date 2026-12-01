@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "01-17",
+  "people": [
+    {
+      "id": "dalida",
+      "name": "Dalida",
+      "year": 1933,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice italienne naturalisée française.",
+      "source": {
+        "label": "Wikipédia : Dalida",
+        "url": "https://fr.wikipedia.org/wiki/Dalida"
+      },
+      "image": null
+    },
+    {
+      "id": "francoise-hardy",
+      "name": "Françoise Hardy",
+      "year": 1944,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice française.",
+      "source": {
+        "label": "Wikipédia : Françoise Hardy",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Hardy"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-couturat",
+      "name": "Louis Couturat",
+      "year": 1868,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Logicien, mathématicien, philosophe et linguiste français.",
+      "source": {
+        "label": "Wikipédia : Louis Couturat",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Couturat"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-joseph-gossec",
+      "name": "François-Joseph Gossec",
+      "year": 1734,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur, violoniste, directeur d'opéra et pédagogue français.",
+      "source": {
+        "label": "Wikipédia : François-Joseph Gossec",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Joseph_Gossec"
+      },
+      "image": null
+    },
+    {
+      "id": "sylvie-testud",
+      "name": "Sylvie Testud",
+      "year": 1971,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Comédienne, romancière et réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Sylvie Testud",
+        "url": "https://fr.wikipedia.org/wiki/Sylvie_Testud"
+      },
+      "image": null
+    },
+    {
+      "id": "mathilde-seigner",
+      "name": "Mathilde Seigner",
+      "year": 1968,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Mathilde Seigner",
+        "url": "https://fr.wikipedia.org/wiki/Mathilde_Seigner"
+      },
+      "image": null
+    },
+    {
+      "id": "jeff-reine-adelaide",
+      "name": "Jeff Reine-Adélaïde",
+      "year": 1998,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Jeff Reine-Adélaïde",
+        "url": "https://fr.wikipedia.org/wiki/Jeff_Reine-Ad%C3%A9la%C3%AFde"
+      },
+      "image": null
+    },
+    {
+      "id": "marcel-petiot",
+      "name": "Marcel Petiot",
+      "year": 1897,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin criminel et tueur en série français.",
+      "source": {
+        "label": "Wikipédia : Marcel Petiot",
+        "url": "https://fr.wikipedia.org/wiki/Marcel_Petiot"
+      },
+      "image": null
+    },
+    {
+      "id": "mike-di-meglio",
+      "name": "Mike Di Meglio",
+      "year": 1988,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote de vitesse et d'endurance moto français.",
+      "source": {
+        "label": "Wikipédia : Mike Di Meglio",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Di_Meglio"
+      },
+      "image": null
+    },
+    {
+      "id": "christophe-riblon",
+      "name": "Christophe Riblon",
+      "year": 1981,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste français.",
+      "source": {
+        "label": "Wikipédia : Christophe Riblon",
+        "url": "https://fr.wikipedia.org/wiki/Christophe_Riblon"
+      },
+      "image": null
+    },
+    {
+      "id": "antoine-diot",
+      "name": "Antoine Diot",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball français.",
+      "source": {
+        "label": "Wikipédia : Antoine Diot",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_Diot"
+      },
+      "image": null
+    },
+    {
+      "id": "antoine-houdar-de-la-motte",
+      "name": "Antoine Houdar de La Motte",
+      "year": 1672,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain et dramaturge français.",
+      "source": {
+        "label": "Wikipédia : Antoine Houdar de La Motte",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_Houdar_de_La_Motte"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-armand",
+      "name": "Louis Armand",
+      "year": 1905,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Ingénieur, haut fonctionnaire et résistant français.",
+      "source": {
+        "label": "Wikipédia : Louis Armand (ingénieur)",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Armand_(ing%C3%A9nieur)"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-lenormant",
+      "name": "François Lenormant",
+      "year": 1837,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Archéologue français, helléniste et orientaliste, sous-bibliothécaire de l'Institut.",
+      "source": {
+        "label": "Wikipédia : François Lenormant",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Lenormant"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "03-03",
+  "people": [
+    {
+      "id": "alain",
+      "name": "Alain",
+      "year": 1868,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Nom de plume d’Émile Chartier, philosophe français.",
+      "source": {
+        "label": "Wikipédia : Alain (philosophe)",
+        "url": "https://fr.wikipedia.org/wiki/Alain_(philosophe)"
+      },
+      "image": null
+    },
+    {
+      "id": "maurice-garin",
+      "name": "Maurice Garin",
+      "year": 1871,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste italien, naturalisé français.",
+      "source": {
+        "label": "Wikipédia : Maurice Garin",
+        "url": "https://fr.wikipedia.org/wiki/Maurice_Garin"
+      },
+      "image": null
+    },
+    {
+      "id": "ariane-mnouchkine",
+      "name": "Ariane Mnouchkine",
+      "year": 1939,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Metteuse en scène et directrice de compagnie de théâtre française.",
+      "source": {
+        "label": "Wikipédia : Ariane Mnouchkine",
+        "url": "https://fr.wikipedia.org/wiki/Ariane_Mnouchkine"
+      },
+      "image": null
+    },
+    {
+      "id": "emmanuel-riviere",
+      "name": "Emmanuel Rivière",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Emmanuel Rivière",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuel_Rivi%C3%A8re"
+      },
+      "image": null
+    },
+    {
+      "id": "roger-caillois",
+      "name": "Roger Caillois",
+      "year": 1913,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, sociologue et critique littéraire français.",
+      "source": {
+        "label": "Wikipédia : Roger Caillois",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Caillois"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-gabriel-decamps",
+      "name": "Alexandre-Gabriel Decamps",
+      "year": 1803,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre et graveur orientaliste français (1803-1860).",
+      "source": {
+        "label": "Wikipédia : Alexandre-Gabriel Decamps",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre-Gabriel_Decamps"
+      },
+      "image": null
+    },
+    {
+      "id": "abdoulaye-toure",
+      "name": "Abdoulaye Touré",
+      "year": 1994,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur guinéen et français.",
+      "source": {
+        "label": "Wikipédia : Abdoulaye Touré (football)",
+        "url": "https://fr.wikipedia.org/wiki/Abdoulaye_Tour%C3%A9_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-joseph-natoire",
+      "name": "Charles-Joseph Natoire",
+      "year": 1700,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français (1700-1777).",
+      "source": {
+        "label": "Wikipédia : Charles-Joseph Natoire",
+        "url": "https://fr.wikipedia.org/wiki/Charles-Joseph_Natoire"
+      },
+      "image": null
+    },
+    {
+      "id": "albert-kahn",
+      "name": "Albert Kahn",
+      "year": 1860,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Banquier et philanthrope français, pionnier de la photographie.",
+      "source": {
+        "label": "Wikipédia : Albert Kahn (banquier)",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Kahn_(banquier)"
+      },
+      "image": null
+    },
+    {
+      "id": "lucie-castets",
+      "name": "Lucie Castets",
+      "year": 1987,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Haute fonctionnaire et militante politique française.",
+      "source": {
+        "label": "Wikipédia : Lucie Castets",
+        "url": "https://fr.wikipedia.org/wiki/Lucie_Castets"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-paul-proust",
+      "name": "Jean-Paul Proust",
+      "year": 1940,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique et haut fonctionnaire franco-monégasque.",
+      "source": {
+        "label": "Wikipédia : Jean-Paul Proust",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Proust"
+      },
+      "image": null
+    },
+    {
+      "id": "cyril-lemoine",
+      "name": "Cyril Lemoine",
+      "year": 1983,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste français.",
+      "source": {
+        "label": "Wikipédia : Cyril Lemoine",
+        "url": "https://fr.wikipedia.org/wiki/Cyril_Lemoine"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-glory",
+      "name": "Marie Glory",
+      "year": 1905,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Marie Glory",
+        "url": "https://fr.wikipedia.org/wiki/Marie_Glory"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandra-louis-marie",
+      "name": "Alexandra Louis-Marie",
+      "year": 1996,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeuse française.",
+      "source": {
+        "label": "Wikipédia : Alexandra Louis-Marie",
+        "url": "https://fr.wikipedia.org/wiki/Alexandra_Louis-Marie"
+      },
+      "image": null
+    }
+  ]
+}

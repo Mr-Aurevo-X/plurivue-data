@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "01-19",
+  "people": [
+    {
+      "id": "paul-cezanne",
+      "name": "Paul Cézanne",
+      "year": 1839,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français (1839-1906).",
+      "source": {
+        "label": "Wikipédia : Paul Cézanne",
+        "url": "https://fr.wikipedia.org/wiki/Paul_C%C3%A9zanne"
+      },
+      "image": null
+    },
+    {
+      "id": "auguste-comte",
+      "name": "Auguste Comte",
+      "year": 1798,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Auguste Comte",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_Comte"
+      },
+      "image": null
+    },
+    {
+      "id": "damien-chazelle",
+      "name": "Damien Chazelle",
+      "year": 1985,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste franco-américain.",
+      "source": {
+        "label": "Wikipédia : Damien Chazelle",
+        "url": "https://fr.wikipedia.org/wiki/Damien_Chazelle"
+      },
+      "image": null
+    },
+    {
+      "id": "moussa-sow",
+      "name": "Moussa Sow",
+      "year": 1986,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais et français.",
+      "source": {
+        "label": "Wikipédia : Moussa Sow",
+        "url": "https://fr.wikipedia.org/wiki/Moussa_Sow"
+      },
+      "image": null
+    },
+    {
+      "id": "mathieu-van-der-poel",
+      "name": "Mathieu van der Poel",
+      "year": 1995,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur cycliste franco-néerlandais.",
+      "source": {
+        "label": "Wikipédia : Mathieu van der Poel",
+        "url": "https://fr.wikipedia.org/wiki/Mathieu_van_der_Poel"
+      },
+      "image": null
+    },
+    {
+      "id": "emmanuelle-arsan",
+      "name": "Emmanuelle Arsan",
+      "year": 1932,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancière française d'origine thaïlandaise.",
+      "source": {
+        "label": "Wikipédia : Emmanuelle Arsan",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuelle_Arsan"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-francois-revel",
+      "name": "Jean-François Revel",
+      "year": 1924,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Essayiste et journaliste libéral français.",
+      "source": {
+        "label": "Wikipédia : Jean-François Revel",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Revel"
+      },
+      "image": null
+    },
+    {
+      "id": "thierry-tusseau",
+      "name": "Thierry Tusseau",
+      "year": 1958,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Thierry Tusseau",
+        "url": "https://fr.wikipedia.org/wiki/Thierry_Tusseau"
+      },
+      "image": null
+    },
+    {
+      "id": "mohamed-ali-cho",
+      "name": "Mohamed-Ali Cho",
+      "year": 2004,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur franco-britannique.",
+      "source": {
+        "label": "Wikipédia : Mohamed-Ali Cho",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed-Ali_Cho"
+      },
+      "image": null
+    },
+    {
+      "id": "karen-lancaume",
+      "name": "Karen Lancaume",
+      "year": 1973,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice pornographique française.",
+      "source": {
+        "label": "Wikipédia : Karen Lancaume",
+        "url": "https://fr.wikipedia.org/wiki/Karen_Lancaume"
+      },
+      "image": null
+    },
+    {
+      "id": "zineb-el-rhazoui",
+      "name": "Zineb El Rhazoui",
+      "year": 1982,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivaine, journaliste et militante des droits de l'homme franco-marocaine.",
+      "source": {
+        "label": "Wikipédia : Zineb El Rhazoui",
+        "url": "https://fr.wikipedia.org/wiki/Zineb_El_Rhazoui"
+      },
+      "image": null
+    },
+    {
+      "id": "florent-pietrus",
+      "name": "Florent Piétrus",
+      "year": 1981,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball français.",
+      "source": {
+        "label": "Wikipédia : Florent Piétrus",
+        "url": "https://fr.wikipedia.org/wiki/Florent_Pi%C3%A9trus"
+      },
+      "image": null
+    },
+    {
+      "id": "valerie-perrin",
+      "name": "Valérie Perrin",
+      "year": 1967,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancière française.",
+      "source": {
+        "label": "Wikipédia : Valérie Perrin",
+        "url": "https://fr.wikipedia.org/wiki/Val%C3%A9rie_Perrin"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-douchet",
+      "name": "Jean Douchet",
+      "year": 1929,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Critique et historien du cinéma français.",
+      "source": {
+        "label": "Wikipédia : Jean Douchet",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Douchet"
+      },
+      "image": null
+    }
+  ]
+}

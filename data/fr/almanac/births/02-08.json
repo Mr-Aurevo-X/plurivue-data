@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "02-08",
+  "people": [
+    {
+      "id": "jules-verne",
+      "name": "Jules Verne",
+      "year": 1828,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Jules Verne",
+        "url": "https://fr.wikipedia.org/wiki/Jules_Verne"
+      },
+      "image": null
+    },
+    {
+      "id": "auguste-blanqui",
+      "name": "Auguste Blanqui",
+      "year": 1805,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Révolutionnaire républicain socialiste français.",
+      "source": {
+        "label": "Wikipédia : Auguste Blanqui",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_Blanqui"
+      },
+      "image": null
+    },
+    {
+      "id": "wahbi-khazri",
+      "name": "Wahbi Khazri",
+      "year": 1991,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur tunisien et français.",
+      "source": {
+        "label": "Wikipédia : Wahbi Khazri",
+        "url": "https://fr.wikipedia.org/wiki/Wahbi_Khazri"
+      },
+      "image": null
+    },
+    {
+      "id": "eliphas-levi",
+      "name": "Éliphas Lévi",
+      "year": 1810,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Ecclésiastique et occultiste français.",
+      "source": {
+        "label": "Wikipédia : Éliphas Lévi",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89liphas_L%C3%A9vi"
+      },
+      "image": null
+    },
+    {
+      "id": "yacine-brahimi",
+      "name": "Yacine Brahimi",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Yacine Brahimi",
+        "url": "https://fr.wikipedia.org/wiki/Yacine_Brahimi"
+      },
+      "image": null
+    },
+    {
+      "id": "mathilda-may",
+      "name": "Mathilda May",
+      "year": 1965,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Mathilda May",
+        "url": "https://fr.wikipedia.org/wiki/Mathilda_May"
+      },
+      "image": null
+    },
+    {
+      "id": "ousmane-dabo",
+      "name": "Ousmane Dabo",
+      "year": 1977,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais et français.",
+      "source": {
+        "label": "Wikipédia : Ousmane Dabo",
+        "url": "https://fr.wikipedia.org/wiki/Ousmane_Dabo"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-coste",
+      "name": "Charles Coste",
+      "year": 1924,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Cycliste français (1924–2025).",
+      "source": {
+        "label": "Wikipédia : Charles Coste",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Coste"
+      },
+      "image": null
+    },
+    {
+      "id": "georgette-leblanc",
+      "name": "Georgette Leblanc",
+      "year": 1869,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cantatrice et actrice de théâtre française.",
+      "source": {
+        "label": "Wikipédia : Georgette Leblanc",
+        "url": "https://fr.wikipedia.org/wiki/Georgette_Leblanc"
+      },
+      "image": null
+    },
+    {
+      "id": "kelvin-amian",
+      "name": "Kelvin Amian",
+      "year": 1998,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Kelvin Amian",
+        "url": "https://fr.wikipedia.org/wiki/Kelvin_Amian"
+      },
+      "image": null
+    },
+    {
+      "id": "marina-de-van",
+      "name": "Marina de Van",
+      "year": 1971,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Marina de Van",
+        "url": "https://fr.wikipedia.org/wiki/Marina_de_Van"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-daniel-huet",
+      "name": "Pierre-Daniel Huet",
+      "year": 1630,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Érudit français.",
+      "source": {
+        "label": "Wikipédia : Pierre-Daniel Huet",
+        "url": "https://fr.wikipedia.org/wiki/Pierre-Daniel_Huet"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-francois-cail",
+      "name": "Jean-François Cail",
+      "year": 1804,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Entrepreneur industriel, constructeur mécanicien français.",
+      "source": {
+        "label": "Wikipédia : Jean-François Cail",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Cail"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-ponchaud",
+      "name": "François Ponchaud",
+      "year": 1939,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Prêtre catholique missionnaire français.",
+      "source": {
+        "label": "Wikipédia : François Ponchaud",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ponchaud"
+      },
+      "image": null
+    }
+  ]
+}

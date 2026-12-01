@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "02-01",
+  "people": [
+    {
+      "id": "vivian-maier",
+      "name": "Vivian Maier",
+      "year": 1926,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Photographe américaine.",
+      "source": {
+        "label": "Wikipédia : Vivian Maier",
+        "url": "https://fr.wikipedia.org/wiki/Vivian_Maier"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-francois",
+      "name": "Claude François",
+      "year": 1939,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteur et producteur français.",
+      "source": {
+        "label": "Wikipédia : Claude François",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Fran%C3%A7ois"
+      },
+      "image": null
+    },
+    {
+      "id": "manuel-amoros",
+      "name": "Manuel Amoros",
+      "year": 1962,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur français.",
+      "source": {
+        "label": "Wikipédia : Manuel Amoros",
+        "url": "https://fr.wikipedia.org/wiki/Manuel_Amoros"
+      },
+      "image": null
+    },
+    {
+      "id": "emile-littre",
+      "name": "Émile Littré",
+      "year": 1801,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Lexicographe, philosophe et homme politique français (1801-1881).",
+      "source": {
+        "label": "Wikipédia : Émile Littré",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Littr%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "faouzi-ghoulam",
+      "name": "Faouzi Ghoulam",
+      "year": 1991,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Faouzi Ghoulam",
+        "url": "https://fr.wikipedia.org/wiki/Faouzi_Ghoulam"
+      },
+      "image": null
+    },
+    {
+      "id": "maryan-wisniewski",
+      "name": "Maryan Wisniewski",
+      "year": 1937,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Maryan Wisniewski",
+        "url": "https://fr.wikipedia.org/wiki/Maryan_Wisniewski"
+      },
+      "image": null
+    },
+    {
+      "id": "marilou-berry",
+      "name": "Marilou Berry",
+      "year": 1983,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Marilou Berry",
+        "url": "https://fr.wikipedia.org/wiki/Marilou_Berry"
+      },
+      "image": null
+    },
+    {
+      "id": "lamine-kone",
+      "name": "Lamine Kone",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien et français.",
+      "source": {
+        "label": "Wikipédia : Lamine Koné",
+        "url": "https://fr.wikipedia.org/wiki/Lamine_Kon%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-muller",
+      "name": "Alexandre Müller",
+      "year": 1997,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de tennis français.",
+      "source": {
+        "label": "Wikipédia : Alexandre Müller",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_M%C3%BCller"
+      },
+      "image": null
+    },
+    {
+      "id": "mohammed-arkoun",
+      "name": "Mohammed Arkoun",
+      "year": 1928,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe français d'origine algérienne.",
+      "source": {
+        "label": "Wikipédia : Mohammed Arkoun",
+        "url": "https://fr.wikipedia.org/wiki/Mohammed_Arkoun"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-therese-de-bourbon-conde",
+      "name": "Marie-Thérèse de Bourbon-Condé",
+      "year": 1666,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Princesse française.",
+      "source": {
+        "label": "Wikipédia : Marie-Thérèse de Bourbon-Condé",
+        "url": "https://fr.wikipedia.org/wiki/Marie-Th%C3%A9r%C3%A8se_de_Bourbon-Cond%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-baptiste-du-halde",
+      "name": "Jean-Baptiste Du Halde",
+      "year": 1674,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Jésuite français et historien de la Chine.",
+      "source": {
+        "label": "Wikipédia : Jean-Baptiste Du Halde",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Du_Halde"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-zevaco",
+      "name": "Michel Zévaco",
+      "year": 1860,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Michel Zévaco",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Z%C3%A9vaco"
+      },
+      "image": null
+    },
+    {
+      "id": "laurent-garnier",
+      "name": "Laurent Garnier",
+      "year": 1966,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Disc-jockey et musicien français.",
+      "source": {
+        "label": "Wikipédia : Laurent Garnier",
+        "url": "https://fr.wikipedia.org/wiki/Laurent_Garnier"
+      },
+      "image": null
+    }
+  ]
+}

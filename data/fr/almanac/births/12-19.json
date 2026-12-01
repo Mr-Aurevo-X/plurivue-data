@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "12-19",
+  "people": [
+    {
+      "id": "edith-piaf",
+      "name": "Édith Piaf",
+      "year": 1915,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse française.",
+      "source": {
+        "label": "Wikipédia : Édith Piaf",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf"
+      },
+      "image": null
+    },
+    {
+      "id": "karim-benzema",
+      "name": "Karim Benzema",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Karim Benzema",
+        "url": "https://fr.wikipedia.org/wiki/Karim_Benzema"
+      },
+      "image": null
+    },
+    {
+      "id": "philippe-v",
+      "name": "Philippe V",
+      "year": 1683,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Roi d'Espagne de 1700 à 1746 (1683-1746).",
+      "source": {
+        "label": "Wikipédia : Philippe V (roi d'Espagne)",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_V_(roi_d%27Espagne)"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-genet",
+      "name": "Jean Genet",
+      "year": 1910,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, poète et auteur dramatique français.",
+      "source": {
+        "label": "Wikipédia : Jean Genet",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Genet"
+      },
+      "image": null
+    },
+    {
+      "id": "mbaye-niang",
+      "name": "Mbaye Niang",
+      "year": 1994,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais et français.",
+      "source": {
+        "label": "Wikipédia : M'Baye Niang",
+        "url": "https://fr.wikipedia.org/wiki/M%27Baye_Niang"
+      },
+      "image": null
+    },
+    {
+      "id": "beatrice-dalle",
+      "name": "Béatrice Dalle",
+      "year": 1964,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Béatrice Dalle",
+        "url": "https://fr.wikipedia.org/wiki/B%C3%A9atrice_Dalle"
+      },
+      "image": null
+    },
+    {
+      "id": "mouctar-diakhaby",
+      "name": "Mouctar Diakhaby",
+      "year": 1996,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur guinéen et français.",
+      "source": {
+        "label": "Wikipédia : Mouctar Diakhaby",
+        "url": "https://fr.wikipedia.org/wiki/Mouctar_Diakhaby"
+      },
+      "image": null
+    },
+    {
+      "id": "theodore-steeg",
+      "name": "Théodore Steeg",
+      "year": 1868,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Théodore Steeg",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odore_Steeg"
+      },
+      "image": null
+    },
+    {
+      "id": "abel-bonnard",
+      "name": "Abel Bonnard",
+      "year": 1883,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique, essayiste et poète français.",
+      "source": {
+        "label": "Wikipédia : Abel Bonnard",
+        "url": "https://fr.wikipedia.org/wiki/Abel_Bonnard"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-nicolas-clerambault",
+      "name": "Louis-Nicolas Clérambault",
+      "year": 1676,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur et organiste.",
+      "source": {
+        "label": "Wikipédia : Louis-Nicolas Clérambault",
+        "url": "https://fr.wikipedia.org/wiki/Louis-Nicolas_Cl%C3%A9rambault"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-joseph-anastase-perrotin",
+      "name": "Henri Joseph Anastase Perrotin",
+      "year": 1845,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Astronome français.",
+      "source": {
+        "label": "Wikipédia : Henri Perrotin",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Perrotin"
+      },
+      "image": null
+    },
+    {
+      "id": "gisele-freund",
+      "name": "Gisèle Freund",
+      "year": 1908,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Photographe franco-allemande.",
+      "source": {
+        "label": "Wikipédia : Gisèle Freund",
+        "url": "https://fr.wikipedia.org/wiki/Gis%C3%A8le_Freund"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-julien-brianchon",
+      "name": "Charles Julien Brianchon",
+      "year": 1783,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : Charles Julien Brianchon",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Julien_Brianchon"
+      },
+      "image": null
+    },
+    {
+      "id": "yvette-cauchois",
+      "name": "Yvette Cauchois",
+      "year": 1908,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicienne française.",
+      "source": {
+        "label": "Wikipédia : Yvette Cauchois",
+        "url": "https://fr.wikipedia.org/wiki/Yvette_Cauchois"
+      },
+      "image": null
+    }
+  ]
+}

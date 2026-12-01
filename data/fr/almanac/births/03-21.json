@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "03-21",
+  "people": [
+    {
+      "id": "joseph-fourier",
+      "name": "Joseph Fourier",
+      "year": 1768,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien et physicien français (1768-1830).",
+      "source": {
+        "label": "Wikipédia : Joseph Fourier",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Fourier"
+      },
+      "image": null
+    },
+    {
+      "id": "antoine-griezmann",
+      "name": "Antoine Griezmann",
+      "year": 1991,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Antoine Griezmann",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_Griezmann"
+      },
+      "image": null
+    },
+    {
+      "id": "eric-rohmer",
+      "name": "Éric Rohmer",
+      "year": 1920,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cinéaste français.",
+      "source": {
+        "label": "Wikipédia : Éric Rohmer",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Rohmer"
+      },
+      "image": null
+    },
+    {
+      "id": "francoise-dorleac",
+      "name": "Françoise Dorléac",
+      "year": 1942,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française (1942-1967).",
+      "source": {
+        "label": "Wikipédia : Françoise Dorléac",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Dorl%C3%A9ac"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-christine-barrault",
+      "name": "Marie-Christine Barrault",
+      "year": 1944,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Marie-Christine Barrault",
+        "url": "https://fr.wikipedia.org/wiki/Marie-Christine_Barrault"
+      },
+      "image": null
+    },
+    {
+      "id": "philippe-troussier",
+      "name": "Philippe Troussier",
+      "year": 1955,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur français.",
+      "source": {
+        "label": "Wikipédia : Philippe Troussier",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Troussier"
+      },
+      "image": null
+    },
+    {
+      "id": "leo-taxil",
+      "name": "Léo Taxil",
+      "year": 1854,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Auteur français d’œuvres anti-cléricales et anti-maçonniques.",
+      "source": {
+        "label": "Wikipédia : Léo Taxil",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9o_Taxil"
+      },
+      "image": null
+    },
+    {
+      "id": "antar-yahia",
+      "name": "Antar Yahia",
+      "year": 1982,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Anthar Yahia",
+        "url": "https://fr.wikipedia.org/wiki/Anthar_Yahia"
+      },
+      "image": null
+    },
+    {
+      "id": "tom-leeb",
+      "name": "Tom Leeb",
+      "year": 1990,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Comédien et chanteur français.",
+      "source": {
+        "label": "Wikipédia : Tom Leeb",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Leeb"
+      },
+      "image": null
+    },
+    {
+      "id": "andrew-albicy",
+      "name": "Andrew Albicy",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball français.",
+      "source": {
+        "label": "Wikipédia : Andrew Albicy",
+        "url": "https://fr.wikipedia.org/wiki/Andrew_Albicy"
+      },
+      "image": null
+    },
+    {
+      "id": "jules-favre",
+      "name": "Jules Favre",
+      "year": 1809,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Avocat et homme politique français (1809-1880).",
+      "source": {
+        "label": "Wikipédia : Jules Favre",
+        "url": "https://fr.wikipedia.org/wiki/Jules_Favre"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-bonlieu",
+      "name": "François Bonlieu",
+      "year": 1937,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Skieur alpin français.",
+      "source": {
+        "label": "Wikipédia : François Bonlieu",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Bonlieu"
+      },
+      "image": null
+    },
+    {
+      "id": "xavier-bertrand",
+      "name": "Xavier Bertrand",
+      "year": 1965,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français.",
+      "source": {
+        "label": "Wikipédia : Xavier Bertrand",
+        "url": "https://fr.wikipedia.org/wiki/Xavier_Bertrand"
+      },
+      "image": null
+    },
+    {
+      "id": "pascale-cossart",
+      "name": "Pascale Cossart",
+      "year": 1948,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Bactériologiste française.",
+      "source": {
+        "label": "Wikipédia : Pascale Cossart",
+        "url": "https://fr.wikipedia.org/wiki/Pascale_Cossart"
+      },
+      "image": null
+    }
+  ]
+}

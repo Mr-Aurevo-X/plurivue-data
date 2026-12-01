@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-15",
+  "people": [
+    {
+      "id": "johnny-hallyday",
+      "name": "Johnny Hallyday",
+      "year": 1943,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Musicien, chanteur, compositeur et acteur français.",
+      "source": {
+        "label": "Wikipédia : Johnny Hallyday",
+        "url": "https://fr.wikipedia.org/wiki/Johnny_Hallyday"
+      },
+      "image": null
+    },
+    {
+      "id": "alain-aspect",
+      "name": "Alain Aspect",
+      "year": 1947,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français, prix Nobel de physique.",
+      "source": {
+        "label": "Wikipédia : Alain Aspect",
+        "url": "https://fr.wikipedia.org/wiki/Alain_Aspect"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-meslier",
+      "name": "Jean Meslier",
+      "year": 1664,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Prêtre et philosophe français.",
+      "source": {
+        "label": "Wikipédia : Jean Meslier",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Meslier"
+      },
+      "image": null
+    },
+    {
+      "id": "antoine-francois-fourcroy",
+      "name": "Antoine-François Fourcroy",
+      "year": 1755,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Chimiste français, député à la Convention nationale.",
+      "source": {
+        "label": "Wikipédia : Antoine-François Fourcroy",
+        "url": "https://fr.wikipedia.org/wiki/Antoine-Fran%C3%A7ois_Fourcroy"
+      },
+      "image": null
+    },
+    {
+      "id": "brigitte-fossey",
+      "name": "Brigitte Fossey",
+      "year": 1946,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Brigitte Fossey",
+        "url": "https://fr.wikipedia.org/wiki/Brigitte_Fossey"
+      },
+      "image": null
+    },
+    {
+      "id": "cedric-pioline",
+      "name": "Cédric Pioline",
+      "year": 1969,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de tennis français.",
+      "source": {
+        "label": "Wikipédia : Cédric Pioline",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Pioline"
+      },
+      "image": null
+    },
+    {
+      "id": "teddy-tamgho",
+      "name": "Teddy Tamgho",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Athlète français.",
+      "source": {
+        "label": "Wikipédia : Teddy Tamgho",
+        "url": "https://fr.wikipedia.org/wiki/Teddy_Tamgho"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-brasseur",
+      "name": "Claude Brasseur",
+      "year": 1936,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Claude Brasseur",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Brasseur"
+      },
+      "image": null
+    },
+    {
+      "id": "michele-laroque",
+      "name": "Michèle Laroque",
+      "year": 1960,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Michèle Laroque",
+        "url": "https://fr.wikipedia.org/wiki/Mich%C3%A8le_Laroque"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-cornu",
+      "name": "Paul Cornu",
+      "year": 1881,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Ingénieur français.",
+      "source": {
+        "label": "Wikipédia : Paul Cornu (inventeur)",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Cornu_(inventeur)"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-louis-l-heritier-de-brutelle",
+      "name": "Charles Louis L'Héritier de Brutelle",
+      "year": 1746,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Magistrat français, passionné de botanique.",
+      "source": {
+        "label": "Wikipédia : Charles Louis L'Héritier de Brutelle",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Louis_L%27H%C3%A9ritier_de_Brutelle"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-blondel",
+      "name": "François Blondel",
+      "year": 1618,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Architecte et géomètre français du Grand Siècle.",
+      "source": {
+        "label": "Wikipédia : François Blondel",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Blondel"
+      },
+      "image": null
+    },
+    {
+      "id": "nicole-belloubet",
+      "name": "Nicole Belloubet",
+      "year": 1955,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Juriste et femme politique française.",
+      "source": {
+        "label": "Wikipédia : Nicole Belloubet",
+        "url": "https://fr.wikipedia.org/wiki/Nicole_Belloubet"
+      },
+      "image": null
+    },
+    {
+      "id": "renee-garilhe",
+      "name": "Renée Garilhe",
+      "year": 1923,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeuse française.",
+      "source": {
+        "label": "Wikipédia : Renée Garilhe",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Garilhe"
+      },
+      "image": null
+    }
+  ]
+}

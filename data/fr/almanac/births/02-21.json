@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "02-21",
+  "people": [
+    {
+      "id": "anais-nin",
+      "name": "Anaïs Nin",
+      "year": 1903,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivaine franco-américaine.",
+      "source": {
+        "label": "Wikipédia : Anaïs Nin",
+        "url": "https://fr.wikipedia.org/wiki/Ana%C3%AFs_Nin"
+      },
+      "image": null
+    },
+    {
+      "id": "jeanne-calment",
+      "name": "Jeanne Calment",
+      "year": 1875,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Supercentenaire française (1875-1997).",
+      "source": {
+        "label": "Wikipédia : Jeanne Calment",
+        "url": "https://fr.wikipedia.org/wiki/Jeanne_Calment"
+      },
+      "image": null
+    },
+    {
+      "id": "melanie-laurent",
+      "name": "Mélanie Laurent",
+      "year": 1983,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Mélanie Laurent",
+        "url": "https://fr.wikipedia.org/wiki/M%C3%A9lanie_Laurent"
+      },
+      "image": null
+    },
+    {
+      "id": "leo-delibes",
+      "name": "Léo Delibes",
+      "year": 1836,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Léo Delibes",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9o_Delibes"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-marie-widor",
+      "name": "Charles-Marie Widor",
+      "year": 1844,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Organiste, professeur et compositeur français.",
+      "source": {
+        "label": "Wikipédia : Charles-Marie Widor",
+        "url": "https://fr.wikipedia.org/wiki/Charles-Marie_Widor"
+      },
+      "image": null
+    },
+    {
+      "id": "mirra-alfassa",
+      "name": "Mirra Alfassa",
+      "year": 1878,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Collaboratrice spirituelle de Sri Aurobindo.",
+      "source": {
+        "label": "Wikipédia : Mirra Alfassa",
+        "url": "https://fr.wikipedia.org/wiki/Mirra_Alfassa"
+      },
+      "image": null
+    },
+    {
+      "id": "pascal-chimbonda",
+      "name": "Pascal Chimbonda",
+      "year": 1979,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Pascal Chimbonda",
+        "url": "https://fr.wikipedia.org/wiki/Pascal_Chimbonda"
+      },
+      "image": null
+    },
+    {
+      "id": "nathalie-dechy",
+      "name": "Nathalie Dechy",
+      "year": 1979,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueuse de tennis française.",
+      "source": {
+        "label": "Wikipédia : Nathalie Dechy",
+        "url": "https://fr.wikipedia.org/wiki/Nathalie_Dechy"
+      },
+      "image": null
+    },
+    {
+      "id": "reginald-garrigou-lagrange",
+      "name": "Réginald Garrigou-Lagrange",
+      "year": 1877,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Théologien dominicain français.",
+      "source": {
+        "label": "Wikipédia : Réginald Garrigou-Lagrange",
+        "url": "https://fr.wikipedia.org/wiki/R%C3%A9ginald_Garrigou-Lagrange"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-hadot",
+      "name": "Pierre Hadot",
+      "year": 1922,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe, historien et philologue français, spécialiste de l'Antiquité.",
+      "source": {
+        "label": "Wikipédia : Pierre Hadot",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Hadot"
+      },
+      "image": null
+    },
+    {
+      "id": "molla-wague",
+      "name": "Molla Wague",
+      "year": 1991,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur malien et français.",
+      "source": {
+        "label": "Wikipédia : Molla Wagué",
+        "url": "https://fr.wikipedia.org/wiki/Molla_Wagu%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "garra-dembele",
+      "name": "Garra Dembélé",
+      "year": 1986,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur malien et français.",
+      "source": {
+        "label": "Wikipédia : Garra Dembélé",
+        "url": "https://fr.wikipedia.org/wiki/Garra_Demb%C3%A9l%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "marion-clignet",
+      "name": "Marion Clignet",
+      "year": 1964,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Cycliste française.",
+      "source": {
+        "label": "Wikipédia : Marion Clignet",
+        "url": "https://fr.wikipedia.org/wiki/Marion_Clignet"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-mouton",
+      "name": "Georges Mouton",
+      "year": 1770,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Général français.",
+      "source": {
+        "label": "Wikipédia : Georges Mouton",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Mouton"
+      },
+      "image": null
+    }
+  ]
+}

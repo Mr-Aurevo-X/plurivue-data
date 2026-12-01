@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "04-09",
+  "people": [
+    {
+      "id": "jean-paul-belmondo",
+      "name": "Jean-Paul Belmondo",
+      "year": 1933,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur, producteur et cascadeur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Paul Belmondo",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Belmondo"
+      },
+      "image": null
+    },
+    {
+      "id": "leon-blum",
+      "name": "Léon Blum",
+      "year": 1872,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Figure du socialisme et homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Léon Blum",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Blum"
+      },
+      "image": null
+    },
+    {
+      "id": "blaise-matuidi",
+      "name": "Blaise Matuidi",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Blaise Matuidi",
+        "url": "https://fr.wikipedia.org/wiki/Blaise_Matuidi"
+      },
+      "image": null
+    },
+    {
+      "id": "elie-cartan",
+      "name": "Élie Cartan",
+      "year": 1869,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : Élie Cartan",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lie_Cartan"
+      },
+      "image": null
+    },
+    {
+      "id": "marine-vacth",
+      "name": "Marine Vacth",
+      "year": 1991,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et mannequin français.",
+      "source": {
+        "label": "Wikipédia : Marine Vacth",
+        "url": "https://fr.wikipedia.org/wiki/Marine_Vacth"
+      },
+      "image": null
+    },
+    {
+      "id": "celine-tran",
+      "name": "Céline Tran",
+      "year": 1979,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Coach en développement personnel, actrice, scénariste et éditrice de BD et blogueuse française, ancienne actrice pornographique.",
+      "source": {
+        "label": "Wikipédia : Céline Tran",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9line_Tran"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-eugene-delaunay",
+      "name": "Charles-Eugène Delaunay",
+      "year": 1816,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Astronome français.",
+      "source": {
+        "label": "Wikipédia : Charles-Eugène Delaunay",
+        "url": "https://fr.wikipedia.org/wiki/Charles-Eug%C3%A8ne_Delaunay"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-sapin",
+      "name": "Michel Sapin",
+      "year": 1952,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français.",
+      "source": {
+        "label": "Wikipédia : Michel Sapin",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Sapin"
+      },
+      "image": null
+    },
+    {
+      "id": "kassim-abdallah",
+      "name": "Kassim Abdallah",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur comorien et français.",
+      "source": {
+        "label": "Wikipédia : Kassim Abdallah",
+        "url": "https://fr.wikipedia.org/wiki/Kassim_Abdallah"
+      },
+      "image": null
+    },
+    {
+      "id": "philippe-riboud",
+      "name": "Philippe Riboud",
+      "year": 1957,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Escrimeur français.",
+      "source": {
+        "label": "Wikipédia : Philippe Riboud",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Riboud"
+      },
+      "image": null
+    },
+    {
+      "id": "theodore-monod",
+      "name": "Théodore Monod",
+      "year": 1902,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Naturaliste, biologiste, explorateur, érudit et humaniste français (1902-2000).",
+      "source": {
+        "label": "Wikipédia : Théodore Monod",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odore_Monod"
+      },
+      "image": null
+    },
+    {
+      "id": "edmond-laguerre",
+      "name": "Edmond Laguerre",
+      "year": 1834,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : Edmond Laguerre",
+        "url": "https://fr.wikipedia.org/wiki/Edmond_Laguerre"
+      },
+      "image": null
+    },
+    {
+      "id": "brooke-raboutou",
+      "name": "Brooke Raboutou",
+      "year": 2001,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Grimpeuse américaine.",
+      "source": {
+        "label": "Wikipédia : Brooke Raboutou",
+        "url": "https://fr.wikipedia.org/wiki/Brooke_Raboutou"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-boivin",
+      "name": "Marie Boivin",
+      "year": 1773,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Sage-femme française.",
+      "source": {
+        "label": "Wikipédia : Marie Boivin",
+        "url": "https://fr.wikipedia.org/wiki/Marie_Boivin"
+      },
+      "image": null
+    }
+  ]
+}
