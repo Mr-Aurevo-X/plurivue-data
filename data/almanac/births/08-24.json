@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-24",
+  "people": [
+    {
+      "id": "yasser-arafat",
+      "name": "Yasser Arafat",
+      "year": 1929,
+      "country": "ps",
+      "domain": "politique",
+      "summary": "Homme politique palestinien, président de l’Autorité palestinienne 1996 à 2004, prix Nobel de la paix 1994.",
+      "source": {
+        "label": "Wikipédia : Yasser Arafat",
+        "url": "https://fr.wikipedia.org/wiki/Yasser_Arafat"
+      }
+    },
+    {
+      "id": "paulo-coelho",
+      "name": "Paulo Coelho",
+      "year": 1947,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Homme de lettres brésilien.",
+      "source": {
+        "label": "Wikipédia : Paulo Coelho",
+        "url": "https://fr.wikipedia.org/wiki/Paulo_Coelho"
+      }
+    },
+    {
+      "id": "rupert-grint",
+      "name": "Rupert Grint",
+      "year": 1988,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Rupert Grint",
+        "url": "https://fr.wikipedia.org/wiki/Rupert_Grint"
+      }
+    },
+    {
+      "id": "jean-michel-jarre",
+      "name": "Jean-Michel Jarre",
+      "year": 1948,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Musicien français.",
+      "source": {
+        "label": "Wikipédia : Jean-Michel Jarre",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Michel_Jarre"
+      }
+    },
+    {
+      "id": "fernand-braudel",
+      "name": "Fernand Braudel",
+      "year": 1902,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Historien français.",
+      "source": {
+        "label": "Wikipédia : Fernand Braudel",
+        "url": "https://fr.wikipedia.org/wiki/Fernand_Braudel"
+      }
+    },
+    {
+      "id": "marlee-matlin",
+      "name": "Marlee Matlin",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Marlee Matlin",
+        "url": "https://fr.wikipedia.org/wiki/Marlee_Matlin"
+      }
+    },
+    {
+      "id": "alan-walker",
+      "name": "Alan Walker",
+      "year": 1997,
+      "country": "no",
+      "domain": "culture",
+      "summary": "DJ et producteur britannico-norvégien.",
+      "source": {
+        "label": "Wikipédia : Alan Walker (producteur)",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Walker_(producteur)"
+      }
+    },
+    {
+      "id": "john-green",
+      "name": "John Green",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : John Green (écrivain)",
+        "url": "https://fr.wikipedia.org/wiki/John_Green_(%C3%A9crivain)"
+      }
+    },
+    {
+      "id": "ahmadou-ahidjo",
+      "name": "Ahmadou Ahidjo",
+      "year": 1924,
+      "country": "cm",
+      "domain": "politique",
+      "summary": "Homme politique camerounais, premier président du Cameroun de 1960 à 1982.",
+      "source": {
+        "label": "Wikipédia : Ahmadou Ahidjo",
+        "url": "https://fr.wikipedia.org/wiki/Ahmadou_Ahidjo"
+      }
+    },
+    {
+      "id": "harry-markowitz",
+      "name": "Harry Markowitz",
+      "year": 1927,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Harry Markowitz",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Markowitz"
+      }
+    },
+    {
+      "id": "hideo-kojima",
+      "name": "Hideo Kojima",
+      "year": 1963,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Créateur de jeux vidéo japonais.",
+      "source": {
+        "label": "Wikipédia : Hideo Kojima",
+        "url": "https://fr.wikipedia.org/wiki/Hideo_Kojima"
+      }
+    },
+    {
+      "id": "kim-kallstrom",
+      "name": "Kim Källström",
+      "year": 1982,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Footballeur suédois.",
+      "source": {
+        "label": "Wikipédia : Kim Källström",
+        "url": "https://fr.wikipedia.org/wiki/Kim_K%C3%A4llstr%C3%B6m"
+      }
+    },
+    {
+      "id": "hans-vanaken",
+      "name": "Hans Vanaken",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Hans Vanaken",
+        "url": "https://fr.wikipedia.org/wiki/Hans_Vanaken"
+      }
+    },
+    {
+      "id": "roger-de-vlaeminck",
+      "name": "Roger De Vlaeminck",
+      "year": 1947,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge et directeur sportif.",
+      "source": {
+        "label": "Wikipédia : Roger De Vlaeminck",
+        "url": "https://fr.wikipedia.org/wiki/Roger_De_Vlaeminck"
+      }
+    },
+    {
+      "id": "maryna-zanevska",
+      "name": "Maryna Zanevska",
+      "year": 1993,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Maryna Zanevska",
+        "url": "https://fr.wikipedia.org/wiki/Maryna_Zanevska"
+      }
+    }
+  ]
+}

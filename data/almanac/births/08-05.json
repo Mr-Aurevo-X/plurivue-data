@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-05",
+  "people": [
+    {
+      "id": "neil-armstrong",
+      "name": "Neil Armstrong",
+      "year": 1930,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain, premier Homme à avoir marché sur la Lune.",
+      "source": {
+        "label": "Wikipédia : Neil Armstrong",
+        "url": "https://fr.wikipedia.org/wiki/Neil_Armstrong"
+      }
+    },
+    {
+      "id": "marine-le-pen",
+      "name": "Marine Le Pen",
+      "year": 1968,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Avocate et femme politique française, présidente du Front national devenu Rassemblement national.",
+      "source": {
+        "label": "Wikipédia : Marine Le Pen",
+        "url": "https://fr.wikipedia.org/wiki/Marine_Le_Pen"
+      }
+    },
+    {
+      "id": "john-huston",
+      "name": "John Huston",
+      "year": 1906,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : John Huston",
+        "url": "https://fr.wikipedia.org/wiki/John_Huston"
+      }
+    },
+    {
+      "id": "hun-sen",
+      "name": "Hun Sen",
+      "year": 1952,
+      "country": "kh",
+      "domain": "politique",
+      "summary": "Homme politique cambodgien, premier ministre du Cambodge depuis 1998.",
+      "source": {
+        "label": "Wikipédia : Hun Sen",
+        "url": "https://fr.wikipedia.org/wiki/Hun_Sen"
+      }
+    },
+    {
+      "id": "wassily-leontief",
+      "name": "Wassily Leontief",
+      "year": 1906,
+      "country": "de",
+      "domain": "macro",
+      "summary": "Économiste allemand, prix Nobel des sciences économiques en 1973.",
+      "source": {
+        "label": "Wikipédia : Wassily Leontief",
+        "url": "https://fr.wikipedia.org/wiki/Wassily_Leontief"
+      }
+    },
+    {
+      "id": "gavi",
+      "name": "Gavi",
+      "year": 2004,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Gavi (football)",
+        "url": "https://fr.wikipedia.org/wiki/Gavi_(football)"
+      }
+    },
+    {
+      "id": "salomon-kalou",
+      "name": "Salomon Kalou",
+      "year": 1985,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Salomon Kalou",
+        "url": "https://fr.wikipedia.org/wiki/Salomon_Kalou"
+      }
+    },
+    {
+      "id": "helene-fischer",
+      "name": "Helene Fischer",
+      "year": 1984,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Chanteuse allemande.",
+      "source": {
+        "label": "Wikipédia : Helene Fischer",
+        "url": "https://fr.wikipedia.org/wiki/Helene_Fischer"
+      }
+    },
+    {
+      "id": "colin-mcrae",
+      "name": "Colin McRae",
+      "year": 1968,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Pilote automobile écossais, champion du monde des pilotes de rallye en 1995.",
+      "source": {
+        "label": "Wikipédia : Colin McRae",
+        "url": "https://fr.wikipedia.org/wiki/Colin_McRae"
+      }
+    },
+    {
+      "id": "robert-taylor",
+      "name": "Robert Taylor",
+      "year": 1911,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Robert Taylor",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Taylor"
+      }
+    },
+    {
+      "id": "loni-anderson",
+      "name": "Loni Anderson",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Loni Anderson",
+        "url": "https://fr.wikipedia.org/wiki/Loni_Anderson"
+      }
+    },
+    {
+      "id": "laurent-ciman",
+      "name": "Laurent Ciman",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Laurent Ciman",
+        "url": "https://fr.wikipedia.org/wiki/Laurent_Ciman"
+      }
+    },
+    {
+      "id": "manuel-pinto-da-costa",
+      "name": "Manuel Pinto da Costa",
+      "year": 1937,
+      "country": "pt",
+      "domain": "politique",
+      "summary": "Homme politique santoméen, président de la République démocratique de Sao Tomé-et-Principe de 1975 à 1991 et de 2011 à 2016.",
+      "source": {
+        "label": "Wikipédia : Manuel Pinto da Costa",
+        "url": "https://fr.wikipedia.org/wiki/Manuel_Pinto_da_Costa"
+      }
+    },
+    {
+      "id": "kim-gevaert",
+      "name": "Kim Gevaert",
+      "year": 1978,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète de sprint belge.",
+      "source": {
+        "label": "Wikipédia : Kim Gevaert",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Gevaert"
+      }
+    },
+    {
+      "id": "kylian-hazard",
+      "name": "Kylian Hazard",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Kylian Hazard",
+        "url": "https://fr.wikipedia.org/wiki/Kylian_Hazard"
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "08-16",
+  "people": [
+    {
+      "id": "madonna",
+      "name": "Madonna",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Madonna",
+        "url": "https://fr.wikipedia.org/wiki/Madonna"
+      }
+    },
+    {
+      "id": "james-cameron",
+      "name": "James Cameron",
+      "year": 1954,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Cinéaste canadien.",
+      "source": {
+        "label": "Wikipédia : James Cameron",
+        "url": "https://fr.wikipedia.org/wiki/James_Cameron"
+      }
+    },
+    {
+      "id": "charles-bukowski",
+      "name": "Charles Bukowski",
+      "year": 1920,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain allemand naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Charles Bukowski",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Bukowski"
+      }
+    },
+    {
+      "id": "menahem-begin",
+      "name": "Menahem Begin",
+      "year": 1913,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Homme politique israélien, premier ministre d’Israël de 1977 à 1983, prix Nobel de la paix 1978.",
+      "source": {
+        "label": "Wikipédia : Menahem Begin",
+        "url": "https://fr.wikipedia.org/wiki/Menahem_Begin"
+      }
+    },
+    {
+      "id": "umaru-yar-adua",
+      "name": "Umaru Yar'Adua",
+      "year": 1951,
+      "country": "ng",
+      "domain": "politique",
+      "summary": "Homme d’État nigérian, président du Nigeria de 2007 à sa mort.",
+      "source": {
+        "label": "Wikipédia : Umaru Yar'Adua",
+        "url": "https://fr.wikipedia.org/wiki/Umaru_Yar'Adua"
+      }
+    },
+    {
+      "id": "steve-carell",
+      "name": "Steve Carell",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, producteur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Steve Carell",
+        "url": "https://fr.wikipedia.org/wiki/Steve_Carell"
+      }
+    },
+    {
+      "id": "jannik-sinner",
+      "name": "Jannik Sinner",
+      "year": 2001,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Joueur de tennis italien.",
+      "source": {
+        "label": "Wikipédia : Jannik Sinner",
+        "url": "https://fr.wikipedia.org/wiki/Jannik_Sinner"
+      }
+    },
+    {
+      "id": "angela-bassett",
+      "name": "Angela Bassett",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Angela Bassett",
+        "url": "https://fr.wikipedia.org/wiki/Angela_Bassett"
+      }
+    },
+    {
+      "id": "wendell-meredith-stanley",
+      "name": "Wendell Meredith Stanley",
+      "year": 1904,
+      "country": "us",
+      "domain": "science",
+      "summary": "Biochimiste et virologue américain.",
+      "source": {
+        "label": "Wikipédia : Wendell Meredith Stanley",
+        "url": "https://fr.wikipedia.org/wiki/Wendell_Meredith_Stanley"
+      }
+    },
+    {
+      "id": "marian-rejewski",
+      "name": "Marian Rejewski",
+      "year": 1905,
+      "country": "pl",
+      "domain": "science",
+      "summary": "Cryptologue polonais.",
+      "source": {
+        "label": "Wikipédia : Marian Rejewski",
+        "url": "https://fr.wikipedia.org/wiki/Marian_Rejewski"
+      }
+    },
+    {
+      "id": "amadou-onana",
+      "name": "Amadou Onana",
+      "year": 2001,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Amadou Onana",
+        "url": "https://fr.wikipedia.org/wiki/Amadou_Onana"
+      }
+    },
+    {
+      "id": "rocco-granata",
+      "name": "Rocco Granata",
+      "year": 1938,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Rocco Granata chanteur, compositeur et producteur de musique italo-belge.",
+      "source": {
+        "label": "Wikipédia : Rocco Granata",
+        "url": "https://fr.wikipedia.org/wiki/Rocco_Granata"
+      }
+    },
+    {
+      "id": "frederic-herpoel",
+      "name": "Frédéric Herpoel",
+      "year": 1974,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Frédéric Herpoel",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Herpoel"
+      }
+    }
+  ]
+}

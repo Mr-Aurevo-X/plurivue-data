@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-12",
+  "people": [
+    {
+      "id": "francois-hollande",
+      "name": "François Hollande",
+      "year": 1954,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, 24e président de la République française de 2012 à 2017.",
+      "source": {
+        "label": "Wikipédia : François Hollande",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Hollande"
+      }
+    },
+    {
+      "id": "mario-balotelli",
+      "name": "Mario Balotelli",
+      "year": 1990,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Mario Balotelli",
+        "url": "https://fr.wikipedia.org/wiki/Mario_Balotelli"
+      }
+    },
+    {
+      "id": "pete-sampras",
+      "name": "Pete Sampras",
+      "year": 1971,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de tennis américain.",
+      "source": {
+        "label": "Wikipédia : Pete Sampras",
+        "url": "https://fr.wikipedia.org/wiki/Pete_Sampras"
+      }
+    },
+    {
+      "id": "klaas-jan-huntelaar",
+      "name": "Klaas-Jan Huntelaar",
+      "year": 1983,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Klaas-Jan Huntelaar",
+        "url": "https://fr.wikipedia.org/wiki/Klaas-Jan_Huntelaar"
+      }
+    },
+    {
+      "id": "casey-affleck",
+      "name": "Casey Affleck",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Casey Affleck",
+        "url": "https://fr.wikipedia.org/wiki/Casey_Affleck"
+      }
+    },
+    {
+      "id": "cara-delevingne",
+      "name": "Cara Delevingne",
+      "year": 1992,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Mannequin anglais.",
+      "source": {
+        "label": "Wikipédia : Cara Delevingne",
+        "url": "https://fr.wikipedia.org/wiki/Cara_Delevingne"
+      }
+    },
+    {
+      "id": "mark-knopfler",
+      "name": "Mark Knopfler",
+      "year": 1949,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique, guitariste du groupe Dire Straits.",
+      "source": {
+        "label": "Wikipédia : Mark Knopfler",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Knopfler"
+      }
+    },
+    {
+      "id": "matthijs-de-ligt",
+      "name": "Matthijs de Ligt",
+      "year": 1999,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Matthijs de Ligt",
+        "url": "https://fr.wikipedia.org/wiki/Matthijs_de_Ligt"
+      }
+    },
+    {
+      "id": "fernando-collor-de-mello",
+      "name": "Fernando Collor de Mello",
+      "year": 1949,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Économiste et homme politique brésilien, 32e président de la république du Brésil de 1990 à 1992.",
+      "source": {
+        "label": "Wikipédia : Fernando Collor",
+        "url": "https://fr.wikipedia.org/wiki/Fernando_Collor"
+      }
+    },
+    {
+      "id": "reine-sirikit",
+      "name": "Reine Sirikit",
+      "year": 1932,
+      "country": "th",
+      "domain": "culture",
+      "summary": "Sirikit Kitiyakara (สิริกิติ์ กิติยากร), reine consort de Thaïlande de 1950 à 2016.",
+      "source": {
+        "label": "Wikipédia : Sirikit Kitiyakara",
+        "url": "https://fr.wikipedia.org/wiki/Sirikit_Kitiyakara"
+      }
+    },
+    {
+      "id": "cantinflas",
+      "name": "Cantinflas",
+      "year": 1911,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Humoriste et acteur mexicain.",
+      "source": {
+        "label": "Wikipédia : Cantinflas",
+        "url": "https://fr.wikipedia.org/wiki/Cantinflas"
+      }
+    },
+    {
+      "id": "jean-nouvel",
+      "name": "Jean Nouvel",
+      "year": 1945,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Architecte français.",
+      "source": {
+        "label": "Wikipédia : Jean Nouvel",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Nouvel"
+      }
+    },
+    {
+      "id": "jacques-tits",
+      "name": "Jacques Tits",
+      "year": 1930,
+      "country": "be",
+      "domain": "science",
+      "summary": "Mathématicien français d’origine belge.",
+      "source": {
+        "label": "Wikipédia : Jacques Tits",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Tits"
+      }
+    },
+    {
+      "id": "rudi-smidts",
+      "name": "Rudi Smidts",
+      "year": 1963,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Rudi Smidts",
+        "url": "https://fr.wikipedia.org/wiki/Rudi_Smidts"
+      }
+    },
+    {
+      "id": "mike-verstraeten",
+      "name": "Mike Verstraeten",
+      "year": 1967,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Mike Verstraeten",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Verstraeten"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-11",
+  "people": [
+    {
+      "id": "pervez-musharraf",
+      "name": "Pervez Musharraf",
+      "year": 1943,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Général et homme politique pakistanais, président de la république islamique du Pakistan de 2001 à 2008.",
+      "source": {
+        "label": "Wikipédia : Pervez Musharraf",
+        "url": "https://fr.wikipedia.org/wiki/Pervez_Musharraf"
+      }
+    },
+    {
+      "id": "steve-wozniak",
+      "name": "Steve Wozniak",
+      "year": 1950,
+      "country": "us",
+      "domain": "science",
+      "summary": "Informaticien américain.",
+      "source": {
+        "label": "Wikipédia : Steve Wozniak",
+        "url": "https://fr.wikipedia.org/wiki/Steve_Wozniak"
+      }
+    },
+    {
+      "id": "chris-hemsworth",
+      "name": "Chris Hemsworth",
+      "year": 1983,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Chris Hemsworth",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Hemsworth"
+      }
+    },
+    {
+      "id": "viola-davis",
+      "name": "Viola Davis",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Viola Davis",
+        "url": "https://fr.wikipedia.org/wiki/Viola_Davis"
+      }
+    },
+    {
+      "id": "hulk-hogan",
+      "name": "Hulk Hogan",
+      "year": 1953,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Lutteur américain.",
+      "source": {
+        "label": "Wikipédia : Hulk Hogan",
+        "url": "https://fr.wikipedia.org/wiki/Hulk_Hogan"
+      }
+    },
+    {
+      "id": "aaron-klug",
+      "name": "Aaron Klug",
+      "year": 1926,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien et chimiste britannique, prix Nobel de chimie 1982.",
+      "source": {
+        "label": "Wikipédia : Aaron Klug",
+        "url": "https://fr.wikipedia.org/wiki/Aaron_Klug"
+      }
+    },
+    {
+      "id": "jan-palach",
+      "name": "Jan Palach",
+      "year": 1948,
+      "country": "cz",
+      "domain": "societe",
+      "summary": "Étudiant protestataire tchécoslovaque, immolé par le feu.",
+      "source": {
+        "label": "Wikipédia : Jan Palach",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Palach"
+      }
+    },
+    {
+      "id": "massimiliano-allegri",
+      "name": "Massimiliano Allegri",
+      "year": 1967,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Joueur puis entraîneur de football italien.",
+      "source": {
+        "label": "Wikipédia : Massimiliano Allegri",
+        "url": "https://fr.wikipedia.org/wiki/Massimiliano_Allegri"
+      }
+    },
+    {
+      "id": "alex-haley",
+      "name": "Alex Haley",
+      "year": 1921,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Alex Haley",
+        "url": "https://fr.wikipedia.org/wiki/Alex_Haley"
+      }
+    },
+    {
+      "id": "ursula-corbero",
+      "name": "Úrsula Corberó",
+      "year": 1989,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Actrice espagnole.",
+      "source": {
+        "label": "Wikipédia : Úrsula Corberó",
+        "url": "https://fr.wikipedia.org/wiki/%C3%9Arsula_Corber%C3%B3"
+      }
+    },
+    {
+      "id": "sebastien-squillaci",
+      "name": "Sébastien Squillaci",
+      "year": 1980,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Sébastien Squillaci",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Squillaci"
+      }
+    },
+    {
+      "id": "ivan-cordoba",
+      "name": "Iván Córdoba",
+      "year": 1976,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Footballeur colombien.",
+      "source": {
+        "label": "Wikipédia : Iván Córdoba",
+        "url": "https://fr.wikipedia.org/wiki/Iv%C3%A1n_C%C3%B3rdoba"
+      }
+    },
+    {
+      "id": "anna-gunn",
+      "name": "Anna Gunn",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Anna Gunn",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Gunn"
+      }
+    },
+    {
+      "id": "sammy-bossut",
+      "name": "Sammy Bossut",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Sammy Bossut",
+        "url": "https://fr.wikipedia.org/wiki/Sammy_Bossut"
+      }
+    },
+    {
+      "id": "johnny-claes",
+      "name": "Johnny Claes",
+      "year": 1916,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pilote automobile belge.",
+      "source": {
+        "label": "Wikipédia : Johnny Claes",
+        "url": "https://fr.wikipedia.org/wiki/Johnny_Claes"
+      }
+    }
+  ]
+}

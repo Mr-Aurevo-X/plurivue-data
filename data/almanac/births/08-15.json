@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "08-15",
+  "people": [
+    {
+      "id": "jennifer-lawrence",
+      "name": "Jennifer Lawrence",
+      "year": 1990,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Lawrence",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Lawrence"
+      }
+    },
+    {
+      "id": "ben-affleck",
+      "name": "Ben Affleck",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Ben Affleck",
+        "url": "https://fr.wikipedia.org/wiki/Ben_Affleck"
+      }
+    },
+    {
+      "id": "alejandro-gonzalez-inarritu",
+      "name": "Alejandro González Iñárritu",
+      "year": 1963,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Réalisateur et producteur mexicain.",
+      "source": {
+        "label": "Wikipédia : Alejandro González Iñárritu",
+        "url": "https://fr.wikipedia.org/wiki/Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu"
+      }
+    },
+    {
+      "id": "julia-child",
+      "name": "Julia Child",
+      "year": 1912,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Personnalité américaine de la gastronomie et animatrice de télévision.",
+      "source": {
+        "label": "Wikipédia : Julia Child",
+        "url": "https://fr.wikipedia.org/wiki/Julia_Child"
+      }
+    },
+    {
+      "id": "stieg-larsson",
+      "name": "Stieg Larsson",
+      "year": 1954,
+      "country": "se",
+      "domain": "societe",
+      "summary": "Journaliste et écrivain suédois.",
+      "source": {
+        "label": "Wikipédia : Stieg Larsson",
+        "url": "https://fr.wikipedia.org/wiki/Stieg_Larsson"
+      }
+    },
+    {
+      "id": "oscar-romero",
+      "name": "Óscar Romero",
+      "year": 1917,
+      "country": "sv",
+      "domain": "societe",
+      "summary": "Archevêque catholique salvadorien.",
+      "source": {
+        "label": "Wikipédia : Óscar Romero",
+        "url": "https://fr.wikipedia.org/wiki/%C3%93scar_Romero"
+      }
+    },
+    {
+      "id": "joe-jonas",
+      "name": "Joe Jonas",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain du groupe Jonas Brothers.",
+      "source": {
+        "label": "Wikipédia : Joe Jonas",
+        "url": "https://fr.wikipedia.org/wiki/Joe_Jonas"
+      }
+    },
+    {
+      "id": "alain-juppe",
+      "name": "Alain Juppé",
+      "year": 1945,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, Premier ministre de 1995 à 1997, plusieurs fois ministre et maire de Bordeaux de 1995 à 2004 et de 2006 à 2019, membre du Conseil constitutionnel après sa défaite en finale de la primaire de la droite centriste / républicaine pour l'élection présidentielle de 2017.",
+      "source": {
+        "label": "Wikipédia : Alain Juppé",
+        "url": "https://fr.wikipedia.org/wiki/Alain_Jupp%C3%A9"
+      }
+    },
+    {
+      "id": "stanley-milgram",
+      "name": "Stanley Milgram",
+      "year": 1933,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Psychologue américain.",
+      "source": {
+        "label": "Wikipédia : Stanley Milgram",
+        "url": "https://fr.wikipedia.org/wiki/Stanley_Milgram"
+      }
+    },
+    {
+      "id": "lilia-podkopayeva",
+      "name": "Lilia Podkopayeva",
+      "year": 1978,
+      "country": "ua",
+      "domain": "sport",
+      "summary": "Gymnaste ukrainienne, double championne olympique.",
+      "source": {
+        "label": "Wikipédia : Lilia Podkopayeva",
+        "url": "https://fr.wikipedia.org/wiki/Lilia_Podkopayeva"
+      }
+    },
+    {
+      "id": "bernard-lacombe",
+      "name": "Bernard Lacombe",
+      "year": 1952,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Bernard Lacombe",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Lacombe"
+      }
+    },
+    {
+      "id": "lubna-azabal",
+      "name": "Lubna Azabal",
+      "year": 1973,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Actrice belge.",
+      "source": {
+        "label": "Wikipédia : Lubna Azabal",
+        "url": "https://fr.wikipedia.org/wiki/Lubna_Azabal"
+      }
+    },
+    {
+      "id": "dany-verlinden",
+      "name": "Dany Verlinden",
+      "year": 1963,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Dany Verlinden",
+        "url": "https://fr.wikipedia.org/wiki/Dany_Verlinden"
+      }
+    }
+  ]
+}

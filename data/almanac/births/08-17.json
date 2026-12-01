@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-17",
+  "people": [
+    {
+      "id": "robert-de-niro",
+      "name": "Robert De Niro",
+      "year": 1943,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Robert De Niro",
+        "url": "https://fr.wikipedia.org/wiki/Robert_De_Niro"
+      }
+    },
+    {
+      "id": "herta-muller",
+      "name": "Herta Müller",
+      "year": 1953,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Romancière allemande d’origine roumaine, prix Nobel de littérature en 2009.",
+      "source": {
+        "label": "Wikipédia : Herta Müller",
+        "url": "https://fr.wikipedia.org/wiki/Herta_M%C3%BCller"
+      }
+    },
+    {
+      "id": "thierry-henry",
+      "name": "Thierry Henry",
+      "year": 1977,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Thierry Henry",
+        "url": "https://fr.wikipedia.org/wiki/Thierry_Henry"
+      }
+    },
+    {
+      "id": "sean-penn",
+      "name": "Sean Penn",
+      "year": 1960,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Sean Penn",
+        "url": "https://fr.wikipedia.org/wiki/Sean_Penn"
+      }
+    },
+    {
+      "id": "mikhail-botvinnik",
+      "name": "Mikhaïl Botvinnik",
+      "year": 1911,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Joueur d'échecs soviétique puis russe.",
+      "source": {
+        "label": "Wikipédia : Mikhaïl Botvinnik",
+        "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Botvinnik"
+      }
+    },
+    {
+      "id": "nelson-piquet",
+      "name": "Nelson Piquet",
+      "year": 1952,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Pilote de F1 brésilien.",
+      "source": {
+        "label": "Wikipédia : Nelson Piquet",
+        "url": "https://fr.wikipedia.org/wiki/Nelson_Piquet"
+      }
+    },
+    {
+      "id": "maureen-o-hara",
+      "name": "Maureen O'Hara",
+      "year": 1920,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Actrice irlandaise.",
+      "source": {
+        "label": "Wikipédia : Maureen O'Hara",
+        "url": "https://fr.wikipedia.org/wiki/Maureen_O'Hara"
+      }
+    },
+    {
+      "id": "william-gallas",
+      "name": "William Gallas",
+      "year": 1977,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : William Gallas",
+        "url": "https://fr.wikipedia.org/wiki/William_Gallas"
+      }
+    },
+    {
+      "id": "tarja-turunen",
+      "name": "Tarja Turunen",
+      "year": 1977,
+      "country": "fi",
+      "domain": "culture",
+      "summary": "Chanteuse lyrique et compositrice finlandaise du groupe Nightwish.",
+      "source": {
+        "label": "Wikipédia : Tarja Turunen",
+        "url": "https://fr.wikipedia.org/wiki/Tarja_Turunen"
+      }
+    },
+    {
+      "id": "jorginho",
+      "name": "Jorginho",
+      "year": 1964,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Jorginho (football, 1964)",
+        "url": "https://fr.wikipedia.org/wiki/Jorginho_(football,_1964)"
+      }
+    },
+    {
+      "id": "jonathan-franzen",
+      "name": "Jonathan Franzen",
+      "year": 1959,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Jonathan Franzen",
+        "url": "https://fr.wikipedia.org/wiki/Jonathan_Franzen"
+      }
+    },
+    {
+      "id": "philippe-aghion",
+      "name": "Philippe Aghion",
+      "year": 1956,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Économiste français, prix Nobel d'économie 2025.",
+      "source": {
+        "label": "Wikipédia : Philippe Aghion",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Aghion"
+      }
+    },
+    {
+      "id": "ingrid-daubechies",
+      "name": "Ingrid Daubechies",
+      "year": 1954,
+      "country": "be",
+      "domain": "science",
+      "summary": "Physicienne et mathématicienne belge, naturalisée américaine.",
+      "source": {
+        "label": "Wikipédia : Ingrid Daubechies",
+        "url": "https://fr.wikipedia.org/wiki/Ingrid_Daubechies"
+      }
+    },
+    {
+      "id": "marie-isabelle-lomba",
+      "name": "Marie-Isabelle Lomba",
+      "year": 1974,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Judokate belge.",
+      "source": {
+        "label": "Wikipédia : Marie-Isabelle Lomba",
+        "url": "https://fr.wikipedia.org/wiki/Marie-Isabelle_Lomba"
+      }
+    },
+    {
+      "id": "henri-de-wolf",
+      "name": "Henri De Wolf",
+      "year": 1936,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge et directeur sportif.",
+      "source": {
+        "label": "Wikipédia : Henri De Wolf",
+        "url": "https://fr.wikipedia.org/wiki/Henri_De_Wolf"
+      }
+    }
+  ]
+}

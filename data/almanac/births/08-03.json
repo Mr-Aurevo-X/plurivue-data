@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-03",
+  "people": [
+    {
+      "id": "james-hetfield",
+      "name": "James Hetfield",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et guitariste rythmique américain du groupe Metallica.",
+      "source": {
+        "label": "Wikipédia : James Hetfield",
+        "url": "https://fr.wikipedia.org/wiki/James_Hetfield"
+      }
+    },
+    {
+      "id": "evangeline-lilly",
+      "name": "Evangeline Lilly",
+      "year": 1979,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Evangeline Lilly",
+        "url": "https://fr.wikipedia.org/wiki/Evangeline_Lilly"
+      }
+    },
+    {
+      "id": "habib-bourguiba",
+      "name": "Habib Bourguiba",
+      "year": 1903,
+      "country": "tn",
+      "domain": "politique",
+      "summary": "Indépendantiste et premier président de la République tunisienne de 1957 à 1987.",
+      "source": {
+        "label": "Wikipédia : Habib Bourguiba",
+        "url": "https://fr.wikipedia.org/wiki/Habib_Bourguiba"
+      }
+    },
+    {
+      "id": "martin-sheen",
+      "name": "Martin Sheen",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Martin Sheen",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Sheen"
+      }
+    },
+    {
+      "id": "evika-silina",
+      "name": "Evika Siliņa",
+      "year": 1975,
+      "country": "lv",
+      "domain": "politique",
+      "summary": "Femme politique lettonne, Première ministre de Lettonie depuis 2023.",
+      "source": {
+        "label": "Wikipédia : Evika Siliņa",
+        "url": "https://fr.wikipedia.org/wiki/Evika_Sili%C5%86a"
+      }
+    },
+    {
+      "id": "tony-bennett",
+      "name": "Tony Bennett",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Tony Bennett",
+        "url": "https://fr.wikipedia.org/wiki/Tony_Bennett"
+      }
+    },
+    {
+      "id": "tom-brady",
+      "name": "Tom Brady",
+      "year": 1977,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de football américain.",
+      "source": {
+        "label": "Wikipédia : Tom Brady",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Brady"
+      }
+    },
+    {
+      "id": "jonas-savimbi",
+      "name": "Jonas Savimbi",
+      "year": 1934,
+      "country": "ao",
+      "domain": "societe",
+      "summary": "Chef nationaliste angolais.",
+      "source": {
+        "label": "Wikipédia : Jonas Savimbi",
+        "url": "https://fr.wikipedia.org/wiki/Jonas_Savimbi"
+      }
+    },
+    {
+      "id": "jules-bianchi",
+      "name": "Jules Bianchi",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote de Formule 1 français.",
+      "source": {
+        "label": "Wikipédia : Jules Bianchi",
+        "url": "https://fr.wikipedia.org/wiki/Jules_Bianchi"
+      }
+    },
+    {
+      "id": "martha-stewart",
+      "name": "Martha Stewart",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Animatrice de télévision et femme d’affaires américaine.",
+      "source": {
+        "label": "Wikipédia : Martha Stewart",
+        "url": "https://fr.wikipedia.org/wiki/Martha_Stewart"
+      }
+    },
+    {
+      "id": "jean-pierre-raffarin",
+      "name": "Jean-Pierre Raffarin",
+      "year": 1948,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, Premier Ministre de 2002 à 2005, et sénateur.",
+      "source": {
+        "label": "Wikipédia : Jean-Pierre Raffarin",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Raffarin"
+      }
+    },
+    {
+      "id": "corentin-tolisso",
+      "name": "Corentin Tolisso",
+      "year": 1994,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Corentin Tolisso",
+        "url": "https://fr.wikipedia.org/wiki/Corentin_Tolisso"
+      }
+    },
+    {
+      "id": "pascal-renier",
+      "name": "Pascal Renier",
+      "year": 1971,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Pascal Renier",
+        "url": "https://fr.wikipedia.org/wiki/Pascal_Renier"
+      }
+    },
+    {
+      "id": "libor-pimek",
+      "name": "Libor Pimek",
+      "year": 1963,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Libor Pimek",
+        "url": "https://fr.wikipedia.org/wiki/Libor_Pimek"
+      }
+    },
+    {
+      "id": "roger-foulon",
+      "name": "Roger Foulon",
+      "year": 1923,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Écrivain belge.",
+      "source": {
+        "label": "Wikipédia : Roger Foulon",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Foulon"
+      }
+    }
+  ]
+}

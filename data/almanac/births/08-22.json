@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "month_day": "08-22",
+  "people": [
+    {
+      "id": "deng-xiaoping",
+      "name": "Deng Xiaoping",
+      "year": 1904,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Homme politique chinois, secrétaire général du Parti communiste chinois, de 1956 à 1967, et président de la république populaire de Chine, de 1978 à 1992.",
+      "source": {
+        "label": "Wikipédia : Deng Xiaoping",
+        "url": "https://fr.wikipedia.org/wiki/Deng_Xiaoping"
+      }
+    },
+    {
+      "id": "ray-bradbury",
+      "name": "Ray Bradbury",
+      "year": 1920,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancier américain.",
+      "source": {
+        "label": "Wikipédia : Ray Bradbury",
+        "url": "https://fr.wikipedia.org/wiki/Ray_Bradbury"
+      }
+    },
+    {
+      "id": "dua-lipa",
+      "name": "Dua Lipa",
+      "year": 1995,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur, compositrice, interprète, mannequin et chanteuse britannique.",
+      "source": {
+        "label": "Wikipédia : Dua Lipa",
+        "url": "https://fr.wikipedia.org/wiki/Dua_Lipa"
+      }
+    },
+    {
+      "id": "leni-riefenstahl",
+      "name": "Leni Riefenstahl",
+      "year": 1902,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Réalisatrice allemande.",
+      "source": {
+        "label": "Wikipédia : Leni Riefenstahl",
+        "url": "https://fr.wikipedia.org/wiki/Leni_Riefenstahl"
+      }
+    },
+    {
+      "id": "tori-amos",
+      "name": "Tori Amos",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Tori Amos",
+        "url": "https://fr.wikipedia.org/wiki/Tori_Amos"
+      }
+    },
+    {
+      "id": "henri-cartier-bresson",
+      "name": "Henri Cartier-Bresson",
+      "year": 1908,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Photographe français.",
+      "source": {
+        "label": "Wikipédia : Henri Cartier-Bresson",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Cartier-Bresson"
+      }
+    },
+    {
+      "id": "karlheinz-stockhausen",
+      "name": "Karlheinz Stockhausen",
+      "year": 1928,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Compositeur allemand.",
+      "source": {
+        "label": "Wikipédia : Karlheinz Stockhausen",
+        "url": "https://fr.wikipedia.org/wiki/Karlheinz_Stockhausen"
+      }
+    },
+    {
+      "id": "mats-wilander",
+      "name": "Mats Wilander",
+      "year": 1964,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Joueur de tennis suédois.",
+      "source": {
+        "label": "Wikipédia : Mats Wilander",
+        "url": "https://fr.wikipedia.org/wiki/Mats_Wilander"
+      }
+    },
+    {
+      "id": "laura-dahlmeier",
+      "name": "Laura Dahlmeier",
+      "year": 1993,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Biathlète allemande.",
+      "source": {
+        "label": "Wikipédia : Laura Dahlmeier",
+        "url": "https://fr.wikipedia.org/wiki/Laura_Dahlmeier"
+      }
+    },
+    {
+      "id": "norman-schwarzkopf",
+      "name": "Norman Schwarzkopf",
+      "year": 1934,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Militaire américain.",
+      "source": {
+        "label": "Wikipédia : Norman Schwarzkopf",
+        "url": "https://fr.wikipedia.org/wiki/Norman_Schwarzkopf"
+      }
+    },
+    {
+      "id": "glen-de-boeck",
+      "name": "Glen De Boeck",
+      "year": 1971,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Glen De Boeck",
+        "url": "https://fr.wikipedia.org/wiki/Glen_De_Boeck"
+      }
+    }
+  ]
+}

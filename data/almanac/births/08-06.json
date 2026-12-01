@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "08-06",
+  "people": [
+    {
+      "id": "andy-warhol",
+      "name": "Andy Warhol",
+      "year": 1928,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Artiste américain.",
+      "source": {
+        "label": "Wikipédia : Andy Warhol",
+        "url": "https://fr.wikipedia.org/wiki/Andy_Warhol"
+      }
+    },
+    {
+      "id": "robin-van-persie",
+      "name": "Robin van Persie",
+      "year": 1983,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Robin van Persie",
+        "url": "https://fr.wikipedia.org/wiki/Robin_van_Persie"
+      }
+    },
+    {
+      "id": "lucille-ball",
+      "name": "Lucille Ball",
+      "year": 1911,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lucille Ball",
+        "url": "https://fr.wikipedia.org/wiki/Lucille_Ball"
+      }
+    },
+    {
+      "id": "michelle-yeoh",
+      "name": "Michelle Yeoh",
+      "year": 1962,
+      "country": "my",
+      "domain": "culture",
+      "summary": "Actrice malaisienne.",
+      "source": {
+        "label": "Wikipédia : Michelle Yeoh",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Yeoh"
+      }
+    },
+    {
+      "id": "robert-mitchum",
+      "name": "Robert Mitchum",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Robert Mitchum",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Mitchum"
+      }
+    },
+    {
+      "id": "geri-horner",
+      "name": "Geri Horner",
+      "year": 1972,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse britannique des Spice Girls.",
+      "source": {
+        "label": "Wikipédia : Geri Halliwell",
+        "url": "https://fr.wikipedia.org/wiki/Geri_Halliwell"
+      }
+    },
+    {
+      "id": "kevin-mitnick",
+      "name": "Kevin Mitnick",
+      "year": 1963,
+      "country": "us",
+      "domain": "science",
+      "summary": "Pirate informatique américain.",
+      "source": {
+        "label": "Wikipédia : Kevin Mitnick",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Mitnick"
+      }
+    },
+    {
+      "id": "marcus-thuram",
+      "name": "Marcus Thuram",
+      "year": 1997,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Marcus Thuram",
+        "url": "https://fr.wikipedia.org/wiki/Marcus_Thuram"
+      }
+    },
+    {
+      "id": "vedad-ibisevic",
+      "name": "Vedad Ibišević",
+      "year": 1984,
+      "country": "ba",
+      "domain": "sport",
+      "summary": "Footballeur bosniaque.",
+      "source": {
+        "label": "Wikipédia : Vedad Ibišević",
+        "url": "https://fr.wikipedia.org/wiki/Vedad_Ibi%C5%A1evi%C4%87"
+      }
+    },
+    {
+      "id": "david-robinson",
+      "name": "David Robinson",
+      "year": 1965,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : David Robinson (basket-ball, 1965)",
+        "url": "https://fr.wikipedia.org/wiki/David_Robinson_(basket-ball,_1965)"
+      }
+    },
+    {
+      "id": "bafetimbi-gomis",
+      "name": "Bafétimbi Gomis",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Bafétimbi Gomis",
+        "url": "https://fr.wikipedia.org/wiki/Baf%C3%A9timbi_Gomis"
+      }
+    },
+    {
+      "id": "didier-reynders",
+      "name": "Didier Reynders",
+      "year": 1958,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Homme politique belge.",
+      "source": {
+        "label": "Wikipédia : Didier Reynders",
+        "url": "https://fr.wikipedia.org/wiki/Didier_Reynders"
+      }
+    },
+    {
+      "id": "sylvain-arend",
+      "name": "Sylvain Arend",
+      "year": 1902,
+      "country": "be",
+      "domain": "science",
+      "summary": "Astronome belge.",
+      "source": {
+        "label": "Wikipédia : Sylvain Arend",
+        "url": "https://fr.wikipedia.org/wiki/Sylvain_Arend"
+      }
+    },
+    {
+      "id": "kevin-van-der-perren",
+      "name": "Kevin Van Der Perren",
+      "year": 1982,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Patineur artistique belge.",
+      "source": {
+        "label": "Wikipédia : Kevin Van Der Perren",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Van_Der_Perren"
+      }
+    }
+  ]
+}

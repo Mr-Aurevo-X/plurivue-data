@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "08-29",
+  "people": [
+    {
+      "id": "michael-jackson",
+      "name": "Michael Jackson",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et danseur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Jackson",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Jackson"
+      }
+    },
+    {
+      "id": "john-mccain",
+      "name": "John McCain",
+      "year": 1936,
+      "country": "us",
+      "domain": "politique",
+      "summary": "John McCain homme politique et militaire américain, sénateur de l'Arizona, candidat à l'élection présidentielle face à Barack Obama en 2008, opposant républicain à D.",
+      "source": {
+        "label": "Wikipédia : John McCain",
+        "url": "https://fr.wikipedia.org/wiki/John_McCain"
+      }
+    },
+    {
+      "id": "ingrid-bergman",
+      "name": "Ingrid Bergman",
+      "year": 1915,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Actrice suédoise.",
+      "source": {
+        "label": "Wikipédia : Ingrid Bergman",
+        "url": "https://fr.wikipedia.org/wiki/Ingrid_Bergman"
+      }
+    },
+    {
+      "id": "richard-attenborough",
+      "name": "Richard Attenborough",
+      "year": 1923,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Réalisateur britannique.",
+      "source": {
+        "label": "Wikipédia : Richard Attenborough",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Attenborough"
+      }
+    },
+    {
+      "id": "charlie-parker",
+      "name": "Charlie Parker",
+      "year": 1920,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : Charlie Parker",
+        "url": "https://fr.wikipedia.org/wiki/Charlie_Parker"
+      }
+    },
+    {
+      "id": "liam-payne",
+      "name": "Liam Payne",
+      "year": 1993,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : Liam Payne",
+        "url": "https://fr.wikipedia.org/wiki/Liam_Payne"
+      }
+    },
+    {
+      "id": "thomas-tuchel",
+      "name": "Thomas Tuchel",
+      "year": 1973,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Entraîneur de football allemand.",
+      "source": {
+        "label": "Wikipédia : Thomas Tuchel",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Tuchel"
+      }
+    },
+    {
+      "id": "james-hunt",
+      "name": "James Hunt",
+      "year": 1947,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Pilote de Formule 1 anglais.",
+      "source": {
+        "label": "Wikipédia : James Hunt",
+        "url": "https://fr.wikipedia.org/wiki/James_Hunt"
+      }
+    },
+    {
+      "id": "bob-beamon",
+      "name": "Bob Beamon",
+      "year": 1946,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américain.",
+      "source": {
+        "label": "Wikipédia : Bob Beamon",
+        "url": "https://fr.wikipedia.org/wiki/Bob_Beamon"
+      }
+    },
+    {
+      "id": "temple-grandin",
+      "name": "Temple Grandin",
+      "year": 1947,
+      "country": "us",
+      "domain": "science",
+      "summary": "Femme autiste américaine.",
+      "source": {
+        "label": "Wikipédia : Temple Grandin",
+        "url": "https://fr.wikipedia.org/wiki/Temple_Grandin"
+      }
+    },
+    {
+      "id": "dhyan-chand",
+      "name": "Dhyan Chand",
+      "year": 1905,
+      "country": "in",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur gazon indien, triple champion olympique.",
+      "source": {
+        "label": "Wikipédia : Dhyan Chand",
+        "url": "https://fr.wikipedia.org/wiki/Dhyan_Chand"
+      }
+    },
+    {
+      "id": "emilie-dequenne",
+      "name": "Émilie Dequenne",
+      "year": 1981,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Actrice belge.",
+      "source": {
+        "label": "Wikipédia : Émilie Dequenne",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89milie_Dequenne"
+      }
+    },
+    {
+      "id": "stijn-devolder",
+      "name": "Stijn Devolder",
+      "year": 1979,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Stijn Devolder",
+        "url": "https://fr.wikipedia.org/wiki/Stijn_Devolder"
+      }
+    },
+    {
+      "id": "frank-hoste",
+      "name": "Frank Hoste",
+      "year": 1955,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste sur route belge.",
+      "source": {
+        "label": "Wikipédia : Frank Hoste",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Hoste"
+      }
+    }
+  ]
+}

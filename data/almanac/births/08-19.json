@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-19",
+  "people": [
+    {
+      "id": "bill-clinton",
+      "name": "Bill Clinton",
+      "year": 1946,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Juriste et homme politique américain, 42e président des États-Unis de 1993 à 2001.",
+      "source": {
+        "label": "Wikipédia : Bill Clinton",
+        "url": "https://fr.wikipedia.org/wiki/Bill_Clinton"
+      }
+    },
+    {
+      "id": "matthew-perry",
+      "name": "Matthew Perry",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Matthew Perry (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/Matthew_Perry_(acteur)"
+      }
+    },
+    {
+      "id": "jean-luc-melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "year": 1951,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français.",
+      "source": {
+        "label": "Wikipédia : Jean-Luc Mélenchon",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon"
+      }
+    },
+    {
+      "id": "willard-boyle",
+      "name": "Willard Boyle",
+      "year": 1924,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Physicien canadien.",
+      "source": {
+        "label": "Wikipédia : Willard Boyle",
+        "url": "https://fr.wikipedia.org/wiki/Willard_Boyle"
+      }
+    },
+    {
+      "id": "john-deacon",
+      "name": "John Deacon",
+      "year": 1951,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur-compositeur et musicien britannique, bassiste du groupe Queen.",
+      "source": {
+        "label": "Wikipédia : John Deacon",
+        "url": "https://fr.wikipedia.org/wiki/John_Deacon"
+      }
+    },
+    {
+      "id": "gene-roddenberry",
+      "name": "Gene Roddenberry",
+      "year": 1921,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Scénariste et producteur de télévision américain.",
+      "source": {
+        "label": "Wikipédia : Gene Roddenberry",
+        "url": "https://fr.wikipedia.org/wiki/Gene_Roddenberry"
+      }
+    },
+    {
+      "id": "marco-materazzi",
+      "name": "Marco Materazzi",
+      "year": 1973,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Marco Materazzi",
+        "url": "https://fr.wikipedia.org/wiki/Marco_Materazzi"
+      }
+    },
+    {
+      "id": "nico-hulkenberg",
+      "name": "Nico Hülkenberg",
+      "year": 1987,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Pilote automobile allemand.",
+      "source": {
+        "label": "Wikipédia : Nico Hülkenberg",
+        "url": "https://fr.wikipedia.org/wiki/Nico_H%C3%BClkenberg"
+      }
+    },
+    {
+      "id": "ian-gillan",
+      "name": "Ian Gillan",
+      "year": 1945,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : Ian Gillan",
+        "url": "https://fr.wikipedia.org/wiki/Ian_Gillan"
+      }
+    },
+    {
+      "id": "christina-perri",
+      "name": "Christina Perri",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteur-compositrice et interprète américaine.",
+      "source": {
+        "label": "Wikipédia : Christina Perri",
+        "url": "https://fr.wikipedia.org/wiki/Christina_Perri"
+      }
+    },
+    {
+      "id": "frank-mccourt",
+      "name": "Frank McCourt",
+      "year": 1930,
+      "country": "us",
+      "domain": "education",
+      "summary": "Enseignant et écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Frank McCourt (écrivain)",
+        "url": "https://fr.wikipedia.org/wiki/Frank_McCourt_(%C3%A9crivain)"
+      }
+    },
+    {
+      "id": "nafissatou-thiam",
+      "name": "Nafissatou Thiam",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète belge.",
+      "source": {
+        "label": "Wikipédia : Nafissatou Thiam",
+        "url": "https://fr.wikipedia.org/wiki/Nafissatou_Thiam"
+      }
+    },
+    {
+      "id": "alessandro-matri",
+      "name": "Alessandro Matri",
+      "year": 1984,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Alessandro Matri",
+        "url": "https://fr.wikipedia.org/wiki/Alessandro_Matri"
+      }
+    },
+    {
+      "id": "laura-tesoro",
+      "name": "Laura Tesoro",
+      "year": 1996,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice belge.",
+      "source": {
+        "label": "Wikipédia : Laura Tesoro",
+        "url": "https://fr.wikipedia.org/wiki/Laura_Tesoro"
+      }
+    },
+    {
+      "id": "walter-baseggio",
+      "name": "Walter Baseggio",
+      "year": 1978,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Walter Baseggio",
+        "url": "https://fr.wikipedia.org/wiki/Walter_Baseggio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "08-14",
+  "people": [
+    {
+      "id": "halle-berry",
+      "name": "Halle Berry",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Halle Berry",
+        "url": "https://fr.wikipedia.org/wiki/Halle_Berry"
+      }
+    },
+    {
+      "id": "mila-kunis",
+      "name": "Mila Kunis",
+      "year": 1983,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américano-ukrainienne.",
+      "source": {
+        "label": "Wikipédia : Mila Kunis",
+        "url": "https://fr.wikipedia.org/wiki/Mila_Kunis"
+      }
+    },
+    {
+      "id": "magic-johnson",
+      "name": "Magic Johnson",
+      "year": 1959,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Magic Johnson",
+        "url": "https://fr.wikipedia.org/wiki/Magic_Johnson"
+      }
+    },
+    {
+      "id": "wim-wenders",
+      "name": "Wim Wenders",
+      "year": 1945,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Cinéaste allemand.",
+      "source": {
+        "label": "Wikipédia : Wim Wenders",
+        "url": "https://fr.wikipedia.org/wiki/Wim_Wenders"
+      }
+    },
+    {
+      "id": "giorgio-chiellini",
+      "name": "Giorgio Chiellini",
+      "year": 1984,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Giorgio Chiellini",
+        "url": "https://fr.wikipedia.org/wiki/Giorgio_Chiellini"
+      }
+    },
+    {
+      "id": "james-horner",
+      "name": "James Horner",
+      "year": 1953,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Compositeur américain de musique de films.",
+      "source": {
+        "label": "Wikipédia : James Horner",
+        "url": "https://fr.wikipedia.org/wiki/James_Horner"
+      }
+    },
+    {
+      "id": "steve-martin",
+      "name": "Steve Martin",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et humoriste américain.",
+      "source": {
+        "label": "Wikipédia : Steve Martin",
+        "url": "https://fr.wikipedia.org/wiki/Steve_Martin"
+      }
+    },
+    {
+      "id": "rene-goscinny",
+      "name": "René Goscinny",
+      "year": 1926,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Scénariste de bandes dessinées français.",
+      "source": {
+        "label": "Wikipédia : René Goscinny",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Goscinny"
+      }
+    },
+    {
+      "id": "jay-jay-okocha",
+      "name": "Jay-Jay Okocha",
+      "year": 1973,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeur nigérian.",
+      "source": {
+        "label": "Wikipédia : Jay-Jay Okocha",
+        "url": "https://fr.wikipedia.org/wiki/Jay-Jay_Okocha"
+      }
+    },
+    {
+      "id": "robin-soderling",
+      "name": "Robin Söderling",
+      "year": 1984,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Joueur de tennis suédois.",
+      "source": {
+        "label": "Wikipédia : Robin Söderling",
+        "url": "https://fr.wikipedia.org/wiki/Robin_S%C3%B6derling"
+      }
+    },
+    {
+      "id": "herman-vanspringel",
+      "name": "Herman Vanspringel",
+      "year": 1943,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Herman Vanspringel",
+        "url": "https://fr.wikipedia.org/wiki/Herman_Vanspringel"
+      }
+    },
+    {
+      "id": "greet-minnen",
+      "name": "Greet Minnen",
+      "year": 1997,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Greet Minnen",
+        "url": "https://fr.wikipedia.org/wiki/Greet_Minnen"
+      }
+    },
+    {
+      "id": "leon-rosenfeld",
+      "name": "Léon Rosenfeld",
+      "year": 1904,
+      "country": "be",
+      "domain": "education",
+      "summary": "Professeur d'université.",
+      "source": {
+        "label": "Wikipédia : Léon Rosenfeld",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Rosenfeld"
+      }
+    }
+  ]
+}

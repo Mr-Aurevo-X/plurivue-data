@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-08",
+  "people": [
+    {
+      "id": "roger-federer",
+      "name": "Roger Federer",
+      "year": 1981,
+      "country": "ch",
+      "domain": "sport",
+      "summary": "Joueur de tennis suisse.",
+      "source": {
+        "label": "Wikipédia : Roger Federer",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Federer"
+      }
+    },
+    {
+      "id": "paul-dirac",
+      "name": "Paul Dirac",
+      "year": 1902,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien et mathématicien britannique, prix Nobel de physique en 1933.",
+      "source": {
+        "label": "Wikipédia : Paul Dirac",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Dirac"
+      }
+    },
+    {
+      "id": "mohamed-morsi",
+      "name": "Mohamed Morsi",
+      "year": 1951,
+      "country": "eg",
+      "domain": "politique",
+      "summary": "Homme d'État égyptien, président de la République de 2012 à 2013.",
+      "source": {
+        "label": "Wikipédia : Mohamed Morsi",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Morsi"
+      }
+    },
+    {
+      "id": "dustin-hoffman",
+      "name": "Dustin Hoffman",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Dustin Hoffman",
+        "url": "https://fr.wikipedia.org/wiki/Dustin_Hoffman"
+      }
+    },
+    {
+      "id": "ernest-orlando-lawrence",
+      "name": "Ernest Orlando Lawrence",
+      "year": 1901,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique en 1939.",
+      "source": {
+        "label": "Wikipédia : Ernest Orlando Lawrence",
+        "url": "https://fr.wikipedia.org/wiki/Ernest_Orlando_Lawrence"
+      }
+    },
+    {
+      "id": "roger-penrose",
+      "name": "Roger Penrose",
+      "year": 1931,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien et mathématicien britannique.",
+      "source": {
+        "label": "Wikipédia : Roger Penrose",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Penrose"
+      }
+    },
+    {
+      "id": "klaus-ebner",
+      "name": "Klaus Ebner",
+      "year": 1964,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Écrivain et traducteur autrichien.",
+      "source": {
+        "label": "Wikipédia : Klaus Ebner",
+        "url": "https://fr.wikipedia.org/wiki/Klaus_Ebner"
+      }
+    },
+    {
+      "id": "jostein-gaarder",
+      "name": "Jostein Gaarder",
+      "year": 1952,
+      "country": "no",
+      "domain": "culture",
+      "summary": "Écrivain et philosophe norvégien.",
+      "source": {
+        "label": "Wikipédia : Jostein Gaarder",
+        "url": "https://fr.wikipedia.org/wiki/Jostein_Gaarder"
+      }
+    },
+    {
+      "id": "alija-izetbegovic",
+      "name": "Alija Izetbegović",
+      "year": 1925,
+      "country": "rs",
+      "domain": "politique",
+      "summary": "Homme politique et philosophe bosniaque yougoslave, président de la Bosnie-Herzégovine de 1990 à 1998 puis de février à octobre 2000.",
+      "source": {
+        "label": "Wikipédia : Alija Izetbegović",
+        "url": "https://fr.wikipedia.org/wiki/Alija_Izetbegovi%C4%87"
+      }
+    },
+    {
+      "id": "louis-van-gaal",
+      "name": "Louis van Gaal",
+      "year": 1951,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Entraîneur de football néerlandais.",
+      "source": {
+        "label": "Wikipédia : Louis van Gaal",
+        "url": "https://fr.wikipedia.org/wiki/Louis_van_Gaal"
+      }
+    },
+    {
+      "id": "shawn-mendes",
+      "name": "Shawn Mendes",
+      "year": 1998,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur canadien.",
+      "source": {
+        "label": "Wikipédia : Shawn Mendes",
+        "url": "https://fr.wikipedia.org/wiki/Shawn_Mendes"
+      }
+    },
+    {
+      "id": "nigel-mansell",
+      "name": "Nigel Mansell",
+      "year": 1953,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Pilote automobile anglais.",
+      "source": {
+        "label": "Wikipédia : Nigel Mansell",
+        "url": "https://fr.wikipedia.org/wiki/Nigel_Mansell"
+      }
+    },
+    {
+      "id": "axel-merckx",
+      "name": "Axel Merckx",
+      "year": 1972,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste professionnel belge.",
+      "source": {
+        "label": "Wikipédia : Axel Merckx",
+        "url": "https://fr.wikipedia.org/wiki/Axel_Merckx"
+      }
+    },
+    {
+      "id": "georges-heylens",
+      "name": "Georges Heylens",
+      "year": 1941,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Georges Heylens",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Heylens"
+      }
+    },
+    {
+      "id": "louis-neefs",
+      "name": "Louis Neefs",
+      "year": 1937,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur belge.",
+      "source": {
+        "label": "Wikipédia : Louis Neefs",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Neefs"
+      }
+    }
+  ]
+}

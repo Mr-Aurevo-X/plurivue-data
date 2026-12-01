@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "08-28",
+  "people": [
+    {
+      "id": "jack-black",
+      "name": "Jack Black",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jack Black",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Black"
+      }
+    },
+    {
+      "id": "shania-twain",
+      "name": "Shania Twain",
+      "year": 1965,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Shania Twain",
+        "url": "https://fr.wikipedia.org/wiki/Shania_Twain"
+      }
+    },
+    {
+      "id": "david-fincher",
+      "name": "David Fincher",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : David Fincher",
+        "url": "https://fr.wikipedia.org/wiki/David_Fincher"
+      }
+    },
+    {
+      "id": "cesar-azpilicueta",
+      "name": "César Azpilicueta",
+      "year": 1989,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : César Azpilicueta",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9sar_Azpilicueta"
+      }
+    },
+    {
+      "id": "paul-martin",
+      "name": "Paul Martin",
+      "year": 1938,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme politique canadien, premier ministre du Canada de 2003 à 2006.",
+      "source": {
+        "label": "Wikipédia : Paul Martin",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Martin"
+      }
+    },
+    {
+      "id": "valtteri-bottas",
+      "name": "Valtteri Bottas",
+      "year": 1989,
+      "country": "fi",
+      "domain": "sport",
+      "summary": "Pilote de Formule 1 finlandais.",
+      "source": {
+        "label": "Wikipédia : Valtteri Bottas",
+        "url": "https://fr.wikipedia.org/wiki/Valtteri_Bottas"
+      }
+    },
+    {
+      "id": "jennifer-coolidge",
+      "name": "Jennifer Coolidge",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Coolidge",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Coolidge"
+      }
+    },
+    {
+      "id": "jack-kirby",
+      "name": "Jack Kirby",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteur de comics américain.",
+      "source": {
+        "label": "Wikipédia : Jack Kirby",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Kirby"
+      }
+    },
+    {
+      "id": "thiago-motta",
+      "name": "Thiago Motta",
+      "year": 1982,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Thiago Motta",
+        "url": "https://fr.wikipedia.org/wiki/Thiago_Motta"
+      }
+    },
+    {
+      "id": "bruno-bettelheim",
+      "name": "Bruno Bettelheim",
+      "year": 1903,
+      "country": "at",
+      "domain": "education",
+      "summary": "Psychologue autrichien.",
+      "source": {
+        "label": "Wikipédia : Bruno Bettelheim",
+        "url": "https://fr.wikipedia.org/wiki/Bruno_Bettelheim"
+      }
+    },
+    {
+      "id": "junior-malanda",
+      "name": "Junior Malanda",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge (1994-2015).",
+      "source": {
+        "label": "Wikipédia : Junior Malanda",
+        "url": "https://fr.wikipedia.org/wiki/Junior_Malanda"
+      }
+    },
+    {
+      "id": "jens-debusschere",
+      "name": "Jens Debusschere",
+      "year": 1989,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Jens Debusschere",
+        "url": "https://fr.wikipedia.org/wiki/Jens_Debusschere"
+      }
+    },
+    {
+      "id": "christelle-cornil",
+      "name": "Christelle Cornil",
+      "year": 1977,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Actrice belge.",
+      "source": {
+        "label": "Wikipédia : Christelle Cornil",
+        "url": "https://fr.wikipedia.org/wiki/Christelle_Cornil"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-18",
+  "people": [
+    {
+      "id": "roman-polanski",
+      "name": "Roman Polanski",
+      "year": 1933,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Homme de théâtre et de cinéma franco-polonais.",
+      "source": {
+        "label": "Wikipédia : Roman Polanski",
+        "url": "https://fr.wikipedia.org/wiki/Roman_Polanski"
+      }
+    },
+    {
+      "id": "robert-redford",
+      "name": "Robert Redford",
+      "year": 1936,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Robert Redford",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Redford"
+      }
+    },
+    {
+      "id": "edward-norton",
+      "name": "Edward Norton",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Edward Norton",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Norton"
+      }
+    },
+    {
+      "id": "patrick-swayze",
+      "name": "Patrick Swayze",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Patrick Swayze",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Swayze"
+      }
+    },
+    {
+      "id": "luc-montagnier",
+      "name": "Luc Montagnier",
+      "year": 1932,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Virologue français, prix Nobel de médecine en 2008.",
+      "source": {
+        "label": "Wikipédia : Luc Montagnier",
+        "url": "https://fr.wikipedia.org/wiki/Luc_Montagnier"
+      }
+    },
+    {
+      "id": "felipe-calderon",
+      "name": "Felipe Calderón",
+      "year": 1962,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Homme politique mexicain, président du Mexique de 2006 à 2012.",
+      "source": {
+        "label": "Wikipédia : Felipe Calderón",
+        "url": "https://fr.wikipedia.org/wiki/Felipe_Calder%C3%B3n"
+      }
+    },
+    {
+      "id": "rosalynn-carter",
+      "name": "Rosalynn Carter",
+      "year": 1927,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Première dame des États-Unis du 20 janvier 1977 au 20 janvier 1981 et militante des droits de l’Homme.",
+      "source": {
+        "label": "Wikipédia : Rosalynn Carter",
+        "url": "https://fr.wikipedia.org/wiki/Rosalynn_Carter"
+      }
+    },
+    {
+      "id": "shelley-winters",
+      "name": "Shelley Winters",
+      "year": 1920,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Shelley Winters",
+        "url": "https://fr.wikipedia.org/wiki/Shelley_Winters"
+      }
+    },
+    {
+      "id": "just-fontaine",
+      "name": "Just Fontaine",
+      "year": 1933,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Just Fontaine",
+        "url": "https://fr.wikipedia.org/wiki/Just_Fontaine"
+      }
+    },
+    {
+      "id": "mika",
+      "name": "Mika",
+      "year": 1983,
+      "country": "lb",
+      "domain": "culture",
+      "summary": "Chanteur américano-libanais.",
+      "source": {
+        "label": "Wikipédia : Mika (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Mika_(chanteur)"
+      }
+    },
+    {
+      "id": "bart-verbruggen",
+      "name": "Bart Verbruggen",
+      "year": 2002,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Bart Verbruggen",
+        "url": "https://fr.wikipedia.org/wiki/Bart_Verbruggen"
+      }
+    },
+    {
+      "id": "edgar-faure",
+      "name": "Edgar Faure",
+      "year": 1908,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, président du Conseil des ministres en 1952 puis de 1955 à 1956.",
+      "source": {
+        "label": "Wikipédia : Edgar Faure",
+        "url": "https://fr.wikipedia.org/wiki/Edgar_Faure"
+      }
+    },
+    {
+      "id": "summer-mcintosh",
+      "name": "Summer McIntosh",
+      "year": 2006,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Nageuse canadienne, championne olympique.",
+      "source": {
+        "label": "Wikipédia : Summer McIntosh",
+        "url": "https://fr.wikipedia.org/wiki/Summer_McIntosh"
+      }
+    },
+    {
+      "id": "amar-dedic",
+      "name": "Amar Dedić",
+      "year": 2002,
+      "country": "ba",
+      "domain": "sport",
+      "summary": "Footballeur bosnien.",
+      "source": {
+        "label": "Wikipédia : Amar Dedić",
+        "url": "https://fr.wikipedia.org/wiki/Amar_Dedi%C4%87"
+      }
+    },
+    {
+      "id": "serge-baguet",
+      "name": "Serge Baguet",
+      "year": 1969,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Serge Baguet",
+        "url": "https://fr.wikipedia.org/wiki/Serge_Baguet"
+      }
+    }
+  ]
+}

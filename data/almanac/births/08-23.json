@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "08-23",
+  "people": [
+    {
+      "id": "kobe-bryant",
+      "name": "Kobe Bryant",
+      "year": 1978,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Kobe Bryant",
+        "url": "https://fr.wikipedia.org/wiki/Kobe_Bryant"
+      }
+    },
+    {
+      "id": "gene-kelly",
+      "name": "Gene Kelly",
+      "year": 1912,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et danseur américain.",
+      "source": {
+        "label": "Wikipédia : Gene Kelly",
+        "url": "https://fr.wikipedia.org/wiki/Gene_Kelly"
+      }
+    },
+    {
+      "id": "roza-otounbaieva",
+      "name": "Roza Otounbaïeva",
+      "year": 1950,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Femme politique kirghize, présidente du Kirghizistan de 2010 à 2011.",
+      "source": {
+        "label": "Wikipédia : Roza Otounbaïeva",
+        "url": "https://fr.wikipedia.org/wiki/Roza_Otounba%C3%AFeva"
+      }
+    },
+    {
+      "id": "kenneth-arrow",
+      "name": "Kenneth Arrow",
+      "year": 1921,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain, prix Nobel d’économie 1972.",
+      "source": {
+        "label": "Wikipédia : Kenneth Arrow",
+        "url": "https://fr.wikipedia.org/wiki/Kenneth_Arrow"
+      }
+    },
+    {
+      "id": "giuseppe-meazza",
+      "name": "Giuseppe Meazza",
+      "year": 1910,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Giuseppe Meazza",
+        "url": "https://fr.wikipedia.org/wiki/Giuseppe_Meazza"
+      }
+    },
+    {
+      "id": "robert-solow",
+      "name": "Robert Solow",
+      "year": 1924,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain, prix Nobel d’économie 1987.",
+      "source": {
+        "label": "Wikipédia : Robert Solow",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Solow"
+      }
+    },
+    {
+      "id": "river-phoenix",
+      "name": "River Phoenix",
+      "year": 1970,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : River Phoenix",
+        "url": "https://fr.wikipedia.org/wiki/River_Phoenix"
+      }
+    },
+    {
+      "id": "houari-boumediene",
+      "name": "Houari Boumédiène",
+      "year": 1932,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Militaire et homme politique algérien, président du Conseil de la Révolution, de 1965 à 1976, puis président de la République algérienne démocratique et populaire, de 1976 à 1978.",
+      "source": {
+        "label": "Wikipédia : Houari Boumédiène",
+        "url": "https://fr.wikipedia.org/wiki/Houari_Boum%C3%A9di%C3%A8ne"
+      }
+    },
+    {
+      "id": "akhmad-kadyrov",
+      "name": "Akhmad Kadyrov",
+      "year": 1951,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Homme politique tchétchène, président de la Tchétchénie de 2003 à 2004.",
+      "source": {
+        "label": "Wikipédia : Akhmad Kadyrov",
+        "url": "https://fr.wikipedia.org/wiki/Akhmad_Kadyrov"
+      }
+    },
+    {
+      "id": "alexandre-desplat",
+      "name": "Alexandre Desplat",
+      "year": 1961,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Alexandre Desplat",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Desplat"
+      }
+    },
+    {
+      "id": "michel-rocard",
+      "name": "Michel Rocard",
+      "year": 1930,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, Premier ministre de 1988 à 1991, Premier secrétaire du PS de 1993 à 1994 et député européen de 1994 à 2009.",
+      "source": {
+        "label": "Wikipédia : Michel Rocard",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Rocard"
+      }
+    },
+    {
+      "id": "vicky-leandros",
+      "name": "Vicky Leandros",
+      "year": 1949,
+      "country": "gr",
+      "domain": "culture",
+      "summary": "Chanteuse grecque.",
+      "source": {
+        "label": "Wikipédia : Vicky Leandros",
+        "url": "https://fr.wikipedia.org/wiki/Vicky_Leandros"
+      }
+    },
+    {
+      "id": "roberto-bellarosa",
+      "name": "Roberto Bellarosa",
+      "year": 1994,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur belge.",
+      "source": {
+        "label": "Wikipédia : Roberto Bellarosa",
+        "url": "https://fr.wikipedia.org/wiki/Roberto_Bellarosa"
+      }
+    },
+    {
+      "id": "johan-bruyneel",
+      "name": "Johan Bruyneel",
+      "year": 1964,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Johan Bruyneel",
+        "url": "https://fr.wikipedia.org/wiki/Johan_Bruyneel"
+      }
+    },
+    {
+      "id": "andre-waterkeyn",
+      "name": "André Waterkeyn",
+      "year": 1917,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Ingénieur belge et joueur olympique de hockey sur gazon.",
+      "source": {
+        "label": "Wikipédia : André Waterkeyn",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Waterkeyn"
+      }
+    }
+  ]
+}
