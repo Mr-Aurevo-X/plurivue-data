@@ -8,11 +8,11 @@
   },
   "country": "world",
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T12:07:17+01:00",
+  "generated_at": "2026-12-01T23:55:00+01:00",
   "sample": false,
   "language": "fr",
   "title": "Monde — édition du mardi 1er décembre 2026 (semaine 49)",
-  "sources_note": "Édition de milieu de semaine publiée le 1er décembre 2026. Elle reprend aussi des faits du 23 au 29 novembre absents de l'édition précédente. Ce fichier de semaine est mis à jour chaque soir vers 22 h 30 (heure de Bruxelles) jusqu'au dimanche 6 décembre. Marchés : clôtures du 30 novembre (Yahoo Finance, taux de référence BCE via Frankfurter, portail de données BCE) et cryptomonnaies au 1er décembre à 09 h 26, heure de Bruxelles (CoinGecko). Mise à jour du 1er décembre à midi : inflation éclair de novembre de la zone euro (Eurostat), visite de Kim Jong Un à Pékin, dates de publication des sources et statut de recoupement de chaque sujet. Certains sites (AP, Conseil de l'UE, OCDE, Axios, Bloomberg) bloquent les vérifications automatiques ; leurs liens ont été repérés par recherche et recoupés avec d'autres médias. Les dates de publication (published_at) figurent sur chaque article cité quand la page la donne ; elles sont omises pour les pages d'accueil du registre des sources et pour les articles dont la date n'a pas pu être vérifiée. Les affirmations des parties en conflit sont attribuées et n'ont pas toujours été vérifiées de façon indépendante.",
+  "sources_note": "Édition du soir du mardi 1er décembre 2026, en mode allégé : elle reprend l'édition de midi et y ajoute sept sujets de l'actualité des 30 novembre et 1er décembre (naufrage au large de la Mauritanie, réforme parlementaire en Inde, rapport de l'ONU sur le Liban, églises incendiées en Cisjordanie, centrale de Zaporijjia, essai de vaccin contre Ebola en RDC, cyberattaques au Ghana). Les marchés, indicateurs, agenda, lois et vérifications sont inchangés (clôtures du 30 novembre ; cryptomonnaies du 1er décembre à 09 h 26, heure de Bruxelles). Certains sites (AP, AFP, Oxford, OHCHR, Conseil de l'UE, OCDE, Axios, Bloomberg) bloquent les vérifications automatiques ; leurs liens ont été repérés par recherche et recoupés avec d'autres médias. Les dates de publication (published_at) figurent quand la page les donne. Les affirmations des parties en conflit sont attribuées et n'ont pas toujours été vérifiées de façon indépendante. Ce fichier de semaine est mis à jour vers 22 h 30 (heure de Bruxelles) ; jusqu'au 15 décembre, le rythme est allégé.",
   "sources": [
     {
       "id": "afp",
@@ -325,6 +325,78 @@
       "outlet": "Science News",
       "language": "en",
       "url": "https://www.sciencenews.org/"
+    },
+    {
+      "id": "straitstimes",
+      "outlet": "The Straits Times (dépêche Reuters)",
+      "language": "en",
+      "url": "https://www.straitstimes.com/"
+    },
+    {
+      "id": "rtve",
+      "outlet": "RTVE",
+      "language": "es",
+      "url": "https://www.rtve.es/"
+    },
+    {
+      "id": "hindustantimes",
+      "outlet": "Hindustan Times",
+      "language": "en",
+      "url": "https://www.hindustantimes.com/"
+    },
+    {
+      "id": "unog",
+      "outlet": "ONU Genève (salle de presse multimédia)",
+      "language": "en",
+      "url": "https://www.unognewsroom.org/"
+    },
+    {
+      "id": "cbs",
+      "outlet": "CBS News",
+      "language": "en",
+      "url": "https://www.cbsnews.com/"
+    },
+    {
+      "id": "unnews",
+      "outlet": "ONU Info (UN News)",
+      "language": "en",
+      "url": "https://news.un.org/en/"
+    },
+    {
+      "id": "hromadske",
+      "outlet": "Hromadske",
+      "language": "en",
+      "url": "https://hromadske.ua/en"
+    },
+    {
+      "id": "democracynow",
+      "outlet": "Democracy Now!",
+      "language": "en",
+      "url": "https://www.democracynow.org/"
+    },
+    {
+      "id": "oxford",
+      "outlet": "Université d’Oxford (Oxford Vaccine Group)",
+      "language": "en",
+      "url": "https://www.ovg.ox.ac.uk/"
+    },
+    {
+      "id": "therecord",
+      "outlet": "The Record (Recorded Future News)",
+      "language": "en",
+      "url": "https://therecord.media/"
+    },
+    {
+      "id": "bog",
+      "outlet": "Banque du Ghana",
+      "language": "en",
+      "url": "https://www.bog.gov.gh/"
+    },
+    {
+      "id": "ohchr",
+      "outlet": "Haut-Commissariat de l’ONU aux droits de l’homme",
+      "language": "en",
+      "url": "https://www.ohchr.org/"
     }
   ],
   "stories": [
@@ -501,6 +573,112 @@
       ],
       "image": null,
       "verification": "cross_checked"
+    },
+    {
+      "id": "mauritanie-naufrage-pirogue-senegal",
+      "title": "Mauritanie : plus de 220 migrants morts dans le naufrage d'une pirogue partie du Sénégal",
+      "summary": "Une pirogue partie de Bargny, au Sénégal, avec 395 personnes à bord pour rejoindre les Canaries a chaviré près de Nouadhibou, en Mauritanie. Un responsable de la mairie de Bargny cité par la BBC compte 224 morts et 171 survivants ; les premiers bilans, rapportés par Reuters et Al Jazeera, parlaient d'au moins 100 morts. C'est le dernier d'une série de naufrages sur la route atlantique.",
+      "summary_simple": "Un bateau de migrants parti du Sénégal vers l'Espagne a chaviré au large de la Mauritanie. Plus de 220 personnes sont mortes. Les traversées vers les îles Canaries sont de plus en plus nombreuses et dangereuses.",
+      "why": "La route atlantique vers les Canaries devient plus meurtrière alors que les départs augmentent depuis l'Afrique de l'Ouest.",
+      "category": "geopolitique",
+      "region": "afrique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Selon un responsable de la mairie de Bargny, 224 des 395 personnes à bord sont mortes et 171 ont survécu.",
+          "source_id": "bbc"
+        },
+        {
+          "kind": "fact",
+          "text": "Le HCR a compté plus de 8 200 arrivées aux Canaries durant les 12 premiers jours de novembre, environ trois fois le total de novembre 2025.",
+          "source_id": "bbc"
+        },
+        {
+          "kind": "statement",
+          "text": "Un responsable local et deux organisations sénégalaises de défense des migrants ont d'abord annoncé au moins 100 morts à Reuters, avec un bilan susceptible d'augmenter.",
+          "source_id": "straitstimes"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bbc",
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/articles/cqkg7d1z4yv1o",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "aljazeera",
+          "outlet": "Al Jazeera",
+          "language": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "straitstimes",
+          "outlet": "The Straits Times (dépêche Reuters)",
+          "language": "en",
+          "url": "https://www.straitstimes.com/world/over-100-dead-in-sinking-of-migrant-boat-off-mauritanias-coast-sources-say",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "rtve",
+          "outlet": "RTVE",
+          "language": "es",
+          "url": "https://www.rtve.es/noticias/20261201/naufragio-cayuco-cerca-mauritania-muertos/17339945.shtml",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:50:00+01:00"
+    },
+    {
+      "id": "inde-lok-sabha-expansion-parlement",
+      "title": "Inde : la chambre basse adopte la réforme qui porte le Parlement jusqu'à 850 sièges",
+      "summary": "La Lok Sabha a adopté, par 363 voix contre 166, la majorité des deux tiers requise, trois projets de loi qui augmentent de 50 % le nombre de sièges de la chambre basse (de 543 à 850 au maximum) et appliquent le quota d'un tiers de sièges pour les femmes. Le texte doit encore passer devant la chambre haute. L'opposition craint un redécoupage favorable au pouvoir ; le ministre de l'Intérieur Amit Shah promet une commission sans influence du gouvernement.",
+      "summary_simple": "Le Parlement indien veut créer beaucoup de nouveaux sièges et réserver un tiers des places aux femmes. La chambre basse a voté oui. Le texte doit encore être approuvé par la chambre haute.",
+      "why": "La réforme change la carte électorale de l'Inde avant les législatives de 2029 et touche l'équilibre entre États.",
+      "category": "geopolitique",
+      "region": "asie-pacifique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les trois projets de loi ont recueilli 363 voix pour et 166 contre à la Lok Sabha.",
+          "source_id": "bbc"
+        },
+        {
+          "kind": "fact",
+          "text": "Une première version avait été rejetée en avril ; la nouvelle garantit une hausse de 50 % des sièges à chaque État et territoire.",
+          "source_id": "bbc"
+        },
+        {
+          "kind": "statement",
+          "text": "Amit Shah assure qu'il y aura « zéro influence du gouvernement » sur le redécoupage ; le Congrès parle de manipulation des circonscriptions.",
+          "source_id": "bbc"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bbc",
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/articles/cmd91k1k1x98o",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "hindustantimes",
+          "outlet": "Hindustan Times",
+          "language": "en",
+          "url": "https://www.hindustantimes.com/india-news/lok-sabha-passes-delimitation-constitution-amendment-bills-bjp-congress-dmk-vote-results-101796121206202.html",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:50:00+01:00"
     },
     {
       "id": "espagne-elections-pp-vox-majorite",
@@ -733,6 +911,105 @@
       ],
       "image": null,
       "verification": "cross_checked"
+    },
+    {
+      "id": "liban-rapport-onu-crimes-de-guerre",
+      "title": "Liban : l'ONU voit des « motifs raisonnables » de crimes de guerre d'Israël et du Hezbollah",
+      "summary": "Le Haut-Commissariat de l'ONU aux droits de l'homme estime qu'il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre au Liban depuis mars, notamment contre des secouristes et des journalistes et par le déplacement forcé de centaines de milliers de civils ; certains actes pourraient constituer des crimes contre l'humanité. Il juge aussi que les tirs du Hezbollah sur des civils israéliens sont des crimes de guerre. Israël rejette le rapport.",
+      "summary_simple": "Un rapport de l'ONU accuse Israël et le Hezbollah d'avoir commis des crimes de guerre pendant le conflit au Liban. Israël refuse ces conclusions. Le rapport n'oblige personne juridiquement.",
+      "why": "Des procureurs internationaux pourraient s'appuyer sur ce rapport, même s'il n'est pas contraignant.",
+      "category": "conflits",
+      "region": "moyen-orient",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Volker Türk, Haut-Commissaire aux droits de l'homme : « Nous avons trouvé des motifs raisonnables de croire qu'Israël a commis des crimes de guerre. »",
+          "source_id": "unog"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Selon le ministère libanais de la Santé, au moins 4 390 personnes ont été tuées dans les attaques israéliennes depuis le début du conflit ; plus de 300 000 restent déplacées.",
+          "source_id": "bbc"
+        },
+        {
+          "kind": "statement",
+          "text": "Le ministère israélien des Affaires étrangères rejette un « rapport biaisé » et ses « fausses conclusions ».",
+          "source_id": "bbc"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bbc",
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/articles/cqj6l9z18rn5o",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "unog",
+          "outlet": "ONU Genève (salle de presse multimédia)",
+          "language": "en",
+          "url": "https://www.unognewsroom.org/story/en/3345/un-human-rights-high-commissioner-volker-tuerk-press-conference-on-lebanon-assessment-mission-report",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "ohchr",
+          "outlet": "Haut-Commissariat de l’ONU aux droits de l’homme",
+          "language": "en",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:50:00+01:00"
+    },
+    {
+      "id": "zaporijjia-diesel-treve-locale-5-decembre",
+      "title": "Zaporijjia : la centrale nucléaire sur groupes diesel, la Russie propose une trêve locale le 5 décembre",
+      "summary": "Privée depuis le 25 novembre de sa dernière ligne électrique externe, la centrale nucléaire de Zaporijjia, occupée par la Russie, refroidit ses réacteurs avec des groupes électrogènes diesel ; l'AIEA compte une 28e perte totale d'alimentation externe. Le patron de Rosatom, Alexeï Likhatchev, propose un cessez-le-feu local à partir du 5 décembre pour réparer la ligne ; selon Rosatom, l'Ukraine n'a pas encore répondu.",
+      "summary_simple": "La plus grande centrale nucléaire d'Europe n'a plus de courant extérieur et utilise des générateurs de secours. La Russie propose une courte trêve pour réparer la ligne. L'Ukraine n'a pas encore répondu.",
+      "why": "Une panne prolongée du refroidissement d'une centrale nucléaire en zone de guerre fait courir un risque d'accident.",
+      "category": "conflits",
+      "region": "europe",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La centrale a perdu le 25 novembre la ligne Ferosplavna, la dernière ligne externe en service, et dépend de ses groupes diesel de secours.",
+          "source_id": "hromadske"
+        },
+        {
+          "kind": "statement",
+          "text": "Rosatom affirme que l'Ukraine n'a pas répondu à la proposition de trêve locale à partir du 5 décembre.",
+          "source_id": "hromadske"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon l'AIEA, c'est au moins la 28e fois que la centrale perd son alimentation de refroidissement externe.",
+          "source_id": "democracynow"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "hromadske",
+          "outlet": "Hromadske",
+          "language": "en",
+          "url": "https://hromadske.ua/en/war/275302-russia-proposes-december-5-ceasefire-to-repair-zaporizhzhia-nuclear-plant-power-line",
+          "published_at": "2026-12-01T10:18:00+01:00"
+        },
+        {
+          "outlet_id": "democracynow",
+          "outlet": "Democracy Now!",
+          "language": "en",
+          "url": "https://www.democracynow.org/2026/12/1/headlines",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:50:00+01:00"
     },
     {
       "id": "zelensky-cessez-le-feu-ligne-de-front",
@@ -971,6 +1248,66 @@
       ],
       "image": null,
       "verification": "cross_checked"
+    },
+    {
+      "id": "cisjordanie-eglises-incendies-colons",
+      "title": "Cisjordanie : deux églises palestiniennes incendiées, l'ONU et Washington condamnent",
+      "summary": "Des extrémistes israéliens ont incendié l'église melkite de Taybeh, seul village entièrement chrétien de Cisjordanie, et tenté de forcer l'église latine d'Aboud ; des graffitis en hébreu évoquent la « vengeance » et la « guerre de religion ». L'ambassadeur américain Mike Huckabee parle d'actes de « terroristes israéliens », Benyamin Netanyahou et Gadi Eisenkot condamnent, et António Guterres demande que les auteurs soient jugés.",
+      "summary_simple": "Des extrémistes israéliens ont mis le feu à une église dans un village chrétien de Cisjordanie et attaqué une autre. Plusieurs responsables, dont des Israéliens et des Américains, ont condamné ces actes.",
+      "why": "Les attaques de colons contre des villages palestiniens ont atteint un niveau record cette année, sans guère de poursuites.",
+      "category": "conflits",
+      "region": "moyen-orient",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Selon le maire de Taybeh cité par la BBC, des cocktails Molotov et quatre pneus enflammés ont déclenché l'incendie ; l'armée israélienne dit que les suspects avaient fui à son arrivée.",
+          "source_id": "bbc"
+        },
+        {
+          "kind": "statement",
+          "text": "Mike Huckabee, ambassadeur américain en Israël, a qualifié les auteurs de « terroristes israéliens » et réclamé leur arrestation.",
+          "source_id": "bbc"
+        },
+        {
+          "kind": "fact",
+          "text": "Les médias divergent sur le nombre de sites touchés : deux églises selon la BBC, trois lieux de culte selon CBS News.",
+          "source_id": "cbs"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bbc",
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/articles/cmn907005893o",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "aljazeera",
+          "outlet": "Al Jazeera",
+          "language": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "cbs",
+          "outlet": "CBS News",
+          "language": "en",
+          "url": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "unnews",
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2026/12/1168914",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:50:00+01:00"
     },
     {
       "id": "opep-plus-reporte-capacites",
@@ -1405,6 +1742,59 @@
       "verification": "cross_checked"
     },
     {
+      "id": "rdc-ebola-bundibugyo-essai-vaccin",
+      "title": "RDC : premières doses d'un vaccin conçu contre le virus Ebola Bundibugyo",
+      "summary": "Les premières doses du candidat vaccin ChAdOx1 BDBV, mis au point par l'université d'Oxford avec le Serum Institute of India, ont été administrées à Bunia, en Ituri, dans l'essai Tumaini. Aucun vaccin n'est approuvé contre cette souche, à l'origine de la plus grande épidémie d'Ebola enregistrée en RDC : plus de 12 200 cas et plus de 6 000 morts selon les autorités citées par l'AFP. Les premiers résultats d'efficacité sont espérés début 2027.",
+      "summary_simple": "En République démocratique du Congo, des volontaires reçoivent un vaccin testé contre la souche d'Ebola qui fait des milliers de morts. Les premiers résultats sont attendus début 2027.",
+      "why": "Il n'existe aucun vaccin ni traitement approuvé contre cette souche, et les combats en Ituri gênent la riposte.",
+      "category": "science",
+      "region": "afrique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Les autorités congolaises recensent 12 254 cas, dont 6 025 décès, selon l'AFP.",
+          "source_id": "afp"
+        },
+        {
+          "kind": "fact",
+          "text": "Environ 200 volontaires, choisis parmi les contacts de cas positifs, sont vaccinés dans un premier temps.",
+          "source_id": "afp"
+        },
+        {
+          "kind": "fact",
+          "text": "Près de 50 000 personnes ont fui les combats dans le territoire de Djugu depuis le 19 novembre, ce qui perturbe la riposte, selon l'OCHA.",
+          "source_id": "unnews"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "oxford",
+          "outlet": "Université d’Oxford (Oxford Vaccine Group)",
+          "language": "en",
+          "url": "https://www.ovg.ox.ac.uk/news/first-vaccine-designed-for-bundibugyo-ebolavirus-begins-efficacy-testing-in-drc",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "afp",
+          "outlet": "AFP",
+          "language": "en",
+          "url": "https://www.afp.com/en/volunteers-get-ebola-candidate-vaccine-dr-congo-trial-begins",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "unnews",
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2026/12/1168914",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:50:00+01:00"
+    },
+    {
       "id": "cygnus-xl-ravitaillement-iss",
       "title": "Le cargo Cygnus XL lancé vers la Station spatiale internationale",
       "summary": "Le vaisseau Cygnus XL de Northrop Grumman a décollé le 29 novembre à bord d'une Falcon 9 depuis Cap Canaveral pour la mission de ravitaillement NG-25 de la NASA. Sa capture par le bras robotique Canadarm2 était prévue le 1er décembre vers 2 h 35 (heure de l'Est américain) ; il doit rester amarré au module Unity jusqu'en mai 2027.",
@@ -1632,6 +2022,59 @@
       ],
       "image": null,
       "verification": "cross_checked"
+    },
+    {
+      "id": "ghana-cyberattaques-plafonds-retrait",
+      "title": "Ghana : la banque centrale limite les retraits après des cyberattaques contre le système financier",
+      "summary": "Après une semaine de pannes de paiement numérique touchant plusieurs banques, la Banque du Ghana a abaissé temporairement les plafonds quotidiens des comptes et des portefeuilles de monnaie mobile et demandé aux banques de prolonger leurs horaires. Elle affirme que rien n'indique une atteinte aux dépôts. Le président John Mahama a créé un groupe de travail qui doit rendre un rapport sous une semaine.",
+      "summary_simple": "Au Ghana, des cyberattaques ont perturbé les banques et les paiements par téléphone. La banque centrale limite temporairement les retraits pour protéger l'argent des clients.",
+      "why": "Une attaque contre les paiements numériques d'un pays entier montre la fragilité des systèmes financiers très numérisés.",
+      "category": "tech",
+      "region": "afrique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "La Banque du Ghana affirme qu'il n'y a rien qui laisse penser que les dépôts des clients aient été compromis.",
+          "source_id": "bog"
+        },
+        {
+          "kind": "fact",
+          "text": "Des pannes d'une semaine ont touché notamment Fidelity Bank, First Atlantic Bank, GCB Bank et Access Bank, selon The Record.",
+          "source_id": "therecord"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon la BBC, les autorités attribuent l'incident à des attaques par « essaim d'agents », qui mobilisent plusieurs agents d'intelligence artificielle.",
+          "source_id": "bbc"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bbc",
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "therecord",
+          "outlet": "The Record (Recorded Future News)",
+          "language": "en",
+          "url": "https://therecord.media/ghana-cyberattack-financial-system",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "bog",
+          "outlet": "Banque du Ghana",
+          "language": "en",
+          "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf",
+          "published_at": "2026-11-29"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:50:00+01:00"
     },
     {
       "id": "openai-contre-attaque-apple",

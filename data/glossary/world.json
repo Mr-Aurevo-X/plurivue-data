@@ -1,0 +1,661 @@
+{
+  "schema_version": "1",
+  "document_type": "glossary",
+  "scope": "world",
+  "language": "fr",
+  "sample": false,
+  "terms": [
+    {
+      "id": "conseil-de-securite",
+      "term": "Conseil de sécurité de l'ONU",
+      "definition": "Organe de l'ONU chargé du maintien de la paix. Il compte 15 membres, dont cinq permanents (États-Unis, Russie, Chine, Royaume-Uni, France) qui disposent d'un droit de veto. Ses résolutions s'imposent aux États membres.",
+      "sources": [
+        {
+          "label": "Wikipédia — Conseil de sécurité des Nations unies",
+          "url": "https://fr.wikipedia.org/wiki/Conseil_de_s%C3%A9curit%C3%A9_des_Nations_unies"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "droit-de-veto",
+      "term": "Droit de veto",
+      "definition": "Pouvoir des cinq membres permanents du Conseil de sécurité de l'ONU de bloquer à eux seuls une résolution, même si elle recueille la majorité des voix. Il explique les blocages face à de nombreux conflits.",
+      "sources": [
+        {
+          "label": "Wikipédia — Droit de veto au Conseil de sécurité",
+          "url": "https://fr.wikipedia.org/wiki/Droit_de_veto_au_Conseil_de_s%C3%A9curit%C3%A9_des_Nations_unies"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "assemblee-generale-onu",
+      "term": "Assemblée générale de l'ONU",
+      "definition": "Organe de l'ONU où siègent les 193 États membres, chacun avec une voix. Elle adopte des résolutions et le budget, mais ses textes n'ont en général qu'une valeur de recommandation.",
+      "sources": [
+        {
+          "label": "ONU — Assemblée générale",
+          "url": "https://www.un.org/fr/ga/"
+        },
+        {
+          "label": "Wikipédia — Assemblée générale des Nations unies",
+          "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_g%C3%A9n%C3%A9rale_des_Nations_unies"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cour-penale-internationale",
+      "term": "Cour pénale internationale (CPI)",
+      "definition": "Tribunal permanent, siégeant à La Haye, qui juge des personnes accusées de génocide, de crimes contre l'humanité, de crimes de guerre et de crime d'agression. Elle ne juge pas les États.",
+      "sources": [
+        {
+          "label": "CPI — À propos de la Cour",
+          "url": "https://www.icc-cpi.int/about"
+        },
+        {
+          "label": "Wikipédia — Cour pénale internationale",
+          "url": "https://fr.wikipedia.org/wiki/Cour_p%C3%A9nale_internationale"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cour-internationale-de-justice",
+      "term": "Cour internationale de justice (CIJ)",
+      "definition": "Principal organe judiciaire de l'ONU, à La Haye. Elle règle les différends entre États et rend des avis consultatifs. Contrairement à la CPI, elle ne juge pas des individus.",
+      "sources": [
+        {
+          "label": "Wikipédia — Cour internationale de justice",
+          "url": "https://fr.wikipedia.org/wiki/Cour_internationale_de_justice"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "crime-de-guerre",
+      "term": "Crime de guerre",
+      "definition": "Violation grave du droit international humanitaire pendant un conflit armé, par exemple viser des civils, des secouristes ou des journalistes, ou détruire des biens sans nécessité militaire.",
+      "sources": [
+        {
+          "label": "Wikipédia — Crime de guerre",
+          "url": "https://fr.wikipedia.org/wiki/Crime_de_guerre"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "crime-contre-l-humanite",
+      "term": "Crime contre l'humanité",
+      "definition": "Acte grave, comme le meurtre, la déportation ou la persécution, commis de façon généralisée ou systématique contre une population civile. Il peut être jugé même en dehors de tout conflit armé.",
+      "sources": [
+        {
+          "label": "Wikipédia — Crime contre l'humanité",
+          "url": "https://fr.wikipedia.org/wiki/Crime_contre_l%27humanit%C3%A9"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "transfert-force-de-population",
+      "term": "Transfert forcé de population",
+      "definition": "Déplacement de civils hors de leur région sans leur consentement, par la contrainte ou la menace. Le droit international le qualifie de crime de guerre, voire de crime contre l'humanité selon son ampleur.",
+      "sources": [
+        {
+          "label": "Wikipédia — Transfert forcé de population",
+          "url": "https://fr.wikipedia.org/wiki/Transfert_forc%C3%A9_de_population"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cessez-le-feu",
+      "term": "Cessez-le-feu",
+      "definition": "Arrêt convenu des hostilités entre des parties en conflit. Il peut être local, temporaire ou général, et se distingue d'un accord de paix, qui règle les causes du conflit.",
+      "sources": [
+        {
+          "label": "Wikipédia — Cessez-le-feu",
+          "url": "https://fr.wikipedia.org/wiki/Cessez-le-feu"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "sanctions-internationales",
+      "term": "Sanctions internationales",
+      "definition": "Mesures prises par des États ou des organisations pour faire pression sur un pays ou des personnes : gel d'avoirs, interdictions d'exporter ou d'importer, restrictions financières ou de voyage.",
+      "sources": [
+        {
+          "label": "Wikipédia — Sanctions internationales",
+          "url": "https://fr.wikipedia.org/wiki/Sanction_internationale"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "otan",
+      "term": "OTAN",
+      "definition": "Alliance militaire de 32 pays d'Europe et d'Amérique du Nord, fondée en 1949. Ses membres se sont engagés à se défendre mutuellement.",
+      "sources": [
+        {
+          "label": "Wikipédia — Organisation du traité de l'Atlantique nord",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_du_trait%C3%A9_de_l%27Atlantique_nord"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "article-5-otan",
+      "term": "Article 5 de l'OTAN",
+      "definition": "Clause du traité de l'OTAN selon laquelle une attaque armée contre un allié est considérée comme une attaque contre tous. Chaque allié décide des mesures qu'il juge nécessaires, y compris l'usage de la force.",
+      "sources": [
+        {
+          "label": "OTAN — Le traité de l'Atlantique Nord",
+          "url": "https://www.nato.int/cps/fr/natohq/official_texts_17120.htm"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "g7",
+      "term": "G7",
+      "definition": "Groupe de sept grandes économies : Allemagne, Canada, États-Unis, France, Italie, Japon et Royaume-Uni, avec l'Union européenne invitée. Il coordonne des positions économiques et politiques.",
+      "sources": [
+        {
+          "label": "Wikipédia — Groupe des sept",
+          "url": "https://fr.wikipedia.org/wiki/Groupe_des_sept"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "g20",
+      "term": "G20",
+      "definition": "Forum des 19 plus grandes économies, de l'Union européenne et de l'Union africaine. Il réunit chaque année les dirigeants pour coordonner la politique économique mondiale.",
+      "sources": [
+        {
+          "label": "Wikipédia — G20",
+          "url": "https://fr.wikipedia.org/wiki/G20"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "brics",
+      "term": "BRICS",
+      "definition": "Groupe de pays émergents, créé autour du Brésil, de la Russie, de l'Inde, de la Chine et de l'Afrique du Sud, rejoints depuis par d'autres États. Il cherche à peser davantage dans la gouvernance mondiale.",
+      "sources": [
+        {
+          "label": "Wikipédia — BRICS",
+          "url": "https://fr.wikipedia.org/wiki/BRICS"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "opep-plus",
+      "term": "OPEP+",
+      "definition": "Alliance de l'OPEP et d'autres pays producteurs, dont la Russie, qui fixe des quotas de production de pétrole pour influencer les prix. Ses décisions pèsent sur le cours du Brent.",
+      "sources": [
+        {
+          "label": "Wikipédia — OPEP+",
+          "url": "https://fr.wikipedia.org/wiki/OPEP%2B"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "brent",
+      "term": "Brent",
+      "definition": "Pétrole brut de la mer du Nord servant de référence pour fixer le prix d'une grande partie du pétrole échangé dans le monde. Son cours est exprimé en dollars par baril.",
+      "sources": [
+        {
+          "label": "Wikipédia (anglais) — Brent Crude",
+          "url": "https://en.wikipedia.org/wiki/Brent_Crude"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "detroit-d-ormuz",
+      "term": "Détroit d'Ormuz",
+      "definition": "Passage maritime étroit entre l'Iran et Oman, par lequel transite une grande part du pétrole et du gaz liquéfié mondiaux. Toute tension y fait réagir les prix de l'énergie.",
+      "sources": [
+        {
+          "label": "Wikipédia — Détroit d'Ormuz",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_d%27Ormuz"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "fmi",
+      "term": "Fonds monétaire international (FMI)",
+      "definition": "Institution de 191 pays qui surveille l'économie mondiale, conseille ses membres et prête de l'argent aux États en difficulté de paiement, en échange de réformes.",
+      "sources": [
+        {
+          "label": "Wikipédia — Fonds monétaire international",
+          "url": "https://fr.wikipedia.org/wiki/Fonds_mon%C3%A9taire_international"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "banque-mondiale",
+      "term": "Banque mondiale",
+      "definition": "Institution financière internationale qui accorde des prêts et des dons aux pays en développement pour financer des projets contre la pauvreté et pour le développement.",
+      "sources": [
+        {
+          "label": "Banque mondiale — Qui nous sommes",
+          "url": "https://www.banquemondiale.org/fr/who-we-are"
+        },
+        {
+          "label": "Wikipédia — Banque mondiale",
+          "url": "https://fr.wikipedia.org/wiki/Banque_mondiale"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "omc",
+      "term": "Organisation mondiale du commerce (OMC)",
+      "definition": "Organisation qui fixe les règles du commerce entre ses membres et règle leurs différends commerciaux. Elle a son siège à Genève.",
+      "sources": [
+        {
+          "label": "OMC — Qui sommes-nous",
+          "url": "https://www.wto.org/indexfr.htm"
+        },
+        {
+          "label": "Wikipédia — Organisation mondiale du commerce",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_du_commerce"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "droits-de-douane",
+      "term": "Droits de douane",
+      "definition": "Taxes prélevées sur les marchandises importées. Ils renchérissent les produits étrangers et servent à protéger des industries nationales ou à faire pression dans une négociation.",
+      "sources": [
+        {
+          "label": "Wikipédia — Droit de douane",
+          "url": "https://fr.wikipedia.org/wiki/Droit_de_douane"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "federal-reserve",
+      "term": "Réserve fédérale (Fed)",
+      "definition": "Banque centrale des États-Unis. Elle fixe le taux directeur, qui influence les crédits, l'inflation et les marchés dans le monde entier.",
+      "sources": [
+        {
+          "label": "Réserve fédérale — Missions",
+          "url": "https://www.federalreserve.gov/aboutthefed.htm"
+        },
+        {
+          "label": "Wikipédia — Système de réserve fédérale",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_f%C3%A9d%C3%A9rale_des_%C3%89tats-Unis"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "bce",
+      "term": "Banque centrale européenne (BCE)",
+      "definition": "Banque centrale de la zone euro, à Francfort. Elle fixe les taux directeurs, dont le taux de la facilité de dépôt, pour maintenir l'inflation autour de 2 %.",
+      "sources": [
+        {
+          "label": "BCE — À propos",
+          "url": "https://www.ecb.europa.eu/ecb/html/index.fr.html"
+        },
+        {
+          "label": "Wikipédia — Banque centrale européenne",
+          "url": "https://fr.wikipedia.org/wiki/Banque_centrale_europ%C3%A9enne"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "taux-directeur",
+      "term": "Taux directeur",
+      "definition": "Taux fixé par une banque centrale pour prêter aux banques. Quand il monte, les crédits coûtent plus cher et l'inflation tend à ralentir ; quand il baisse, l'économie est stimulée.",
+      "sources": [
+        {
+          "label": "Wikipédia — Taux directeur",
+          "url": "https://fr.wikipedia.org/wiki/Taux_directeur"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "inflation",
+      "term": "Inflation",
+      "definition": "Hausse générale et durable des prix, qui réduit le pouvoir d'achat de la monnaie. On la mesure par la variation d'un indice des prix à la consommation.",
+      "sources": [
+        {
+          "label": "Wikipédia — Inflation",
+          "url": "https://fr.wikipedia.org/wiki/Inflation"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "pib",
+      "term": "Produit intérieur brut (PIB)",
+      "definition": "Valeur de tous les biens et services produits dans un pays sur une période donnée. Sa variation, la croissance, mesure l'évolution de l'économie.",
+      "sources": [
+        {
+          "label": "Wikipédia — Produit intérieur brut",
+          "url": "https://fr.wikipedia.org/wiki/Produit_int%C3%A9rieur_brut"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "pmi",
+      "term": "Indice PMI",
+      "definition": "Indicateur issu d'enquêtes auprès des directeurs d'achats. Au-dessus de 50, l'activité du secteur progresse ; en dessous, elle recule. Le PMI manufacturier suit l'industrie.",
+      "sources": [
+        {
+          "label": "Wikipédia — Indice des directeurs d'achat",
+          "url": "https://fr.wikipedia.org/wiki/Indice_des_directeurs_d%27achat"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "indice-boursier",
+      "term": "Indice boursier",
+      "definition": "Valeur calculée à partir d'un panier d'actions pour suivre un marché, comme le S&P 500, le Nasdaq ou le DAX. Sa variation résume la tendance des cours.",
+      "sources": [
+        {
+          "label": "Wikipédia — Indice boursier",
+          "url": "https://fr.wikipedia.org/wiki/Indice_boursier"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cryptomonnaie",
+      "term": "Cryptomonnaie",
+      "definition": "Monnaie numérique fondée sur la cryptographie et un registre partagé, comme le bitcoin ou l'ether. Ses cours sont très volatils et elle n'est pas garantie par une banque centrale.",
+      "sources": [
+        {
+          "label": "Wikipédia — Cryptomonnaie",
+          "url": "https://fr.wikipedia.org/wiki/Cryptomonnaie"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "accord-de-paris",
+      "term": "Accord de Paris",
+      "definition": "Traité adopté en 2015 qui vise à limiter le réchauffement nettement sous 2 °C, si possible 1,5 °C, par rapport à l'ère préindustrielle. Chaque pays fixe ses propres engagements climatiques.",
+      "sources": [
+        {
+          "label": "CCNUCC — L'Accord de Paris",
+          "url": "https://unfccc.int/fr/a-propos-des-ndcs/l-accord-de-paris"
+        },
+        {
+          "label": "Wikipédia — Accord de Paris sur le climat",
+          "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cop-climat",
+      "term": "COP (conférence sur le climat)",
+      "definition": "Conférence annuelle des pays signataires de la convention de l'ONU sur le climat. Les États y négocient leurs engagements pour réduire les émissions et financer l'adaptation.",
+      "sources": [
+        {
+          "label": "CCNUCC — Conférences des Parties",
+          "url": "https://unfccc.int/fr/process/bodies/supreme-bodies/conference-of-the-parties-cop"
+        },
+        {
+          "label": "Wikipédia — Conférence des parties",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_des_parties"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "giec",
+      "term": "GIEC",
+      "definition": "Groupe d'experts intergouvernemental sur l'évolution du climat. Il évalue l'état des connaissances scientifiques et publie des rapports qui servent de base aux négociations.",
+      "sources": [
+        {
+          "label": "Wikipédia — Groupe d'experts intergouvernemental sur l'évolution du climat",
+          "url": "https://fr.wikipedia.org/wiki/Groupe_d%27experts_intergouvernemental_sur_l%27%C3%A9volution_du_climat"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "contribution-determinee-nationale",
+      "term": "Contribution déterminée au niveau national (CDN)",
+      "definition": "Plan climatique que chaque pays présente dans le cadre de l'Accord de Paris, avec ses objectifs de baisse des émissions. Il doit être renouvelé et rehaussé tous les cinq ans.",
+      "sources": [
+        {
+          "label": "CCNUCC — Les CDN",
+          "url": "https://unfccc.int/fr/a-propos-des-ndcs/les-contributions-determinees-au-niveau-national-cdn"
+        },
+        {
+          "label": "Wikipédia — Contribution déterminée au niveau national",
+          "url": "https://fr.wikipedia.org/wiki/Contributions_d%C3%A9termin%C3%A9es_au_niveau_national"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "copernicus",
+      "term": "Copernicus",
+      "definition": "Programme d'observation de la Terre de l'Union européenne. Son service sur le changement climatique publie des relevés de température mondiale souvent cités comme référence.",
+      "sources": [
+        {
+          "label": "Copernicus — Climate Change Service",
+          "url": "https://climate.copernicus.eu/"
+        },
+        {
+          "label": "Wikipédia — Copernicus (programme)",
+          "url": "https://fr.wikipedia.org/wiki/Copernicus_(programme)"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "el-nino",
+      "term": "El Niño",
+      "definition": "Phénomène climatique naturel où les eaux de surface du Pacifique équatorial se réchauffent. Il modifie les pluies et les températures dans de nombreuses régions et pousse la température mondiale à la hausse.",
+      "sources": [
+        {
+          "label": "Wikipédia — El Niño",
+          "url": "https://fr.wikipedia.org/wiki/El_Ni%C3%B1o"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "organisation-maritime-internationale",
+      "term": "Organisation maritime internationale (OMI)",
+      "definition": "Agence de l'ONU chargée de la sûreté et de la sécurité du transport maritime et de la réduction de sa pollution, dont ses émissions de gaz à effet de serre.",
+      "sources": [
+        {
+          "label": "OMI — Présentation",
+          "url": "https://www.imo.org/fr/About/Pages/Default.aspx"
+        },
+        {
+          "label": "Wikipédia — Organisation maritime internationale",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_maritime_internationale"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "oms",
+      "term": "Organisation mondiale de la santé (OMS)",
+      "definition": "Agence de l'ONU chargée de la santé publique mondiale. Elle coordonne la réponse aux épidémies, émet des recommandations et peut déclarer une urgence de santé publique de portée internationale.",
+      "sources": [
+        {
+          "label": "OMS — À propos",
+          "url": "https://www.who.int/fr/about"
+        },
+        {
+          "label": "Wikipédia — Organisation mondiale de la santé",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_de_la_sant%C3%A9"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "urgence-de-sante-publique-internationale",
+      "term": "Urgence de santé publique de portée internationale",
+      "definition": "Plus haut niveau d'alerte sanitaire de l'OMS. Elle est déclarée pour un événement grave et inhabituel qui risque de s'étendre à plusieurs pays et exige une réponse coordonnée.",
+      "sources": [
+        {
+          "label": "Wikipédia — Urgence de santé publique de portée internationale",
+          "url": "https://fr.wikipedia.org/wiki/Urgence_de_sant%C3%A9_publique_de_port%C3%A9e_internationale"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "ebola",
+      "term": "Ebola",
+      "definition": "Maladie virale grave, souvent mortelle, transmise par contact avec les fluides corporels d'une personne infectée. Plusieurs souches existent ; il n'existe pas de vaccin approuvé contre la souche Bundibugyo.",
+      "sources": [
+        {
+          "label": "OMS — Maladie à virus Ebola",
+          "url": "https://www.who.int/fr/news-room/fact-sheets/detail/ebola-virus-disease"
+        },
+        {
+          "label": "Wikipédia — Maladie à virus Ebola",
+          "url": "https://fr.wikipedia.org/wiki/Maladie_%C3%A0_virus_Ebola"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "essai-clinique-phase-2-3",
+      "term": "Essai clinique de phase 2/3",
+      "definition": "Étude qui teste un médicament ou un vaccin chez des volontaires en combinant la sécurité, la réponse immunitaire et l'efficacité. Elle précède l'autorisation de mise sur le marché.",
+      "sources": [
+        {
+          "label": "Wikipédia — Essai clinique",
+          "url": "https://fr.wikipedia.org/wiki/Essai_clinique"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "intelligence-artificielle",
+      "term": "Intelligence artificielle (IA)",
+      "definition": "Ensemble de techniques permettant à des machines d'accomplir des tâches qui exigent d'ordinaire de l'intelligence humaine, comme comprendre un texte, reconnaître une image ou écrire du code.",
+      "sources": [
+        {
+          "label": "Wikipédia — Intelligence artificielle",
+          "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cyberattaque",
+      "term": "Cyberattaque",
+      "definition": "Action malveillante visant des systèmes informatiques pour les paralyser, voler ou détruire des données, ou extorquer de l'argent. Les banques et les services publics en sont des cibles fréquentes.",
+      "sources": [
+        {
+          "label": "CISA — Cybersecurity Basics",
+          "url": "https://www.cisa.gov/topics/cybersecurity-best-practices"
+        },
+        {
+          "label": "Wikipédia — Cyberattaque",
+          "url": "https://fr.wikipedia.org/wiki/Cyberattaque"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "monnaie-mobile",
+      "term": "Monnaie mobile",
+      "definition": "Service de paiement et de transfert d'argent par téléphone, sans compte bancaire. Très répandu en Afrique, il sert à payer, épargner et envoyer de l'argent.",
+      "sources": [
+        {
+          "label": "Wikipédia — Paiement mobile",
+          "url": "https://fr.wikipedia.org/wiki/Paiement_mobile"
+        },
+        {
+          "label": "Wikipédia (anglais) — Mobile money",
+          "url": "https://en.wikipedia.org/wiki/Mobile_money"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "redecoupage-electoral",
+      "term": "Redécoupage électoral",
+      "definition": "Révision des limites des circonscriptions pour tenir compte des évolutions de population. Quand il est manipulé en faveur d'un camp, on parle de découpage partisan ou de gerrymandering.",
+      "sources": [
+        {
+          "label": "Wikipédia — Redécoupage électoral",
+          "url": "https://fr.wikipedia.org/wiki/Red%C3%A9coupage_%C3%A9lectoral"
+        },
+        {
+          "label": "Wikipédia — Gerrymandering",
+          "url": "https://fr.wikipedia.org/wiki/Gerrymandering"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "quota-electoral-femmes",
+      "term": "Quota de femmes au Parlement",
+      "definition": "Règle qui réserve une part des sièges d'une assemblée aux femmes, ou impose un minimum de candidates. L'Inde prévoit un tiers des sièges pour les femmes depuis la loi de 2023.",
+      "sources": [
+        {
+          "label": "Wikipédia (anglais) — Women's Reservation Bill",
+          "url": "https://en.wikipedia.org/wiki/Women%27s_Reservation_Bill"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "hcr",
+      "term": "Haut-Commissariat pour les réfugiés (HCR)",
+      "definition": "Agence de l'ONU qui protège les réfugiés, les déplacés et les apatrides, et publie des statistiques sur les mouvements de population dans le monde.",
+      "sources": [
+        {
+          "label": "Wikipédia — Haut-Commissariat des Nations unies pour les réfugiés",
+          "url": "https://fr.wikipedia.org/wiki/Haut-Commissariat_des_Nations_unies_pour_les_r%C3%A9fugi%C3%A9s"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "aiea",
+      "term": "Agence internationale de l'énergie atomique (AIEA)",
+      "definition": "Organisation de l'ONU qui promeut l'usage pacifique du nucléaire et contrôle que les matières nucléaires ne servent pas à fabriquer des armes. Elle suit la sûreté des centrales en Ukraine.",
+      "sources": [
+        {
+          "label": "Wikipédia — Agence internationale de l'énergie atomique",
+          "url": "https://fr.wikipedia.org/wiki/Agence_internationale_de_l%27%C3%A9nergie_atomique"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "depeche-d-agence",
+      "term": "Dépêche d'agence",
+      "definition": "Texte d'une agence de presse (AFP, Reuters, AP) repris par de nombreux médias. Plusieurs articles d'une même dépêche ne comptent que pour une seule source indépendante.",
+      "sources": [
+        {
+          "label": "Wikipédia — Agence de presse",
+          "url": "https://fr.wikipedia.org/wiki/Agence_de_presse"
+        }
+      ],
+      "related_laws": []
+    }
+  ]
+}
