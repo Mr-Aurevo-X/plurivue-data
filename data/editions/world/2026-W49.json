@@ -1,0 +1,3592 @@
+{
+  "schema_version": "2",
+  "scope": "world",
+  "cadence": "weekly",
+  "period": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "country": "world",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:40:57+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — édition du mardi 1er décembre 2026 (semaine 49)",
+  "sources_note": "Édition de milieu de semaine publiée le 1er décembre 2026. Elle reprend aussi des faits du 23 au 29 novembre absents de l'édition précédente ; l'édition du dimanche 6 décembre remplacera ce fichier de semaine. Marchés : clôtures du 30 novembre (Yahoo Finance, taux de référence BCE via Frankfurter, portail de données BCE) et cryptomonnaies au 1er décembre à 09 h 26, heure de Bruxelles (CoinGecko). L'inflation éclair de novembre de la zone euro n'était pas encore publiée au moment de la rédaction. Certains sites (AP, Conseil de l'UE, OCDE, Axios, Bloomberg) bloquent les vérifications automatiques ; leurs liens ont été repérés par recherche et recoupés avec d'autres médias. Les affirmations des parties en conflit sont attribuées et n'ont pas toujours été vérifiées de façon indépendante.",
+  "sources": [
+    {
+      "id": "afp",
+      "outlet": "AFP",
+      "language": "fr",
+      "url": "https://www.afp.com/"
+    },
+    {
+      "id": "reuters",
+      "outlet": "Reuters",
+      "language": "en",
+      "url": "https://www.reuters.com/"
+    },
+    {
+      "id": "ap",
+      "outlet": "Associated Press",
+      "language": "en",
+      "url": "https://apnews.com/"
+    },
+    {
+      "id": "bbc",
+      "outlet": "BBC",
+      "language": "en",
+      "url": "https://www.bbc.com/news"
+    },
+    {
+      "id": "aljazeera",
+      "outlet": "Al Jazeera",
+      "language": "en",
+      "url": "https://www.aljazeera.com/"
+    },
+    {
+      "id": "nbc",
+      "outlet": "NBC News",
+      "language": "en",
+      "url": "https://www.nbcnews.com/"
+    },
+    {
+      "id": "cpi",
+      "outlet": "Cour pénale internationale",
+      "language": "en",
+      "url": "https://www.icc-cpi.int/"
+    },
+    {
+      "id": "ppa",
+      "outlet": "Police et garde-frontières d’Estonie",
+      "language": "en",
+      "url": "https://www.politsei.ee/en"
+    },
+    {
+      "id": "rferl",
+      "outlet": "RFE/RL",
+      "language": "en",
+      "url": "https://www.rferl.org/"
+    },
+    {
+      "id": "guardian",
+      "outlet": "The Guardian",
+      "language": "en",
+      "url": "https://www.theguardian.com/"
+    },
+    {
+      "id": "cfr",
+      "outlet": "Council on Foreign Relations",
+      "language": "en",
+      "url": "https://www.cfr.org/"
+    },
+    {
+      "id": "focustaiwan",
+      "outlet": "Focus Taiwan (CNA)",
+      "language": "en",
+      "url": "https://focustaiwan.tw/"
+    },
+    {
+      "id": "ua",
+      "outlet": "Union africaine",
+      "language": "en",
+      "url": "https://au.int/"
+    },
+    {
+      "id": "cedeao",
+      "outlet": "CEDEAO",
+      "language": "en",
+      "url": "https://www.ecowas.int/"
+    },
+    {
+      "id": "riksdag",
+      "outlet": "Riksdag (Parlement suédois)",
+      "language": "en",
+      "url": "https://www.riksdagen.se/en/"
+    },
+    {
+      "id": "euronews",
+      "outlet": "Euronews",
+      "language": "en",
+      "url": "https://www.euronews.com/"
+    },
+    {
+      "id": "kyivindependent",
+      "outlet": "The Kyiv Independent",
+      "language": "en",
+      "url": "https://kyivindependent.com/"
+    },
+    {
+      "id": "cnbc",
+      "outlet": "CNBC",
+      "language": "en",
+      "url": "https://www.cnbc.com/"
+    },
+    {
+      "id": "thehill",
+      "outlet": "The Hill",
+      "language": "en",
+      "url": "https://thehill.com/"
+    },
+    {
+      "id": "npr",
+      "outlet": "NPR",
+      "language": "en",
+      "url": "https://www.npr.org/"
+    },
+    {
+      "id": "iranintl",
+      "outlet": "Iran International",
+      "language": "en",
+      "url": "https://www.iranintl.com/en"
+    },
+    {
+      "id": "onu",
+      "outlet": "Nations unies (couverture des réunions)",
+      "language": "en",
+      "url": "https://press.un.org/"
+    },
+    {
+      "id": "aa",
+      "outlet": "Anadolu Agency",
+      "language": "en",
+      "url": "https://www.aa.com.tr/en"
+    },
+    {
+      "id": "rfi",
+      "outlet": "RFI",
+      "language": "fr",
+      "url": "https://www.rfi.fr/fr/"
+    },
+    {
+      "id": "criticalthreats",
+      "outlet": "Critical Threats (AEI)",
+      "language": "en",
+      "url": "https://www.criticalthreats.org/"
+    },
+    {
+      "id": "govcn",
+      "outlet": "Gouvernement chinois (Xinhua)",
+      "language": "en",
+      "url": "https://english.www.gov.cn/"
+    },
+    {
+      "id": "nbs",
+      "outlet": "Bureau national des statistiques de Chine",
+      "language": "zh",
+      "url": "https://www.stats.gov.cn/"
+    },
+    {
+      "id": "fed",
+      "outlet": "Réserve fédérale américaine",
+      "language": "en",
+      "url": "https://www.federalreserve.gov/"
+    },
+    {
+      "id": "cfodive",
+      "outlet": "CFO Dive",
+      "language": "en",
+      "url": "https://www.cfodive.com/"
+    },
+    {
+      "id": "investing",
+      "outlet": "Reuters via Investing.com",
+      "language": "en",
+      "url": "https://www.investing.com/"
+    },
+    {
+      "id": "newscientist",
+      "outlet": "New Scientist",
+      "language": "en",
+      "url": "https://www.newscientist.com/"
+    },
+    {
+      "id": "copernicus",
+      "outlet": "Copernicus (C3S/ECMWF)",
+      "language": "en",
+      "url": "https://climate.copernicus.eu/"
+    },
+    {
+      "id": "insideclimate",
+      "outlet": "Inside Climate News",
+      "language": "en",
+      "url": "https://insideclimatenews.org/"
+    },
+    {
+      "id": "semafor",
+      "outlet": "Semafor",
+      "language": "en",
+      "url": "https://www.semafor.com/"
+    },
+    {
+      "id": "carbonbrief",
+      "outlet": "Carbon Brief",
+      "language": "en",
+      "url": "https://www.carbonbrief.org/"
+    },
+    {
+      "id": "splash",
+      "outlet": "Splash247",
+      "language": "en",
+      "url": "https://splash247.com/"
+    },
+    {
+      "id": "spglobal",
+      "outlet": "S&P Global",
+      "language": "en",
+      "url": "https://www.spglobal.com/"
+    },
+    {
+      "id": "nasa",
+      "outlet": "NASA",
+      "language": "en",
+      "url": "https://www.nasa.gov/"
+    },
+    {
+      "id": "spacenews",
+      "outlet": "SpaceNews",
+      "language": "en",
+      "url": "https://spacenews.com/"
+    },
+    {
+      "id": "nature",
+      "outlet": "Nature",
+      "language": "en",
+      "url": "https://www.nature.com/"
+    },
+    {
+      "id": "ars",
+      "outlet": "Ars Technica",
+      "language": "en",
+      "url": "https://arstechnica.com/"
+    },
+    {
+      "id": "verge",
+      "outlet": "The Verge",
+      "language": "en",
+      "url": "https://www.theverge.com/"
+    },
+    {
+      "id": "axios",
+      "outlet": "Axios",
+      "language": "en",
+      "url": "https://www.axios.com/"
+    },
+    {
+      "id": "cisa",
+      "outlet": "CISA",
+      "language": "en",
+      "url": "https://www.cisa.gov/"
+    },
+    {
+      "id": "bloomberg",
+      "outlet": "Bloomberg",
+      "language": "en",
+      "url": "https://www.bloomberg.com/"
+    },
+    {
+      "id": "yahoo",
+      "outlet": "Yahoo Finance",
+      "language": "en",
+      "url": "https://finance.yahoo.com/"
+    }
+  ],
+  "stories": [
+    {
+      "id": "kim-jong-un-visite-etat-pekin",
+      "title": "Kim Jong Un à Pékin pour sa première visite d'État en Chine",
+      "summary": "Le dirigeant nord-coréen est arrivé à Pékin le 1er décembre en train blindé pour sa première visite d'État en Chine, à l'invitation de Xi Jinping. Les deux hommes se sont déjà rencontrés sept fois depuis 2018, mais jamais dans ce cadre. La visite intervient deux semaines après la rencontre à trois entre Xi Jinping, Donald Trump et Vladimir Poutine à Shenzhen, à laquelle Kim Jong Un n'assistait pas.",
+      "summary_simple": "Kim Jong Un, qui dirige la Corée du Nord, est en visite officielle en Chine. C'est la première visite d'État de ce type pour lui. La Chine est le principal partenaire commercial de la Corée du Nord.",
+      "why": "La Chine pèse sur la question nucléaire nord-coréenne et se pose en intermédiaire avant le G20 de Miami.",
+      "category": "geopolitique",
+      "region": "asie-pacifique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Kim Jong Un est arrivé à Pékin le 1er décembre vers 14 h, heure locale, après plus de 20 heures de train.",
+          "source_id": "nbc"
+        },
+        {
+          "kind": "fact",
+          "text": "Le dernier dirigeant nord-coréen à effectuer une visite d'État en Chine était Kim Il Sung, en 1982.",
+          "source_id": "nbc"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon le porte-parole de la diplomatie chinoise Guo Jiakun, Xi Jinping donnera un banquet et aura des entretiens sur des « questions d'intérêt commun ».",
+          "source_id": "nbc"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "nbc",
+          "outlet": "NBC News",
+          "language": "en",
+          "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+        },
+        {
+          "outlet_id": "bbc",
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/live/cxj0572756gyt"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "estonie-ferme-frontiere-russie",
+      "title": "L'Estonie ferme tous ses postes-frontières terrestres avec la Russie",
+      "summary": "Les autorités estoniennes ont fermé le 30 novembre au soir les postes de Narva, Koidula, Luhamaa et Saatse ; depuis le 1er décembre, aucune personne ni aucun véhicule ne peut franchir la frontière terrestre. Tallinn attribue au renseignement russe un projet d'incendie criminel visant un fabricant de drones, ce que Moscou dément. La mesure sera réévaluée après six mois.",
+      "summary_simple": "L'Estonie a fermé sa frontière terrestre avec la Russie. Elle accuse la Russie d'avoir préparé un sabotage contre une usine de drones. La Russie dément.",
+      "why": "C'est la première fermeture complète d'une frontière terrestre UE-Russie dans ce contexte de sabotages présumés.",
+      "category": "geopolitique",
+      "region": "europe",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Le 30 novembre, 334 passages ont été enregistrés à Narva, 343 à Luhamaa, 305 à Koidula et 26 à Saatse.",
+          "source_id": "ppa"
+        },
+        {
+          "kind": "fact",
+          "text": "La situation sera réévaluée après six mois, selon la police et les garde-frontières.",
+          "source_id": "ppa"
+        },
+        {
+          "kind": "statement",
+          "text": "Moscou dément toute implication dans le projet de sabotage, selon RFE/RL.",
+          "source_id": "rferl"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ppa",
+          "outlet": "Police et garde-frontières d’Estonie",
+          "language": "en",
+          "url": "https://www.politsei.ee/en/news/estonia-closed-land-border-crossing-points-with-russia-13981"
+        },
+        {
+          "outlet_id": "rferl",
+          "outlet": "RFE/RL",
+          "language": "en",
+          "url": "https://www.rferl.org/a/estonia-russia-border-closure-security/33908698.html"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b"
+        },
+        {
+          "outlet_id": "nbc",
+          "outlet": "NBC News",
+          "language": "en",
+          "url": "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "proces-duterte-cpi",
+      "title": "Ouverture du procès de Rodrigo Duterte devant la Cour pénale internationale",
+      "summary": "Le procès de l'ancien président philippin s'est ouvert le 30 novembre à La Haye. Rodrigo Duterte est accusé de crimes contre l'humanité (meurtres et tentatives de meurtre) liés à la « guerre contre la drogue », entre 2011 et 2019 ; il a plaidé non coupable des trois chefs. Il reste présumé innocent ; les cinq premiers témoins de l'accusation doivent déposer avant le 18 décembre.",
+      "summary_simple": "L'ancien président des Philippines est jugé par la Cour pénale internationale. Il est accusé de meurtres pendant sa lutte contre la drogue. Il dit qu'il n'est pas coupable.",
+      "why": "La « guerre contre la drogue » a fait des milliers de morts selon l'accusation ; le procès est suivi de près aux Philippines.",
+      "category": "geopolitique",
+      "region": "asie-pacifique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "L'accusé a plaidé non coupable des trois chefs de crimes contre l'humanité.",
+          "source_id": "cpi"
+        },
+        {
+          "kind": "fact",
+          "text": "Les cinq premiers témoins de l'accusation doivent déposer avant les vacances judiciaires du 18 décembre 2026.",
+          "source_id": "cpi"
+        },
+        {
+          "kind": "fact",
+          "text": "Les représentants légaux des victimes représentent plus de 500 victimes.",
+          "source_id": "cpi"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cpi",
+          "outlet": "Cour pénale internationale",
+          "language": "en",
+          "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court"
+        },
+        {
+          "outlet_id": "afp",
+          "outlet": "AFP",
+          "language": "fr",
+          "url": "https://www.afp.com/en/duterte-pleads-not-guilty-start-blockbuster-icc-trial"
+        },
+        {
+          "outlet_id": "reuters",
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "espagne-elections-pp-vox-majorite",
+      "title": "Espagne : le PP et Vox obtiennent ensemble la majorité absolue",
+      "summary": "Aux élections générales du 29 novembre, le Parti populaire (PP) a obtenu 132 sièges et Vox 52, soit ensemble 184 sièges sur 350, au-dessus du seuil de 176 pour la majorité absolue. Le PSOE obtient 116 sièges. Le chef du PP, Alberto Núñez Feijóo, cherche à former un gouvernement. Pedro Sánchez a démissionné de la direction du PSOE après le scrutin.",
+      "summary_simple": "La droite et l'extrême droite ont gagné les élections en Espagne. Ensemble, elles ont la majorité au Parlement. Le chef socialiste Pedro Sánchez quitte la tête de son parti.",
+      "why": "Un gouvernement PP-Vox changerait la majorité d'un des quatre plus grands États de l'UE.",
+      "category": "geopolitique",
+      "region": "europe",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Le PP obtient 132 sièges et Vox 52 sur les 350 du Congrès des députés.",
+          "source_id": "guardian"
+        },
+        {
+          "kind": "fact",
+          "text": "Le PSOE obtient 116 sièges ; Pedro Sánchez quitte la direction du parti après la défaite.",
+          "source_id": "bbc"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bbc",
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+        },
+        {
+          "outlet_id": "guardian",
+          "outlet": "The Guardian",
+          "language": "en",
+          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "suede-kristersson-reconduit",
+      "title": "Suède : le Riksdag approuve la reconduction d'Ulf Kristersson comme Premier ministre",
+      "summary": "Le Riksdag a approuvé le 30 novembre la candidature d'Ulf Kristersson (Modérés) au poste de Premier ministre, par 127 voix pour, 158 contre et 63 abstentions. En Suède, un candidat est approuvé si moins de 175 députés votent contre. Les élections législatives avaient eu lieu le 13 septembre ; le gouvernement sortant (Modérés, chrétiens-démocrates, libéraux) assurait l'intérim.",
+      "summary_simple": "Le Parlement suédois a confirmé Ulf Kristersson comme Premier ministre, deux mois et demi après les élections. Il doit maintenant nommer ses ministres.",
+      "why": "La Suède sort d'une longue crise de formation de gouvernement, membre de l'OTAN depuis 2024.",
+      "category": "geopolitique",
+      "region": "europe",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Vote du Riksdag : 127 oui, 158 non, 63 abstentions, 1 absent.",
+          "source_id": "riksdag"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Les Démocrates de Suède se sont abstenus (61 voix) ; le Centre a voté à 16 voix pour, 7 contre et 2 abstentions.",
+          "source_id": "riksdag"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "riksdag",
+          "outlet": "Riksdag (Parlement suédois)",
+          "language": "en",
+          "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/"
+        },
+        {
+          "outlet_id": "guardian",
+          "outlet": "The Guardian",
+          "language": "en",
+          "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+        },
+        {
+          "outlet_id": "euronews",
+          "outlet": "Euronews",
+          "language": "en",
+          "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "taiwan-elections-locales",
+      "title": "Taïwan : le KMT garde 11 collectivités, le DPP passe de 5 à 10",
+      "summary": "Aux élections locales du 28 novembre, le Kuomintang conserve 11 des 22 villes et comtés, dont Taipei et New Taipei ; le Parti démocrate progressiste en dirige désormais 10, contre 5 en 2022, et un indépendant en gagne un. Selon le CFR, le DPP obtient 48,04 % des voix contre 46,86 % au KMT.",
+      "summary_simple": "Taïwan a voté pour ses maires et ses conseils locaux. L'opposition garde la capitale. Le parti au pouvoir gagne beaucoup de villes.",
+      "why": "Ces résultats servent de test avant l'élection présidentielle de 2028, scrutée par Pékin.",
+      "category": "geopolitique",
+      "region": "asie-pacifique",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le DPP contrôle 10 des 22 collectivités, contre 5 après les élections de 2022.",
+          "source_id": "cfr"
+        },
+        {
+          "kind": "fact",
+          "text": "Le maire sortant de Taipei, Chiang Wan-an (KMT), est réélu.",
+          "source_id": "cfr"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cfr",
+          "outlet": "Council on Foreign Relations",
+          "language": "en",
+          "url": "https://www.cfr.org/articles/taiwans-ruling-party-emerges-stronger-from-local-elections"
+        },
+        {
+          "outlet_id": "focustaiwan",
+          "outlet": "Focus Taiwan (CNA)",
+          "language": "en",
+          "url": "https://focustaiwan.tw/politics/202611285002"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "guinee-bissau-report-elections",
+      "title": "Guinée-Bissau : les élections reportées à novembre 2028, l'UA s'inquiète",
+      "summary": "Les autorités de transition, issues du coup d'État militaire, ont repoussé les élections présidentielle et législatives du 6 décembre 2026 au 26 novembre 2028. Le président de la Commission de l'Union africaine, Mahmoud Ali Youssouf, s'est dit « profondément préoccupé » le 30 novembre et demande de revoir ce calendrier ; la CEDEAO a aussi réagi le 27 novembre.",
+      "summary_simple": "En Guinée-Bissau, les militaires au pouvoir ont repoussé les élections de deux ans. L'Union africaine demande un retour plus rapide à l'ordre constitutionnel.",
+      "why": "Le report prolonge la transition militaire en Afrique de l'Ouest, région déjà marquée par plusieurs coups d'État.",
+      "category": "geopolitique",
+      "region": "afrique",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Les élections sont reportées du 6 décembre 2026 au 26 novembre 2028.",
+          "source_id": "ua"
+        },
+        {
+          "kind": "statement",
+          "text": "Le président de la Commission de l'UA appelle les autorités de transition à reconsidérer le calendrier électoral.",
+          "source_id": "ua"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ua",
+          "outlet": "Union africaine",
+          "language": "en",
+          "url": "https://www.au.int/en/pressreleases/20261130/auc-chairperson-deep-concern-over-postponement-elections-guinea-bissau"
+        },
+        {
+          "outlet_id": "cedeao",
+          "outlet": "CEDEAO",
+          "language": "en",
+          "url": "https://www.ecowas.int/wp-content/uploads/2026/11/ENG_ECOWAS-STATEMENT-ON-GUINEA-BISSAU_27.11.26_DPA.pdf"
+        },
+        {
+          "outlet_id": "reuters",
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/5f374b32b07b/world/africa/guinea-bissau-delays-elections-extending-military-led-transition-year-after-coup-2026-11-26/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ukraine-frappes-reseau-electrique",
+      "title": "Ukraine : nouvelles frappes russes sur le réseau électrique dans six régions",
+      "summary": "Dans la nuit du 29 au 30 novembre, des frappes russes ont visé des sous-stations à haute tension dans six régions ukrainiennes et provoqué des coupures dans neuf, selon les autorités. Le vice-ministre de l'Énergie Artem Nekrassov a compté 79 attaques contre les infrastructures énergétiques en une semaine. Selon le Kyiv Independent, cinq personnes ont été tuées et 57 blessées en 24 heures.",
+      "summary_simple": "La Russie a encore bombardé des installations électriques en Ukraine. Beaucoup de régions ont des coupures de courant au début de l'hiver.",
+      "why": "Les coupures touchent le chauffage et l'eau au début de l'hiver, pour des millions de civils.",
+      "category": "conflits",
+      "region": "europe",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "79 attaques contre le secteur de l'énergie la semaine précédente, selon le vice-ministre de l'Énergie.",
+          "source_id": "reuters"
+        },
+        {
+          "kind": "official_figure",
+          "text": "L'armée de l'air ukrainienne dit avoir neutralisé 104 des 139 drones lancés dans la nuit du 30 novembre.",
+          "source_id": "kyivindependent"
+        },
+        {
+          "kind": "fact",
+          "text": "Un drone russe a frappé à 7 km de la ville polonaise de Dorohusk ; l'armée polonaise dit qu'il n'est pas entré dans son espace aérien.",
+          "source_id": "kyivindependent"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "reuters",
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/3fec1b0a85a0/business/energy/russia-hits-energy-sites-six-ukrainian-regions-officials-say-2026-11-30/"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/russia-ukraine-war-energy-attacks-8cc882d6e15214e161dbd3990936a6f3"
+        },
+        {
+          "outlet_id": "kyivindependent",
+          "outlet": "The Kyiv Independent",
+          "language": "en",
+          "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-57-across-ukraine-over-past-day-as-russian-drone-strikes-7-kilometers-from-polish-border/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "zelensky-cessez-le-feu-ligne-de-front",
+      "title": "Zelensky se dit prêt à un cessez-le-feu sur la ligne de front actuelle",
+      "summary": "Dans un entretien à Al Jazeera publié le 29 novembre, Volodymyr Zelensky a dit l'Ukraine prête à un cessez-le-feu le long de la ligne de contact pour ouvrir des négociations, tout en refusant de reconnaître l'annexion de territoires. Interrogé par RFE/RL à la Maison-Blanche, Donald Trump y a vu un « progrès ». Selon Volodymyr Zelensky, Vladimir Poutine n'a pas l'intention de se retirer d'Ukraine.",
+      "summary_simple": "Le président ukrainien propose d'arrêter les combats là où se trouve le front. Il refuse de reconnaître que la Russie garde ces territoires.",
+      "why": "C'est un changement de position publique de Kiev dans des négociations au point mort.",
+      "category": "conflits",
+      "region": "europe",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "« Nous sommes prêts à rester et nous arrêter là où nous sommes », a dit Zelensky à Al Jazeera.",
+          "source_id": "kyivindependent"
+        },
+        {
+          "kind": "statement",
+          "text": "Donald Trump a qualifié de « progrès » cette ouverture, interrogé le 29 novembre par RFE/RL à la Maison-Blanche.",
+          "source_id": "rferl"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "kyivindependent",
+          "outlet": "The Kyiv Independent",
+          "language": "en",
+          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"
+        },
+        {
+          "outlet_id": "rferl",
+          "outlet": "RFE/RL",
+          "language": "en",
+          "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html"
+        },
+        {
+          "outlet_id": "aljazeera",
+          "outlet": "Al Jazeera",
+          "language": "en",
+          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
+        }
+      ],
+      "image": null,
+      "opposing_views": {
+        "sides": [
+          {
+            "label": "Kiev",
+            "arguments": [
+              {
+                "attribution": "Volodymyr Zelensky, à Al Jazeera",
+                "text": "Un arrêt sur la ligne actuelle serait un « très grand compromis » permettant d'ouvrir la voie diplomatique.",
+                "source_id": "kyivindependent"
+              }
+            ]
+          },
+          {
+            "label": "Critiques du gel du front",
+            "arguments": [
+              {
+                "attribution": "Thomas Melia, ex-responsable du département d’État",
+                "text": "Selon Thomas Melia, ex-haut responsable du département d'État cité par RFE/RL, un cessez-le-feu sans contrôle crédible donnerait aux Russes le temps de se réarmer.",
+                "source_id": "rferl"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ormuz-mines-blocus",
+      "title": "Ormuz : l'Iran revendique des pétroliers touchés par des mines, Washington détruit un drone naval",
+      "summary": "Les Gardiens de la révolution affirment qu'un troisième pétrolier a heurté une mine près de l'île de Ghanam ; l'information n'a pas été vérifiée de façon indépendante. Le commandement américain CENTCOM dit avoir détruit un drone de surface iranien qui tentait de poser des mines et assure que les principales routes de transit restent sans mines. Le Centre conjoint d'information maritime compte 109 traversées en 72 heures, contre environ 138 par jour en moyenne en 2025.",
+      "summary_simple": "Le détroit d'Ormuz, passage clé pour le pétrole, reste dangereux. L'Iran dit avoir touché des navires avec des mines. Les États-Unis disent protéger les routes.",
+      "why": "Environ 20 % du pétrole et du gaz mondiaux transitaient par Ormuz avant la guerre, selon NPR.",
+      "category": "conflits",
+      "region": "moyen-orient",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Les Gardiens de la révolution affirment qu'un pétrolier a été abandonné après une explosion et un incendie.",
+          "source_id": "cnbc"
+        },
+        {
+          "kind": "official_figure",
+          "text": "203 incidents de sûreté maritime depuis le 1er mars au Moyen-Orient, selon le JMIC au 29 novembre.",
+          "source_id": "cnbc"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon CENTCOM, les principales routes de transit du détroit restent dépourvues de mines.",
+          "source_id": "cnbc"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+        },
+        {
+          "outlet_id": "thehill",
+          "outlet": "The Hill",
+          "language": "en",
+          "url": "https://thehill.com/policy/defense/6249082-us-military-drone-mines-strait-of-hormuz-iran-war/"
+        },
+        {
+          "outlet_id": "npr",
+          "outlet": "NPR",
+          "language": "en",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6057210/iran-saudi-yemen"
+        },
+        {
+          "outlet_id": "iranintl",
+          "outlet": "Iran International",
+          "language": "en",
+          "url": "https://www.iranintl.com/en/202611306282"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "gaza-force-stabilisation-pilote",
+      "title": "Gaza : Israël autorise un déploiement « pilote » de la force internationale de stabilisation",
+      "summary": "Le cabinet israélien a approuvé le 29 novembre un premier déploiement « pilote » de la Force internationale de stabilisation, avec pour seule mission déclarée le désarmement du Hamas. Devant le Conseil de sécurité le 30 novembre, le chef des affaires humanitaires de l'ONU, Tom Fletcher, a décrit une situation toujours critique. Le Hamas dit rester attaché au cessez-le-feu et réclame la levée du blocus.",
+      "summary_simple": "Israël accepte l'arrivée d'une première force étrangère à Gaza. Israël dit que son rôle est de désarmer le Hamas. L'ONU rappelle que la situation humanitaire reste très grave.",
+      "why": "Selon NBC News, ce déploiement est une étape clé du plan de paix américain, longtemps retardée.",
+      "category": "conflits",
+      "region": "moyen-orient",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "1,4 million de personnes à Gaza restent exposées à une insécurité alimentaire de niveau crise ou pire, selon l'ONU.",
+          "source_id": "onu"
+        },
+        {
+          "kind": "official_figure",
+          "text": "65 % de la population vit sous des tentes ou dans des abris de fortune, selon l'ONU.",
+          "source_id": "onu"
+        },
+        {
+          "kind": "statement",
+          "text": "Le Hamas dit que l'annonce israélienne ne doit pas détourner des obligations du cessez-le-feu, dont la levée du blocus.",
+          "source_id": "aa"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "onu",
+          "outlet": "Nations unies (couverture des réunions)",
+          "language": "en",
+          "url": "https://press.un.org/en/2026/sc16520.doc.htm"
+        },
+        {
+          "outlet_id": "aljazeera",
+          "outlet": "Al Jazeera",
+          "language": "en",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+        },
+        {
+          "outlet_id": "nbc",
+          "outlet": "NBC News",
+          "language": "en",
+          "url": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378"
+        },
+        {
+          "outlet_id": "aa",
+          "outlet": "Anadolu Agency",
+          "language": "en",
+          "url": "https://www.aa.com.tr/en/middle-east/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/4142566"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "soudan-defections-fsr-el-fasher",
+      "title": "Soudan : un général transfuge des FSR évoque des fosses communes à El-Fasher",
+      "summary": "Arrivé à Khartoum le 23 novembre après avoir quitté les Forces de soutien rapide, le général Ammar Rabih a affirmé que d'« immenses fosses communes » contenant des milliers de civils se trouvent à l'est de l'aéroport d'El-Fasher, prise par les FSR en octobre 2025. Selon l'armée, une cinquantaine de commandants des FSR l'ont rejointe depuis le printemps. Ces affirmations n'ont pas été vérifiées de façon indépendante.",
+      "summary_simple": "Au Soudan, des chefs du groupe armé FSR passent du côté de l'armée. L'un d'eux accuse les FSR de massacres à El-Fasher.",
+      "why": "La guerre au Soudan est décrite par l'ONU comme la pire crise humanitaire au monde.",
+      "category": "conflits",
+      "region": "afrique",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Le général Ammar Rabih affirme que des milliers de civils ont été enterrés à l'est de l'aéroport d'El-Fasher.",
+          "source_id": "rfi"
+        },
+        {
+          "kind": "fact",
+          "text": "Une mission d'établissement des faits mandatée par l'ONU a conclu le 19 février 2026 à des « signes distinctifs d'un génocide » à El-Fasher.",
+          "source_id": "rfi"
+        },
+        {
+          "kind": "fact",
+          "text": "Critical Threats a recensé au moins neuf vagues de défections depuis août 2026.",
+          "source_id": "criticalthreats"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rfi",
+          "outlet": "RFI",
+          "language": "fr",
+          "url": "https://www.rfi.fr/fr/afrique/20261126-soudan-il-y-a-des-fosses-communes-avec-des-milliers-de-corps-%C3%A0-el-fasher-accuse-un-g%C3%A9n%C3%A9ral-ayant-d%C3%A9sert%C3%A9-les-fsr"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/sudan-war-rsf-defections-genocide-9d7176b0cfeef0ddb0e668709f8f6488"
+        },
+        {
+          "outlet_id": "criticalthreats",
+          "outlet": "Critical Threats (AEI)",
+          "language": "en",
+          "url": "https://www.criticalthreats.org/analysis/rsf-saf-sudan-frn-fardc-drc"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "opep-plus-reporte-capacites",
+      "title": "L'OPEP+ maintient ses quotas et reporte la révision des capacités à 2027",
+      "summary": "Réunis en ligne le 29 novembre, les pays de l'OPEP+ ont laissé leurs objectifs de production inchangés et reporté la décision sur les nouvelles capacités de référence « au 6 juin 2027, ou plus tôt si les conditions le permettent ». Selon Reuters, l'Irak a contesté les conclusions préliminaires de l'évaluation des capacités, sur fond de guerre en Iran.",
+      "summary_simple": "Les grands pays producteurs de pétrole ne changent pas leurs quotas. Ils repoussent une décision difficile à 2027.",
+      "why": "Les capacités de référence fixent les quotas de chaque pays à partir de 2027 et donc l'offre mondiale de pétrole.",
+      "category": "economie",
+      "region": "international",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Les objectifs de la période suivante seront fixés à la prochaine réunion, en juin 2027 ou plus tôt, selon le communiqué cité par Reuters.",
+          "source_id": "reuters"
+        },
+        {
+          "kind": "statement",
+          "text": "L'Irak a contesté les conclusions préliminaires de l'évaluation des capacités, selon des sources citées par Reuters.",
+          "source_id": "reuters"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "afp",
+          "outlet": "AFP",
+          "language": "fr",
+          "url": "https://www.afp.com/en/opec-puts-contentious-production-capacity-decision"
+        },
+        {
+          "outlet_id": "reuters",
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/5f374b32b07b/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+        },
+        {
+          "outlet_id": "bloomberg",
+          "outlet": "Bloomberg",
+          "language": "en",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-continue-consultations-to-decide-output-levels"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "chine-pmi-manufacturier-novembre",
+      "title": "Chine : l'indice PMI manufacturier remonte à 49,4 en novembre",
+      "summary": "L'indice officiel des directeurs d'achat de l'industrie chinoise s'établit à 49,4 en novembre, contre 49,3 en octobre, toujours sous le seuil de 50 qui sépare contraction et expansion. Le sous-indice de la production remonte à 50,5 et celui des nouvelles commandes reste à 49,4. Les indices de prix reculent nettement, ce que le bureau des statistiques attribue en partie à la baisse du pétrole et des métaux.",
+      "summary_simple": "L'activité des usines chinoises reste un peu faible en novembre. La production repart légèrement, mais les commandes ne progressent pas.",
+      "why": "La Chine est le premier pays industriel au monde ; son activité pèse sur la demande mondiale de matières premières.",
+      "category": "economie",
+      "region": "asie-pacifique",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "PMI manufacturier : 49,4 en novembre, +0,1 point sur un mois.",
+          "source_id": "govcn"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Sous-indice des prix d'achat des matières premières : 49,5, en baisse de 7,3 points.",
+          "source_id": "govcn"
+        },
+        {
+          "kind": "official_figure",
+          "text": "PMI de l'industrie de haute technologie : 50,9, 22e mois consécutif au-dessus de 50.",
+          "source_id": "govcn"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "govcn",
+          "outlet": "Gouvernement chinois (Xinhua)",
+          "language": "en",
+          "url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+        },
+        {
+          "outlet_id": "nbs",
+          "outlet": "Bureau national des statistiques de Chine",
+          "language": "zh",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+        },
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "fed-reunion-decembre-hausse-anticipee",
+      "title": "Fed : les marchés anticipent une hausse des taux le 9 décembre",
+      "summary": "Le comité de politique monétaire de la Réserve fédérale se réunit les 8 et 9 décembre. Selon CFO Dive, les contrats à terme indiquent une hausse quasi certaine du taux directeur, actuellement dans une fourchette de 3,75 % à 4 %. L'indice des prix à la consommation américain a augmenté de 0,4 % sur un mois en octobre, au-dessus des prévisions, selon CNBC.",
+      "summary_simple": "La banque centrale américaine décide de ses taux le 9 décembre. Les marchés pensent qu'elle va les monter pour freiner les prix.",
+      "why": "Une hausse des taux américains renchérit le crédit dans le monde et pèse sur les monnaies émergentes.",
+      "category": "economie",
+      "region": "ameriques",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Réunion du FOMC les 8 et 9 décembre, conférence de presse le 9 décembre.",
+          "source_id": "fed"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon les contrats à terme cités par CFO Dive, la probabilité d'une hausse le 9 décembre est de 100 %.",
+          "source_id": "cfodive"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Indice des prix à la consommation d'octobre : +0,4 % sur un mois, selon les données du BLS citées par CNBC.",
+          "source_id": "cnbc"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "fed",
+          "outlet": "Réserve fédérale américaine",
+          "language": "en",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        },
+        {
+          "outlet_id": "cfodive",
+          "outlet": "CFO Dive",
+          "language": "en",
+          "url": "https://www.cfodive.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/875916/"
+        },
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bourses-rebond-fin-novembre",
+      "title": "Bourses : fort rebond en fin de semaine, mais novembre reste en baisse à Wall Street",
+      "summary": "Le S&P 500 a gagné 5,6 % et le Nasdaq 6,7 % sur la semaine écourtée du 23 au 27 novembre, d'après les cours de clôture publiés par Yahoo Finance. Reuters attribue ce rebond aux valeurs liées à l'intelligence artificielle. Malgré une nouvelle hausse le 30 novembre, le mois se termine en recul pour les grands indices américains, selon Reuters.",
+      "summary_simple": "Les Bourses ont beaucoup monté la dernière semaine de novembre. Sur tout le mois, Wall Street reste en baisse.",
+      "why": "Les marchés reflètent les attentes sur l'IA, les taux et la guerre avec l'Iran.",
+      "category": "economie",
+      "region": "international",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "S&P 500 : 6 910,39 points le 20 novembre, 7 297,49 le 27 novembre (+5,6 %).",
+          "source_id": "yahoo"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon Reuters, le mois de novembre se termine sur une baisse pour Wall Street malgré la hausse du 30 novembre.",
+          "source_id": "investing"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "investing",
+          "outlet": "Reuters via Investing.com",
+          "language": "en",
+          "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995"
+        },
+        {
+          "outlet_id": "investing",
+          "outlet": "Reuters via Investing.com",
+          "language": "en",
+          "url": "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790"
+        },
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "novembre-2c-premier-mois",
+      "title": "Novembre 2026, premier mois au-dessus de 2 °C de réchauffement",
+      "summary": "Selon une analyse par New Scientist des données de Copernicus, la température moyenne mondiale du 1er au 29 novembre dépasse de 2,04 °C le niveau préindustriel, une première pour un mois entier. Le 28 novembre a atteint un écart record d'environ 2,3 °C. Un dépassement ponctuel ne vaut pas franchissement de l'objectif de l'accord de Paris, mesuré sur le long terme.",
+      "summary_simple": "Novembre a été le mois le plus chaud jamais mesuré par rapport à l'époque préindustrielle. Le phénomène El Niño s'ajoute au réchauffement causé par les gaz à effet de serre.",
+      "why": "La barre des 2 °C est la limite haute de l'accord de Paris, même si elle se mesure sur des moyennes de long terme.",
+      "category": "climat",
+      "region": "international",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Moyenne du 1er au 29 novembre : 2,04 °C au-dessus du niveau préindustriel, selon l'analyse de New Scientist.",
+          "source_id": "newscientist"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Anomalie journalière ERA5 du 28 novembre : +1,389 °C par rapport à la moyenne 1991-2020.",
+          "source_id": "copernicus"
+        },
+        {
+          "kind": "statement",
+          "text": "Samantha Burgess (Copernicus) signale des eaux du Pacifique tropical 6 °C plus chaudes que la normale au large du Pérou et de l'Équateur.",
+          "source_id": "newscientist"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "newscientist",
+          "outlet": "New Scientist",
+          "language": "en",
+          "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/"
+        },
+        {
+          "outlet_id": "insideclimate",
+          "outlet": "Inside Climate News",
+          "language": "en",
+          "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/"
+        },
+        {
+          "outlet_id": "copernicus",
+          "outlet": "Copernicus (C3S/ECMWF)",
+          "language": "en",
+          "url": "https://sites.ecmwf.int/data/climatepulse/data/series/era5_daily_series_2t_global.csv"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "el-nino-secheresse-amazonie-froid-europe",
+      "title": "El Niño : sécheresse en Amazonie, vague de froid dans les Balkans et chaleur en Australie",
+      "summary": "Le puissant épisode El Niño contribue à la sécheresse dans le nord et le centre de l'Amazonie, notamment dans l'État brésilien de Roraima, avec plusieurs incendies récents, selon le Guardian. Dans les Balkans et en Turquie, les températures pouvaient descendre de -10 °C à -15 °C début décembre. En Australie occidentale, une alerte canicule annonce jusqu'à 45 °C.",
+      "summary_simple": "Le phénomène El Niño perturbe la météo du monde entier. L'Amazonie manque de pluie, l'Australie a très chaud et une partie de l'Europe a très froid.",
+      "why": "El Niño, attendu jusqu'en 2027, accentue les risques d'incendies, de sécheresse et de pertes agricoles.",
+      "category": "climat",
+      "region": "ameriques",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "À Manaus, les particules fines ont atteint près de 30 fois la limite journalière de l'OMS en octobre à cause des incendies.",
+          "source_id": "guardian"
+        },
+        {
+          "kind": "fact",
+          "text": "Températures attendues de -10 °C à -15 °C dans des parties des Balkans et de la Turquie, 10 à 15 °C sous les normales.",
+          "source_id": "guardian"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "guardian",
+          "outlet": "The Guardian",
+          "language": "en",
+          "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "apres-cop31-reculs-climatiques",
+      "title": "Après l'échec de la COP31, plusieurs pays assouplissent leurs engagements",
+      "summary": "Quelques jours après la fin sans décision finale de la COP31 à Antalya, le Panama a rejoint les États-Unis et l'Arabie saoudite contre une taxe carbone mondiale sur le transport maritime, selon Semafor. L'Irlande plaide pour réduire la part des recettes d'enchères carbone réservée au climat dans l'UE. Selon Carbon Brief, la décision finale de la COP31 a été rejetée notamment par l'UE et les petits États insulaires.",
+      "summary_simple": "La grande conférence climat de l'ONU s'est terminée sans accord. Depuis, certains pays reculent sur leurs promesses.",
+      "why": "L'absence d'accord à la COP31 affaiblit la coordination mondiale sur la réduction des émissions.",
+      "category": "climat",
+      "region": "international",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La COP31 est la première conférence climat à se terminer sans accord final depuis 2009, selon Semafor.",
+          "source_id": "semafor"
+        },
+        {
+          "kind": "fact",
+          "text": "La décision finale a été rejetée faute de mention directe des combustibles fossiles, selon la BBC citée par Carbon Brief.",
+          "source_id": "carbonbrief"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "semafor",
+          "outlet": "Semafor",
+          "language": "en",
+          "url": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments"
+        },
+        {
+          "outlet_id": "carbonbrief",
+          "outlet": "Carbon Brief",
+          "language": "en",
+          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ue-royaume-uni-marches-carbone",
+      "title": "L'UE et le Royaume-Uni s'accordent pour relier leurs marchés du carbone",
+      "summary": "Bruxelles et Londres ont convenu de relier leurs systèmes d'échange de quotas d'émission, séparés depuis le Brexit, selon Semafor. À partir de 2028, les quotas pourraient être utilisés indifféremment des deux côtés. L'accord ouvre aussi la voie à des exemptions mutuelles des taxes carbone aux frontières pour les biens à forte intensité d'émissions.",
+      "summary_simple": "L'Union européenne et le Royaume-Uni vont relier leurs marchés du carbone. Les entreprises pourront utiliser les mêmes droits d'émission des deux côtés à partir de 2028.",
+      "why": "Un marché commun plus large doit rendre le prix du carbone plus stable et réduire les frictions commerciales.",
+      "category": "climat",
+      "region": "europe",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les quotas doivent devenir interchangeables à partir de 2028, selon Semafor.",
+          "source_id": "semafor"
+        },
+        {
+          "kind": "fact",
+          "text": "La taxe carbone aux frontières du Royaume-Uni entre en vigueur au début de la nouvelle année, selon Semafor.",
+          "source_id": "semafor"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "semafor",
+          "outlet": "Semafor",
+          "language": "en",
+          "url": "https://www.semafor.com/article/11/24/2026/the-uk-and-eu-link-their-carbon-markets"
+        },
+        {
+          "outlet_id": "carbonbrief",
+          "outlet": "Carbon Brief",
+          "language": "en",
+          "url": "https://www.carbonbrief.org/debriefed-27-november-2026-cop31-fails-2c-for-six-days-trumps-false-claims"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "omi-net-zero-reporte-2027",
+      "title": "Transport maritime : l'adoption du cadre « net zéro » de l'OMI repoussée à 2027",
+      "summary": "Le 30 novembre, les délégués de l'Organisation maritime internationale ont renoncé à réunir vendredi la session extraordinaire prévue pour adopter le cadre « net zéro » du transport maritime et consacré la semaine du comité MEPC 85 à de nouvelles négociations. Selon le secrétaire général Arsenio Dominguez, des changements de fond imposeraient six mois de diffusion avant adoption.",
+      "summary_simple": "Les pays membres de l'OMI ne vont pas adopter cette année les règles pour réduire les émissions des navires. La décision est repoussée.",
+      "why": "Ce cadre prévoyait le premier prix mondial des émissions pour tout un secteur économique.",
+      "category": "climat",
+      "region": "international",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "« Si vous faites des changements de fond, ils doivent être diffusés six mois avant l'adoption », a dit Arsenio Dominguez.",
+          "source_id": "splash"
+        },
+        {
+          "kind": "fact",
+          "text": "Les discussions du vendredi 4 décembre doivent décider si la session extraordinaire se réunira plus tard.",
+          "source_id": "splash"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "splash",
+          "outlet": "Splash247",
+          "language": "en",
+          "url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/"
+        },
+        {
+          "outlet_id": "spglobal",
+          "outlet": "S&P Global",
+          "language": "en",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/113026-imo-green-bunker-prospects-diminish-with-net-zero-framework-facing-more-delays"
+        },
+        {
+          "outlet_id": "semafor",
+          "outlet": "Semafor",
+          "language": "en",
+          "url": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cygnus-xl-ravitaillement-iss",
+      "title": "Le cargo Cygnus XL lancé vers la Station spatiale internationale",
+      "summary": "Le vaisseau Cygnus XL de Northrop Grumman a décollé le 29 novembre à bord d'une Falcon 9 depuis Cap Canaveral pour la mission de ravitaillement NG-25 de la NASA. Sa capture par le bras robotique Canadarm2 était prévue le 1er décembre vers 2 h 35 (heure de l'Est américain) ; il doit rester amarré au module Unity jusqu'en mai 2027.",
+      "summary_simple": "Un cargo spatial est parti apporter du matériel à la Station spatiale internationale. Il y restera jusqu'en mai 2027.",
+      "why": "Ces missions assurent l'approvisionnement de la station et de ses expériences scientifiques.",
+      "category": "science",
+      "region": "ameriques",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Lancement le 29 novembre à 10 h 47 (heure de l'Est américain) depuis le pas de tir SLC-40.",
+          "source_id": "nasa"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Les astronautes Jessica Watkins et Luke Delaney sont chargés de la capture avec le Canadarm2.",
+          "source_id": "nasa"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "nasa",
+          "outlet": "NASA",
+          "language": "en",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/"
+        },
+        {
+          "outlet_id": "spacenews",
+          "outlet": "SpaceNews",
+          "language": "en",
+          "url": "https://spacenews.com/falcon-9-launches-cygnus-cargo-spacecraft-to-space-station-2/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "genes-rares-taille-17-cm",
+      "title": "Des variants génétiques rares peuvent modifier la taille jusqu'à 17 cm",
+      "summary": "Une étude publiée le 25 novembre dans Nature, portant sur l'ADN codant de plus de 1,4 million d'adultes, identifie des variants rares dans 207 gènes associés à la taille. Pour 17 gènes, les variants qui rendent la protéine non fonctionnelle sont liés à un écart moyen d'environ 9 cm ; l'effet le plus fort, une réduction de 17 cm, est associé au gène ACAN.",
+      "summary_simple": "Des chercheurs ont étudié l'ADN de 1,4 million de personnes. Certaines mutations rares changent beaucoup la taille d'une personne.",
+      "why": "Ces résultats peuvent aider au diagnostic et au traitement de certaines formes de nanisme.",
+      "category": "science",
+      "region": "international",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Plus de 700 personnes de l'étude portaient au moins un de ces variants à fort effet.",
+          "source_id": "nature"
+        },
+        {
+          "kind": "fact",
+          "text": "Un variant du gène FBN1 est associé à une hausse de 11 cm de la taille.",
+          "source_id": "nature"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "nature",
+          "outlet": "Nature",
+          "language": "en",
+          "url": "https://www.nature.com/articles/d41586-026-03872-9"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "aire-wernicke-production-parole",
+      "title": "L'aire de Wernicke participe aussi à la production de la parole",
+      "summary": "Des enregistrements directs dans le cerveau humain, publiés dans Science et présentés par Nature le 27 novembre, montrent que l'aire de Wernicke, connue pour la compréhension des mots, contribue aussi à la production de la parole. Des implants entraînés sur ces signaux ont permis de décoder la parole voulue de personnes atteintes de paralysie des organes vocaux.",
+      "summary_simple": "Une zone du cerveau connue pour comprendre les mots sert aussi à parler. Cela pourrait aider des personnes qui ne peuvent plus parler.",
+      "why": "Ces travaux peuvent améliorer les interfaces cerveau-machine destinées aux personnes paralysées.",
+      "category": "science",
+      "region": "international",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "L'étude est signée Silva et al., Science 394 (2026), selon la présentation de Nature.",
+          "source_id": "nature"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "nature",
+          "outlet": "Nature",
+          "language": "en",
+          "url": "https://www.nature.com/articles/d41586-026-03800-x"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "fosse-mariannes-eruptions-explosives",
+      "title": "La fosse des Mariannes garde la trace d'éruptions explosives à plus de 6 000 m",
+      "summary": "Des géologues ont repéré, grâce à un robot sous-marin, des roches témoignant d'éruptions volcaniques explosives à 6 148 mètres sous le niveau de la mer dans le Challenger Deep, selon une étude présentée par Nature le 23 novembre. C'est la preuve la plus profonde connue de ce type d'éruption.",
+      "summary_simple": "Au fond de l'océan Pacifique, à plus de 6 km de profondeur, des scientifiques ont trouvé des traces d'éruptions de volcans explosives.",
+      "why": "On pensait la pression de l'eau trop forte à ces profondeurs pour permettre des éruptions explosives.",
+      "category": "science",
+      "region": "asie-pacifique",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les roches ont été observées à 6 148 mètres de profondeur, selon Nature.",
+          "source_id": "nature"
+        },
+        {
+          "kind": "fact",
+          "text": "L'étude est publiée dans Frontiers in Earth Science (Stern et al., 2026).",
+          "source_id": "nature"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "nature",
+          "outlet": "Nature",
+          "language": "en",
+          "url": "https://www.nature.com/articles/d41586-026-03802-9"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "anthropic-retarde-entrainement-modele",
+      "title": "Anthropic repousse à janvier l'entraînement de son prochain modèle d'IA",
+      "summary": "Le patron d'Anthropic, Dario Amodei, a annoncé le 30 novembre un report d'environ six semaines du pré-entraînement du prochain modèle Claude, de novembre à janvier, pour renforcer la sécurité des poids du modèle et l'« alignement ». L'entreprise instaure aussi un délai expérimental de 14 jours avant d'utiliser un nouveau modèle pour la recherche visant à améliorer les modèles suivants. Selon lui, le report n'est pas lié à un incident précis.",
+      "summary_simple": "L'entreprise d'IA Anthropic retarde la création de son prochain modèle. Elle veut d'abord renforcer la sécurité.",
+      "why": "Le report relance le débat sur un rythme plus lent pour l'IA de pointe et sur une éventuelle loi.",
+      "category": "tech",
+      "region": "ameriques",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Selon Dario Amodei, plus de 100 employés supplémentaires passent sur des projets d'alignement, de sécurité et de surveillance.",
+          "source_id": "ars"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon Dario Amodei, la sortie du modèle sera encore retardée si les objectifs de sécurité ne sont pas atteints en janvier.",
+          "source_id": "ars"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ars",
+          "outlet": "Ars Technica",
+          "language": "en",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81"
+        },
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "openai-contre-attaque-apple",
+      "title": "OpenAI attaque Apple en retour pour vol présumé de secrets industriels",
+      "summary": "OpenAI a contre-attaqué en justice le 27 novembre par une demande reconventionnelle accusant Apple d'avoir obtenu des informations confidentielles via un ancien employé et d'avoir dissuadé des fournisseurs de travailler sur ses futurs appareils. Apple, qui poursuit OpenAI depuis juillet pour des faits similaires, rejette ces accusations, qualifiées de « tentative transparente de détourner l'attention ».",
+      "summary_simple": "OpenAI et Apple s'accusent mutuellement d'avoir volé des secrets. L'affaire est devant la justice américaine.",
+      "why": "Le litige porte sur les futurs appareils d'IA grand public, un marché où OpenAI veut concurrencer Apple.",
+      "category": "tech",
+      "region": "ameriques",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Apple avait attaqué OpenAI en justice en juillet pour un « schéma de vol » d'informations.",
+          "source_id": "bbc"
+        },
+        {
+          "kind": "statement",
+          "text": "Apple qualifie la demande d'OpenAI de « tentative transparente de détourner l'attention ».",
+          "source_id": "bbc"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bbc",
+          "outlet": "BBC",
+          "language": "en",
+          "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
+        },
+        {
+          "outlet_id": "reuters",
+          "outlet": "Reuters",
+          "language": "en",
+          "url": "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+        },
+        {
+          "outlet_id": "verge",
+          "outlet": "The Verge",
+          "language": "en",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+        }
+      ],
+      "image": null,
+      "opposing_views": {
+        "sides": [
+          {
+            "label": "OpenAI",
+            "arguments": [
+              {
+                "attribution": "OpenAI, demande reconventionnelle",
+                "text": "Un ex-employé aurait envoyé « des dizaines de documents d'OpenAI » vers ses numéros personnels avant de retourner chez Apple.",
+                "source_id": "bbc"
+              }
+            ]
+          },
+          {
+            "label": "Apple",
+            "arguments": [
+              {
+                "attribution": "Porte-parole d’Apple",
+                "text": "L'affaire porte selon Apple sur des employés d'OpenAI qui auraient volé délibérément ses informations confidentielles.",
+                "source_id": "bbc"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fbi-countershift-cyberattaques-ia",
+      "title": "Le FBI lance « Countershift » contre les cyberattaques accélérées par l'IA",
+      "summary": "Le FBI a lancé le 30 novembre une campagne de 90 jours, jusqu'au 1er mars, pour aider entreprises, collectivités et fournisseurs d'énergie à se préparer à des cyberattaques automatisées par l'IA. Le même jour, l'agence américaine CISA a signalé des intrusions menées avec des « cadres offensifs agentiques » pilotés par des modèles de langage, comme ARTEX, contre des administrations et des infrastructures critiques.",
+      "summary_simple": "La police fédérale américaine aide les entreprises à se protéger contre des pirates qui utilisent l'IA pour attaquer plus vite.",
+      "why": "L'automatisation par l'IA augmente la vitesse et le nombre des cyberattaques contre les infrastructures.",
+      "category": "tech",
+      "region": "ameriques",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "La CISA dit avoir répondu à de nombreux incidents impliquant ces outils dans les agences fédérales, les collectivités et les infrastructures critiques.",
+          "source_id": "cisa"
+        },
+        {
+          "kind": "fact",
+          "text": "La campagne mobilise les 55 bureaux locaux du FBI, selon Axios.",
+          "source_id": "axios"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "axios",
+          "outlet": "Axios",
+          "language": "en",
+          "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
+        },
+        {
+          "outlet_id": "cisa",
+          "outlet": "CISA",
+          "language": "en",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "iran-menace-data-centers-americains",
+      "title": "L'Iran menace les centres de données américains en construction dans le Golfe",
+      "summary": "Le secrétaire du Conseil suprême de sécurité nationale iranien, Mohsen Rezaei, a déclaré à CNN que Téhéran viserait les centres de données d'entreprises américaines en construction dans la région si Washington reprenait ses frappes. Ces installations doivent alimenter les investissements dans l'intelligence artificielle. Il a parlé de la « plus grande crise économique du siècle ».",
+      "summary_simple": "Un haut responsable iranien menace d'attaquer les grands centres informatiques américains au Moyen-Orient en cas de nouvelles frappes.",
+      "why": "Les pays du Golfe accueillent de grands projets de centres de données pour l'IA.",
+      "category": "tech",
+      "region": "moyen-orient",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "« Le cœur de l'économie américaine est désormais sous nos pieds », a déclaré Mohsen Rezaei, selon des médias iraniens cités par Anadolu.",
+          "source_id": "aa"
+        },
+        {
+          "kind": "statement",
+          "text": "Le porte-parole des Gardiens de la révolution affirme que l'Iran a préparé des plans pour briser le blocus naval américain.",
+          "source_id": "iranintl"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "aa",
+          "outlet": "Anadolu Agency",
+          "language": "en",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+        },
+        {
+          "outlet_id": "thehill",
+          "outlet": "The Hill",
+          "language": "en",
+          "url": "https://thehill.com/policy/defense/6248765-iran-strait-of-hormuz-us-blockade-tehran/"
+        },
+        {
+          "outlet_id": "iranintl",
+          "outlet": "Iran International",
+          "language": "en",
+          "url": "https://www.iranintl.com/en/202611306282"
+        }
+      ],
+      "image": null
+    }
+  ],
+  "regulations": [
+    {
+      "id": "reg-ue-eudr-deforestation",
+      "title": "Règlement européen contre la déforestation importée (EUDR)",
+      "issuer": "Parlement européen et Conseil de l’UE",
+      "issuer_kind": "eu",
+      "summary": "Le règlement oblige les entreprises qui mettent sur le marché européen du bois, du cacao, du café, du soja, de l'huile de palme, du caoutchouc ou des bovins à prouver que ces produits ne proviennent pas de terres déboisées. Après deux reports, il s'applique à partir du 30 décembre 2026, et du 30 juin 2027 pour les micro et petites entreprises.",
+      "adopted_on": "2023-05-31",
+      "entry_into_force": [
+        {
+          "date": "2026-12-30",
+          "label": "Application aux grandes et moyennes entreprises"
+        },
+        {
+          "date": "2027-06-30",
+          "label": "Application aux micro et petites entreprises"
+        }
+      ],
+      "status": "in_force",
+      "sources": [
+        {
+          "label": "Conseil de l’UE : produits sans déforestation",
+          "url": "https://www.consilium.europa.eu/en/policies/deforestation-free-products/"
+        },
+        {
+          "label": "BLE : actualité EUDR du 20 novembre 2026",
+          "url": "https://www.ble.de/SharedDocs/Meldungen/EN/2026/261120_EUDR.html"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "reg-omi-net-zero-framework",
+      "title": "Cadre « net zéro » de l’Organisation maritime internationale",
+      "issuer": "Organisation maritime internationale",
+      "issuer_kind": "un",
+      "summary": "Le cadre prévoit une norme mondiale sur l'intensité carbone des carburants marins et un mécanisme de tarification des émissions des navires. Le 30 novembre, les délégués réunis pour le MEPC 85 ont renoncé à reconvoquer la session extraordinaire prévue le 4 décembre ; l'adoption est repoussée au mieux à 2027.",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "Splash247, 1er décembre 2026",
+          "url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/"
+        },
+        {
+          "label": "S&P Global, 30 novembre 2026",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/113026-imo-green-bunker-prospects-diminish-with-net-zero-framework-facing-more-delays"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "reg-oms-annexe-pabs",
+      "title": "Accord sur les pandémies : annexe sur l’accès aux pathogènes et le partage des avantages (PABS)",
+      "issuer": "Organisation mondiale de la santé",
+      "issuer_kind": "un",
+      "summary": "Les États membres de l'OMS ont réaffirmé le 13 novembre leur engagement à finaliser l'annexe PABS de l'accord sur les pandémies d'ici à l'Assemblée mondiale de la santé de mai 2027. L'accord ne pourra être ouvert à la signature qu'après l'adoption de cette annexe.",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "OMS, 13 novembre 2026",
+          "url": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "reg-ue-simplification-produits-chimiques",
+      "title": "Simplification des règles européennes sur les produits chimiques",
+      "issuer": "Conseil de l’UE",
+      "issuer_kind": "eu",
+      "summary": "Le Conseil de l'UE a donné le 19 novembre son feu vert final à une nouvelle loi qui simplifie et rationalise les règles applicables aux produits chimiques, dans le cadre de l'effort de simplification de la législation européenne.",
+      "adopted_on": "2026-11-19",
+      "entry_into_force": [],
+      "status": "adopted",
+      "sources": [
+        {
+          "label": "Conseil de l’UE, communiqué du 19 novembre 2026",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/simplification-council-signs-off-on-new-law-simplifying-and-streamlining-rules-on-chemical-products/"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "reg-ue-2026-1744-omnibus-ia",
+      "title": "Omnibus numérique sur l’IA : report des règles pour les systèmes à haut risque",
+      "issuer": "Parlement européen et Conseil de l’UE",
+      "issuer_kind": "eu",
+      "summary": "Le règlement (UE) 2026/1744 modifie la loi européenne sur l'intelligence artificielle et repousse l'application des obligations visant les systèmes d'IA à haut risque : au 2 décembre 2027 pour les systèmes listés à l'annexe III et au 2 août 2028 pour ceux intégrés à des produits réglementés.",
+      "adopted_on": "2026-06-29",
+      "entry_into_force": [
+        {
+          "date": "2027-12-02",
+          "label": "Obligations pour les systèmes à haut risque de l’annexe III"
+        },
+        {
+          "date": "2028-08-02",
+          "label": "Obligations pour les systèmes intégrés à des produits (annexe I)"
+        }
+      ],
+      "status": "in_force",
+      "sources": [
+        {
+          "label": "EUR-Lex : règlement (UE) 2026/1744",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+        },
+        {
+          "label": "Conseil de l’UE, 29 juin 2026",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+        },
+        {
+          "label": "Commission : entrée en vigueur de l’omnibus IA",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "reg-ue-nomenclature-combinee-2027",
+      "title": "Nomenclature combinée 2027 du tarif douanier commun",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "La Commission a publié la version 2027 de la nomenclature combinée, la liste des codes utilisés pour classer les marchandises et calculer les droits de douane dans l'Union. Elle s'applique à partir du 1er janvier 2027.",
+      "entry_into_force": [
+        {
+          "date": "2027-01-01",
+          "label": "Application de la nomenclature combinée 2027"
+        }
+      ],
+      "status": "adopted",
+      "sources": [
+        {
+          "label": "Commission européenne, 30 octobre 2026",
+          "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "reg-ue-royaume-uni-liaison-ets",
+      "title": "Liaison des marchés du carbone de l’UE et du Royaume-Uni",
+      "issuer": "Union européenne et Royaume-Uni",
+      "issuer_kind": "other",
+      "summary": "L'UE et le Royaume-Uni ont convenu le 24 novembre de relier leurs systèmes d'échange de quotas d'émission. Selon Semafor, les quotas deviendront interchangeables à partir de 2028 ; l'accord doit encore être formalisé.",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "Semafor, 24 novembre 2026",
+          "url": "https://www.semafor.com/article/11/24/2026/the-uk-and-eu-link-their-carbon-markets"
+        }
+      ],
+      "belgium_impact": null
+    }
+  ],
+  "fact_checks": [
+    {
+      "id": "fc-images-pont-crimee-ia",
+      "claim": "Des images virales montrent l’état du pont de Crimée après les frappes de drones ukrainiens.",
+      "verdict": "faux",
+      "explanation": "Le pont a bien été visé par des drones ukrainiens à partir du 16 novembre. Mais selon AFP Factuel, plusieurs images virales censées montrer ses dégâts présentent des incohérences visuelles et ont été générées par intelligence artificielle.",
+      "sources": [
+        {
+          "outlet": "AFP Factuel",
+          "url": "https://factuel.afp.com/doc.afp.com.D8G28WE",
+          "language": "fr"
+        }
+      ],
+      "date": "2026-11-30",
+      "circulated_in": [
+        "réseaux sociaux"
+      ]
+    },
+    {
+      "id": "fc-babis-netanyahou-poignee-de-main",
+      "claim": "Andrej Babiš aurait refusé de serrer la main de Benyamin Netanyahou et l’aurait traité de « fauteur de terrorisme ».",
+      "verdict": "trompeur",
+      "explanation": "Selon AFP Factuel, la vidéo a été coupée juste avant que les deux dirigeants ne se serrent la main, lors de leur rencontre du 16 novembre à Jérusalem. Dans l'enregistrement intégral, Andrej Babiš ne porte aucune accusation contre Benyamin Netanyahou ni contre Israël.",
+      "sources": [
+        {
+          "outlet": "AFP Factuel",
+          "url": "https://factuel.afp.com/doc.afp.com.D8UQ6CQ",
+          "language": "fr"
+        }
+      ],
+      "date": "2026-11-30",
+      "circulated_in": [
+        "réseaux sociaux"
+      ]
+    },
+    {
+      "id": "fc-explosion-gaz-teheran",
+      "claim": "Une vidéo montre une explosion de gaz meurtrière récente en Grèce ou en Chine.",
+      "verdict": "faux",
+      "explanation": "Selon AFP Fact Check, la vidéo a été tournée à Téhéran (quartier de Tajrish, rue Bahonar) en 2025 et diffusée à l'époque par Press TV ; elle ne montre ni la Grèce ni la Chine.",
+      "sources": [
+        {
+          "outlet": "AFP Fact Check",
+          "url": "https://factcheck.afp.com/doc.afp.com.D8NA7NQ",
+          "language": "en"
+        }
+      ],
+      "date": "2026-11-27",
+      "circulated_in": [
+        "réseaux sociaux"
+      ]
+    },
+    {
+      "id": "fc-trump-lai-ignorant",
+      "claim": "Donald Trump aurait qualifié le président taïwanais Lai Ching-te d’« ignorant ».",
+      "verdict": "faux",
+      "explanation": "Selon AFP Fact Check, les sous-titres de la vidéo traduisent mal un entretien accordé par Donald Trump à Fox News en mai 2026 ; il n'a pas employé ce terme à propos de Lai Ching-te.",
+      "sources": [
+        {
+          "outlet": "AFP Fact Check",
+          "url": "https://factcheck.afp.com/doc.afp.com.D8NB7T3",
+          "language": "en"
+        }
+      ],
+      "date": "2026-11-27",
+      "circulated_in": [
+        "réseaux sociaux"
+      ]
+    },
+    {
+      "id": "fc-giec-projections-retirees",
+      "claim": "Le GIEC aurait démenti et retiré ses projections climatiques.",
+      "verdict": "faux",
+      "explanation": "Donald Trump l'a affirmé le 23 novembre sur Truth Social. Selon The Crosscheck, le GIEC n'a rien retiré : en avril 2026, des chercheurs indépendants menés par Detlef van Vuuren ont jugé « devenu invraisemblable » le scénario d'émissions le plus élevé (SSP5-8.5) et l'ont remplacé dans le nouveau jeu de scénarios CMIP7, qui projette encore environ 3,3 à 4 °C de réchauffement en 2100 dans son haut de fourchette.",
+      "sources": [
+        {
+          "outlet": "The Crosscheck",
+          "url": "https://thecrosscheck.org/factcheck/2026-11-25-trump-ipcc-climate-withdrawn-factcheck/",
+          "language": "en"
+        }
+      ],
+      "date": "2026-11-25",
+      "circulated_in": [
+        "Truth Social",
+        "réseaux sociaux"
+      ]
+    }
+  ],
+  "market": {
+    "disclaimer": "information, pas un conseil financier",
+    "recap": {
+      "period": {
+        "start": "2026-11-23",
+        "end": "2026-11-27"
+      },
+      "title": "Semaine du 23 au 27 novembre : rebond des actions, le Brent et l’or en hausse",
+      "summary": "Entre les clôtures du 20 et du 27 novembre, le S&P 500 a gagné +5,60 % et le Nasdaq +6,68 %, selon les cours publiés par Yahoo Finance ; Reuters attribue ce rebond aux valeurs liées à l'intelligence artificielle. En Europe, l'Euro Stoxx 50 a progressé de +2,48 %. L'once d'or a pris +3,53 % et le Brent +3,10 %, dans un contexte de tensions persistantes dans le détroit d'Ormuz. L'euro a reculé de 0,30 % face au dollar selon les taux de référence de la BCE. Selon CNBC, novembre se termine malgré tout en baisse pour les trois grands indices américains.",
+      "highlights": [
+        {
+          "instrument_id": "sp500",
+          "label": "S&P 500",
+          "change_pct": 5.6,
+          "note": "Rebond sur la semaine ; le mois de novembre reste en recul de 3,1 % selon CNBC."
+        },
+        {
+          "instrument_id": "nasdaq",
+          "label": "Nasdaq",
+          "change_pct": 6.68,
+          "note": "Rebond porté par les valeurs technologiques, selon Reuters ; novembre en baisse de 3,8 % selon CNBC."
+        },
+        {
+          "instrument_id": "eurostoxx50",
+          "label": "Euro Stoxx 50",
+          "change_pct": 2.48,
+          "note": "Hausse plus modérée qu’à Wall Street sur la semaine."
+        },
+        {
+          "instrument_id": "gold",
+          "label": "Or",
+          "change_pct": 3.53,
+          "note": "Contrat à terme sur l’once, en dollars, clôture du 27 novembre."
+        },
+        {
+          "instrument_id": "brent",
+          "label": "Pétrole Brent",
+          "change_pct": 3.1,
+          "note": "Contrat à terme, sur fond de trafic réduit dans le détroit d’Ormuz."
+        },
+        {
+          "instrument_id": "eur-usd",
+          "label": "EUR/USD",
+          "change_pct": -0.3,
+          "note": "Taux de référence de la BCE, du 20 au 27 novembre."
+        }
+      ]
+    },
+    "quotes": [
+      {
+        "id": "eurostoxx50",
+        "kind": "index",
+        "symbol": "^SX5E",
+        "name": "Euro Stoxx 50",
+        "currency": "EUR",
+        "price": 6092.0898,
+        "change_24h": 0.05,
+        "change_7d": 0.29,
+        "change_1y": 7.48,
+        "change_unit": "percent",
+        "sparkline": [
+          6413.1699,
+          6311.5601,
+          6268.9702,
+          6325.1299,
+          6260.3799,
+          6236.5,
+          6266.5,
+          6322.8999,
+          6236.2002,
+          6318.2002,
+          6324.7202,
+          6299.8198,
+          6272.5,
+          6302.8198,
+          6301.2798,
+          6320.2598,
+          6269.02,
+          6175.4502,
+          6238.5,
+          6242.1401,
+          6272.23,
+          6180.29,
+          6126.73,
+          6173.3701,
+          6201.21,
+          6167.0098,
+          6190.3701,
+          6168.2598,
+          6204.23,
+          6144.8101,
+          6121.6602,
+          6207.52,
+          6087.0098,
+          6068.2202,
+          6116.23,
+          6164.6899,
+          6167.8101,
+          6207.0698,
+          6131.3101,
+          6176.0601,
+          6144.5601,
+          6265.71,
+          6231.54,
+          6170.4902,
+          6290.4502,
+          6327.8701,
+          6393.3901,
+          6398.98,
+          6386.8599,
+          6348.3501,
+          6212.1099,
+          6154.3901,
+          6113.8599,
+          5941.9502,
+          6074.4702,
+          6003.7598,
+          5894.46,
+          6014.7402,
+          6089.2002,
+          6092.0898
+        ],
+        "as_of": "2026-11-30T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+      },
+      {
+        "id": "cac40",
+        "kind": "index",
+        "symbol": "^CAC",
+        "name": "CAC 40",
+        "currency": "EUR",
+        "price": 8150.1099,
+        "change_24h": -0.07,
+        "change_7d": 1.31,
+        "change_1y": 0.34,
+        "change_unit": "percent",
+        "sparkline": [
+          8317.9805,
+          8156.6699,
+          8116.7598,
+          8179.77,
+          8117.7798,
+          8090.2798,
+          8140.5898,
+          8186.9302,
+          8065.02,
+          8138.9399,
+          8154.9102,
+          8123.4102,
+          8081.4302,
+          8077.7998,
+          8078.48,
+          8035.8701,
+          7964.5098,
+          7835.3101,
+          7897.1899,
+          7834.1001,
+          7865.0698,
+          7769.21,
+          7729.6899,
+          7803.3301,
+          7832.8799,
+          7827.6299,
+          7873.1099,
+          7934.7002,
+          7956.7002,
+          7868.0498,
+          7838.4902,
+          7921.6802,
+          7811.2598,
+          7782.8198,
+          7847.3198,
+          7887.1401,
+          7886.96,
+          7970.0,
+          7969.4199,
+          8047.6899,
+          8020.3101,
+          8177.8901,
+          8205.3701,
+          8139.0,
+          8233.2998,
+          8278.5898,
+          8332.8701,
+          8361.3604,
+          8368.9102,
+          8352.0,
+          8216.7803,
+          8146.8301,
+          8080.7402,
+          7927.75,
+          8044.8398,
+          8040.4902,
+          7980.5698,
+          8108.7402,
+          8156.0898,
+          8150.1099
+        ],
+        "as_of": "2026-11-30T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+      },
+      {
+        "id": "dax",
+        "kind": "index",
+        "symbol": "^DAX",
+        "name": "DAX",
+        "currency": "EUR",
+        "price": 25373.6797,
+        "change_24h": -0.27,
+        "change_7d": 0.14,
+        "change_1y": 6.45,
+        "change_unit": "percent",
+        "sparkline": [
+          26007.6309,
+          25576.4492,
+          25361.1504,
+          25568.5605,
+          25440.8105,
+          25402.2793,
+          25537.75,
+          25716.7109,
+          25304.0605,
+          25575.0098,
+          25578.8496,
+          25410.6309,
+          25266.5293,
+          25408.6406,
+          25374.4199,
+          25399.2109,
+          25199.1895,
+          24939.3496,
+          25231.1992,
+          25254.2109,
+          25449.1895,
+          25104.3594,
+          24806.9707,
+          25087.2695,
+          25277.6797,
+          25259.9004,
+          25298.6094,
+          25382.6191,
+          25622.6094,
+          25319.7695,
+          25304.4199,
+          25645.0391,
+          25371.75,
+          25181.6504,
+          25410.8398,
+          25590.7695,
+          25704.0195,
+          26039.6797,
+          25818.2109,
+          25981.0898,
+          25864.6191,
+          26437.6699,
+          26325.0098,
+          25820.3594,
+          26267.1895,
+          26347.4492,
+          26662.7695,
+          26771.8809,
+          26749.9492,
+          26598.6406,
+          26045.3691,
+          25736.2402,
+          25463.8105,
+          24802.7793,
+          25337.2695,
+          25017.8105,
+          24702.1309,
+          25215.5195,
+          25441.2402,
+          25373.6797
+        ],
+        "as_of": "2026-11-30T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+      },
+      {
+        "id": "sp500",
+        "kind": "index",
+        "symbol": "^SPX",
+        "name": "S&P 500",
+        "currency": "USD",
+        "price": 7344.73,
+        "change_24h": 0.65,
+        "change_7d": 1.49,
+        "change_1y": 7.24,
+        "change_unit": "percent",
+        "sparkline": [
+          7718.6001,
+          7673.52,
+          7636.3599,
+          7591.7002,
+          7656.98,
+          7619.98,
+          7585.73,
+          7551.8101,
+          7637.7598,
+          7650.5,
+          7764.7002,
+          7764.6401,
+          7706.0298,
+          7704.1299,
+          7743.4102,
+          7683.6899,
+          7670.8398,
+          7651.54,
+          7666.4502,
+          7722.7202,
+          7773.9502,
+          7818.9302,
+          7801.77,
+          7765.3599,
+          7811.54,
+          7807.2402,
+          7805.4502,
+          7718.9399,
+          7744.0601,
+          7659.4399,
+          7690.73,
+          7712.5698,
+          7757.1699,
+          7663.4302,
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73
+        ],
+        "as_of": "2026-11-30T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+      },
+      {
+        "id": "nasdaq",
+        "kind": "index",
+        "symbol": "^NDQ",
+        "name": "Nasdaq",
+        "currency": "USD",
+        "price": 24479.2109,
+        "change_24h": 1.45,
+        "change_7d": 1.62,
+        "change_1y": 4.77,
+        "change_unit": "percent",
+        "sparkline": [
+          26506.9902,
+          26421.4102,
+          26253.3398,
+          26081.7207,
+          26333.0391,
+          26186.4102,
+          25981.5703,
+          25978.4297,
+          26418.3008,
+          26522.5391,
+          27122.0898,
+          27244.2793,
+          26936.0391,
+          26939.3691,
+          27068.7207,
+          26820.3809,
+          26797.5391,
+          26861.0605,
+          26871.5996,
+          27190.8594,
+          27477.3105,
+          27599.7891,
+          27538.6895,
+          27193.3398,
+          27366.1699,
+          27245.9004,
+          27204.3809,
+          26692.8691,
+          26713.0293,
+          26140.0293,
+          26430.8906,
+          26424.8203,
+          26702.8594,
+          26008.8594,
+          25955.3398,
+          26169.3809,
+          26477.8105,
+          26549.8496,
+          26184.7207,
+          25437.0,
+          25164.3105,
+          25372.0098,
+          25736.5098,
+          24315.0,
+          24579.4297,
+          25253.1406,
+          25065.8691,
+          25466.1895,
+          25366.0898,
+          25136.2695,
+          24509.7598,
+          24328.3809,
+          24429.8809,
+          23879.1992,
+          22617.7305,
+          24089.5605,
+          23733.5391,
+          23585.8008,
+          24129.5,
+          24479.2109
+        ],
+        "as_of": "2026-11-30T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+      },
+      {
+        "id": "gold",
+        "kind": "commodity",
+        "symbol": "XAUUSD",
+        "name": "Or",
+        "currency": "USD",
+        "price": 3665.8,
+        "change_24h": 0.72,
+        "change_7d": 0.39,
+        "change_1y": -13.85,
+        "change_unit": "percent",
+        "sparkline": [
+          4476.6001,
+          4439.0,
+          4460.7002,
+          4407.2998,
+          4408.8999,
+          4351.8999,
+          4332.7998,
+          4387.5,
+          4399.7002,
+          4424.8999,
+          4383.8999,
+          4376.3999,
+          4318.3999,
+          4298.0,
+          4321.2002,
+          4168.3999,
+          4179.7002,
+          4186.7002,
+          4202.2998,
+          4162.2998,
+          4156.7998,
+          4187.1001,
+          4140.7002,
+          4157.0,
+          4216.2998,
+          4190.6001,
+          4177.2998,
+          4107.8999,
+          4170.1001,
+          4181.1001,
+          4160.1001,
+          4142.6001,
+          4150.0,
+          4060.3999,
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073.0,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853.0,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3639.6001,
+          3665.8
+        ],
+        "as_of": "2026-11-30T22:00:00+00:00",
+        "source": "Yahoo Finance (contrat à terme GC=F), clôture du 30 novembre 2026"
+      },
+      {
+        "id": "brent",
+        "kind": "commodity",
+        "symbol": "BRN",
+        "name": "Pétrole Brent",
+        "currency": "USD",
+        "price": 95.66,
+        "change_24h": 0.23,
+        "change_7d": 7.04,
+        "change_1y": 51.36,
+        "change_unit": "percent",
+        "sparkline": [
+          96.28,
+          97.92,
+          101.21,
+          107.63,
+          104.61,
+          105.68,
+          108.75,
+          105.83,
+          104.82,
+          103.87,
+          100.34,
+          99.25,
+          103.08,
+          106.6,
+          104.32,
+          105.28,
+          102.59,
+          103.53,
+          102.31,
+          102.25,
+          100.32,
+          100.58,
+          100.2,
+          104.28,
+          104.72,
+          106.65,
+          105.69,
+          106.06,
+          105.92,
+          109.86,
+          109.55,
+          108.79,
+          108.82,
+          113.17,
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          95.44,
+          95.66
+        ],
+        "as_of": "2026-11-30T22:00:00+00:00",
+        "source": "Yahoo Finance (contrat à terme BZ=F), clôture du 30 novembre 2026"
+      },
+      {
+        "id": "gas",
+        "kind": "commodity",
+        "symbol": "NG",
+        "name": "Gaz naturel",
+        "currency": "USD",
+        "price": 3.383,
+        "change_24h": -3.09,
+        "change_7d": 6.25,
+        "change_1y": -30.25,
+        "change_unit": "percent",
+        "sparkline": [
+          2.975,
+          2.916,
+          2.822,
+          2.834,
+          2.831,
+          2.896,
+          2.919,
+          2.891,
+          2.901,
+          2.912,
+          2.836,
+          2.965,
+          3.023,
+          3.297,
+          3.196,
+          3.0,
+          3.011,
+          3.026,
+          2.967,
+          3.035,
+          3.066,
+          3.114,
+          3.203,
+          3.168,
+          3.22,
+          3.167,
+          3.283,
+          3.198,
+          3.236,
+          3.116,
+          3.058,
+          2.963,
+          2.79,
+          2.796,
+          2.64,
+          2.602,
+          2.697,
+          2.817,
+          2.952,
+          2.898,
+          2.856,
+          2.895,
+          2.959,
+          2.947,
+          2.998,
+          3.218,
+          3.296,
+          3.215,
+          3.34,
+          3.23,
+          3.122,
+          3.208,
+          3.372,
+          3.268,
+          3.411,
+          3.184,
+          3.323,
+          3.269,
+          3.491,
+          3.383
+        ],
+        "as_of": "2026-11-30T22:00:00+00:00",
+        "source": "Yahoo Finance (contrat à terme NG=F), clôture du 30 novembre 2026"
+      },
+      {
+        "id": "eur-usd",
+        "kind": "fx",
+        "symbol": "EURUSD",
+        "name": "EUR/USD",
+        "currency": "USD",
+        "price": 1.0894,
+        "change_24h": -0.57,
+        "change_7d": -0.41,
+        "change_1y": -5.81,
+        "change_unit": "percent",
+        "sparkline": [
+          1.1614,
+          1.1652,
+          1.1616,
+          1.1592,
+          1.1551,
+          1.1539,
+          1.1537,
+          1.1481,
+          1.146,
+          1.149,
+          1.1463,
+          1.1411,
+          1.1367,
+          1.1403,
+          1.1378,
+          1.1355,
+          1.1355,
+          1.1298,
+          1.1225,
+          1.1204,
+          1.1269,
+          1.1177,
+          1.1186,
+          1.1206,
+          1.1181,
+          1.1188,
+          1.1195,
+          1.1208,
+          1.1253,
+          1.1225,
+          1.1215,
+          1.1234,
+          1.1205,
+          1.1193,
+          1.1188,
+          1.115,
+          1.1133,
+          1.113,
+          1.1172,
+          1.1216,
+          1.1179,
+          1.1267,
+          1.1224,
+          1.1165,
+          1.1193,
+          1.1214,
+          1.1127,
+          1.1081,
+          1.1052,
+          1.1014,
+          1.0989,
+          1.0968,
+          1.0992,
+          1.099,
+          1.0939,
+          1.0963,
+          1.0935,
+          1.0975,
+          1.0957,
+          1.0894
+        ],
+        "as_of": "2026-11-30T15:00:00+01:00",
+        "source": "Frankfurter (taux de référence BCE), 30 novembre 2026"
+      },
+      {
+        "id": "btc",
+        "kind": "crypto",
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "currency": "EUR",
+        "price": 55494,
+        "change_24h": 1.99,
+        "change_7d": 0.25,
+        "change_1y": -29.72,
+        "change_unit": "percent",
+        "sparkline": [
+          60368.11,
+          60199.88,
+          59915.74,
+          59702.16,
+          60374.44,
+          60390.43,
+          59952.6,
+          60355.14,
+          59685.28,
+          59375.76,
+          60042.96,
+          59827.16,
+          59619.08,
+          59689.32,
+          59833.83,
+          59898.14,
+          59758.92,
+          59588.23,
+          59216.48,
+          59165.86,
+          59331.93,
+          59137.65,
+          59083.66,
+          59164.33,
+          58679.19,
+          59350.53,
+          58985.9,
+          58816.96,
+          58591.1,
+          58683.06,
+          58012.72,
+          58131.22,
+          58302.09,
+          58512.26,
+          59547.64,
+          59708.75,
+          59840.72,
+          60216.33,
+          60189.22,
+          60047.36,
+          60374.15,
+          60447.39,
+          60792.11,
+          60653.13,
+          60708.56,
+          60899.93,
+          60743.82,
+          60485.65,
+          60468.22,
+          60842.0,
+          60866.56,
+          60459.52,
+          60645.73,
+          60776.23,
+          60809.62,
+          60692.58,
+          60562.8,
+          60467.88,
+          60462.75,
+          60422.25,
+          60662.34,
+          60702.33,
+          60766.52,
+          60478.23,
+          60510.4,
+          60623.73,
+          60657.35,
+          61264.23,
+          61355.38,
+          61351.33,
+          61701.34,
+          61638.88,
+          61616.53,
+          61670.02,
+          61577.4,
+          61598.09,
+          61597.09,
+          61566.29,
+          61432.37,
+          59185.98,
+          60099.29,
+          59942.23,
+          59824.69,
+          59858.3,
+          59860.95,
+          59762.87,
+          59754.15,
+          59705.96,
+          59871.67,
+          59849.02,
+          60140.37,
+          59916.93,
+          59974.73,
+          59943.51,
+          59686.33,
+          59700.66,
+          59811.67,
+          59536.57,
+          59543.28,
+          59203.9,
+          59192.98,
+          59165.53,
+          59059.68,
+          59275.21,
+          59454.48,
+          59539.97,
+          59359.64,
+          59443.28,
+          59312.98,
+          59255.7,
+          59298.57,
+          59376.0,
+          59331.45,
+          59195.85,
+          59210.41,
+          59314.33,
+          59255.71,
+          59291.35,
+          59535.19,
+          59428.09,
+          59340.75,
+          58689.76,
+          58595.94,
+          58465.58,
+          59045.46,
+          58914.53,
+          59640.14,
+          59888.17,
+          59951.43,
+          60078.4,
+          60015.52,
+          60589.45,
+          60416.44,
+          60204.11,
+          59464.77,
+          59367.61,
+          59962.54,
+          60120.34,
+          59889.34,
+          60401.08,
+          60400.26,
+          60293.54,
+          60056.75,
+          60026.77,
+          59650.64,
+          59509.17,
+          59224.02,
+          59647.6,
+          59338.23,
+          59555.82,
+          59119.58,
+          59033.34,
+          58863.02,
+          58898.21,
+          58874.64,
+          58264.52,
+          58045.83,
+          58268.08,
+          58943.17,
+          59263.95,
+          59551.73,
+          59444.46,
+          59343.59,
+          60153.18,
+          60499.76,
+          60485.93,
+          60391.01,
+          60507.38
+        ],
+        "as_of": "2026-12-01T08:26:50+00:00",
+        "source": "CoinGecko, 1er décembre 2026 à 09 h 26 (heure de Bruxelles)"
+      },
+      {
+        "id": "eth",
+        "kind": "crypto",
+        "symbol": "ETH",
+        "name": "Ether",
+        "currency": "EUR",
+        "price": 1554.11,
+        "change_24h": 2.38,
+        "change_7d": 0.04,
+        "change_1y": -39.81,
+        "change_unit": "percent",
+        "sparkline": [
+          1696.29,
+          1691.29,
+          1681.68,
+          1681.96,
+          1701.41,
+          1701.37,
+          1688.44,
+          1691.49,
+          1676.68,
+          1667.05,
+          1683.81,
+          1677.61,
+          1672.0,
+          1673.67,
+          1678.63,
+          1682.95,
+          1677.95,
+          1671.32,
+          1656.76,
+          1654.12,
+          1661.89,
+          1658.14,
+          1655.33,
+          1658.12,
+          1639.14,
+          1651.34,
+          1642.21,
+          1645.77,
+          1637.43,
+          1646.19,
+          1630.07,
+          1643.49,
+          1647.13,
+          1643.1,
+          1677.63,
+          1680.01,
+          1683.15,
+          1688.24,
+          1684.71,
+          1685.01,
+          1690.52,
+          1694.94,
+          1700.03,
+          1696.49,
+          1696.04,
+          1700.26,
+          1693.0,
+          1685.55,
+          1688.27,
+          1699.18,
+          1701.96,
+          1693.14,
+          1698.59,
+          1704.72,
+          1702.4,
+          1696.63,
+          1690.96,
+          1690.37,
+          1692.49,
+          1698.59,
+          1702.92,
+          1702.77,
+          1703.64,
+          1691.55,
+          1687.92,
+          1698.97,
+          1699.64,
+          1720.35,
+          1726.63,
+          1730.24,
+          1739.54,
+          1732.73,
+          1733.36,
+          1729.67,
+          1727.22,
+          1728.16,
+          1722.18,
+          1722.98,
+          1723.95,
+          1653.85,
+          1671.93,
+          1669.49,
+          1669.48,
+          1669.89,
+          1669.62,
+          1666.49,
+          1662.58,
+          1655.63,
+          1661.11,
+          1660.38,
+          1668.4,
+          1663.11,
+          1664.46,
+          1661.65,
+          1654.89,
+          1656.15,
+          1657.88,
+          1651.82,
+          1651.69,
+          1645.4,
+          1647.11,
+          1645.95,
+          1640.02,
+          1646.42,
+          1649.53,
+          1652.39,
+          1644.17,
+          1647.64,
+          1646.07,
+          1644.37,
+          1643.96,
+          1646.29,
+          1646.13,
+          1641.24,
+          1641.36,
+          1644.83,
+          1642.4,
+          1642.5,
+          1650.95,
+          1648.82,
+          1647.43,
+          1625.03,
+          1620.4,
+          1614.24,
+          1636.92,
+          1633.34,
+          1652.96,
+          1657.04,
+          1659.21,
+          1664.01,
+          1656.58,
+          1670.89,
+          1667.55,
+          1664.38,
+          1641.74,
+          1638.29,
+          1654.84,
+          1660.07,
+          1653.15,
+          1671.36,
+          1674.3,
+          1678.18,
+          1672.58,
+          1671.88,
+          1662.89,
+          1657.16,
+          1648.15,
+          1664.19,
+          1654.65,
+          1658.37,
+          1638.63,
+          1638.33,
+          1633.64,
+          1634.39,
+          1644.13,
+          1628.57,
+          1622.1,
+          1629.81,
+          1645.25,
+          1659.29,
+          1663.67,
+          1660.52,
+          1657.28,
+          1687.24,
+          1704.2,
+          1698.57,
+          1696.5,
+          1696.02
+        ],
+        "as_of": "2026-12-01T08:26:50+00:00",
+        "source": "CoinGecko, 1er décembre 2026 à 09 h 26 (heure de Bruxelles)"
+      },
+      {
+        "id": "ecb-deposit",
+        "kind": "rate",
+        "symbol": "DFR",
+        "name": "Taux de dépôt BCE",
+        "currency": "%",
+        "price": 2.5,
+        "change_24h": 0.0,
+        "change_7d": 0.0,
+        "change_1y": 0.5,
+        "change_unit": "points",
+        "sparkline": [
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5
+        ],
+        "as_of": "2026-11-30T12:00:00+01:00",
+        "source": "BCE, portail de données (FM.D.U2.EUR.4F.KR.DFR.LEV)"
+      },
+      {
+        "id": "ecb-refi",
+        "kind": "rate",
+        "symbol": "MRR",
+        "name": "Taux de refinancement BCE",
+        "currency": "%",
+        "price": 2.65,
+        "change_24h": 0.0,
+        "change_7d": 0.0,
+        "change_1y": 0.5,
+        "change_unit": "points",
+        "sparkline": [
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65,
+          2.65
+        ],
+        "as_of": "2026-11-30T12:00:00+01:00",
+        "source": "BCE, portail de données (FM.B.U2.EUR.4F.KR.MRR_FR.LEV)"
+      }
+    ]
+  },
+  "agenda": [
+    {
+      "id": "ag-ocde-perspectives-economiques",
+      "date": "2026-12-04",
+      "kind": "statistic",
+      "title": "OCDE : présentation des Perspectives économiques",
+      "summary": "L'OCDE présente ses nouvelles prévisions de croissance et d'inflation pour l'économie mondiale.",
+      "sources": [
+        {
+          "label": "OCDE, agenda",
+          "url": "https://www.oecd.org/en/events/2026/12/launch-oecd-economic-outlook.html"
+        }
+      ]
+    },
+    {
+      "id": "ag-omi-mepc85-decision",
+      "date": "2026-12-04",
+      "kind": "meeting",
+      "title": "OMI : décision sur la suite de la session extraordinaire « net zéro »",
+      "summary": "Les délégués du MEPC 85 doivent décider si la session extraordinaire sur le cadre « net zéro » sera reconvoquée plus tard.",
+      "related_id": "omi-net-zero-reporte-2027",
+      "sources": [
+        {
+          "label": "Splash247",
+          "url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/"
+        }
+      ]
+    },
+    {
+      "id": "ag-fomc-decision-decembre",
+      "date": "2026-12-09",
+      "kind": "meeting",
+      "title": "Réserve fédérale : décision de politique monétaire",
+      "summary": "Le FOMC se réunit les 8 et 9 décembre ; décision et conférence de presse le 9 décembre.",
+      "related_id": "fed-reunion-decembre-hausse-anticipee",
+      "sources": [
+        {
+          "label": "Réserve fédérale, calendrier de décembre",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        }
+      ]
+    },
+    {
+      "id": "ag-g20-miami",
+      "date": "2026-12-14",
+      "kind": "summit",
+      "title": "Sommet des chefs d’État et de gouvernement du G20 à Miami",
+      "summary": "Les dirigeants du G20 se réunissent les 14 et 15 décembre à Miami, sous présidence américaine.",
+      "sources": [
+        {
+          "label": "Département d’État américain",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/media-logistics-for-the-g20-leaders-summit-in-miami-florida/"
+        },
+        {
+          "label": "Ministère fédéral allemand des Finances",
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Termine/Termine_Minister/2026-12-14-15-g20-gipfeltreffen.html"
+        }
+      ]
+    },
+    {
+      "id": "ag-bce-decision-decembre",
+      "date": "2026-12-17",
+      "kind": "bce",
+      "title": "BCE : réunion de politique monétaire",
+      "summary": "Le Conseil des gouverneurs de la BCE annonce ses décisions sur les taux directeurs de la zone euro.",
+      "sources": [
+        {
+          "label": "BCE, calendrier des réunions",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "ag-conseil-europeen-decembre",
+      "date": "2026-12-17",
+      "kind": "summit",
+      "title": "Conseil européen des 17 et 18 décembre",
+      "summary": "Les chefs d'État et de gouvernement de l'UE se réunissent à Bruxelles pour leur dernier sommet de l'année.",
+      "sources": [
+        {
+          "label": "Conseil européen",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/"
+        }
+      ]
+    },
+    {
+      "id": "ag-cpi-vacances-proces-duterte",
+      "date": "2026-12-18",
+      "kind": "meeting",
+      "title": "CPI : début des vacances judiciaires, procès Duterte suspendu",
+      "summary": "Les cinq premiers témoins de l'accusation doivent avoir déposé avant les vacances judiciaires d'hiver de la Cour.",
+      "related_id": "proces-duterte-cpi",
+      "sources": [
+        {
+          "label": "Cour pénale internationale",
+          "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court"
+        }
+      ]
+    },
+    {
+      "id": "ag-eudr-application",
+      "date": "2026-12-30",
+      "kind": "entry_into_force",
+      "title": "Application du règlement européen contre la déforestation importée",
+      "summary": "Les grandes et moyennes entreprises doivent prouver que leurs produits ne proviennent pas de terres déboisées.",
+      "related_id": "reg-ue-eudr-deforestation",
+      "sources": [
+        {
+          "label": "Conseil de l’UE",
+          "url": "https://www.consilium.europa.eu/en/policies/deforestation-free-products/"
+        }
+      ]
+    },
+    {
+      "id": "ag-nomenclature-combinee-2027",
+      "date": "2027-01-01",
+      "kind": "entry_into_force",
+      "title": "Entrée en application de la nomenclature combinée 2027",
+      "summary": "Nouveaux codes douaniers de l'Union pour la classification des marchandises.",
+      "related_id": "reg-ue-nomenclature-combinee-2027",
+      "sources": [
+        {
+          "label": "Commission européenne",
+          "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en"
+        }
+      ]
+    },
+    {
+      "id": "ag-ia-haut-risque-annexe-iii",
+      "date": "2027-12-02",
+      "kind": "entry_into_force",
+      "title": "IA : obligations pour les systèmes à haut risque (annexe III)",
+      "summary": "Date d'application reportée par l'omnibus numérique sur l'IA (règlement 2026/1744).",
+      "related_id": "reg-ue-2026-1744-omnibus-ia",
+      "sources": [
+        {
+          "label": "Commission européenne",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "id": "chine-pmi-manufacturier",
+      "label": "Chine : PMI manufacturier officiel (novembre)",
+      "value": 49.4,
+      "unit": "indice",
+      "previous": 49.3,
+      "previous_label": "octobre 2026",
+      "change": 0.1,
+      "sense": "up_is_better",
+      "released_on": "2026-11-30",
+      "source": "Bureau national des statistiques de Chine",
+      "source_url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+    },
+    {
+      "id": "chine-pmi-prix-achat",
+      "label": "Chine : prix d’achat des matières premières (novembre)",
+      "value": 49.5,
+      "unit": "indice",
+      "previous": 56.8,
+      "previous_label": "octobre 2026",
+      "change": -7.3,
+      "sense": "neutral",
+      "released_on": "2026-11-30",
+      "source": "Bureau national des statistiques de Chine",
+      "source_url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+    },
+    {
+      "id": "zone-euro-inflation-ipch",
+      "label": "Zone euro : inflation IPCH (octobre)",
+      "value": 4.0,
+      "unit": "% sur un an",
+      "previous": 3.8,
+      "previous_label": "septembre 2026",
+      "change": 0.2,
+      "sense": "up_is_worse",
+      "released_on": "2026-11-18",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+    },
+    {
+      "id": "bce-taux-depot",
+      "label": "BCE : taux de la facilité de dépôt",
+      "value": 2.5,
+      "unit": "%",
+      "previous": 2.25,
+      "previous_label": "avant le 16 septembre 2026",
+      "change": 0.25,
+      "sense": "neutral",
+      "released_on": "2026-10-29",
+      "source": "Banque centrale européenne",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+    },
+    {
+      "id": "bce-taux-refinancement",
+      "label": "BCE : taux des opérations principales de refinancement",
+      "value": 2.65,
+      "unit": "%",
+      "previous": 2.4,
+      "previous_label": "avant le 16 septembre 2026",
+      "change": 0.25,
+      "sense": "neutral",
+      "released_on": "2026-10-29",
+      "source": "Banque centrale européenne",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+    }
+  ],
+  "key_figures": [
+    {
+      "id": "temperature-mondiale-anomalie-journaliere",
+      "title": "Température mondiale de l’air en surface : écart à la moyenne 1991-2020",
+      "unit": "°C",
+      "source": "Copernicus Climate Change Service / ECMWF, Climate Pulse (ERA5) ; 29 novembre provisoire",
+      "source_url": "https://sites.ecmwf.int/data/climatepulse/data/series/era5_daily_series_2t_global.csv",
+      "region": "international",
+      "series": [
+        {
+          "period": "2026-11-10",
+          "value": 1.003
+        },
+        {
+          "period": "2026-11-11",
+          "value": 1.03
+        },
+        {
+          "period": "2026-11-12",
+          "value": 1.105
+        },
+        {
+          "period": "2026-11-13",
+          "value": 1.121
+        },
+        {
+          "period": "2026-11-14",
+          "value": 1.101
+        },
+        {
+          "period": "2026-11-15",
+          "value": 1.07
+        },
+        {
+          "period": "2026-11-16",
+          "value": 1.081
+        },
+        {
+          "period": "2026-11-17",
+          "value": 1.07
+        },
+        {
+          "period": "2026-11-18",
+          "value": 1.102
+        },
+        {
+          "period": "2026-11-19",
+          "value": 1.16
+        },
+        {
+          "period": "2026-11-20",
+          "value": 1.228
+        },
+        {
+          "period": "2026-11-21",
+          "value": 1.27
+        },
+        {
+          "period": "2026-11-22",
+          "value": 1.332
+        },
+        {
+          "period": "2026-11-23",
+          "value": 1.342
+        },
+        {
+          "period": "2026-11-24",
+          "value": 1.294
+        },
+        {
+          "period": "2026-11-25",
+          "value": 1.263
+        },
+        {
+          "period": "2026-11-26",
+          "value": 1.295
+        },
+        {
+          "period": "2026-11-27",
+          "value": 1.376
+        },
+        {
+          "period": "2026-11-28",
+          "value": 1.389
+        },
+        {
+          "period": "2026-11-29",
+          "value": 1.329
+        }
+      ]
+    },
+    {
+      "id": "brent-cloture-novembre",
+      "title": "Pétrole Brent : cours de clôture du contrat à terme en novembre 2026",
+      "unit": "USD par baril",
+      "source": "Yahoo Finance (BZ=F)",
+      "source_url": "https://finance.yahoo.com/quote/BZ%3DF/history/",
+      "region": "international",
+      "series": [
+        {
+          "period": "2026-11-02",
+          "value": 104.77
+        },
+        {
+          "period": "2026-11-03",
+          "value": 103.6
+        },
+        {
+          "period": "2026-11-04",
+          "value": 94.62
+        },
+        {
+          "period": "2026-11-05",
+          "value": 98.29
+        },
+        {
+          "period": "2026-11-06",
+          "value": 98.32
+        },
+        {
+          "period": "2026-11-09",
+          "value": 92.57
+        },
+        {
+          "period": "2026-11-10",
+          "value": 91.49
+        },
+        {
+          "period": "2026-11-11",
+          "value": 92.76
+        },
+        {
+          "period": "2026-11-12",
+          "value": 95.82
+        },
+        {
+          "period": "2026-11-13",
+          "value": 95.84
+        },
+        {
+          "period": "2026-11-16",
+          "value": 92.44
+        },
+        {
+          "period": "2026-11-17",
+          "value": 93.14
+        },
+        {
+          "period": "2026-11-18",
+          "value": 91.95
+        },
+        {
+          "period": "2026-11-19",
+          "value": 91.98
+        },
+        {
+          "period": "2026-11-20",
+          "value": 92.57
+        },
+        {
+          "period": "2026-11-23",
+          "value": 89.37
+        },
+        {
+          "period": "2026-11-24",
+          "value": 91.4
+        },
+        {
+          "period": "2026-11-25",
+          "value": 94.61
+        },
+        {
+          "period": "2026-11-27",
+          "value": 95.44
+        },
+        {
+          "period": "2026-11-30",
+          "value": 95.66
+        }
+      ]
+    },
+    {
+      "id": "eur-usd-novembre",
+      "title": "Euro-dollar : taux de référence de la BCE en novembre 2026",
+      "unit": "USD pour 1 EUR",
+      "source": "BCE via Frankfurter",
+      "source_url": "https://api.frankfurter.dev/v1/2026-11-02..2026-11-30?base=EUR&symbols=USD",
+      "region": "europe",
+      "series": [
+        {
+          "period": "2026-11-02",
+          "value": 1.1216
+        },
+        {
+          "period": "2026-11-03",
+          "value": 1.1179
+        },
+        {
+          "period": "2026-11-04",
+          "value": 1.1267
+        },
+        {
+          "period": "2026-11-05",
+          "value": 1.1224
+        },
+        {
+          "period": "2026-11-06",
+          "value": 1.1165
+        },
+        {
+          "period": "2026-11-09",
+          "value": 1.1193
+        },
+        {
+          "period": "2026-11-10",
+          "value": 1.1214
+        },
+        {
+          "period": "2026-11-11",
+          "value": 1.1127
+        },
+        {
+          "period": "2026-11-12",
+          "value": 1.1081
+        },
+        {
+          "period": "2026-11-13",
+          "value": 1.1052
+        },
+        {
+          "period": "2026-11-16",
+          "value": 1.1014
+        },
+        {
+          "period": "2026-11-17",
+          "value": 1.0989
+        },
+        {
+          "period": "2026-11-18",
+          "value": 1.0968
+        },
+        {
+          "period": "2026-11-19",
+          "value": 1.0992
+        },
+        {
+          "period": "2026-11-20",
+          "value": 1.099
+        },
+        {
+          "period": "2026-11-23",
+          "value": 1.0939
+        },
+        {
+          "period": "2026-11-24",
+          "value": 1.0963
+        },
+        {
+          "period": "2026-11-25",
+          "value": 1.0935
+        },
+        {
+          "period": "2026-11-26",
+          "value": 1.0975
+        },
+        {
+          "period": "2026-11-27",
+          "value": 1.0957
+        },
+        {
+          "period": "2026-11-30",
+          "value": 1.0894
+        }
+      ]
+    },
+    {
+      "id": "bce-taux-depot-historique",
+      "title": "BCE : taux de la facilité de dépôt (dates de changement)",
+      "unit": "%",
+      "source": "BCE, portail de données (FM.D.U2.EUR.4F.KR.DFR.LEV)",
+      "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
+      "region": "europe",
+      "series": [
+        {
+          "period": "2025-11-30",
+          "value": 2.0
+        },
+        {
+          "period": "2026-06-17",
+          "value": 2.25
+        },
+        {
+          "period": "2026-09-16",
+          "value": 2.5
+        },
+        {
+          "period": "2026-11-30",
+          "value": 2.5
+        }
+      ]
+    }
+  ],
+  "funfact": {
+    "title": "Une visite d’État attendue depuis 1982",
+    "text": "Avant Kim Jong Un, le dernier dirigeant nord-coréen à effectuer une visite d'État en Chine était son grand-père, Kim Il Sung, en 1982. Kim Jong Un et Xi Jinping s'étaient pourtant déjà rencontrés sept fois depuis 2018.",
+    "source": "NBC News",
+    "source_url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+  }
+}
