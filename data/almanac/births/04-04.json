@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "04-04",
+  "people": [
+    {
+      "id": "maya-angelou",
+      "name": "Maya Angelou",
+      "year": 1928,
+      "country": "us",
+      "domain": "education",
+      "summary": "Écrivaine, poète, essayiste, scénariste et professeure américaine.",
+      "source": {
+        "label": "Wikipédia : Maya Angelou",
+        "url": "https://fr.wikipedia.org/wiki/Maya_Angelou"
+      }
+    },
+    {
+      "id": "robert-downey-jr",
+      "name": "Robert Downey Jr.",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Robert Downey Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Downey_Jr."
+      }
+    },
+    {
+      "id": "andrei-tarkovski",
+      "name": "Andreï Tarkovski",
+      "year": 1932,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Cinéaste russe.",
+      "source": {
+        "label": "Wikipédia : Andreï Tarkovski",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Tarkovski"
+      }
+    },
+    {
+      "id": "marguerite-duras",
+      "name": "Marguerite Duras",
+      "year": 1914,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancière française.",
+      "source": {
+        "label": "Wikipédia : Marguerite Duras",
+        "url": "https://fr.wikipedia.org/wiki/Marguerite_Duras"
+      }
+    },
+    {
+      "id": "sami-khedira",
+      "name": "Sami Khedira",
+      "year": 1987,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Sami Khedira",
+        "url": "https://fr.wikipedia.org/wiki/Sami_Khedira"
+      }
+    },
+    {
+      "id": "abdullah-ocalan",
+      "name": "Abdullah Öcalan",
+      "year": 1949,
+      "country": "tr",
+      "domain": "politique",
+      "summary": "Homme politique kurde et leader emprisonné du PKK opposant à l'État central turc.",
+      "source": {
+        "label": "Wikipédia : Abdullah Öcalan",
+        "url": "https://fr.wikipedia.org/wiki/Abdullah_%C3%96calan"
+      }
+    },
+    {
+      "id": "anthony-perkins",
+      "name": "Anthony Perkins",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Anthony Perkins",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Perkins"
+      }
+    },
+    {
+      "id": "hugo-weaving",
+      "name": "Hugo Weaving",
+      "year": 1960,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Hugo Weaving",
+        "url": "https://fr.wikipedia.org/wiki/Hugo_Weaving"
+      }
+    },
+    {
+      "id": "daniel-cohn-bendit",
+      "name": "Daniel Cohn-Bendit",
+      "year": 1945,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme politique franco-allemand, co-leader étudiant à Paris en mai 1968 puis député européen écologiste, chroniqueur et débatteur de radio et de télévision.",
+      "source": {
+        "label": "Wikipédia : Daniel Cohn-Bendit",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Cohn-Bendit"
+      }
+    },
+    {
+      "id": "barthelemy-boganda",
+      "name": "Barthélemy Boganda",
+      "year": 1910,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique franco-centrafricain.",
+      "source": {
+        "label": "Wikipédia : Barthélemy Boganda",
+        "url": "https://fr.wikipedia.org/wiki/Barth%C3%A9lemy_Boganda"
+      }
+    },
+    {
+      "id": "sven-vermant",
+      "name": "Sven Vermant",
+      "year": 1973,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Sven Vermant",
+        "url": "https://fr.wikipedia.org/wiki/Sven_Vermant"
+      }
+    },
+    {
+      "id": "emile-daems",
+      "name": "Emile Daems",
+      "year": 1938,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Émile Daems",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Daems"
+      }
+    },
+    {
+      "id": "kitty-crowther",
+      "name": "Kitty Crowther",
+      "year": 1970,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Illustratrice et autrice belge de littérature de jeunesse.",
+      "source": {
+        "label": "Wikipédia : Kitty Crowther",
+        "url": "https://fr.wikipedia.org/wiki/Kitty_Crowther"
+      }
+    }
+  ]
+}

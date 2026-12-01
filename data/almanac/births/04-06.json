@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "04-06",
+  "people": [
+    {
+      "id": "rafael-correa",
+      "name": "Rafael Correa",
+      "year": 1963,
+      "country": "ec",
+      "domain": "politique",
+      "summary": "Homme d’État équatorien, président de l'Équateur de 2007 à 2017.",
+      "source": {
+        "label": "Wikipédia : Rafael Correa",
+        "url": "https://fr.wikipedia.org/wiki/Rafael_Correa"
+      }
+    },
+    {
+      "id": "james-d-watson",
+      "name": "James D. Watson",
+      "year": 1928,
+      "country": "us",
+      "domain": "science",
+      "summary": "Généticien et biochimiste américain.",
+      "source": {
+        "label": "Wikipédia : James Dewey Watson",
+        "url": "https://fr.wikipedia.org/wiki/James_Dewey_Watson"
+      }
+    },
+    {
+      "id": "paul-rudd",
+      "name": "Paul Rudd",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Paul Rudd",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Rudd"
+      }
+    },
+    {
+      "id": "kurt-georg-kiesinger",
+      "name": "Kurt Georg Kiesinger",
+      "year": 1904,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme politique allemand.",
+      "source": {
+        "label": "Wikipédia : Kurt Georg Kiesinger",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_Georg_Kiesinger"
+      }
+    },
+    {
+      "id": "horst-stormer",
+      "name": "Horst Störmer",
+      "year": 1949,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien allemand, prix Nobel de physique en 1998.",
+      "source": {
+        "label": "Wikipédia : Horst Störmer",
+        "url": "https://fr.wikipedia.org/wiki/Horst_St%C3%B6rmer"
+      }
+    },
+    {
+      "id": "zach-braff",
+      "name": "Zach Braff",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Zach Braff",
+        "url": "https://fr.wikipedia.org/wiki/Zach_Braff"
+      }
+    },
+    {
+      "id": "barry-levinson",
+      "name": "Barry Levinson",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Homme de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Barry Levinson",
+        "url": "https://fr.wikipedia.org/wiki/Barry_Levinson"
+      }
+    },
+    {
+      "id": "oscar-piastri",
+      "name": "Oscar Piastri",
+      "year": 2001,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Pilote automobile australien.",
+      "source": {
+        "label": "Wikipédia : Oscar Piastri",
+        "url": "https://fr.wikipedia.org/wiki/Oscar_Piastri"
+      }
+    },
+    {
+      "id": "edmond-h-fischer",
+      "name": "Edmond H. Fischer",
+      "year": 1920,
+      "country": "us",
+      "domain": "science",
+      "summary": "Biologiste américain, Prix Nobel de physiologie ou médecine en 1992.",
+      "source": {
+        "label": "Wikipédia : Edmond Fischer",
+        "url": "https://fr.wikipedia.org/wiki/Edmond_Fischer"
+      }
+    },
+    {
+      "id": "feodor-lynen",
+      "name": "Feodor Lynen",
+      "year": 1911,
+      "country": "de",
+      "domain": "science",
+      "summary": "Biochimiste allemand, Prix Nobel de physiologie ou médecine en 1964.",
+      "source": {
+        "label": "Wikipédia : Feodor Lynen",
+        "url": "https://fr.wikipedia.org/wiki/Feodor_Lynen"
+      }
+    },
+    {
+      "id": "leonora-carrington",
+      "name": "Leonora Carrington",
+      "year": 1917,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Peintre et romancière britannique.",
+      "source": {
+        "label": "Wikipédia : Leonora Carrington",
+        "url": "https://fr.wikipedia.org/wiki/Leonora_Carrington"
+      }
+    },
+    {
+      "id": "ian-paisley",
+      "name": "Ian Paisley",
+      "year": 1926,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique britannique.",
+      "source": {
+        "label": "Wikipédia : Ian Paisley",
+        "url": "https://fr.wikipedia.org/wiki/Ian_Paisley"
+      }
+    },
+    {
+      "id": "robert-kovac",
+      "name": "Robert Kovač",
+      "year": 1974,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Footballeur croate.",
+      "source": {
+        "label": "Wikipédia : Robert Kovač",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Kova%C4%8D"
+      }
+    },
+    {
+      "id": "pietro-vierchowod",
+      "name": "Pietro Vierchowod",
+      "year": 1959,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Pietro Vierchowod",
+        "url": "https://fr.wikipedia.org/wiki/Pietro_Vierchowod"
+      }
+    },
+    {
+      "id": "jean-delarge",
+      "name": "Jean Delarge",
+      "year": 1906,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Boxeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean Delarge",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Delarge"
+      }
+    }
+  ]
+}

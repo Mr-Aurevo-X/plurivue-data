@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "month_day": "04-10",
+  "people": [
+    {
+      "id": "steven-seagal",
+      "name": "Steven Seagal",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Steven Seagal",
+        "url": "https://fr.wikipedia.org/wiki/Steven_Seagal"
+      }
+    },
+    {
+      "id": "sadio-mane",
+      "name": "Sadio Mané",
+      "year": 1992,
+      "country": "sn",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais.",
+      "source": {
+        "label": "Wikipédia : Sadio Mané",
+        "url": "https://fr.wikipedia.org/wiki/Sadio_Man%C3%A9"
+      }
+    },
+    {
+      "id": "omar-sharif",
+      "name": "Omar Sharif",
+      "year": 1932,
+      "country": "eg",
+      "domain": "culture",
+      "summary": "Acteur égyptien.",
+      "source": {
+        "label": "Wikipédia : Omar Sharif",
+        "url": "https://fr.wikipedia.org/wiki/Omar_Sharif"
+      }
+    },
+    {
+      "id": "roberto-carlos",
+      "name": "Roberto Carlos",
+      "year": 1973,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Roberto Carlos da Silva, footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Roberto Carlos (football)",
+        "url": "https://fr.wikipedia.org/wiki/Roberto_Carlos_(football)"
+      }
+    },
+    {
+      "id": "max-von-sydow",
+      "name": "Max von Sydow",
+      "year": 1929,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Acteur franco-suédois.",
+      "source": {
+        "label": "Wikipédia : Max von Sydow",
+        "url": "https://fr.wikipedia.org/wiki/Max_von_Sydow"
+      }
+    },
+    {
+      "id": "vincent-kompany",
+      "name": "Vincent Kompany",
+      "year": 1986,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Vincent Kompany",
+        "url": "https://fr.wikipedia.org/wiki/Vincent_Kompany"
+      }
+    },
+    {
+      "id": "daisy-ridley",
+      "name": "Daisy Ridley",
+      "year": 1992,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Daisy Ridley",
+        "url": "https://fr.wikipedia.org/wiki/Daisy_Ridley"
+      }
+    },
+    {
+      "id": "mandy-moore",
+      "name": "Mandy Moore",
+      "year": 1984,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Mandy Moore",
+        "url": "https://fr.wikipedia.org/wiki/Mandy_Moore"
+      }
+    },
+    {
+      "id": "doris-leuthard",
+      "name": "Doris Leuthard",
+      "year": 1963,
+      "country": "ch",
+      "domain": "politique",
+      "summary": "Femme politique suisse.",
+      "source": {
+        "label": "Wikipédia : Doris Leuthard",
+        "url": "https://fr.wikipedia.org/wiki/Doris_Leuthard"
+      }
+    },
+    {
+      "id": "loic-nottet",
+      "name": "Loïc Nottet",
+      "year": 1996,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur, danseur et compositeur belge.",
+      "source": {
+        "label": "Wikipédia : Loïc Nottet",
+        "url": "https://fr.wikipedia.org/wiki/Lo%C3%AFc_Nottet"
+      }
+    },
+    {
+      "id": "hugo-broos",
+      "name": "Hugo Broos",
+      "year": 1952,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Hugo Broos",
+        "url": "https://fr.wikipedia.org/wiki/Hugo_Broos"
+      }
+    }
+  ]
+}

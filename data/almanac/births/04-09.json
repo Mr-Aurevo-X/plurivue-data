@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "04-09",
+  "people": [
+    {
+      "id": "jean-paul-belmondo",
+      "name": "Jean-Paul Belmondo",
+      "year": 1933,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur et cascadeur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Paul Belmondo",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Belmondo"
+      }
+    },
+    {
+      "id": "kristen-stewart",
+      "name": "Kristen Stewart",
+      "year": 1990,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et réalisateur américaine.",
+      "source": {
+        "label": "Wikipédia : Kristen Stewart",
+        "url": "https://fr.wikipedia.org/wiki/Kristen_Stewart"
+      }
+    },
+    {
+      "id": "hugh-hefner",
+      "name": "Hugh Hefner",
+      "year": 1926,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Fondateur américain du magazine Playboy.",
+      "source": {
+        "label": "Wikipédia : Hugh Hefner",
+        "url": "https://fr.wikipedia.org/wiki/Hugh_Hefner"
+      }
+    },
+    {
+      "id": "jenna-jameson",
+      "name": "Jenna Jameson",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jenna Jameson",
+        "url": "https://fr.wikipedia.org/wiki/Jenna_Jameson"
+      }
+    },
+    {
+      "id": "elle-fanning",
+      "name": "Elle Fanning",
+      "year": 1998,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Elle Fanning",
+        "url": "https://fr.wikipedia.org/wiki/Elle_Fanning"
+      }
+    },
+    {
+      "id": "dennis-quaid",
+      "name": "Dennis Quaid",
+      "year": 1954,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Dennis Quaid",
+        "url": "https://fr.wikipedia.org/wiki/Dennis_Quaid"
+      }
+    },
+    {
+      "id": "blaise-matuidi",
+      "name": "Blaise Matuidi",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Blaise Matuidi",
+        "url": "https://fr.wikipedia.org/wiki/Blaise_Matuidi"
+      }
+    },
+    {
+      "id": "jacques-villeneuve",
+      "name": "Jacques Villeneuve",
+      "year": 1971,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Pilote automobile canadien.",
+      "source": {
+        "label": "Wikipédia : Jacques Villeneuve",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Villeneuve"
+      }
+    },
+    {
+      "id": "yitzhak-navon",
+      "name": "Yitzhak Navon",
+      "year": 1921,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Poète et homme politique israélien, 5e président de l'État d'Israël du 19 avril 1978 au 5 mai 1983.",
+      "source": {
+        "label": "Wikipédia : Yitzhak Navon",
+        "url": "https://fr.wikipedia.org/wiki/Yitzhak_Navon"
+      }
+    },
+    {
+      "id": "antonio-nocerino",
+      "name": "Antonio Nocerino",
+      "year": 1985,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Antonio Nocerino",
+        "url": "https://fr.wikipedia.org/wiki/Antonio_Nocerino"
+      }
+    },
+    {
+      "id": "christian-noboa",
+      "name": "Christian Noboa",
+      "year": 1985,
+      "country": "ec",
+      "domain": "sport",
+      "summary": "Footballeur équatorien.",
+      "source": {
+        "label": "Wikipédia : Christian Noboa",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Noboa"
+      }
+    },
+    {
+      "id": "severiano-ballesteros",
+      "name": "Severiano Ballesteros",
+      "year": 1957,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Golfeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Severiano Ballesteros",
+        "url": "https://fr.wikipedia.org/wiki/Severiano_Ballesteros"
+      }
+    },
+    {
+      "id": "bart-goor",
+      "name": "Bart Goor",
+      "year": 1973,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Bart Goor",
+        "url": "https://fr.wikipedia.org/wiki/Bart_Goor"
+      }
+    },
+    {
+      "id": "maxime-prevot",
+      "name": "Maxime Prévot",
+      "year": 1978,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Homme politique belge.",
+      "source": {
+        "label": "Wikipédia : Maxime Prévot",
+        "url": "https://fr.wikipedia.org/wiki/Maxime_Pr%C3%A9vot"
+      }
+    },
+    {
+      "id": "martin-margiela",
+      "name": "Martin Margiela",
+      "year": 1957,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Couturier et artiste belge.",
+      "source": {
+        "label": "Wikipédia : Martin Margiela",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Margiela"
+      }
+    }
+  ]
+}

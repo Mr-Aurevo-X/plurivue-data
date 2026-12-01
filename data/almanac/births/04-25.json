@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "04-25",
+  "people": [
+    {
+      "id": "al-pacino",
+      "name": "Al Pacino",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Al Pacino",
+        "url": "https://fr.wikipedia.org/wiki/Al_Pacino"
+      }
+    },
+    {
+      "id": "johan-cruijff",
+      "name": "Johan Cruijff",
+      "year": 1947,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Joueur puis entraîneur de football néerlandais.",
+      "source": {
+        "label": "Wikipédia : Johan Cruyff",
+        "url": "https://fr.wikipedia.org/wiki/Johan_Cruyff"
+      }
+    },
+    {
+      "id": "ella-fitzgerald",
+      "name": "Ella Fitzgerald",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Ella Fitzgerald",
+        "url": "https://fr.wikipedia.org/wiki/Ella_Fitzgerald"
+      }
+    },
+    {
+      "id": "renee-zellweger",
+      "name": "Renée Zellweger",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Renée Zellweger",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Zellweger"
+      }
+    },
+    {
+      "id": "raphael-varane",
+      "name": "Raphaël Varane",
+      "year": 1993,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Raphaël Varane",
+        "url": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Varane"
+      }
+    },
+    {
+      "id": "vladimir-jirinovski",
+      "name": "Vladimir Jirinovski",
+      "year": 1946,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Homme politique russe.",
+      "source": {
+        "label": "Wikipédia : Vladimir Jirinovski",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Jirinovski"
+      }
+    },
+    {
+      "id": "felipe-massa",
+      "name": "Felipe Massa",
+      "year": 1981,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Coureur automobile brésilien.",
+      "source": {
+        "label": "Wikipédia : Felipe Massa",
+        "url": "https://fr.wikipedia.org/wiki/Felipe_Massa"
+      }
+    },
+    {
+      "id": "dominique-strauss-kahn",
+      "name": "Dominique Strauss-Kahn",
+      "year": 1949,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français et ancien ministre des finances et/ou de l'économie.",
+      "source": {
+        "label": "Wikipédia : Dominique Strauss-Kahn",
+        "url": "https://fr.wikipedia.org/wiki/Dominique_Strauss-Kahn"
+      }
+    },
+    {
+      "id": "tim-duncan",
+      "name": "Tim Duncan",
+      "year": 1976,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur américain de basket-ball.",
+      "source": {
+        "label": "Wikipédia : Tim Duncan",
+        "url": "https://fr.wikipedia.org/wiki/Tim_Duncan"
+      }
+    },
+    {
+      "id": "bjorn-ulvaeus",
+      "name": "Björn Ulvaeus",
+      "year": 1945,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Musicien suédois du groupe ABBA.",
+      "source": {
+        "label": "Wikipédia : Björn Ulvaeus",
+        "url": "https://fr.wikipedia.org/wiki/Bj%C3%B6rn_Ulvaeus"
+      }
+    },
+    {
+      "id": "albert-uderzo",
+      "name": "Albert Uderzo",
+      "year": 1927,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Auteur de bandes dessinées français.",
+      "source": {
+        "label": "Wikipédia : Albert Uderzo",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Uderzo"
+      }
+    },
+    {
+      "id": "hank-azaria",
+      "name": "Hank Azaria",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Hank Azaria",
+        "url": "https://fr.wikipedia.org/wiki/Hank_Azaria"
+      }
+    },
+    {
+      "id": "frank-de-winne",
+      "name": "Frank De Winne",
+      "year": 1961,
+      "country": "be",
+      "domain": "science",
+      "summary": "Spationaute belge.",
+      "source": {
+        "label": "Wikipédia : Frank De Winne",
+        "url": "https://fr.wikipedia.org/wiki/Frank_De_Winne"
+      }
+    },
+    {
+      "id": "stijn-vandenbergh",
+      "name": "Stijn Vandenbergh",
+      "year": 1984,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Stijn Vandenbergh",
+        "url": "https://fr.wikipedia.org/wiki/Stijn_Vandenbergh"
+      }
+    },
+    {
+      "id": "alexander-doom",
+      "name": "Alexander Doom",
+      "year": 1997,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète belge.",
+      "source": {
+        "label": "Wikipédia : Alexander Doom",
+        "url": "https://fr.wikipedia.org/wiki/Alexander_Doom"
+      }
+    }
+  ]
+}

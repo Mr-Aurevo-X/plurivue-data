@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "04-08",
+  "people": [
+    {
+      "id": "kofi-annan",
+      "name": "Kofi Annan",
+      "year": 1938,
+      "country": "gh",
+      "domain": "politique",
+      "summary": "Diplomate ghanéen, secrétaire général des Nations unies, prix Nobel de la paix.",
+      "source": {
+        "label": "Wikipédia : Kofi Annan",
+        "url": "https://fr.wikipedia.org/wiki/Kofi_Annan"
+      }
+    },
+    {
+      "id": "emil-cioran",
+      "name": "Emil Cioran",
+      "year": 1911,
+      "country": "ro",
+      "domain": "culture",
+      "summary": "Philosophe roumain.",
+      "source": {
+        "label": "Wikipédia : Emil Cioran",
+        "url": "https://fr.wikipedia.org/wiki/Emil_Cioran"
+      }
+    },
+    {
+      "id": "jacques-brel",
+      "name": "Jacques Brel",
+      "year": 1929,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur et acteur belge.",
+      "source": {
+        "label": "Wikipédia : Jacques Brel",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Brel"
+      }
+    },
+    {
+      "id": "patricia-arquette",
+      "name": "Patricia Arquette",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Patricia Arquette",
+        "url": "https://fr.wikipedia.org/wiki/Patricia_Arquette"
+      }
+    },
+    {
+      "id": "robin-wright",
+      "name": "Robin Wright",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Robin Wright ex-Penn, actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Robin Wright",
+        "url": "https://fr.wikipedia.org/wiki/Robin_Wright"
+      }
+    },
+    {
+      "id": "melvin-calvin",
+      "name": "Melvin Calvin",
+      "year": 1911,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain, prix Nobel de chimie 1961.",
+      "source": {
+        "label": "Wikipédia : Melvin Calvin",
+        "url": "https://fr.wikipedia.org/wiki/Melvin_Calvin"
+      }
+    },
+    {
+      "id": "vivienne-westwood",
+      "name": "Vivienne Westwood",
+      "year": 1941,
+      "country": "gb",
+      "domain": "macro",
+      "summary": "Styliste et femme d'affaires britannique anglaise.",
+      "source": {
+        "label": "Wikipédia : Vivienne Westwood",
+        "url": "https://fr.wikipedia.org/wiki/Vivienne_Westwood"
+      }
+    },
+    {
+      "id": "sonja-henie",
+      "name": "Sonja Henie",
+      "year": 1912,
+      "country": "no",
+      "domain": "sport",
+      "summary": "Patineuse artistique et actrice norvégienne.",
+      "source": {
+        "label": "Wikipédia : Sonja Henie",
+        "url": "https://fr.wikipedia.org/wiki/Sonja_Henie"
+      }
+    },
+    {
+      "id": "ian-smith",
+      "name": "Ian Smith",
+      "year": 1919,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique rhodésien, Premier ministre de Rhodésie du Sud de 1964 à 1979.",
+      "source": {
+        "label": "Wikipédia : Ian Smith",
+        "url": "https://fr.wikipedia.org/wiki/Ian_Smith"
+      }
+    },
+    {
+      "id": "grzegorz-lato",
+      "name": "Grzegorz Lato",
+      "year": 1950,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Footballeur polonais.",
+      "source": {
+        "label": "Wikipédia : Grzegorz Lato",
+        "url": "https://fr.wikipedia.org/wiki/Grzegorz_Lato"
+      }
+    },
+    {
+      "id": "piotr-swierczewski",
+      "name": "Piotr Świerczewski",
+      "year": 1972,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Footballeur polonais.",
+      "source": {
+        "label": "Wikipédia : Piotr Świerczewski",
+        "url": "https://fr.wikipedia.org/wiki/Piotr_%C5%9Awierczewski"
+      }
+    },
+    {
+      "id": "barbara-kingsolver",
+      "name": "Barbara Kingsolver",
+      "year": 1955,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivaine américaine.",
+      "source": {
+        "label": "Wikipédia : Barbara Kingsolver",
+        "url": "https://fr.wikipedia.org/wiki/Barbara_Kingsolver"
+      }
+    },
+    {
+      "id": "john-havlicek",
+      "name": "John Havlicek",
+      "year": 1940,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : John Havlicek",
+        "url": "https://fr.wikipedia.org/wiki/John_Havlicek"
+      }
+    },
+    {
+      "id": "abdelhamid-abaaoud",
+      "name": "Abdelhamid Abaaoud",
+      "year": 1987,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Terroriste djihadiste belge.",
+      "source": {
+        "label": "Wikipédia : Abdelhamid Abaaoud",
+        "url": "https://fr.wikipedia.org/wiki/Abdelhamid_Abaaoud"
+      }
+    },
+    {
+      "id": "walter-planckaert",
+      "name": "Walter Planckaert",
+      "year": 1948,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge et directeur sportif.",
+      "source": {
+        "label": "Wikipédia : Walter Planckaert",
+        "url": "https://fr.wikipedia.org/wiki/Walter_Planckaert"
+      }
+    }
+  ]
+}

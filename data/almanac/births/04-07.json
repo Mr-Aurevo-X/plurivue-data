@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "04-07",
+  "people": [
+    {
+      "id": "jackie-chan",
+      "name": "Jackie Chan",
+      "year": 1954,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Acteur chinois.",
+      "source": {
+        "label": "Wikipédia : Jackie Chan",
+        "url": "https://fr.wikipedia.org/wiki/Jackie_Chan"
+      }
+    },
+    {
+      "id": "russell-crowe",
+      "name": "Russell Crowe",
+      "year": 1964,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Acteur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Russell Crowe",
+        "url": "https://fr.wikipedia.org/wiki/Russell_Crowe"
+      }
+    },
+    {
+      "id": "gerhard-schroder",
+      "name": "Gerhard Schröder",
+      "year": 1944,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme politique et avocat allemand, chancelier fédéral d'Allemagne de 1998 à 2005 puis homme d'affaires gazières en Russie.",
+      "source": {
+        "label": "Wikipédia : Gerhard Schröder",
+        "url": "https://fr.wikipedia.org/wiki/Gerhard_Schr%C3%B6der"
+      }
+    },
+    {
+      "id": "francis-ford-coppola",
+      "name": "Francis Ford Coppola",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur, producteur et scénariste américain (photographie).",
+      "source": {
+        "label": "Wikipédia : Francis Ford Coppola",
+        "url": "https://fr.wikipedia.org/wiki/Francis_Ford_Coppola"
+      }
+    },
+    {
+      "id": "billie-holiday",
+      "name": "Billie Holiday",
+      "year": 1915,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Billie Holiday",
+        "url": "https://fr.wikipedia.org/wiki/Billie_Holiday"
+      }
+    },
+    {
+      "id": "franck-ribery",
+      "name": "Franck Ribéry",
+      "year": 1983,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Franck Ribéry",
+        "url": "https://fr.wikipedia.org/wiki/Franck_Rib%C3%A9ry"
+      }
+    },
+    {
+      "id": "james-garner",
+      "name": "James Garner",
+      "year": 1928,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : James Garner",
+        "url": "https://fr.wikipedia.org/wiki/James_Garner"
+      }
+    },
+    {
+      "id": "martin-caceres",
+      "name": "Martín Cáceres",
+      "year": 1987,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Martín Cáceres",
+        "url": "https://fr.wikipedia.org/wiki/Mart%C3%ADn_C%C3%A1ceres"
+      }
+    },
+    {
+      "id": "jerry-brown",
+      "name": "Jerry Brown",
+      "year": 1938,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Gouverneur de Californie (photographie ci-contre).",
+      "source": {
+        "label": "Wikipédia : Jerry Brown",
+        "url": "https://fr.wikipedia.org/wiki/Jerry_Brown"
+      }
+    },
+    {
+      "id": "teddy-riner",
+      "name": "Teddy Riner",
+      "year": 1989,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Judoka français dix fois champion du monde et double champion olympique de judo dans la catégorie des plus de 100 kilos.",
+      "source": {
+        "label": "Wikipédia : Teddy Riner",
+        "url": "https://fr.wikipedia.org/wiki/Teddy_Riner"
+      }
+    },
+    {
+      "id": "guillaume-depardieu",
+      "name": "Guillaume Depardieu",
+      "year": 1971,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Guillaume Depardieu",
+        "url": "https://fr.wikipedia.org/wiki/Guillaume_Depardieu"
+      }
+    },
+    {
+      "id": "bernard-lama",
+      "name": "Bernard Lama",
+      "year": 1963,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Footballeur français international champion du monde en 1998, gardien de but puis homme d'affaires en Guyane.",
+      "source": {
+        "label": "Wikipédia : Bernard Lama",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Lama"
+      }
+    },
+    {
+      "id": "david-frost",
+      "name": "David Frost",
+      "year": 1939,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Écrivain, journaliste et présentateur de télévision britannique.",
+      "source": {
+        "label": "Wikipédia : David Frost",
+        "url": "https://fr.wikipedia.org/wiki/David_Frost"
+      }
+    },
+    {
+      "id": "franky-vandendriessche",
+      "name": "Franky Vandendriessche",
+      "year": 1971,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Francky Vandendriessche",
+        "url": "https://fr.wikipedia.org/wiki/Francky_Vandendriessche"
+      }
+    },
+    {
+      "id": "louis-proost",
+      "name": "Louis Proost",
+      "year": 1935,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Louis Proost",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Proost"
+      }
+    }
+  ]
+}

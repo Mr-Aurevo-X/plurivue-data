@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "04-15",
+  "people": [
+    {
+      "id": "kim-il-sung",
+      "name": "Kim Il-sung",
+      "year": 1912,
+      "country": "kp",
+      "domain": "politique",
+      "summary": "Homme d’État nord-coréen, président de la république populaire démocratique de Corée de 1972 à 1994.",
+      "source": {
+        "label": "Wikipédia : Kim Il-sung",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Il-sung"
+      }
+    },
+    {
+      "id": "emma-watson",
+      "name": "Emma Watson",
+      "year": 1990,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Emma Watson",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Watson"
+      }
+    },
+    {
+      "id": "philippe-de-belgique",
+      "name": "Philippe de Belgique",
+      "year": 1960,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Roi des Belges depuis 2013.",
+      "source": {
+        "label": "Wikipédia : Philippe (roi des Belges)",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_(roi_des_Belges)"
+      }
+    },
+    {
+      "id": "emma-thompson",
+      "name": "Emma Thompson",
+      "year": 1959,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice et scénariste britannique.",
+      "source": {
+        "label": "Wikipédia : Emma Thompson",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Thompson"
+      }
+    },
+    {
+      "id": "claudia-cardinale",
+      "name": "Claudia Cardinale",
+      "year": 1938,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice italienne.",
+      "source": {
+        "label": "Wikipédia : Claudia Cardinale",
+        "url": "https://fr.wikipedia.org/wiki/Claudia_Cardinale"
+      }
+    },
+    {
+      "id": "richard-von-weizsacker",
+      "name": "Richard von Weizsäcker",
+      "year": 1920,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme politique allemand.",
+      "source": {
+        "label": "Wikipédia : Richard von Weizsäcker",
+        "url": "https://fr.wikipedia.org/wiki/Richard_von_Weizs%C3%A4cker"
+      }
+    },
+    {
+      "id": "vigdis-finnbogadottir",
+      "name": "Vigdís Finnbogadóttir",
+      "year": 1930,
+      "country": "is",
+      "domain": "politique",
+      "summary": "Femme d'État islandaise, présidente de la république d'Islande de 1980 à 1996, première femme au monde élue au suffrage universel direct à la tête d'un État.",
+      "source": {
+        "label": "Wikipédia : Vigdís Finnbogadóttir",
+        "url": "https://fr.wikipedia.org/wiki/Vigd%C3%ADs_Finnbogad%C3%B3ttir"
+      }
+    },
+    {
+      "id": "nikolaas-tinbergen",
+      "name": "Nikolaas Tinbergen",
+      "year": 1907,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Biologiste et ornithologue néerlandais, prix Nobel.",
+      "source": {
+        "label": "Wikipédia : Nikolaas Tinbergen",
+        "url": "https://fr.wikipedia.org/wiki/Nikolaas_Tinbergen"
+      }
+    },
+    {
+      "id": "maisie-williams",
+      "name": "Maisie Williams",
+      "year": 1997,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Maisie Williams",
+        "url": "https://fr.wikipedia.org/wiki/Maisie_Williams"
+      }
+    },
+    {
+      "id": "seth-rogen",
+      "name": "Seth Rogen",
+      "year": 1982,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur, humoriste, producteur, scénariste et réalisateur canadien.",
+      "source": {
+        "label": "Wikipédia : Seth Rogen",
+        "url": "https://fr.wikipedia.org/wiki/Seth_Rogen"
+      }
+    },
+    {
+      "id": "jeffrey-archer",
+      "name": "Jeffrey Archer",
+      "year": 1940,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Écrivain et homme politique britannique.",
+      "source": {
+        "label": "Wikipédia : Jeffrey Archer",
+        "url": "https://fr.wikipedia.org/wiki/Jeffrey_Archer"
+      }
+    },
+    {
+      "id": "luke-evans",
+      "name": "Luke Evans",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Luke Evans",
+        "url": "https://fr.wikipedia.org/wiki/Luke_Evans"
+      }
+    },
+    {
+      "id": "leander-dendoncker",
+      "name": "Leander Dendoncker",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Leander Dendoncker",
+        "url": "https://fr.wikipedia.org/wiki/Leander_Dendoncker"
+      }
+    },
+    {
+      "id": "soichi-noguchi",
+      "name": "Soichi Noguchi",
+      "year": 1965,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Spationaute japonais.",
+      "source": {
+        "label": "Wikipédia : Soichi Noguchi",
+        "url": "https://fr.wikipedia.org/wiki/Soichi_Noguchi"
+      }
+    },
+    {
+      "id": "steven-defour",
+      "name": "Steven Defour",
+      "year": 1988,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Steven Defour",
+        "url": "https://fr.wikipedia.org/wiki/Steven_Defour"
+      }
+    }
+  ]
+}

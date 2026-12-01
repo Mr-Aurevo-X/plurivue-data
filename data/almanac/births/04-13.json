@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "04-13",
+  "people": [
+    {
+      "id": "samuel-beckett",
+      "name": "Samuel Beckett",
+      "year": 1906,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, poète et dramaturge irlandais d'expressions anglaise et française, prix Nobel de littérature 1969.",
+      "source": {
+        "label": "Wikipédia : Samuel Beckett",
+        "url": "https://fr.wikipedia.org/wiki/Samuel_Beckett"
+      }
+    },
+    {
+      "id": "garry-kasparov",
+      "name": "Garry Kasparov",
+      "year": 1963,
+      "country": "hr",
+      "domain": "societe",
+      "summary": "Joueur et champion d'échecs russo-azéri devenu militant pro-démocratie et anti-poutinien.",
+      "source": {
+        "label": "Wikipédia : Garry Kasparov",
+        "url": "https://fr.wikipedia.org/wiki/Garry_Kasparov"
+      }
+    },
+    {
+      "id": "seamus-heaney",
+      "name": "Seamus Heaney",
+      "year": 1939,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Poète irlandais, prix Nobel de littérature 1995.",
+      "source": {
+        "label": "Wikipédia : Seamus Heaney",
+        "url": "https://fr.wikipedia.org/wiki/Seamus_Heaney"
+      }
+    },
+    {
+      "id": "julius-nyerere",
+      "name": "Julius Nyerere",
+      "year": 1922,
+      "country": "tz",
+      "domain": "politique",
+      "summary": "Homme politique tanzanien.",
+      "source": {
+        "label": "Wikipédia : Julius Nyerere",
+        "url": "https://fr.wikipedia.org/wiki/Julius_Nyerere"
+      }
+    },
+    {
+      "id": "jacques-lacan",
+      "name": "Jacques Lacan",
+      "year": 1901,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Psychiatre et psychanalyste français.",
+      "source": {
+        "label": "Wikipédia : Jacques Lacan",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Lacan"
+      }
+    },
+    {
+      "id": "carles-puyol",
+      "name": "Carles Puyol",
+      "year": 1978,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur catalan du FC Barcelone.",
+      "source": {
+        "label": "Wikipédia : Carles Puyol",
+        "url": "https://fr.wikipedia.org/wiki/Carles_Puyol"
+      }
+    },
+    {
+      "id": "claudio-bravo",
+      "name": "Claudio Bravo",
+      "year": 1983,
+      "country": "cl",
+      "domain": "sport",
+      "summary": "Footballeur chilien.",
+      "source": {
+        "label": "Wikipédia : Claudio Bravo (football, 1983)",
+        "url": "https://fr.wikipedia.org/wiki/Claudio_Bravo_(football,_1983)"
+      }
+    },
+    {
+      "id": "rudi-voller",
+      "name": "Rudi Völler",
+      "year": 1960,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Rudi Völler",
+        "url": "https://fr.wikipedia.org/wiki/Rudi_V%C3%B6ller"
+      }
+    },
+    {
+      "id": "brigitte-macron",
+      "name": "Brigitte Macron",
+      "year": 1953,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Brigitte Macron née Trogneux, enseignante française, épouse du président de la République française Emmanuel Macron.",
+      "source": {
+        "label": "Wikipédia : Brigitte Macron",
+        "url": "https://fr.wikipedia.org/wiki/Brigitte_Macron"
+      }
+    },
+    {
+      "id": "ron-perlman",
+      "name": "Ron Perlman",
+      "year": 1950,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Ron Perlman",
+        "url": "https://fr.wikipedia.org/wiki/Ron_Perlman"
+      }
+    },
+    {
+      "id": "anders-lindegaard",
+      "name": "Anders Lindegaard",
+      "year": 1984,
+      "country": "dk",
+      "domain": "sport",
+      "summary": "Footballeur danois.",
+      "source": {
+        "label": "Wikipédia : Anders Lindegaard",
+        "url": "https://fr.wikipedia.org/wiki/Anders_Lindegaard"
+      }
+    },
+    {
+      "id": "stanley-donen",
+      "name": "Stanley Donen",
+      "year": 1924,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Stanley Donen",
+        "url": "https://fr.wikipedia.org/wiki/Stanley_Donen"
+      }
+    },
+    {
+      "id": "paul-sorvino",
+      "name": "Paul Sorvino",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Paul Sorvino",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Sorvino"
+      }
+    },
+    {
+      "id": "albert-heremans",
+      "name": "Albert Heremans",
+      "year": 1906,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Albert Heremans",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Heremans"
+      }
+    },
+    {
+      "id": "jonathan-legear",
+      "name": "Jonathan Legear",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jonathan Legear",
+        "url": "https://fr.wikipedia.org/wiki/Jonathan_Legear"
+      }
+    }
+  ]
+}

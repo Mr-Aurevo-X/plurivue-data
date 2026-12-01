@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "04-02",
+  "people": [
+    {
+      "id": "alec-guinness",
+      "name": "Alec Guinness",
+      "year": 1914,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Alec Guinness",
+        "url": "https://fr.wikipedia.org/wiki/Alec_Guinness"
+      }
+    },
+    {
+      "id": "marvin-gaye",
+      "name": "Marvin Gaye",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Marvin Gaye",
+        "url": "https://fr.wikipedia.org/wiki/Marvin_Gaye"
+      }
+    },
+    {
+      "id": "michael-fassbender",
+      "name": "Michael Fassbender",
+      "year": 1977,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Acteur germano-irlandais.",
+      "source": {
+        "label": "Wikipédia : Michael Fassbender",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Fassbender"
+      }
+    },
+    {
+      "id": "serge-gainsbourg",
+      "name": "Serge Gainsbourg",
+      "year": 1928,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète, réalisateur, acteur et écrivain français.",
+      "source": {
+        "label": "Wikipédia : Serge Gainsbourg",
+        "url": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg"
+      }
+    },
+    {
+      "id": "ibrahim-afellay",
+      "name": "Ibrahim Afellay",
+      "year": 1986,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Ibrahim Afellay",
+        "url": "https://fr.wikipedia.org/wiki/Ibrahim_Afellay"
+      }
+    },
+    {
+      "id": "miralem-pjanic",
+      "name": "Miralem Pjanić",
+      "year": 1990,
+      "country": "ba",
+      "domain": "sport",
+      "summary": "Footballeur bosnien.",
+      "source": {
+        "label": "Wikipédia : Miralem Pjanić",
+        "url": "https://fr.wikipedia.org/wiki/Miralem_Pjani%C4%87"
+      }
+    },
+    {
+      "id": "andre-onana",
+      "name": "André Onana",
+      "year": 1996,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur camerounais.",
+      "source": {
+        "label": "Wikipédia : André Onana",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Onana"
+      }
+    },
+    {
+      "id": "david-ferrer",
+      "name": "David Ferrer",
+      "year": 1982,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Joueur de tennis espagnol.",
+      "source": {
+        "label": "Wikipédia : David Ferrer",
+        "url": "https://fr.wikipedia.org/wiki/David_Ferrer"
+      }
+    },
+    {
+      "id": "linda-hunt",
+      "name": "Linda Hunt",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Linda Hunt",
+        "url": "https://fr.wikipedia.org/wiki/Linda_Hunt"
+      }
+    },
+    {
+      "id": "emma-myers",
+      "name": "Emma Myers",
+      "year": 2002,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Emma Myers",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Myers"
+      }
+    },
+    {
+      "id": "rodney-king",
+      "name": "Rodney King",
+      "year": 1965,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Citoyen afro-américain victime de violences policières en 1991.",
+      "source": {
+        "label": "Wikipédia : Rodney King",
+        "url": "https://fr.wikipedia.org/wiki/Rodney_King"
+      }
+    },
+    {
+      "id": "angel-moya",
+      "name": "Ángel Moyá",
+      "year": 1984,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Ángel Moyá",
+        "url": "https://fr.wikipedia.org/wiki/%C3%81ngel_Moy%C3%A1"
+      }
+    },
+    {
+      "id": "bjorg-lambrecht",
+      "name": "Bjorg Lambrecht",
+      "year": 1997,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Bjorg Lambrecht",
+        "url": "https://fr.wikipedia.org/wiki/Bjorg_Lambrecht"
+      }
+    }
+  ]
+}

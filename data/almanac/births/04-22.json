@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "04-22",
+  "people": [
+    {
+      "id": "jack-nicholson",
+      "name": "Jack Nicholson",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jack Nicholson",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Nicholson"
+      }
+    },
+    {
+      "id": "robert-oppenheimer",
+      "name": "Robert Oppenheimer",
+      "year": 1904,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Robert Oppenheimer",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Oppenheimer"
+      }
+    },
+    {
+      "id": "donald-tusk",
+      "name": "Donald Tusk",
+      "year": 1957,
+      "country": "pl",
+      "domain": "politique",
+      "summary": "Homme politique polonais et européen, président du Conseil européen de 2014 à 2019.",
+      "source": {
+        "label": "Wikipédia : Donald Tusk",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Tusk"
+      }
+    },
+    {
+      "id": "rita-levi-montalcini",
+      "name": "Rita Levi-Montalcini",
+      "year": 1909,
+      "country": "it",
+      "domain": "science",
+      "summary": "Neurologue italienne.",
+      "source": {
+        "label": "Wikipédia : Rita Levi-Montalcini",
+        "url": "https://fr.wikipedia.org/wiki/Rita_Levi-Montalcini"
+      }
+    },
+    {
+      "id": "kaka",
+      "name": "Kaká",
+      "year": 1982,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Kaká",
+        "url": "https://fr.wikipedia.org/wiki/Kak%C3%A1"
+      }
+    },
+    {
+      "id": "amber-heard",
+      "name": "Amber Heard",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Amber Heard",
+        "url": "https://fr.wikipedia.org/wiki/Amber_Heard"
+      }
+    },
+    {
+      "id": "david-luiz",
+      "name": "David Luiz",
+      "year": 1987,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : David Luiz",
+        "url": "https://fr.wikipedia.org/wiki/David_Luiz"
+      }
+    },
+    {
+      "id": "john-obi-mikel",
+      "name": "John Obi Mikel",
+      "year": 1987,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeur nigérian.",
+      "source": {
+        "label": "Wikipédia : John Obi Mikel",
+        "url": "https://fr.wikipedia.org/wiki/John_Obi_Mikel"
+      }
+    },
+    {
+      "id": "mark-van-bommel",
+      "name": "Mark van Bommel",
+      "year": 1977,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Mark van Bommel",
+        "url": "https://fr.wikipedia.org/wiki/Mark_van_Bommel"
+      }
+    },
+    {
+      "id": "yehudi-menuhin",
+      "name": "Yehudi Menuhin",
+      "year": 1916,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Violoniste, altiste et chef d'orchestre américain.",
+      "source": {
+        "label": "Wikipédia : Yehudi Menuhin",
+        "url": "https://fr.wikipedia.org/wiki/Yehudi_Menuhin"
+      }
+    },
+    {
+      "id": "jeffrey-dean-morgan",
+      "name": "Jeffrey Dean Morgan",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jeffrey Dean Morgan",
+        "url": "https://fr.wikipedia.org/wiki/Jeffrey_Dean_Morgan"
+      }
+    },
+    {
+      "id": "mart-laar",
+      "name": "Mart Laar",
+      "year": 1960,
+      "country": "ee",
+      "domain": "politique",
+      "summary": "Homme politique estonien.",
+      "source": {
+        "label": "Wikipédia : Mart Laar",
+        "url": "https://fr.wikipedia.org/wiki/Mart_Laar"
+      }
+    },
+    {
+      "id": "kathleen-ferrier",
+      "name": "Kathleen Ferrier",
+      "year": 1912,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Contralto anglaise.",
+      "source": {
+        "label": "Wikipédia : Kathleen Ferrier",
+        "url": "https://fr.wikipedia.org/wiki/Kathleen_Ferrier"
+      }
+    },
+    {
+      "id": "sabine-appelmans",
+      "name": "Sabine Appelmans",
+      "year": 1972,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Sabine Appelmans",
+        "url": "https://fr.wikipedia.org/wiki/Sabine_Appelmans"
+      }
+    },
+    {
+      "id": "jacques-duquesne",
+      "name": "Jacques Duquesne",
+      "year": 1940,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge (1940-2023).",
+      "source": {
+        "label": "Wikipédia : Jacques Duquesne (football)",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Duquesne_(football)"
+      }
+    }
+  ]
+}

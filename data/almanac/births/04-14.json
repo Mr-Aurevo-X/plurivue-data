@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "month_day": "04-14",
+  "people": [
+    {
+      "id": "adrien-brody",
+      "name": "Adrien Brody",
+      "year": 1973,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Adrien Brody",
+        "url": "https://fr.wikipedia.org/wiki/Adrien_Brody"
+      }
+    },
+    {
+      "id": "julie-christie",
+      "name": "Julie Christie",
+      "year": 1940,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Julie Christie",
+        "url": "https://fr.wikipedia.org/wiki/Julie_Christie"
+      }
+    },
+    {
+      "id": "sarah-michelle-gellar",
+      "name": "Sarah Michelle Gellar",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sarah Michelle Gellar",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Michelle_Gellar"
+      }
+    },
+    {
+      "id": "rod-steiger",
+      "name": "Rod Steiger",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Rod Steiger",
+        "url": "https://fr.wikipedia.org/wiki/Rod_Steiger"
+      }
+    },
+    {
+      "id": "francois-duvalier",
+      "name": "François Duvalier",
+      "year": 1907,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Président d'Haïti.",
+      "source": {
+        "label": "Wikipédia : François Duvalier",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Duvalier"
+      }
+    },
+    {
+      "id": "abigail-breslin",
+      "name": "Abigail Breslin",
+      "year": 1996,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Abigail Breslin",
+        "url": "https://fr.wikipedia.org/wiki/Abigail_Breslin"
+      }
+    },
+    {
+      "id": "john-gielgud",
+      "name": "John Gielgud",
+      "year": 1904,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : John Gielgud",
+        "url": "https://fr.wikipedia.org/wiki/John_Gielgud"
+      }
+    },
+    {
+      "id": "martin-montoya",
+      "name": "Martín Montoya",
+      "year": 1991,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Martín Montoya",
+        "url": "https://fr.wikipedia.org/wiki/Mart%C3%ADn_Montoya"
+      }
+    },
+    {
+      "id": "yukihiro-matsumoto",
+      "name": "Yukihiro Matsumoto",
+      "year": 1965,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Informaticien japonais concepteur du langage de programmation Ruby.",
+      "source": {
+        "label": "Wikipédia : Yukihiro Matsumoto",
+        "url": "https://fr.wikipedia.org/wiki/Yukihiro_Matsumoto"
+      }
+    },
+    {
+      "id": "johan-devrindt",
+      "name": "Johan Devrindt",
+      "year": 1944,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Johan Devrindt",
+        "url": "https://fr.wikipedia.org/wiki/Johan_Devrindt"
+      }
+    }
+  ]
+}

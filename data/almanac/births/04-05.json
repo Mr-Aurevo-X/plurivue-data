@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "04-05",
+  "people": [
+    {
+      "id": "bette-davis",
+      "name": "Bette Davis",
+      "year": 1908,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Bette Davis",
+        "url": "https://fr.wikipedia.org/wiki/Bette_Davis"
+      }
+    },
+    {
+      "id": "gregory-peck",
+      "name": "Gregory Peck",
+      "year": 1916,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Gregory Peck",
+        "url": "https://fr.wikipedia.org/wiki/Gregory_Peck"
+      }
+    },
+    {
+      "id": "colin-powell",
+      "name": "Colin Powell",
+      "year": 1937,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Colin Powell",
+        "url": "https://fr.wikipedia.org/wiki/Colin_Powell"
+      }
+    },
+    {
+      "id": "spencer-tracy",
+      "name": "Spencer Tracy",
+      "year": 1900,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Spencer Tracy",
+        "url": "https://fr.wikipedia.org/wiki/Spencer_Tracy"
+      }
+    },
+    {
+      "id": "agnetha-faltskog",
+      "name": "Agnetha Fältskog",
+      "year": 1950,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Chanteuse suédoise du groupe ABBA.",
+      "source": {
+        "label": "Wikipédia : Agnetha Fältskog",
+        "url": "https://fr.wikipedia.org/wiki/Agnetha_F%C3%A4ltskog"
+      }
+    },
+    {
+      "id": "herbert-von-karajan",
+      "name": "Herbert von Karajan",
+      "year": 1908,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Chef d'orchestre autrichien.",
+      "source": {
+        "label": "Wikipédia : Herbert von Karajan",
+        "url": "https://fr.wikipedia.org/wiki/Herbert_von_Karajan"
+      }
+    },
+    {
+      "id": "ravindra-prabhat",
+      "name": "Ravindra Prabhat",
+      "year": 1969,
+      "country": "in",
+      "domain": "science",
+      "summary": "Poète, chercheur, journaliste, romancier et écrivain hindi.",
+      "source": {
+        "label": "Wikipédia : Ravindra Prabhat",
+        "url": "https://fr.wikipedia.org/wiki/Ravindra_Prabhat"
+      }
+    },
+    {
+      "id": "thomas-hitzlsperger",
+      "name": "Thomas Hitzlsperger",
+      "year": 1982,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur international allemand.",
+      "source": {
+        "label": "Wikipédia : Thomas Hitzlsperger",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Hitzlsperger"
+      }
+    },
+    {
+      "id": "daniel-schneidermann",
+      "name": "Daniel Schneidermann",
+      "year": 1958,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Journaliste français.",
+      "source": {
+        "label": "Wikipédia : Daniel Schneidermann",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Schneidermann"
+      }
+    },
+    {
+      "id": "hugo-claus",
+      "name": "Hugo Claus",
+      "year": 1929,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Romancier, poète, dramaturge, scénariste et réalisateur belge.",
+      "source": {
+        "label": "Wikipédia : Hugo Claus",
+        "url": "https://fr.wikipedia.org/wiki/Hugo_Claus"
+      }
+    },
+    {
+      "id": "pascal-couchepin",
+      "name": "Pascal Couchepin",
+      "year": 1942,
+      "country": "ch",
+      "domain": "politique",
+      "summary": "Homme politique suisse.",
+      "source": {
+        "label": "Wikipédia : Pascal Couchepin",
+        "url": "https://fr.wikipedia.org/wiki/Pascal_Couchepin"
+      }
+    },
+    {
+      "id": "jean-louis-tauran",
+      "name": "Jean-Louis Tauran",
+      "year": 1943,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Prélat français.",
+      "source": {
+        "label": "Wikipédia : Jean-Louis Tauran",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Louis_Tauran"
+      }
+    },
+    {
+      "id": "willy-planckaert",
+      "name": "Willy Planckaert",
+      "year": 1944,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Willy Planckaert",
+        "url": "https://fr.wikipedia.org/wiki/Willy_Planckaert"
+      }
+    },
+    {
+      "id": "kristof-vandewalle",
+      "name": "Kristof Vandewalle",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Kristof Vandewalle",
+        "url": "https://fr.wikipedia.org/wiki/Kristof_Vandewalle"
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "month_day": "04-24",
+  "people": [
+    {
+      "id": "barbra-streisand",
+      "name": "Barbra Streisand",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Barbra Streisand en 1962.",
+      "source": {
+        "label": "Wikipédia : Barbra Streisand",
+        "url": "https://fr.wikipedia.org/wiki/Barbra_Streisand"
+      }
+    },
+    {
+      "id": "shirley-maclaine",
+      "name": "Shirley MacLaine",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Shirley MacLaine",
+        "url": "https://fr.wikipedia.org/wiki/Shirley_MacLaine"
+      }
+    },
+    {
+      "id": "kelly-clarkson",
+      "name": "Kelly Clarkson",
+      "year": 1982,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Kelly Clarkson",
+        "url": "https://fr.wikipedia.org/wiki/Kelly_Clarkson"
+      }
+    },
+    {
+      "id": "jan-vertonghen",
+      "name": "Jan Vertonghen",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de football belge.",
+      "source": {
+        "label": "Wikipédia : Jan Vertonghen",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Vertonghen"
+      }
+    },
+    {
+      "id": "djimon-hounsou",
+      "name": "Djimon Hounsou",
+      "year": 1964,
+      "country": "bj",
+      "domain": "culture",
+      "summary": "Acteur béninois.",
+      "source": {
+        "label": "Wikipédia : Djimon Hounsou",
+        "url": "https://fr.wikipedia.org/wiki/Djimon_Hounsou"
+      }
+    },
+    {
+      "id": "jozef-gos-awski",
+      "name": "Józef Gosławski",
+      "year": 1908,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Sculpteur et médailleur polonais.",
+      "source": {
+        "label": "Wikipédia : Józef Gosławski",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%B3zef_Gos%C5%82awski"
+      }
+    },
+    {
+      "id": "jean-paul-gaultier",
+      "name": "Jean-Paul Gaultier",
+      "year": 1952,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Couturier français.",
+      "source": {
+        "label": "Wikipédia : Jean-Paul Gaultier",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Gaultier"
+      }
+    },
+    {
+      "id": "jose-sarney",
+      "name": "José Sarney",
+      "year": 1930,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Homme d'État brésilien, vice-président puis président de la République.",
+      "source": {
+        "label": "Wikipédia : José Sarney",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Sarney"
+      }
+    },
+    {
+      "id": "larry-tesler",
+      "name": "Larry Tesler",
+      "year": 1945,
+      "country": "us",
+      "domain": "science",
+      "summary": "Informaticien américain spécialiste des interactions homme-machine, notamment connu pour être le créateur du copier-coller.",
+      "source": {
+        "label": "Wikipédia : Larry Tesler",
+        "url": "https://fr.wikipedia.org/wiki/Larry_Tesler"
+      }
+    }
+  ]
+}
