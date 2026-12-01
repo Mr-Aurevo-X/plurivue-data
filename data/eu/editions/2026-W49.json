@@ -8,15 +8,15 @@
   },
   "country": "eu",
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T12:00:00+01:00",
+  "generated_at": "2026-12-01T23:20:00+01:00",
   "sample": false,
   "language": "fr",
-  "title": "Union européenne — semaine du 30 novembre au 6 décembre 2026 (état au 1er décembre)",
+  "title": "Union européenne — semaine du 30 novembre au 6 décembre 2026 (état au soir du 1er décembre)",
   "title_i18n": {
-    "nl": "Europese Unie — week van 30 november tot 6 december 2026 (stand op 1 december)",
-    "en": "European Union — week of 30 November to 6 December 2026 (as of 1 December)"
+    "nl": "Europese Unie — week van 30 november tot 6 december 2026 (stand op de avond van 1 december)",
+    "en": "European Union — week of 30 November to 6 December 2026 (as of the evening of 1 December)"
   },
-  "sources_note": "Édition hebdomadaire en cours (semaine du 30 novembre au 6 décembre 2026), état au mardi 1er décembre à midi. Les dossiers encore ouverts de la semaine précédente (budget 2028-2034, prêt à l'Ukraine, succession à la BCE, méthane, Quantum Act, procédure de déficit excessif) sont repris tels quels. Le site du Conseil de l'UE (consilium.europa.eu) refuse les requêtes automatisées : ses liens ont été vérifiés via l'index de recherche, pas par une requête directe.",
+  "sources_note": "Édition hebdomadaire en cours (semaine du 30 novembre au 6 décembre 2026), mise à jour le mardi 1er décembre au soir, heure de Bruxelles. Les sujets déjà en ligne sont conservés. S'y ajoutent les faits du jour : accord provisoire sur le MACF, plateforme logement, avis Schengen sur Chypre, Global Gateway télécoms, évaluation préliminaire du paiement espagnol du plan de relance, avances du Fonds de solidarité, accords PNR, application de voyage numérique et aide à Haïti. Le site du Conseil refuse les requêtes automatisées : ses communiqués du 1er décembre ont été lus via l'index de recherche. Les promesses citent les orientations du 18 juillet 2024 et le programme de travail 2027 du 4 novembre 2026, aux pages lues dans les PDF.",
   "sources": [
     {
       "id": "consilium",
@@ -265,6 +265,84 @@
       "outlet": "CNBC",
       "language": "en",
       "url": "https://www.cnbc.com/"
+    },
+    {
+      "id": "cna",
+      "outlet": "Cyprus News Agency",
+      "language": "en",
+      "url": "https://www.cna.org.cy/en/press_releases/article/11286397/press-release-european-commission"
+    },
+    {
+      "id": "aef",
+      "outlet": "AEF Info",
+      "language": "fr",
+      "url": "https://www.aefinfo.fr/"
+    },
+    {
+      "id": "rep-lu",
+      "outlet": "Représentation de la Commission au Luxembourg",
+      "language": "en",
+      "url": "https://luxembourg.representation.ec.europa.eu/"
+    },
+    {
+      "id": "housing-ec",
+      "outlet": "Commission européenne — logement",
+      "language": "en",
+      "url": "https://housing.ec.europa.eu/"
+    },
+    {
+      "id": "doc1848",
+      "outlet": "1848.nl",
+      "language": "en",
+      "url": "https://app.1848.nl/"
+    },
+    {
+      "id": "dg-home",
+      "outlet": "Commission — migration et affaires intérieures",
+      "language": "en",
+      "url": "https://home-affairs.ec.europa.eu/"
+    },
+    {
+      "id": "eib",
+      "outlet": "Banque européenne d'investissement",
+      "language": "en",
+      "url": "https://www.eib.org/"
+    },
+    {
+      "id": "dg-mena",
+      "outlet": "Commission — Moyen-Orient, Afrique du Nord et Golfe",
+      "language": "en",
+      "url": "https://north-africa-middle-east-gulf.ec.europa.eu/"
+    },
+    {
+      "id": "efe",
+      "outlet": "EFE",
+      "language": "es",
+      "url": "https://efe.com/"
+    },
+    {
+      "id": "telex",
+      "outlet": "Telex",
+      "language": "en",
+      "url": "https://telex.hu/"
+    },
+    {
+      "id": "europapress",
+      "outlet": "Europa Press",
+      "language": "es",
+      "url": "https://www.europapress.es/"
+    },
+    {
+      "id": "hacienda-es",
+      "outlet": "Ministère espagnol des finances",
+      "language": "es",
+      "url": "https://www.hacienda.gob.es/"
+    },
+    {
+      "id": "echo",
+      "outlet": "Commission — aide humanitaire (ECHO)",
+      "language": "en",
+      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/"
     }
   ],
   "stories": [
@@ -1562,6 +1640,443 @@
         }
       ],
       "verification": "single_source"
+    },
+    {
+      "id": "macf-accord-provisoire-produits-aval",
+      "category": "climat-energie",
+      "region": "europe",
+      "importance": "important",
+      "title": "MACF : accord provisoire pour couvrir 417 produits en aval dès 2028",
+      "summary": "Le Conseil et le Parlement sont parvenus le 1er décembre 2026 à un accord politique provisoire pour renforcer le mécanisme d'ajustement carbone aux frontières. Le Conseil indique que 417 produits en aval seraient couverts à partir du 1er janvier 2028, et que les ventes à distance de marchandises déjà dans le champ donneraient lieu à des certificats dès le 1er juillet 2028. La Commission rappelle que sa proposition date du 17 décembre 2025 et que le texte doit encore être adopté : il entrerait en vigueur vingt jours après le Journal officiel. AEF info confirme l'accord et le chiffre de 417 produits.",
+      "summary_simple": "L'Union a un accord politique, pas encore une loi, pour élargir sa taxe carbone aux frontières à 417 produits fabriqués avec beaucoup d'acier ou d'aluminium. Rien n'entre en vigueur tant que le Parlement et le Conseil n'ont pas adopté le texte.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Accord politique provisoire Conseil-Parlement le 1er décembre 2026 sur le renforcement du MACF.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "417 produits en aval entreraient dans le champ le 1er janvier 2028, selon le Conseil.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La Commission date sa proposition d'élargissement du 17 décembre 2025 et dit que l'adoption formelle reste à faire.",
+          "source_id": "cna",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "cna",
+          "outlet": "Cyprus News Agency",
+          "language": "en",
+          "url": "https://www.cna.org.cy/en/press_releases/article/11286397/press-release-european-commission",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "aef",
+          "outlet": "AEF Info",
+          "language": "fr",
+          "url": "https://www.aefinfo.fr/depeche/760548-accord-en-trilogue-sur-lelargissement-substantiel-du-mecanisme-dajustement-carbone-aux-frontieres",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "plateforme-logement-abordable",
+      "category": "economie-bce",
+      "region": "europe",
+      "importance": "important",
+      "title": "Logement : la Commission lance une plateforme européenne d'investissement",
+      "summary": "La Commission a lancé le 1er décembre 2026 la plateforme paneuropéenne d'investissement pour le logement abordable et durable, avec le groupe BEI, la BERD, la Banque de développement du Conseil de l'Europe et des banques publiques. Elle évalue le manque d'investissement à environ 150 milliards d'euros par an et dit avoir mobilisé au moins 47 milliards depuis 2021. La France et la Tchéquie ont ouvert un pôle national. Ursula von der Leyen a dit qu'un logement décent n'est pas un privilège. Le plan européen, dont cette plateforme est un livrable, a été présenté en décembre 2025.",
+      "summary_simple": "L'Union veut regrouper des banques publiques et des projets pour construire davantage de logements abordables. Ce n'est pas un chèque unique : c'est une plateforme pour orienter des financements déjà existants.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Lancement le 1er décembre 2026 de la plateforme paneuropéenne d'investissement pour le logement abordable et durable.",
+          "source_id": "rep-lu",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "La Commission évalue le déficit annuel d'investissement dans le logement à environ 150 milliards d'euros.",
+          "source_id": "housing-ec",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Ursula von der Leyen : pour les Européens, un logement est un droit, pas un privilège.",
+          "source_id": "doc1848",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rep-lu",
+          "outlet": "Représentation de la Commission au Luxembourg",
+          "language": "en",
+          "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "housing-ec",
+          "outlet": "Commission européenne — logement",
+          "language": "en",
+          "url": "https://housing.ec.europa.eu/pan-european-housing-investment-platform_en",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "doc1848",
+          "outlet": "1848.nl",
+          "language": "en",
+          "url": "https://app.1848.nl/document/item/583376",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "chypre-prete-schengen",
+      "category": "migration",
+      "region": "europe",
+      "importance": "important",
+      "title": "Schengen : la Commission juge Chypre prête, la décision revient au Conseil",
+      "summary": "Le 1er décembre 2026, la Commission a conclu que Chypre remplit les conditions d'une participation complète à Schengen. Elle écrit que Chypre a mis en œuvre les 120 recommandations du Conseil issues des évaluations de 2019-2023, et qu'elle a proposé en octobre 2026 de clôturer les plans d'action. Le Conseil doit encore décider à l'unanimité, après consultation du Parlement. La Commission propose aussi une équivalence des contrôles sur la ligne verte, qu'elle ne tient pas pour une frontière extérieure. Euronews confirme que le dernier mot appartient au Conseil.",
+      "summary_simple": "La Commission dit que Chypre est techniquement prête à entrer dans Schengen. Les États déjà membres doivent encore voter, tous d'accord, avant toute levée des contrôles.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le 1er décembre 2026, la Commission conclut que Chypre remplit les conditions d'une intégration complète à Schengen.",
+          "source_id": "dg-home",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Chypre a mis en œuvre les 120 recommandations du Conseil issues de sa première évaluation.",
+          "source_id": "dg-home",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La décision finale appartient au Conseil, à l'unanimité, après consultation du Parlement européen.",
+          "source_id": "euronews",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dg-home",
+          "outlet": "Commission — migration et affaires intérieures",
+          "language": "en",
+          "url": "https://home-affairs.ec.europa.eu/news/commission-concludes-cyprus-ready-fully-integrate-schengen-area-2026-12-01_en",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "euronews",
+          "outlet": "Euronews",
+          "language": "en",
+          "url": "https://www.euronews.com/2026/12/01/eu-commission-gives-cyprus-green-light-to-join-schengen-area",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "global-gateway-telecoms-afrique",
+      "category": "relations-exterieures",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Global Gateway : 433 millions d'euros pour des réseaux télécoms dans cinq pays africains",
+      "summary": "La Commission et la Banque européenne d'investissement annoncent 433 millions d'euros pour des réseaux mobiles et fixes en Égypte, en Éthiopie, au Mozambique, en Afrique du Sud et en Tanzanie. Le paquet comprend un prêt de 350 millions de la BEI et une subvention de 83 millions. Les deux institutions le présentent comme le plus gros investissement télécoms de l'Union en Afrique au titre de Global Gateway, via Vodafone, avec des équipements d'Ericsson et de Nokia. Plus de 65 millions de clients sont visés. La subvention vise surtout les zones rurales.",
+      "summary_simple": "L'Union et sa banque financent des antennes et de la fibre dans cinq pays africains. Ce n'est pas une aide budgétaire aux États : le projet passe par un opérateur, Vodafone.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Paquet de 433 millions d'euros : 350 millions de prêt BEI et 83 millions de subvention de la Commission.",
+          "source_id": "eib",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Réseaux concernés : Égypte, Éthiopie, Mozambique, Afrique du Sud et Tanzanie, via Vodafone.",
+          "source_id": "dg-mena",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dg-mena",
+          "outlet": "Commission — Moyen-Orient, Afrique du Nord et Golfe",
+          "language": "en",
+          "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/commission-and-eib-announce-largest-global-gateway-investment-africas-telecommunications-sector-2026-12-01_en",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "eib",
+          "outlet": "Banque européenne d'investissement",
+          "language": "en",
+          "url": "https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "espagne-frr-evaluation-preliminaire",
+      "category": "economie-bce",
+      "region": "europe",
+      "importance": "important",
+      "title": "Plan de relance : évaluation préliminaire partielle du dernier paiement espagnol",
+      "summary": "La Commission a annoncé le 1er décembre 2026 un feu vert partiel, donné la veille, à la dernière demande de paiement de l'Espagne au titre de la facilité pour la reprise, soit 25,9 milliards d'euros. Elle retient 93 jalons sur 97 et 48 cibles sur 51. L'annexe du 30 novembre, envoyée au Comité économique et financier, parle d'une évaluation préliminaire positive pour 141 éléments sur 148. Sept ne sont pas pleinement remplis, dont la transition verte, la santé, la justice et Next Tech. Une réduction de 627 millions, après la suspension du 7 juillet 2025, est confirmée. Ce n'est pas encore un versement.",
+      "summary_simple": "Bruxelles a examiné la dernière demande espagnole de plan de relance, sans la payer encore. Une partie des objectifs n'est pas validée, et 627 millions déjà liés à une suspension sont retirés.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Demande espagnole de 25,9 milliards d'euros : 93 jalons sur 97 et 48 cibles sur 51 sont jugés satisfaits.",
+          "source_id": "cna",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "L'annexe du 30 novembre 2026 qualifie le résultat d'évaluation préliminaire positive, transmise au Comité économique et financier.",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Réduction confirmée de 627 millions d'euros après la suspension du 7 juillet 2025.",
+          "source_id": "brusselstimes",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cna",
+          "outlet": "Cyprus News Agency",
+          "language": "en",
+          "url": "https://www.cna.org.cy/en/press_releases/article/11286397/press-release-european-commission",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://reforms-investments.ec.europa.eu/document/download/67c25484-6513-4a42-88f3-bfa7ce510f16_en?filename=C_2026_8873_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf",
+          "published_at": "2026-11-30"
+        },
+        {
+          "outlet_id": "brusselstimes",
+          "outlet": "The Brussels Times",
+          "language": "en",
+          "url": "https://www.brusselstimes.com/eu-affairs/2431637/spains-e25-9b-recovery-request-approved-by-eu-but-e627m-cut-for-reversals/",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "fse-avances-espagne-hongrie",
+      "category": "climat-energie",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Fonds de solidarité : avances de 22,2 millions à l'Espagne et de 6 millions à la Hongrie",
+      "summary": "La Commission a approuvé des avances du Fonds de solidarité : 22,2 millions d'euros pour l'Espagne et 6 millions pour la Hongrie, après l'été 2026. Elle décrit en Espagne deux vagues de chaleur et des incendies ; en Hongrie, une sécheresse parmi les plus chaudes depuis 1901. Le fonds peut financer des infrastructures essentielles, l'hébergement d'urgence et le nettoyage. Le montant complet sera soumis au Parlement et au Conseil. EFE et Telex reprennent ces avances et écrivent que le solde, s'il est voté, dépendrait du budget 2027.",
+      "summary_simple": "L'Union verse une avance, pas encore l'aide définitive, après les incendies en Espagne et la sécheresse en Hongrie. Le montant final doit encore passer par le Parlement et le Conseil.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Avances approuvées : 22,2 millions d'euros pour l'Espagne et 6 millions pour la Hongrie.",
+          "source_id": "cna",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Les avances couvrent des coûts urgents après les incendies de l'été 2026 en Espagne et la sécheresse en Hongrie.",
+          "source_id": "efe",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cna",
+          "outlet": "Cyprus News Agency",
+          "language": "en",
+          "url": "https://www.cna.org.cy/en/press_releases/article/11286397/press-release-european-commission",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "efe",
+          "outlet": "EFE",
+          "language": "es",
+          "url": "https://efe.com/euro-efe/2026-12-01/ue-incendios-forestales-espana/",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "telex",
+          "outlet": "Telex",
+          "language": "en",
+          "url": "https://telex.hu/english/2026/12/01/hungary-may-receive-eur6-million-from-eusf-for-drought-relief",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "pnr-islande-suisse-entree-en-vigueur",
+      "category": "migration",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Données passagers : les accords avec l'Islande et la Suisse entrent en vigueur",
+      "summary": "Les accords de l'Union avec l'Islande et la Suisse sur les dossiers passagers sont entrés en vigueur le 1er décembre 2026. Les compagnies qui relient ces pays aux États membres peuvent transmettre les données de réservation et d'enregistrement. La Commission y voit un outil contre le terrorisme et la criminalité grave, avec des garanties de protection des données. L'accord islandais a été signé le 14 octobre 2025, l'accord suisse le 5 mars 2026, après consentement du Parlement, décision du Conseil et ratification.",
+      "summary_simple": "Depuis le 1er décembre, les compagnies peuvent transmettre aux autorités islandaises et suisses les données de réservation des vols avec l'Union. Le passeport ne disparaît pas : il s'agit des données déjà données à la compagnie.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Entrée en vigueur le 1er décembre 2026 des accords PNR avec l'Islande et la Suisse.",
+          "source_id": "dg-home",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Signature le 14 octobre 2025 avec l'Islande et le 5 mars 2026 avec la Suisse.",
+          "source_id": "brusselstimes",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dg-home",
+          "outlet": "Commission — migration et affaires intérieures",
+          "language": "en",
+          "url": "https://home-affairs.ec.europa.eu/news/eu-agreements-iceland-and-switzerland-transfer-passenger-name-record-data-strengthen-security-2026-12-01_en",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "brusselstimes",
+          "outlet": "The Brussels Times",
+          "language": "en",
+          "url": "https://www.brusselstimes.com/eu-affairs/2431683/eu-expands-passenger-name-record-data-sharing-to-iceland-and-switzerland/",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "application-voyage-numerique-accord",
+      "category": "numerique",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Frontières : accord provisoire sur une application européenne de voyage numérique",
+      "summary": "La présidence du Conseil et le Parlement ont trouvé le 1er décembre 2026 un accord provisoire sur une application gratuite de voyage numérique. Les voyageurs pourraient créer une version numérique de leur document et l'envoyer avant une frontière extérieure Schengen. Le Conseil écrit que le passeport papier resterait obligatoire, l'usage facultatif, et qu'aucune donnée ne serait traitée sans consentement. eu-LISA développerait l'outil. L'accord doit encore être adopté formellement. EU Law Live et Europa Press rendent compte du même compromis.",
+      "summary_simple": "Une application pourra, plus tard, envoyer à l'avance une copie numérique du passeport. Il faudra quand même le passeport papier, et le texte n'est pas encore adopté.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Accord provisoire du 1er décembre 2026 sur une application européenne de voyage numérique, gratuite et facultative.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le passeport physique reste obligatoire au franchissement d'une frontière extérieure, selon le Conseil.",
+          "source_id": "eulawlive",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/eu-agrees-on-digital-travel-system-to-make-travel-easier-and-enhance-security-at-borders/",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "eulawlive",
+          "outlet": "EU Law Live",
+          "language": "en",
+          "url": "https://eulawlive.com/council-and-parliament-reach-provisional-agreement-on-eu-digital-travel-application/",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "europapress",
+          "outlet": "Europa Press",
+          "language": "es",
+          "url": "https://www.europapress.es/nacional/noticia-ue-acuerda-crear-app-version-digital-dni-pasaporte-permita-viajes-mas-fluidos-seguros-20261201162836.html",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "haiti-aide-humanitaire-supplementaire",
+      "category": "relations-exterieures",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Haïti : l'Union ajoute 4,5 millions d'euros d'aide humanitaire",
+      "summary": "L'Union a dégagé 4,5 millions d'euros de plus en aide humanitaire pour des communautés touchées par les violences en Haïti, selon ECHO le 1er décembre 2026. L'argent doit financer l'eau, l'assainissement, les soins, l'éducation et la protection, y compris pour des victimes de violences, ainsi qu'une préparation face à El Niño. Il s'ajoute aux 23,5 millions déjà prévus pour 2026. La commissaire Hadja Lahbib déclare que l'aide vise les familles déplacées et les femmes et les filles survivantes de violences. EFE reprend le même montant et la même citation.",
+      "summary_simple": "Bruxelles ajoute 4,5 millions d'euros à l'aide humanitaire déjà prévue pour Haïti en 2026. Le chiffre vient du seul bilan de la Commission lu pour ce sujet.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Aide humanitaire supplémentaire de 4,5 millions d'euros pour Haïti, en plus de 23,5 millions en 2026.",
+          "source_id": "echo",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Hadja Lahbib : l'aide s'adresse notamment aux familles déplacées et aux femmes et filles survivantes de violences.",
+          "source_id": "echo",
+          "verified_at": "2026-12-01T23:20:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "echo",
+          "outlet": "Commission — aide humanitaire (ECHO)",
+          "language": "en",
+          "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-eur45-million-more-humanitarian-aid-haiti-2026-12-01_en",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "efe",
+          "outlet": "EFE",
+          "language": "es",
+          "url": "https://efe.com/euro-efe/2026-12-01/ue-haiti-solidaridad/",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-01T23:20:00+01:00"
     }
   ],
   "regulations": [
@@ -1599,7 +2114,7 @@
       "summary": "Texte de compromis adopté par le Parlement le 25 novembre 2026 (592 voix pour). Il prévoit des projets stratégiques de production dans l'UE et des achats conjoints à la demande d'au moins cinq États. Le Conseil doit encore l'approuver.",
       "adopted_on": "2026-11-25",
       "entry_into_force": [],
-      "status": "proposed",
+      "status": "parliament_pending_council",
       "sources": [
         {
           "label": "EPRS — session plénière de novembre II",
@@ -1620,7 +2135,7 @@
       "summary": "Accord du 19 novembre approuvé par le Parlement le 26 novembre 2026 (341 voix pour, 224 contre). Il reporte de deux ans des obligations de surveillance et de déclaration pour les importateurs de pétrole, de gaz et de charbon. Le Conseil doit encore l'approuver.",
       "adopted_on": "2026-11-26",
       "entry_into_force": [],
-      "status": "proposed",
+      "status": "parliament_pending_council",
       "sources": [
         {
           "label": "The Brussels Times",
@@ -2312,12 +2827,445 @@
         "section": "A new era for European Defence and Security",
         "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
       },
-      "outcome": "La page fixe la priorité. Elle ne donne pas, à cet endroit, un montant total ni une date à laquelle l'effort doit être atteint.",
+      "outcome": "La page fixe la priorité, sans montant total ni échéance. Le programme de travail 2027 (page 4) constate que, malgré des décisions et des financements sans précédent, l'objectif de préparation de la défense pour 2030 est en risque.",
       "status": "en_cours",
       "sources": [
         {
-          "label": "Political Guidelines 2024-2029 (PDF)",
+          "label": "Orientations politiques 2024-2029 (PDF)",
           "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "clean-industrial-deal-2024",
+      "title": "Présenter un pacte industriel propre dans les cent premiers jours",
+      "theme": "industrie",
+      "level": "international",
+      "announced": "Les orientations du 18 juillet 2024 disent qu'il faut un nouveau Clean Industrial Deal pour des industries compétitives et des emplois de qualité, dans les cent premiers jours du mandat.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "8",
+        "section": "A Clean Industrial Deal",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le 1er décembre 2026, la Commission présente l'accord politique sur le MACF comme un livrable du Clean Industrial Deal. Le texte de présentation du Deal lui-même n'a pas été ouvert pour cette mise à jour : on ne conclut pas ici qu'il est intégralement tenu.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Daily News de la Commission, 1er décembre 2026, repris par CNA",
+          "url": "https://www.cna.org.cy/en/press_releases/article/11286397/press-release-european-commission"
+        }
+      ]
+    },
+    {
+      "id": "plan-logement-abordable",
+      "title": "Présenter un premier plan européen pour le logement abordable",
+      "theme": "logement",
+      "level": "international",
+      "announced": "Les orientations annoncent un premier European Affordable Housing Plan, pour traiter les causes de la crise, une stratégie de construction, une assistance aux villes et aux États, et l'investissement.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "19",
+        "section": "Supporting people, strengthening our societies and our social model",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "La Commission écrit le 1er décembre 2026 que ce plan a été présenté en décembre 2025, et que la plateforme d'investissement lancée le même jour en est un livrable.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Représentation au Luxembourg, 1er décembre 2026",
+          "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en"
+        }
+      ]
+    },
+    {
+      "id": "plateforme-investissement-logement",
+      "title": "Créer une plateforme européenne d'investissement pour le logement",
+      "theme": "logement",
+      "level": "international",
+      "announced": "Les orientations prévoient de travailler avec la Banque européenne d'investissement à une plateforme paneuropéenne d'investissement pour le logement abordable et durable, afin d'attirer des capitaux publics et privés.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "19",
+        "section": "Supporting people, strengthening our societies and our social model",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "La plateforme a été lancée le 1er décembre 2026. La page logement de la Commission et le message vidéo de la présidente, daté du même jour, en décrivent le démarrage.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Commission — plateforme logement",
+          "url": "https://housing.ec.europa.eu/pan-european-housing-investment-platform_en"
+        },
+        {
+          "label": "Message du 1er décembre 2026, 1848.nl",
+          "url": "https://app.1848.nl/document/item/583376"
+        }
+      ]
+    },
+    {
+      "id": "pacte-migration-mise-en-oeuvre",
+      "title": "Mettre en œuvre tout le pacte sur la migration et l'asile",
+      "theme": "migration",
+      "level": "international",
+      "announced": "Les orientations font de la mise en œuvre de toutes les parties du pacte sur la migration et l'asile le travail commun, avec un appui aux États pour passer des engagements juridiques à la pratique.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "16",
+        "section": "Standing fair and firm on migration",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 5) dit que la réforme a progressé, que les franchissements irréguliers sont au plus bas depuis 2021, et qu'il faut continuer d'appliquer le pacte sur le terrain. Il ne le déclare pas achevé.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "frontex-trente-mille",
+      "title": "Porter le corps européen de garde-frontières à 30 000 agents",
+      "theme": "migration",
+      "level": "international",
+      "announced": "Les orientations proposent de tripler les garde-frontières et garde-côtes européens pour atteindre 30 000 personnes, avec un équipement propre et une gouvernance respectueuse des droits fondamentaux.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "16",
+        "section": "Stronger common borders",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 5) demande encore un accord rapide sur un mandat renforcé de Frontex. Il ne constate pas que l'effectif de 30 000 est atteint.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "retours-cadre-legislatif",
+      "title": "Proposer un cadre législatif commun pour les retours",
+      "theme": "migration",
+      "level": "international",
+      "announced": "Les orientations annoncent une approche commune des retours, avec un cadre législatif nouveau pour accélérer et simplifier la procédure, dans des conditions dignes, et pour faire reconnaître les décisions d'un État à l'autre.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "16",
+        "section": "Standing fair and firm on migration",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 5) parle d'appliquer « the new legal framework on returns », sans citer ici le numéro de l'acte. L'application est donc présentée comme engagée, pas comme close.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "soutien-ukraine-duree",
+      "title": "Soutenir l'Ukraine aussi longtemps qu'il le faudra",
+      "theme": "ukraine",
+      "level": "international",
+      "announced": "Les orientations disent que le meilleur investissement dans la sécurité européenne est celui dans la sécurité de l'Ukraine, et que le soutien financier, politique et militaire doit être maintenu aussi longtemps qu'il le faudra.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "13",
+        "section": "A new era for European Defence and Security",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 4) maintient le soutien à l'Ukraine face à l'agression de la Fédération de Russie et ne le présente pas comme terminé. Aucun acte de clôture n'a été ouvert.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "fonds-competitivite-europeen",
+      "title": "Proposer un Fonds européen de compétitivité dans le prochain budget",
+      "theme": "budget",
+      "level": "international",
+      "announced": "Les orientations annoncent un European Competitiveness Fund dans la proposition de budget renforcé du prochain cadre financier pluriannuel, pour des technologies stratégiques.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "12",
+        "section": "A new plan for Europe's sustainable prosperity and competitiveness",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 8) juge impératif un accord politique sur le cadre 2028-2034 d'ici la fin de 2026, y compris de nouvelles ressources propres. Au 4 novembre 2026, cet accord n'était pas présenté comme acquis.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "elargissement-au-merite",
+      "title": "Tenir un élargissement fondé sur le mérite de chaque candidat",
+      "theme": "elargissement",
+      "level": "international",
+      "announced": "Les orientations disent que l'adhésion restera un processus au mérite, chaque candidat étant jugé sur ses propres progrès vers tous les critères, avec l'État de droit et les valeurs fondamentales comme bases.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "26",
+        "section": "Enlargement as a geopolitical imperative",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 1) parle d'intégrer plus étroitement les pays de l'élargissement. Il n'annonce aucune adhésion décidée. Le statut reste donc ouvert.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "neutralite-climatique-2050",
+      "title": "Rester sur la trajectoire de neutralité climatique en 2050",
+      "theme": "climat",
+      "level": "international",
+      "announced": "Les orientations disent que la neutralité climatique en 2050 demandera un large éventail de technologies, de la mobilité à l'énergie, et, à la page précédente, de tenir les objectifs du pacte vert.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "9",
+        "section": "A Clean Industrial Deal",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 1) dit que la Commission tiendra le cap des objectifs climatiques, avec un cadre nouveau de résilience. Il ne constate pas que la neutralité de 2050 est atteinte.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "simplification-priorite-politique",
+      "title": "Faire de la simplification une priorité de chaque commissaire",
+      "theme": "simplification",
+      "level": "international",
+      "announced": "Les orientations font de la vitesse, de la cohérence et de la simplification des priorités politiques, et chargent chaque commissaire de réduire les charges administratives, avec un vice-président à l'application et à la simplification.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "7",
+        "section": "A new plan for Europe's sustainable prosperity and competitiveness",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 1) écrit que la Commission a déposé 12 paquets omnibus et d'autres mesures de simplification, dont l'économie récurrente pourrait atteindre 22,3 milliards d'euros par an une fois tout appliqué. Ce chiffre est une estimation du programme, pas un résultat constaté.",
+      "status": "partiellement",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "union-de-preparation",
+      "title": "Préparer une stratégie d'union de la préparation",
+      "theme": "securite",
+      "level": "international",
+      "announced": "Les orientations annoncent un travail sur une Preparedness Union Strategy, inspirée du rapport de Sauli Niinistö sur la préparation civile et militaire.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "14",
+        "section": "A Preparedness Union",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 (page 4) dit qu'il faut encore renforcer la résilience, la préparation et la capacité de réaction. Il ne joint pas, dans les pages lues, une stratégie déjà adoptée sous ce nom.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "livre-blanc-defense-cent-jours",
+      "title": "Présenter un livre blanc sur l'avenir de la défense européenne",
+      "theme": "defense",
+      "level": "international",
+      "announced": "Les orientations prévoient, pour cadrer les besoins d'investissement, un livre blanc conjoint sur l'avenir de la défense européenne dans les cent premiers jours du mandat, et la nomination d'un commissaire à la défense.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "13",
+        "section": "A new era for European Defence and Security",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Aucun texte d'adoption de ce livre blanc n'a été ouvert pour cette mise à jour. Le programme de travail 2027 (page 4) continue de traiter la préparation de la défense comme un objectif en risque pour 2030, ce qui empêche de le classer comme tenu.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "medicaments-critiques-acte",
+      "title": "Proposer un acte sur les médicaments critiques",
+      "theme": "sante",
+      "level": "international",
+      "announced": "Les orientations annoncent une proposition de Critical Medicines Act pour réduire les dépendances sur les médicaments et ingrédients critiques, surtout quand peu de fabricants ou de pays les fournissent.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "9",
+        "section": "A Clean Industrial Deal",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le Parlement a adopté un texte de compromis le 25 novembre 2026. Le règlement figure dans cette édition comme encore en attente du Conseil. La promesse de proposition est donc avancée, pas close par une entrée en vigueur.",
+      "status": "partiellement",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "EPRS — session de novembre II 2026",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        },
+        {
+          "label": "EP Votes — semaine 48",
+          "url": "https://epvotes.com/week/2026-W48"
+        }
+      ]
+    },
+    {
+      "id": "commissaire-elargissement",
+      "title": "Nommer un commissaire chargé de l'élargissement",
+      "theme": "elargissement",
+      "level": "international",
+      "announced": "Les orientations disent qu'un commissaire dédié à l'élargissement sera nommé pour conduire ce travail.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "26",
+        "section": "Enlargement as a geopolitical imperative",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "Le programme de travail 2027 poursuit l'élargissement, sans que cette mise à jour ait ouvert l'acte de nomination. Le nom du titulaire n'est donc pas affirmé ici. Statut laissé en cours.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Orientations politiques 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        },
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "simplification-logement-cwp-2027",
+      "title": "Simplifier les règles dans le logement, selon le programme 2027",
+      "theme": "logement",
+      "level": "international",
+      "announced": "Le programme de travail 2027 dit que la Commission traitera des possibilités de simplification réglementaire dans les transports, le logement et le numérique.",
+      "agreement": {
+        "document": "Commission work programme 2027, COM(2026) 710 final",
+        "page": "3",
+        "section": "A new plan for Europe's sustainable prosperity and competitiveness",
+        "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+      },
+      "outcome": "Le 1er décembre 2026, la Commission écrit qu'un paquet de simplification du logement, annoncé dans le plan pour le logement et dans ce programme, reste à venir pour accélérer les projets. Il n'est pas adopté ce jour-là.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+        },
+        {
+          "label": "Représentation au Luxembourg, 1er décembre 2026",
+          "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en"
+        }
+      ]
+    },
+    {
+      "id": "european-care-deal",
+      "title": "Lancer un pacte européen pour les soins",
+      "theme": "social",
+      "level": "international",
+      "announced": "Le programme de travail 2027 annonce un European Care Deal pour des soins abordables et de qualité, pour réduire le manque de personnel et améliorer les carrières des soignants.",
+      "agreement": {
+        "document": "Commission work programme 2027, COM(2026) 710 final",
+        "page": "3",
+        "section": "Supporting people and strengthening our societies and social model",
+        "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
+      },
+      "outcome": "Au 4 novembre 2026, le programme formule ce pacte comme un lancement à faire. Aucune adoption postérieure n'a été ouverte pour cette mise à jour.",
+      "status": "pas_commencee",
+      "sources": [
+        {
+          "label": "Programme de travail 2027, COM(2026) 710 (PDF)",
+          "url": "https://commission.europa.eu/document/download/c8399880-b208-46f0-a14c-0e67c3f8dca4_en?filename=COM_2026_710_1_EN.pdf"
         }
       ]
     }

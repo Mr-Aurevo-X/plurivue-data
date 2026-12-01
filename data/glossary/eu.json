@@ -16,6 +16,546 @@
         }
       ],
       "related_laws": []
+    },
+    {
+      "id": "reglement",
+      "term": "Règlement",
+      "definition": "Acte juridique de portée générale, obligatoire dans tous ses éléments et directement applicable dans chaque État membre. Il n'a pas besoin d'une loi nationale pour produire ses effets. Une directive, au contraire, lie sur le résultat à atteindre.",
+      "sources": [
+        {
+          "label": "TFUE, article 288",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E288"
+        },
+        {
+          "label": "EUR-Lex — glossary, regulation",
+          "url": "https://eur-lex.europa.eu/summary/glossary/regulation.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "directive",
+      "term": "Directive",
+      "definition": "Acte qui lie tout État membre destinataire quant au résultat à atteindre, en lui laissant le choix de la forme et des moyens. L'État doit la transposer dans son droit. Elle peut viser tous les États ou certains d'entre eux.",
+      "sources": [
+        {
+          "label": "TFUE, article 288",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E288"
+        },
+        {
+          "label": "EUR-Lex — glossary, directive",
+          "url": "https://eur-lex.europa.eu/summary/glossary/directive.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "decision-ue",
+      "term": "Décision",
+      "definition": "Acte obligatoire dans tous ses éléments. Si elle désigne des destinataires, elle ne les oblige qu'eux. Le traité la distingue du règlement, de la directive, et des recommandations ou avis, qui ne lient pas.",
+      "sources": [
+        {
+          "label": "TFUE, article 288",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E288"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "recommandation-avis",
+      "term": "Recommandation et avis",
+      "definition": "Actes que les institutions peuvent adopter, mais qui ne sont pas obligatoires. Ils orientent ou commentent, sans créer l'obligation juridique d'un règlement, d'une directive ou d'une décision.",
+      "sources": [
+        {
+          "label": "TFUE, article 288",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E288"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "procedure-legislative-ordinaire",
+      "term": "Procédure législative ordinaire",
+      "definition": "Adoption conjointe d'un règlement, d'une directive ou d'une décision par le Parlement européen et le Conseil, sur proposition de la Commission. C'est la procédure législative de droit commun prévue par le traité. On l'a longtemps appelée codécision.",
+      "sources": [
+        {
+          "label": "TFUE, article 289",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E289"
+        },
+        {
+          "label": "TFUE, article 294",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E294"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "procedure-legislative-speciale",
+      "term": "Procédure législative spéciale",
+      "definition": "Adoption d'un acte par le Parlement avec la participation du Conseil, ou par le Conseil avec la participation du Parlement, dans les cas prévus par les traités. Elle déroge à l'adoption conjointe des deux institutions.",
+      "sources": [
+        {
+          "label": "TFUE, article 289",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E289"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "trilogue",
+      "term": "Trilogue",
+      "definition": "Négociation informelle entre des représentants du Parlement, du Conseil et de la Commission, pour chercher un accord provisoire sur un texte, ensuite soumis à l'adoption formelle de chaque institution. Ce n'est pas le comité de conciliation, qui est l'étape formelle après la deuxième lecture.",
+      "sources": [
+        {
+          "label": "EUR-Lex — glossaire, trilogue",
+          "url": "https://eur-lex.europa.eu/FR/legal-content/glossary/trilogue.html"
+        },
+        {
+          "label": "Accord interinstitutionnel budgétaire du 16 décembre 2020",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32020Q1222(01)"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "majorite-qualifiee",
+      "term": "Majorité qualifiée",
+      "definition": "Au Conseil, depuis le 1er novembre 2014, majorité d'au moins 55 % des membres du Conseil, comprenant au moins quinze d'entre eux et représentant au moins 65 % de la population de l'Union. Une minorité de blocage doit réunir au moins quatre États.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 16",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M016"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "minorite-de-blocage",
+      "term": "Minorité de blocage",
+      "definition": "Groupe d'États qui empêche une majorité qualifiée au Conseil. Le traité exige au moins quatre membres du Conseil. En dessous de quatre, la population représentée ne suffit pas à bloquer.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 16",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M016"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "unanimite",
+      "term": "Unanimité",
+      "definition": "Vote où le Conseil ne peut décider que si aucun État membre ne s'y oppose. Le traité la réserve à des domaines qu'il énumère, par exemple certaines ressources propres ou le cadre financier pluriannuel. L'abstention n'empêche pas, dans les règles générales du Conseil, une décision qui doit être unanime.",
+      "sources": [
+        {
+          "label": "EUR-Lex — glossary, unanimity",
+          "url": "https://eur-lex.europa.eu/summary/glossary/unanimity.html"
+        },
+        {
+          "label": "Traité sur l'Union européenne, article 16",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M016"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "commission-europeenne",
+      "term": "Commission européenne",
+      "definition": "Institution qui promeut l'intérêt général de l'Union, veille à l'application des traités et exécute le budget. Elle dispose, sauf exception du traité, du monopole de l'initiative législative. Son mandat est de cinq ans.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 17",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M017"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "parlement-europeen",
+      "term": "Parlement européen",
+      "definition": "Institution élue au suffrage universel direct. Il exerce avec le Conseil la fonction législative et la fonction budgétaire, et contrôle politiquement la Commission. Il élit le président de la Commission.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 14",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M014"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "conseil-union-europeenne",
+      "term": "Conseil de l'Union européenne",
+      "definition": "Institution où siège un représentant de chaque État membre au niveau ministériel, habilité à engager son gouvernement. Il légifère et budgétise avec le Parlement. Il ne faut pas le confondre avec le Conseil européen.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 16",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M016"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "conseil-europeen",
+      "term": "Conseil européen",
+      "definition": "Réunion des chefs d'État ou de gouvernement, du président de la Commission et de son propre président. Il donne les impulsions et les priorités politiques. Il n'exerce pas de fonction législative.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 15",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M015"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "haut-representant",
+      "term": "Haut représentant",
+      "definition": "Il conduit la politique étrangère et de sécurité commune, préside le Conseil des affaires étrangères et est vice-président de la Commission. Il représente l'Union pour cette politique, sans empiéter sur les autres compétences externes de la Commission.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 18",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M018"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cour-de-justice-ue",
+      "term": "Cour de justice de l'Union européenne",
+      "definition": "Institution qui assure le respect du droit dans l'interprétation et l'application des traités. Elle comprend la Cour de justice, le Tribunal et des tribunaux spécialisés. Les États doivent des voies de recours effectives dans leur droit national.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 19",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M019"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "attribution-des-competences",
+      "term": "Principe d'attribution",
+      "definition": "L'Union n'agit que dans les limites des compétences que les États lui ont conférées dans les traités. Toute compétence non attribuée à l'Union appartient aux États. C'est le premier des trois principes de l'article 5.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 5",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M005"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "subsidiarite",
+      "term": "Subsidiarité",
+      "definition": "Dans les compétences partagées, l'Union n'intervient que si les objectifs ne peuvent pas être atteints de manière suffisante par les États et peuvent l'être mieux au niveau de l'Union. Les parlements nationaux contrôlent le respect de ce principe.",
+      "sources": [
+        {
+          "label": "EUR-Lex — glossary, subsidiarity",
+          "url": "https://eur-lex.europa.eu/summary/glossary/subsidiarity.html"
+        },
+        {
+          "label": "Traité sur l'Union européenne, article 5",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M005"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "proportionnalite",
+      "term": "Proportionnalité",
+      "definition": "Le contenu et la forme de l'action de l'Union ne dépassent pas ce qui est nécessaire pour atteindre les objectifs des traités. Une mesure plus lourde que le but visé ne respecte pas ce principe.",
+      "sources": [
+        {
+          "label": "EUR-Lex — glossary, proportionality",
+          "url": "https://eur-lex.europa.eu/summary/glossary/proportionality.html"
+        },
+        {
+          "label": "Traité sur l'Union européenne, article 5",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M005"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "coreper",
+      "term": "Coreper",
+      "definition": "Comité des représentants permanents des gouvernements des États membres. Il prépare les travaux du Conseil et exécute les mandats que le Conseil lui confie. Les ministres tranchent ce que ce comité n'a pas déjà aligné.",
+      "sources": [
+        {
+          "label": "TFUE, article 240",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E240"
+        },
+        {
+          "label": "EUR-Lex — glossary, Coreper",
+          "url": "https://eur-lex.europa.eu/summary/glossary/coreper.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "presidence-du-conseil",
+      "term": "Présidence tournante du Conseil",
+      "definition": "La présidence des formations du Conseil, sauf les affaires étrangères, est exercée par les représentants des États selon une rotation égale. Les règles détaillées sont fixées par le Conseil européen à la majorité qualifiée.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 16",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M016"
+        },
+        {
+          "label": "TFUE, article 236",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E236"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "procedure-deficit-excessif",
+      "term": "Procédure de déficit excessif",
+      "definition": "Surveillance des finances publiques. La Commission suit la discipline budgétaire. Si elle estime qu'un déficit excessif existe ou risque d'exister, elle adresse un avis au Conseil, qui décide. Des sanctions sont prévues pour la zone euro.",
+      "sources": [
+        {
+          "label": "TFUE, article 126",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E126"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cadre-financier-pluriannuel",
+      "term": "Cadre financier pluriannuel",
+      "definition": "Plan d'au moins cinq ans qui fixe les plafonds des dépenses de l'Union par grande catégorie. Le Conseil l'adopte à l'unanimité, après approbation du Parlement. Le budget annuel doit le respecter.",
+      "sources": [
+        {
+          "label": "TFUE, article 312",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E312"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "ressources-propres",
+      "term": "Ressources propres",
+      "definition": "Recettes du budget de l'Union, décidées par le Conseil à l'unanimité et après consultation du Parlement. La décision n'entre en vigueur qu'une fois approuvée par les États selon leurs règles constitutionnelles.",
+      "sources": [
+        {
+          "label": "TFUE, article 311",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E311"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "equilibre-budgetaire",
+      "term": "Équilibre budgétaire",
+      "definition": "Le budget de l'Union doit être équilibré en recettes et en dépenses. L'Union ne se finance pas par un impôt fédéral libre : elle exécute un budget voté, dans la limite des ressources propres.",
+      "sources": [
+        {
+          "label": "TFUE, article 310",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E310"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "acte-delegue",
+      "term": "Acte délégué",
+      "definition": "Acte de la Commission qui complète ou modifie des éléments non essentiels d'un acte législatif, si le législateur l'y a explicitement habilitée. L'habilitation précise les objectifs, le contenu, la portée et la durée. Le Parlement ou le Conseil peuvent la révoquer.",
+      "sources": [
+        {
+          "label": "TFUE, article 290",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E290"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "acte-execution",
+      "term": "Acte d'exécution",
+      "definition": "Acte nécessaire quand des conditions uniformes d'exécution d'un acte de l'Union sont requises. L'exécution appartient d'abord aux États. Quand le traité le prévoit, la Commission ou, dans des cas particuliers, le Conseil, reçoivent la compétence.",
+      "sources": [
+        {
+          "label": "TFUE, article 291",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E291"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "comitologie",
+      "term": "Comitologie",
+      "definition": "Contrôle, par des comités d'experts des États membres, des actes d'exécution de la Commission. Le législateur fixe à l'avance les règles de ce contrôle. Le mot ne désigne pas les actes délégués de l'article 290.",
+      "sources": [
+        {
+          "label": "EUR-Lex — glossary, comitology",
+          "url": "https://eur-lex.europa.eu/summary/glossary/comitology.html"
+        },
+        {
+          "label": "TFUE, article 291",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E291"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "procedure-infraction",
+      "term": "Procédure d'infraction",
+      "definition": "Si un État manque à une obligation du traité, la Commission lui adresse un avis motivé après lui avoir permis de présenter ses observations. Si l'État ne s'exécute pas, la Commission peut saisir la Cour de justice.",
+      "sources": [
+        {
+          "label": "TFUE, article 258",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E258"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "surveillance-multilaterale",
+      "term": "Surveillance multilatérale",
+      "definition": "Coordination des politiques économiques. Le Conseil, sur recommandation de la Commission, formule les grandes orientations. Il peut adresser des avertissements à un État dont la politique s'écarte de ces orientations.",
+      "sources": [
+        {
+          "label": "TFUE, article 121",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E121"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "bce-stabilite-des-prix",
+      "term": "Stabilité des prix (BCE)",
+      "definition": "Objectif principal de la Banque centrale européenne et des banques centrales nationales de la zone euro. Sans préjudice de cet objectif, elles apportent leur soutien aux politiques économiques générales de l'Union.",
+      "sources": [
+        {
+          "label": "TFUE, article 127",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E127"
+        },
+        {
+          "label": "BCE — tâches",
+          "url": "https://www.ecb.europa.eu/ecb/orga/tasks/html/index.en.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "eurogroupe",
+      "term": "Eurogroupe",
+      "definition": "Réunion informelle des ministres des finances des États dont la monnaie est l'euro. Le traité ne lui donne pas le pouvoir d'adopter des actes législatifs : il discute des questions liées à l'euro. Le Conseil, lui, décide.",
+      "sources": [
+        {
+          "label": "EUR-Lex — glossary, Eurogroup",
+          "url": "https://eur-lex.europa.eu/summary/glossary/eurogroup.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "acquis",
+      "term": "Acquis",
+      "definition": "Ensemble des droits et obligations qui lient les États membres au titre de l'Union : traités, actes, jurisprudence et objectifs politiques. Un pays qui adhère reprend cet acquis. Le glossaire d'EUR-Lex en fait la base commune du droit de l'Union.",
+      "sources": [
+        {
+          "label": "EUR-Lex — glossary, acquis",
+          "url": "https://eur-lex.europa.eu/summary/glossary/acquis.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "elargissement",
+      "term": "Élargissement",
+      "definition": "Processus par lequel de nouveaux États deviennent membres de l'Union. Le glossaire d'EUR-Lex le rattache à des critères politiques et économiques et à la capacité de reprendre l'acquis. Le traité exige un accord unanime des États et l'avis conforme du Parlement.",
+      "sources": [
+        {
+          "label": "EUR-Lex — glossary, enlargement",
+          "url": "https://eur-lex.europa.eu/summary/glossary/enlargement.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "schengen",
+      "term": "Espace Schengen",
+      "definition": "Espace sans contrôles systématiques aux frontières intérieures entre les pays qui l'appliquent, avec des règles communes aux frontières extérieures. La Commission le décrit comme une réalisation de libre circulation. Tous les États membres n'en font pas partie, et des pays hors Union y participent.",
+      "sources": [
+        {
+          "label": "Commission — espace Schengen",
+          "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/schengen-area_en"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "seqe",
+      "term": "Système d'échange de quotas d'émission",
+      "definition": "Marché européen du carbone : les installations couvertes doivent restituer des quotas correspondant à leurs émissions. La directive de 2003 en est le texte fondateur, plusieurs fois révisée. Le sigle anglais est ETS, le sigle français SEQE.",
+      "sources": [
+        {
+          "label": "Directive 2003/87/CE",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32003L0087"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "macf",
+      "term": "Mécanisme d'ajustement carbone aux frontières",
+      "definition": "Règlement qui met un prix du carbone sur certaines importations, pour éviter que la production ne se déplace vers des pays sans coût équivalent. Son sigle anglais est CBAM. Le texte de 2023 est le règlement de base, distinct de l'accord politique du 1er décembre 2026 qui n'est pas encore adopté.",
+      "sources": [
+        {
+          "label": "Règlement (UE) 2023/956",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R0956"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "facilite-reprise-resilience",
+      "term": "Facilité pour la reprise et la résilience",
+      "definition": "Instrument du plan NextGenerationEU qui finance, par des subventions et des prêts, des réformes et des investissements des États, après validation de jalons et de cibles. Le versement n'est pas automatique : la Commission évalue, puis une décision de paiement intervient.",
+      "sources": [
+        {
+          "label": "Règlement (UE) 2021/241",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32021R0241"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "initiative-legislative",
+      "term": "Monopole d'initiative",
+      "definition": "Sauf quand les traités en disposent autrement, un acte législatif de l'Union ne peut être adopté que sur proposition de la Commission. Le Parlement et le Conseil peuvent lui demander de proposer, mais ne rédigent pas eux-mêmes le premier texte dans la procédure ordinaire.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 17",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M017"
+        },
+        {
+          "label": "TFUE, article 289",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016E289"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "institutions-de-l-union",
+      "term": "Institutions de l'Union",
+      "definition": "Le traité en liste sept : le Parlement européen, le Conseil européen, le Conseil, la Commission, la Cour de justice, la Banque centrale européenne et la Cour des comptes. Chacune agit dans les limites des traités.",
+      "sources": [
+        {
+          "label": "Traité sur l'Union européenne, article 13",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:12016M013"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "codification",
+      "term": "Codification",
+      "definition": "Regroupement, dans un texte unique, d'un acte et de ses modifications successives, sans changer le fond. Les orientations de 2024 en font un outil de simplification, à côté de la consolidation, pour supprimer les chevauchements tout en gardant le niveau d'exigence.",
+      "sources": [
+        {
+          "label": "Political Guidelines for the next European Commission 2024-2029, page 7",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        }
+      ],
+      "related_laws": []
     }
   ]
 }
