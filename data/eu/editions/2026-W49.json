@@ -439,7 +439,20 @@
       ],
       "image": null,
       "region": "europe",
-      "verification": "cross_checked"
+      "verification": "cross_checked",
+      "figure_checks": [
+        {
+          "claim": "Crédits d'engagement du budget 2027 de l'UE",
+          "quoted": 199.7,
+          "official": 199.7075,
+          "unit": "milliards EUR",
+          "source": "Conseil de l'UE, accord du 11 novembre 2026, total 199 707,5 millions"
+        }
+      ],
+      "consensus": {
+        "score": 1,
+        "explanation": "Le communiqué du Conseil, le texte adopté par le Parlement et le compte rendu de 2eu.brussels indiquent les mêmes totaux d'engagement et de paiement."
+      }
     },
     {
       "id": "frr-paiements-finaux-30-novembre",
@@ -1371,7 +1384,8 @@
         }
       ],
       "image": null,
-      "verification": "cross_checked"
+      "verification": "cross_checked",
+      "comparison_id": "banque-defense-dsrb"
     },
     {
       "id": "belgique-frr-derniere-tranche",
@@ -2233,5 +2247,47 @@
     "text": "La présidence du Conseil de l'UE tourne tous les six mois entre les États membres. Le 1er janvier 2027, la Lituanie prendra le relais pour le premier semestre.",
     "source": "Parlement européen",
     "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/"
+  },
+  "civic": {
+    "people": [
+      {
+        "id": "ursula-von-der-leyen",
+        "name": "Ursula von der Leyen",
+        "role": "Présidente de la Commission européenne",
+        "party": "Commission européenne",
+        "career": [
+          {
+            "year": 2019,
+            "text": "Présidente de la Commission européenne. La page officielle la présente comme la première femme à occuper cette fonction."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Commission européenne — The President",
+            "url": "https://commission.europa.eu/about/organisation/president_en"
+          }
+        ]
+      }
+    ],
+    "subsidies": [
+      {
+        "id": "italie-gnl-aides-330",
+        "beneficiary": "Régime italien d'aides pour les terminaux GNL de Piombino et Ravenne",
+        "amount": 330000000,
+        "unit": "EUR",
+        "authority": "Commission européenne",
+        "year": 2026,
+        "source": "Eunews, 30 novembre 2026",
+        "url": "https://www.eunews.it/en/2026/11/30/lng-eu-approves-e330-million-in-italian-state-aid-for-regasification-terminals-in-piombino-and-ravenna/"
+      }
+    ],
+    "monthly_changes": [
+      {
+        "id": "budget-ue-2027-application",
+        "date": "2027-01-01",
+        "title": "Entrée en application du budget 2027 de l'UE",
+        "summary": "Le budget approuvé le 25 novembre prévoit 199,7 milliards d'euros de crédits d'engagement et 211,5 milliards de crédits de paiement. Il s'applique au 1er janvier 2027."
+      }
+    ]
   }
 }

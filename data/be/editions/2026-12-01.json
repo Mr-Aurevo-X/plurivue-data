@@ -630,7 +630,8 @@
         }
       ],
       "image": null,
-      "verification": "cross_checked"
+      "verification": "cross_checked",
+      "comparison_id": "banque-defense-dsrb"
     },
     {
       "id": "gravy-quitte-engages",
@@ -4959,5 +4960,70 @@
       "source": "Eurostat",
       "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
     }
-  ]
+  ],
+  "civic": {
+    "people": [
+      {
+        "id": "bart-de-wever",
+        "name": "Bart De Wever",
+        "role": "Premier ministre",
+        "party": "N-VA",
+        "career": [
+          {
+            "year": 2025,
+            "text": "Premier ministre depuis le 3 février 2025, selon la biographie officielle."
+          },
+          {
+            "year": 2013,
+            "text": "Bourgmestre d'Anvers de janvier 2013 à février 2025, et bourgmestre en titre ensuite."
+          },
+          {
+            "year": 2004,
+            "text": "Président de la N-VA à partir de 2004, pendant plus de vingt ans avant le poste de premier ministre."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Biographie officielle, premier.be",
+            "url": "https://premier.be/fr/biographie"
+          },
+          {
+            "label": "Belgium.be — Bart De Wever",
+            "url": "https://www.belgium.be/fr/bart_de_wever"
+          }
+        ]
+      }
+    ],
+    "subsidies": [
+      {
+        "id": "dsrb-engagement-belgique",
+        "beneficiary": "Defence Security and Resilience Bank",
+        "amount": 250000000,
+        "unit": "EUR",
+        "authority": "Belgique, via le fonds défense de la SFPIM",
+        "year": 2026,
+        "source": "Gouvernement luxembourgeois, communiqué du 30 novembre 2026",
+        "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
+      }
+    ],
+    "energy": [
+      {
+        "id": "diesel-b7-liste-2026-231",
+        "fuel": "Diesel B7",
+        "price": 2.201,
+        "official_max": 2.201,
+        "unit": "EUR/l TTC",
+        "as_of": "2026-12-02",
+        "source": "SPF Economie, liste 2026/231 des prix maximums, valable à partir du 2 décembre 2026"
+      }
+    ],
+    "monthly_changes": [
+      {
+        "id": "credit-conso-plafonds-1-decembre",
+        "date": "2026-12-01",
+        "title": "Plafonds du crédit à la consommation",
+        "summary": "Plusieurs taux annuels effectifs globaux maximaux augmentent d'un point de pourcentage pour les contrats conclus à partir du 1er décembre, selon les comptes rendus de la RTBF et de VRT NWS déjà cités dans l'édition."
+      }
+    ]
+  }
 }

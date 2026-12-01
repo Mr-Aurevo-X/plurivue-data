@@ -1,0 +1,21 @@
+{
+  "schema_version": "1",
+  "document_type": "glossary",
+  "scope": "be",
+  "language": "fr",
+  "sample": false,
+  "terms": [
+    {
+      "id": "entite-i",
+      "term": "Entité I",
+      "definition": "Dans les comptes publics belges, l'Entité I regroupe le pouvoir fédéral et la sécurité sociale. Le rapport du Comité de monitoring de juillet 2026 l'utilise pour les recettes, les dépenses, le solde et la dette.",
+      "sources": [
+        {
+          "label": "BOSA — Comité de monitoring, juillet 2026",
+          "url": "https://bosa.belgium.be/fr/news/comite-de-monitoring-actualisation-2026-estimation-2027-et-estimation-pluriannuelle-2028-2031"
+        }
+      ],
+      "related_laws": []
+    }
+  ]
+}
