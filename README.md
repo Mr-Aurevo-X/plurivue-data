@@ -4,8 +4,8 @@ Plurivue est une application Windows de synthèse d'actualité neutre et sourcé
 
 ## Télécharger Plurivue
 
-- [Dernière version, 1.2.4 (page de release)](https://github.com/Mr-Aurevo-X/plurivue-data/releases/tag/v1.2.4)
-- [Installateur Windows x64, version 1.2.4](https://github.com/Mr-Aurevo-X/plurivue-data/releases/download/v1.2.4/Plurivue_1.2.4_x64-setup.exe)
+- [Dernière version, 1.2.5 (page de release)](https://github.com/Mr-Aurevo-X/plurivue-data/releases/tag/v1.2.5)
+- [Installateur Windows x64, version 1.2.5](https://github.com/Mr-Aurevo-X/plurivue-data/releases/download/v1.2.5/Plurivue_1.2.5_x64-setup.exe)
 
 Configuration requise : Windows 10 ou 11, 64 bits. Une fois installée, l'application se met à jour d'elle-même.
 
