@@ -4,14 +4,11 @@
   "cadence": "daily",
   "country": "lu",
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T22:00:00+01:00",
+  "generated_at": "2026-12-01T22:30:00+01:00",
   "sample": false,
   "language": "fr",
   "title": "Luxembourg — édition du mardi 1er décembre 2026",
-  "title_i18n": {
-    "en": "Luxembourg — edition of Tuesday 1 December 2026"
-  },
-  "sources_note": "Brouillon de la première édition Luxembourg : sujets publiés entre le 26 novembre et le 1er décembre 2026 au matin par des rédactions luxembourgeoises (RTL, L'essentiel, groupe Wort, Tageblatt, Reporter.lu, Paperjam, Agefi, Les Frontaliers), quelques médias étrangers (ORF, Moneyweb) et des sources officielles (gouvernement, Chambre des Députés, STATEC, BCL, CNFP). Les titres du groupe Wort (Wort, Virgule, Luxembourg Times) appartiennent au même éditeur et comptent pour une seule source indépendante ; leurs pages refusent les robots, seules leurs descriptions RSS sont reprises. Pas d'estimation rapide de l'inflation de novembre disponible au moment de la rédaction : les chiffres STATEC sont ceux d'octobre. Les sujets qu'une seule source indépendante couvre sont conservés et signalés comme non recoupés.",
+  "sources_note": "Édition du soir du 1er décembre 2026. Les sujets publiés entre le 26 novembre et le 1er décembre au matin sont conservés. Le soir y ajoute l'actualité luxembourgeoise lue dans la journée (carburants, conférence de l'OGBL, Saint-Nicolas) et des sujets qui manquaient pour couvrir chaque rubrique : assistants parentaux, indice LuxX, taux de la BCE et communications de la CSSF sur les crypto-actifs. Les promesses de l'accord CSV-DP 2023-2028 et un glossaire sont joints. Les cours de repli viennent de séries publiques consultées le 1er décembre au soir. Les titres d'un même groupe comptent pour une seule source. Quand une page du groupe Wort ne s'ouvre pas aux robots, seule la description de son flux est reprise. Un sujet couvert par une seule source indépendante est conservé et signalé à la fin du résumé.",
   "sources": [
     {
       "id": "rtllu",
@@ -156,6 +153,42 @@
       "outlet": "Deloitte Luxembourg (communiqué)",
       "language": "en",
       "url": "https://www.deloitte.com/lu/en.html"
+    },
+    {
+      "id": "quotidien",
+      "outlet": "Le Quotidien",
+      "language": "fr",
+      "url": "https://www.lequotidien.lu/"
+    },
+    {
+      "id": "cssf",
+      "outlet": "CSSF",
+      "language": "fr",
+      "url": "https://www.cssf.lu/fr/"
+    },
+    {
+      "id": "bce",
+      "outlet": "Banque centrale européenne",
+      "language": "fr",
+      "url": "https://www.ecb.europa.eu/"
+    },
+    {
+      "id": "men",
+      "outlet": "Ministère de l'Éducation nationale",
+      "language": "fr",
+      "url": "https://men.public.lu/"
+    },
+    {
+      "id": "yahoo",
+      "outlet": "Yahoo Finance",
+      "language": "en",
+      "url": "https://finance.yahoo.com/"
+    },
+    {
+      "id": "countryeconomy",
+      "outlet": "CountryEconomy",
+      "language": "fr",
+      "url": "https://fr.countryeconomy.com/"
     }
   ],
   "stories": [
@@ -964,26 +997,26 @@
       "region": "luxembourg-commune",
       "importance": "standard",
       "verification": "cross_checked",
-      "title": "Affaire « Bommeleeër bis » : l'audience d'appel reportée, date de reprise à confirmer",
-      "summary": "Le procès en appel de l'affaire dite « Bommeleeër bis », sur de présumés faux témoignages lors du procès Bommeleeër, n'a pas pu se conclure mardi : l'avocat d'Aloyse Harpes, André Harpes, n'a pas pu se présenter pour raisons de santé. Les médias divergent sur la date de reprise : RTL indique le 12 février, le Wort le 12 janvier 2027. Mardi a aussi été rendu public le décès de l'ancien chef-enquêteur Paul Haan, mort le 8 octobre à 90 ans selon RTL ; il devait être poursuivi pour faux témoignage, mais sa procédure avait été disjointe en raison de son état de santé.",
+      "title": "Affaire « Bommeleeër bis » : l'audience d'appel est renvoyée au 12 janvier",
+      "summary": "Le procès en appel de l'affaire dite « Bommeleeër bis », sur de présumés faux témoignages, ne s'est pas conclu mardi. RTL écrit que l'avocat d'Aloyse Harpes, André Harpes, ne s'est pas présenté pour raisons de santé, alors qu'il devait présenter sa réplique. Dans une mise à jour du 1er décembre, RTL indique que l'audience est renvoyée au 12 janvier. Le Wort situe ce renvoi au 12 janvier 2027. RTL annonce aussi la mort de l'ancien chef-enquêteur Paul Haan, le 8 octobre 2026, à 90 ans : il devait être poursuivi pour faux témoignage dans cet appel, mais la procédure avait été séparée parce qu'il était gravement malade.",
       "tags": [
         {
           "kind": "fact",
-          "text": "Audience reportée, l'avocat de la défense étant malade ; reprise annoncée au 12 février.",
+          "text": "RTL, mise à jour du 1er décembre : l'audience est renvoyée au 12 janvier, l'avocat André Harpes étant absent pour raisons de santé.",
           "source_id": "rtllu",
-          "verified_at": "2026-12-01T22:00:00+01:00"
+          "verified_at": "2026-12-01T22:30:00+01:00"
         },
         {
           "kind": "fact",
-          "text": "Procès renvoyé au 12 janvier 2027 ; décès de l'ancien enquêteur Paul Haan annoncé mardi.",
+          "text": "Le Wort situe le renvoi de l'audience au 12 janvier 2027.",
           "source_id": "wort",
-          "verified_at": "2026-12-01T22:00:00+01:00"
+          "verified_at": "2026-12-01T22:30:00+01:00"
         },
         {
           "kind": "fact",
-          "text": "Paul Haan, ancien chef-enquêteur, est mort le 8 octobre 2026 à 90 ans ; sa procédure avait été disjointe pour raisons de santé.",
+          "text": "Paul Haan, ancien chef-enquêteur, est mort le 8 octobre 2026 à 90 ans ; sa procédure avait été séparée en raison de sa maladie.",
           "source_id": "rtllu",
-          "verified_at": "2026-12-01T22:00:00+01:00"
+          "verified_at": "2026-12-01T22:30:00+01:00"
         }
       ],
       "covering_sources": [
@@ -991,8 +1024,8 @@
           "outlet_id": "rtllu",
           "outlet": "RTL Lëtzebuerg",
           "language": "lb",
-          "url": "https://www.rtl.lu/news/national/setzung-vun-desem-denschdeg-op-den-12-februar-verreckelt-1474047232",
-          "published_at": "2026-12-01"
+          "url": "https://www.rtl.lu/news/national/setzung-vun-desem-denschdeg-op-den-12-januar-verreckelt-1474047232",
+          "published_at": "2026-12-01T18:30:03.406Z"
         },
         {
           "outlet_id": "rtllu",
@@ -3709,6 +3742,399 @@
         }
       ],
       "image": null
+    },
+    {
+      "id": "dussmann-elections-ogbl",
+      "category": "syndicats",
+      "importance": "important",
+      "verification": "cross_checked",
+      "title": "OGBL : la direction de Dussmann ferait pression avant les élections du 8 décembre",
+      "summary": "Ce mardi, après son comité national, l'OGBL a tenu une conférence de presse. Selon Nora Back, la direction de Dussmann Service exercerait des pressions pour influencer le scrutin, écrit Le Quotidien. RTL Infos cite des courriels et des SMS rapportés par Nora Back, du type « Vous n'avez pas le droit d'aller voter », et une lettre interdisant les tracts. Les deux titres annoncent de nouvelles élections sociales le 8 décembre, après des irrégularités constatées par le tribunal administratif en mars 2024. Le Quotidien parle de plus de 3 000 salariés. L'OGBL demande le salaire social minimum qualifié après dix ans dans le nettoyage.",
+      "summary_simple": "L'OGBL dit que la direction de Dussmann fait pression sur les salariés avant un vote le 8 décembre. Le Quotidien et RTL rapportent cette accusation. Le syndicat demande aussi un meilleur salaire dans le nettoyage.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Nora Back, selon Le Quotidien : la direction de Dussmann exercerait des pressions pour influencer le scrutin.",
+          "source_id": "quotidien"
+        },
+        {
+          "kind": "statement",
+          "text": "Nora Back, selon RTL Infos : des courriels et des SMS dissuaderaient d'aller voter, et une lettre interdirait les tracts.",
+          "source_id": "rtlinfos"
+        },
+        {
+          "kind": "fact",
+          "text": "Nouvelles élections sociales le 8 décembre chez Dussmann Service, après des irrégularités constatées en mars 2024.",
+          "source_id": "quotidien"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/la-direction-de-dussmann-intimiderait-ses-employes-avant-les-elections-sociales-624677721",
+          "published_at": "2026-12-01T17:13:12.701Z"
+        },
+        {
+          "outlet_id": "quotidien",
+          "outlet": "Le Quotidien",
+          "language": "fr",
+          "url": "https://www.lequotidien.lu/politique-societe/salaire-minimum-nettoyage-logement-logbl-revient-a-la-charge/1680965",
+          "published_at": "2026-12-01T18:30:12.000Z"
+        }
+      ],
+      "image": null,
+      "region": "federal"
+    },
+    {
+      "id": "diesel-baisse-2-decembre",
+      "category": "matieres",
+      "importance": "important",
+      "verification": "cross_checked",
+      "title": "Carburants : le diesel passe à 1,831 euro le litre dans la nuit de mardi à mercredi",
+      "summary": "Le ministère de l'Économie a annoncé une baisse du diesel, reprise par RTL Infos, L'essentiel et le Tageblatt. Le litre passe de 1,871 à 1,831 euro. Le sans-plomb 95 reste à 1,559 euro et le 98 à 1,651 euro. RTL Infos et L'essentiel situent le nouveau prix au mercredi 2 décembre. Le Tageblatt titre « dès mardi » mais écrit une baisse à minuit, et place le mazout au mercredi. Ce mazout, pour au moins 1 500 litres, recule de 3,7 centimes à 1,315 euro, selon RTL Infos et le Tageblatt. L'essentiel ajoute que 1,831 euro est le plus bas du diesel depuis le 11 août. Le flux du Wort parle d'une baisse mercredi à minuit, sans chiffre.",
+      "summary_simple": "Le diesel baisse de 4 centimes, à 1,831 euro le litre. L'essence ne change pas. RTL et L'essentiel disent que le nouveau prix vaut à partir de mercredi.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Diesel à 1,831 euro le litre, soit 4 centimes de moins que 1,871 euro, selon RTL Infos citant le ministère de l'Économie.",
+          "source_id": "rtlinfos"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Sans-plomb 95 à 1,559 euro et sans-plomb 98 à 1,651 euro, inchangés, selon L'essentiel.",
+          "source_id": "lessentiel"
+        },
+        {
+          "kind": "fact",
+          "text": "Le Tageblatt écrit une baisse à partir de minuit, tout en titrant « dès mardi », et situe le mazout au mercredi.",
+          "source_id": "tageblatt"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/le-diesel-repart-a-la-baisse-des-ce-mercredi-au-luxembourg-194236512",
+          "published_at": "2026-12-01T16:59:00.000Z"
+        },
+        {
+          "outlet_id": "lessentiel",
+          "outlet": "L'essentiel",
+          "language": "fr",
+          "url": "https://www.lessentiel.lu/fr/story/luxembourg-le-diesel-coutera-un-peu-moins-cher-des-mercredi-546755991442",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "tageblatt",
+          "outlet": "Tageblatt",
+          "language": "de",
+          "url": "https://www.tageblatt.lu/Wirtschaft/Diesel-und-Heizoel-werden-ab-Dienstag-guenstiger-115178.html",
+          "published_at": "2026-12-01T17:00:18+00:00"
+        },
+        {
+          "outlet_id": "wort",
+          "outlet": "Luxemburger Wort",
+          "language": "de",
+          "url": "https://www.wort.lu/luxemburg/stadaland/diesel-und-heizoel-werden-am-mittwoch-billiger/165395659.html",
+          "published_at": "2026-12-01T17:00:00Z"
+        }
+      ],
+      "image": null,
+      "region": "federal"
+    },
+    {
+      "id": "assistants-parentaux-reforme",
+      "category": "petite-enfance",
+      "verification": "cross_checked",
+      "title": "Assistants parentaux : le projet 8686 lie le tarif à la qualification",
+      "summary": "Le ministère de l'Éducation indique une prise en charge de 5,40 euros par heure pour un enfant accueilli par un assistant parental. RTL Infos, le 30 septembre 2026, reprend ce montant : l'assistant peut demander plus, les parents paient la différence. Le projet de loi n° 8686 adapterait la rémunération à la qualification, selon trois niveaux, avec indexation et compensation de revenu, et donnerait 20 heures gratuites par semaine, écrit RTL Infos. Le 12 janvier 2026, le gouvernement a présenté cette valorisation selon la qualification, une contribution aux structures portée de 6 à 7 euros de l'heure, et l'objectif d'une place d'ici 2030 pour chaque enfant qui en a besoin.",
+      "summary_simple": "Aujourd'hui, l'État paie 5,40 euros par heure chez un assistant parental. Un projet de loi changerait ce tarif selon la qualification. Le gouvernement vise aussi une place d'accueil pour chaque enfant d'ici 2030.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Prise en charge de 5,40 euros par heure pour un enfant accueilli par un assistant parental.",
+          "source_id": "men"
+        },
+        {
+          "kind": "fact",
+          "text": "RTL Infos : le projet 8686 prévoirait trois niveaux de rémunération, une indexation et 20 heures gratuites par semaine.",
+          "source_id": "rtlinfos"
+        },
+        {
+          "kind": "statement",
+          "text": "Le gouvernement, le 12 janvier 2026 : garantir d'ici 2030 une place d'accueil à chaque enfant qui en a besoin.",
+          "source_id": "gouv"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "men",
+          "outlet": "Ministère de l'Éducation nationale",
+          "language": "fr",
+          "url": "https://men.public.lu/fr/systeme-educatif/enfance/02-gratuite.html"
+        },
+        {
+          "outlet_id": "rtlinfos",
+          "outlet": "RTL Infos",
+          "language": "fr",
+          "url": "https://infos.rtl.lu/news/luxembourg/une-nouvelle-reglementation-pour-les-assistants-parentaux-des-janvier-1646974434",
+          "published_at": "2026-09-30T07:25:23.815Z"
+        },
+        {
+          "outlet_id": "gouv",
+          "outlet": "gouvernement.lu",
+          "language": "fr",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/01-janvier/12-meisch-cheque-service-accueil.html",
+          "published_at": "2026-01-12"
+        }
+      ],
+      "image": null,
+      "importance": "standard",
+      "region": "federal"
+    },
+    {
+      "id": "kleeschen-psychologue",
+      "category": "petite-enfance",
+      "verification": "single_source",
+      "title": "Saint-Nicolas : une psychologue lie la fin de la croyance à une étape du développement",
+      "summary": "RTL a interrogé la psychologue pour enfants Pascale Engel de Abreu à l'approche du Kleeschen, que la rédaction situe dimanche et présente comme un élément du patrimoine culturel immatériel luxembourgeois. Selon elle, découvrir que le personnage à barbe blanche est une fiction peut décevoir, mais fait partie d'un développement sain. Elle ne voit pas de problème à cette tradition du point de vue de la psychologie du développement : le jeu symbolique et l'imaginaire font partie de l'enfance. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Une psychologue dit à RTL que croire au Kleeschen, puis apprendre qu'il n'existe pas, fait partie du développement de l'enfant. Elle ne demande pas d'abandonner la tradition.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Pascale Engel de Abreu, selon RTL : découvrir que le Kleeschen est une fiction fait partie d'un développement sain.",
+          "source_id": "rtllu"
+        },
+        {
+          "kind": "fact",
+          "text": "RTL présente le Kleeschen comme un élément du patrimoine culturel immatériel luxembourgeois et situe son passage dimanche.",
+          "source_id": "rtllu"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtllu",
+          "outlet": "RTL Lëtzebuerg",
+          "language": "lb",
+          "url": "https://www.rtl.lu/news/panorama/wourecht-iwwer-kleesche-geing-zu-enger-gesonder-entwecklung-baidroen-1438591077",
+          "published_at": "2026-12-01T15:00:00.000Z"
+        }
+      ],
+      "image": null,
+      "importance": "standard",
+      "region": "federal"
+    },
+    {
+      "id": "luxx-seance-1-decembre",
+      "category": "bourse",
+      "verification": "single_source",
+      "title": "LuxX : l'indice s'affiche à 1 772 points ce mardi, au-dessus de la clôture de lundi",
+      "summary": "Selon les données de marché Yahoo Finance pour l'indice LuxX Price Index (symbole ^LUXX.LU, place de Luxembourg, fuseau indiqué CET), le cours s'établissait à 1 772,05 points le 1er décembre 2026. La clôture précédente indiquée est de 1 757,30 points, soit une hausse d'environ 0,84 % sur la séance. Le plus bas et le plus haut indiqués pour cette séance sont 1 744,56 et 1 779,32 points. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "L'indice LuxX de la Bourse de Luxembourg valait environ 1 772 points ce mardi, en hausse d'un peu moins de 1 % par rapport à lundi, selon Yahoo Finance.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "LuxX à 1 772,05 points le 1er décembre 2026, clôture précédente 1 757,30, selon Yahoo Finance.",
+          "source_id": "yahoo"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "yahoo",
+          "outlet": "Yahoo Finance",
+          "language": "en",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ELUXX.LU?range=1d&interval=1d",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "importance": "standard",
+      "region": "federal"
+    },
+    {
+      "id": "luxx-fin-novembre",
+      "category": "bourse",
+      "verification": "single_source",
+      "title": "LuxX : l'indice est tombé à 1 682 points le 25 novembre avant de se reprendre",
+      "summary": "La série publiée par CountryEconomy montre un creux à 1 682,34 points le 25 novembre 2026, en baisse de 0,98 % ce jour-là, après 1 699,06 points le 24 novembre. L'indice remonte ensuite : 1 732,51 le 26 novembre (+2,98 %), 1 749,34 le 27 novembre et 1 757,30 le 30 novembre (+0,46 %). (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Fin novembre, le LuxX est descendu à 1 682 points le 25, puis il est revenu à 1 757 le 30. Ces niveaux viennent de la série CountryEconomy.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "LuxX à 1 682,34 points le 25 novembre 2026 et à 1 757,30 le 30 novembre, selon CountryEconomy.",
+          "source_id": "countryeconomy"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "countryeconomy",
+          "outlet": "CountryEconomy",
+          "language": "fr",
+          "url": "https://fr.countryeconomy.com/marches/bourse/luxembourg"
+        }
+      ],
+      "image": null,
+      "importance": "standard",
+      "region": "federal"
+    },
+    {
+      "id": "bce-taux-inchanges-octobre",
+      "category": "taux",
+      "importance": "important",
+      "verification": "cross_checked",
+      "title": "Taux BCE : la BCL affiche 2,50 % au dépôt, inchangés depuis le 16 septembre",
+      "summary": "Le 29 octobre 2026, le Conseil des gouverneurs de la Banque centrale européenne a laissé inchangés ses trois taux directeurs : facilité de dépôt 2,50 %, opérations principales de refinancement 2,65 %, facilité de prêt marginal 2,90 %. La Banque centrale du Luxembourg affiche les mêmes trois taux et les date du 16 septembre 2026. Elle rappelle que son président siège à ce Conseil et que les décisions y prises sont appliquées par les banques centrales nationales, dont la sienne.",
+      "summary_simple": "La BCE n'a pas changé ses taux le 29 octobre. Le dépôt reste à 2,50 % et le refinancement à 2,65 %. La Banque centrale du Luxembourg affiche les mêmes chiffres depuis le 16 septembre.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Taux BCE inchangés le 29 octobre 2026 : dépôt 2,50 %, refinancement 2,65 %, prêt marginal 2,90 %.",
+          "source_id": "bce"
+        },
+        {
+          "kind": "official_figure",
+          "text": "La BCL affiche les mêmes taux et les date du 16 septembre 2026.",
+          "source_id": "bcl"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bce",
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.fr.html",
+          "published_at": "2026-10-29"
+        },
+        {
+          "outlet_id": "bcl",
+          "outlet": "Banque centrale du Luxembourg",
+          "language": "fr",
+          "url": "https://www.bcl.lu/fr/"
+        }
+      ],
+      "image": null,
+      "region": "federal"
+    },
+    {
+      "id": "facilite-depot-sur-un-an",
+      "category": "taux",
+      "verification": "single_source",
+      "title": "Facilité de dépôt : 2,50 % le 1er décembre, contre 2 % un an plus tôt",
+      "summary": "La série statistique de la BCE sur la facilité de dépôt indique 2,50 % le 1er décembre 2026, comme chaque jour publié du 24 au 30 novembre, contre 2,00 % le 1er décembre 2025. Dans la série des dates de changement du taux de refinancement, le niveau est de 2,65 % depuis le 16 septembre 2026. La valeur encore en vigueur le 1er décembre 2025 était de 2,15 %, dernier palier daté du 11 juin 2025 dans cette série. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le taux de dépôt de la BCE est à 2,50 %, un demi-point de plus qu'il y a un an. Le taux de refinancement est à 2,65 %, contre 2,15 % le 1er décembre 2025, selon la BCE.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Facilité de dépôt BCE : 2,50 % le 1er décembre 2026 et 2,00 % le 1er décembre 2025.",
+          "source_id": "bce"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Taux de refinancement à 2,65 % depuis le 16 septembre 2026, après 2,15 % encore en vigueur le 1er décembre 2025.",
+          "source_id": "bce"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bce",
+          "outlet": "Banque centrale européenne",
+          "language": "fr",
+          "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=8&format=csvdata",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "image": null,
+      "importance": "standard",
+      "region": "federal"
+    },
+    {
+      "id": "cssf-questionnaire-ia-psca",
+      "category": "crypto",
+      "verification": "single_source",
+      "title": "CSSF : les prestataires crypto ont jusqu'au 31 décembre pour répondre sur l'IA",
+      "summary": "La CSSF a annoncé le 17 novembre 2026, dans une initiative qu'elle dit mener avec la Banque centrale du Luxembourg, une nouvelle édition du questionnaire sur l'usage de l'intelligence artificielle. Il s'adresse notamment aux banques, aux établissements de paiement et de monnaie électronique, aux PSF et aux prestataires de services sur crypto-actifs, ainsi qu'aux gestionnaires de fonds agréés. Le formulaire de la démarche eDesk doit être envoyé au plus tard le 31 décembre 2026. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "La CSSF demande aux acteurs financiers, y compris les prestataires crypto, de décrire leur usage de l'intelligence artificielle. La réponse est attendue avant la fin décembre.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Questionnaire CSSF sur l'intelligence artificielle ouvert le 17 novembre 2026, à remettre au plus tard le 31 décembre 2026.",
+          "source_id": "cssf"
+        },
+        {
+          "kind": "fact",
+          "text": "Les prestataires de services sur crypto-actifs figurent parmi les entités visées, selon la CSSF.",
+          "source_id": "cssf"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cssf",
+          "outlet": "CSSF",
+          "language": "fr",
+          "url": "https://www.cssf.lu/fr/2026/11/nouvelle-demarche-edesk-questionnaire-sur-lintelligence-artificielle-2/",
+          "published_at": "2026-11-17"
+        }
+      ],
+      "image": null,
+      "importance": "standard",
+      "region": "federal"
+    },
+    {
+      "id": "cssf-fin-transitoire-mica",
+      "category": "crypto",
+      "verification": "single_source",
+      "title": "Crypto : depuis le 1er juillet, la CSSF exige un agrément pour servir les clients",
+      "summary": "La CSSF a rappelé le 2 juillet 2026 que la période transitoire des prestataires de services d'actifs virtuels s'est terminée le 1er juillet. Sans agrément de prestataire de services sur crypto-actifs, ces acteurs ne peuvent plus fournir leurs services dans l'Union. La CSSF invite les clients à vérifier le registre de l'Autorité européenne des marchés financiers et celui de la CSSF. Elle précise aussi qu'un prestataire d'un pays tiers qui démarcherait des clients dans l'Union doit être agréé. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Depuis le 1er juillet 2026, une plateforme crypto doit être agréée pour servir des clients dans l'Union. La CSSF conseille de vérifier cet agrément sur les registres officiels.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Fin le 1er juillet 2026 de la période transitoire : un agrément PSCA est exigé pour fournir des services crypto dans l'Union.",
+          "source_id": "cssf"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cssf",
+          "outlet": "CSSF",
+          "language": "fr",
+          "url": "https://www.cssf.lu/fr/2026/07/mica-fin-de-la-periode-transitoire-pour-les-prestataires-de-services-dactifs-virtuels-le-1er-juillet-2026/",
+          "published_at": "2026-07-02"
+        }
+      ],
+      "image": null,
+      "importance": "standard",
+      "region": "federal"
+    },
+    {
+      "id": "cssf-risques-crypto",
+      "category": "crypto",
+      "verification": "single_source",
+      "title": "La CSSF rappelle quatre risques des crypto-actifs, dont l'absence de garantie",
+      "summary": "Sur sa page consacrée aux crypto-actifs, mise à jour le 22 juillet 2026, la CSSF écrit que ces investissements comportent des risques significatifs : une volatilité élevée, l'absence de garantie comparable à celle des dépôts bancaires, des risques technologiques (failles, piratages, erreurs) et des risques réglementaires, le règlement MiCA ne couvrant que les acteurs agréés dans l'Union. Elle renvoie aussi à un avertissement des autorités européennes de surveillance daté du 6 octobre 2025. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "La CSSF rappelle que les crypto-actifs peuvent beaucoup varier et ne sont pas garantis comme un dépôt bancaire. Elle date cette page du 22 juillet 2026.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "La CSSF : les crypto-actifs ne sont pas protégés par un mécanisme du type fonds de garantie des dépôts.",
+          "source_id": "cssf"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "cssf",
+          "outlet": "CSSF",
+          "language": "fr",
+          "url": "https://www.cssf.lu/fr/crypto-actifs/",
+          "published_at": "2026-07-22"
+        }
+      ],
+      "image": null,
+      "importance": "standard",
+      "region": "federal"
     }
   ],
   "laws": [
@@ -3991,5 +4417,1714 @@
       "source": "STATEC / ADEM",
       "source_url": "https://statistiques.public.lu/fr/actualites/2026/adem-10-26.html"
     }
-  ]
+  ],
+  "pledges": [
+    {
+      "id": "bareme-4-tranches-2024",
+      "title": "Adapter le barème de l'impôt de 4 tranches indiciaires au 1er janvier 2024",
+      "theme": "Fiscalité",
+      "level": "federal",
+      "announced": "« Au 1er janvier 2024, le barème d'imposition des personnes physiques sera adapté de 4 tranches indiciaires, y compris l'adaptation du barème de 2,5 tranches indiciaires déjà arrêtée. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "33",
+        "section": "Finances publiques et fiscalité — Fiscalité des personnes physiques",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "La Chambre a adopté le 20 décembre 2023 le projet de loi n° 8343 adaptant le barème à hauteur de 4 tranches indiciaires à partir du 1er janvier 2024 (communiqué du ministère des Finances) ; loi du 22 décembre 2023 publiée au Mémorial A n° 826.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Gouvernement – Adaptation du barème approuvée par la Chambre (20.12.2023)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2023/12-decembre/20-adaptation-bareme-impot.html"
+        },
+        {
+          "label": "Legilux – Loi du 22 décembre 2023 (Mémorial A 826)",
+          "url": "https://legilux.public.lu/filestore/eli/etat/leg/loi/2023/12/22/a826/jo/fr/pdfa/eli-etat-leg-loi-2023-12-22-a826-jo-fr-pdfa.pdf"
+        }
+      ]
+    },
+    {
+      "id": "neutraliser-tranches-indiciaires",
+      "title": "Neutraliser dans le barème les autres tranches indiciaires échues depuis 2017",
+      "theme": "Fiscalité",
+      "level": "federal",
+      "announced": "« A moins que la trajectoire budgétaire ne le permette pas, les autres tranches indiciaires échues depuis le 1er janvier 2017 ou à échoir seront neutralisées dans le barème au courant de la présente législature. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "33",
+        "section": "Finances publiques et fiscalité — Fiscalité des personnes physiques",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le paquet fiscal 2025 prévoit « l'assainissement de 2,5 tranches d'index » (Chambre des Députés, juillet 2024). Selon le gouvernement, la loi sur la classe d'impôt unique (votée le 28.10.2026) prévoit en outre une indexation automatique du barème après 4 tranches indiciaires, à partir de 2028. Neutralisation complète de toutes les tranches non établie par ces sources.",
+      "status": "partiellement",
+      "sources": [
+        {
+          "label": "Chambre des Députés – Paquet fiscal : 2,5 tranches d'index",
+          "url": "https://www.chd.lu/fr/node/2463"
+        },
+        {
+          "label": "Gouvernement – Feu vert à la classe d'impôt unique (28.10.2026)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/28-roth-classe-impot.html"
+        }
+      ]
+    },
+    {
+      "id": "classe-impot-unique",
+      "title": "Présenter en 2026 un projet de réforme instaurant une classe d'impôt unique",
+      "theme": "Fiscalité",
+      "level": "federal",
+      "announced": "« Le Gouvernement entamera les travaux en vue de la mise en place d'une classe d'impôt unique avec l'engagement de présenter un projet de réforme pour l'année 2026. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "33",
+        "section": "Finances publiques et fiscalité — Fiscalité des personnes physiques",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Projet de loi n° 8676 déposé le 06.01.2026 par Gilles Roth, adopté le 28.10.2026 par 37 voix contre 11 et 12 abstentions ; loi du 18 novembre 2026 (Mémorial A n° 568). La classe unique s'applique à partir du 1er janvier 2028, avec une période transitoire de 25 ans pour les couples imposés collectivement avant 2028, selon le gouvernement.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Chambre des Députés – Dossier 8676",
+          "url": "https://www.chd.lu/fr/dossier/8676"
+        },
+        {
+          "label": "Gouvernement – Classe d'impôt unique à partir de 2028 (28.10.2026)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/28-roth-classe-impot.html"
+        },
+        {
+          "label": "Legilux – Loi du 18 novembre 2026 (Mémorial A 568)",
+          "url": "https://legilux.public.lu/filestore/eli/etat/leg/loi/2026/11/18/a568/jo/fr/pdfa/eli-etat-leg-loi-2026-11-18-a568-jo-fr-pdfa.pdf"
+        }
+      ]
+    },
+    {
+      "id": "allegement-classe-1a",
+      "title": "Alléger transitoirement l'impôt des contribuables de la classe 1a",
+      "theme": "Fiscalité",
+      "level": "federal",
+      "announced": "« Transitoirement, le traitement fiscal des personnes appartenant à la classe d'impôt 1a sera revu dans le sens d'un allègement fiscal. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "33",
+        "section": "Finances publiques et fiscalité — Fiscalité des personnes physiques",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "La loi du 20 décembre 2024 (Mémorial A n° 589) porte le crédit d'impôt monoparental à 3 504 euros au maximum à partir de l'année d'imposition 2025, selon l'Administration des contributions directes. Selon la Chambre, les familles monoparentales devaient voir leurs impôts s'alléger le plus.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Legilux – Loi du 20 décembre 2024 (Mémorial A 589)",
+          "url": "https://legilux.public.lu/filestore/eli/etat/leg/loi/2024/12/20/a589/jo/fr/pdfa/eli-etat-leg-loi-2024-12-20-a589-jo-fr-pdfa.pdf"
+        },
+        {
+          "label": "ACD – Crédit d'impôt monoparental à partir de 2025",
+          "url": "https://impotsdirects.public.lu/fr/az/c/cim/cim2025.html"
+        },
+        {
+          "label": "Chambre des Députés – Paquet fiscal",
+          "url": "https://www.chd.lu/fr/node/2463"
+        }
+      ]
+    },
+    {
+      "id": "allegement-jeunes-actifs",
+      "title": "Introduire un allègement fiscal pour les personnes qui entrent dans la vie active",
+      "theme": "Fiscalité",
+      "level": "federal",
+      "announced": "« Le Gouvernement introduira un abattement fiscal jusqu'à un certain niveau de revenu en faveur des personnes qui entrent dans la vie active. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "33",
+        "section": "Finances publiques et fiscalité — Fiscalité des personnes physiques",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Depuis l'année d'imposition 2025, l'employeur peut verser une « prime jeune salarié » exemptée jusqu'à 5 000 euros (rémunération brute ≤ 50 000 euros), dégressive et sans exemption au-delà de 100 000 euros (ACD). La Chambre précise qu'elle vise la première embauche en CDI. Il s'agit d'une prime exemptée et non d'un abattement général, d'où le statut partiel.",
+      "status": "partiellement",
+      "sources": [
+        {
+          "label": "ACD – Prime jeune salarié",
+          "url": "https://impotsdirects.public.lu/fr/az/p/prime-jeune-salarie.html"
+        },
+        {
+          "label": "Chambre des Députés – Paquet fiscal",
+          "url": "https://www.chd.lu/fr/node/2463"
+        }
+      ]
+    },
+    {
+      "id": "trajectoire-taxe-co2",
+      "title": "Respecter la trajectoire de la taxe CO2 définie dans le PNEC",
+      "theme": "Climat",
+      "level": "federal",
+      "announced": "« La trajectoire de la taxe CO2 définie dans le Plan national d'énergie et du climat (PNEC) sera respectée. Les recettes ainsi générées seront utilisées pour financer des mesures de compensation sociale, des mesures et solutions de lutte contre le changement climatique et des investissements dans la transition énergétique. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "33",
+        "section": "Finances publiques et fiscalité — Fiscalité des personnes physiques",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Selon le STATEC, la taxe CO2, fixée à 20 €/t en 2021, a augmenté de 5 €/t par an pour atteindre 45 €/t en 2026. Ces sources ne permettent pas de vérifier la conformité exacte à la trajectoire du PNEC ni l'affectation des recettes : engagement en cours sur la législature.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "STATEC – Évaluation de la taxe CO2 luxembourgeoise (Note de conjoncture 1-2026)",
+          "url": "https://statistiques.public.lu/dam-assets/catalogue-publications/note-conjoncture/2026/ndc-1-26/ndc-1-26-7-1-etude.pdf"
+        }
+      ]
+    },
+    {
+      "id": "etude-ocde-finances-publiques",
+      "title": "Mandater l'OCDE pour une étude sur la gestion des finances publiques",
+      "theme": "Finances publiques",
+      "level": "federal",
+      "announced": "« Le Gouvernement mandatera l'Organisation de Coopération et de Développement économiques (OCDE) pour réaliser une étude sur la gestion des finances publiques au Luxembourg avec l'objectif de dégager d'une part des pistes permettant de moderniser les pratiques de budgétisation et d'introduire d'autre part une gestion budgétaire par objectifs. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "33",
+        "section": "Finances publiques et fiscalité — Politique budgétaire",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "L'OCDE a publié en février 2025 sa « Revue du système de finances publiques du Luxembourg », qui recommande une budgétisation par programme avec des indicateurs de performance, des analyses d'impact et des revues de dépenses régulières. La mise en œuvre de ces recommandations n'est pas évaluée ici.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "OCDE – Revue du système de finances publiques du Luxembourg (2025, PDF)",
+          "url": "https://www.oecd.org/content/dam/oecd/fr/publications/reports/2025/02/revue-du-systeme-de-finances-publiques-du-luxembourg_1231f2a8/ff201060-fr.pdf"
+        },
+        {
+          "label": "Paperjam – L'OCDE plaide pour un budget axé sur la performance",
+          "url": "https://paperjam.lu/article/locde-veut-un-budget-axe-sur-la-performance"
+        }
+      ]
+    },
+    {
+      "id": "irc-moyenne-ocde",
+      "title": "Rapprocher les taux d'impôt des sociétés de la moyenne de l'OCDE",
+      "theme": "Fiscalité",
+      "level": "federal",
+      "announced": "« Le Gouvernement s'engage à adapter à moyen terme les taux de l'impôt sur le revenu des collectivités et de l'impôt commercial communal de manière à les rapprocher à la moyenne applicable dans les pays de l'OCDE. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "34",
+        "section": "Finances publiques et fiscalité — Fiscalité des entreprises",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "La loi du 20 décembre 2024 (Mémorial A n° 589) abaisse le taux de l'IRC de 17 % à 16 % au-delà de 200 000 euros de revenu imposable, et de 15 % à 14 % pour les petites entreprises, selon la Chambre, à partir de 2025. Pas de source ici sur l'impôt commercial communal ni sur l'atteinte de la moyenne OCDE : engagement à moyen terme en cours.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Legilux – Loi du 20 décembre 2024 (Mémorial A 589)",
+          "url": "https://legilux.public.lu/filestore/eli/etat/leg/loi/2024/12/20/a589/jo/fr/pdfa/eli-etat-leg-loi-2024-12-20-a589-jo-fr-pdfa.pdf"
+        },
+        {
+          "label": "Chambre des Députés – Paquet fiscal : baisse de l'IRC",
+          "url": "https://www.chd.lu/fr/node/2463"
+        }
+      ]
+    },
+    {
+      "id": "mesures-fiscales-logement-2024",
+      "title": "Mesures fiscales 2024 pour relancer la construction de logements (Bëllegen Akt, amortissement)",
+      "theme": "Logement",
+      "level": "federal",
+      "announced": "Pour l'exercice 2024 : hausse du taux et de la durée de l'amortissement accéléré des logements construits pour la location (faveur plafonnée), baisse de l'imposition des plus-values immobilières, nouveau crédit d'impôt « Bëllegen Akt » pour l'investissement locatif, hausse du « Bëllegen Akt » pour la résidence principale et des intérêts débiteurs déductibles.",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "34-35",
+        "section": "Finances publiques et fiscalité — Politique fiscale dans le domaine du logement",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Loi du 22 mai 2024 « portant introduction d'un paquet de mesures en vue de la relance du marché du logement » (Mémorial A n° 219). Selon le cabinet ATOZ, une loi votée le 2 avril 2025 a prolongé ces mesures jusqu'au 30 juin 2025 : Bëllegen Akt porté de 30 000 à 40 000 euros, crédit d'impôt de 20 000 euros pour l'investissement locatif, amortissement accéléré de 6 % sur six ans.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Legilux – Loi du 22 mai 2024 (Mémorial A 219)",
+          "url": "https://legilux.public.lu/filestore/eli/etat/leg/loi/2024/05/22/a219/jo/fr/pdfa/eli-etat-leg-loi-2024-05-22-a219-jo-fr-pdfa.pdf"
+        },
+        {
+          "label": "ATOZ – Prolongation des mesures jusqu'au 30 juin 2025 (03.04.2025)",
+          "url": "https://www.atoz.lu/sites/default/files/media/file/250403-ATOZ-Alert.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gestion-locative-sociale-90",
+      "title": "Exonérer à 90 % les loyers d'un logement confié à la gestion locative sociale",
+      "theme": "Logement",
+      "level": "federal",
+      "announced": "« L'exemption des revenus nets réalisés grâce à la location d'un logement à travers un organisme œuvrant dans la gestion locative sociale sera augmentée à 90%. Cette exemption sera étendue en cas de location de logements via les communes. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "35",
+        "section": "Finances publiques et fiscalité — Politique fiscale dans le domaine du logement",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Selon l'Administration des contributions directes, à partir de l'année d'imposition 2024 la tranche exemptée s'élève à 90 % des revenus locatifs nets (75 % en 2023). L'extension aux locations via les communes n'a pas été vérifiée dans ces sources.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "ACD – Immeuble donné en location",
+          "url": "https://impotsdirects.public.lu/fr/az/l/logem_loc.html"
+        },
+        {
+          "label": "Logement.lu – Gestion locative sociale",
+          "url": "https://logement.public.lu/fr/proprietaire/logement-location/gestion-locative-sociale.html"
+        }
+      ]
+    },
+    {
+      "id": "impot-foncier-logements-vides",
+      "title": "Achever la réforme de l'impôt foncier, l'impôt sur les logements vides et la mobilisation des terrains",
+      "theme": "Logement",
+      "level": "federal",
+      "announced": "« Les travaux relatifs à la réforme de l'impôt foncier, à l'introduction d'un impôt national sur les logements non-occupés et à la mobilisation des terrains seront poursuivis […] et seront achevés dans les meilleurs délais. » Un registre des logements non-occupés sera mis en place.",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "35",
+        "section": "Finances publiques et fiscalité — Politique fiscale dans le domaine du logement",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le projet de loi 8082 a été scindé : le volet 8082A (impôt foncier et impôt à la mobilisation des terrains) est « en commission » à la Chambre (mise à jour du 19.11.2026). Selon la Chambre, l'impôt sur les logements non occupés dépend du projet 8086 sur les registres des bâtiments et logements, lui aussi « en commission ».",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Chambre des Députés – Dossier 8082A",
+          "url": "https://www.chd.lu/fr/dossier/8082A"
+        },
+        {
+          "label": "Chambre des Députés – Présentation du projet de réforme de l'impôt foncier",
+          "url": "https://www.chd.lu/fr/logement-impot-foncier-mobilisation-terrains-presentation-juillet-2025"
+        },
+        {
+          "label": "Chambre des Députés – Dossier 8086",
+          "url": "https://www.chd.lu/fr/dossier/8086"
+        }
+      ]
+    },
+    {
+      "id": "reunion-nationale-logement",
+      "title": "Convoquer une réunion nationale « Logement » avec l'État, les communes et le secteur",
+      "theme": "Logement",
+      "level": "federal",
+      "announced": "« Le Gouvernement convoquera une réunion nationale « Logement » réunissant l'État, les communes et les représentants des secteurs concernés, qui aura comme but de discuter des mesures pour encourager rapidement les investissements privés et publics dans la production de logements. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "39",
+        "section": "Logement",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "La réunion nationale « Logement » s'est tenue le 22 février 2024 au château de Senningen, selon le rapport d'activité 2024 du ministère d'État. Selon Le Quotidien, le gouvernement y avait invité le Syvicol et le secteur privé, mais pas les syndicats ; le Tageblatt évoque aussi des « invités non conviés » critiques.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Ministère d'État – Rapport d'activité 2024 (PDF)",
+          "url": "https://gouvernement.lu/dam-assets/publications/rapport-activite/minist-etat/20250703-rapport-dactivit-2024-vf.pdf"
+        },
+        {
+          "label": "Le Quotidien – Logement : une discussion sans les syndicats",
+          "url": "https://www.lequotidien.lu/politique-societe/logement-une-discussion-sans-les-syndicats/456137"
+        },
+        {
+          "label": "Tageblatt – Arbeitsgruppe soll Prozeduren vereinfachen",
+          "url": "https://www.tageblatt.lu/Nachrichten/Mehr-bauen-heisst-besser-wohnenArbeitsgruppe-soll-Prozeduren-vereinfachen-69012.html"
+        }
+      ]
+    },
+    {
+      "id": "effort-defense",
+      "title": "Porter l'effort de défense à 1 % du PIB d'ici 2028, puis viser 2 % du RNB",
+      "theme": "Défense",
+      "level": "federal",
+      "announced": "« L'effort de défense sera porté à un pourcent du produit intérieur brut (PIB) jusqu'en 2028. L'objectif de la défense luxembourgeoise est d'accroître, à moyen terme l'effort de défense à la hauteur de deux pourcents du revenu national brut (RNB) […]. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "30",
+        "section": "Défense — Adaptation de la défense au contexte géopolitique",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le gouvernement a annoncé le 16.05.2025 un effort de 2 % du RNB dès 2025, estimé à 1,18 milliard d'euros. La Cour des comptes relève de son côté des dépenses 2025 attendues à 792 millions d'euros (1,28 % du RNB) et une prévision 2026 de 1 286 millions (2 % du RNB). Les deux versions sont rapportées ; exécution à confirmer.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Gouvernement – Plan 2 % effort de défense (16.05.2025)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/05-mai/16-backes-plan-defense.html"
+        },
+        {
+          "label": "Chambre des Députés – 1,18 milliard d'euros pour la défense dès 2025",
+          "url": "https://www.chd.lu/fr/node/2964"
+        },
+        {
+          "label": "Cour des comptes – Avis sur le budget 2026 (PDF)",
+          "url": "https://cour-des-comptes.public.lu/dam-assets/fr/rapports/avis/avis-budget-2026-vf.pdf"
+        }
+      ]
+    },
+    {
+      "id": "bataillon-binational",
+      "title": "Mettre en place un bataillon de reconnaissance binational belgo-luxembourgeois",
+      "theme": "Défense",
+      "level": "federal",
+      "announced": "« Un bataillon de reconnaissance binational belgo-luxembourgeois sera mis en place. Dans ce contexte le Luxembourg veillera à accroître l'interopérabilité avec ses alliés, notamment au moyen d'un alignement sur le partenaire belge au niveau de la doctrine et des équipements. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "30",
+        "section": "Défense — Consolidation des activités de l'armée",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Selon l'Armée luxembourgeoise, la mise en place et l'exploitation conjointe du bataillon binational s'effectuent en trois phases à l'horizon 2030, avec une intégration initiale à Arlon puis la mise en service progressive d'installations au Grand-Duché. Projet en cours.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Armée luxembourgeoise – Bataillon binational",
+          "url": "https://armee.public.lu/fr/armee-luxembourgeoise/bataillon-binational.html"
+        },
+        {
+          "label": "Paperjam – 324 millions d'euros de munitions pour le bataillon belgo-luxembourgeois",
+          "url": "https://paperjam.lu/article/324-millions-deuros-de-munitions-pour-le-bataillon-belgo-luxembourgeois"
+        }
+      ]
+    },
+    {
+      "id": "indexation-salaires",
+      "title": "Maintenir l'indexation des salaires sous sa forme actuelle",
+      "theme": "Pouvoir d'achat",
+      "level": "federal",
+      "announced": "« Le système d'indexation sera maintenu sous sa forme actuelle. En cas de déclenchement de plusieurs tranches d'indexation par an, une tripartite sera convoquée pour prendre des mesures, afin de lutter contre la perte du pouvoir d'achat des travailleurs et de veiller au maintien de la compétitive des entreprises. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "174",
+        "section": "Travail — Indexation des salaires",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le STATEC a annoncé le 29.05.2026 qu'une nouvelle tranche indiciaire était déclenchée ; la cote d'application passe à 992,24 points au 1er juin 2026, et la CNAP l'applique aux pensions. Le mécanisme reste appliqué à ce jour ; engagement valable pour toute la législature.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "STATEC – Indexation des salaires au 1er juin 2026",
+          "url": "https://statistiques.public.lu/fr/actualites/2026/stn19-26-ipc.html"
+        },
+        {
+          "label": "CNAP – Application indiciaire au 1er juin 2026",
+          "url": "https://cnap.public.lu/fr/actualites/2026/applicationindiciairejuin2026.html"
+        }
+      ]
+    },
+    {
+      "id": "salaire-social-minimum",
+      "title": "Maintenir l'adaptation régulière du salaire social minimum",
+      "theme": "Pouvoir d'achat",
+      "level": "federal",
+      "announced": "« L'adaptation régulière du salaire social minimum selon l'évolution des salaires et du coût de la vie sera maintenue. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "174",
+        "section": "Travail — Salaire social minimum",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le projet de loi 8837 prévoit de relever le salaire social minimum de 3,8 % au 1er janvier 2027 (Chambre des Députés, 25.11.2026). Selon le Conseil de gouvernement du 2 octobre 2026, le SSM s'élèverait alors à 2 876,60 euros. Le vote final reste à intervenir.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Chambre des Députés – Vers une augmentation de 3,8 % du SSM",
+          "url": "https://www.chd.lu/fr/node/4031"
+        },
+        {
+          "label": "Gouvernement – Résumé des travaux du 2 octobre 2026",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/02-conseil-gouvernement.html"
+        }
+      ]
+    },
+    {
+      "id": "consultation-pensions",
+      "title": "Organiser une large consultation sur la viabilité du système de pension",
+      "theme": "Pensions",
+      "level": "federal",
+      "announced": "« Une large consultation sera organisée avec la société civile sur la viabilité à long terme de notre système des retraites, ceci afin de trouver un consensus à ce sujet. L'assurance obligatoire restera le pilier central du système de pension. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "101",
+        "section": "Sécurité sociale — Assurance pension",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Selon le gouvernement, la consultation a recueilli plus de 9 000 contributions citoyennes. Elle a débouché sur le projet de loi 8634, adopté le 18.12.2025 : cotisation globale portée de 24 % à 25,5 % dès 2026, âge légal maintenu à 65 ans, stage d'assurance allongé jusqu'à 8 mois d'ici 2030 pour la pension anticipée, et création d'une pension progressive.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Gouvernement – Vote des adaptations du régime de pension (18.12.2025)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/12-decembre/18-adaptations-pension.html"
+        },
+        {
+          "label": "Chambre des Députés – Dossier 8634",
+          "url": "https://www.chd.lu/fr/dossier/8634"
+        },
+        {
+          "label": "CNAP – Adaptation du régime de pension en 2026",
+          "url": "https://cnap.public.lu/fr/actualites/2026/informationsreforme202601.html"
+        }
+      ]
+    },
+    {
+      "id": "cumul-pension-anticipee",
+      "title": "Mêmes règles de cumul de la pension anticipée pour salariés et indépendants",
+      "theme": "Pensions",
+      "level": "federal",
+      "announced": "« Les salariés et les indépendants profiteront des mêmes conditions de cumul d'une pension de vieillesse anticipée avec les revenus d'une activité professionnelle. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "102",
+        "section": "Sécurité sociale — Pension de vieillesse anticipée",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le projet de loi 8514 a été adopté le 18.12.2025 par 59 voix sur 59 et publié au Journal officiel. Selon le Groupe P.M.E., il instaure une disposition anti-cumul unifiée, applicable indifféremment aux activités salariées et non salariées, avec effet rétroactif au 9 mars 2024.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Chambre des Députés – Dossier 8514",
+          "url": "https://www.chd.lu/fr/dossier/8514"
+        },
+        {
+          "label": "Groupe P.M.E. – Pension anticipée : adaptation des dispositions anti-cumul",
+          "url": "https://www.gpme.lu/blog/actualites-juridiques-2/pension-de-vieillesse-anticipee-et-activite-professionnelle-adaptation-des-dispositions-anti-cumul-37"
+        }
+      ]
+    },
+    {
+      "id": "adoption-non-maries",
+      "title": "Ouvrir l'adoption aux couples non mariés et aux célibataires",
+      "theme": "Famille",
+      "level": "federal",
+      "announced": "« Le droit à l'adoption pour les couples non-mariés et les célibataires sera introduit afin de mettre fin à d'éventuelles inégalités. En cas d'adoption, […] une reconnaissance automatique des deux parents de même sexe sera établie. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "69",
+        "section": "Famille et solidarité — Adoption et reconnaissance des enfants",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le projet de loi 8228 réformant l'adoption a été adopté le 02.04.2025 et publié au Journal officiel (Chambre des Députés). Selon L'essentiel, voté par 55 des 60 députés, il ouvre l'adoption aux partenaires, aux concubins et aux personnes seules. Le volet reconnaissance automatique des parents de même sexe n'est pas vérifié ici.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "Chambre des Députés – Dossier 8228",
+          "url": "https://www.chd.lu/fr/dossier/8228"
+        },
+        {
+          "label": "L'essentiel – Couples ou célibataires, tout le monde pourra adopter",
+          "url": "https://www.lessentiel.lu/fr/story/famille-au-luxembourg-couples-ou-celibataires-tout-le-monde-pourra-adopter-103316606"
+        }
+      ]
+    },
+    {
+      "id": "conge-fausse-couche",
+      "title": "Étendre le congé spécial aux parents touchés par une fausse couche ou une mortinatalité",
+      "theme": "Famille",
+      "level": "federal",
+      "announced": "« Afin de donner aux parents le temps de faire leur deuil d'une fausse couche ou d'une mortinatalité, le Gouvernement étendra sous certaines conditions le congé spécial des parents en cas de décès d'un enfant mineur à ceux subissant la mort d'un enfant à naître. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "69",
+        "section": "Famille et solidarité — Congé en cas de fausse couche",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le 10.08.2026, en réponse à la question parlementaire n° 4466, le ministre du Travail Marc Spautz indique que l'avant-projet de loi n'est pas encore déposé. Il devait être présenté aux partenaires sociaux (CPTE) à l'automne 2026. Aucun dépôt n'est vérifié à ce jour.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Chambre des Députés – Réponse à la question parlementaire n° 4466 (PDF)",
+          "url": "https://wdocs-pub.chd.lu/docs/Dossier_Question_ecrite_4466/20260921_Reponse.pdf"
+        },
+        {
+          "label": "L'essentiel – Le congé en cas de fausse couche tarde à voir le jour",
+          "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-le-conge-en-cas-de-fausse-couche-se-fait-attendre-103615491"
+        }
+      ]
+    },
+    {
+      "id": "majoration-age-allocations",
+      "title": "Augmenter la majoration d'âge des allocations familiales pour les plus de 12 ans",
+      "theme": "Famille",
+      "level": "federal",
+      "announced": "« Le Gouvernement adaptera régulièrement les allocations familiales au coût de la vie. Ainsi l'indexation régulière des allocations familiales sera poursuivie. Le Gouvernement augmentera la majoration d'âge pour les enfants de plus de 12 ans. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "69",
+        "section": "Famille et solidarité — Allocations familiales",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Selon la CAE, au 1er janvier 2027 la majoration d'âge à partir de 12 ans augmentera de 15 euros par mois et le montant de base de 45 euros. Le projet de loi 8746, débattu en séance publique le 15.10.2026, figure comme « publié au Journal officiel » sur le site de la Chambre.",
+      "status": "tenue",
+      "sources": [
+        {
+          "label": "CAE – Réforme de l'allocation familiale au 1er janvier 2027",
+          "url": "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html"
+        },
+        {
+          "label": "Chambre des Députés – Allocations familiales en séance publique (15.10.2026)",
+          "url": "https://www.chd.lu/fr/seance-publique-15-octobre-2026-apres-midi-allocations-familles"
+        }
+      ]
+    },
+    {
+      "id": "alphabetisation-francais",
+      "title": "Évaluer puis généraliser l'alphabétisation parallèle en français et en allemand",
+      "theme": "Éducation",
+      "level": "federal",
+      "announced": "« Le projet pilote Zesumme wuessen ! Alphabetiséierung op Franséisch […] sera poursuivi et évalué scientifiquement. […] Sur la base des résultats de l'évaluation scientifique, une généralisation de l'alphabétisation parallèle allemand/français […] »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "118",
+        "section": "Éducation — Alphabétisation parallèle en français et en allemand",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "La Chambre a voté le 03.12.2025 la loi introduisant le choix entre allemand et français comme langue d'alphabétisation à l'école fondamentale publique (gouvernement). En 2026/2027, les parents d'enfants du cycle 1.2 choisissent pour la première fois la langue d'apprentissage du cycle 2. Généralisation progressive en cours.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Gouvernement – Vote de la réforme ALPHA – zesumme wuessen (03.12.2025)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/12-decembre/03-reform-alpha.html"
+        },
+        {
+          "label": "Gouvernement – Rentrée 2026/2027",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/09-septembre/10-meisch-enseignement.html"
+        }
+      ]
+    },
+    {
+      "id": "reforme-cheque-service-accueil",
+      "title": "Réformer le chèque-service accueil pour harmoniser les financements",
+      "theme": "Éducation",
+      "level": "federal",
+      "announced": "« Le « chèque-service accueil » (CSA) sera réformé dans l'optique d'une harmonisation des financements. Cette réforme sera élaborée en étroite concertation avec les représentants des prestataires (Syvicol, FEDAS, FELSEA). »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "117",
+        "section": "Éducation — Réforme du système « Chèque-service accueil »",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Le ministre Claude Meisch a présenté la réforme le 12.01.2026 (gouvernement). Le projet de loi 8686 modifiant la loi sur l'enfance et la jeunesse, déposé le 15.01.2026, est « en commission » à la Chambre (mise à jour du 18.11.2026). Selon le gouvernement, toutes les structures recevraient une nouvelle compensation étatique dès 2027.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Gouvernement – Réforme du chèque-service accueil (12.01.2026)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/01-janvier/12-meisch-cheque-service-accueil.html"
+        },
+        {
+          "label": "Chambre des Députés – Dossier 8686",
+          "url": "https://www.chd.lu/fr/dossier/8686"
+        }
+      ]
+    },
+    {
+      "id": "tram-rapide-esch",
+      "title": "Développer le tramway, dont le tram rapide Luxembourg–Esch-sur-Alzette",
+      "theme": "Mobilité",
+      "level": "federal",
+      "announced": "« Le Gouvernement s'engage à développer davantage le tramway outre des lignes actuellement prévues au niveau de la Ville de Luxembourg. Au-delà du projet de tramway rapide entre la ville de Luxembourg et Esch-sur-Alzette, la possibilité de créer d'autres liaisons de tramway rapide sera examinée […]. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "199",
+        "section": "Mobilité — Tramway",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Selon la Chambre (04.06.2026), la ministre Yuriko Backes a indiqué en commission que la 1re section du tram rapide, jusqu'au pôle de Foetz, devrait être mise en service à partir de 2031. Elle a ajouté que le budget initial d'environ 900 millions d'euros sera dépassé.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Chambre des Députés – Zoom sur le projet du tram « rapide »",
+          "url": "https://www.chd.lu/fr/node/3714"
+        },
+        {
+          "label": "Gouvernement – Tram rapide : Yuriko Backes en commission (04.06.2026)",
+          "url": "https://gouvernement.lu/fr/actualites/agenda.gouvernement2024+fr+actualites+toutes_actualites+communiques+2026+06-juin+04-backes-tram-rapide.html"
+        }
+      ]
+    },
+    {
+      "id": "wifi-gares-trains",
+      "title": "Wi-Fi gratuit dans toutes les gares et sur les lignes ferroviaires nationales",
+      "theme": "Mobilité",
+      "level": "federal",
+      "announced": "« Le Wi-Fi gratuit sera introduit d'une part dans toutes les gares qui n'en sont pas encore équipées et d'autre part sur les lignes ferroviaires nationales. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "198",
+        "section": "Mobilité — Train",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Selon les CFL, toutes les gares et tous les arrêts sont équipés d'un Wi-Fi gratuit depuis début 2024. À bord, le Wi-Fi gratuit est disponible dans les trains Coradia, mais aucune source vérifiée n'atteste une couverture de toutes les lignes nationales.",
+      "status": "partiellement",
+      "sources": [
+        {
+          "label": "CFL – Wifi dans les gares",
+          "url": "https://groupe.cfl.lu/fr-fr/project/detail/wifi-at-the-train-stations"
+        },
+        {
+          "label": "CFL – Le défi de la connectivité mobile sur le réseau CFL",
+          "url": "https://www.wearecfl.lu/4-0-le-defi-de-la-connectivite-mobile-sur-le-reseau-cfl/"
+        }
+      ]
+    },
+    {
+      "id": "cadastre-eolien",
+      "title": "Établir un cadastre éolien accessible au public",
+      "theme": "Énergie",
+      "level": "federal",
+      "announced": "« À l'instar du cadastre solaire, le Gouvernement établira un cadastre éolien publiquement accessible et qui renseignera le potentiel éolien de l'intégralité du territoire national. »",
+      "agreement": {
+        "document": "Accord de coalition 2023-2028 « Lëtzebuerg fir d'Zukunft stäerken » (CSV-DP)",
+        "page": "56",
+        "section": "Environnement, climat et énergies renouvelables — Cadastre éolien",
+        "url": "https://gouvernement.lu/dam-assets/documents/dossier/formation-gouvernement-2023/accord-coalition.pdf"
+      },
+      "outcome": "Selon le Mouvement écologique (Mecoskop), des travaux sont en cours pour faciliter les procédures, mais aucun résultat ni mesure de mise en œuvre n'est connu à ce jour. Aucune publication officielle d'un cadastre éolien n'a été trouvée. Statut incertain : à revoir.",
+      "status": "pas_commencee",
+      "sources": [
+        {
+          "label": "Mecoskop (Mouvement écologique) – Cadastre éolien",
+          "url": "https://mecoskop.lu/fr/promises/creation-dun-cadastre-eolien-et-promotion-de-lenergie-eolienne/"
+        }
+      ]
+    }
+  ],
+  "market": {
+    "disclaimer": "information, pas un conseil financier",
+    "recap": {
+      "period": {
+        "start": "2026-11-24",
+        "end": "2026-12-01"
+      },
+      "title": "Marchés : taux BCE inchangés, or et gaz en hausse sur sept jours",
+      "summary": "Du 24 novembre au 1er décembre 2026, les taux directeurs de la BCE n'ont pas bougé : la facilité de dépôt est restée à 2,50 %. En euros, le bitcoin et l'ether ont légèrement progressé sur sept jours, selon CoinGecko. L'once d'or a gagné environ 2 % sur la même fenêtre, le Brent est resté proche de son niveau d'il y a une semaine et le gaz naturel américain a monté, d'après les clôtures relevées chez Yahoo Finance. L'euro valait 1,0907 dollar le 1er décembre, un peu moins que le 24 novembre, selon le cours de référence Frankfurter. Le LuxX s'affichait en hausse sur la séance du 1er décembre. Ces chiffres décrivent les cours, ils ne disent pas quoi acheter.",
+      "highlights": [
+        {
+          "instrument_id": "btc",
+          "label": "Bitcoin",
+          "change_pct": 1.3465,
+          "note": "Variation sur sept jours en euros, relevée chez CoinGecko le 1er décembre."
+        },
+        {
+          "instrument_id": "gold",
+          "label": "Or",
+          "change_pct": 2.0382,
+          "note": "Contrat GC=F, écart entre la dernière clôture et celle d'il y a sept jours."
+        },
+        {
+          "instrument_id": "brent",
+          "label": "Brent",
+          "change_pct": 0.6674,
+          "note": "Contrat BZ=F, écart entre la dernière clôture et celle d'il y a sept jours."
+        },
+        {
+          "instrument_id": "gas",
+          "label": "Gaz naturel",
+          "change_pct": 5.7779,
+          "note": "Contrat NG=F, écart entre la dernière clôture et celle d'il y a sept jours."
+        },
+        {
+          "instrument_id": "eur-usd",
+          "label": "EUR/USD",
+          "change_pct": -0.5108,
+          "note": "Cours de référence Frankfurter, du 24 novembre au 1er décembre."
+        },
+        {
+          "instrument_id": "ecb-deposit",
+          "label": "Taux de dépôt BCE",
+          "change_pct": 0,
+          "note": "Aucun changement sur la semaine : la facilité de dépôt reste à 2,50 %."
+        }
+      ]
+    },
+    "quotes": [
+      {
+        "id": "luxx",
+        "kind": "index",
+        "symbol": "LUXXX",
+        "name": "LuxX",
+        "currency": "EUR",
+        "price": 1772.05,
+        "change_24h": 0.8392,
+        "change_7d": null,
+        "change_1y": null,
+        "change_unit": "percent",
+        "sparkline": [
+          1757.3,
+          1772.05
+        ],
+        "as_of": "2026-12-01T16:49:03Z",
+        "source": "Yahoo Finance, indice ^LUXX.LU, place de Luxembourg, fuseau CET indiqué par la source"
+      },
+      {
+        "id": "btc",
+        "kind": "crypto",
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "currency": "EUR",
+        "price": 55519,
+        "change_24h": 2.9064,
+        "change_7d": 1.3465,
+        "change_1y": -29.3004,
+        "change_unit": "percent",
+        "sparkline": [
+          59689.318504,
+          59833.828961,
+          59898.139837,
+          59758.920538,
+          59588.227101,
+          59216.484658,
+          59165.864085,
+          59331.929841,
+          59137.654978,
+          59083.664596,
+          59164.327367,
+          58679.194613,
+          59350.525525,
+          58985.895062,
+          58816.962071,
+          58591.095675,
+          58683.06084,
+          58012.720696,
+          58131.219135,
+          58302.094964,
+          58512.263405,
+          59547.643749,
+          59708.746262,
+          59840.724496,
+          60216.331744,
+          60189.223234,
+          60047.359565,
+          60374.147783,
+          60447.388991,
+          60792.10788,
+          60653.126114,
+          60708.561266,
+          60899.930386,
+          60743.818216,
+          60485.650262,
+          60468.221823,
+          60842.00337,
+          60866.556019,
+          60459.516787,
+          60645.725258,
+          60776.233165,
+          60809.621507,
+          60692.581851,
+          60562.803092,
+          60467.878876,
+          60462.754806,
+          60422.245119,
+          60662.335092,
+          60702.332546,
+          60766.520021,
+          60478.230248,
+          60510.397942,
+          60623.731266,
+          60657.346212,
+          61264.230707,
+          61355.381198,
+          61351.325355,
+          61701.336276,
+          61638.880954,
+          61616.534305,
+          61670.015488,
+          61577.398879,
+          61598.091342,
+          61597.091425,
+          61566.293123,
+          61432.366149,
+          59185.978014,
+          60099.287631,
+          59942.227021,
+          59824.688446,
+          59858.300064,
+          59860.952444,
+          59762.868523,
+          59754.151541,
+          59705.963368,
+          59871.66911,
+          59849.020772,
+          60140.373865,
+          59916.926336,
+          59974.729181,
+          59943.506896,
+          59686.331048,
+          59700.664044,
+          59811.672565,
+          59536.56667,
+          59543.277889,
+          59203.900547,
+          59192.982794,
+          59165.525969,
+          59059.680537,
+          59275.211648,
+          59454.475749,
+          59539.969728,
+          59359.636729,
+          59443.282677,
+          59312.975566,
+          59255.695134,
+          59298.569647,
+          59375.998487,
+          59331.448318,
+          59195.853449,
+          59210.405378,
+          59314.330639,
+          59255.713574,
+          59291.349664,
+          59535.191313,
+          59428.08626,
+          59340.754014,
+          58689.759519,
+          58595.941799,
+          58465.5771,
+          59045.464622,
+          58914.530211,
+          59640.140078,
+          59888.171923,
+          59951.432984,
+          60078.397799,
+          60015.51628,
+          60589.445651,
+          60416.439695,
+          60204.113796,
+          59464.774599,
+          59367.606353,
+          59962.538777,
+          60120.344976,
+          59889.344112,
+          60401.083153,
+          60400.258775,
+          60293.541533,
+          60056.749492,
+          60026.768433,
+          59650.641054,
+          59509.174618,
+          59224.015229,
+          59647.604851,
+          59338.225583,
+          59555.821029,
+          59119.57942,
+          59033.341935,
+          58863.018397,
+          58898.208275,
+          58874.635477,
+          58264.515005,
+          58045.832088,
+          58268.076748,
+          58943.171865,
+          59263.947731,
+          59551.72759,
+          59444.462862,
+          59343.586211,
+          60153.184331,
+          60499.763874,
+          60485.933916,
+          60391.005417,
+          60507.384172,
+          60628.433354,
+          60842.414337,
+          60922.760023,
+          61242.97432,
+          61181.924151,
+          61160.901076,
+          60591.256717,
+          61042.45106,
+          60988.688979,
+          60688.773906,
+          60470.894885,
+          60723.501925,
+          60612.28597
+        ],
+        "as_of": "2026-12-01T21:07:45Z",
+        "source": "CoinGecko, cours en euros, relevé du 1er décembre 2026"
+      },
+      {
+        "id": "eth",
+        "kind": "crypto",
+        "symbol": "ETH",
+        "name": "Ether",
+        "currency": "EUR",
+        "price": 1545.57,
+        "change_24h": 2.6304,
+        "change_7d": 0.7205,
+        "change_1y": -38.8535,
+        "change_unit": "percent",
+        "sparkline": [
+          1673.67027,
+          1678.634624,
+          1682.945603,
+          1677.952426,
+          1671.315298,
+          1656.758963,
+          1654.12045,
+          1661.88699,
+          1658.142088,
+          1655.331426,
+          1658.123704,
+          1639.13879,
+          1651.343341,
+          1642.20589,
+          1645.771423,
+          1637.42926,
+          1646.193363,
+          1630.071138,
+          1643.488948,
+          1647.133492,
+          1643.104699,
+          1677.633817,
+          1680.008631,
+          1683.147421,
+          1688.23841,
+          1684.707992,
+          1685.007988,
+          1690.517869,
+          1694.937705,
+          1700.032578,
+          1696.490164,
+          1696.04379,
+          1700.258386,
+          1692.998495,
+          1685.548534,
+          1688.266297,
+          1699.175014,
+          1701.962979,
+          1693.143845,
+          1698.589246,
+          1704.723715,
+          1702.396664,
+          1696.62861,
+          1690.961889,
+          1690.369807,
+          1692.487554,
+          1698.588608,
+          1702.919337,
+          1702.769823,
+          1703.638006,
+          1691.546958,
+          1687.922947,
+          1698.974883,
+          1699.639036,
+          1720.352839,
+          1726.633248,
+          1730.241593,
+          1739.538608,
+          1732.728478,
+          1733.362853,
+          1729.673998,
+          1727.216349,
+          1728.156247,
+          1722.184863,
+          1722.984336,
+          1723.952801,
+          1653.853002,
+          1671.925499,
+          1669.488312,
+          1669.477111,
+          1669.891527,
+          1669.615013,
+          1666.485014,
+          1662.576218,
+          1655.633466,
+          1661.10904,
+          1660.381346,
+          1668.395809,
+          1663.106207,
+          1664.461286,
+          1661.646414,
+          1654.887657,
+          1656.15084,
+          1657.881879,
+          1651.823282,
+          1651.690565,
+          1645.399451,
+          1647.107663,
+          1645.94583,
+          1640.018611,
+          1646.420071,
+          1649.528282,
+          1652.390242,
+          1644.165804,
+          1647.637898,
+          1646.074724,
+          1644.369381,
+          1643.956184,
+          1646.294702,
+          1646.134254,
+          1641.238402,
+          1641.357562,
+          1644.831071,
+          1642.403467,
+          1642.497583,
+          1650.948129,
+          1648.816885,
+          1647.43217,
+          1625.027223,
+          1620.40279,
+          1614.24117,
+          1636.919734,
+          1633.341981,
+          1652.957538,
+          1657.042189,
+          1659.210552,
+          1664.01269,
+          1656.576837,
+          1670.892541,
+          1667.553569,
+          1664.375373,
+          1641.740733,
+          1638.292566,
+          1654.838992,
+          1660.066937,
+          1653.154997,
+          1671.35818,
+          1674.296508,
+          1678.181029,
+          1672.576629,
+          1671.881505,
+          1662.887543,
+          1657.164996,
+          1648.154231,
+          1664.191384,
+          1654.648888,
+          1658.367081,
+          1638.629234,
+          1638.331326,
+          1633.641677,
+          1634.39022,
+          1644.128665,
+          1628.568392,
+          1622.099575,
+          1629.812651,
+          1645.252524,
+          1659.294872,
+          1663.666936,
+          1660.517108,
+          1657.280496,
+          1687.244968,
+          1704.200574,
+          1698.571693,
+          1696.501728,
+          1696.016746,
+          1701.738296,
+          1700.996519,
+          1702.154538,
+          1709.843204,
+          1708.455446,
+          1715.43112,
+          1701.962245,
+          1707.291224,
+          1698.382176,
+          1685.773827,
+          1680.68488,
+          1688.769395,
+          1688.03311
+        ],
+        "as_of": "2026-12-01T21:07:45Z",
+        "source": "CoinGecko, cours en euros, relevé du 1er décembre 2026"
+      },
+      {
+        "id": "sol",
+        "kind": "crypto",
+        "symbol": "SOL",
+        "name": "Solana",
+        "currency": "EUR",
+        "price": 67.48,
+        "change_24h": 3.3227,
+        "change_7d": 6.5884,
+        "change_1y": -40.8368,
+        "change_unit": "percent",
+        "sparkline": [
+          69.247673,
+          69.363361,
+          69.902035,
+          69.616705,
+          69.58402,
+          68.986279,
+          68.701267,
+          69.224754,
+          68.679635,
+          68.657649,
+          68.767963,
+          67.75011,
+          68.038161,
+          67.590119,
+          67.73872,
+          67.471883,
+          67.813065,
+          66.785835,
+          67.289048,
+          67.653857,
+          67.759167,
+          69.360886,
+          69.792685,
+          70.290376,
+          70.540338,
+          70.591521,
+          70.483261,
+          70.380407,
+          70.770566,
+          71.032805,
+          71.094994,
+          70.988488,
+          71.062948,
+          70.887199,
+          70.598715,
+          70.808007,
+          71.041256,
+          71.045251,
+          70.492532,
+          70.812886,
+          70.899699,
+          71.161506,
+          71.023061,
+          70.986396,
+          70.921548,
+          71.012237,
+          71.241133,
+          71.232511,
+          71.232922,
+          71.578048,
+          70.988471,
+          70.970822,
+          71.173126,
+          71.413427,
+          72.313102,
+          72.660876,
+          72.678788,
+          73.029166,
+          72.959782,
+          73.26088,
+          73.294494,
+          73.527937,
+          73.309317,
+          73.087429,
+          73.07969,
+          73.355388,
+          70.857104,
+          72.104326,
+          72.052262,
+          71.949039,
+          71.906428,
+          71.973981,
+          71.936347,
+          71.900547,
+          71.468428,
+          71.585412,
+          71.665448,
+          72.121094,
+          71.666546,
+          71.687783,
+          71.547013,
+          71.162305,
+          71.367593,
+          71.226158,
+          70.956518,
+          71.001299,
+          70.685823,
+          70.888179,
+          70.842221,
+          70.224194,
+          70.524304,
+          70.636586,
+          70.675067,
+          70.252279,
+          70.438389,
+          70.503856,
+          70.387827,
+          70.305991,
+          70.550969,
+          70.458368,
+          70.215244,
+          70.43043,
+          70.432672,
+          70.318365,
+          70.332448,
+          70.854557,
+          70.706254,
+          70.68121,
+          69.735548,
+          69.570412,
+          69.374597,
+          70.440609,
+          70.583643,
+          71.60229,
+          71.887065,
+          72.037009,
+          72.162881,
+          71.961739,
+          72.523224,
+          72.217412,
+          71.907659,
+          70.704047,
+          70.45691,
+          71.324028,
+          71.396715,
+          71.265559,
+          71.841877,
+          71.963274,
+          71.903684,
+          71.779863,
+          71.986901,
+          71.668943,
+          71.547477,
+          71.20235,
+          71.683324,
+          70.983931,
+          71.379066,
+          70.583898,
+          70.75547,
+          70.69103,
+          70.855805,
+          70.94715,
+          70.420867,
+          70.281116,
+          70.648507,
+          71.370358,
+          71.919794,
+          72.476169,
+          72.157887,
+          72.08475,
+          73.557087,
+          73.844989,
+          73.461916,
+          73.365146,
+          73.021092,
+          73.078934,
+          73.220583,
+          73.394302,
+          73.621469,
+          73.59566,
+          73.871082,
+          73.177469,
+          73.534298,
+          73.393871,
+          73.233654,
+          73.056356,
+          73.647886,
+          73.64272
+        ],
+        "as_of": "2026-12-01T21:07:45Z",
+        "source": "CoinGecko, cours en euros, relevé du 1er décembre 2026"
+      },
+      {
+        "id": "xrp",
+        "kind": "crypto",
+        "symbol": "XRP",
+        "name": "XRP",
+        "currency": "EUR",
+        "price": 0.882017,
+        "change_24h": 2.8768,
+        "change_7d": 4.569,
+        "change_1y": -52.0977,
+        "change_unit": "percent",
+        "sparkline": [
+          0.918663,
+          0.921879,
+          0.924784,
+          0.924149,
+          0.921385,
+          0.913368,
+          0.91697,
+          0.91979,
+          0.917818,
+          0.916264,
+          0.91884,
+          0.913812,
+          0.921646,
+          0.914622,
+          0.912012,
+          0.907764,
+          0.907076,
+          0.893566,
+          0.903164,
+          0.902382,
+          0.905467,
+          0.923854,
+          0.928411,
+          0.938282,
+          0.94093,
+          0.940353,
+          0.936103,
+          0.936369,
+          0.939422,
+          0.951002,
+          0.954549,
+          0.956436,
+          0.957157,
+          0.958316,
+          0.948972,
+          0.952086,
+          0.956124,
+          0.953429,
+          0.949039,
+          0.951284,
+          0.950015,
+          0.95072,
+          0.948591,
+          0.946803,
+          0.949599,
+          0.950258,
+          0.952919,
+          0.952195,
+          0.951828,
+          0.952752,
+          0.946276,
+          0.942788,
+          0.945489,
+          0.948035,
+          0.958368,
+          0.960498,
+          0.959162,
+          0.969347,
+          0.971325,
+          0.978205,
+          0.975828,
+          0.97783,
+          0.979872,
+          0.975118,
+          0.972521,
+          0.968719,
+          0.938124,
+          0.952162,
+          0.948742,
+          0.947606,
+          0.949602,
+          0.950206,
+          0.948584,
+          0.948263,
+          0.944249,
+          0.947877,
+          0.949026,
+          0.953316,
+          0.949305,
+          0.949478,
+          0.948308,
+          0.94557,
+          0.945337,
+          0.944574,
+          0.939435,
+          0.940474,
+          0.937753,
+          0.939021,
+          0.939899,
+          0.934289,
+          0.939762,
+          0.941475,
+          0.940365,
+          0.935769,
+          0.937781,
+          0.937387,
+          0.936316,
+          0.937742,
+          0.939817,
+          0.939087,
+          0.937207,
+          0.93763,
+          0.93707,
+          0.934639,
+          0.932631,
+          0.935108,
+          0.932535,
+          0.930807,
+          0.920321,
+          0.919588,
+          0.915999,
+          0.926232,
+          0.925431,
+          0.94112,
+          0.943992,
+          0.944965,
+          0.947129,
+          0.944296,
+          0.949237,
+          0.947633,
+          0.944121,
+          0.93233,
+          0.929077,
+          0.938703,
+          0.939695,
+          0.934747,
+          0.942327,
+          0.943698,
+          0.943224,
+          0.942187,
+          0.947028,
+          0.942993,
+          0.939454,
+          0.933583,
+          0.942766,
+          0.935999,
+          0.941503,
+          0.932353,
+          0.931308,
+          0.927029,
+          0.928683,
+          0.928773,
+          0.924339,
+          0.923378,
+          0.926594,
+          0.933409,
+          0.940494,
+          0.942161,
+          0.93891,
+          0.937295,
+          0.952136,
+          0.956113,
+          0.950903,
+          0.951013,
+          0.950744,
+          0.954242,
+          0.953094,
+          0.957678,
+          0.960469,
+          0.955871,
+          0.955505,
+          0.950698,
+          0.955062,
+          0.956254,
+          0.951503,
+          0.952171,
+          0.956722,
+          0.957399
+        ],
+        "as_of": "2026-12-01T21:07:45Z",
+        "source": "CoinGecko, cours en euros, relevé du 1er décembre 2026"
+      },
+      {
+        "id": "gold",
+        "kind": "commodity",
+        "symbol": "XAUUSD",
+        "name": "Or",
+        "currency": "USD",
+        "change_unit": "percent",
+        "source": "Yahoo Finance, contrat GC=F (COMEX), clôture",
+        "price": 3634.5,
+        "change_24h": -0.8538,
+        "change_7d": 2.0382,
+        "change_1y": -14.9785,
+        "sparkline": [
+          4142.6001,
+          4150.0,
+          4060.3999,
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073.0,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853.0,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3639.6001,
+          3665.8,
+          3634.5
+        ],
+        "as_of": "2026-12-01T20:59:15Z"
+      },
+      {
+        "id": "brent",
+        "kind": "commodity",
+        "symbol": "BRN",
+        "name": "Pétrole Brent",
+        "currency": "USD",
+        "change_unit": "percent",
+        "source": "Yahoo Finance, contrat BZ=F, clôture",
+        "price": 92.01,
+        "change_24h": -3.8156,
+        "change_7d": 0.6674,
+        "change_1y": 45.6546,
+        "sparkline": [
+          108.79,
+          108.82,
+          113.17,
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          95.44,
+          95.66,
+          92.01
+        ],
+        "as_of": "2026-12-01T20:56:32Z"
+      },
+      {
+        "id": "gas",
+        "kind": "commodity",
+        "symbol": "NG",
+        "name": "Gaz naturel",
+        "currency": "USD",
+        "change_unit": "percent",
+        "source": "Yahoo Finance, contrat NG=F, clôture",
+        "price": 3.515,
+        "change_24h": 3.9019,
+        "change_7d": 5.7779,
+        "change_1y": -28.5714,
+        "sparkline": [
+          2.963,
+          2.79,
+          2.796,
+          2.64,
+          2.602,
+          2.697,
+          2.817,
+          2.952,
+          2.898,
+          2.856,
+          2.895,
+          2.959,
+          2.947,
+          2.998,
+          3.218,
+          3.296,
+          3.215,
+          3.34,
+          3.23,
+          3.122,
+          3.208,
+          3.372,
+          3.268,
+          3.411,
+          3.184,
+          3.323,
+          3.269,
+          3.491,
+          3.383,
+          3.515
+        ],
+        "as_of": "2026-12-01T20:59:21Z"
+      },
+      {
+        "id": "eur-usd",
+        "kind": "fx",
+        "symbol": "EURUSD",
+        "name": "EUR/USD",
+        "currency": "USD",
+        "price": 1.0907,
+        "change_24h": 0.1193,
+        "change_7d": -0.5108,
+        "change_1y": -6.3455,
+        "change_unit": "percent",
+        "sparkline": [
+          1.1208,
+          1.1253,
+          1.1225,
+          1.1215,
+          1.1234,
+          1.1205,
+          1.1193,
+          1.1188,
+          1.115,
+          1.1133,
+          1.113,
+          1.1172,
+          1.1216,
+          1.1179,
+          1.1267,
+          1.1224,
+          1.1165,
+          1.1193,
+          1.1214,
+          1.1127,
+          1.1081,
+          1.1052,
+          1.1014,
+          1.0989,
+          1.0968,
+          1.0992,
+          1.099,
+          1.0939,
+          1.0963,
+          1.0935,
+          1.0975,
+          1.0957,
+          1.0894,
+          1.0907
+        ],
+        "as_of": "2026-12-01T21:08:00Z",
+        "source": "Frankfurter, cours de référence euro-dollar du 1er décembre 2026, consulté à 21:08 UTC"
+      },
+      {
+        "id": "ecb-deposit",
+        "kind": "rate",
+        "symbol": "DFR",
+        "name": "Taux de dépôt BCE",
+        "currency": "%",
+        "price": 2.5,
+        "change_24h": 0,
+        "change_7d": 0,
+        "change_1y": 0.5,
+        "change_unit": "points",
+        "sparkline": [
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.5
+        ],
+        "as_of": "2026-12-01T21:08:00Z",
+        "source": "BCE, série FM facilité de dépôt, observation du 1er décembre 2026 (2,00 % un an plus tôt)"
+      },
+      {
+        "id": "ecb-refi",
+        "kind": "rate",
+        "symbol": "MRR",
+        "name": "Taux de refinancement BCE",
+        "currency": "%",
+        "price": 2.65,
+        "change_24h": 0,
+        "change_7d": 0,
+        "change_1y": 0.5,
+        "change_unit": "points",
+        "sparkline": [
+          3.4,
+          3.15,
+          2.9,
+          2.65,
+          2.4,
+          2.15,
+          2.4,
+          2.65
+        ],
+        "as_of": "2026-12-01T21:08:00Z",
+        "source": "BCE, série FM taux de refinancement, 2,65 % depuis le 16 septembre 2026"
+      }
+    ]
+  }
 }

@@ -1,0 +1,637 @@
+{
+  "schema_version": "1",
+  "document_type": "glossary",
+  "scope": "lu",
+  "language": "fr",
+  "sample": false,
+  "terms": [
+    {
+      "id": "chambre-des-deputes",
+      "term": "Chambre des Députés",
+      "definition": "Le Parlement du Luxembourg. Ses 60 députés sont élus pour cinq ans au suffrage universel direct. Elle vote les lois, le budget de l'État chaque année et contrôle le gouvernement. Ses séances sont publiques.",
+      "sources": [
+        {
+          "label": "Gouvernement – Chambre des députés",
+          "url": "https://gouvernement.lu/fr/systeme-politique/chambre-deputes.html"
+        },
+        {
+          "label": "Chambre des Députés",
+          "url": "https://www.chd.lu/fr"
+        }
+      ],
+      "related_laws": [
+        "pl-8800-budget-2027"
+      ]
+    },
+    {
+      "id": "conseil-d-etat",
+      "term": "Conseil d'État",
+      "definition": "Organe qui donne un avis sur tous les projets et propositions de loi et sur les projets de règlement avant leur vote. Il compte 21 conseillers nommés par le Grand-Duc pour 12 ans. Il peut aussi dispenser une loi d'un second vote à la Chambre.",
+      "sources": [
+        {
+          "label": "Gouvernement – Conseil d'État",
+          "url": "https://gouvernement.lu/fr/systeme-politique/conseil-etat.html"
+        },
+        {
+          "label": "Conseil d'État",
+          "url": "https://conseil-etat.public.lu/fr.html"
+        },
+        {
+          "label": "Chambre des Députés – Dossier 8514 (dispense du second vote)",
+          "url": "https://www.chd.lu/fr/dossier/8514"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "grand-duc",
+      "term": "Grand-Duc",
+      "definition": "Chef de l'État du Luxembourg. Depuis le 3 octobre 2025, c'est le Grand-Duc Guillaume. Selon la Constitution, il représente l'État et exerce le pouvoir exécutif avec le gouvernement. Il promulgue les lois, mais chacun de ses actes doit être contresigné par un ministre.",
+      "sources": [
+        {
+          "label": "Gouvernement – Chef de l'État",
+          "url": "https://gouvernement.lu/fr/systeme-politique/chef-etat.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "gouvernement",
+      "term": "Gouvernement",
+      "definition": "Le Premier ministre et les ministres, qui exercent le pouvoir exécutif avec le Grand-Duc. En pratique, ils doivent avoir la confiance de la majorité de la Chambre. Depuis novembre 2023, le gouvernement est une coalition CSV-DP dirigée par Luc Frieden.",
+      "sources": [
+        {
+          "label": "Gouvernement – Le gouvernement",
+          "url": "https://gouvernement.lu/fr/systeme-politique/gouvernement.html"
+        },
+        {
+          "label": "Gouvernement – Formation du gouvernement 2023",
+          "url": "https://gouvernement.lu/fr/dossiers/2023/formation-gouvernement-2023.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "accord-de-coalition",
+      "term": "accord de coalition",
+      "definition": "Programme commun signé par les partis qui forment le gouvernement. L'accord CSV-DP 2023-2028, « Lëtzebuerg fir d'Zukunft stäerken », a été signé le 16 novembre 2023. Les promesses suivies dans Plurivue en sont tirées.",
+      "sources": [
+        {
+          "label": "Gouvernement – Accord de coalition 2023-2028",
+          "url": "https://gouvernement.lu/fr/publications/accord-coalition/accord-de-coalition-2023-2028.html"
+        },
+        {
+          "label": "Gouvernement – Formation du gouvernement 2023",
+          "url": "https://gouvernement.lu/fr/dossiers/2023/formation-gouvernement-2023.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "projet-de-loi",
+      "term": "projet de loi",
+      "definition": "Texte de loi proposé par le gouvernement et déposé à la Chambre sous un numéro (par exemple 8800 pour le budget 2027). Quand le texte vient d'un ou de plusieurs députés, on parle de proposition de loi. Il passe en commission, reçoit l'avis du Conseil d'État, puis il est voté en séance publique.",
+      "sources": [
+        {
+          "label": "Gouvernement – Chambre des députés",
+          "url": "https://gouvernement.lu/fr/systeme-politique/chambre-deputes.html"
+        },
+        {
+          "label": "Chambre des Députés – Dossiers parlementaires",
+          "url": "https://www.chd.lu/fr/dossier/8676"
+        }
+      ],
+      "related_laws": [
+        "pl-8800-budget-2027",
+        "pl-8847-mutualite-employeurs",
+        "pl-8429-police-communale"
+      ]
+    },
+    {
+      "id": "legilux",
+      "term": "Legilux",
+      "definition": "Site officiel du Journal officiel du Grand-Duché de Luxembourg. Les lois y paraissent au « Mémorial A » après leur promulgation par le Grand-Duc. On y trouve aussi les versions consolidées des textes et les projets de loi.",
+      "sources": [
+        {
+          "label": "Legilux – Journal officiel",
+          "url": "https://legilux.public.lu/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cour-des-comptes",
+      "term": "Cour des comptes",
+      "definition": "Organe indépendant du gouvernement qui contrôle la gestion financière de l'État et des organismes qui reçoivent de l'argent public. Ses cinq membres sont nommés par le Grand-Duc sur une liste de la Chambre. Elle donne chaque année un avis sur le projet de budget.",
+      "sources": [
+        {
+          "label": "Gouvernement – Cour des comptes",
+          "url": "https://gouvernement.lu/fr/systeme-politique/cour-des-comptes.html"
+        },
+        {
+          "label": "Cour des comptes",
+          "url": "https://cour-des-comptes.public.lu/fr.html"
+        }
+      ],
+      "related_laws": [
+        "pl-8800-budget-2027"
+      ]
+    },
+    {
+      "id": "index",
+      "term": "index",
+      "definition": "Mécanisme d'indexation automatique, aussi appelé échelle mobile. Quand la moyenne des prix des six derniers mois a augmenté de 2,5 % par rapport à la dernière tranche, salaires, traitements et pensions sont relevés de 2,5 %. C'est le STATEC qui annonce quand une tranche tombe. La dernière s'applique depuis le 1er juin 2026.",
+      "sources": [
+        {
+          "label": "STATEC – Indexation des salaires au 1er juin 2026",
+          "url": "https://statistiques.public.lu/fr/actualites/2026/stn19-26-ipc.html"
+        },
+        {
+          "label": "CSL – Indexation des salaires",
+          "url": "https://www.csl.lu/fr/vos-droits/salaries/remuneration/indexation/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "tripartite",
+      "term": "Tripartite",
+      "definition": "Le « modèle social luxembourgeois » : un dialogue entre le gouvernement, le patronat et les syndicats pour trouver un consensus sur les grandes questions économiques et sociales. Le Comité de coordination tripartite existe depuis 1977. Il est notamment convoqué en cas de crise.",
+      "sources": [
+        {
+          "label": "Luxembourg.lu – La tripartite",
+          "url": "https://luxembourg.public.lu/fr/societe-et-culture/systeme-politique/tripartite.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "statec",
+      "term": "STATEC",
+      "definition": "Institut national de la statistique et des études économiques du Luxembourg. Il publie notamment l'inflation, les prévisions économiques, les chiffres de l'emploi et de la population, et annonce les tranches indiciaires.",
+      "sources": [
+        {
+          "label": "STATEC – Portail des statistiques",
+          "url": "https://statistiques.public.lu/fr.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cnfp",
+      "term": "CNFP",
+      "definition": "Conseil national des finances publiques. Organisme indépendant chargé de vérifier que le Luxembourg respecte les règles budgétaires et d'évaluer les prévisions économiques et budgétaires du gouvernement.",
+      "sources": [
+        {
+          "label": "CNFP",
+          "url": "https://cnfp.public.lu/fr.html"
+        }
+      ],
+      "related_laws": [
+        "pl-8800-budget-2027"
+      ]
+    },
+    {
+      "id": "frontaliers",
+      "term": "frontaliers",
+      "definition": "Travailleurs qui vivent en France, en Belgique ou en Allemagne et viennent travailler chaque jour au Luxembourg. Selon le STATEC, ils étaient environ 230 000 au premier trimestre 2026 (dont environ 127 000 venant de France), soit près de la moitié des salariés du pays.",
+      "sources": [
+        {
+          "label": "STATEC – Emploi salarié au 1er trimestre 2026 (PDF)",
+          "url": "https://statistiques.public.lu/dam-assets/actualite/2026/stn27-26-emplois-salarie-q1-26/statnews-emploi-salari-2026q1.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "communes",
+      "term": "communes",
+      "definition": "Plus petit échelon administratif du pays. Le Luxembourg en compte 100 depuis le 1er septembre 2023, après plusieurs fusions. Chaque commune est gérée par un conseil communal élu tous les six ans et par un collège des bourgmestre et échevins.",
+      "sources": [
+        {
+          "label": "Luxembourg.lu – Le territoire",
+          "url": "https://luxembourg.public.lu/fr/societe-et-culture/territoire-et-climat/territoire.html"
+        },
+        {
+          "label": "Gouvernement – Système électoral",
+          "url": "https://gouvernement.lu/fr/systeme-politique/systeme-electoral.html"
+        },
+        {
+          "label": "Syvicol – Les origines des communes (PDF)",
+          "url": "https://www.syvicol.lu/media/a523a784-55a6-4c75-a2cb-2bbb18ad38e8/fiche-11-les-origines-des-communes-luxembourgeoises.pdf"
+        }
+      ],
+      "related_laws": [
+        "pl-8429-police-communale"
+      ]
+    },
+    {
+      "id": "cantons",
+      "term": "cantons",
+      "definition": "Les 12 subdivisions du territoire : Capellen, Clervaux, Diekirch, Echternach, Esch-sur-Alzette, Grevenmacher, Luxembourg, Mersch, Redange, Remich, Vianden et Wiltz. Ils n'ont pas d'administration propre. Ils servent à délimiter les quatre circonscriptions électorales (Sud, Centre, Est, Nord).",
+      "sources": [
+        {
+          "label": "Luxembourg.lu – Le territoire",
+          "url": "https://luxembourg.public.lu/fr/societe-et-culture/territoire-et-climat/territoire.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "bourgmestre",
+      "term": "bourgmestre",
+      "definition": "Le maire d'une commune luxembourgeoise. Avec les échevins, il forme le collège des bourgmestre et échevins, l'exécutif de la commune. Le conseil communal, élu par les habitants, joue le rôle de « législateur » au niveau local.",
+      "sources": [
+        {
+          "label": "Gouvernement – Système électoral",
+          "url": "https://gouvernement.lu/fr/systeme-politique/systeme-electoral.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "csv",
+      "term": "CSV",
+      "definition": "Chrëschtlech-Sozial Vollekspartei, parti chrétien-social. Premier parti aux élections législatives de 2023 avec 21 sièges sur 60. Il gouverne depuis novembre 2023 en coalition avec le DP.",
+      "sources": [
+        {
+          "label": "Élections 2023 – CSV",
+          "url": "https://elections.public.lu/fr/elections-legislatives/2023/resultats/partis/csv.html"
+        },
+        {
+          "label": "SIP – Le gouvernement du Grand-Duché 2023 (PDF)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/le-gouvernement-du-grand-duche-de-luxembourg/gouvernement-2023/le-gouvernement-du-grand-duch-de-luxembourg-2023.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "dp",
+      "term": "DP",
+      "definition": "Demokratesch Partei (Parti démocratique). Il a obtenu 14 sièges sur 60 en 2023 et forme le gouvernement avec le CSV depuis novembre 2023.",
+      "sources": [
+        {
+          "label": "Élections 2023 – DP",
+          "url": "https://elections.public.lu/fr/elections-legislatives/2023/resultats/partis/dp.html"
+        },
+        {
+          "label": "SIP – Le gouvernement du Grand-Duché 2023 (PDF)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/le-gouvernement-du-grand-duche-de-luxembourg/gouvernement-2023/le-gouvernement-du-grand-duch-de-luxembourg-2023.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "lsap",
+      "term": "LSAP",
+      "definition": "Lëtzebuerger Sozialistesch Aarbechterpartei (Parti ouvrier socialiste luxembourgeois), dans l'opposition depuis 2023. Il a obtenu 11 sièges en 2023. Selon le gouvernement, il compte 12 députés depuis le ralliement de Ben Polidori en septembre 2024.",
+      "sources": [
+        {
+          "label": "Élections 2023 – LSAP",
+          "url": "https://elections.public.lu/fr/elections-legislatives/2023/resultats/partis/lsap.html"
+        },
+        {
+          "label": "SIP – Le gouvernement du Grand-Duché 2023 (PDF)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/le-gouvernement-du-grand-duche-de-luxembourg/gouvernement-2023/le-gouvernement-du-grand-duch-de-luxembourg-2023.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "dei-greng",
+      "term": "déi gréng",
+      "definition": "Parti écologiste luxembourgeois (« les verts »). Il est passé de 9 à 4 sièges aux élections législatives de 2023 et siège depuis dans l'opposition.",
+      "sources": [
+        {
+          "label": "SIP – Le gouvernement du Grand-Duché 2023 (PDF)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/le-gouvernement-du-grand-duche-de-luxembourg/gouvernement-2023/le-gouvernement-du-grand-duch-de-luxembourg-2023.pdf"
+        },
+        {
+          "label": "Gouvernement – Partis politiques",
+          "url": "https://gouvernement.lu/fr/systeme-politique/partis-politiques.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "adr",
+      "term": "ADR",
+      "definition": "Alternativ Demokratesch Reformpartei (Parti réformiste d'alternative démocratique). Il a obtenu 5 sièges aux élections législatives de 2023 et siège dans l'opposition.",
+      "sources": [
+        {
+          "label": "SIP – Le gouvernement du Grand-Duché 2023 (PDF)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/le-gouvernement-du-grand-duche-de-luxembourg/gouvernement-2023/le-gouvernement-du-grand-duch-de-luxembourg-2023.pdf"
+        },
+        {
+          "label": "Gouvernement – Partis politiques",
+          "url": "https://gouvernement.lu/fr/systeme-politique/partis-politiques.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "piraten",
+      "term": "Piraten",
+      "definition": "Parti pirate luxembourgeois (Piratepartei). Il a obtenu 3 sièges en 2023. Selon le gouvernement, il n'en compte plus que 2 depuis le départ du député Ben Polidori en juillet 2024.",
+      "sources": [
+        {
+          "label": "SIP – Le gouvernement du Grand-Duché 2023 (PDF)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/le-gouvernement-du-grand-duche-de-luxembourg/gouvernement-2023/le-gouvernement-du-grand-duch-de-luxembourg-2023.pdf"
+        },
+        {
+          "label": "Gouvernement – Partis politiques",
+          "url": "https://gouvernement.lu/fr/systeme-politique/partis-politiques.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "dei-lenk",
+      "term": "déi Lénk",
+      "definition": "« La Gauche », parti luxembourgeois. Il a obtenu 2 sièges aux élections législatives de 2023, comme en 2018, et siège dans l'opposition.",
+      "sources": [
+        {
+          "label": "SIP – Le gouvernement du Grand-Duché 2023 (PDF)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/brochure/le-gouvernement-du-grand-duche-de-luxembourg/gouvernement-2023/le-gouvernement-du-grand-duch-de-luxembourg-2023.pdf"
+        },
+        {
+          "label": "Gouvernement – Partis politiques",
+          "url": "https://gouvernement.lu/fr/systeme-politique/partis-politiques.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "chambres-professionnelles",
+      "term": "chambres professionnelles",
+      "definition": "Cinq organismes qui défendent les intérêts d'un groupe professionnel : Chambre des salariés, Chambre des fonctionnaires et employés publics, Chambre d'agriculture, Chambre de commerce et Chambre des métiers. Le gouvernement doit leur demander leur avis sur les lois qui les concernent, une particularité luxembourgeoise.",
+      "sources": [
+        {
+          "label": "Gouvernement – Chambres professionnelles",
+          "url": "https://gouvernement.lu/fr/systeme-politique/chambres-professionnelles.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "csl",
+      "term": "CSL",
+      "definition": "Chambre des salariés, la chambre professionnelle qui défend les intérêts des salariés. Elle est née en 2009 de la fusion de la Chambre des employés privés et de la Chambre du travail. Elle rend des avis sur les projets de loi et informe les salariés sur leurs droits.",
+      "sources": [
+        {
+          "label": "Gouvernement – Chambres professionnelles",
+          "url": "https://gouvernement.lu/fr/systeme-politique/chambres-professionnelles.html"
+        },
+        {
+          "label": "CSL",
+          "url": "https://www.csl.lu/fr/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "uel",
+      "term": "UEL",
+      "definition": "Union des entreprises luxembourgeoises. Elle représente les deux chambres professionnelles patronales et les six principales fédérations professionnelles, soit selon elle l'ensemble des emplois marchands du pays. C'est la voix du patronat dans le dialogue social.",
+      "sources": [
+        {
+          "label": "UEL – Qui sommes-nous ?",
+          "url": "https://uel.lu/fr/qui-sommes-nous/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "ces",
+      "term": "CES",
+      "definition": "Conseil économique et social, organe consultatif réunissant des représentants des employeurs, des salariés et du gouvernement. Il étudie les questions économiques, sociales et financières et donne des avis sur les projets de loi et de règlement.",
+      "sources": [
+        {
+          "label": "Luxembourg.lu – La tripartite",
+          "url": "https://luxembourg.public.lu/fr/societe-et-culture/systeme-politique/tripartite.html"
+        },
+        {
+          "label": "Gouvernement – Conseil économique et social",
+          "url": "https://gouvernement.lu/fr/systeme-politique/conseil-eco-social.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "adem",
+      "term": "ADEM",
+      "definition": "Agence pour le développement de l'emploi, le service public de l'emploi au Luxembourg. Elle accompagne les demandeurs d'emploi inscrits, aide les employeurs à recruter et publie chaque mois les chiffres du chômage.",
+      "sources": [
+        {
+          "label": "ADEM",
+          "url": "https://adem.public.lu/fr.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cns",
+      "term": "CNS",
+      "definition": "Caisse nationale de santé. Elle rembourse les soins de santé, verse les indemnités de maladie et de maternité et gère l'assurance dépendance pour les assurés du secteur privé (salariés et indépendants).",
+      "sources": [
+        {
+          "label": "CNS – Assuré",
+          "url": "https://cns.public.lu/fr/assure.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cnap",
+      "term": "CNAP",
+      "definition": "Caisse nationale d'assurance pension (« Pensiounskeess »). Elle verse les pensions du régime général et applique les adaptations décidées par la loi, comme les tranches d'index ou la réforme des pensions entrée en vigueur en 2026.",
+      "sources": [
+        {
+          "label": "CNAP",
+          "url": "https://cnap.public.lu/fr.html"
+        },
+        {
+          "label": "CNAP – Adaptation du régime de pension en 2026",
+          "url": "https://cnap.public.lu/fr/actualites/2026/informationsreforme202601.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cae",
+      "term": "CAE",
+      "definition": "Caisse pour l'avenir des enfants. Elle verse les allocations familiales (« Kannergeld »), l'allocation de rentrée scolaire et les indemnités de congé parental. Au 1er janvier 2027, l'allocation de base augmente de 45 euros par mois.",
+      "sources": [
+        {
+          "label": "CAE",
+          "url": "https://cae.public.lu/fr.html"
+        },
+        {
+          "label": "CAE – Réforme de l'allocation familiale 2027",
+          "url": "https://cae.public.lu/fr/actualites/2026/reform-alloc-fam.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "salaire-social-minimum",
+      "term": "salaire social minimum",
+      "definition": "Le salaire minimum légal (SSM) que tout employeur doit payer au Luxembourg. Depuis le 1er juin 2026, il est de 2 771,33 euros bruts par mois pour un adulte non qualifié et de 3 325,59 euros pour un salarié qualifié (120 %). Le projet de loi 8837 prévoit une hausse de 3,8 % au 1er janvier 2027.",
+      "sources": [
+        {
+          "label": "ITM – Salaires",
+          "url": "https://itm.public.lu/fr/conditions-travail/salaires.html"
+        },
+        {
+          "label": "Chambre des Députés – Hausse de 3,8 % du SSM",
+          "url": "https://www.chd.lu/fr/node/4031"
+        }
+      ],
+      "related_laws": [
+        "pl-8847-mutualite-employeurs"
+      ]
+    },
+    {
+      "id": "classe-d-impot",
+      "term": "classe d'impôt",
+      "definition": "Catégorie qui fixe le barème de l'impôt sur le revenu selon la situation familiale : 1 (célibataire), 1a (par exemple parent seul) et 2 (couple marié ou pacsé imposé ensemble). Une loi du 18 novembre 2026 crée une classe d'impôt unique à partir de 2028, avec une transition de 25 ans pour les couples.",
+      "sources": [
+        {
+          "label": "Gouvernement – Classe d'impôt unique (28.10.2026)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/28-roth-classe-impot.html"
+        },
+        {
+          "label": "Chambre des Députés – Dossier 8676",
+          "url": "https://www.chd.lu/fr/dossier/8676"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "bellegen-akt",
+      "term": "Bëllegen Akt",
+      "definition": "Crédit d'impôt qui réduit les droits d'enregistrement et de transcription payés chez le notaire lors de l'achat d'un logement destiné à devenir sa résidence principale. Il atteint 40 000 euros par acheteur, selon l'administration.",
+      "sources": [
+        {
+          "label": "Guichet.lu – Crédit d'impôt sur les actes notariés",
+          "url": "https://guichet.public.lu/fr/citoyens/fiscalite/immobilier/achat-vente-donation/credit-impot-actes-notaries.html"
+        },
+        {
+          "label": "AED – Crédit d'impôt « Bëllegen Akt »",
+          "url": "https://pfi.public.lu/fr/citoyen/enregistrement/credit-impot.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cheque-service-accueil",
+      "term": "chèque-service accueil",
+      "definition": "Aide de l'État qui réduit ce que les parents paient pour la garde des enfants dans les structures d'éducation et d'accueil, en tenant compte de la situation de la famille. Une réforme (projet de loi 8686) a été présentée en janvier 2026.",
+      "sources": [
+        {
+          "label": "Gouvernement – Réforme du chèque-service accueil",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/01-janvier/12-meisch-cheque-service-accueil.html"
+        },
+        {
+          "label": "Ministère de l'Éducation – Gratuité de l'éducation non formelle",
+          "url": "https://men.public.lu/fr/systeme-educatif/enfance/02-gratuite.html"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "fonds-du-logement",
+      "term": "Fonds du Logement",
+      "definition": "Établissement public qui loue et vend des logements abordables à des ménages remplissant certaines conditions de revenus. Il se présente comme le plus grand bailleur public du pays.",
+      "sources": [
+        {
+          "label": "Fonds du Logement",
+          "url": "https://fondsdulogement.lu/fr"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "bcl",
+      "term": "BCL",
+      "definition": "Banque centrale du Luxembourg, membre de l'Eurosystème avec la Banque centrale européenne. Elle publie aussi des analyses et des avis sur l'économie et le budget luxembourgeois.",
+      "sources": [
+        {
+          "label": "BCL",
+          "url": "https://www.bcl.lu/fr/"
+        }
+      ],
+      "related_laws": [
+        "pl-8800-budget-2027"
+      ]
+    },
+    {
+      "id": "cssf",
+      "term": "CSSF",
+      "definition": "Commission de surveillance du secteur financier, l'autorité qui contrôle les banques, les fonds d'investissement et la plupart des acteurs de la place financière luxembourgeoise.",
+      "sources": [
+        {
+          "label": "CSSF",
+          "url": "https://www.cssf.lu/fr/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cpte",
+      "term": "CPTE",
+      "definition": "Comité permanent du travail et de l'emploi, instance tripartite (gouvernement, patronat, syndicats) qui examine les questions d'emploi et de conditions de travail. Par exemple, le ministre du Travail a annoncé en 2026 vouloir y présenter l'avant-projet de loi sur le congé après une fausse couche.",
+      "sources": [
+        {
+          "label": "Luxembourg.lu – La tripartite",
+          "url": "https://luxembourg.public.lu/fr/societe-et-culture/systeme-politique/tripartite.html"
+        },
+        {
+          "label": "Chambre des Députés – Réponse à la QP n° 4466 (PDF)",
+          "url": "https://wdocs-pub.chd.lu/docs/Dossier_Question_ecrite_4466/20260921_Reponse.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "psca",
+      "term": "PSCA",
+      "definition": "Prestataire de services sur crypto-actifs. La CSSF a rappelé le 2 juillet 2026 qu'après la fin de la période transitoire, le 1er juillet, ces services ne peuvent plus être fournis dans l'Union sans cet agrément. Les clients peuvent vérifier le registre de la CSSF et celui de l'ESMA.",
+      "sources": [
+        {
+          "label": "CSSF – Fin de la période transitoire MiCA (2 juillet 2026)",
+          "url": "https://www.cssf.lu/fr/2026/07/mica-fin-de-la-periode-transitoire-pour-les-prestataires-de-services-dactifs-virtuels-le-1er-juillet-2026/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "facilite-de-depot",
+      "term": "facilité de dépôt",
+      "definition": "Taux auquel la Banque centrale européenne rémunère, au jour le jour, les dépôts des banques. Le 29 octobre 2026, le Conseil des gouverneurs l'a laissé à 2,50 %. La Banque centrale du Luxembourg affiche le même taux et le date du 16 septembre 2026.",
+      "sources": [
+        {
+          "label": "BCE – Décisions de politique monétaire du 29 octobre 2026",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.fr.html"
+        },
+        {
+          "label": "BCL – Taux directeurs affichés",
+          "url": "https://www.bcl.lu/fr/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "aquen",
+      "term": "AQUEN",
+      "definition": "Agence pour le développement de la qualité dans les secteurs de l'Enfance et de la Jeunesse. Le gouvernement a indiqué, le 12 janvier 2026, qu'elle devra renforcer la qualité, l'innovation pédagogique et la professionnalisation des acteurs de l'accueil des enfants.",
+      "sources": [
+        {
+          "label": "Gouvernement – Réforme du chèque-service accueil (12 janvier 2026)",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/01-janvier/12-meisch-cheque-service-accueil.html"
+        }
+      ],
+      "related_laws": []
+    }
+  ]
+}
