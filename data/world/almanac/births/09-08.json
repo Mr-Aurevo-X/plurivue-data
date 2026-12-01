@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "09-08",
+  "people": [
+    {
+      "id": "antonin-dvorak",
+      "name": "Antonín Dvořák",
+      "year": 1841,
+      "country": "cz",
+      "domain": "culture",
+      "summary": "Compositeur tchèque.",
+      "source": {
+        "label": "Wikipédia : Antonín Dvořák",
+        "url": "https://fr.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k"
+      },
+      "image": null
+    },
+    {
+      "id": "bernie-sanders",
+      "name": "Bernie Sanders",
+      "year": 1941,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Bernie Sanders",
+        "url": "https://fr.wikipedia.org/wiki/Bernie_Sanders"
+      },
+      "image": null
+    },
+    {
+      "id": "frederic-mistral",
+      "name": "Frédéric Mistral",
+      "year": 1830,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, poète, lexicographe provençal et fondateur du Félibrige.",
+      "source": {
+        "label": "Wikipédia : Frédéric Mistral",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Mistral"
+      },
+      "image": null
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse, compositrice et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Pink (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Pink_(chanteuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "aziz-sancar",
+      "name": "Aziz Sancar",
+      "year": 1946,
+      "country": "tr",
+      "domain": "science",
+      "summary": "Chimiste turc.",
+      "source": {
+        "label": "Wikipédia : Aziz Sancar",
+        "url": "https://fr.wikipedia.org/wiki/Aziz_Sancar"
+      },
+      "image": null
+    },
+    {
+      "id": "asha-bhosle",
+      "name": "Asha Bhosle",
+      "year": 1933,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Chanteuse indienne.",
+      "source": {
+        "label": "Wikipédia : Asha Bhosle",
+        "url": "https://fr.wikipedia.org/wiki/Asha_Bhosle"
+      },
+      "image": null
+    },
+    {
+      "id": "joao-moutinho",
+      "name": "João Moutinho",
+      "year": 1986,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur portugais.",
+      "source": {
+        "label": "Wikipédia : João Moutinho",
+        "url": "https://fr.wikipedia.org/wiki/Jo%C3%A3o_Moutinho"
+      },
+      "image": null
+    },
+    {
+      "id": "patsy-cline",
+      "name": "Patsy Cline",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse de country américaine.",
+      "source": {
+        "label": "Wikipédia : Patsy Cline",
+        "url": "https://fr.wikipedia.org/wiki/Patsy_Cline"
+      },
+      "image": null
+    },
+    {
+      "id": "nikolai-frederik-severin-grundtvig",
+      "name": "Nikolai Frederik Severin Grundtvig",
+      "year": 1783,
+      "country": "dk",
+      "domain": "education",
+      "summary": "Pasteur luthérien danois, écrivain et pédagogue.",
+      "source": {
+        "label": "Wikipédia : Nikolai Frederik Severin Grundtvig",
+        "url": "https://fr.wikipedia.org/wiki/Nikolai_Frederik_Severin_Grundtvig"
+      },
+      "image": null
+    },
+    {
+      "id": "hendrik-verwoerd",
+      "name": "Hendrik Verwoerd",
+      "year": 1901,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Universitaire, éditorialiste et homme politique sud-africain.",
+      "source": {
+        "label": "Wikipédia : Hendrik Verwoerd",
+        "url": "https://fr.wikipedia.org/wiki/Hendrik_Verwoerd"
+      },
+      "image": null
+    },
+    {
+      "id": "carlos-bacca",
+      "name": "Carlos Bacca",
+      "year": 1986,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Footballeur colombien.",
+      "source": {
+        "label": "Wikipédia : Carlos Bacca",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Bacca"
+      },
+      "image": null
+    },
+    {
+      "id": "dimitri-ier-de-constantinople",
+      "name": "Dimitri Ier de Constantinople",
+      "year": 1914,
+      "country": "tr",
+      "domain": "societe",
+      "summary": "Prêtre orthodoxe et patriarche de Constantinople.",
+      "source": {
+        "label": "Wikipédia : Dimitri Ier de Constantinople",
+        "url": "https://fr.wikipedia.org/wiki/Dimitri_Ier_de_Constantinople"
+      },
+      "image": null
+    },
+    {
+      "id": "matthew-dellavedova",
+      "name": "Matthew Dellavedova",
+      "year": 1990,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur australien de basket-ball.",
+      "source": {
+        "label": "Wikipédia : Matthew Dellavedova",
+        "url": "https://fr.wikipedia.org/wiki/Matthew_Dellavedova"
+      },
+      "image": null
+    },
+    {
+      "id": "nguyen-cao-ky",
+      "name": "Nguyễn Cao Kỳ",
+      "year": 1930,
+      "country": "vn",
+      "domain": "politique",
+      "summary": "Homme d'État vietnamien.",
+      "source": {
+        "label": "Wikipédia : Nguyễn Cao Kỳ",
+        "url": "https://fr.wikipedia.org/wiki/Nguy%E1%BB%85n_Cao_K%E1%BB%B3"
+      },
+      "image": null
+    },
+    {
+      "id": "ali-benflis",
+      "name": "Ali Benflis",
+      "year": 1944,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme politique algérien.",
+      "source": {
+        "label": "Wikipédia : Ali Benflis",
+        "url": "https://fr.wikipedia.org/wiki/Ali_Benflis"
+      },
+      "image": null
+    }
+  ]
+}

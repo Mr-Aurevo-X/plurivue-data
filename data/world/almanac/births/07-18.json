@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "07-18",
+  "people": [
+    {
+      "id": "nelson-mandela",
+      "name": "Nelson Mandela",
+      "year": 1918,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Homme d'État sud-africain.",
+      "source": {
+        "label": "Wikipédia : Nelson Mandela",
+        "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela"
+      },
+      "image": null
+    },
+    {
+      "id": "hendrik-lorentz",
+      "name": "Hendrik Lorentz",
+      "year": 1853,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Physicien néerlandais.",
+      "source": {
+        "label": "Wikipédia : Hendrik Lorentz",
+        "url": "https://fr.wikipedia.org/wiki/Hendrik_Lorentz"
+      },
+      "image": null
+    },
+    {
+      "id": "vin-diesel",
+      "name": "Vin Diesel",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur, scénariste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Vin Diesel",
+        "url": "https://fr.wikipedia.org/wiki/Vin_Diesel"
+      },
+      "image": null
+    },
+    {
+      "id": "william-makepeace-thackeray",
+      "name": "William Makepeace Thackeray",
+      "year": 1811,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Romancier britannique.",
+      "source": {
+        "label": "Wikipédia : William Makepeace Thackeray",
+        "url": "https://fr.wikipedia.org/wiki/William_Makepeace_Thackeray"
+      },
+      "image": null
+    },
+    {
+      "id": "kristen-bell",
+      "name": "Kristen Bell",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kristen Bell",
+        "url": "https://fr.wikipedia.org/wiki/Kristen_Bell"
+      },
+      "image": null
+    },
+    {
+      "id": "virginia-raggi",
+      "name": "Virginia Raggi",
+      "year": 1978,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Femme politique italienne.",
+      "source": {
+        "label": "Wikipédia : Virginia Raggi",
+        "url": "https://fr.wikipedia.org/wiki/Virginia_Raggi"
+      },
+      "image": null
+    },
+    {
+      "id": "m-i-a",
+      "name": "M.I.A.",
+      "year": 1975,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse et rappeuse anglaise.",
+      "source": {
+        "label": "Wikipédia : M.I.A.",
+        "url": "https://fr.wikipedia.org/wiki/M.I.A."
+      },
+      "image": null
+    },
+    {
+      "id": "nathalie-sarraute",
+      "name": "Nathalie Sarraute",
+      "year": 1900,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Femme de lettres française.",
+      "source": {
+        "label": "Wikipédia : Nathalie Sarraute",
+        "url": "https://fr.wikipedia.org/wiki/Nathalie_Sarraute"
+      },
+      "image": null
+    },
+    {
+      "id": "margaret-brown",
+      "name": "Margaret Brown",
+      "year": 1867,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Militante et philanthrope américaine.",
+      "source": {
+        "label": "Wikipédia : Margaret Brown",
+        "url": "https://fr.wikipedia.org/wiki/Margaret_Brown"
+      },
+      "image": null
+    },
+    {
+      "id": "frank-forde",
+      "name": "Frank Forde",
+      "year": 1890,
+      "country": "au",
+      "domain": "politique",
+      "summary": "Homme d'État australien.",
+      "source": {
+        "label": "Wikipédia : Frank Forde",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Forde"
+      },
+      "image": null
+    },
+    {
+      "id": "taylor-russell",
+      "name": "Taylor Russell",
+      "year": 1994,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Taylor Russell",
+        "url": "https://fr.wikipedia.org/wiki/Taylor_Russell"
+      },
+      "image": null
+    },
+    {
+      "id": "jack-layton",
+      "name": "Jack Layton",
+      "year": 1950,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme politique canadien.",
+      "source": {
+        "label": "Wikipédia : Jack Layton",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Layton"
+      },
+      "image": null
+    },
+    {
+      "id": "ryoko-hirosue",
+      "name": "Ryōko Hirosue",
+      "year": 1980,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Actrice et ex-chanteuse japonaise.",
+      "source": {
+        "label": "Wikipédia : Ryōko Hirosue",
+        "url": "https://fr.wikipedia.org/wiki/Ry%C5%8Dko_Hirosue"
+      },
+      "image": null
+    },
+    {
+      "id": "lee-yoo-mi",
+      "name": "Lee Yoo-mi",
+      "year": 1994,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Actrice sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Lee Yoo-mi",
+        "url": "https://fr.wikipedia.org/wiki/Lee_Yoo-mi"
+      },
+      "image": null
+    },
+    {
+      "id": "simon-clarke",
+      "name": "Simon Clarke",
+      "year": 1986,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Coureur cycliste australien.",
+      "source": {
+        "label": "Wikipédia : Simon Clarke (cyclisme)",
+        "url": "https://fr.wikipedia.org/wiki/Simon_Clarke_(cyclisme)"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "07-26",
+  "people": [
+    {
+      "id": "george-bernard-shaw",
+      "name": "George Bernard Shaw",
+      "year": 1856,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Critique musical, dramaturge et scénariste irlandais.",
+      "source": {
+        "label": "Wikipédia : George Bernard Shaw",
+        "url": "https://fr.wikipedia.org/wiki/George_Bernard_Shaw"
+      },
+      "image": null
+    },
+    {
+      "id": "stanley-kubrick",
+      "name": "Stanley Kubrick",
+      "year": 1928,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur, photographe, scénariste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Stanley Kubrick",
+        "url": "https://fr.wikipedia.org/wiki/Stanley_Kubrick"
+      },
+      "image": null
+    },
+    {
+      "id": "carl-gustav-jung",
+      "name": "Carl Gustav Jung",
+      "year": 1875,
+      "country": "ch",
+      "domain": "sante",
+      "summary": "Médecin psychiatre suisse.",
+      "source": {
+        "label": "Wikipédia : Carl Gustav Jung",
+        "url": "https://fr.wikipedia.org/wiki/Carl_Gustav_Jung"
+      },
+      "image": null
+    },
+    {
+      "id": "sandra-bullock",
+      "name": "Sandra Bullock",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, productrice, réalisatrice et scénariste américaine.",
+      "source": {
+        "label": "Wikipédia : Sandra Bullock",
+        "url": "https://fr.wikipedia.org/wiki/Sandra_Bullock"
+      },
+      "image": null
+    },
+    {
+      "id": "liz-truss",
+      "name": "Liz Truss",
+      "year": 1975,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Femme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Liz Truss",
+        "url": "https://fr.wikipedia.org/wiki/Liz_Truss"
+      },
+      "image": null
+    },
+    {
+      "id": "jacinda-ardern",
+      "name": "Jacinda Ardern",
+      "year": 1980,
+      "country": "nz",
+      "domain": "politique",
+      "summary": "Femme d'État néo-zélandaise.",
+      "source": {
+        "label": "Wikipédia : Jacinda Ardern",
+        "url": "https://fr.wikipedia.org/wiki/Jacinda_Ardern"
+      },
+      "image": null
+    },
+    {
+      "id": "helen-mirren",
+      "name": "Helen Mirren",
+      "year": 1945,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Helen Mirren",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Mirren"
+      },
+      "image": null
+    },
+    {
+      "id": "john-howard",
+      "name": "John Howard",
+      "year": 1939,
+      "country": "au",
+      "domain": "politique",
+      "summary": "Homme d'État australien.",
+      "source": {
+        "label": "Wikipédia : John Howard (homme politique)",
+        "url": "https://fr.wikipedia.org/wiki/John_Howard_(homme_politique)"
+      },
+      "image": null
+    },
+    {
+      "id": "koya-kitagawa",
+      "name": "Koya Kitagawa",
+      "year": 1996,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Koya Kitagawa",
+        "url": "https://fr.wikipedia.org/wiki/Koya_Kitagawa"
+      },
+      "image": null
+    },
+    {
+      "id": "lasha-bekauri",
+      "name": "Lasha Bekauri",
+      "year": 2000,
+      "country": "ge",
+      "domain": "sport",
+      "summary": "Judoka géorgien.",
+      "source": {
+        "label": "Wikipédia : Lasha Bekauri",
+        "url": "https://fr.wikipedia.org/wiki/Lasha_Bekauri"
+      },
+      "image": null
+    },
+    {
+      "id": "vitas-gerulaitis",
+      "name": "Vitas Gerulaitis",
+      "year": 1954,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de tennis américain.",
+      "source": {
+        "label": "Wikipédia : Vitas Gerulaitis",
+        "url": "https://fr.wikipedia.org/wiki/Vitas_Gerulaitis"
+      },
+      "image": null
+    },
+    {
+      "id": "serge-koussevitzky",
+      "name": "Serge Koussevitzky",
+      "year": 1874,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Compositeur russe.",
+      "source": {
+        "label": "Wikipédia : Serge Koussevitzky",
+        "url": "https://fr.wikipedia.org/wiki/Serge_Koussevitzky"
+      },
+      "image": null
+    },
+    {
+      "id": "thomasin-mckenzie",
+      "name": "Thomasin McKenzie",
+      "year": 2000,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Actrice néo-zélandaise.",
+      "source": {
+        "label": "Wikipédia : Thomasin McKenzie",
+        "url": "https://fr.wikipedia.org/wiki/Thomasin_McKenzie"
+      },
+      "image": null
+    },
+    {
+      "id": "daniel-negreanu",
+      "name": "Daniel Negreanu",
+      "year": 1974,
+      "country": "ca",
+      "domain": "societe",
+      "summary": "Joueur de poker canadien.",
+      "source": {
+        "label": "Wikipédia : Daniel Negreanu",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Negreanu"
+      },
+      "image": null
+    },
+    {
+      "id": "ivian-sarcos",
+      "name": "Ivian Sarcos",
+      "year": 1989,
+      "country": "ve",
+      "domain": "culture",
+      "summary": "Mannequin vénézuélienne.",
+      "source": {
+        "label": "Wikipédia : Ivian Sarcos",
+        "url": "https://fr.wikipedia.org/wiki/Ivian_Sarcos"
+      },
+      "image": null
+    }
+  ]
+}

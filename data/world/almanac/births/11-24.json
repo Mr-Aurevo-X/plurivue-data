@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "11-24",
+  "people": [
+    {
+      "id": "baruch-spinoza",
+      "name": "Baruch Spinoza",
+      "year": 1632,
+      "country": "nl",
+      "domain": "societe",
+      "summary": "Philosophe néerlandais du XVIIe siècle.",
+      "source": {
+        "label": "Wikipédia : Baruch Spinoza",
+        "url": "https://fr.wikipedia.org/wiki/Baruch_Spinoza"
+      },
+      "image": null
+    },
+    {
+      "id": "zachary-taylor",
+      "name": "Zachary Taylor",
+      "year": 1784,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État américain.",
+      "source": {
+        "label": "Wikipédia : Zachary Taylor",
+        "url": "https://fr.wikipedia.org/wiki/Zachary_Taylor"
+      },
+      "image": null
+    },
+    {
+      "id": "dale-carnegie",
+      "name": "Dale Carnegie",
+      "year": 1888,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain et conférencier américain.",
+      "source": {
+        "label": "Wikipédia : Dale Carnegie",
+        "url": "https://fr.wikipedia.org/wiki/Dale_Carnegie"
+      },
+      "image": null
+    },
+    {
+      "id": "arundhati-roy",
+      "name": "Arundhati Roy",
+      "year": 1961,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Romancière, essayiste et militante indienne.",
+      "source": {
+        "label": "Wikipédia : Arundhati Roy",
+        "url": "https://fr.wikipedia.org/wiki/Arundhati_Roy"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-de-toulouse-lautrec",
+      "name": "Henri de Toulouse-Lautrec",
+      "year": 1864,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre, dessinateur, lithographe, affichiste et illustrateur français.",
+      "source": {
+        "label": "Wikipédia : Henri de Toulouse-Lautrec",
+        "url": "https://fr.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec"
+      },
+      "image": null
+    },
+    {
+      "id": "carlo-collodi",
+      "name": "Carlo Collodi",
+      "year": 1826,
+      "country": "it",
+      "domain": "societe",
+      "summary": "Journaliste et écrivain italien.",
+      "source": {
+        "label": "Wikipédia : Carlo Collodi",
+        "url": "https://fr.wikipedia.org/wiki/Carlo_Collodi"
+      },
+      "image": null
+    },
+    {
+      "id": "frances-hodgson-burnett",
+      "name": "Frances Hodgson Burnett",
+      "year": 1849,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Romancière anglaise.",
+      "source": {
+        "label": "Wikipédia : Frances Hodgson Burnett",
+        "url": "https://fr.wikipedia.org/wiki/Frances_Hodgson_Burnett"
+      },
+      "image": null
+    },
+    {
+      "id": "katherine-heigl",
+      "name": "Katherine Heigl",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, productrice et ex mannequin américaine.",
+      "source": {
+        "label": "Wikipédia : Katherine Heigl",
+        "url": "https://fr.wikipedia.org/wiki/Katherine_Heigl"
+      },
+      "image": null
+    },
+    {
+      "id": "alfred-schnittke",
+      "name": "Alfred Schnittke",
+      "year": 1934,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Compositeur et pianiste, professeur au Conservatoire de Moscou.",
+      "source": {
+        "label": "Wikipédia : Alfred Schnittke",
+        "url": "https://fr.wikipedia.org/wiki/Alfred_Schnittke"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-buyoya",
+      "name": "Pierre Buyoya",
+      "year": 1949,
+      "country": "bi",
+      "domain": "politique",
+      "summary": "Homme d'État et diplomate burundais.",
+      "source": {
+        "label": "Wikipédia : Pierre Buyoya",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Buyoya"
+      },
+      "image": null
+    },
+    {
+      "id": "abdelkader-bensalah",
+      "name": "Abdelkader Bensalah",
+      "year": 1941,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme d'État algérien.",
+      "source": {
+        "label": "Wikipédia : Abdelkader Bensalah",
+        "url": "https://fr.wikipedia.org/wiki/Abdelkader_Bensalah"
+      },
+      "image": null
+    },
+    {
+      "id": "ahmadou-kourouma",
+      "name": "Ahmadou Kourouma",
+      "year": 1927,
+      "country": "ci",
+      "domain": "culture",
+      "summary": "Écrivain ivoirien.",
+      "source": {
+        "label": "Wikipédia : Ahmadou Kourouma",
+        "url": "https://fr.wikipedia.org/wiki/Ahmadou_Kourouma"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-ping",
+      "name": "Jean Ping",
+      "year": 1942,
+      "country": "ga",
+      "domain": "politique",
+      "summary": "Diplomate et homme politique gabonais.",
+      "source": {
+        "label": "Wikipédia : Jean Ping",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Ping"
+      },
+      "image": null
+    },
+    {
+      "id": "octavio-lepage-barreto",
+      "name": "Octavio Lepage Barreto",
+      "year": 1923,
+      "country": "ve",
+      "domain": "politique",
+      "summary": "Homme d'État vénézuélien.",
+      "source": {
+        "label": "Wikipédia : Octavio Lepage Barreto",
+        "url": "https://fr.wikipedia.org/wiki/Octavio_Lepage_Barreto"
+      },
+      "image": null
+    },
+    {
+      "id": "yoshinobu-miyake",
+      "name": "Yoshinobu Miyake",
+      "year": 1939,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Haltérophile japonais.",
+      "source": {
+        "label": "Wikipédia : Yoshinobu Miyake",
+        "url": "https://fr.wikipedia.org/wiki/Yoshinobu_Miyake"
+      },
+      "image": null
+    }
+  ]
+}

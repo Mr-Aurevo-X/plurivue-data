@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "09-12",
+  "people": [
+    {
+      "id": "irene-joliot-curie",
+      "name": "Irène Joliot-Curie",
+      "year": 1897,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicienne et chimiste française.",
+      "source": {
+        "label": "Wikipédia : Irène Joliot-Curie",
+        "url": "https://fr.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-walker",
+      "name": "Paul Walker",
+      "year": 1973,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Paul Walker",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Walker"
+      },
+      "image": null
+    },
+    {
+      "id": "emmy-rossum",
+      "name": "Emmy Rossum",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Emmy Rossum",
+        "url": "https://fr.wikipedia.org/wiki/Emmy_Rossum"
+      },
+      "image": null
+    },
+    {
+      "id": "hans-zimmer",
+      "name": "Hans Zimmer",
+      "year": 1957,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Compositeur germano-américain de musique de film.",
+      "source": {
+        "label": "Wikipédia : Hans Zimmer",
+        "url": "https://fr.wikipedia.org/wiki/Hans_Zimmer"
+      },
+      "image": null
+    },
+    {
+      "id": "jennifer-hudson",
+      "name": "Jennifer Hudson",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Hudson",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Hudson"
+      },
+      "image": null
+    },
+    {
+      "id": "maurice-chevalier",
+      "name": "Maurice Chevalier",
+      "year": 1888,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteur et acteur français.",
+      "source": {
+        "label": "Wikipédia : Maurice Chevalier",
+        "url": "https://fr.wikipedia.org/wiki/Maurice_Chevalier"
+      },
+      "image": null
+    },
+    {
+      "id": "akira-suzuki",
+      "name": "Akira Suzuki",
+      "year": 1930,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Chimiste japonais.",
+      "source": {
+        "label": "Wikipédia : Akira Suzuki",
+        "url": "https://fr.wikipedia.org/wiki/Akira_Suzuki"
+      },
+      "image": null
+    },
+    {
+      "id": "yao-ming",
+      "name": "Yao Ming",
+      "year": 1980,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball chinois.",
+      "source": {
+        "label": "Wikipédia : Yao Ming",
+        "url": "https://fr.wikipedia.org/wiki/Yao_Ming"
+      },
+      "image": null
+    },
+    {
+      "id": "anousheh-ansari",
+      "name": "Anousheh Ansari",
+      "year": 1966,
+      "country": "ir",
+      "domain": "macro",
+      "summary": "Femme d'affaires irano-américaine.",
+      "source": {
+        "label": "Wikipédia : Anousheh Ansari",
+        "url": "https://fr.wikipedia.org/wiki/Anousheh_Ansari"
+      },
+      "image": null
+    },
+    {
+      "id": "mylene-farmer",
+      "name": "Mylène Farmer",
+      "year": 1961,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Auteure-compositrice-interprète franco-canadienne.",
+      "source": {
+        "label": "Wikipédia : Mylène Farmer",
+        "url": "https://fr.wikipedia.org/wiki/Myl%C3%A8ne_Farmer"
+      },
+      "image": null
+    },
+    {
+      "id": "nassim-nicholas-taleb",
+      "name": "Nassim Nicholas Taleb",
+      "year": 1960,
+      "country": "lb",
+      "domain": "culture",
+      "summary": "Statisticien, trader et auteur libano-américain.",
+      "source": {
+        "label": "Wikipédia : Nassim Nicholas Taleb",
+        "url": "https://fr.wikipedia.org/wiki/Nassim_Nicholas_Taleb"
+      },
+      "image": null
+    },
+    {
+      "id": "chandra-sturrup",
+      "name": "Chandra Sturrup",
+      "year": 1971,
+      "country": "bs",
+      "domain": "sport",
+      "summary": "Sprinteuse bahamienne.",
+      "source": {
+        "label": "Wikipédia : Chandra Sturrup",
+        "url": "https://fr.wikipedia.org/wiki/Chandra_Sturrup"
+      },
+      "image": null
+    },
+    {
+      "id": "younes-el-aynaoui",
+      "name": "Younès El Aynaoui",
+      "year": 1971,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Joueur de tennis marocain.",
+      "source": {
+        "label": "Wikipédia : Younès El Aynaoui",
+        "url": "https://fr.wikipedia.org/wiki/Youn%C3%A8s_El_Aynaoui"
+      },
+      "image": null
+    },
+    {
+      "id": "mika-myllyla",
+      "name": "Mika Myllylä",
+      "year": 1969,
+      "country": "fi",
+      "domain": "societe",
+      "summary": "Fondeur finlandais.",
+      "source": {
+        "label": "Wikipédia : Mika Myllylä",
+        "url": "https://fr.wikipedia.org/wiki/Mika_Myllyl%C3%A4"
+      },
+      "image": null
+    },
+    {
+      "id": "rogerio-sampaio",
+      "name": "Rogério Sampaio",
+      "year": 1967,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Athlète brésilien.",
+      "source": {
+        "label": "Wikipédia : Rogério Sampaio",
+        "url": "https://fr.wikipedia.org/wiki/Rog%C3%A9rio_Sampaio"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "07-12",
+  "people": [
+    {
+      "id": "pablo-neruda",
+      "name": "Pablo Neruda",
+      "year": 1904,
+      "country": "cl",
+      "domain": "culture",
+      "summary": "Poète chilien.",
+      "source": {
+        "label": "Wikipédia : Pablo Neruda",
+        "url": "https://fr.wikipedia.org/wiki/Pablo_Neruda"
+      },
+      "image": null
+    },
+    {
+      "id": "malala-yousafzai",
+      "name": "Malala Yousafzai",
+      "year": 1997,
+      "country": "pk",
+      "domain": "societe",
+      "summary": "Militante pakistanaise pour l'éducation des filles.",
+      "source": {
+        "label": "Wikipédia : Malala Yousafzai",
+        "url": "https://fr.wikipedia.org/wiki/Malala_Yousafzai"
+      },
+      "image": null
+    },
+    {
+      "id": "henry-david-thoreau",
+      "name": "Henry David Thoreau",
+      "year": 1817,
+      "country": "us",
+      "domain": "science",
+      "summary": "Essayiste, enseignant, philosophe, naturaliste et poète américain.",
+      "source": {
+        "label": "Wikipédia : Henry David Thoreau",
+        "url": "https://fr.wikipedia.org/wiki/Henry_David_Thoreau"
+      },
+      "image": null
+    },
+    {
+      "id": "james-rodriguez",
+      "name": "James Rodríguez",
+      "year": 1991,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Footballeur colombien.",
+      "source": {
+        "label": "Wikipédia : James Rodríguez",
+        "url": "https://fr.wikipedia.org/wiki/James_Rodr%C3%ADguez"
+      },
+      "image": null
+    },
+    {
+      "id": "bill-cosby",
+      "name": "Bill Cosby",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Bill Cosby",
+        "url": "https://fr.wikipedia.org/wiki/Bill_Cosby"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-bernard",
+      "name": "Claude Bernard",
+      "year": 1813,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin et physiologiste français.",
+      "source": {
+        "label": "Wikipédia : Claude Bernard",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Bernard"
+      },
+      "image": null
+    },
+    {
+      "id": "lionel-jospin",
+      "name": "Lionel Jospin",
+      "year": 1937,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Lionel Jospin",
+        "url": "https://fr.wikipedia.org/wiki/Lionel_Jospin"
+      },
+      "image": null
+    },
+    {
+      "id": "george-eastman",
+      "name": "George Eastman",
+      "year": 1854,
+      "country": "us",
+      "domain": "science",
+      "summary": "Entrepreneur, inventeur et photographe américain.",
+      "source": {
+        "label": "Wikipédia : George Eastman (industriel)",
+        "url": "https://fr.wikipedia.org/wiki/George_Eastman_(industriel)"
+      },
+      "image": null
+    },
+    {
+      "id": "satoshi-omura",
+      "name": "Satoshi Ōmura",
+      "year": 1935,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Biochimiste japonais.",
+      "source": {
+        "label": "Wikipédia : Satoshi Ōmura",
+        "url": "https://fr.wikipedia.org/wiki/Satoshi_%C5%8Cmura"
+      },
+      "image": null
+    },
+    {
+      "id": "lioudmila-pavlitchenko",
+      "name": "Lioudmila Pavlitchenko",
+      "year": 1916,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Tireuse embusquée soviétique.",
+      "source": {
+        "label": "Wikipédia : Lioudmila Pavlitchenko",
+        "url": "https://fr.wikipedia.org/wiki/Lioudmila_Pavlitchenko"
+      },
+      "image": null
+    },
+    {
+      "id": "tupou-vi",
+      "name": "Tupou VI",
+      "year": 1959,
+      "country": "to",
+      "domain": "politique",
+      "summary": "Actuel roi des Tonga.",
+      "source": {
+        "label": "Wikipédia : Tupou VI",
+        "url": "https://fr.wikipedia.org/wiki/Tupou_VI"
+      },
+      "image": null
+    },
+    {
+      "id": "irina-bokova",
+      "name": "Irina Bokova",
+      "year": 1952,
+      "country": "bg",
+      "domain": "politique",
+      "summary": "Femme politique bulgare.",
+      "source": {
+        "label": "Wikipédia : Irina Bokova",
+        "url": "https://fr.wikipedia.org/wiki/Irina_Bokova"
+      },
+      "image": null
+    },
+    {
+      "id": "phoebe-tonkin",
+      "name": "Phoebe Tonkin",
+      "year": 1989,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Phoebe Tonkin",
+        "url": "https://fr.wikipedia.org/wiki/Phoebe_Tonkin"
+      },
+      "image": null
+    },
+    {
+      "id": "christine-mcvie",
+      "name": "Christine McVie",
+      "year": 1943,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse et musicienne britannique.",
+      "source": {
+        "label": "Wikipédia : Christine McVie",
+        "url": "https://fr.wikipedia.org/wiki/Christine_McVie"
+      },
+      "image": null
+    },
+    {
+      "id": "ziad-jaziri",
+      "name": "Ziad Jaziri",
+      "year": 1978,
+      "country": "tn",
+      "domain": "sport",
+      "summary": "Footballeur tunisien.",
+      "source": {
+        "label": "Wikipédia : Ziad Jaziri",
+        "url": "https://fr.wikipedia.org/wiki/Ziad_Jaziri"
+      },
+      "image": null
+    }
+  ]
+}

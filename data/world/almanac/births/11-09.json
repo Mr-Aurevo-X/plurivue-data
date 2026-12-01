@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "11-09",
+  "people": [
+    {
+      "id": "carl-sagan",
+      "name": "Carl Sagan",
+      "year": 1934,
+      "country": "us",
+      "domain": "science",
+      "summary": "Scientifique et astronome américain.",
+      "source": {
+        "label": "Wikipédia : Carl Sagan",
+        "url": "https://fr.wikipedia.org/wiki/Carl_Sagan"
+      },
+      "image": null
+    },
+    {
+      "id": "edouard-vii",
+      "name": "Édouard VII",
+      "year": 1841,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Roi du Royaume-Uni et des dominions britanniques ainsi qu'empereur des Indes de 1901 à 1910.",
+      "source": {
+        "label": "Wikipédia : Édouard VII",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_VII"
+      },
+      "image": null
+    },
+    {
+      "id": "imre-kertesz",
+      "name": "Imre Kertész",
+      "year": 1929,
+      "country": "hu",
+      "domain": "culture",
+      "summary": "Écrivain hongrois.",
+      "source": {
+        "label": "Wikipédia : Imre Kertész",
+        "url": "https://fr.wikipedia.org/wiki/Imre_Kert%C3%A9sz"
+      },
+      "image": null
+    },
+    {
+      "id": "hedy-lamarr",
+      "name": "Hedy Lamarr",
+      "year": 1914,
+      "country": "at",
+      "domain": "science",
+      "summary": "Actrice, productrice et scientifique américaine d'origine autrichienne.",
+      "source": {
+        "label": "Wikipédia : Hedy Lamarr",
+        "url": "https://fr.wikipedia.org/wiki/Hedy_Lamarr"
+      },
+      "image": null
+    },
+    {
+      "id": "hermann-weyl",
+      "name": "Hermann Weyl",
+      "year": 1885,
+      "country": "de",
+      "domain": "science",
+      "summary": "Mathématicien et physicien théoricien allemand.",
+      "source": {
+        "label": "Wikipédia : Hermann Weyl",
+        "url": "https://fr.wikipedia.org/wiki/Hermann_Weyl"
+      },
+      "image": null
+    },
+    {
+      "id": "spiro-agnew",
+      "name": "Spiro Agnew",
+      "year": 1918,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme d'État américain.",
+      "source": {
+        "label": "Wikipédia : Spiro Agnew",
+        "url": "https://fr.wikipedia.org/wiki/Spiro_Agnew"
+      },
+      "image": null
+    },
+    {
+      "id": "chris-jericho",
+      "name": "Chris Jericho",
+      "year": 1970,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Catcheur canadien.",
+      "source": {
+        "label": "Wikipédia : Chris Jericho",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Jericho"
+      },
+      "image": null
+    },
+    {
+      "id": "dorothy-dandridge",
+      "name": "Dorothy Dandridge",
+      "year": 1922,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse et danseuse afro-américaine.",
+      "source": {
+        "label": "Wikipédia : Dorothy Dandridge",
+        "url": "https://fr.wikipedia.org/wiki/Dorothy_Dandridge"
+      },
+      "image": null
+    },
+    {
+      "id": "delta-goodrem",
+      "name": "Delta Goodrem",
+      "year": 1984,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteuse, compositrice, musicienne et actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Delta Goodrem",
+        "url": "https://fr.wikipedia.org/wiki/Delta_Goodrem"
+      },
+      "image": null
+    },
+    {
+      "id": "se7en",
+      "name": "Se7en",
+      "year": 1984,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Se7en (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Se7en_(chanteur)"
+      },
+      "image": null
+    },
+    {
+      "id": "teryl-rothery",
+      "name": "Teryl Rothery",
+      "year": 1962,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Teryl Rothery",
+        "url": "https://fr.wikipedia.org/wiki/Teryl_Rothery"
+      },
+      "image": null
+    },
+    {
+      "id": "karol-sevilla",
+      "name": "Karol Sevilla",
+      "year": 1999,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse et youtubeuse mexicaine.",
+      "source": {
+        "label": "Wikipédia : Karol Sevilla",
+        "url": "https://fr.wikipedia.org/wiki/Karol_Sevilla"
+      },
+      "image": null
+    },
+    {
+      "id": "vladislav-tkachiev",
+      "name": "Vladislav Tkachiev",
+      "year": 1973,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur d'échecs russe d'origine kazakhe naturalisé français.",
+      "source": {
+        "label": "Wikipédia : Vladislav Tkachiev",
+        "url": "https://fr.wikipedia.org/wiki/Vladislav_Tkachiev"
+      },
+      "image": null
+    }
+  ]
+}

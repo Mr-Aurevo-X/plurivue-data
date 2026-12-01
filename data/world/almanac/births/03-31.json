@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "03-31",
+  "people": [
+    {
+      "id": "al-gore",
+      "name": "Al Gore",
+      "year": 1948,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Environnementaliste et homme d'État américain.",
+      "source": {
+        "label": "Wikipédia : Al Gore",
+        "url": "https://fr.wikipedia.org/wiki/Al_Gore"
+      },
+      "image": null
+    },
+    {
+      "id": "octavio-paz",
+      "name": "Octavio Paz",
+      "year": 1914,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Poète, essayiste et diplomate mexicain.",
+      "source": {
+        "label": "Wikipédia : Octavio Paz",
+        "url": "https://fr.wikipedia.org/wiki/Octavio_Paz"
+      },
+      "image": null
+    },
+    {
+      "id": "william-lawrence-bragg",
+      "name": "William Lawrence Bragg",
+      "year": 1890,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien anglais né en Australie.",
+      "source": {
+        "label": "Wikipédia : William Lawrence Bragg",
+        "url": "https://fr.wikipedia.org/wiki/William_Lawrence_Bragg"
+      },
+      "image": null
+    },
+    {
+      "id": "benoit-xiv",
+      "name": "Benoît XIV",
+      "year": 1675,
+      "country": "it",
+      "domain": "societe",
+      "summary": "247e pape de l'Église catholique, de 1740 à 1758.",
+      "source": {
+        "label": "Wikipédia : Benoît XIV",
+        "url": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_XIV"
+      },
+      "image": null
+    },
+    {
+      "id": "ewan-mcgregor",
+      "name": "Ewan McGregor",
+      "year": 1971,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur et chanteur écossais.",
+      "source": {
+        "label": "Wikipédia : Ewan McGregor",
+        "url": "https://fr.wikipedia.org/wiki/Ewan_McGregor"
+      },
+      "image": null
+    },
+    {
+      "id": "christopher-walken",
+      "name": "Christopher Walken",
+      "year": 1943,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Christopher Walken",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Walken"
+      },
+      "image": null
+    },
+    {
+      "id": "frederic-v",
+      "name": "Frédéric V",
+      "year": 1723,
+      "country": "dk",
+      "domain": "politique",
+      "summary": "Roi de Danemark et de Norvège de 1746 à 1766.",
+      "source": {
+        "label": "Wikipédia : Frédéric V (roi de Danemark)",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_V_(roi_de_Danemark)"
+      },
+      "image": null
+    },
+    {
+      "id": "shirley-jones",
+      "name": "Shirley Jones",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Shirley Jones",
+        "url": "https://fr.wikipedia.org/wiki/Shirley_Jones"
+      },
+      "image": null
+    },
+    {
+      "id": "serge-de-diaghilev",
+      "name": "Serge de Diaghilev",
+      "year": 1872,
+      "country": "ru",
+      "domain": "macro",
+      "summary": "Critique d'art russe.",
+      "source": {
+        "label": "Wikipédia : Serge de Diaghilev",
+        "url": "https://fr.wikipedia.org/wiki/Serge_de_Diaghilev"
+      },
+      "image": null
+    },
+    {
+      "id": "nagisa-oshima",
+      "name": "Nagisa Ōshima",
+      "year": 1932,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Réalisateur japonais.",
+      "source": {
+        "label": "Wikipédia : Nagisa Ōshima",
+        "url": "https://fr.wikipedia.org/wiki/Nagisa_%C5%8Cshima"
+      },
+      "image": null
+    },
+    {
+      "id": "cesar-gaviria",
+      "name": "César Gaviria",
+      "year": 1947,
+      "country": "co",
+      "domain": "politique",
+      "summary": "Homme d'État colombien.",
+      "source": {
+        "label": "Wikipédia : César Gaviria",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9sar_Gaviria"
+      },
+      "image": null
+    },
+    {
+      "id": "tommy-smith",
+      "name": "Tommy Smith",
+      "year": 1990,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Footballeur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Tommy Smith (football, 1990)",
+        "url": "https://fr.wikipedia.org/wiki/Tommy_Smith_(football,_1990)"
+      },
+      "image": null
+    },
+    {
+      "id": "bang-yong-guk",
+      "name": "Bang Yong-guk",
+      "year": 1990,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Rappeur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Bang Yong-guk",
+        "url": "https://fr.wikipedia.org/wiki/Bang_Yong-guk"
+      },
+      "image": null
+    },
+    {
+      "id": "tamara-tyshkevich",
+      "name": "Tamara Tyshkevich",
+      "year": 1931,
+      "country": "su",
+      "domain": "sport",
+      "summary": "Athlète soviétique.",
+      "source": {
+        "label": "Wikipédia : Tamara Tyshkevich",
+        "url": "https://fr.wikipedia.org/wiki/Tamara_Tyshkevich"
+      },
+      "image": null
+    }
+  ]
+}

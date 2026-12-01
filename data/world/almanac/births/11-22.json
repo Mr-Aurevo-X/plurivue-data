@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "11-22",
+  "people": [
+    {
+      "id": "charles-de-gaulle",
+      "name": "Charles de Gaulle",
+      "year": 1890,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Militaire, résistant, homme d'État et écrivain français.",
+      "source": {
+        "label": "Wikipédia : Charles de Gaulle",
+        "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle"
+      },
+      "image": null
+    },
+    {
+      "id": "scarlett-johansson",
+      "name": "Scarlett Johansson",
+      "year": 1984,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, productrice, réalisatrice, scénariste et chanteuse américano-danoise.",
+      "source": {
+        "label": "Wikipédia : Scarlett Johansson",
+        "url": "https://fr.wikipedia.org/wiki/Scarlett_Johansson"
+      },
+      "image": null
+    },
+    {
+      "id": "andre-gide",
+      "name": "André Gide",
+      "year": 1869,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français, prix Nobel de littérature.",
+      "source": {
+        "label": "Wikipédia : André Gide",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Gide"
+      },
+      "image": null
+    },
+    {
+      "id": "george-eliot",
+      "name": "George Eliot",
+      "year": 1819,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Romancière, essayiste et poète britannique.",
+      "source": {
+        "label": "Wikipédia : George Eliot",
+        "url": "https://fr.wikipedia.org/wiki/George_Eliot"
+      },
+      "image": null
+    },
+    {
+      "id": "jamie-lee-curtis",
+      "name": "Jamie Lee Curtis",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jamie Lee Curtis",
+        "url": "https://fr.wikipedia.org/wiki/Jamie_Lee_Curtis"
+      },
+      "image": null
+    },
+    {
+      "id": "billie-jean-king",
+      "name": "Billie Jean King",
+      "year": 1943,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de tennis américaine.",
+      "source": {
+        "label": "Wikipédia : Billie Jean King",
+        "url": "https://fr.wikipedia.org/wiki/Billie_Jean_King"
+      },
+      "image": null
+    },
+    {
+      "id": "oscar-pistorius",
+      "name": "Oscar Pistorius",
+      "year": 1986,
+      "country": "za",
+      "domain": "sport",
+      "summary": "Athlète sud-africain.",
+      "source": {
+        "label": "Wikipédia : Oscar Pistorius",
+        "url": "https://fr.wikipedia.org/wiki/Oscar_Pistorius"
+      },
+      "image": null
+    },
+    {
+      "id": "andrew-huxley",
+      "name": "Andrew Huxley",
+      "year": 1917,
+      "country": "gb",
+      "domain": "sante",
+      "summary": "Physiologiste anglais.",
+      "source": {
+        "label": "Wikipédia : Andrew Huxley",
+        "url": "https://fr.wikipedia.org/wiki/Andrew_Huxley"
+      },
+      "image": null
+    },
+    {
+      "id": "asamoah-gyan",
+      "name": "Asamoah Gyan",
+      "year": 1985,
+      "country": "gh",
+      "domain": "sport",
+      "summary": "Footballeur ghanéen.",
+      "source": {
+        "label": "Wikipédia : Asamoah Gyan",
+        "url": "https://fr.wikipedia.org/wiki/Asamoah_Gyan"
+      },
+      "image": null
+    },
+    {
+      "id": "song-hye-kyo",
+      "name": "Song Hye-kyo",
+      "year": 1981,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Actrice et mannequin sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Song Hye-kyo",
+        "url": "https://fr.wikipedia.org/wiki/Song_Hye-kyo"
+      },
+      "image": null
+    },
+    {
+      "id": "ranavalona-iii",
+      "name": "Ranavalona III",
+      "year": 1861,
+      "country": "mg",
+      "domain": "politique",
+      "summary": "7e monarque et dernière reine de Madagascar.",
+      "source": {
+        "label": "Wikipédia : Ranavalona III",
+        "url": "https://fr.wikipedia.org/wiki/Ranavalona_III"
+      },
+      "image": null
+    },
+    {
+      "id": "irina-privalova",
+      "name": "Irina Privalova",
+      "year": 1968,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Athlète russe.",
+      "source": {
+        "label": "Wikipédia : Irina Privalova",
+        "url": "https://fr.wikipedia.org/wiki/Irina_Privalova"
+      },
+      "image": null
+    },
+    {
+      "id": "arthur-hiller",
+      "name": "Arthur Hiller",
+      "year": 1923,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Réalisateur canadien.",
+      "source": {
+        "label": "Wikipédia : Arthur Hiller",
+        "url": "https://fr.wikipedia.org/wiki/Arthur_Hiller"
+      },
+      "image": null
+    }
+  ]
+}

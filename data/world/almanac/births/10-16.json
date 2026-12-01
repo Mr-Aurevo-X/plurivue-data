@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "10-16",
+  "people": [
+    {
+      "id": "oscar-wilde",
+      "name": "Oscar Wilde",
+      "year": 1854,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Écrivain irlandais.",
+      "source": {
+        "label": "Wikipédia : Oscar Wilde",
+        "url": "https://fr.wikipedia.org/wiki/Oscar_Wilde"
+      },
+      "image": null
+    },
+    {
+      "id": "gunter-grass",
+      "name": "Günter Grass",
+      "year": 1927,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Romancier, poète, dramaturge, illustrateur, graphiste et sculpteur allemand.",
+      "source": {
+        "label": "Wikipédia : Günter Grass",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%BCnter_Grass"
+      },
+      "image": null
+    },
+    {
+      "id": "david-ben-gourion",
+      "name": "David Ben Gourion",
+      "year": 1886,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Homme d'État israélien.",
+      "source": {
+        "label": "Wikipédia : David Ben Gourion",
+        "url": "https://fr.wikipedia.org/wiki/David_Ben_Gourion"
+      },
+      "image": null
+    },
+    {
+      "id": "eugene-o-neill",
+      "name": "Eugene O'Neill",
+      "year": 1888,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Eugene O'Neill",
+        "url": "https://fr.wikipedia.org/wiki/Eugene_O'Neill"
+      },
+      "image": null
+    },
+    {
+      "id": "loreen",
+      "name": "Loreen",
+      "year": 1983,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Chanteuse suédo-marocaine.",
+      "source": {
+        "label": "Wikipédia : Loreen",
+        "url": "https://fr.wikipedia.org/wiki/Loreen"
+      },
+      "image": null
+    },
+    {
+      "id": "angela-lansbury",
+      "name": "Angela Lansbury",
+      "year": 1925,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique naturalisée américaine.",
+      "source": {
+        "label": "Wikipédia : Angela Lansbury",
+        "url": "https://fr.wikipedia.org/wiki/Angela_Lansbury"
+      },
+      "image": null
+    },
+    {
+      "id": "john-mayer",
+      "name": "John Mayer",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : John Mayer (guitariste)",
+        "url": "https://fr.wikipedia.org/wiki/John_Mayer_(guitariste)"
+      },
+      "image": null
+    },
+    {
+      "id": "noah-webster",
+      "name": "Noah Webster",
+      "year": 1758,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Lexicographe américain.",
+      "source": {
+        "label": "Wikipédia : Noah Webster",
+        "url": "https://fr.wikipedia.org/wiki/Noah_Webster"
+      },
+      "image": null
+    },
+    {
+      "id": "dmitri-khvorostovski",
+      "name": "Dmitri Khvorostovski",
+      "year": 1962,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Artiste lyrique.",
+      "source": {
+        "label": "Wikipédia : Dmitri Khvorostovski",
+        "url": "https://fr.wikipedia.org/wiki/Dmitri_Khvorostovski"
+      },
+      "image": null
+    },
+    {
+      "id": "casey-stoner",
+      "name": "Casey Stoner",
+      "year": 1985,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Pilote de vitesse moto australien.",
+      "source": {
+        "label": "Wikipédia : Casey Stoner",
+        "url": "https://fr.wikipedia.org/wiki/Casey_Stoner"
+      },
+      "image": null
+    },
+    {
+      "id": "manute-bol",
+      "name": "Manute Bol",
+      "year": 1962,
+      "country": "sd",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball soudanais.",
+      "source": {
+        "label": "Wikipédia : Manute Bol",
+        "url": "https://fr.wikipedia.org/wiki/Manute_Bol"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-kariya",
+      "name": "Paul Kariya",
+      "year": 1974,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Paul Kariya",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Kariya"
+      },
+      "image": null
+    },
+    {
+      "id": "kenny-omega",
+      "name": "Kenny Omega",
+      "year": 1983,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Catcheur canadien.",
+      "source": {
+        "label": "Wikipédia : Kenny Omega",
+        "url": "https://fr.wikipedia.org/wiki/Kenny_Omega"
+      },
+      "image": null
+    }
+  ]
+}

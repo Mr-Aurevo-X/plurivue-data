@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "08-31",
+  "people": [
+    {
+      "id": "maria-montessori",
+      "name": "Maria Montessori",
+      "year": 1870,
+      "country": "it",
+      "domain": "sante",
+      "summary": "Médecin et pédagogue italienne.",
+      "source": {
+        "label": "Wikipédia : Maria Montessori",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Montessori"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-gere",
+      "name": "Richard Gere",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Richard Gere",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Gere"
+      },
+      "image": null
+    },
+    {
+      "id": "hermann-von-helmholtz",
+      "name": "Hermann von Helmholtz",
+      "year": 1821,
+      "country": "de",
+      "domain": "sante",
+      "summary": "Physicien et physiologiste prussien.",
+      "source": {
+        "label": "Wikipédia : Hermann von Helmholtz",
+        "url": "https://fr.wikipedia.org/wiki/Hermann_von_Helmholtz"
+      },
+      "image": null
+    },
+    {
+      "id": "wilhelmine",
+      "name": "Wilhelmine",
+      "year": 1880,
+      "country": "nl",
+      "domain": "politique",
+      "summary": "Reine des Pays-Bas de 1890 à 1948.",
+      "source": {
+        "label": "Wikipédia : Wilhelmine (reine des Pays-Bas)",
+        "url": "https://fr.wikipedia.org/wiki/Wilhelmine_(reine_des_Pays-Bas)"
+      },
+      "image": null
+    },
+    {
+      "id": "rania-al-yassin",
+      "name": "Rania al-Yassin",
+      "year": 1970,
+      "country": "jo",
+      "domain": "politique",
+      "summary": "Reine de Jordanie.",
+      "source": {
+        "label": "Wikipédia : Rania al-Yassin",
+        "url": "https://fr.wikipedia.org/wiki/Rania_al-Yassin"
+      },
+      "image": null
+    },
+    {
+      "id": "chris-tucker",
+      "name": "Chris Tucker",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, humoriste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Chris Tucker",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Tucker"
+      },
+      "image": null
+    },
+    {
+      "id": "edward-thorndike",
+      "name": "Edward Thorndike",
+      "year": 1874,
+      "country": "us",
+      "domain": "science",
+      "summary": "Psychologue américain.",
+      "source": {
+        "label": "Wikipédia : Edward Thorndike",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Thorndike"
+      },
+      "image": null
+    },
+    {
+      "id": "david-ospina",
+      "name": "David Ospina",
+      "year": 1988,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Footballeur colombien et français.",
+      "source": {
+        "label": "Wikipédia : David Ospina",
+        "url": "https://fr.wikipedia.org/wiki/David_Ospina"
+      },
+      "image": null
+    },
+    {
+      "id": "itzhak-perlman",
+      "name": "Itzhak Perlman",
+      "year": 1945,
+      "country": "il",
+      "domain": "culture",
+      "summary": "Violoniste israélien.",
+      "source": {
+        "label": "Wikipédia : Itzhak Perlman",
+        "url": "https://fr.wikipedia.org/wiki/Itzhak_Perlman"
+      },
+      "image": null
+    },
+    {
+      "id": "alma-mahler",
+      "name": "Alma Mahler",
+      "year": 1879,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Musicienne et compositrice autrichienne.",
+      "source": {
+        "label": "Wikipédia : Alma Mahler",
+        "url": "https://fr.wikipedia.org/wiki/Alma_Mahler"
+      },
+      "image": null
+    },
+    {
+      "id": "sara-ramirez",
+      "name": "Sara Ramírez",
+      "year": 1975,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sara Ramírez",
+        "url": "https://fr.wikipedia.org/wiki/Sara_Ram%C3%ADrez"
+      },
+      "image": null
+    },
+    {
+      "id": "jaime-sin",
+      "name": "Jaime Sin",
+      "year": 1928,
+      "country": "ph",
+      "domain": "societe",
+      "summary": "Cardinal de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Jaime Sin",
+        "url": "https://fr.wikipedia.org/wiki/Jaime_Sin"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-beliveau",
+      "name": "Jean Béliveau",
+      "year": 1931,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Jean Béliveau",
+        "url": "https://fr.wikipedia.org/wiki/Jean_B%C3%A9liveau"
+      },
+      "image": null
+    },
+    {
+      "id": "scott-niedermayer",
+      "name": "Scott Niedermayer",
+      "year": 1973,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Scott Niedermayer",
+        "url": "https://fr.wikipedia.org/wiki/Scott_Niedermayer"
+      },
+      "image": null
+    },
+    {
+      "id": "jonathan-lapaglia",
+      "name": "Jonathan LaPaglia",
+      "year": 1969,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Jonathan LaPaglia",
+        "url": "https://fr.wikipedia.org/wiki/Jonathan_LaPaglia"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "09-01",
+  "people": [
+    {
+      "id": "zendaya",
+      "name": "Zendaya",
+      "year": 1996,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Zendaya",
+        "url": "https://fr.wikipedia.org/wiki/Zendaya"
+      },
+      "image": null
+    },
+    {
+      "id": "annie-ernaux",
+      "name": "Annie Ernaux",
+      "year": 1940,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivaine française.",
+      "source": {
+        "label": "Wikipédia : Annie Ernaux",
+        "url": "https://fr.wikipedia.org/wiki/Annie_Ernaux"
+      },
+      "image": null
+    },
+    {
+      "id": "edgar-rice-burroughs",
+      "name": "Edgar Rice Burroughs",
+      "year": 1875,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancier américain.",
+      "source": {
+        "label": "Wikipédia : Edgar Rice Burroughs",
+        "url": "https://fr.wikipedia.org/wiki/Edgar_Rice_Burroughs"
+      },
+      "image": null
+    },
+    {
+      "id": "francis-william-aston",
+      "name": "Francis William Aston",
+      "year": 1877,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste britannique.",
+      "source": {
+        "label": "Wikipédia : Francis William Aston",
+        "url": "https://fr.wikipedia.org/wiki/Francis_William_Aston"
+      },
+      "image": null
+    },
+    {
+      "id": "gloria-estefan",
+      "name": "Gloria Estefan",
+      "year": 1957,
+      "country": "cu",
+      "domain": "culture",
+      "summary": "Chanteuse cubano-américaine.",
+      "source": {
+        "label": "Wikipédia : Gloria Estefan",
+        "url": "https://fr.wikipedia.org/wiki/Gloria_Estefan"
+      },
+      "image": null
+    },
+    {
+      "id": "roy-j-glauber",
+      "name": "Roy J. Glauber",
+      "year": 1925,
+      "country": "us",
+      "domain": "science",
+      "summary": "Professeur d'université.",
+      "source": {
+        "label": "Wikipédia : Roy J. Glauber",
+        "url": "https://fr.wikipedia.org/wiki/Roy_J._Glauber"
+      },
+      "image": null
+    },
+    {
+      "id": "jeon-jungkook",
+      "name": "Jeon Jungkook",
+      "year": 1997,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Jeon Jungkook",
+        "url": "https://fr.wikipedia.org/wiki/Jeon_Jungkook"
+      },
+      "image": null
+    },
+    {
+      "id": "hakan-sukur",
+      "name": "Hakan Şükür",
+      "year": 1971,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Hakan Şükür",
+        "url": "https://fr.wikipedia.org/wiki/Hakan_%C5%9E%C3%BCk%C3%BCr"
+      },
+      "image": null
+    },
+    {
+      "id": "carlos-sainz-jr",
+      "name": "Carlos Sainz Jr.",
+      "year": 1994,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Pilote automobile espagnol.",
+      "source": {
+        "label": "Wikipédia : Carlos Sainz Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Sainz_Jr."
+      },
+      "image": null
+    },
+    {
+      "id": "maryana-iskander",
+      "name": "Maryana Iskander",
+      "year": 1975,
+      "country": "eg",
+      "domain": "macro",
+      "summary": "Entrepreneure sociale et avocate américaine d'origine égyptienne.",
+      "source": {
+        "label": "Wikipédia : Maryana Iskander",
+        "url": "https://fr.wikipedia.org/wiki/Maryana_Iskander"
+      },
+      "image": null
+    },
+    {
+      "id": "yvonne-de-carlo",
+      "name": "Yvonne De Carlo",
+      "year": 1922,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Yvonne De Carlo",
+        "url": "https://fr.wikipedia.org/wiki/Yvonne_De_Carlo"
+      },
+      "image": null
+    },
+    {
+      "id": "munir-el-haddadi",
+      "name": "Munir El Haddadi",
+      "year": 1995,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain.",
+      "source": {
+        "label": "Wikipédia : Munir El Haddadi",
+        "url": "https://fr.wikipedia.org/wiki/Munir_El_Haddadi"
+      },
+      "image": null
+    },
+    {
+      "id": "mario-lemina",
+      "name": "Mario Lemina",
+      "year": 1993,
+      "country": "ga",
+      "domain": "sport",
+      "summary": "Footballeur gabonais et français.",
+      "source": {
+        "label": "Wikipédia : Mario Lemina",
+        "url": "https://fr.wikipedia.org/wiki/Mario_Lemina"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-serres",
+      "name": "Michel Serres",
+      "year": 1930,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Philosophe et historien des sciences français.",
+      "source": {
+        "label": "Wikipédia : Michel Serres",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Serres"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-maria-castro-madriz",
+      "name": "José María Castro Madriz",
+      "year": 1818,
+      "country": "cr",
+      "domain": "politique",
+      "summary": "Avocat et homme d'État costaricien.",
+      "source": {
+        "label": "Wikipédia : José María Castro Madriz",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Castro_Madriz"
+      },
+      "image": null
+    }
+  ]
+}

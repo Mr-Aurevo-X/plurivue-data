@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "01-31",
+  "people": [
+    {
+      "id": "franz-schubert",
+      "name": "Franz Schubert",
+      "year": 1797,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Compositeur autrichien.",
+      "source": {
+        "label": "Wikipédia : Franz Schubert",
+        "url": "https://fr.wikipedia.org/wiki/Franz_Schubert"
+      },
+      "image": null
+    },
+    {
+      "id": "justin-timberlake",
+      "name": "Justin Timberlake",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur, compositeur, danseur, producteur et acteur américain.",
+      "source": {
+        "label": "Wikipédia : Justin Timberlake",
+        "url": "https://fr.wikipedia.org/wiki/Justin_Timberlake"
+      },
+      "image": null
+    },
+    {
+      "id": "beatrix",
+      "name": "Beatrix",
+      "year": 1938,
+      "country": "nl",
+      "domain": "politique",
+      "summary": "Reine des Pays-Bas de 1980 à 2013.",
+      "source": {
+        "label": "Wikipédia : Beatrix (reine des Pays-Bas)",
+        "url": "https://fr.wikipedia.org/wiki/Beatrix_(reine_des_Pays-Bas)"
+      },
+      "image": null
+    },
+    {
+      "id": "kerry-washington",
+      "name": "Kerry Washington",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kerry Washington",
+        "url": "https://fr.wikipedia.org/wiki/Kerry_Washington"
+      },
+      "image": null
+    },
+    {
+      "id": "julian-alvarez",
+      "name": "Julián Alvarez",
+      "year": 2000,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Julián Alvarez",
+        "url": "https://fr.wikipedia.org/wiki/Juli%C3%A1n_Alvarez"
+      },
+      "image": null
+    },
+    {
+      "id": "theodore-william-richards",
+      "name": "Theodore William Richards",
+      "year": 1868,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Theodore William Richards",
+        "url": "https://fr.wikipedia.org/wiki/Theodore_William_Richards"
+      },
+      "image": null
+    },
+    {
+      "id": "fabio-quagliarella",
+      "name": "Fabio Quagliarella",
+      "year": 1983,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Fabio Quagliarella",
+        "url": "https://fr.wikipedia.org/wiki/Fabio_Quagliarella"
+      },
+      "image": null
+    },
+    {
+      "id": "guido-van-rossum",
+      "name": "Guido van Rossum",
+      "year": 1956,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Développeur néerlandais, créateur du langage de programmation Python.",
+      "source": {
+        "label": "Wikipédia : Guido van Rossum",
+        "url": "https://fr.wikipedia.org/wiki/Guido_van_Rossum"
+      },
+      "image": null
+    },
+    {
+      "id": "anthony-lapaglia",
+      "name": "Anthony LaPaglia",
+      "year": 1959,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Anthony LaPaglia",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_LaPaglia"
+      },
+      "image": null
+    },
+    {
+      "id": "bouna-sarr",
+      "name": "Bouna Sarr",
+      "year": 1992,
+      "country": "sn",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais, guinéen et français.",
+      "source": {
+        "label": "Wikipédia : Bouna Sarr",
+        "url": "https://fr.wikipedia.org/wiki/Bouna_Sarr"
+      },
+      "image": null
+    },
+    {
+      "id": "cho-mi-yeon",
+      "name": "Cho Mi-yeon",
+      "year": 1997,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteuse sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Cho Mi-yeon",
+        "url": "https://fr.wikipedia.org/wiki/Cho_Mi-yeon"
+      },
+      "image": null
+    },
+    {
+      "id": "badr-el-kaddouri",
+      "name": "Badr El Kaddouri",
+      "year": 1981,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain.",
+      "source": {
+        "label": "Wikipédia : Badr El Kaddouri",
+        "url": "https://fr.wikipedia.org/wiki/Badr_El_Kaddouri"
+      },
+      "image": null
+    },
+    {
+      "id": "jorge-maria-mejia",
+      "name": "Jorge María Mejía",
+      "year": 1923,
+      "country": "ar",
+      "domain": "societe",
+      "summary": "Cardinal de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Jorge María Mejía",
+        "url": "https://fr.wikipedia.org/wiki/Jorge_Mar%C3%ADa_Mej%C3%ADa"
+      },
+      "image": null
+    },
+    {
+      "id": "alfonso-lopez-pumarejo",
+      "name": "Alfonso López Pumarejo",
+      "year": 1886,
+      "country": "co",
+      "domain": "politique",
+      "summary": "Homme d'État colombien.",
+      "source": {
+        "label": "Wikipédia : Alfonso López Pumarejo",
+        "url": "https://fr.wikipedia.org/wiki/Alfonso_L%C3%B3pez_Pumarejo"
+      },
+      "image": null
+    }
+  ]
+}

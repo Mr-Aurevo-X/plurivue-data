@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-11",
+  "people": [
+    {
+      "id": "thomas-edison",
+      "name": "Thomas Edison",
+      "year": 1847,
+      "country": "us",
+      "domain": "science",
+      "summary": "Inventeur, scientifique et industriel américain.",
+      "source": {
+        "label": "Wikipédia : Thomas Edison",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Edison"
+      },
+      "image": null
+    },
+    {
+      "id": "jennifer-aniston",
+      "name": "Jennifer Aniston",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, réalisatrice et productrice américaine américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Aniston",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Aniston"
+      },
+      "image": null
+    },
+    {
+      "id": "taylor-lautner",
+      "name": "Taylor Lautner",
+      "year": 1992,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et mannequin américain.",
+      "source": {
+        "label": "Wikipédia : Taylor Lautner",
+        "url": "https://fr.wikipedia.org/wiki/Taylor_Lautner"
+      },
+      "image": null
+    },
+    {
+      "id": "rose",
+      "name": "Rosé",
+      "year": 1997,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Chanteuse, parolière et danseuse coréo-néo-zélandaise.",
+      "source": {
+        "label": "Wikipédia : Rosé (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Ros%C3%A9_(chanteuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "yukio-hatoyama",
+      "name": "Yukio Hatoyama",
+      "year": 1947,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Homme d'État japonais.",
+      "source": {
+        "label": "Wikipédia : Yukio Hatoyama",
+        "url": "https://fr.wikipedia.org/wiki/Yukio_Hatoyama"
+      },
+      "image": null
+    },
+    {
+      "id": "manuel-noriega",
+      "name": "Manuel Noriega",
+      "year": 1934,
+      "country": "pa",
+      "domain": "politique",
+      "summary": "Militaire et homme politique panaméen.",
+      "source": {
+        "label": "Wikipédia : Manuel Noriega",
+        "url": "https://fr.wikipedia.org/wiki/Manuel_Noriega"
+      },
+      "image": null
+    },
+    {
+      "id": "farouk",
+      "name": "Farouk",
+      "year": 1920,
+      "country": "eg",
+      "domain": "politique",
+      "summary": "Roi d'Égypte.",
+      "source": {
+        "label": "Wikipédia : Farouk (roi d'Égypte)",
+        "url": "https://fr.wikipedia.org/wiki/Farouk_(roi_d'%C3%89gypte)"
+      },
+      "image": null
+    },
+    {
+      "id": "natalie-dormer",
+      "name": "Natalie Dormer",
+      "year": 1982,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Natalie Dormer",
+        "url": "https://fr.wikipedia.org/wiki/Natalie_Dormer"
+      },
+      "image": null
+    },
+    {
+      "id": "daniil-medvedev",
+      "name": "Daniil Medvedev",
+      "year": 1996,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Daniil Medvedev",
+        "url": "https://fr.wikipedia.org/wiki/Daniil_Medvedev"
+      },
+      "image": null
+    },
+    {
+      "id": "else-lasker-schuler",
+      "name": "Else Lasker-Schüler",
+      "year": 1869,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Poétesse et dessinatrice juive allemande.",
+      "source": {
+        "label": "Wikipédia : Else Lasker-Schüler",
+        "url": "https://fr.wikipedia.org/wiki/Else_Lasker-Sch%C3%BCler"
+      },
+      "image": null
+    },
+    {
+      "id": "william-henry-fox-talbot",
+      "name": "William Henry Fox Talbot",
+      "year": 1800,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Archéologue physicien et linguiste, photographe, inventeur du calotype.",
+      "source": {
+        "label": "Wikipédia : William Henry Fox Talbot",
+        "url": "https://fr.wikipedia.org/wiki/William_Henry_Fox_Talbot"
+      },
+      "image": null
+    },
+    {
+      "id": "lucile-randon",
+      "name": "Lucile Randon",
+      "year": 1904,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Religieuse vincentienne et supercentenaire française.",
+      "source": {
+        "label": "Wikipédia : Lucile Randon",
+        "url": "https://fr.wikipedia.org/wiki/Lucile_Randon"
+      },
+      "image": null
+    },
+    {
+      "id": "liam-lawson",
+      "name": "Liam Lawson",
+      "year": 2002,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Pilote automobile néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Liam Lawson",
+        "url": "https://fr.wikipedia.org/wiki/Liam_Lawson"
+      },
+      "image": null
+    },
+    {
+      "id": "mark-bresciano",
+      "name": "Mark Bresciano",
+      "year": 1980,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Footballeur australien.",
+      "source": {
+        "label": "Wikipédia : Mark Bresciano",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Bresciano"
+      },
+      "image": null
+    },
+    {
+      "id": "juan-carlos-aramburu",
+      "name": "Juan Carlos Aramburu",
+      "year": 1912,
+      "country": "ar",
+      "domain": "societe",
+      "summary": "Prélat catholique.",
+      "source": {
+        "label": "Wikipédia : Juan Carlos Aramburu",
+        "url": "https://fr.wikipedia.org/wiki/Juan_Carlos_Aramburu"
+      },
+      "image": null
+    }
+  ]
+}

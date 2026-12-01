@@ -1,0 +1,149 @@
+{
+  "schema_version": "1",
+  "month_day": "04-16",
+  "people": [
+    {
+      "id": "charlie-chaplin",
+      "name": "Charlie Chaplin",
+      "year": 1889,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur, scénariste, producteur et compositeur britannique.",
+      "source": {
+        "label": "Wikipédia : Charlie Chaplin",
+        "url": "https://fr.wikipedia.org/wiki/Charlie_Chaplin"
+      },
+      "image": null
+    },
+    {
+      "id": "anatole-france",
+      "name": "Anatole France",
+      "year": 1844,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Écrivain, biographe, journaliste et critique littéraire français.",
+      "source": {
+        "label": "Wikipédia : Anatole France",
+        "url": "https://fr.wikipedia.org/wiki/Anatole_France"
+      },
+      "image": null
+    },
+    {
+      "id": "selena",
+      "name": "Selena",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine et mexicaine.",
+      "source": {
+        "label": "Wikipédia : Selena (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Selena_(chanteuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "kareem-abdul-jabbar",
+      "name": "Kareem Abdul-Jabbar",
+      "year": 1947,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Kareem Abdul-Jabbar",
+        "url": "https://fr.wikipedia.org/wiki/Kareem_Abdul-Jabbar"
+      },
+      "image": null
+    },
+    {
+      "id": "elisabeth-vigee-le-brun",
+      "name": "Élisabeth Vigée Le Brun",
+      "year": 1755,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre française.",
+      "source": {
+        "label": "Wikipédia : Élisabeth Vigée Le Brun",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Vig%C3%A9e_Le_Brun"
+      },
+      "image": null
+    },
+    {
+      "id": "lara-dutta",
+      "name": "Lara Dutta",
+      "year": 1978,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Actrice indienne.",
+      "source": {
+        "label": "Wikipédia : Lara Dutta",
+        "url": "https://fr.wikipedia.org/wiki/Lara_Dutta"
+      },
+      "image": null
+    },
+    {
+      "id": "shu-qi",
+      "name": "Shu Qi",
+      "year": 1976,
+      "country": "tw",
+      "domain": "culture",
+      "summary": "Actrice, mannequin et chanteuse taïwanaise.",
+      "source": {
+        "label": "Wikipédia : Shu Qi",
+        "url": "https://fr.wikipedia.org/wiki/Shu_Qi"
+      },
+      "image": null
+    },
+    {
+      "id": "taye-taiwo",
+      "name": "Taye Taiwo",
+      "year": 1985,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeur nigérian.",
+      "source": {
+        "label": "Wikipédia : Taye Taiwo",
+        "url": "https://fr.wikipedia.org/wiki/Taye_Taiwo"
+      },
+      "image": null
+    },
+    {
+      "id": "conchita-martinez",
+      "name": "Conchita Martínez",
+      "year": 1972,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Joueuse de tennis espagnole.",
+      "source": {
+        "label": "Wikipédia : Conchita Martínez",
+        "url": "https://fr.wikipedia.org/wiki/Conchita_Mart%C3%ADnez"
+      },
+      "image": null
+    },
+    {
+      "id": "david-mcdowell-brown",
+      "name": "David McDowell Brown",
+      "year": 1956,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : David McDowell Brown",
+        "url": "https://fr.wikipedia.org/wiki/David_McDowell_Brown"
+      },
+      "image": null
+    },
+    {
+      "id": "joseph-armand-bombardier",
+      "name": "Joseph-Armand Bombardier",
+      "year": 1907,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Inventeur et entrepreneur québécois.",
+      "source": {
+        "label": "Wikipédia : Joseph-Armand Bombardier",
+        "url": "https://fr.wikipedia.org/wiki/Joseph-Armand_Bombardier"
+      },
+      "image": null
+    }
+  ]
+}

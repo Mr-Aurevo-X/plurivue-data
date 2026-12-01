@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "10-24",
+  "people": [
+    {
+      "id": "wayne-rooney",
+      "name": "Wayne Rooney",
+      "year": 1985,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur anglais.",
+      "source": {
+        "label": "Wikipédia : Wayne Rooney",
+        "url": "https://fr.wikipedia.org/wiki/Wayne_Rooney"
+      },
+      "image": null
+    },
+    {
+      "id": "drake",
+      "name": "Drake",
+      "year": 1986,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Rappeur et chanteur canadien.",
+      "source": {
+        "label": "Wikipédia : Drake (rappeur)",
+        "url": "https://fr.wikipedia.org/wiki/Drake_(rappeur)"
+      },
+      "image": null
+    },
+    {
+      "id": "pewdiepie",
+      "name": "PewDiePie",
+      "year": 1989,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Vidéaste web suédois.",
+      "source": {
+        "label": "Wikipédia : PewDiePie",
+        "url": "https://fr.wikipedia.org/wiki/PewDiePie"
+      },
+      "image": null
+    },
+    {
+      "id": "kevin-kline",
+      "name": "Kevin Kline",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Kevin Kline",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Kline"
+      },
+      "image": null
+    },
+    {
+      "id": "roman-abramovitch",
+      "name": "Roman Abramovitch",
+      "year": 1966,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Personnalité politique et homme d'affaires russo-israélo-portugais.",
+      "source": {
+        "label": "Wikipédia : Roman Abramovitch",
+        "url": "https://fr.wikipedia.org/wiki/Roman_Abramovitch"
+      },
+      "image": null
+    },
+    {
+      "id": "stephen-covey",
+      "name": "Stephen Covey",
+      "year": 1932,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Consultant en management, président du Covey leadership center.",
+      "source": {
+        "label": "Wikipédia : Stephen Covey",
+        "url": "https://fr.wikipedia.org/wiki/Stephen_Covey"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-mundell",
+      "name": "Robert Mundell",
+      "year": 1932,
+      "country": "ca",
+      "domain": "macro",
+      "summary": "Économiste canadien.",
+      "source": {
+        "label": "Wikipédia : Robert Mundell",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Mundell"
+      },
+      "image": null
+    },
+    {
+      "id": "sofia-goubaidoulina",
+      "name": "Sofia Goubaïdoulina",
+      "year": 1931,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Compositrice russe.",
+      "source": {
+        "label": "Wikipédia : Sofia Goubaïdoulina",
+        "url": "https://fr.wikipedia.org/wiki/Sofia_Gouba%C3%AFdoulina"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandra-david-neel",
+      "name": "Alexandra David-Néel",
+      "year": 1868,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Exploratrice, écrivaine et anarchiste française.",
+      "source": {
+        "label": "Wikipédia : Alexandra David-Néel",
+        "url": "https://fr.wikipedia.org/wiki/Alexandra_David-N%C3%A9el"
+      },
+      "image": null
+    },
+    {
+      "id": "victoire-eugenie-de-battenberg",
+      "name": "Victoire-Eugénie de Battenberg",
+      "year": 1887,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Reine d’Espagne.",
+      "source": {
+        "label": "Wikipédia : Victoire-Eugénie de Battenberg",
+        "url": "https://fr.wikipedia.org/wiki/Victoire-Eug%C3%A9nie_de_Battenberg"
+      },
+      "image": null
+    },
+    {
+      "id": "delmira-agustini",
+      "name": "Delmira Agustini",
+      "year": 1886,
+      "country": "uy",
+      "domain": "societe",
+      "summary": "Femme de lettres, poétesse et une militante féministe uruguayenne.",
+      "source": {
+        "label": "Wikipédia : Delmira Agustini",
+        "url": "https://fr.wikipedia.org/wiki/Delmira_Agustini"
+      },
+      "image": null
+    },
+    {
+      "id": "eliza-taylor",
+      "name": "Eliza Taylor",
+      "year": 1989,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Eliza Taylor",
+        "url": "https://fr.wikipedia.org/wiki/Eliza_Taylor"
+      },
+      "image": null
+    },
+    {
+      "id": "martin-campbell",
+      "name": "Martin Campbell",
+      "year": 1943,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Réalisateur, producteur de cinéma et acteur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Martin Campbell",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Campbell"
+      },
+      "image": null
+    },
+    {
+      "id": "monica",
+      "name": "Monica",
+      "year": 1980,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Chanteuse américaine , parolière, actrice et entrepreneuse d'Atlanta.",
+      "source": {
+        "label": "Wikipédia : Monica (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Monica_(chanteuse)"
+      },
+      "image": null
+    }
+  ]
+}

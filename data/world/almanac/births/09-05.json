@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "09-05",
+  "people": [
+    {
+      "id": "freddie-mercury",
+      "name": "Freddie Mercury",
+      "year": 1946,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète britannique.",
+      "source": {
+        "label": "Wikipédia : Freddie Mercury",
+        "url": "https://fr.wikipedia.org/wiki/Freddie_Mercury"
+      },
+      "image": null
+    },
+    {
+      "id": "caspar-david-friedrich",
+      "name": "Caspar David Friedrich",
+      "year": 1774,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Peintre, dessinateur et graveur allemand.",
+      "source": {
+        "label": "Wikipédia : Caspar David Friedrich",
+        "url": "https://fr.wikipedia.org/wiki/Caspar_David_Friedrich"
+      },
+      "image": null
+    },
+    {
+      "id": "sarvepalli-radhakrishnan",
+      "name": "Sarvepalli Radhakrishnan",
+      "year": 1888,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme d'État indien.",
+      "source": {
+        "label": "Wikipédia : Sarvepalli Radhakrishnan",
+        "url": "https://fr.wikipedia.org/wiki/Sarvepalli_Radhakrishnan"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-keaton",
+      "name": "Michael Keaton",
+      "year": 1951,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Keaton",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Keaton"
+      },
+      "image": null
+    },
+    {
+      "id": "raquel-welch",
+      "name": "Raquel Welch",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Raquel Welch",
+        "url": "https://fr.wikipedia.org/wiki/Raquel_Welch"
+      },
+      "image": null
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo",
+      "year": 1969,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur brésilien.",
+      "source": {
+        "label": "Wikipédia : Leonardo (football)",
+        "url": "https://fr.wikipedia.org/wiki/Leonardo_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "george-lazenby",
+      "name": "George Lazenby",
+      "year": 1939,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : George Lazenby",
+        "url": "https://fr.wikipedia.org/wiki/George_Lazenby"
+      },
+      "image": null
+    },
+    {
+      "id": "nuri-sahin",
+      "name": "Nuri Şahin",
+      "year": 1988,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur international et entraîneur turc.",
+      "source": {
+        "label": "Wikipédia : Nuri Şahin",
+        "url": "https://fr.wikipedia.org/wiki/Nuri_%C5%9Eahin"
+      },
+      "image": null
+    },
+    {
+      "id": "jesse-james",
+      "name": "Jesse James",
+      "year": 1847,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Hors-la-loi américain.",
+      "source": {
+        "label": "Wikipédia : Jesse James",
+        "url": "https://fr.wikipedia.org/wiki/Jesse_James"
+      },
+      "image": null
+    },
+    {
+      "id": "wilhelm-von-leeb",
+      "name": "Wilhelm von Leeb",
+      "year": 1876,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Général allemand.",
+      "source": {
+        "label": "Wikipédia : Wilhelm von Leeb",
+        "url": "https://fr.wikipedia.org/wiki/Wilhelm_von_Leeb"
+      },
+      "image": null
+    },
+    {
+      "id": "andrian-nikolaiev",
+      "name": "Andrian Nikolaïev",
+      "year": 1929,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Andrian Nikolaïev",
+        "url": "https://fr.wikipedia.org/wiki/Andrian_Nikola%C3%AFev"
+      },
+      "image": null
+    },
+    {
+      "id": "rene-grousset",
+      "name": "René Grousset",
+      "year": 1885,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Historien orientaliste français.",
+      "source": {
+        "label": "Wikipédia : René Grousset",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Grousset"
+      },
+      "image": null
+    },
+    {
+      "id": "salaheddine-bassir",
+      "name": "Salaheddine Bassir",
+      "year": 1972,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain.",
+      "source": {
+        "label": "Wikipédia : Salaheddine Bassir",
+        "url": "https://fr.wikipedia.org/wiki/Salaheddine_Bassir"
+      },
+      "image": null
+    },
+    {
+      "id": "francisco-javier-errazuriz-ossa",
+      "name": "Francisco Javier Errázuriz Ossa",
+      "year": 1933,
+      "country": "cl",
+      "domain": "societe",
+      "summary": "Prélat catholique chilien.",
+      "source": {
+        "label": "Wikipédia : Francisco Javier Errázuriz Ossa",
+        "url": "https://fr.wikipedia.org/wiki/Francisco_Javier_Err%C3%A1zuriz_Ossa"
+      },
+      "image": null
+    },
+    {
+      "id": "arsen-fadzayev",
+      "name": "Arsen Fadzayev",
+      "year": 1962,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Lutteur soviétique et homme politique russe.",
+      "source": {
+        "label": "Wikipédia : Arsen Fadzayev",
+        "url": "https://fr.wikipedia.org/wiki/Arsen_Fadzayev"
+      },
+      "image": null
+    }
+  ]
+}

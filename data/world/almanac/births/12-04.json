@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-04",
+  "people": [
+    {
+      "id": "rainer-maria-rilke",
+      "name": "Rainer Maria Rilke",
+      "year": 1875,
+      "country": "cz",
+      "domain": "culture",
+      "summary": "Poète autrichien.",
+      "source": {
+        "label": "Wikipédia : Rainer Maria Rilke",
+        "url": "https://fr.wikipedia.org/wiki/Rainer_Maria_Rilke"
+      },
+      "image": null
+    },
+    {
+      "id": "francisco-franco",
+      "name": "Francisco Franco",
+      "year": 1892,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État espagnol.",
+      "source": {
+        "label": "Wikipédia : Francisco Franco",
+        "url": "https://fr.wikipedia.org/wiki/Francisco_Franco"
+      },
+      "image": null
+    },
+    {
+      "id": "thomas-carlyle",
+      "name": "Thomas Carlyle",
+      "year": 1795,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Romancier, historien et essayiste écossais.",
+      "source": {
+        "label": "Wikipédia : Thomas Carlyle",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Carlyle"
+      },
+      "image": null
+    },
+    {
+      "id": "jay-z",
+      "name": "Jay-Z",
+      "year": 1969,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Rappeur, producteur de disques et entrepreneur américain.",
+      "source": {
+        "label": "Wikipédia : Jay-Z",
+        "url": "https://fr.wikipedia.org/wiki/Jay-Z"
+      },
+      "image": null
+    },
+    {
+      "id": "tyra-banks",
+      "name": "Tyra Banks",
+      "year": 1973,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Tyra Banks",
+        "url": "https://fr.wikipedia.org/wiki/Tyra_Banks"
+      },
+      "image": null
+    },
+    {
+      "id": "marisa-tomei",
+      "name": "Marisa Tomei",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Marisa Tomei",
+        "url": "https://fr.wikipedia.org/wiki/Marisa_Tomei"
+      },
+      "image": null
+    },
+    {
+      "id": "albert-bandura",
+      "name": "Albert Bandura",
+      "year": 1925,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Psychologue canadien.",
+      "source": {
+        "label": "Wikipédia : Albert Bandura",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Bandura"
+      },
+      "image": null
+    },
+    {
+      "id": "sertab-erener",
+      "name": "Sertab Erener",
+      "year": 1964,
+      "country": "tr",
+      "domain": "culture",
+      "summary": "Chanteuse turque.",
+      "source": {
+        "label": "Wikipédia : Sertab Erener",
+        "url": "https://fr.wikipedia.org/wiki/Sertab_Erener"
+      },
+      "image": null
+    },
+    {
+      "id": "edith-cavell",
+      "name": "Edith Cavell",
+      "year": 1865,
+      "country": "gb",
+      "domain": "sante",
+      "summary": "Infirmière britannique.",
+      "source": {
+        "label": "Wikipédia : Edith Cavell",
+        "url": "https://fr.wikipedia.org/wiki/Edith_Cavell"
+      },
+      "image": null
+    },
+    {
+      "id": "jin",
+      "name": "Jin",
+      "year": 1992,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Jin (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Jin_(chanteur)"
+      },
+      "image": null
+    },
+    {
+      "id": "roh-tae-woo",
+      "name": "Roh Tae-woo",
+      "year": 1932,
+      "country": "kr",
+      "domain": "politique",
+      "summary": "Homme politique sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Roh Tae-woo",
+        "url": "https://fr.wikipedia.org/wiki/Roh_Tae-woo"
+      },
+      "image": null
+    },
+    {
+      "id": "roberta-bondar",
+      "name": "Roberta Bondar",
+      "year": 1945,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Astronaute canadienne.",
+      "source": {
+        "label": "Wikipédia : Roberta Bondar",
+        "url": "https://fr.wikipedia.org/wiki/Roberta_Bondar"
+      },
+      "image": null
+    },
+    {
+      "id": "emilio-garrastazu-medici",
+      "name": "Emílio Garrastazu Médici",
+      "year": 1905,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Politicien brésilien.",
+      "source": {
+        "label": "Wikipédia : Emílio Garrastazu Médici",
+        "url": "https://fr.wikipedia.org/wiki/Em%C3%ADlio_Garrastazu_M%C3%A9dici"
+      },
+      "image": null
+    },
+    {
+      "id": "abdelhamid-ben-badis",
+      "name": "Abdelhamid Ben Badis",
+      "year": 1889,
+      "country": "dz",
+      "domain": "education",
+      "summary": "Homme de culte.",
+      "source": {
+        "label": "Wikipédia : Abdelhamid Ben Badis",
+        "url": "https://fr.wikipedia.org/wiki/Abdelhamid_Ben_Badis"
+      },
+      "image": null
+    },
+    {
+      "id": "glynis-nunn",
+      "name": "Glynis Nunn",
+      "year": 1960,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Athlète australienne.",
+      "source": {
+        "label": "Wikipédia : Glynis Nunn",
+        "url": "https://fr.wikipedia.org/wiki/Glynis_Nunn"
+      },
+      "image": null
+    }
+  ]
+}

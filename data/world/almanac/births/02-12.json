@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-12",
+  "people": [
+    {
+      "id": "abraham-lincoln",
+      "name": "Abraham Lincoln",
+      "year": 1809,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme d'État américain.",
+      "source": {
+        "label": "Wikipédia : Abraham Lincoln",
+        "url": "https://fr.wikipedia.org/wiki/Abraham_Lincoln"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-darwin",
+      "name": "Charles Darwin",
+      "year": 1809,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Naturaliste anglais, pionnier de la théorie moderne de l'évolution.",
+      "source": {
+        "label": "Wikipédia : Charles Darwin",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Darwin"
+      },
+      "image": null
+    },
+    {
+      "id": "christina-ricci",
+      "name": "Christina Ricci",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Christina Ricci",
+        "url": "https://fr.wikipedia.org/wiki/Christina_Ricci"
+      },
+      "image": null
+    },
+    {
+      "id": "julian-schwinger",
+      "name": "Julian Schwinger",
+      "year": 1918,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Julian Schwinger",
+        "url": "https://fr.wikipedia.org/wiki/Julian_Schwinger"
+      },
+      "image": null
+    },
+    {
+      "id": "ehud-barak",
+      "name": "Ehud Barak",
+      "year": 1942,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État israélien.",
+      "source": {
+        "label": "Wikipédia : Ehud Barak",
+        "url": "https://fr.wikipedia.org/wiki/Ehud_Barak"
+      },
+      "image": null
+    },
+    {
+      "id": "lou-andreas-salome",
+      "name": "Lou Andreas-Salomé",
+      "year": 1861,
+      "country": "ru",
+      "domain": "sante",
+      "summary": "Femme de lettres et psychanalyste germano-russe.",
+      "source": {
+        "label": "Wikipédia : Lou Andreas-Salomé",
+        "url": "https://fr.wikipedia.org/wiki/Lou_Andreas-Salom%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "khvicha-kvaratskhelia",
+      "name": "Khvicha Kvaratskhelia",
+      "year": 2001,
+      "country": "ge",
+      "domain": "sport",
+      "summary": "Footballeur géorgien.",
+      "source": {
+        "label": "Wikipédia : Khvicha Kvaratskhelia",
+        "url": "https://fr.wikipedia.org/wiki/Khvicha_Kvaratskhelia"
+      },
+      "image": null
+    },
+    {
+      "id": "john-edward-gray",
+      "name": "John Edward Gray",
+      "year": 1800,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Biologiste britannique.",
+      "source": {
+        "label": "Wikipédia : John Edward Gray",
+        "url": "https://fr.wikipedia.org/wiki/John_Edward_Gray"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolas-otamendi",
+      "name": "Nicolás Otamendi",
+      "year": 1988,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Nicolás Otamendi",
+        "url": "https://fr.wikipedia.org/wiki/Nicol%C3%A1s_Otamendi"
+      },
+      "image": null
+    },
+    {
+      "id": "franco-zeffirelli",
+      "name": "Franco Zeffirelli",
+      "year": 1923,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste et producteur italien.",
+      "source": {
+        "label": "Wikipédia : Franco Zeffirelli",
+        "url": "https://fr.wikipedia.org/wiki/Franco_Zeffirelli"
+      },
+      "image": null
+    },
+    {
+      "id": "tara-strong",
+      "name": "Tara Strong",
+      "year": 1973,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Tara Strong",
+        "url": "https://fr.wikipedia.org/wiki/Tara_Strong"
+      },
+      "image": null
+    },
+    {
+      "id": "jesse-spencer",
+      "name": "Jesse Spencer",
+      "year": 1979,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Jesse Spencer",
+        "url": "https://fr.wikipedia.org/wiki/Jesse_Spencer"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-martelly",
+      "name": "Michel Martelly",
+      "year": 1961,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Musicien et homme politique haïtien.",
+      "source": {
+        "label": "Wikipédia : Michel Martelly",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Martelly"
+      },
+      "image": null
+    },
+    {
+      "id": "federica-montseny",
+      "name": "Federica Montseny",
+      "year": 1905,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Militante et femme politique espagnole.",
+      "source": {
+        "label": "Wikipédia : Federica Montseny",
+        "url": "https://fr.wikipedia.org/wiki/Federica_Montseny"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-ironside",
+      "name": "Michael Ironside",
+      "year": 1950,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur, producteur, réalisateur et scénariste canadien.",
+      "source": {
+        "label": "Wikipédia : Michael Ironside",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Ironside"
+      },
+      "image": null
+    }
+  ]
+}

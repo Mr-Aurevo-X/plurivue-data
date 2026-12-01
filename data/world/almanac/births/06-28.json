@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-28",
+  "people": [
+    {
+      "id": "jean-jacques-rousseau",
+      "name": "Jean-Jacques Rousseau",
+      "year": 1712,
+      "country": "ch",
+      "domain": "societe",
+      "summary": "Écrivain, philosophe et musicien genevois.",
+      "source": {
+        "label": "Wikipédia : Jean-Jacques Rousseau",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+      },
+      "image": null
+    },
+    {
+      "id": "elon-musk",
+      "name": "Elon Musk",
+      "year": 1971,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Entrepreneur, homme d'affaires et homme politique sud-africain, canadien et américain.",
+      "source": {
+        "label": "Wikipédia : Elon Musk",
+        "url": "https://fr.wikipedia.org/wiki/Elon_Musk"
+      },
+      "image": null
+    },
+    {
+      "id": "luigi-pirandello",
+      "name": "Luigi Pirandello",
+      "year": 1867,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Écrivain, poète, nouvelliste, romancier et dramaturge italien.",
+      "source": {
+        "label": "Wikipédia : Luigi Pirandello",
+        "url": "https://fr.wikipedia.org/wiki/Luigi_Pirandello"
+      },
+      "image": null
+    },
+    {
+      "id": "muhammad-yunus",
+      "name": "Muhammad Yunus",
+      "year": 1940,
+      "country": "bd",
+      "domain": "politique",
+      "summary": "Économiste et homme d'État bangladais.",
+      "source": {
+        "label": "Wikipédia : Muhammad Yunus",
+        "url": "https://fr.wikipedia.org/wiki/Muhammad_Yunus"
+      },
+      "image": null
+    },
+    {
+      "id": "maria-goeppert-mayer",
+      "name": "Maria Goeppert-Mayer",
+      "year": 1906,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicienne américaine d'origine allemande.",
+      "source": {
+        "label": "Wikipédia : Maria Goeppert-Mayer",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Goeppert-Mayer"
+      },
+      "image": null
+    },
+    {
+      "id": "kathy-bates",
+      "name": "Kathy Bates",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, productrice et réalisatrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kathy Bates",
+        "url": "https://fr.wikipedia.org/wiki/Kathy_Bates"
+      },
+      "image": null
+    },
+    {
+      "id": "mel-brooks",
+      "name": "Mel Brooks",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Mel Brooks",
+        "url": "https://fr.wikipedia.org/wiki/Mel_Brooks"
+      },
+      "image": null
+    },
+    {
+      "id": "itamar-franco",
+      "name": "Itamar Franco",
+      "year": 1930,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Homme d'État brésilien.",
+      "source": {
+        "label": "Wikipédia : Itamar Franco",
+        "url": "https://fr.wikipedia.org/wiki/Itamar_Franco"
+      },
+      "image": null
+    },
+    {
+      "id": "pamulaparthi-venkata-narasimha-rao",
+      "name": "Pamulaparthi Venkata Narasimha Rao",
+      "year": 1921,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme d’État indien.",
+      "source": {
+        "label": "Wikipédia : Pamulaparthi Venkata Narasimha Rao",
+        "url": "https://fr.wikipedia.org/wiki/Pamulaparthi_Venkata_Narasimha_Rao"
+      },
+      "image": null
+    },
+    {
+      "id": "frank-sherwood-rowland",
+      "name": "Frank Sherwood Rowland",
+      "year": 1927,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Frank Sherwood Rowland",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Sherwood_Rowland"
+      },
+      "image": null
+    },
+    {
+      "id": "sabrina-ferilli",
+      "name": "Sabrina Ferilli",
+      "year": 1964,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice italienne.",
+      "source": {
+        "label": "Wikipédia : Sabrina Ferilli",
+        "url": "https://fr.wikipedia.org/wiki/Sabrina_Ferilli"
+      },
+      "image": null
+    },
+    {
+      "id": "alice-krige",
+      "name": "Alice Krige",
+      "year": 1954,
+      "country": "za",
+      "domain": "culture",
+      "summary": "Actrice et productrice.",
+      "source": {
+        "label": "Wikipédia : Alice Krige",
+        "url": "https://fr.wikipedia.org/wiki/Alice_Krige"
+      },
+      "image": null
+    },
+    {
+      "id": "david-lloyd-johnston",
+      "name": "David Lloyd Johnston",
+      "year": 1941,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Gouverneur général du Canada.",
+      "source": {
+        "label": "Wikipédia : David Lloyd Johnston",
+        "url": "https://fr.wikipedia.org/wiki/David_Lloyd_Johnston"
+      },
+      "image": null
+    },
+    {
+      "id": "maria-butyrskaya",
+      "name": "Maria Butyrskaya",
+      "year": 1972,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Patineuse artistique russe.",
+      "source": {
+        "label": "Wikipédia : Maria Butyrskaya",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Butyrskaya"
+      },
+      "image": null
+    },
+    {
+      "id": "shinobu-asagoe",
+      "name": "Shinobu Asagoe",
+      "year": 1976,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Joueuse de tennis japonaise.",
+      "source": {
+        "label": "Wikipédia : Shinobu Asagoe",
+        "url": "https://fr.wikipedia.org/wiki/Shinobu_Asagoe"
+      },
+      "image": null
+    }
+  ]
+}

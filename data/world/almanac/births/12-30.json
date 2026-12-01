@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-30",
+  "people": [
+    {
+      "id": "rudyard-kipling",
+      "name": "Rudyard Kipling",
+      "year": 1865,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Écrivain et journaliste britannique.",
+      "source": {
+        "label": "Wikipédia : Rudyard Kipling",
+        "url": "https://fr.wikipedia.org/wiki/Rudyard_Kipling"
+      },
+      "image": null
+    },
+    {
+      "id": "lebron-james",
+      "name": "LeBron James",
+      "year": 1984,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur américain de basketball.",
+      "source": {
+        "label": "Wikipédia : LeBron James",
+        "url": "https://fr.wikipedia.org/wiki/LeBron_James"
+      },
+      "image": null
+    },
+    {
+      "id": "tiger-woods",
+      "name": "Tiger Woods",
+      "year": 1975,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Golfeur américain.",
+      "source": {
+        "label": "Wikipédia : Tiger Woods",
+        "url": "https://fr.wikipedia.org/wiki/Tiger_Woods"
+      },
+      "image": null
+    },
+    {
+      "id": "kersti-kaljulaid",
+      "name": "Kersti Kaljulaid",
+      "year": 1969,
+      "country": "ee",
+      "domain": "politique",
+      "summary": "Femme d'État estonienne.",
+      "source": {
+        "label": "Wikipédia : Kersti Kaljulaid",
+        "url": "https://fr.wikipedia.org/wiki/Kersti_Kaljulaid"
+      },
+      "image": null
+    },
+    {
+      "id": "tu-youyou",
+      "name": "Tu Youyou",
+      "year": 1930,
+      "country": "cn",
+      "domain": "science",
+      "summary": "Chercheuse en pharmacie chinoise.",
+      "source": {
+        "label": "Wikipédia : Tu Youyou",
+        "url": "https://fr.wikipedia.org/wiki/Tu_Youyou"
+      },
+      "image": null
+    },
+    {
+      "id": "hideki-tojo",
+      "name": "Hideki Tōjō",
+      "year": 1884,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État japonais.",
+      "source": {
+        "label": "Wikipédia : Hideki Tōjō",
+        "url": "https://fr.wikipedia.org/wiki/Hideki_T%C5%8Dj%C5%8D"
+      },
+      "image": null
+    },
+    {
+      "id": "omar-bongo",
+      "name": "Omar Bongo",
+      "year": 1935,
+      "country": "ga",
+      "domain": "politique",
+      "summary": "Président de la République gabonaise.",
+      "source": {
+        "label": "Wikipédia : Omar Bongo",
+        "url": "https://fr.wikipedia.org/wiki/Omar_Bongo"
+      },
+      "image": null
+    },
+    {
+      "id": "ellie-goulding",
+      "name": "Ellie Goulding",
+      "year": 1986,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse britannique.",
+      "source": {
+        "label": "Wikipédia : Ellie Goulding",
+        "url": "https://fr.wikipedia.org/wiki/Ellie_Goulding"
+      },
+      "image": null
+    },
+    {
+      "id": "patti-smith",
+      "name": "Patti Smith",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et poète américaine.",
+      "source": {
+        "label": "Wikipédia : Patti Smith",
+        "url": "https://fr.wikipedia.org/wiki/Patti_Smith"
+      },
+      "image": null
+    },
+    {
+      "id": "bjarne-stroustrup",
+      "name": "Bjarne Stroustrup",
+      "year": 1950,
+      "country": "dk",
+      "domain": "science",
+      "summary": "Informaticien, écrivain et professeur de sciences informatiques danois.",
+      "source": {
+        "label": "Wikipédia : Bjarne Stroustrup",
+        "url": "https://fr.wikipedia.org/wiki/Bjarne_Stroustrup"
+      },
+      "image": null
+    },
+    {
+      "id": "kristin-kreuk",
+      "name": "Kristin Kreuk",
+      "year": 1982,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Kristin Kreuk",
+        "url": "https://fr.wikipedia.org/wiki/Kristin_Kreuk"
+      },
+      "image": null
+    },
+    {
+      "id": "douglas-coupland",
+      "name": "Douglas Coupland",
+      "year": 1961,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Écrivain canadien.",
+      "source": {
+        "label": "Wikipédia : Douglas Coupland",
+        "url": "https://fr.wikipedia.org/wiki/Douglas_Coupland"
+      },
+      "image": null
+    },
+    {
+      "id": "thomaz-bellucci",
+      "name": "Thomaz Bellucci",
+      "year": 1987,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Joueur de tennis professionnel brésilien.",
+      "source": {
+        "label": "Wikipédia : Thomaz Bellucci",
+        "url": "https://fr.wikipedia.org/wiki/Thomaz_Bellucci"
+      },
+      "image": null
+    },
+    {
+      "id": "osman-hamdi-bey",
+      "name": "Osman Hamdi Bey",
+      "year": 1842,
+      "country": "tr",
+      "domain": "science",
+      "summary": "Archéologue et peintre ottoman.",
+      "source": {
+        "label": "Wikipédia : Osman Hamdi Bey",
+        "url": "https://fr.wikipedia.org/wiki/Osman_Hamdi_Bey"
+      },
+      "image": null
+    },
+    {
+      "id": "sato-kilman",
+      "name": "Sato Kilman",
+      "year": 1957,
+      "country": "vu",
+      "domain": "politique",
+      "summary": "Homme d'État vanuatais.",
+      "source": {
+        "label": "Wikipédia : Sato Kilman",
+        "url": "https://fr.wikipedia.org/wiki/Sato_Kilman"
+      },
+      "image": null
+    }
+  ]
+}

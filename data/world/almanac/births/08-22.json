@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "08-22",
+  "people": [
+    {
+      "id": "deng-xiaoping",
+      "name": "Deng Xiaoping",
+      "year": 1904,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Homme politique chinois.",
+      "source": {
+        "label": "Wikipédia : Deng Xiaoping",
+        "url": "https://fr.wikipedia.org/wiki/Deng_Xiaoping"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-debussy",
+      "name": "Claude Debussy",
+      "year": 1862,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Claude Debussy",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Debussy"
+      },
+      "image": null
+    },
+    {
+      "id": "ray-bradbury",
+      "name": "Ray Bradbury",
+      "year": 1920,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Ray Bradbury",
+        "url": "https://fr.wikipedia.org/wiki/Ray_Bradbury"
+      },
+      "image": null
+    },
+    {
+      "id": "dua-lipa",
+      "name": "Dua Lipa",
+      "year": 1995,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Autrice-compositrice-interprète, mannequin et actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Dua Lipa",
+        "url": "https://fr.wikipedia.org/wiki/Dua_Lipa"
+      },
+      "image": null
+    },
+    {
+      "id": "leni-riefenstahl",
+      "name": "Leni Riefenstahl",
+      "year": 1902,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Danseuse, actrice, réalisatrice et photographe allemande.",
+      "source": {
+        "label": "Wikipédia : Leni Riefenstahl",
+        "url": "https://fr.wikipedia.org/wiki/Leni_Riefenstahl"
+      },
+      "image": null
+    },
+    {
+      "id": "laura-dahlmeier",
+      "name": "Laura Dahlmeier",
+      "year": 1993,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Biathlète allemande.",
+      "source": {
+        "label": "Wikipédia : Laura Dahlmeier",
+        "url": "https://fr.wikipedia.org/wiki/Laura_Dahlmeier"
+      },
+      "image": null
+    },
+    {
+      "id": "rodrigo-santoro",
+      "name": "Rodrigo Santoro",
+      "year": 1975,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Acteur brésilien.",
+      "source": {
+        "label": "Wikipédia : Rodrigo Santoro",
+        "url": "https://fr.wikipedia.org/wiki/Rodrigo_Santoro"
+      },
+      "image": null
+    },
+    {
+      "id": "norman-schwarzkopf",
+      "name": "Norman Schwarzkopf",
+      "year": 1934,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Général américain.",
+      "source": {
+        "label": "Wikipédia : Norman Schwarzkopf",
+        "url": "https://fr.wikipedia.org/wiki/Norman_Schwarzkopf"
+      },
+      "image": null
+    },
+    {
+      "id": "colm-feore",
+      "name": "Colm Feore",
+      "year": 1958,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Colm Feore",
+        "url": "https://fr.wikipedia.org/wiki/Colm_Feore"
+      },
+      "image": null
+    },
+    {
+      "id": "lamelo-ball",
+      "name": "LaMelo Ball",
+      "year": 2001,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : LaMelo Ball",
+        "url": "https://fr.wikipedia.org/wiki/LaMelo_Ball"
+      },
+      "image": null
+    },
+    {
+      "id": "david-reimer",
+      "name": "David Reimer",
+      "year": 1965,
+      "country": "ca",
+      "domain": "societe",
+      "summary": "Canadien ayant subi une réattribution sexuelle sans son consentement.",
+      "source": {
+        "label": "Wikipédia : David Reimer",
+        "url": "https://fr.wikipedia.org/wiki/David_Reimer"
+      },
+      "image": null
+    },
+    {
+      "id": "nancy-langat",
+      "name": "Nancy Langat",
+      "year": 1981,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kényane.",
+      "source": {
+        "label": "Wikipédia : Nancy Langat",
+        "url": "https://fr.wikipedia.org/wiki/Nancy_Langat"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-ereng",
+      "name": "Paul Ereng",
+      "year": 1967,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kényan.",
+      "source": {
+        "label": "Wikipédia : Paul Ereng",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Ereng"
+      },
+      "image": null
+    }
+  ]
+}

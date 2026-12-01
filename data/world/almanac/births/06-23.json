@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-23",
+  "people": [
+    {
+      "id": "alan-turing",
+      "name": "Alan Turing",
+      "year": 1912,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Mathématicien et cryptologue britannique.",
+      "source": {
+        "label": "Wikipédia : Alan Turing",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Turing"
+      },
+      "image": null
+    },
+    {
+      "id": "zinedine-zidane",
+      "name": "Zinédine Zidane",
+      "year": 1972,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur français.",
+      "source": {
+        "label": "Wikipédia : Zinédine Zidane",
+        "url": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane"
+      },
+      "image": null
+    },
+    {
+      "id": "edouard-viii",
+      "name": "Édouard VIII",
+      "year": 1894,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Roi du Royaume-Uni et des dominions britanniques ainsi qu'empereur des Indes du 20 janvier au 11 décembre 1936.",
+      "source": {
+        "label": "Wikipédia : Édouard VIII",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_VIII"
+      },
+      "image": null
+    },
+    {
+      "id": "frances-mcdormand",
+      "name": "Frances McDormand",
+      "year": 1957,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Frances McDormand",
+        "url": "https://fr.wikipedia.org/wiki/Frances_McDormand"
+      },
+      "image": null
+    },
+    {
+      "id": "josephine-de-beauharnais",
+      "name": "Joséphine de Beauharnais",
+      "year": 1763,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Impératrice consort des Français de 1804 à 1814.",
+      "source": {
+        "label": "Wikipédia : Joséphine de Beauharnais",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-bach",
+      "name": "Richard Bach",
+      "year": 1936,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Richard Bach",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Bach"
+      },
+      "image": null
+    },
+    {
+      "id": "wilma-rudolph",
+      "name": "Wilma Rudolph",
+      "year": 1940,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américaine.",
+      "source": {
+        "label": "Wikipédia : Wilma Rudolph",
+        "url": "https://fr.wikipedia.org/wiki/Wilma_Rudolph"
+      },
+      "image": null
+    },
+    {
+      "id": "liu-cixin",
+      "name": "Liu Cixin",
+      "year": 1963,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Auteur chinois.",
+      "source": {
+        "label": "Wikipédia : Liu Cixin",
+        "url": "https://fr.wikipedia.org/wiki/Liu_Cixin"
+      },
+      "image": null
+    },
+    {
+      "id": "jung-ho-yeon",
+      "name": "Jung Ho-yeon",
+      "year": 1994,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Mannequin sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Jung Ho-yeon",
+        "url": "https://fr.wikipedia.org/wiki/Jung_Ho-yeon"
+      },
+      "image": null
+    },
+    {
+      "id": "danna-paola",
+      "name": "Danna Paola",
+      "year": 1995,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Chanteuse, actrice, styliste et mannequin mexicaine.",
+      "source": {
+        "label": "Wikipédia : Danna Paola",
+        "url": "https://fr.wikipedia.org/wiki/Danna_Paola"
+      },
+      "image": null
+    },
+    {
+      "id": "paola-suarez",
+      "name": "Paola Suárez",
+      "year": 1976,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Joueuse de tennis argentine.",
+      "source": {
+        "label": "Wikipédia : Paola Suárez",
+        "url": "https://fr.wikipedia.org/wiki/Paola_Su%C3%A1rez"
+      },
+      "image": null
+    },
+    {
+      "id": "mohamed-boudiaf",
+      "name": "Mohamed Boudiaf",
+      "year": 1919,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme d'État algérien.",
+      "source": {
+        "label": "Wikipédia : Mohamed Boudiaf",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Boudiaf"
+      },
+      "image": null
+    },
+    {
+      "id": "markus-zusak",
+      "name": "Markus Zusak",
+      "year": 1975,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Écrivain australien.",
+      "source": {
+        "label": "Wikipédia : Markus Zusak",
+        "url": "https://fr.wikipedia.org/wiki/Markus_Zusak"
+      },
+      "image": null
+    },
+    {
+      "id": "david-andersen",
+      "name": "David Andersen",
+      "year": 1980,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball australien.",
+      "source": {
+        "label": "Wikipédia : David Andersen",
+        "url": "https://fr.wikipedia.org/wiki/David_Andersen"
+      },
+      "image": null
+    },
+    {
+      "id": "vasek-pospisil",
+      "name": "Vasek Pospisil",
+      "year": 1990,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de tennis canadien.",
+      "source": {
+        "label": "Wikipédia : Vasek Pospisil",
+        "url": "https://fr.wikipedia.org/wiki/Vasek_Pospisil"
+      },
+      "image": null
+    }
+  ]
+}

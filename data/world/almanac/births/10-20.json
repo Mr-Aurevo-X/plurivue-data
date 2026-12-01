@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "10-20",
+  "people": [
+    {
+      "id": "kamala-harris",
+      "name": "Kamala Harris",
+      "year": 1964,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Femme d'État américaine.",
+      "source": {
+        "label": "Wikipédia : Kamala Harris",
+        "url": "https://fr.wikipedia.org/wiki/Kamala_Harris"
+      },
+      "image": null
+    },
+    {
+      "id": "arthur-rimbaud",
+      "name": "Arthur Rimbaud",
+      "year": 1854,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Poète français.",
+      "source": {
+        "label": "Wikipédia : Arthur Rimbaud",
+        "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud"
+      },
+      "image": null
+    },
+    {
+      "id": "elfriede-jelinek",
+      "name": "Elfriede Jelinek",
+      "year": 1946,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Écrivaine autrichienne.",
+      "source": {
+        "label": "Wikipédia : Elfriede Jelinek",
+        "url": "https://fr.wikipedia.org/wiki/Elfriede_Jelinek"
+      },
+      "image": null
+    },
+    {
+      "id": "john-dewey",
+      "name": "John Dewey",
+      "year": 1859,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Philosophe américain.",
+      "source": {
+        "label": "Wikipédia : John Dewey",
+        "url": "https://fr.wikipedia.org/wiki/John_Dewey"
+      },
+      "image": null
+    },
+    {
+      "id": "james-chadwick",
+      "name": "James Chadwick",
+      "year": 1891,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien britannique.",
+      "source": {
+        "label": "Wikipédia : James Chadwick",
+        "url": "https://fr.wikipedia.org/wiki/James_Chadwick"
+      },
+      "image": null
+    },
+    {
+      "id": "snoop-dogg",
+      "name": "Snoop Dogg",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeur américain.",
+      "source": {
+        "label": "Wikipédia : Snoop Dogg",
+        "url": "https://fr.wikipedia.org/wiki/Snoop_Dogg"
+      },
+      "image": null
+    },
+    {
+      "id": "christiane-nusslein-volhard",
+      "name": "Christiane Nüsslein-Volhard",
+      "year": 1942,
+      "country": "de",
+      "domain": "science",
+      "summary": "Biologiste allemande.",
+      "source": {
+        "label": "Wikipédia : Christiane Nüsslein-Volhard",
+        "url": "https://fr.wikipedia.org/wiki/Christiane_N%C3%BCsslein-Volhard"
+      },
+      "image": null
+    },
+    {
+      "id": "candice-swanepoel",
+      "name": "Candice Swanepoel",
+      "year": 1988,
+      "country": "za",
+      "domain": "culture",
+      "summary": "Mannequin sud-africaine.",
+      "source": {
+        "label": "Wikipédia : Candice Swanepoel",
+        "url": "https://fr.wikipedia.org/wiki/Candice_Swanepoel"
+      },
+      "image": null
+    },
+    {
+      "id": "julie-payette",
+      "name": "Julie Payette",
+      "year": 1963,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Astronaute canadienne.",
+      "source": {
+        "label": "Wikipédia : Julie Payette",
+        "url": "https://fr.wikipedia.org/wiki/Julie_Payette"
+      },
+      "image": null
+    },
+    {
+      "id": "virender-sehwag",
+      "name": "Virender Sehwag",
+      "year": 1978,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Joueur indien de cricket.",
+      "source": {
+        "label": "Wikipédia : Virender Sehwag",
+        "url": "https://fr.wikipedia.org/wiki/Virender_Sehwag"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-acasuso",
+      "name": "José Acasuso",
+      "year": 1982,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Joueur de tennis argentin.",
+      "source": {
+        "label": "Wikipédia : José Acasuso",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Acasuso"
+      },
+      "image": null
+    },
+    {
+      "id": "nellie-mcclung",
+      "name": "Nellie McClung",
+      "year": 1873,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Personnalité politique canadienne.",
+      "source": {
+        "label": "Wikipédia : Nellie McClung",
+        "url": "https://fr.wikipedia.org/wiki/Nellie_McClung"
+      },
+      "image": null
+    },
+    {
+      "id": "heo-sung-tae",
+      "name": "Heo Sung-tae",
+      "year": 1977,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Heo Sung-tae",
+        "url": "https://fr.wikipedia.org/wiki/Heo_Sung-tae"
+      },
+      "image": null
+    },
+    {
+      "id": "amos-mansdorf",
+      "name": "Amos Mansdorf",
+      "year": 1965,
+      "country": "il",
+      "domain": "sport",
+      "summary": "Joueur de tennis israélien.",
+      "source": {
+        "label": "Wikipédia : Amos Mansdorf",
+        "url": "https://fr.wikipedia.org/wiki/Amos_Mansdorf"
+      },
+      "image": null
+    }
+  ]
+}

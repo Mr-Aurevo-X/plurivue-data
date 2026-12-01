@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-13",
+  "people": [
+    {
+      "id": "james-clerk-maxwell",
+      "name": "James Clerk Maxwell",
+      "year": 1831,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien et mathématicien écossais.",
+      "source": {
+        "label": "Wikipédia : James Clerk Maxwell",
+        "url": "https://fr.wikipedia.org/wiki/James_Clerk_Maxwell"
+      },
+      "image": null
+    },
+    {
+      "id": "william-butler-yeats",
+      "name": "William Butler Yeats",
+      "year": 1865,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Poète et dramaturge irlandais.",
+      "source": {
+        "label": "Wikipédia : William Butler Yeats",
+        "url": "https://fr.wikipedia.org/wiki/William_Butler_Yeats"
+      },
+      "image": null
+    },
+    {
+      "id": "ban-ki-moon",
+      "name": "Ban Ki-moon",
+      "year": 1944,
+      "country": "kr",
+      "domain": "politique",
+      "summary": "Diplomate et homme politique sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Ban Ki-moon",
+        "url": "https://fr.wikipedia.org/wiki/Ban_Ki-moon"
+      },
+      "image": null
+    },
+    {
+      "id": "john-forbes-nash",
+      "name": "John Forbes Nash",
+      "year": 1928,
+      "country": "us",
+      "domain": "science",
+      "summary": "Mathématicien et économiste américain.",
+      "source": {
+        "label": "Wikipédia : John Forbes Nash",
+        "url": "https://fr.wikipedia.org/wiki/John_Forbes_Nash"
+      },
+      "image": null
+    },
+    {
+      "id": "thomas-young",
+      "name": "Thomas Young",
+      "year": 1773,
+      "country": "gb",
+      "domain": "sante",
+      "summary": "Physicien, médecin et égyptologue britannique.",
+      "source": {
+        "label": "Wikipédia : Thomas Young",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Young"
+      },
+      "image": null
+    },
+    {
+      "id": "grigori-perelman",
+      "name": "Grigori Perelman",
+      "year": 1966,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Mathématicien russe ayant résolu l'un des problèmes du millénaire.",
+      "source": {
+        "label": "Wikipédia : Grigori Perelman",
+        "url": "https://fr.wikipedia.org/wiki/Grigori_Perelman"
+      },
+      "image": null
+    },
+    {
+      "id": "keisuke-honda",
+      "name": "Keisuke Honda",
+      "year": 1986,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Keisuke Honda",
+        "url": "https://fr.wikipedia.org/wiki/Keisuke_Honda"
+      },
+      "image": null
+    },
+    {
+      "id": "kat-dennings",
+      "name": "Kat Dennings",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kat Dennings",
+        "url": "https://fr.wikipedia.org/wiki/Kat_Dennings"
+      },
+      "image": null
+    },
+    {
+      "id": "kenenisa-bekele",
+      "name": "Kenenisa Bekele",
+      "year": 1982,
+      "country": "et",
+      "domain": "sport",
+      "summary": "Athlète éthiopien.",
+      "source": {
+        "label": "Wikipédia : Kenenisa Bekele",
+        "url": "https://fr.wikipedia.org/wiki/Kenenisa_Bekele"
+      },
+      "image": null
+    },
+    {
+      "id": "julian-gil",
+      "name": "Julián Gil",
+      "year": 1970,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Acteur, animateur et mannequin argentin.",
+      "source": {
+        "label": "Wikipédia : Julián Gil",
+        "url": "https://fr.wikipedia.org/wiki/Juli%C3%A1n_Gil"
+      },
+      "image": null
+    },
+    {
+      "id": "kodi-smit-mcphee",
+      "name": "Kodi Smit-McPhee",
+      "year": 1996,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Kodi Smit-McPhee",
+        "url": "https://fr.wikipedia.org/wiki/Kodi_Smit-McPhee"
+      },
+      "image": null
+    },
+    {
+      "id": "virginie-despentes",
+      "name": "Virginie Despentes",
+      "year": 1969,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivaine et réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Virginie Despentes",
+        "url": "https://fr.wikipedia.org/wiki/Virginie_Despentes"
+      },
+      "image": null
+    },
+    {
+      "id": "mary-kate-olsen",
+      "name": "Mary-Kate Olsen",
+      "year": 1986,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Actrice, créatrice de mode, productrice et femme d'affaires américaine.",
+      "source": {
+        "label": "Wikipédia : Mary-Kate Olsen",
+        "url": "https://fr.wikipedia.org/wiki/Mary-Kate_Olsen"
+      },
+      "image": null
+    },
+    {
+      "id": "penny-oleksiak",
+      "name": "Penny Oleksiak",
+      "year": 2000,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Nageuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Penny Oleksiak",
+        "url": "https://fr.wikipedia.org/wiki/Penny_Oleksiak"
+      },
+      "image": null
+    },
+    {
+      "id": "denis-ten",
+      "name": "Denis Ten",
+      "year": 1993,
+      "country": "kz",
+      "domain": "sport",
+      "summary": "Patineur artistique kazakh.",
+      "source": {
+        "label": "Wikipédia : Denis Ten",
+        "url": "https://fr.wikipedia.org/wiki/Denis_Ten"
+      },
+      "image": null
+    }
+  ]
+}

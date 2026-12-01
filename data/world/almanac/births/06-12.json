@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-12",
+  "people": [
+    {
+      "id": "anne-frank",
+      "name": "Anne Frank",
+      "year": 1929,
+      "country": "de",
+      "domain": "societe",
+      "summary": "Diariste allemande victime de la Shoah.",
+      "source": {
+        "label": "Wikipédia : Anne Frank",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Frank"
+      },
+      "image": null
+    },
+    {
+      "id": "anthony-eden",
+      "name": "Anthony Eden",
+      "year": 1897,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Anthony Eden",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Eden"
+      },
+      "image": null
+    },
+    {
+      "id": "adriana-lima",
+      "name": "Adriana Lima",
+      "year": 1981,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Mannequin brésilienne.",
+      "source": {
+        "label": "Wikipédia : Adriana Lima",
+        "url": "https://fr.wikipedia.org/wiki/Adriana_Lima"
+      },
+      "image": null
+    },
+    {
+      "id": "philippe-coutinho",
+      "name": "Philippe Coutinho",
+      "year": 1992,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Philippe Coutinho",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Coutinho"
+      },
+      "image": null
+    },
+    {
+      "id": "egon-schiele",
+      "name": "Egon Schiele",
+      "year": 1890,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Peintre, dessinateur et lithographe autrichien.",
+      "source": {
+        "label": "Wikipédia : Egon Schiele",
+        "url": "https://fr.wikipedia.org/wiki/Egon_Schiele"
+      },
+      "image": null
+    },
+    {
+      "id": "johanna-spyri",
+      "name": "Johanna Spyri",
+      "year": 1827,
+      "country": "ch",
+      "domain": "culture",
+      "summary": "Écrivaine suisse.",
+      "source": {
+        "label": "Wikipédia : Johanna Spyri",
+        "url": "https://fr.wikipedia.org/wiki/Johanna_Spyri"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-arnold",
+      "name": "Vladimir Arnold",
+      "year": 1937,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Mathématicien russe.",
+      "source": {
+        "label": "Wikipédia : Vladimir Arnold",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Arnold"
+      },
+      "image": null
+    },
+    {
+      "id": "diego-milito",
+      "name": "Diego Milito",
+      "year": 1979,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Diego Milito",
+        "url": "https://fr.wikipedia.org/wiki/Diego_Milito"
+      },
+      "image": null
+    },
+    {
+      "id": "david-rockefeller",
+      "name": "David Rockefeller",
+      "year": 1915,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Homme d'affaires et milliardaire américain.",
+      "source": {
+        "label": "Wikipédia : David Rockefeller",
+        "url": "https://fr.wikipedia.org/wiki/David_Rockefeller"
+      },
+      "image": null
+    },
+    {
+      "id": "mauricio-isla",
+      "name": "Mauricio Isla",
+      "year": 1988,
+      "country": "cl",
+      "domain": "sport",
+      "summary": "Footballeur chilien.",
+      "source": {
+        "label": "Wikipédia : Mauricio Isla",
+        "url": "https://fr.wikipedia.org/wiki/Mauricio_Isla"
+      },
+      "image": null
+    },
+    {
+      "id": "dmitri-gloukhovski",
+      "name": "Dmitri Gloukhovski",
+      "year": 1979,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Romancier de science-fiction et journaliste russo-israélien.",
+      "source": {
+        "label": "Wikipédia : Dmitri Gloukhovski",
+        "url": "https://fr.wikipedia.org/wiki/Dmitri_Gloukhovski"
+      },
+      "image": null
+    },
+    {
+      "id": "ahmed-abdallah-abderamane",
+      "name": "Ahmed Abdallah Abderamane",
+      "year": 1919,
+      "country": "km",
+      "domain": "politique",
+      "summary": "Homme d'État comorien.",
+      "source": {
+        "label": "Wikipédia : Ahmed Abdallah Abderamane",
+        "url": "https://fr.wikipedia.org/wiki/Ahmed_Abdallah_Abderamane"
+      },
+      "image": null
+    },
+    {
+      "id": "padmini",
+      "name": "Padmini",
+      "year": 1932,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Actrice indienne.",
+      "source": {
+        "label": "Wikipédia : Padmini",
+        "url": "https://fr.wikipedia.org/wiki/Padmini"
+      },
+      "image": null
+    },
+    {
+      "id": "eddie-adams",
+      "name": "Eddie Adams",
+      "year": 1933,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Photojournaliste américain.",
+      "source": {
+        "label": "Wikipédia : Eddie Adams",
+        "url": "https://fr.wikipedia.org/wiki/Eddie_Adams"
+      },
+      "image": null
+    },
+    {
+      "id": "frances-o-connor",
+      "name": "Frances O'Connor",
+      "year": 1967,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Frances O'Connor",
+        "url": "https://fr.wikipedia.org/wiki/Frances_O'Connor"
+      },
+      "image": null
+    }
+  ]
+}

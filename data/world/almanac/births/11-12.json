@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "11-12",
+  "people": [
+    {
+      "id": "sun-yat-sen",
+      "name": "Sun Yat-sen",
+      "year": 1866,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Politicien et révolutionnaire chinois, co-fondateur avec Song Jiaoren du Tongmenghui.",
+      "source": {
+        "label": "Wikipédia : Sun Yat-sen",
+        "url": "https://fr.wikipedia.org/wiki/Sun_Yat-sen"
+      },
+      "image": null
+    },
+    {
+      "id": "auguste-rodin",
+      "name": "Auguste Rodin",
+      "year": 1840,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Sculpteur français.",
+      "source": {
+        "label": "Wikipédia : Auguste Rodin",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_Rodin"
+      },
+      "image": null
+    },
+    {
+      "id": "grace-kelly",
+      "name": "Grace Kelly",
+      "year": 1929,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Actrice américaine puis princesse consort de Monaco.",
+      "source": {
+        "label": "Wikipédia : Grace Kelly",
+        "url": "https://fr.wikipedia.org/wiki/Grace_Kelly"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-hathaway",
+      "name": "Anne Hathaway",
+      "year": 1982,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Anne Hathaway",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Hathaway"
+      },
+      "image": null
+    },
+    {
+      "id": "nadia-comaneci",
+      "name": "Nadia Comăneci",
+      "year": 1961,
+      "country": "ro",
+      "domain": "sport",
+      "summary": "Gymnaste roumaine.",
+      "source": {
+        "label": "Wikipédia : Nadia Comăneci",
+        "url": "https://fr.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+      },
+      "image": null
+    },
+    {
+      "id": "ryan-gosling",
+      "name": "Ryan Gosling",
+      "year": 1980,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur, chanteur et musicien canadien.",
+      "source": {
+        "label": "Wikipédia : Ryan Gosling",
+        "url": "https://fr.wikipedia.org/wiki/Ryan_Gosling"
+      },
+      "image": null
+    },
+    {
+      "id": "neil-young",
+      "name": "Neil Young",
+      "year": 1945,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur et guitariste de folk, country et rock américano-canadien.",
+      "source": {
+        "label": "Wikipédia : Neil Young",
+        "url": "https://fr.wikipedia.org/wiki/Neil_Young"
+      },
+      "image": null
+    },
+    {
+      "id": "juana-ines-de-la-cruz",
+      "name": "Juana Inés de la Cruz",
+      "year": 1651,
+      "country": "mx",
+      "domain": "societe",
+      "summary": "Religieuse catholique, poétesse et dramaturge de la Nouvelle-Espagne.",
+      "source": {
+        "label": "Wikipédia : Juana Inés de la Cruz",
+        "url": "https://fr.wikipedia.org/wiki/Juana_In%C3%A9s_de_la_Cruz"
+      },
+      "image": null
+    },
+    {
+      "id": "jalal-talabani",
+      "name": "Jalal Talabani",
+      "year": 1933,
+      "country": "iq",
+      "domain": "politique",
+      "summary": "Homme politique irakien d'origine kurde.",
+      "source": {
+        "label": "Wikipédia : Jalal Talabani",
+        "url": "https://fr.wikipedia.org/wiki/Jalal_Talabani"
+      },
+      "image": null
+    },
+    {
+      "id": "hiroshi-kiyotake",
+      "name": "Hiroshi Kiyotake",
+      "year": 1989,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Hiroshi Kiyotake",
+        "url": "https://fr.wikipedia.org/wiki/Hiroshi_Kiyotake"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-antoine-de-bougainville",
+      "name": "Louis-Antoine de Bougainville",
+      "year": 1729,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Officier de marine explorateur et écrivain français.",
+      "source": {
+        "label": "Wikipédia : Louis-Antoine de Bougainville",
+        "url": "https://fr.wikipedia.org/wiki/Louis-Antoine_de_Bougainville"
+      },
+      "image": null
+    },
+    {
+      "id": "enzo-francescoli",
+      "name": "Enzo Francescoli",
+      "year": 1961,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Enzo Francescoli",
+        "url": "https://fr.wikipedia.org/wiki/Enzo_Francescoli"
+      },
+      "image": null
+    },
+    {
+      "id": "benjamin-mkapa",
+      "name": "Benjamin Mkapa",
+      "year": 1938,
+      "country": "tz",
+      "domain": "politique",
+      "summary": "Président de Tanzanie de 1995 à 2005.",
+      "source": {
+        "label": "Wikipédia : Benjamin Mkapa",
+        "url": "https://fr.wikipedia.org/wiki/Benjamin_Mkapa"
+      },
+      "image": null
+    },
+    {
+      "id": "radha-mitchell",
+      "name": "Radha Mitchell",
+      "year": 1973,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Radha Mitchell",
+        "url": "https://fr.wikipedia.org/wiki/Radha_Mitchell"
+      },
+      "image": null
+    },
+    {
+      "id": "tadeusz-borowski",
+      "name": "Tadeusz Borowski",
+      "year": 1922,
+      "country": "pl",
+      "domain": "societe",
+      "summary": "Écrivain et journaliste polonais.",
+      "source": {
+        "label": "Wikipédia : Tadeusz Borowski",
+        "url": "https://fr.wikipedia.org/wiki/Tadeusz_Borowski"
+      },
+      "image": null
+    }
+  ]
+}

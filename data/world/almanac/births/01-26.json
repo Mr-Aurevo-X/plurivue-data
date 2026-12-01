@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-26",
+  "people": [
+    {
+      "id": "nicolae-ceausescu",
+      "name": "Nicolae Ceaușescu",
+      "year": 1918,
+      "country": "ro",
+      "domain": "politique",
+      "summary": "Dictateur et homme d'État roumain.",
+      "source": {
+        "label": "Wikipédia : Nicolae Ceaușescu",
+        "url": "https://fr.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu"
+      },
+      "image": null
+    },
+    {
+      "id": "douglas-macarthur",
+      "name": "Douglas MacArthur",
+      "year": 1880,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Général américain.",
+      "source": {
+        "label": "Wikipédia : Douglas MacArthur",
+        "url": "https://fr.wikipedia.org/wiki/Douglas_MacArthur"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-mourinho",
+      "name": "José Mourinho",
+      "year": 1963,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Entraîneur portugais de football.",
+      "source": {
+        "label": "Wikipédia : José Mourinho",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Mourinho"
+      },
+      "image": null
+    },
+    {
+      "id": "ellen-degeneres",
+      "name": "Ellen DeGeneres",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Humoriste, animatrice de télévision, actrice et écrivaine américaine née en 1958.",
+      "source": {
+        "label": "Wikipédia : Ellen DeGeneres",
+        "url": "https://fr.wikipedia.org/wiki/Ellen_DeGeneres"
+      },
+      "image": null
+    },
+    {
+      "id": "angela-davis",
+      "name": "Angela Davis",
+      "year": 1944,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Militante, professeure de philosophie et écrivaine américaine.",
+      "source": {
+        "label": "Wikipédia : Angela Davis",
+        "url": "https://fr.wikipedia.org/wiki/Angela_Davis"
+      },
+      "image": null
+    },
+    {
+      "id": "alex-sandro",
+      "name": "Alex Sandro",
+      "year": 1991,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Alex Sandro",
+        "url": "https://fr.wikipedia.org/wiki/Alex_Sandro"
+      },
+      "image": null
+    },
+    {
+      "id": "nuri-bilge-ceylan",
+      "name": "Nuri Bilge Ceylan",
+      "year": 1959,
+      "country": "tr",
+      "domain": "culture",
+      "summary": "Photographe et réalisateur turc.",
+      "source": {
+        "label": "Wikipédia : Nuri Bilge Ceylan",
+        "url": "https://fr.wikipedia.org/wiki/Nuri_Bilge_Ceylan"
+      },
+      "image": null
+    },
+    {
+      "id": "jacqueline-du-pre",
+      "name": "Jacqueline du Pré",
+      "year": 1945,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Violoncelliste britannique.",
+      "source": {
+        "label": "Wikipédia : Jacqueline du Pré",
+        "url": "https://fr.wikipedia.org/wiki/Jacqueline_du_Pr%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "ester-exposito",
+      "name": "Ester Expósito",
+      "year": 2000,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Actrice et mannequin espagnole.",
+      "source": {
+        "label": "Wikipédia : Ester Expósito",
+        "url": "https://fr.wikipedia.org/wiki/Ester_Exp%C3%B3sito"
+      },
+      "image": null
+    },
+    {
+      "id": "gustavo-dudamel",
+      "name": "Gustavo Dudamel",
+      "year": 1981,
+      "country": "ve",
+      "domain": "culture",
+      "summary": "Chef d'orchestre et violoniste vénézuélien.",
+      "source": {
+        "label": "Wikipédia : Gustavo Dudamel",
+        "url": "https://fr.wikipedia.org/wiki/Gustavo_Dudamel"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-charles-castelletto",
+      "name": "Jean-Charles Castelletto",
+      "year": 1995,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur camerounais et français.",
+      "source": {
+        "label": "Wikipédia : Jean-Charles Castelletto",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Charles_Castelletto"
+      },
+      "image": null
+    },
+    {
+      "id": "kim-jaejoong",
+      "name": "Kim Jaejoong",
+      "year": 1986,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur et acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Kim Jaejoong",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Jaejoong"
+      },
+      "image": null
+    },
+    {
+      "id": "javier-lozano-barragan",
+      "name": "Javier Lozano Barragan",
+      "year": 1933,
+      "country": "mx",
+      "domain": "societe",
+      "summary": "Cardinal de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Javier Lozano Barragan",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Lozano_Barragan"
+      },
+      "image": null
+    },
+    {
+      "id": "joseph-saidu-momoh",
+      "name": "Joseph Saidu Momoh",
+      "year": 1937,
+      "country": "sl",
+      "domain": "politique",
+      "summary": "Homme d'État sierra-léonais.",
+      "source": {
+        "label": "Wikipédia : Joseph Saidu Momoh",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Saidu_Momoh"
+      },
+      "image": null
+    },
+    {
+      "id": "wilder-penfield",
+      "name": "Wilder Penfield",
+      "year": 1891,
+      "country": "ca",
+      "domain": "sante",
+      "summary": "Neurochirurgien canadien.",
+      "source": {
+        "label": "Wikipédia : Wilder Penfield",
+        "url": "https://fr.wikipedia.org/wiki/Wilder_Penfield"
+      },
+      "image": null
+    }
+  ]
+}

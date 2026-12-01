@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-03",
+  "people": [
+    {
+      "id": "rafael-nadal",
+      "name": "Rafael Nadal",
+      "year": 1986,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Joueur de tennis espagnol.",
+      "source": {
+        "label": "Wikipédia : Rafael Nadal",
+        "url": "https://fr.wikipedia.org/wiki/Rafael_Nadal"
+      },
+      "image": null
+    },
+    {
+      "id": "raul-castro",
+      "name": "Raúl Castro",
+      "year": 1931,
+      "country": "cu",
+      "domain": "politique",
+      "summary": "Homme d'État cubain.",
+      "source": {
+        "label": "Wikipédia : Raúl Castro",
+        "url": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+      },
+      "image": null
+    },
+    {
+      "id": "josephine-baker",
+      "name": "Joséphine Baker",
+      "year": 1906,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse, danseuse et meneuse de revue française d'origine américaine.",
+      "source": {
+        "label": "Wikipédia : Joséphine Baker",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Baker"
+      },
+      "image": null
+    },
+    {
+      "id": "yelena-isinbayeva",
+      "name": "Yelena Isinbayeva",
+      "year": 1982,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Athlète russe.",
+      "source": {
+        "label": "Wikipédia : Yelena Isinbayeva",
+        "url": "https://fr.wikipedia.org/wiki/Yelena_Isinbayeva"
+      },
+      "image": null
+    },
+    {
+      "id": "paulette-goddard",
+      "name": "Paulette Goddard",
+      "year": 1910,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Paulette Goddard",
+        "url": "https://fr.wikipedia.org/wiki/Paulette_Goddard"
+      },
+      "image": null
+    },
+    {
+      "id": "suzi-quatro",
+      "name": "Suzi Quatro",
+      "year": 1950,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et bassiste de pop et de hard-rock.",
+      "source": {
+        "label": "Wikipédia : Suzi Quatro",
+        "url": "https://fr.wikipedia.org/wiki/Suzi_Quatro"
+      },
+      "image": null
+    },
+    {
+      "id": "marion-zimmer-bradley",
+      "name": "Marion Zimmer Bradley",
+      "year": 1930,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Autrice de romans de science-fiction.",
+      "source": {
+        "label": "Wikipédia : Marion Zimmer Bradley",
+        "url": "https://fr.wikipedia.org/wiki/Marion_Zimmer_Bradley"
+      },
+      "image": null
+    },
+    {
+      "id": "william-matthew-flinders-petrie",
+      "name": "William Matthew Flinders Petrie",
+      "year": 1853,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Archéologue et égyptologue anglais.",
+      "source": {
+        "label": "Wikipédia : William Matthew Flinders Petrie",
+        "url": "https://fr.wikipedia.org/wiki/William_Matthew_Flinders_Petrie"
+      },
+      "image": null
+    },
+    {
+      "id": "papiss-cisse",
+      "name": "Papiss Cissé",
+      "year": 1985,
+      "country": "sn",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais.",
+      "source": {
+        "label": "Wikipédia : Papiss Cissé",
+        "url": "https://fr.wikipedia.org/wiki/Papiss_Ciss%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-poilievre",
+      "name": "Pierre Poilievre",
+      "year": 1979,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme politique canadien.",
+      "source": {
+        "label": "Wikipédia : Pierre Poilievre",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Poilievre"
+      },
+      "image": null
+    },
+    {
+      "id": "cris",
+      "name": "Cris",
+      "year": 1977,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur brésilien.",
+      "source": {
+        "label": "Wikipédia : Cris (football, 1977)",
+        "url": "https://fr.wikipedia.org/wiki/Cris_(football,_1977)"
+      },
+      "image": null
+    },
+    {
+      "id": "colleen-dewhurst",
+      "name": "Colleen Dewhurst",
+      "year": 1924,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice américano-canadienne.",
+      "source": {
+        "label": "Wikipédia : Colleen Dewhurst",
+        "url": "https://fr.wikipedia.org/wiki/Colleen_Dewhurst"
+      },
+      "image": null
+    },
+    {
+      "id": "al-horford",
+      "name": "Al Horford",
+      "year": 1986,
+      "country": "do",
+      "domain": "sport",
+      "summary": "Joueur dominicain de basket-ball.",
+      "source": {
+        "label": "Wikipédia : Al Horford",
+        "url": "https://fr.wikipedia.org/wiki/Al_Horford"
+      },
+      "image": null
+    },
+    {
+      "id": "william-yarrell",
+      "name": "William Yarrell",
+      "year": 1784,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Ornithologiste et anatomiste anglais.",
+      "source": {
+        "label": "Wikipédia : William Yarrell",
+        "url": "https://fr.wikipedia.org/wiki/William_Yarrell"
+      },
+      "image": null
+    },
+    {
+      "id": "masami-nagasawa",
+      "name": "Masami Nagasawa",
+      "year": 1987,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Actrice japonaise.",
+      "source": {
+        "label": "Wikipédia : Masami Nagasawa",
+        "url": "https://fr.wikipedia.org/wiki/Masami_Nagasawa"
+      },
+      "image": null
+    }
+  ]
+}

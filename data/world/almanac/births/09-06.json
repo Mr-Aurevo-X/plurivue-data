@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "09-06",
+  "people": [
+    {
+      "id": "john-dalton",
+      "name": "John Dalton",
+      "year": 1766,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste et physicien britannique.",
+      "source": {
+        "label": "Wikipédia : John Dalton",
+        "url": "https://fr.wikipedia.org/wiki/John_Dalton"
+      },
+      "image": null
+    },
+    {
+      "id": "idris-elba",
+      "name": "Idris Elba",
+      "year": 1972,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur et musicien britannique.",
+      "source": {
+        "label": "Wikipédia : Idris Elba",
+        "url": "https://fr.wikipedia.org/wiki/Idris_Elba"
+      },
+      "image": null
+    },
+    {
+      "id": "abdelkader",
+      "name": "Abdelkader",
+      "year": 1808,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme politique et chef militaire algérien.",
+      "source": {
+        "label": "Wikipédia : Abdelkader (émir)",
+        "url": "https://fr.wikipedia.org/wiki/Abdelkader_(%C3%A9mir)"
+      },
+      "image": null
+    },
+    {
+      "id": "gilbert-du-motier-de-la-fayette",
+      "name": "Gilbert du Motier de La Fayette",
+      "year": 1757,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Militaire et homme politique français.",
+      "source": {
+        "label": "Wikipédia : Gilbert du Motier de La Fayette",
+        "url": "https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette"
+      },
+      "image": null
+    },
+    {
+      "id": "dolores-o-riordan",
+      "name": "Dolores O'Riordan",
+      "year": 1971,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Leader du groupe irlandais The Cranberries. Auteure-compositrice-interprète et musicienne irlandaise des XXe-XXIe siècles.",
+      "source": {
+        "label": "Wikipédia : Dolores O'Riordan",
+        "url": "https://fr.wikipedia.org/wiki/Dolores_O'Riordan"
+      },
+      "image": null
+    },
+    {
+      "id": "michaelle-jean",
+      "name": "Michaëlle Jean",
+      "year": 1957,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Journaliste et gouverneure générale du Canada.",
+      "source": {
+        "label": "Wikipédia : Michaëlle Jean",
+        "url": "https://fr.wikipedia.org/wiki/Micha%C3%ABlle_Jean"
+      },
+      "image": null
+    },
+    {
+      "id": "julien-green",
+      "name": "Julien Green",
+      "year": 1900,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain francophone.",
+      "source": {
+        "label": "Wikipédia : Julien Green",
+        "url": "https://fr.wikipedia.org/wiki/Julien_Green"
+      },
+      "image": null
+    },
+    {
+      "id": "sylvanus-olympio",
+      "name": "Sylvanus Olympio",
+      "year": 1902,
+      "country": "tg",
+      "domain": "politique",
+      "summary": "Homme d'État togolais.",
+      "source": {
+        "label": "Wikipédia : Sylvanus Olympio",
+        "url": "https://fr.wikipedia.org/wiki/Sylvanus_Olympio"
+      },
+      "image": null
+    },
+    {
+      "id": "rosie-perez",
+      "name": "Rosie Perez",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Rosie Perez",
+        "url": "https://fr.wikipedia.org/wiki/Rosie_Perez"
+      },
+      "image": null
+    },
+    {
+      "id": "fumihiko-maki",
+      "name": "Fumihiko Maki",
+      "year": 1928,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Architecte japonais.",
+      "source": {
+        "label": "Wikipédia : Fumihiko Maki",
+        "url": "https://fr.wikipedia.org/wiki/Fumihiko_Maki"
+      },
+      "image": null
+    },
+    {
+      "id": "john-wall",
+      "name": "John Wall",
+      "year": 1990,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : John Wall",
+        "url": "https://fr.wikipedia.org/wiki/John_Wall"
+      },
+      "image": null
+    },
+    {
+      "id": "ryoko-tani",
+      "name": "Ryōko Tani",
+      "year": 1975,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Femme politique.",
+      "source": {
+        "label": "Wikipédia : Ryōko Tani",
+        "url": "https://fr.wikipedia.org/wiki/Ry%C5%8Dko_Tani"
+      },
+      "image": null
+    },
+    {
+      "id": "ievgueni-svetlanov",
+      "name": "Ievgueni Svetlanov",
+      "year": 1928,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Chef d'orchestre, pianiste et compositeur.",
+      "source": {
+        "label": "Wikipédia : Ievgueni Svetlanov",
+        "url": "https://fr.wikipedia.org/wiki/Ievgueni_Svetlanov"
+      },
+      "image": null
+    },
+    {
+      "id": "george-etienne-cartier",
+      "name": "George-Étienne Cartier",
+      "year": 1814,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Avocat, député et politicien canadien.",
+      "source": {
+        "label": "Wikipédia : George-Étienne Cartier",
+        "url": "https://fr.wikipedia.org/wiki/George-%C3%89tienne_Cartier"
+      },
+      "image": null
+    }
+  ]
+}

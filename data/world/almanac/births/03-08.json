@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "03-08",
+  "people": [
+    {
+      "id": "otto-hahn",
+      "name": "Otto Hahn",
+      "year": 1879,
+      "country": "de",
+      "domain": "science",
+      "summary": "Chimiste allemand.",
+      "source": {
+        "label": "Wikipédia : Otto Hahn",
+        "url": "https://fr.wikipedia.org/wiki/Otto_Hahn"
+      },
+      "image": null
+    },
+    {
+      "id": "carl-philipp-emanuel-bach",
+      "name": "Carl Philipp Emanuel Bach",
+      "year": 1714,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Compositeur allemand.",
+      "source": {
+        "label": "Wikipédia : Carl Philipp Emanuel Bach",
+        "url": "https://fr.wikipedia.org/wiki/Carl_Philipp_Emanuel_Bach"
+      },
+      "image": null
+    },
+    {
+      "id": "petra-kvitova",
+      "name": "Petra Kvitová",
+      "year": 1990,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Joueuse de tennis tchèque.",
+      "source": {
+        "label": "Wikipédia : Petra Kvitová",
+        "url": "https://fr.wikipedia.org/wiki/Petra_Kvitov%C3%A1"
+      },
+      "image": null
+    },
+    {
+      "id": "cyd-charisse",
+      "name": "Cyd Charisse",
+      "year": 1922,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et danseuse américaine.",
+      "source": {
+        "label": "Wikipédia : Cyd Charisse",
+        "url": "https://fr.wikipedia.org/wiki/Cyd_Charisse"
+      },
+      "image": null
+    },
+    {
+      "id": "juvenal-habyarimana",
+      "name": "Juvénal Habyarimana",
+      "year": 1937,
+      "country": "rw",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État rwandais.",
+      "source": {
+        "label": "Wikipédia : Juvénal Habyarimana",
+        "url": "https://fr.wikipedia.org/wiki/Juv%C3%A9nal_Habyarimana"
+      },
+      "image": null
+    },
+    {
+      "id": "edward-calvin-kendall",
+      "name": "Edward Calvin Kendall",
+      "year": 1886,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Edward Calvin Kendall",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Calvin_Kendall"
+      },
+      "image": null
+    },
+    {
+      "id": "claire-trevor",
+      "name": "Claire Trevor",
+      "year": 1910,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Claire Trevor",
+        "url": "https://fr.wikipedia.org/wiki/Claire_Trevor"
+      },
+      "image": null
+    },
+    {
+      "id": "lynn-redgrave",
+      "name": "Lynn Redgrave",
+      "year": 1943,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Lynn Redgrave",
+        "url": "https://fr.wikipedia.org/wiki/Lynn_Redgrave"
+      },
+      "image": null
+    },
+    {
+      "id": "teofilo-cubillas",
+      "name": "Teófilo Cubillas",
+      "year": 1949,
+      "country": "pe",
+      "domain": "sport",
+      "summary": "Footballeur péruvien.",
+      "source": {
+        "label": "Wikipédia : Teófilo Cubillas",
+        "url": "https://fr.wikipedia.org/wiki/Te%C3%B3filo_Cubillas"
+      },
+      "image": null
+    },
+    {
+      "id": "keita-balde",
+      "name": "Keita Baldé",
+      "year": 1995,
+      "country": "sn",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais.",
+      "source": {
+        "label": "Wikipédia : Keita Baldé",
+        "url": "https://fr.wikipedia.org/wiki/Keita_Bald%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "asl-erdogan",
+      "name": "Aslı Erdoğan",
+      "year": 1967,
+      "country": "tr",
+      "domain": "societe",
+      "summary": "Romancière, journaliste et militante turque pour les droits de l'homme.",
+      "source": {
+        "label": "Wikipédia : Aslı Erdoğan",
+        "url": "https://fr.wikipedia.org/wiki/Asl%C4%B1_Erdo%C4%9Fan"
+      },
+      "image": null
+    },
+    {
+      "id": "wilfrid-fox-napier",
+      "name": "Wilfrid Fox Napier",
+      "year": 1941,
+      "country": "za",
+      "domain": "societe",
+      "summary": "Prélat catholique sud-africain.",
+      "source": {
+        "label": "Wikipédia : Wilfrid Fox Napier",
+        "url": "https://fr.wikipedia.org/wiki/Wilfrid_Fox_Napier"
+      },
+      "image": null
+    },
+    {
+      "id": "mouloud-feraoun",
+      "name": "Mouloud Feraoun",
+      "year": 1913,
+      "country": "dz",
+      "domain": "culture",
+      "summary": "Écrivain algérien.",
+      "source": {
+        "label": "Wikipédia : Mouloud Feraoun",
+        "url": "https://fr.wikipedia.org/wiki/Mouloud_Feraoun"
+      },
+      "image": null
+    },
+    {
+      "id": "abderrahman-el-youssoufi",
+      "name": "Abderrahman el-Youssoufi",
+      "year": 1924,
+      "country": "ma",
+      "domain": "politique",
+      "summary": "Homme politique marocain.",
+      "source": {
+        "label": "Wikipédia : Abderrahman el-Youssoufi",
+        "url": "https://fr.wikipedia.org/wiki/Abderrahman_el-Youssoufi"
+      },
+      "image": null
+    },
+    {
+      "id": "elena-batourina",
+      "name": "Elena Batourina",
+      "year": 1963,
+      "country": "ru",
+      "domain": "macro",
+      "summary": "Femme d'affaires russe.",
+      "source": {
+        "label": "Wikipédia : Elena Batourina",
+        "url": "https://fr.wikipedia.org/wiki/Elena_Batourina"
+      },
+      "image": null
+    }
+  ]
+}

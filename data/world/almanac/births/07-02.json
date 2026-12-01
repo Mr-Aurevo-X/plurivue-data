@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "07-02",
+  "people": [
+    {
+      "id": "hermann-hesse",
+      "name": "Hermann Hesse",
+      "year": 1877,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Romancier, poète, peintre et essayiste allemand-suisse.",
+      "source": {
+        "label": "Wikipédia : Hermann Hesse",
+        "url": "https://fr.wikipedia.org/wiki/Hermann_Hesse"
+      },
+      "image": null
+    },
+    {
+      "id": "wis-awa-szymborska",
+      "name": "Wisława Szymborska",
+      "year": 1923,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Écrivaine polonaise, lauréat du prix Nobel.",
+      "source": {
+        "label": "Wikipédia : Wisława Szymborska",
+        "url": "https://fr.wikipedia.org/wiki/Wis%C5%82awa_Szymborska"
+      },
+      "image": null
+    },
+    {
+      "id": "patrice-lumumba",
+      "name": "Patrice Lumumba",
+      "year": 1925,
+      "country": "cd",
+      "domain": "politique",
+      "summary": "Homme d'État congolais (RDC).",
+      "source": {
+        "label": "Wikipédia : Patrice Lumumba",
+        "url": "https://fr.wikipedia.org/wiki/Patrice_Lumumba"
+      },
+      "image": null
+    },
+    {
+      "id": "imelda-marcos",
+      "name": "Imelda Marcos",
+      "year": 1929,
+      "country": "ph",
+      "domain": "politique",
+      "summary": "Femme politique philippine.",
+      "source": {
+        "label": "Wikipédia : Imelda Marcos",
+        "url": "https://fr.wikipedia.org/wiki/Imelda_Marcos"
+      },
+      "image": null
+    },
+    {
+      "id": "lindsay-lohan",
+      "name": "Lindsay Lohan",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lindsay Lohan",
+        "url": "https://fr.wikipedia.org/wiki/Lindsay_Lohan"
+      },
+      "image": null
+    },
+    {
+      "id": "margot-robbie",
+      "name": "Margot Robbie",
+      "year": 1990,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Margot Robbie",
+        "url": "https://fr.wikipedia.org/wiki/Margot_Robbie"
+      },
+      "image": null
+    },
+    {
+      "id": "carlos-menem",
+      "name": "Carlos Menem",
+      "year": 1930,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Homme politique argentin.",
+      "source": {
+        "label": "Wikipédia : Carlos Menem",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Menem"
+      },
+      "image": null
+    },
+    {
+      "id": "ashley-tisdale",
+      "name": "Ashley Tisdale",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Ashley Tisdale",
+        "url": "https://fr.wikipedia.org/wiki/Ashley_Tisdale"
+      },
+      "image": null
+    },
+    {
+      "id": "vicente-fox",
+      "name": "Vicente Fox",
+      "year": 1942,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Homme d'État mexicain.",
+      "source": {
+        "label": "Wikipédia : Vicente Fox",
+        "url": "https://fr.wikipedia.org/wiki/Vicente_Fox"
+      },
+      "image": null
+    },
+    {
+      "id": "alex-morgan",
+      "name": "Alex Morgan",
+      "year": 1989,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de football américaine.",
+      "source": {
+        "label": "Wikipédia : Alex Morgan",
+        "url": "https://fr.wikipedia.org/wiki/Alex_Morgan"
+      },
+      "image": null
+    },
+    {
+      "id": "esteban-granero",
+      "name": "Esteban Granero",
+      "year": 1987,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Esteban Granero",
+        "url": "https://fr.wikipedia.org/wiki/Esteban_Granero"
+      },
+      "image": null
+    },
+    {
+      "id": "bret-hart",
+      "name": "Bret Hart",
+      "year": 1957,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Catcheur, écrivain et acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Bret Hart",
+        "url": "https://fr.wikipedia.org/wiki/Bret_Hart"
+      },
+      "image": null
+    },
+    {
+      "id": "ahmed-ouyahia",
+      "name": "Ahmed Ouyahia",
+      "year": 1952,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme d'État algérien.",
+      "source": {
+        "label": "Wikipédia : Ahmed Ouyahia",
+        "url": "https://fr.wikipedia.org/wiki/Ahmed_Ouyahia"
+      },
+      "image": null
+    },
+    {
+      "id": "kim-go-eun",
+      "name": "Kim Go-eun",
+      "year": 1991,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Actrice sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Kim Go-eun",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Go-eun"
+      },
+      "image": null
+    },
+    {
+      "id": "georgi-ivanov",
+      "name": "Georgi Ivanov",
+      "year": 1940,
+      "country": "bg",
+      "domain": "science",
+      "summary": "Astronaute bulgare.",
+      "source": {
+        "label": "Wikipédia : Georgi Ivanov (astronaute)",
+        "url": "https://fr.wikipedia.org/wiki/Georgi_Ivanov_(astronaute)"
+      },
+      "image": null
+    }
+  ]
+}

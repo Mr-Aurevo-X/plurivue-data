@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-25",
+  "people": [
+    {
+      "id": "george-harrison",
+      "name": "George Harrison",
+      "year": 1943,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique.",
+      "source": {
+        "label": "Wikipédia : George Harrison",
+        "url": "https://fr.wikipedia.org/wiki/George_Harrison"
+      },
+      "image": null
+    },
+    {
+      "id": "auguste-renoir",
+      "name": "Auguste Renoir",
+      "year": 1841,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre et sculpteur français.",
+      "source": {
+        "label": "Wikipédia : Auguste Renoir",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_Renoir"
+      },
+      "image": null
+    },
+    {
+      "id": "carlo-goldoni",
+      "name": "Carlo Goldoni",
+      "year": 1707,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Auteur dramatique vénitien, de langues toscane, vénitienne et française.",
+      "source": {
+        "label": "Wikipédia : Carlo Goldoni",
+        "url": "https://fr.wikipedia.org/wiki/Carlo_Goldoni"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-de-san-martin",
+      "name": "José de San Martín",
+      "year": 1778,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Général argentin.",
+      "source": {
+        "label": "Wikipédia : José de San Martín",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn"
+      },
+      "image": null
+    },
+    {
+      "id": "nestor-kirchner",
+      "name": "Néstor Kirchner",
+      "year": 1950,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Homme politique argentin.",
+      "source": {
+        "label": "Wikipédia : Néstor Kirchner",
+        "url": "https://fr.wikipedia.org/wiki/N%C3%A9stor_Kirchner"
+      },
+      "image": null
+    },
+    {
+      "id": "amin-maalouf",
+      "name": "Amin Maalouf",
+      "year": 1949,
+      "country": "lb",
+      "domain": "culture",
+      "summary": "Écrivain franco-libanais.",
+      "source": {
+        "label": "Wikipédia : Amin Maalouf",
+        "url": "https://fr.wikipedia.org/wiki/Amin_Maalouf"
+      },
+      "image": null
+    },
+    {
+      "id": "park-ji-sung",
+      "name": "Park Ji-sung",
+      "year": 1981,
+      "country": "kr",
+      "domain": "sport",
+      "summary": "Footballeur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Park Ji-sung",
+        "url": "https://fr.wikipedia.org/wiki/Park_Ji-sung"
+      },
+      "image": null
+    },
+    {
+      "id": "arda-guler",
+      "name": "Arda Güler",
+      "year": 2005,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Arda Güler",
+        "url": "https://fr.wikipedia.org/wiki/Arda_G%C3%BCler"
+      },
+      "image": null
+    },
+    {
+      "id": "sean-astin",
+      "name": "Sean Astin",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Sean Astin",
+        "url": "https://fr.wikipedia.org/wiki/Sean_Astin"
+      },
+      "image": null
+    },
+    {
+      "id": "john-foster-dulles",
+      "name": "John Foster Dulles",
+      "year": 1888,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Politicien américain.",
+      "source": {
+        "label": "Wikipédia : John Foster Dulles",
+        "url": "https://fr.wikipedia.org/wiki/John_Foster_Dulles"
+      },
+      "image": null
+    },
+    {
+      "id": "rashida-jones",
+      "name": "Rashida Jones",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, scénariste et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Rashida Jones",
+        "url": "https://fr.wikipedia.org/wiki/Rashida_Jones"
+      },
+      "image": null
+    },
+    {
+      "id": "alice-de-battenberg",
+      "name": "Alice de Battenberg",
+      "year": 1885,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Princesse de Grèce et de Danemark au XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Alice de Battenberg",
+        "url": "https://fr.wikipedia.org/wiki/Alice_de_Battenberg"
+      },
+      "image": null
+    },
+    {
+      "id": "ismaila-sarr",
+      "name": "Ismaïla Sarr",
+      "year": 1998,
+      "country": "sn",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais.",
+      "source": {
+        "label": "Wikipédia : Ismaïla Sarr",
+        "url": "https://fr.wikipedia.org/wiki/Isma%C3%AFla_Sarr"
+      },
+      "image": null
+    },
+    {
+      "id": "shehu-shagari",
+      "name": "Shehu Shagari",
+      "year": 1925,
+      "country": "ng",
+      "domain": "politique",
+      "summary": "Président du Nigéria.",
+      "source": {
+        "label": "Wikipédia : Shehu Shagari",
+        "url": "https://fr.wikipedia.org/wiki/Shehu_Shagari"
+      },
+      "image": null
+    },
+    {
+      "id": "herb-elliott",
+      "name": "Herb Elliott",
+      "year": 1938,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Athlète australien spécialiste du demi-fond.",
+      "source": {
+        "label": "Wikipédia : Herb Elliott",
+        "url": "https://fr.wikipedia.org/wiki/Herb_Elliott"
+      },
+      "image": null
+    }
+  ]
+}

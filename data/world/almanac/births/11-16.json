@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "11-16",
+  "people": [
+    {
+      "id": "jose-saramago",
+      "name": "José Saramago",
+      "year": 1922,
+      "country": "pt",
+      "domain": "culture",
+      "summary": "Écrivain portugais, lauréat du prix Nobel de littérature 1998.",
+      "source": {
+        "label": "Wikipédia : José Saramago",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Saramago"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-le-rond-d-alembert",
+      "name": "Jean Le Rond d'Alembert",
+      "year": 1717,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien et philosophe français.",
+      "source": {
+        "label": "Wikipédia : Jean Le Rond d'Alembert",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Le_Rond_d'Alembert"
+      },
+      "image": null
+    },
+    {
+      "id": "chinua-achebe",
+      "name": "Chinua Achebe",
+      "year": 1930,
+      "country": "ng",
+      "domain": "culture",
+      "summary": "Romancier, poète et critique nigérian.",
+      "source": {
+        "label": "Wikipédia : Chinua Achebe",
+        "url": "https://fr.wikipedia.org/wiki/Chinua_Achebe"
+      },
+      "image": null
+    },
+    {
+      "id": "sanna-marin",
+      "name": "Sanna Marin",
+      "year": 1985,
+      "country": "fi",
+      "domain": "politique",
+      "summary": "Femme d'État finlandaise.",
+      "source": {
+        "label": "Wikipédia : Sanna Marin",
+        "url": "https://fr.wikipedia.org/wiki/Sanna_Marin"
+      },
+      "image": null
+    },
+    {
+      "id": "shigeru-miyamoto",
+      "name": "Shigeru Miyamoto",
+      "year": 1952,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Créateur japonais de jeux vidéo.",
+      "source": {
+        "label": "Wikipédia : Shigeru Miyamoto",
+        "url": "https://fr.wikipedia.org/wiki/Shigeru_Miyamoto"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-nozick",
+      "name": "Robert Nozick",
+      "year": 1938,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Philosophe américain.",
+      "source": {
+        "label": "Wikipédia : Robert Nozick",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Nozick"
+      },
+      "image": null
+    },
+    {
+      "id": "nnamdi-azikiwe",
+      "name": "Nnamdi Azikiwe",
+      "year": 1904,
+      "country": "ng",
+      "domain": "politique",
+      "summary": "Homme d'État nigérian et premier président du Nigéria.",
+      "source": {
+        "label": "Wikipédia : Nnamdi Azikiwe",
+        "url": "https://fr.wikipedia.org/wiki/Nnamdi_Azikiwe"
+      },
+      "image": null
+    },
+    {
+      "id": "diana-krall",
+      "name": "Diana Krall",
+      "year": 1964,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Pianiste et chanteuse de jazz canadienne.",
+      "source": {
+        "label": "Wikipédia : Diana Krall",
+        "url": "https://fr.wikipedia.org/wiki/Diana_Krall"
+      },
+      "image": null
+    },
+    {
+      "id": "valeria-bruni-tedeschi",
+      "name": "Valeria Bruni Tedeschi",
+      "year": 1964,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice, directrice, scénariste franco-italienne.",
+      "source": {
+        "label": "Wikipédia : Valeria Bruni Tedeschi",
+        "url": "https://fr.wikipedia.org/wiki/Valeria_Bruni_Tedeschi"
+      },
+      "image": null
+    },
+    {
+      "id": "elpidio-quirino",
+      "name": "Elpidio Quirino",
+      "year": 1890,
+      "country": "ph",
+      "domain": "politique",
+      "summary": "Homme d'État philippin.",
+      "source": {
+        "label": "Wikipédia : Elpidio Quirino",
+        "url": "https://fr.wikipedia.org/wiki/Elpidio_Quirino"
+      },
+      "image": null
+    },
+    {
+      "id": "hector-cuper",
+      "name": "Héctor Cúper",
+      "year": 1955,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur argentin.",
+      "source": {
+        "label": "Wikipédia : Héctor Cúper",
+        "url": "https://fr.wikipedia.org/wiki/H%C3%A9ctor_C%C3%BAper"
+      },
+      "image": null
+    },
+    {
+      "id": "guo-moruo",
+      "name": "Guo Moruo",
+      "year": 1892,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Homme politique chinois.",
+      "source": {
+        "label": "Wikipédia : Guo Moruo",
+        "url": "https://fr.wikipedia.org/wiki/Guo_Moruo"
+      },
+      "image": null
+    },
+    {
+      "id": "amar-e-stoudemire",
+      "name": "Amar'e Stoudemire",
+      "year": 1982,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Amar'e Stoudemire",
+        "url": "https://fr.wikipedia.org/wiki/Amar'e_Stoudemire"
+      },
+      "image": null
+    },
+    {
+      "id": "mustapha-hadji",
+      "name": "Mustapha Hadji",
+      "year": 1971,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain et français.",
+      "source": {
+        "label": "Wikipédia : Mustapha Hadji",
+        "url": "https://fr.wikipedia.org/wiki/Mustapha_Hadji"
+      },
+      "image": null
+    },
+    {
+      "id": "kate-miller-heidke",
+      "name": "Kate Miller-Heidke",
+      "year": 1981,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteuse australienne.",
+      "source": {
+        "label": "Wikipédia : Kate Miller-Heidke",
+        "url": "https://fr.wikipedia.org/wiki/Kate_Miller-Heidke"
+      },
+      "image": null
+    }
+  ]
+}

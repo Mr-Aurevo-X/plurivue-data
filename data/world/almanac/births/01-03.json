@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-03",
+  "people": [
+    {
+      "id": "michael-schumacher",
+      "name": "Michael Schumacher",
+      "year": 1969,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Pilote automobile allemand.",
+      "source": {
+        "label": "Wikipédia : Michael Schumacher",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Schumacher"
+      },
+      "image": null
+    },
+    {
+      "id": "greta-thunberg",
+      "name": "Greta Thunberg",
+      "year": 2003,
+      "country": "se",
+      "domain": "societe",
+      "summary": "Militante écologiste suédoise.",
+      "source": {
+        "label": "Wikipédia : Greta Thunberg",
+        "url": "https://fr.wikipedia.org/wiki/Greta_Thunberg"
+      },
+      "image": null
+    },
+    {
+      "id": "mel-gibson",
+      "name": "Mel Gibson",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur, scénariste et producteur de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Mel Gibson",
+        "url": "https://fr.wikipedia.org/wiki/Mel_Gibson"
+      },
+      "image": null
+    },
+    {
+      "id": "florence-pugh",
+      "name": "Florence Pugh",
+      "year": 1996,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Florence Pugh",
+        "url": "https://fr.wikipedia.org/wiki/Florence_Pugh"
+      },
+      "image": null
+    },
+    {
+      "id": "pola-negri",
+      "name": "Pola Negri",
+      "year": 1897,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Pola Negri",
+        "url": "https://fr.wikipedia.org/wiki/Pola_Negri"
+      },
+      "image": null
+    },
+    {
+      "id": "gordon-earle-moore",
+      "name": "Gordon Earle Moore",
+      "year": 1929,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Gordon Earle Moore",
+        "url": "https://fr.wikipedia.org/wiki/Gordon_Earle_Moore"
+      },
+      "image": null
+    },
+    {
+      "id": "grace-coolidge",
+      "name": "Grace Coolidge",
+      "year": 1879,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Personnalité politique américaine.",
+      "source": {
+        "label": "Wikipédia : Grace Coolidge",
+        "url": "https://fr.wikipedia.org/wiki/Grace_Coolidge"
+      },
+      "image": null
+    },
+    {
+      "id": "aleksei-stakhanov",
+      "name": "Alekseï Stakhanov",
+      "year": 1906,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Ouvrier de mine soviétique.",
+      "source": {
+        "label": "Wikipédia : Alekseï Stakhanov",
+        "url": "https://fr.wikipedia.org/wiki/Alekse%C3%AF_Stakhanov"
+      },
+      "image": null
+    },
+    {
+      "id": "goo-hara",
+      "name": "Goo Hara",
+      "year": 1991,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Goo Hara",
+        "url": "https://fr.wikipedia.org/wiki/Goo_Hara"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-hull",
+      "name": "Robert Hull",
+      "year": 1939,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur et entraîneur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Robert Hull",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Hull"
+      },
+      "image": null
+    },
+    {
+      "id": "fiodor-iourtchikhine",
+      "name": "Fiodor Iourtchikhine",
+      "year": 1959,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute russe.",
+      "source": {
+        "label": "Wikipédia : Fiodor Iourtchikhine",
+        "url": "https://fr.wikipedia.org/wiki/Fiodor_Iourtchikhine"
+      },
+      "image": null
+    },
+    {
+      "id": "habib-diarra",
+      "name": "Habib Diarra",
+      "year": 2004,
+      "country": "sn",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais et français.",
+      "source": {
+        "label": "Wikipédia : Habib Diarra",
+        "url": "https://fr.wikipedia.org/wiki/Habib_Diarra"
+      },
+      "image": null
+    },
+    {
+      "id": "mayumi-iizuka",
+      "name": "Mayumi Iizuka",
+      "year": 1977,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse et doubleuse japonaise.",
+      "source": {
+        "label": "Wikipédia : Mayumi Iizuka",
+        "url": "https://fr.wikipedia.org/wiki/Mayumi_Iizuka"
+      },
+      "image": null
+    },
+    {
+      "id": "luis-carlos-prestes",
+      "name": "Luís Carlos Prestes",
+      "year": 1898,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Politicien brésilien.",
+      "source": {
+        "label": "Wikipédia : Luís Carlos Prestes",
+        "url": "https://fr.wikipedia.org/wiki/Lu%C3%ADs_Carlos_Prestes"
+      },
+      "image": null
+    },
+    {
+      "id": "frankie-adams",
+      "name": "Frankie Adams",
+      "year": 1994,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Actrice néo-zélandaise.",
+      "source": {
+        "label": "Wikipédia : Frankie Adams",
+        "url": "https://fr.wikipedia.org/wiki/Frankie_Adams"
+      },
+      "image": null
+    }
+  ]
+}

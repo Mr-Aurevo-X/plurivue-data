@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "10-12",
+  "people": [
+    {
+      "id": "luciano-pavarotti",
+      "name": "Luciano Pavarotti",
+      "year": 1935,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Ténor d'opéra italien.",
+      "source": {
+        "label": "Wikipédia : Luciano Pavarotti",
+        "url": "https://fr.wikipedia.org/wiki/Luciano_Pavarotti"
+      },
+      "image": null
+    },
+    {
+      "id": "hugh-jackman",
+      "name": "Hugh Jackman",
+      "year": 1968,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur et chanteur australien.",
+      "source": {
+        "label": "Wikipédia : Hugh Jackman",
+        "url": "https://fr.wikipedia.org/wiki/Hugh_Jackman"
+      },
+      "image": null
+    },
+    {
+      "id": "eugenio-montale",
+      "name": "Eugenio Montale",
+      "year": 1896,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Poète italien.",
+      "source": {
+        "label": "Wikipédia : Eugenio Montale",
+        "url": "https://fr.wikipedia.org/wiki/Eugenio_Montale"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-ier",
+      "name": "Pierre Ier",
+      "year": 1798,
+      "country": "pt",
+      "domain": "politique",
+      "summary": "Empereur du Brésil et roi de Portugal (mars- mai 1826).",
+      "source": {
+        "label": "Wikipédia : Pierre Ier (empereur du Brésil)",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Ier_(empereur_du_Br%C3%A9sil)"
+      },
+      "image": null
+    },
+    {
+      "id": "ramsay-macdonald",
+      "name": "Ramsay MacDonald",
+      "year": 1866,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme d’État britannique.",
+      "source": {
+        "label": "Wikipédia : Ramsay MacDonald",
+        "url": "https://fr.wikipedia.org/wiki/Ramsay_MacDonald"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-meier",
+      "name": "Richard Meier",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Architecte américain.",
+      "source": {
+        "label": "Wikipédia : Richard Meier",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Meier"
+      },
+      "image": null
+    },
+    {
+      "id": "marion-jones",
+      "name": "Marion Jones",
+      "year": 1975,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américaine.",
+      "source": {
+        "label": "Wikipédia : Marion Jones (athlétisme)",
+        "url": "https://fr.wikipedia.org/wiki/Marion_Jones_(athl%C3%A9tisme)"
+      },
+      "image": null
+    },
+    {
+      "id": "roque-maspoli",
+      "name": "Roque Máspoli",
+      "year": 1917,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Roque Máspoli",
+        "url": "https://fr.wikipedia.org/wiki/Roque_M%C3%A1spoli"
+      },
+      "image": null
+    },
+    {
+      "id": "tyler-blackburn",
+      "name": "Tyler Blackburn",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Tyler Blackburn",
+        "url": "https://fr.wikipedia.org/wiki/Tyler_Blackburn"
+      },
+      "image": null
+    },
+    {
+      "id": "george-hodgson",
+      "name": "George Hodgson",
+      "year": 1893,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Nageur canadien, athlète olympique.",
+      "source": {
+        "label": "Wikipédia : George Hodgson",
+        "url": "https://fr.wikipedia.org/wiki/George_Hodgson"
+      },
+      "image": null
+    },
+    {
+      "id": "miguel-oviedo",
+      "name": "Miguel Oviedo",
+      "year": 1950,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Miguel Oviedo",
+        "url": "https://fr.wikipedia.org/wiki/Miguel_Oviedo"
+      },
+      "image": null
+    },
+    {
+      "id": "baden-cooke",
+      "name": "Baden Cooke",
+      "year": 1978,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Coureur cycliste australien.",
+      "source": {
+        "label": "Wikipédia : Baden Cooke",
+        "url": "https://fr.wikipedia.org/wiki/Baden_Cooke"
+      },
+      "image": null
+    }
+  ]
+}

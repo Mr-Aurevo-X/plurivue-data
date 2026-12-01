@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "10-21",
+  "people": [
+    {
+      "id": "alfred-nobel",
+      "name": "Alfred Nobel",
+      "year": 1833,
+      "country": "se",
+      "domain": "science",
+      "summary": "Chimiste, industriel et fabricant d'armes suédois.",
+      "source": {
+        "label": "Wikipédia : Alfred Nobel",
+        "url": "https://fr.wikipedia.org/wiki/Alfred_Nobel"
+      },
+      "image": null
+    },
+    {
+      "id": "benyamin-netanyahou",
+      "name": "Benyamin Netanyahou",
+      "year": 1949,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Homme d'État israélien.",
+      "source": {
+        "label": "Wikipédia : Benyamin Netanyahou",
+        "url": "https://fr.wikipedia.org/wiki/Benyamin_Netanyahou"
+      },
+      "image": null
+    },
+    {
+      "id": "samuel-taylor-coleridge",
+      "name": "Samuel Taylor Coleridge",
+      "year": 1772,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Poète et philosophe anglais.",
+      "source": {
+        "label": "Wikipédia : Samuel Taylor Coleridge",
+        "url": "https://fr.wikipedia.org/wiki/Samuel_Taylor_Coleridge"
+      },
+      "image": null
+    },
+    {
+      "id": "alphonse-de-lamartine",
+      "name": "Alphonse de Lamartine",
+      "year": 1790,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Poète, historien, académicien et homme politique français.",
+      "source": {
+        "label": "Wikipédia : Alphonse de Lamartine",
+        "url": "https://fr.wikipedia.org/wiki/Alphonse_de_Lamartine"
+      },
+      "image": null
+    },
+    {
+      "id": "carrie-fisher",
+      "name": "Carrie Fisher",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, romancière et scénariste américaine.",
+      "source": {
+        "label": "Wikipédia : Carrie Fisher",
+        "url": "https://fr.wikipedia.org/wiki/Carrie_Fisher"
+      },
+      "image": null
+    },
+    {
+      "id": "nikita-mikhalkov",
+      "name": "Nikita Mikhalkov",
+      "year": 1945,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Réalisateur, acteur et producteur de films russe.",
+      "source": {
+        "label": "Wikipédia : Nikita Mikhalkov",
+        "url": "https://fr.wikipedia.org/wiki/Nikita_Mikhalkov"
+      },
+      "image": null
+    },
+    {
+      "id": "dizzy-gillespie",
+      "name": "Dizzy Gillespie",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Trompettiste, compositeur et chef d'orchestre de jazz américain.",
+      "source": {
+        "label": "Wikipédia : Dizzy Gillespie",
+        "url": "https://fr.wikipedia.org/wiki/Dizzy_Gillespie"
+      },
+      "image": null
+    },
+    {
+      "id": "ken-watanabe",
+      "name": "Ken Watanabe",
+      "year": 1959,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Acteur japonais.",
+      "source": {
+        "label": "Wikipédia : Ken Watanabe",
+        "url": "https://fr.wikipedia.org/wiki/Ken_Watanabe"
+      },
+      "image": null
+    },
+    {
+      "id": "liliane-bettencourt",
+      "name": "Liliane Bettencourt",
+      "year": 1922,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Femme d'affaires française.",
+      "source": {
+        "label": "Wikipédia : Liliane Bettencourt",
+        "url": "https://fr.wikipedia.org/wiki/Liliane_Bettencourt"
+      },
+      "image": null
+    },
+    {
+      "id": "higashiyama",
+      "name": "Higashiyama",
+      "year": 1675,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Empereur du Japon de 1687 à 1709.",
+      "source": {
+        "label": "Wikipédia : Higashiyama",
+        "url": "https://fr.wikipedia.org/wiki/Higashiyama"
+      },
+      "image": null
+    },
+    {
+      "id": "eugene-ely",
+      "name": "Eugene Ely",
+      "year": 1886,
+      "country": "us",
+      "domain": "science",
+      "summary": "Aviateur américain.",
+      "source": {
+        "label": "Wikipédia : Eugene Ely",
+        "url": "https://fr.wikipedia.org/wiki/Eugene_Ely"
+      },
+      "image": null
+    },
+    {
+      "id": "nse-ikpe-etim",
+      "name": "Nse Ikpe Etim",
+      "year": 1974,
+      "country": "ng",
+      "domain": "culture",
+      "summary": "Actrice nigérienne.",
+      "source": {
+        "label": "Wikipédia : Nse Ikpe Etim",
+        "url": "https://fr.wikipedia.org/wiki/Nse_Ikpe_Etim"
+      },
+      "image": null
+    }
+  ]
+}

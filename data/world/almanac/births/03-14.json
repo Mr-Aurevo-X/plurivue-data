@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "03-14",
+  "people": [
+    {
+      "id": "albert-einstein",
+      "name": "Albert Einstein",
+      "year": 1879,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien helvético-américain d'origine allemande, auteur des théories de la relativité restreinte et de la relativité générale.",
+      "source": {
+        "label": "Wikipédia : Albert Einstein",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Einstein"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-caine",
+      "name": "Michael Caine",
+      "year": 1933,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur et producteur de cinéma britannique.",
+      "source": {
+        "label": "Wikipédia : Michael Caine",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Caine"
+      },
+      "image": null
+    },
+    {
+      "id": "aamir-khan",
+      "name": "Aamir Khan",
+      "year": 1965,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Acteur indien.",
+      "source": {
+        "label": "Wikipédia : Aamir Khan",
+        "url": "https://fr.wikipedia.org/wiki/Aamir_Khan"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-ehrlich",
+      "name": "Paul Ehrlich",
+      "year": 1854,
+      "country": "pl",
+      "domain": "sante",
+      "summary": "Médecin et scientifique allemand.",
+      "source": {
+        "label": "Wikipédia : Paul Ehrlich",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Ehrlich"
+      },
+      "image": null
+    },
+    {
+      "id": "victor-emmanuel-ii",
+      "name": "Victor-Emmanuel II",
+      "year": 1820,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Duc de Savoie et roi de Sardaigne devenu roi d'Italie.",
+      "source": {
+        "label": "Wikipédia : Victor-Emmanuel II",
+        "url": "https://fr.wikipedia.org/wiki/Victor-Emmanuel_II"
+      },
+      "image": null
+    },
+    {
+      "id": "stephen-curry",
+      "name": "Stephen Curry",
+      "year": 1988,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Stephen Curry",
+        "url": "https://fr.wikipedia.org/wiki/Stephen_Curry"
+      },
+      "image": null
+    },
+    {
+      "id": "frank-borman",
+      "name": "Frank Borman",
+      "year": 1928,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : Frank Borman",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Borman"
+      },
+      "image": null
+    },
+    {
+      "id": "naoki-matsuda",
+      "name": "Naoki Matsuda",
+      "year": 1977,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Naoki Matsuda",
+        "url": "https://fr.wikipedia.org/wiki/Naoki_Matsuda"
+      },
+      "image": null
+    },
+    {
+      "id": "diane-arbus",
+      "name": "Diane Arbus",
+      "year": 1923,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Photographe américaine.",
+      "source": {
+        "label": "Wikipédia : Diane Arbus",
+        "url": "https://fr.wikipedia.org/wiki/Diane_Arbus"
+      },
+      "image": null
+    },
+    {
+      "id": "akira-yoshizawa",
+      "name": "Akira Yoshizawa",
+      "year": 1911,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Origamiste japonais.",
+      "source": {
+        "label": "Wikipédia : Akira Yoshizawa",
+        "url": "https://fr.wikipedia.org/wiki/Akira_Yoshizawa"
+      },
+      "image": null
+    },
+    {
+      "id": "grace-park",
+      "name": "Grace Park",
+      "year": 1974,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice et mannequin américano-canadienne d'origine sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Grace Park",
+        "url": "https://fr.wikipedia.org/wiki/Grace_Park"
+      },
+      "image": null
+    },
+    {
+      "id": "megan-follows",
+      "name": "Megan Follows",
+      "year": 1968,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Megan Follows",
+        "url": "https://fr.wikipedia.org/wiki/Megan_Follows"
+      },
+      "image": null
+    },
+    {
+      "id": "gao-ling",
+      "name": "Gao Ling",
+      "year": 1979,
+      "country": "cn",
+      "domain": "societe",
+      "summary": "Joueuse de badminton chinoise.",
+      "source": {
+        "label": "Wikipédia : Gao Ling",
+        "url": "https://fr.wikipedia.org/wiki/Gao_Ling"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-guilherme-baldocchi",
+      "name": "José Guilherme Baldocchi",
+      "year": 1946,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : José Guilherme Baldocchi",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Guilherme_Baldocchi"
+      },
+      "image": null
+    },
+    {
+      "id": "dmitri-markov",
+      "name": "Dmitri Markov",
+      "year": 1975,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Athlète australien.",
+      "source": {
+        "label": "Wikipédia : Dmitri Markov",
+        "url": "https://fr.wikipedia.org/wiki/Dmitri_Markov"
+      },
+      "image": null
+    }
+  ]
+}

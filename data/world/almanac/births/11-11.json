@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "11-11",
+  "people": [
+    {
+      "id": "leonardo-dicaprio",
+      "name": "Leonardo DiCaprio",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, producteur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Leonardo DiCaprio",
+        "url": "https://fr.wikipedia.org/wiki/Leonardo_DiCaprio"
+      },
+      "image": null
+    },
+    {
+      "id": "kurt-vonnegut",
+      "name": "Kurt Vonnegut",
+      "year": 1922,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Kurt Vonnegut",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_Vonnegut"
+      },
+      "image": null
+    },
+    {
+      "id": "demi-moore",
+      "name": "Demi Moore",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Demi Moore",
+        "url": "https://fr.wikipedia.org/wiki/Demi_Moore"
+      },
+      "image": null
+    },
+    {
+      "id": "benedicta-boccoli",
+      "name": "Benedicta Boccoli",
+      "year": 1966,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice de théâtre et de télévision italienne.",
+      "source": {
+        "label": "Wikipédia : Benedicta Boccoli",
+        "url": "https://fr.wikipedia.org/wiki/Benedicta_Boccoli"
+      },
+      "image": null
+    },
+    {
+      "id": "victor-emmanuel-iii",
+      "name": "Victor-Emmanuel III",
+      "year": 1869,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Roi d'Italie, empereur d'Éthiopie et roi d'Albanie.",
+      "source": {
+        "label": "Wikipédia : Victor-Emmanuel III",
+        "url": "https://fr.wikipedia.org/wiki/Victor-Emmanuel_III"
+      },
+      "image": null
+    },
+    {
+      "id": "abul-kalam-azad",
+      "name": "Abul Kalam Azad",
+      "year": 1888,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme politique indien.",
+      "source": {
+        "label": "Wikipédia : Abul Kalam Azad",
+        "url": "https://fr.wikipedia.org/wiki/Abul_Kalam_Azad"
+      },
+      "image": null
+    },
+    {
+      "id": "magda-goebbels",
+      "name": "Magda Goebbels",
+      "year": 1901,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Personnalité politique allemande, épouse de Joseph Goebbels.",
+      "source": {
+        "label": "Wikipédia : Magda Goebbels",
+        "url": "https://fr.wikipedia.org/wiki/Magda_Goebbels"
+      },
+      "image": null
+    },
+    {
+      "id": "antoine-meillet",
+      "name": "Antoine Meillet",
+      "year": 1866,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Linguiste et grammairien français, spécialiste des langues indo-européennes et plus particulièrement de l'arménien.",
+      "source": {
+        "label": "Wikipédia : Antoine Meillet",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_Meillet"
+      },
+      "image": null
+    },
+    {
+      "id": "christopher-loeak",
+      "name": "Christopher Loeak",
+      "year": 1952,
+      "country": "mh",
+      "domain": "politique",
+      "summary": "6e Président des îles Marshall.",
+      "source": {
+        "label": "Wikipédia : Christopher Loeak",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Loeak"
+      },
+      "image": null
+    },
+    {
+      "id": "arouna-kone",
+      "name": "Arouna Koné",
+      "year": 1983,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Arouna Koné",
+        "url": "https://fr.wikipedia.org/wiki/Arouna_Kon%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "thapelo-maseko",
+      "name": "Thapelo Maseko",
+      "year": 2003,
+      "country": "za",
+      "domain": "sport",
+      "summary": "Footballeur sud-africain.",
+      "source": {
+        "label": "Wikipédia : Thapelo Maseko",
+        "url": "https://fr.wikipedia.org/wiki/Thapelo_Maseko"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-soloviov",
+      "name": "Vladimir Soloviov",
+      "year": 1946,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Vladimir Soloviov (cosmonaute)",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Soloviov_(cosmonaute)"
+      },
+      "image": null
+    },
+    {
+      "id": "roberto-matta",
+      "name": "Roberto Matta",
+      "year": 1911,
+      "country": "cl",
+      "domain": "culture",
+      "summary": "Peintre, graveur, sculpteur, architecte et poète chilien.",
+      "source": {
+        "label": "Wikipédia : Roberto Matta",
+        "url": "https://fr.wikipedia.org/wiki/Roberto_Matta"
+      },
+      "image": null
+    },
+    {
+      "id": "adam-ounas",
+      "name": "Adam Ounas",
+      "year": 1996,
+      "country": "dz",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Adam Ounas",
+        "url": "https://fr.wikipedia.org/wiki/Adam_Ounas"
+      },
+      "image": null
+    },
+    {
+      "id": "sebastian-francis",
+      "name": "Sebastian Francis",
+      "year": 1951,
+      "country": "my",
+      "domain": "societe",
+      "summary": "Prélat catholique malaisien.",
+      "source": {
+        "label": "Wikipédia : Sebastian Francis",
+        "url": "https://fr.wikipedia.org/wiki/Sebastian_Francis"
+      },
+      "image": null
+    }
+  ]
+}

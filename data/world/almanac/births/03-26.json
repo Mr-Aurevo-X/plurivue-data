@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "03-26",
+  "people": [
+    {
+      "id": "richard-dawkins",
+      "name": "Richard Dawkins",
+      "year": 1941,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Biologiste, éthologiste et écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Richard Dawkins",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Dawkins"
+      },
+      "image": null
+    },
+    {
+      "id": "keira-knightley",
+      "name": "Keira Knightley",
+      "year": 1985,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Keira Knightley",
+        "url": "https://fr.wikipedia.org/wiki/Keira_Knightley"
+      },
+      "image": null
+    },
+    {
+      "id": "nancy-pelosi",
+      "name": "Nancy Pelosi",
+      "year": 1940,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Femme politique américaine.",
+      "source": {
+        "label": "Wikipédia : Nancy Pelosi",
+        "url": "https://fr.wikipedia.org/wiki/Nancy_Pelosi"
+      },
+      "image": null
+    },
+    {
+      "id": "larry-page",
+      "name": "Larry Page",
+      "year": 1973,
+      "country": "us",
+      "domain": "science",
+      "summary": "Informaticien et entrepreneur américain.",
+      "source": {
+        "label": "Wikipédia : Larry Page",
+        "url": "https://fr.wikipedia.org/wiki/Larry_Page"
+      },
+      "image": null
+    },
+    {
+      "id": "syngman-rhee",
+      "name": "Syngman Rhee",
+      "year": 1875,
+      "country": "kr",
+      "domain": "politique",
+      "summary": "Homme d'État sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Syngman Rhee",
+        "url": "https://fr.wikipedia.org/wiki/Syngman_Rhee"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-erdos",
+      "name": "Paul Erdős",
+      "year": 1913,
+      "country": "hu",
+      "domain": "science",
+      "summary": "Mathématicien hongrois.",
+      "source": {
+        "label": "Wikipédia : Paul Erdős",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Erd%C5%91s"
+      },
+      "image": null
+    },
+    {
+      "id": "viktor-frankl",
+      "name": "Viktor Frankl",
+      "year": 1905,
+      "country": "at",
+      "domain": "sante",
+      "summary": "Professeur autrichien de neurologie et de psychiatrie.",
+      "source": {
+        "label": "Wikipédia : Viktor Frankl",
+        "url": "https://fr.wikipedia.org/wiki/Viktor_Frankl"
+      },
+      "image": null
+    },
+    {
+      "id": "martin-short",
+      "name": "Martin Short",
+      "year": 1950,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Martin Short",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Short"
+      },
+      "image": null
+    },
+    {
+      "id": "fouad-ier",
+      "name": "Fouad Ier",
+      "year": 1868,
+      "country": "eg",
+      "domain": "politique",
+      "summary": "Sultan et roi d'Égypte.",
+      "source": {
+        "label": "Wikipédia : Fouad Ier",
+        "url": "https://fr.wikipedia.org/wiki/Fouad_Ier"
+      },
+      "image": null
+    },
+    {
+      "id": "benjamin-thompson",
+      "name": "Benjamin Thompson",
+      "year": 1753,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Benjamin Thompson",
+        "url": "https://fr.wikipedia.org/wiki/Benjamin_Thompson"
+      },
+      "image": null
+    },
+    {
+      "id": "elaine-chao",
+      "name": "Elaine Chao",
+      "year": 1953,
+      "country": "tw",
+      "domain": "politique",
+      "summary": "Secrétaire aux Transports des États-Unis de 2017 à 2021.",
+      "source": {
+        "label": "Wikipédia : Elaine Chao",
+        "url": "https://fr.wikipedia.org/wiki/Elaine_Chao"
+      },
+      "image": null
+    },
+    {
+      "id": "koji-miyoshi",
+      "name": "Kōji Miyoshi",
+      "year": 1997,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Kōji Miyoshi",
+        "url": "https://fr.wikipedia.org/wiki/K%C5%8Dji_Miyoshi"
+      },
+      "image": null
+    },
+    {
+      "id": "yui",
+      "name": "YUI",
+      "year": 1987,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Musicienne, chanteuse de rock et de Jpop et actrice.",
+      "source": {
+        "label": "Wikipédia : YUI",
+        "url": "https://fr.wikipedia.org/wiki/YUI"
+      },
+      "image": null
+    },
+    {
+      "id": "rennae-stubbs",
+      "name": "Rennae Stubbs",
+      "year": 1971,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueuse de tennis australienne.",
+      "source": {
+        "label": "Wikipédia : Rennae Stubbs",
+        "url": "https://fr.wikipedia.org/wiki/Rennae_Stubbs"
+      },
+      "image": null
+    },
+    {
+      "id": "lolita-torres",
+      "name": "Lolita Torres",
+      "year": 1930,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Actrice argentine.",
+      "source": {
+        "label": "Wikipédia : Lolita Torres",
+        "url": "https://fr.wikipedia.org/wiki/Lolita_Torres"
+      },
+      "image": null
+    }
+  ]
+}

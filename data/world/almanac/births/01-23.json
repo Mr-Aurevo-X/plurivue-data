@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "01-23",
+  "people": [
+    {
+      "id": "david-hilbert",
+      "name": "David Hilbert",
+      "year": 1862,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Mathématicien allemand.",
+      "source": {
+        "label": "Wikipédia : David Hilbert",
+        "url": "https://fr.wikipedia.org/wiki/David_Hilbert"
+      },
+      "image": null
+    },
+    {
+      "id": "stendhal",
+      "name": "Stendhal",
+      "year": 1783,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Stendhal",
+        "url": "https://fr.wikipedia.org/wiki/Stendhal"
+      },
+      "image": null
+    },
+    {
+      "id": "edouard-manet",
+      "name": "Édouard Manet",
+      "year": 1832,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre et graveur français.",
+      "source": {
+        "label": "Wikipédia : Édouard Manet",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Manet"
+      },
+      "image": null
+    },
+    {
+      "id": "derek-walcott",
+      "name": "Derek Walcott",
+      "year": 1930,
+      "country": "lc",
+      "domain": "culture",
+      "summary": "Poète, dramaturge et artiste saint-lucien.",
+      "source": {
+        "label": "Wikipédia : Derek Walcott",
+        "url": "https://fr.wikipedia.org/wiki/Derek_Walcott"
+      },
+      "image": null
+    },
+    {
+      "id": "ernst-abbe",
+      "name": "Ernst Abbe",
+      "year": 1840,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien allemand.",
+      "source": {
+        "label": "Wikipédia : Ernst Abbe",
+        "url": "https://fr.wikipedia.org/wiki/Ernst_Abbe"
+      },
+      "image": null
+    },
+    {
+      "id": "doutzen-kroes",
+      "name": "Doutzen Kroes",
+      "year": 1985,
+      "country": "nl",
+      "domain": "culture",
+      "summary": "Mannequin néerlandais.",
+      "source": {
+        "label": "Wikipédia : Doutzen Kroes",
+        "url": "https://fr.wikipedia.org/wiki/Doutzen_Kroes"
+      },
+      "image": null
+    },
+    {
+      "id": "mariska-hargitay",
+      "name": "Mariska Hargitay",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Mariska Hargitay",
+        "url": "https://fr.wikipedia.org/wiki/Mariska_Hargitay"
+      },
+      "image": null
+    },
+    {
+      "id": "naim-suleymanoglu",
+      "name": "Naim Süleymanoğlu",
+      "year": 1967,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Haltérophile turc et bulgare.",
+      "source": {
+        "label": "Wikipédia : Naim Süleymanoğlu",
+        "url": "https://fr.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu"
+      },
+      "image": null
+    },
+    {
+      "id": "julio-enciso",
+      "name": "Julio Enciso",
+      "year": 2004,
+      "country": "py",
+      "domain": "sport",
+      "summary": "Footballeur paraguayen.",
+      "source": {
+        "label": "Wikipédia : Julio Enciso",
+        "url": "https://fr.wikipedia.org/wiki/Julio_Enciso"
+      },
+      "image": null
+    },
+    {
+      "id": "chesley-sullenberger",
+      "name": "Chesley Sullenberger",
+      "year": 1951,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Pilote de ligne et expert en sécurité aérienne américain.",
+      "source": {
+        "label": "Wikipédia : Chesley Sullenberger",
+        "url": "https://fr.wikipedia.org/wiki/Chesley_Sullenberger"
+      },
+      "image": null
+    },
+    {
+      "id": "william-pogue",
+      "name": "William Pogue",
+      "year": 1930,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : William Pogue",
+        "url": "https://fr.wikipedia.org/wiki/William_Pogue"
+      },
+      "image": null
+    },
+    {
+      "id": "youddiph",
+      "name": "Youddiph",
+      "year": 1973,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Chanteuse russe.",
+      "source": {
+        "label": "Wikipédia : Youddiph",
+        "url": "https://fr.wikipedia.org/wiki/Youddiph"
+      },
+      "image": null
+    },
+    {
+      "id": "gelete-burka",
+      "name": "Gelete Burka",
+      "year": 1986,
+      "country": "et",
+      "domain": "sport",
+      "summary": "Athlète éthiopienne.",
+      "source": {
+        "label": "Wikipédia : Gelete Burka",
+        "url": "https://fr.wikipedia.org/wiki/Gelete_Burka"
+      },
+      "image": null
+    },
+    {
+      "id": "brendan-shanahan",
+      "name": "Brendan Shanahan",
+      "year": 1969,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Brendan Shanahan",
+        "url": "https://fr.wikipedia.org/wiki/Brendan_Shanahan"
+      },
+      "image": null
+    }
+  ]
+}

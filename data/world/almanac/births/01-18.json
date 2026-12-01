@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-18",
+  "people": [
+    {
+      "id": "montesquieu",
+      "name": "Montesquieu",
+      "year": 1689,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Écrivain et philosophe français.",
+      "source": {
+        "label": "Wikipédia : Montesquieu",
+        "url": "https://fr.wikipedia.org/wiki/Montesquieu"
+      },
+      "image": null
+    },
+    {
+      "id": "kevin-costner",
+      "name": "Kevin Costner",
+      "year": 1955,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, chanteur, producteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Kevin Costner",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Costner"
+      },
+      "image": null
+    },
+    {
+      "id": "cary-grant",
+      "name": "Cary Grant",
+      "year": 1904,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur anglo-américain.",
+      "source": {
+        "label": "Wikipédia : Cary Grant",
+        "url": "https://fr.wikipedia.org/wiki/Cary_Grant"
+      },
+      "image": null
+    },
+    {
+      "id": "alan-alexander-milne",
+      "name": "Alan Alexander Milne",
+      "year": 1882,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Alan Alexander Milne",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Alexander_Milne"
+      },
+      "image": null
+    },
+    {
+      "id": "takeshi-kitano",
+      "name": "Takeshi Kitano",
+      "year": 1947,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Cinéaste, artiste japonais.",
+      "source": {
+        "label": "Wikipédia : Takeshi Kitano",
+        "url": "https://fr.wikipedia.org/wiki/Takeshi_Kitano"
+      },
+      "image": null
+    },
+    {
+      "id": "oliver-hardy",
+      "name": "Oliver Hardy",
+      "year": 1892,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Oliver Hardy",
+        "url": "https://fr.wikipedia.org/wiki/Oliver_Hardy"
+      },
+      "image": null
+    },
+    {
+      "id": "aleksandr-khalifman",
+      "name": "Aleksandr Khalifman",
+      "year": 1966,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur d'échecs russe.",
+      "source": {
+        "label": "Wikipédia : Aleksandr Khalifman",
+        "url": "https://fr.wikipedia.org/wiki/Aleksandr_Khalifman"
+      },
+      "image": null
+    },
+    {
+      "id": "daniel-webster",
+      "name": "Daniel Webster",
+      "year": 1782,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Politicien américain.",
+      "source": {
+        "label": "Wikipédia : Daniel Webster",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Webster"
+      },
+      "image": null
+    },
+    {
+      "id": "gilles-villeneuve",
+      "name": "Gilles Villeneuve",
+      "year": 1950,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Pilote automobile canadien.",
+      "source": {
+        "label": "Wikipédia : Gilles Villeneuve",
+        "url": "https://fr.wikipedia.org/wiki/Gilles_Villeneuve"
+      },
+      "image": null
+    },
+    {
+      "id": "maria-de-lourdes-pintasilgo",
+      "name": "Maria de Lourdes Pintasilgo",
+      "year": 1930,
+      "country": "pt",
+      "domain": "politique",
+      "summary": "Femme politique portugaise.",
+      "source": {
+        "label": "Wikipédia : Maria de Lourdes Pintasilgo",
+        "url": "https://fr.wikipedia.org/wiki/Maria_de_Lourdes_Pintasilgo"
+      },
+      "image": null
+    },
+    {
+      "id": "christian-fittipaldi",
+      "name": "Christian Fittipaldi",
+      "year": 1971,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Pilote automobile brésilien.",
+      "source": {
+        "label": "Wikipédia : Christian Fittipaldi",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Fittipaldi"
+      },
+      "image": null
+    },
+    {
+      "id": "minzy",
+      "name": "Minzy",
+      "year": 1994,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteuse et danseuse sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Minzy",
+        "url": "https://fr.wikipedia.org/wiki/Minzy"
+      },
+      "image": null
+    },
+    {
+      "id": "alaixys-romao",
+      "name": "Alaixys Romao",
+      "year": 1984,
+      "country": "tg",
+      "domain": "sport",
+      "summary": "Footballeur togolais et français.",
+      "source": {
+        "label": "Wikipédia : Alaixys Romao",
+        "url": "https://fr.wikipedia.org/wiki/Alaixys_Romao"
+      },
+      "image": null
+    },
+    {
+      "id": "dale-begg-smith",
+      "name": "Dale Begg-Smith",
+      "year": 1985,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Skieur acrobatique australien.",
+      "source": {
+        "label": "Wikipédia : Dale Begg-Smith",
+        "url": "https://fr.wikipedia.org/wiki/Dale_Begg-Smith"
+      },
+      "image": null
+    },
+    {
+      "id": "maxime-bernier",
+      "name": "Maxime Bernier",
+      "year": 1963,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Avocat, homme d'affaires et homme politique canadien.",
+      "source": {
+        "label": "Wikipédia : Maxime Bernier",
+        "url": "https://fr.wikipedia.org/wiki/Maxime_Bernier"
+      },
+      "image": null
+    }
+  ]
+}

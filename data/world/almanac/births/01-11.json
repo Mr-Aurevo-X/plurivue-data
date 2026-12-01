@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-11",
+  "people": [
+    {
+      "id": "william-james",
+      "name": "William James",
+      "year": 1842,
+      "country": "us",
+      "domain": "science",
+      "summary": "Psychologue et philosophe américain.",
+      "source": {
+        "label": "Wikipédia : William James",
+        "url": "https://fr.wikipedia.org/wiki/William_James"
+      },
+      "image": null
+    },
+    {
+      "id": "albert-hofmann",
+      "name": "Albert Hofmann",
+      "year": 1906,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Chimiste suisse et découvreur du LSD.",
+      "source": {
+        "label": "Wikipédia : Albert Hofmann",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Hofmann"
+      },
+      "image": null
+    },
+    {
+      "id": "amanda-peet",
+      "name": "Amanda Peet",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Amanda Peet",
+        "url": "https://fr.wikipedia.org/wiki/Amanda_Peet"
+      },
+      "image": null
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "year": 1987,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Jamie Vardy",
+        "url": "https://fr.wikipedia.org/wiki/Jamie_Vardy"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-chretien",
+      "name": "Jean Chrétien",
+      "year": 1934,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme d'État canadien.",
+      "source": {
+        "label": "Wikipédia : Jean Chrétien",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Chr%C3%A9tien"
+      },
+      "image": null
+    },
+    {
+      "id": "john-a-macdonald",
+      "name": "John A. Macdonald",
+      "year": 1815,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme d'État canadien.",
+      "source": {
+        "label": "Wikipédia : John A. Macdonald",
+        "url": "https://fr.wikipedia.org/wiki/John_A._Macdonald"
+      },
+      "image": null
+    },
+    {
+      "id": "mary-j-blige",
+      "name": "Mary J. Blige",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Mary J. Blige",
+        "url": "https://fr.wikipedia.org/wiki/Mary_J._Blige"
+      },
+      "image": null
+    },
+    {
+      "id": "alan-paton",
+      "name": "Alan Paton",
+      "year": 1903,
+      "country": "za",
+      "domain": "societe",
+      "summary": "Écrivain et militant anti-apartheid sud-africain.",
+      "source": {
+        "label": "Wikipédia : Alan Paton",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Paton"
+      },
+      "image": null
+    },
+    {
+      "id": "zenko-suzuki",
+      "name": "Zenkō Suzuki",
+      "year": 1911,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Homme d'État japonais.",
+      "source": {
+        "label": "Wikipédia : Zenkō Suzuki",
+        "url": "https://fr.wikipedia.org/wiki/Zenk%C5%8D_Suzuki"
+      },
+      "image": null
+    },
+    {
+      "id": "rod-taylor",
+      "name": "Rod Taylor",
+      "year": 1930,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien-américain.",
+      "source": {
+        "label": "Wikipédia : Rod Taylor",
+        "url": "https://fr.wikipedia.org/wiki/Rod_Taylor"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-mendes-france",
+      "name": "Pierre Mendès France",
+      "year": 1907,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Pierre Mendès France",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Mend%C3%A8s_France"
+      },
+      "image": null
+    },
+    {
+      "id": "kazuki-nakajima",
+      "name": "Kazuki Nakajima",
+      "year": 1985,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Pilote automobile.",
+      "source": {
+        "label": "Wikipédia : Kazuki Nakajima",
+        "url": "https://fr.wikipedia.org/wiki/Kazuki_Nakajima"
+      },
+      "image": null
+    },
+    {
+      "id": "son-ye-jin",
+      "name": "Son Ye-jin",
+      "year": 1982,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Actrice sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Son Ye-jin",
+        "url": "https://fr.wikipedia.org/wiki/Son_Ye-jin"
+      },
+      "image": null
+    },
+    {
+      "id": "cody-simpson",
+      "name": "Cody Simpson",
+      "year": 1997,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteur pop australien.",
+      "source": {
+        "label": "Wikipédia : Cody Simpson",
+        "url": "https://fr.wikipedia.org/wiki/Cody_Simpson"
+      },
+      "image": null
+    },
+    {
+      "id": "kaku",
+      "name": "Kaku",
+      "year": 1995,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Kaku (football)",
+        "url": "https://fr.wikipedia.org/wiki/Kaku_(football)"
+      },
+      "image": null
+    }
+  ]
+}

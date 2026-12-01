@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "07-07",
+  "people": [
+    {
+      "id": "gustav-mahler",
+      "name": "Gustav Mahler",
+      "year": 1860,
+      "country": "cz",
+      "domain": "culture",
+      "summary": "Compositeur et chef d'orchestre autrichien.",
+      "source": {
+        "label": "Wikipédia : Gustav Mahler",
+        "url": "https://fr.wikipedia.org/wiki/Gustav_Mahler"
+      },
+      "image": null
+    },
+    {
+      "id": "ringo-starr",
+      "name": "Ringo Starr",
+      "year": 1940,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète et acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Ringo Starr",
+        "url": "https://fr.wikipedia.org/wiki/Ringo_Starr"
+      },
+      "image": null
+    },
+    {
+      "id": "vittorio-de-sica",
+      "name": "Vittorio De Sica",
+      "year": 1901,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Réalisateur, metteur en scène et acteur italien.",
+      "source": {
+        "label": "Wikipédia : Vittorio De Sica",
+        "url": "https://fr.wikipedia.org/wiki/Vittorio_De_Sica"
+      },
+      "image": null
+    },
+    {
+      "id": "camillo-golgi",
+      "name": "Camillo Golgi",
+      "year": 1843,
+      "country": "it",
+      "domain": "sante",
+      "summary": "Médecin italien.",
+      "source": {
+        "label": "Wikipédia : Camillo Golgi",
+        "url": "https://fr.wikipedia.org/wiki/Camillo_Golgi"
+      },
+      "image": null
+    },
+    {
+      "id": "shelley-duvall",
+      "name": "Shelley Duvall",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Shelley Duvall",
+        "url": "https://fr.wikipedia.org/wiki/Shelley_Duvall"
+      },
+      "image": null
+    },
+    {
+      "id": "gyanendra-bir-bikram-shah-dev",
+      "name": "Gyanendra Bir Bikram Shah Dev",
+      "year": 1947,
+      "country": "np",
+      "domain": "politique",
+      "summary": "Roi du Népal.",
+      "source": {
+        "label": "Wikipédia : Gyanendra Bir Bikram Shah Dev",
+        "url": "https://fr.wikipedia.org/wiki/Gyanendra_Bir_Bikram_Shah_Dev"
+      },
+      "image": null
+    },
+    {
+      "id": "berenice-bejo",
+      "name": "Bérénice Bejo",
+      "year": 1976,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Actrice franco-argentine.",
+      "source": {
+        "label": "Wikipédia : Bérénice Bejo",
+        "url": "https://fr.wikipedia.org/wiki/B%C3%A9r%C3%A9nice_Bejo"
+      },
+      "image": null
+    },
+    {
+      "id": "michelle-kwan",
+      "name": "Michelle Kwan",
+      "year": 1980,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Patineuse artistique américaine.",
+      "source": {
+        "label": "Wikipédia : Michelle Kwan",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Kwan"
+      },
+      "image": null
+    },
+    {
+      "id": "mahendra-singh-dhoni",
+      "name": "Mahendra Singh Dhoni",
+      "year": 1981,
+      "country": "in",
+      "domain": "sport",
+      "summary": "Joueur de cricket indien.",
+      "source": {
+        "label": "Wikipédia : Mahendra Singh Dhoni",
+        "url": "https://fr.wikipedia.org/wiki/Mahendra_Singh_Dhoni"
+      },
+      "image": null
+    },
+    {
+      "id": "francisco-de-paula-rodrigues-alves",
+      "name": "Francisco de Paula Rodrigues Alves",
+      "year": 1848,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Homme politique brésilien.",
+      "source": {
+        "label": "Wikipédia : Francisco de Paula Rodrigues Alves",
+        "url": "https://fr.wikipedia.org/wiki/Francisco_de_Paula_Rodrigues_Alves"
+      },
+      "image": null
+    },
+    {
+      "id": "nuon-chea",
+      "name": "Nuon Chea",
+      "year": 1926,
+      "country": "kh",
+      "domain": "politique",
+      "summary": "Homme politique cambodgien et ancien chef du mouvement khmer rouge.",
+      "source": {
+        "label": "Wikipédia : Nuon Chea",
+        "url": "https://fr.wikipedia.org/wiki/Nuon_Chea"
+      },
+      "image": null
+    },
+    {
+      "id": "nettie-stevens",
+      "name": "Nettie Stevens",
+      "year": 1861,
+      "country": "us",
+      "domain": "science",
+      "summary": "Généticienne américaine.",
+      "source": {
+        "label": "Wikipédia : Nettie Stevens",
+        "url": "https://fr.wikipedia.org/wiki/Nettie_Stevens"
+      },
+      "image": null
+    },
+    {
+      "id": "alex-pereira",
+      "name": "Alex Pereira",
+      "year": 1987,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Pratiquant brésilien d'arts martiaux.",
+      "source": {
+        "label": "Wikipédia : Alex Pereira",
+        "url": "https://fr.wikipedia.org/wiki/Alex_Pereira"
+      },
+      "image": null
+    },
+    {
+      "id": "rakeysh-omprakash-mehra",
+      "name": "Rakeysh Omprakash Mehra",
+      "year": 1963,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Réalisateur indien.",
+      "source": {
+        "label": "Wikipédia : Rakeysh Omprakash Mehra",
+        "url": "https://fr.wikipedia.org/wiki/Rakeysh_Omprakash_Mehra"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": "1",
+  "month_day": "12-06",
+  "people": [
+    {
+      "id": "peter-handke",
+      "name": "Peter Handke",
+      "year": 1942,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Écrivain, auteur dramatique, scénariste, réalisateur et traducteur autrichien.",
+      "source": {
+        "label": "Wikipédia : Peter Handke",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Handke"
+      },
+      "image": null
+    },
+    {
+      "id": "frederic-bazille",
+      "name": "Frédéric Bazille",
+      "year": 1841,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre français.",
+      "source": {
+        "label": "Wikipédia : Frédéric Bazille",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Bazille"
+      },
+      "image": null
+    },
+    {
+      "id": "joe-hisaishi",
+      "name": "Joe Hisaishi",
+      "year": 1950,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Compositeur japonais.",
+      "source": {
+        "label": "Wikipédia : Joe Hisaishi",
+        "url": "https://fr.wikipedia.org/wiki/Joe_Hisaishi"
+      },
+      "image": null
+    },
+    {
+      "id": "satoru-iwata",
+      "name": "Satoru Iwata",
+      "year": 1959,
+      "country": "jp",
+      "domain": "macro",
+      "summary": "Producteur de jeu vidéo et chef d'entreprise japonais.",
+      "source": {
+        "label": "Wikipédia : Satoru Iwata",
+        "url": "https://fr.wikipedia.org/wiki/Satoru_Iwata"
+      },
+      "image": null
+    },
+    {
+      "id": "eve-curie",
+      "name": "Ève Curie",
+      "year": 1904,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Pianiste, femme de lettres, journaliste, conférencière, résistante et diplomate franco-américaine.",
+      "source": {
+        "label": "Wikipédia : Ève Curie",
+        "url": "https://fr.wikipedia.org/wiki/%C3%88ve_Curie"
+      },
+      "image": null
+    },
+    {
+      "id": "agnes-moorehead",
+      "name": "Agnes Moorehead",
+      "year": 1900,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Agnes Moorehead",
+        "url": "https://fr.wikipedia.org/wiki/Agnes_Moorehead"
+      },
+      "image": null
+    },
+    {
+      "id": "warren-hastings",
+      "name": "Warren Hastings",
+      "year": 1732,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Personnalité politique britannique.",
+      "source": {
+        "label": "Wikipédia : Warren Hastings",
+        "url": "https://fr.wikipedia.org/wiki/Warren_Hastings"
+      },
+      "image": null
+    },
+    {
+      "id": "judd-apatow",
+      "name": "Judd Apatow",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Judd Apatow",
+        "url": "https://fr.wikipedia.org/wiki/Judd_Apatow"
+      },
+      "image": null
+    },
+    {
+      "id": "kamal-joumblatt",
+      "name": "Kamal Joumblatt",
+      "year": 1917,
+      "country": "lb",
+      "domain": "politique",
+      "summary": "Homme politique libanais.",
+      "source": {
+        "label": "Wikipédia : Kamal Joumblatt",
+        "url": "https://fr.wikipedia.org/wiki/Kamal_Joumblatt"
+      },
+      "image": null
+    },
+    {
+      "id": "salif-keita",
+      "name": "Salif Keita",
+      "year": 1946,
+      "country": "ml",
+      "domain": "sport",
+      "summary": "Footballeur malien.",
+      "source": {
+        "label": "Wikipédia : Salif Keita (football, 1946)",
+        "url": "https://fr.wikipedia.org/wiki/Salif_Keita_(football,_1946)"
+      },
+      "image": null
+    },
+    {
+      "id": "sabrina-ionescu",
+      "name": "Sabrina Ionescu",
+      "year": 1997,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de basket-ball américaine.",
+      "source": {
+        "label": "Wikipédia : Sabrina Ionescu",
+        "url": "https://fr.wikipedia.org/wiki/Sabrina_Ionescu"
+      },
+      "image": null
+    }
+  ]
+}

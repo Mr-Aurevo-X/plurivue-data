@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-06",
+  "people": [
+    {
+      "id": "le-corbusier",
+      "name": "Le Corbusier",
+      "year": 1887,
+      "country": "ch",
+      "domain": "culture",
+      "summary": "Architecte, urbaniste, décorateur, peintre, sculpteur et homme de lettres franco-suisse.",
+      "source": {
+        "label": "Wikipédia : Le Corbusier",
+        "url": "https://fr.wikipedia.org/wiki/Le_Corbusier"
+      },
+      "image": null
+    },
+    {
+      "id": "hafez-el-assad",
+      "name": "Hafez el-Assad",
+      "year": 1930,
+      "country": "sy",
+      "domain": "politique",
+      "summary": "Homme d'État syrien.",
+      "source": {
+        "label": "Wikipédia : Hafez el-Assad",
+        "url": "https://fr.wikipedia.org/wiki/Hafez_el-Assad"
+      },
+      "image": null
+    },
+    {
+      "id": "thor-heyerdahl",
+      "name": "Thor Heyerdahl",
+      "year": 1914,
+      "country": "no",
+      "domain": "science",
+      "summary": "Anthropologue, archéologue et navigateur norvégien.",
+      "source": {
+        "label": "Wikipédia : Thor Heyerdahl",
+        "url": "https://fr.wikipedia.org/wiki/Thor_Heyerdahl"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-philippe-ier",
+      "name": "Louis-Philippe Ier",
+      "year": 1773,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Roi des Français de 1830 à 1848.",
+      "source": {
+        "label": "Wikipédia : Louis-Philippe Ier",
+        "url": "https://fr.wikipedia.org/wiki/Louis-Philippe_Ier"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-dedekind",
+      "name": "Richard Dedekind",
+      "year": 1831,
+      "country": "de",
+      "domain": "science",
+      "summary": "Mathématicien allemand.",
+      "source": {
+        "label": "Wikipédia : Richard Dedekind",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Dedekind"
+      },
+      "image": null
+    },
+    {
+      "id": "janet-gaynor",
+      "name": "Janet Gaynor",
+      "year": 1906,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Janet Gaynor",
+        "url": "https://fr.wikipedia.org/wiki/Janet_Gaynor"
+      },
+      "image": null
+    },
+    {
+      "id": "elisabeth-shue",
+      "name": "Elisabeth Shue",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Elisabeth Shue",
+        "url": "https://fr.wikipedia.org/wiki/Elisabeth_Shue"
+      },
+      "image": null
+    },
+    {
+      "id": "carole-lombard",
+      "name": "Carole Lombard",
+      "year": 1908,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Carole Lombard",
+        "url": "https://fr.wikipedia.org/wiki/Carole_Lombard"
+      },
+      "image": null
+    },
+    {
+      "id": "liu-yang",
+      "name": "Liu Yang",
+      "year": 1978,
+      "country": "cn",
+      "domain": "science",
+      "summary": "Astronaute chinoise.",
+      "source": {
+        "label": "Wikipédia : Liu Yang (astronaute)",
+        "url": "https://fr.wikipedia.org/wiki/Liu_Yang_(astronaute)"
+      },
+      "image": null
+    },
+    {
+      "id": "meghnad-saha",
+      "name": "Meghnad Saha",
+      "year": 1893,
+      "country": "in",
+      "domain": "science",
+      "summary": "Physicien indien.",
+      "source": {
+        "label": "Wikipédia : Meghnad Saha",
+        "url": "https://fr.wikipedia.org/wiki/Meghnad_Saha"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-christophe",
+      "name": "Henri Christophe",
+      "year": 1767,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Militaire, président de la République puis roi d'Haïti.",
+      "source": {
+        "label": "Wikipédia : Henri Christophe",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Christophe"
+      },
+      "image": null
+    },
+    {
+      "id": "vera-dushevina",
+      "name": "Vera Dushevina",
+      "year": 1986,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueuse de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Vera Dushevina",
+        "url": "https://fr.wikipedia.org/wiki/Vera_Dushevina"
+      },
+      "image": null
+    },
+    {
+      "id": "mohamed-kallon",
+      "name": "Mohamed Kallon",
+      "year": 1979,
+      "country": "sl",
+      "domain": "sport",
+      "summary": "Footballeur sierra-léonais.",
+      "source": {
+        "label": "Wikipédia : Mohamed Kallon",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Kallon"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-carlos-pace",
+      "name": "José Carlos Pace",
+      "year": 1944,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Pilote automobile brésilien.",
+      "source": {
+        "label": "Wikipédia : José Carlos Pace",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Carlos_Pace"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-frater",
+      "name": "Michael Frater",
+      "year": 1982,
+      "country": "jm",
+      "domain": "sport",
+      "summary": "Athlète jamaïcain.",
+      "source": {
+        "label": "Wikipédia : Michael Frater",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Frater"
+      },
+      "image": null
+    }
+  ]
+}

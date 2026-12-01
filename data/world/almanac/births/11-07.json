@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "11-07",
+  "people": [
+    {
+      "id": "marie-curie",
+      "name": "Marie Curie",
+      "year": 1867,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicienne et chimiste polono-française.",
+      "source": {
+        "label": "Wikipédia : Marie Curie",
+        "url": "https://fr.wikipedia.org/wiki/Marie_Curie"
+      },
+      "image": null
+    },
+    {
+      "id": "albert-camus",
+      "name": "Albert Camus",
+      "year": 1913,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Écrivain, philosophe et journaliste français.",
+      "source": {
+        "label": "Wikipédia : Albert Camus",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Camus"
+      },
+      "image": null
+    },
+    {
+      "id": "chandrashekhara-venkata-raman",
+      "name": "Chandrashekhara Venkata Râman",
+      "year": 1888,
+      "country": "in",
+      "domain": "science",
+      "summary": "Physicien indien.",
+      "source": {
+        "label": "Wikipédia : Chandrashekhara Venkata Râman",
+        "url": "https://fr.wikipedia.org/wiki/Chandrashekhara_Venkata_R%C3%A2man"
+      },
+      "image": null
+    },
+    {
+      "id": "konrad-lorenz",
+      "name": "Konrad Lorenz",
+      "year": 1903,
+      "country": "at",
+      "domain": "science",
+      "summary": "Biologiste et zoologiste autrichien.",
+      "source": {
+        "label": "Wikipédia : Konrad Lorenz",
+        "url": "https://fr.wikipedia.org/wiki/Konrad_Lorenz"
+      },
+      "image": null
+    },
+    {
+      "id": "joni-mitchell",
+      "name": "Joni Mitchell",
+      "year": 1943,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Musicienne et peintre canadienne.",
+      "source": {
+        "label": "Wikipédia : Joni Mitchell",
+        "url": "https://fr.wikipedia.org/wiki/Joni_Mitchell"
+      },
+      "image": null
+    },
+    {
+      "id": "aaron-nimzowitsch",
+      "name": "Aaron Nimzowitsch",
+      "year": 1886,
+      "country": "lv",
+      "domain": "sport",
+      "summary": "Joueur et théoricien du jeu d'échecs.",
+      "source": {
+        "label": "Wikipédia : Aaron Nimzowitsch",
+        "url": "https://fr.wikipedia.org/wiki/Aaron_Nimzowitsch"
+      },
+      "image": null
+    },
+    {
+      "id": "joan-sutherland",
+      "name": "Joan Sutherland",
+      "year": 1926,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Artiste lyrique australienne.",
+      "source": {
+        "label": "Wikipédia : Joan Sutherland",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Sutherland"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-spence",
+      "name": "Michael Spence",
+      "year": 1943,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Michael Spence (économiste)",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Spence_(%C3%A9conomiste)"
+      },
+      "image": null
+    },
+    {
+      "id": "dean-jagger",
+      "name": "Dean Jagger",
+      "year": 1903,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Dean Jagger",
+        "url": "https://fr.wikipedia.org/wiki/Dean_Jagger"
+      },
+      "image": null
+    },
+    {
+      "id": "kim-yoon-jin",
+      "name": "Kim Yoon-jin",
+      "year": 1973,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Actrice américano-sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Kim Yoon-jin",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Yoon-jin"
+      },
+      "image": null
+    },
+    {
+      "id": "helen-suzman",
+      "name": "Helen Suzman",
+      "year": 1917,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Femme politique sud-africaine, XXe et début du XXIe s.",
+      "source": {
+        "label": "Wikipédia : Helen Suzman",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Suzman"
+      },
+      "image": null
+    },
+    {
+      "id": "mark-philippoussis",
+      "name": "Mark Philippoussis",
+      "year": 1976,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de tennis australien.",
+      "source": {
+        "label": "Wikipédia : Mark Philippoussis",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Philippoussis"
+      },
+      "image": null
+    },
+    {
+      "id": "amybeth-mcnulty",
+      "name": "Amybeth McNulty",
+      "year": 2001,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Amybeth McNulty",
+        "url": "https://fr.wikipedia.org/wiki/Amybeth_McNulty"
+      },
+      "image": null
+    },
+    {
+      "id": "edwin-herbert-hall",
+      "name": "Edwin Herbert Hall",
+      "year": 1855,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Edwin Herbert Hall",
+        "url": "https://fr.wikipedia.org/wiki/Edwin_Herbert_Hall"
+      },
+      "image": null
+    },
+    {
+      "id": "geraldo-alckmin",
+      "name": "Geraldo Alckmin",
+      "year": 1952,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Médecin et homme politique brésilien.",
+      "source": {
+        "label": "Wikipédia : Geraldo Alckmin",
+        "url": "https://fr.wikipedia.org/wiki/Geraldo_Alckmin"
+      },
+      "image": null
+    }
+  ]
+}

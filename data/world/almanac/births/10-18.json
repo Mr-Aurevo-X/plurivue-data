@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "10-18",
+  "people": [
+    {
+      "id": "henri-bergson",
+      "name": "Henri Bergson",
+      "year": 1859,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Henri Bergson",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Bergson"
+      },
+      "image": null
+    },
+    {
+      "id": "martina-navratilova",
+      "name": "Martina Navrátilová",
+      "year": 1956,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Joueuse de tennis tchèque et américaine.",
+      "source": {
+        "label": "Wikipédia : Martina Navrátilová",
+        "url": "https://fr.wikipedia.org/wiki/Martina_Navr%C3%A1tilov%C3%A1"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-claude-van-damme",
+      "name": "Jean-Claude Van Damme",
+      "year": 1960,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Acteur de cinéma, réalisateur et producteur belge.",
+      "source": {
+        "label": "Wikipédia : Jean-Claude Van Damme",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Claude_Van_Damme"
+      },
+      "image": null
+    },
+    {
+      "id": "zohran-mamdani",
+      "name": "Zohran Mamdani",
+      "year": 1991,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, maire de New York depuis 2026.",
+      "source": {
+        "label": "Wikipédia : Zohran Mamdani",
+        "url": "https://fr.wikipedia.org/wiki/Zohran_Mamdani"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-elliott-trudeau",
+      "name": "Pierre Elliott Trudeau",
+      "year": 1919,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme d'État canadien.",
+      "source": {
+        "label": "Wikipédia : Pierre Elliott Trudeau",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Elliott_Trudeau"
+      },
+      "image": null
+    },
+    {
+      "id": "freida-pinto",
+      "name": "Freida Pinto",
+      "year": 1984,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Actrice indienne.",
+      "source": {
+        "label": "Wikipédia : Freida Pinto",
+        "url": "https://fr.wikipedia.org/wiki/Freida_Pinto"
+      },
+      "image": null
+    },
+    {
+      "id": "lindsey-vonn",
+      "name": "Lindsey Vonn",
+      "year": 1984,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Skieuse alpine américaine.",
+      "source": {
+        "label": "Wikipédia : Lindsey Vonn",
+        "url": "https://fr.wikipedia.org/wiki/Lindsey_Vonn"
+      },
+      "image": null
+    },
+    {
+      "id": "melina-mercouri",
+      "name": "Melina Mercouri",
+      "year": 1920,
+      "country": "gr",
+      "domain": "politique",
+      "summary": "Actrice, chanteuse et personnalité politique grecque.",
+      "source": {
+        "label": "Wikipédia : Melina Mercouri",
+        "url": "https://fr.wikipedia.org/wiki/Melina_Mercouri"
+      },
+      "image": null
+    },
+    {
+      "id": "howard-shore",
+      "name": "Howard Shore",
+      "year": 1946,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Compositeur canadien de musique de films.",
+      "source": {
+        "label": "Wikipédia : Howard Shore",
+        "url": "https://fr.wikipedia.org/wiki/Howard_Shore"
+      },
+      "image": null
+    },
+    {
+      "id": "brittney-griner",
+      "name": "Brittney Griner",
+      "year": 1990,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de basket-ball américaine.",
+      "source": {
+        "label": "Wikipédia : Brittney Griner",
+        "url": "https://fr.wikipedia.org/wiki/Brittney_Griner"
+      },
+      "image": null
+    },
+    {
+      "id": "kong-linghui",
+      "name": "Kong Linghui",
+      "year": 1975,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Joueur de tennis de table chinois.",
+      "source": {
+        "label": "Wikipédia : Kong Linghui",
+        "url": "https://fr.wikipedia.org/wiki/Kong_Linghui"
+      },
+      "image": null
+    },
+    {
+      "id": "ernesto-canto",
+      "name": "Ernesto Canto",
+      "year": 1959,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Athlète mexicain.",
+      "source": {
+        "label": "Wikipédia : Ernesto Canto",
+        "url": "https://fr.wikipedia.org/wiki/Ernesto_Canto"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-ohsawa",
+      "name": "Georges Ohsawa",
+      "year": 1893,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais.",
+      "source": {
+        "label": "Wikipédia : Georges Ohsawa",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Ohsawa"
+      },
+      "image": null
+    }
+  ]
+}

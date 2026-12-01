@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "08-24",
+  "people": [
+    {
+      "id": "jorge-luis-borges",
+      "name": "Jorge Luis Borges",
+      "year": 1899,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Écrivain argentin.",
+      "source": {
+        "label": "Wikipédia : Jorge Luis Borges",
+        "url": "https://fr.wikipedia.org/wiki/Jorge_Luis_Borges"
+      },
+      "image": null
+    },
+    {
+      "id": "paulo-coelho",
+      "name": "Paulo Coelho",
+      "year": 1947,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Écrivain brésilien.",
+      "source": {
+        "label": "Wikipédia : Paulo Coelho",
+        "url": "https://fr.wikipedia.org/wiki/Paulo_Coelho"
+      },
+      "image": null
+    },
+    {
+      "id": "rupert-grint",
+      "name": "Rupert Grint",
+      "year": 1988,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Rupert Grint",
+        "url": "https://fr.wikipedia.org/wiki/Rupert_Grint"
+      },
+      "image": null
+    },
+    {
+      "id": "fernand-braudel",
+      "name": "Fernand Braudel",
+      "year": 1902,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Historien français.",
+      "source": {
+        "label": "Wikipédia : Fernand Braudel",
+        "url": "https://fr.wikipedia.org/wiki/Fernand_Braudel"
+      },
+      "image": null
+    },
+    {
+      "id": "marlee-matlin",
+      "name": "Marlee Matlin",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Marlee Matlin",
+        "url": "https://fr.wikipedia.org/wiki/Marlee_Matlin"
+      },
+      "image": null
+    },
+    {
+      "id": "guillaume-ier",
+      "name": "Guillaume Ier",
+      "year": 1772,
+      "country": "nl",
+      "domain": "politique",
+      "summary": "Roi des Pays-Bas et grand-duc de Luxembourg de 1815 à 1840.",
+      "source": {
+        "label": "Wikipédia : Guillaume Ier (roi des Pays-Bas)",
+        "url": "https://fr.wikipedia.org/wiki/Guillaume_Ier_(roi_des_Pays-Bas)"
+      },
+      "image": null
+    },
+    {
+      "id": "ferhat-abbas",
+      "name": "Ferhat Abbas",
+      "year": 1899,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme politique algérien.",
+      "source": {
+        "label": "Wikipédia : Ferhat Abbas",
+        "url": "https://fr.wikipedia.org/wiki/Ferhat_Abbas"
+      },
+      "image": null
+    },
+    {
+      "id": "ahmadou-ahidjo",
+      "name": "Ahmadou Ahidjo",
+      "year": 1924,
+      "country": "cm",
+      "domain": "politique",
+      "summary": "Homme d'État camerounais.",
+      "source": {
+        "label": "Wikipédia : Ahmadou Ahidjo",
+        "url": "https://fr.wikipedia.org/wiki/Ahmadou_Ahidjo"
+      },
+      "image": null
+    },
+    {
+      "id": "harry-markowitz",
+      "name": "Harry Markowitz",
+      "year": 1927,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Harry Markowitz",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Markowitz"
+      },
+      "image": null
+    },
+    {
+      "id": "hideo-kojima",
+      "name": "Hideo Kojima",
+      "year": 1963,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Créateur japonais de jeux vidéo.",
+      "source": {
+        "label": "Wikipédia : Hideo Kojima",
+        "url": "https://fr.wikipedia.org/wiki/Hideo_Kojima"
+      },
+      "image": null
+    },
+    {
+      "id": "letizia-bonaparte",
+      "name": "Letizia Bonaparte",
+      "year": 1750,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Mère de Napoléon.",
+      "source": {
+        "label": "Wikipédia : Letizia Bonaparte",
+        "url": "https://fr.wikipedia.org/wiki/Letizia_Bonaparte"
+      },
+      "image": null
+    },
+    {
+      "id": "anna-fisher",
+      "name": "Anna Fisher",
+      "year": 1949,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste et astronaute américaine.",
+      "source": {
+        "label": "Wikipédia : Anna Fisher",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Fisher"
+      },
+      "image": null
+    },
+    {
+      "id": "alex-o-loughlin",
+      "name": "Alex O'Loughlin",
+      "year": 1976,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Alex O'Loughlin",
+        "url": "https://fr.wikipedia.org/wiki/Alex_O'Loughlin"
+      },
+      "image": null
+    },
+    {
+      "id": "jemerson",
+      "name": "Jemerson",
+      "year": 1992,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Jemerson",
+        "url": "https://fr.wikipedia.org/wiki/Jemerson"
+      },
+      "image": null
+    },
+    {
+      "id": "rene-levesque",
+      "name": "René Lévesque",
+      "year": 1922,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Journaliste et premier ministre du Québec de 1976 à 1985.",
+      "source": {
+        "label": "Wikipédia : René Lévesque",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_L%C3%A9vesque"
+      },
+      "image": null
+    }
+  ]
+}

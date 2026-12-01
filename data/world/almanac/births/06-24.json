@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-24",
+  "people": [
+    {
+      "id": "lionel-messi",
+      "name": "Lionel Messi",
+      "year": 1987,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Lionel Messi",
+        "url": "https://fr.wikipedia.org/wiki/Lionel_Messi"
+      },
+      "image": null
+    },
+    {
+      "id": "julia-kristeva",
+      "name": "Julia Kristeva",
+      "year": 1941,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Philosophe, universitaire et psychanalyste française.",
+      "source": {
+        "label": "Wikipédia : Julia Kristeva",
+        "url": "https://fr.wikipedia.org/wiki/Julia_Kristeva"
+      },
+      "image": null
+    },
+    {
+      "id": "ernesto-sabato",
+      "name": "Ernesto Sábato",
+      "year": 1911,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Écrivain argentin.",
+      "source": {
+        "label": "Wikipédia : Ernesto Sábato",
+        "url": "https://fr.wikipedia.org/wiki/Ernesto_S%C3%A1bato"
+      },
+      "image": null
+    },
+    {
+      "id": "fred-hoyle",
+      "name": "Fred Hoyle",
+      "year": 1915,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Astrophysicien britannique.",
+      "source": {
+        "label": "Wikipédia : Fred Hoyle",
+        "url": "https://fr.wikipedia.org/wiki/Fred_Hoyle"
+      },
+      "image": null
+    },
+    {
+      "id": "jan-matejko",
+      "name": "Jan Matejko",
+      "year": 1838,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Peintre polonais.",
+      "source": {
+        "label": "Wikipédia : Jan Matejko",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Matejko"
+      },
+      "image": null
+    },
+    {
+      "id": "horatio-herbert-kitchener",
+      "name": "Horatio Herbert Kitchener",
+      "year": 1850,
+      "country": "ie",
+      "domain": "politique",
+      "summary": "Militaire et homme politique britannique.",
+      "source": {
+        "label": "Wikipédia : Horatio Herbert Kitchener",
+        "url": "https://fr.wikipedia.org/wiki/Horatio_Herbert_Kitchener"
+      },
+      "image": null
+    },
+    {
+      "id": "jack-dempsey",
+      "name": "Jack Dempsey",
+      "year": 1895,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Boxeur américain.",
+      "source": {
+        "label": "Wikipédia : Jack Dempsey",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Dempsey"
+      },
+      "image": null
+    },
+    {
+      "id": "peter-weller",
+      "name": "Peter Weller",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Peter Weller",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Weller"
+      },
+      "image": null
+    },
+    {
+      "id": "nancy-allen",
+      "name": "Nancy Allen",
+      "year": 1950,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Nancy Allen",
+        "url": "https://fr.wikipedia.org/wiki/Nancy_Allen"
+      },
+      "image": null
+    },
+    {
+      "id": "robbie-mcewen",
+      "name": "Robbie McEwen",
+      "year": 1972,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Coureur cycliste australien.",
+      "source": {
+        "label": "Wikipédia : Robbie McEwen",
+        "url": "https://fr.wikipedia.org/wiki/Robbie_McEwen"
+      },
+      "image": null
+    },
+    {
+      "id": "juan-ignacio-molina",
+      "name": "Juan Ignacio Molina",
+      "year": 1740,
+      "country": "cl",
+      "domain": "science",
+      "summary": "Prêtre et naturaliste chilien.",
+      "source": {
+        "label": "Wikipédia : Juan Ignacio Molina",
+        "url": "https://fr.wikipedia.org/wiki/Juan_Ignacio_Molina"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-charest",
+      "name": "Jean Charest",
+      "year": 1958,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Avocat et homme politique canadien.",
+      "source": {
+        "label": "Wikipédia : Jean Charest",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Charest"
+      },
+      "image": null
+    },
+    {
+      "id": "natalia-chapochnikova",
+      "name": "Natalia Chapochnikova",
+      "year": 1961,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Gymnaste artistique soviétique.",
+      "source": {
+        "label": "Wikipédia : Natalia Chapochnikova",
+        "url": "https://fr.wikipedia.org/wiki/Natalia_Chapochnikova"
+      },
+      "image": null
+    },
+    {
+      "id": "boris-lagutin",
+      "name": "Boris Lagutin",
+      "year": 1938,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Boxeur soviétique.",
+      "source": {
+        "label": "Wikipédia : Boris Lagutin",
+        "url": "https://fr.wikipedia.org/wiki/Boris_Lagutin"
+      },
+      "image": null
+    },
+    {
+      "id": "petchtai-wongkamlao",
+      "name": "Petchtai Wongkamlao",
+      "year": 1965,
+      "country": "th",
+      "domain": "culture",
+      "summary": "Acteur comique.",
+      "source": {
+        "label": "Wikipédia : Petchtai Wongkamlao",
+        "url": "https://fr.wikipedia.org/wiki/Petchtai_Wongkamlao"
+      },
+      "image": null
+    }
+  ]
+}

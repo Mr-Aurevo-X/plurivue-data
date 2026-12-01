@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-01",
+  "people": [
+    {
+      "id": "marilyn-monroe",
+      "name": "Marilyn Monroe",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, mannequin et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Marilyn Monroe",
+        "url": "https://fr.wikipedia.org/wiki/Marilyn_Monroe"
+      },
+      "image": null
+    },
+    {
+      "id": "morgan-freeman",
+      "name": "Morgan Freeman",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur et producteur de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Morgan Freeman",
+        "url": "https://fr.wikipedia.org/wiki/Morgan_Freeman"
+      },
+      "image": null
+    },
+    {
+      "id": "tom-holland",
+      "name": "Tom Holland",
+      "year": 1996,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur anglais.",
+      "source": {
+        "label": "Wikipédia : Tom Holland (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Holland_(acteur)"
+      },
+      "image": null
+    },
+    {
+      "id": "ghil-ad-zuckermann",
+      "name": "Ghil'ad Zuckermann",
+      "year": 1971,
+      "country": "il",
+      "domain": "science",
+      "summary": "Linguiste et universitaire.",
+      "source": {
+        "label": "Wikipédia : Ghil'ad Zuckermann",
+        "url": "https://fr.wikipedia.org/wiki/Ghil'ad_Zuckermann"
+      },
+      "image": null
+    },
+    {
+      "id": "alanis-morissette",
+      "name": "Alanis Morissette",
+      "year": 1974,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Alanis Morissette",
+        "url": "https://fr.wikipedia.org/wiki/Alanis_Morissette"
+      },
+      "image": null
+    },
+    {
+      "id": "sadi-carnot",
+      "name": "Sadi Carnot",
+      "year": 1796,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien et ingénieur français.",
+      "source": {
+        "label": "Wikipédia : Sadi Carnot (physicien)",
+        "url": "https://fr.wikipedia.org/wiki/Sadi_Carnot_(physicien)"
+      },
+      "image": null
+    },
+    {
+      "id": "javier-hernandez",
+      "name": "Javier Hernández",
+      "year": 1988,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Footballeur mexicain.",
+      "source": {
+        "label": "Wikipédia : Javier Hernández (football, 1988)",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Hern%C3%A1ndez_(football,_1988)"
+      },
+      "image": null
+    },
+    {
+      "id": "justine-henin",
+      "name": "Justine Henin",
+      "year": 1982,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Justine Henin",
+        "url": "https://fr.wikipedia.org/wiki/Justine_Henin"
+      },
+      "image": null
+    },
+    {
+      "id": "sarah-wayne-callies",
+      "name": "Sarah Wayne Callies",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sarah Wayne Callies",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Wayne_Callies"
+      },
+      "image": null
+    },
+    {
+      "id": "colleen-mccullough",
+      "name": "Colleen McCullough",
+      "year": 1937,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Écrivaine australienne.",
+      "source": {
+        "label": "Wikipédia : Colleen McCullough",
+        "url": "https://fr.wikipedia.org/wiki/Colleen_McCullough"
+      },
+      "image": null
+    },
+    {
+      "id": "tirunesh-dibaba",
+      "name": "Tirunesh Dibaba",
+      "year": 1985,
+      "country": "et",
+      "domain": "sport",
+      "summary": "Athlète éthiopienne.",
+      "source": {
+        "label": "Wikipédia : Tirunesh Dibaba",
+        "url": "https://fr.wikipedia.org/wiki/Tirunesh_Dibaba"
+      },
+      "image": null
+    },
+    {
+      "id": "tadeusz-bor-komorowski",
+      "name": "Tadeusz Bór-Komorowski",
+      "year": 1895,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Officier, Royaume-Uni.",
+      "source": {
+        "label": "Wikipédia : Tadeusz Bór-Komorowski",
+        "url": "https://fr.wikipedia.org/wiki/Tadeusz_B%C3%B3r-Komorowski"
+      },
+      "image": null
+    },
+    {
+      "id": "dayana-mendoza",
+      "name": "Dayana Mendoza",
+      "year": 1986,
+      "country": "ve",
+      "domain": "culture",
+      "summary": "Mannequin vénézuélienne.",
+      "source": {
+        "label": "Wikipédia : Dayana Mendoza",
+        "url": "https://fr.wikipedia.org/wiki/Dayana_Mendoza"
+      },
+      "image": null
+    },
+    {
+      "id": "gueorgui-dobrovolski",
+      "name": "Gueorgui Dobrovolski",
+      "year": 1928,
+      "country": "su",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Gueorgui Dobrovolski",
+        "url": "https://fr.wikipedia.org/wiki/Gueorgui_Dobrovolski"
+      },
+      "image": null
+    },
+    {
+      "id": "larisa-lazutina",
+      "name": "Larisa Lazutina",
+      "year": 1965,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Fondeuse russe.",
+      "source": {
+        "label": "Wikipédia : Larisa Lazutina",
+        "url": "https://fr.wikipedia.org/wiki/Larisa_Lazutina"
+      },
+      "image": null
+    }
+  ]
+}

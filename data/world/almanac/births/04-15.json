@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "04-15",
+  "people": [
+    {
+      "id": "leonhard-euler",
+      "name": "Leonhard Euler",
+      "year": 1707,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Mathématicien, physicien, ingénieur et philosophe suisse.",
+      "source": {
+        "label": "Wikipédia : Leonhard Euler",
+        "url": "https://fr.wikipedia.org/wiki/Leonhard_Euler"
+      },
+      "image": null
+    },
+    {
+      "id": "kim-il-sung",
+      "name": "Kim Il-sung",
+      "year": 1912,
+      "country": "kp",
+      "domain": "politique",
+      "summary": "Fondateur et premier dirigeant suprême de la Corée du Nord de 1948 à 1994.",
+      "source": {
+        "label": "Wikipédia : Kim Il-sung",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Il-sung"
+      },
+      "image": null
+    },
+    {
+      "id": "emma-watson",
+      "name": "Emma Watson",
+      "year": 1990,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Actrice, mannequin et militante britannique.",
+      "source": {
+        "label": "Wikipédia : Emma Watson",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Watson"
+      },
+      "image": null
+    },
+    {
+      "id": "henry-james",
+      "name": "Henry James",
+      "year": 1843,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Henry James",
+        "url": "https://fr.wikipedia.org/wiki/Henry_James"
+      },
+      "image": null
+    },
+    {
+      "id": "emma-thompson",
+      "name": "Emma Thompson",
+      "year": 1959,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice, scénariste et productrice de cinéma britannique.",
+      "source": {
+        "label": "Wikipédia : Emma Thompson",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Thompson"
+      },
+      "image": null
+    },
+    {
+      "id": "claudia-cardinale",
+      "name": "Claudia Cardinale",
+      "year": 1938,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice franco-italienne.",
+      "source": {
+        "label": "Wikipédia : Claudia Cardinale",
+        "url": "https://fr.wikipedia.org/wiki/Claudia_Cardinale"
+      },
+      "image": null
+    },
+    {
+      "id": "seth-rogen",
+      "name": "Seth Rogen",
+      "year": 1982,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur et scénariste canadien.",
+      "source": {
+        "label": "Wikipédia : Seth Rogen",
+        "url": "https://fr.wikipedia.org/wiki/Seth_Rogen"
+      },
+      "image": null
+    },
+    {
+      "id": "bessie-smith",
+      "name": "Bessie Smith",
+      "year": 1894,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Bessie Smith",
+        "url": "https://fr.wikipedia.org/wiki/Bessie_Smith"
+      },
+      "image": null
+    },
+    {
+      "id": "soichi-noguchi",
+      "name": "Soichi Noguchi",
+      "year": 1965,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Astronaute japonais.",
+      "source": {
+        "label": "Wikipédia : Soichi Noguchi",
+        "url": "https://fr.wikipedia.org/wiki/Soichi_Noguchi"
+      },
+      "image": null
+    },
+    {
+      "id": "evelyn-ashford",
+      "name": "Evelyn Ashford",
+      "year": 1957,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américaine spécialiste du sprint.",
+      "source": {
+        "label": "Wikipédia : Evelyn Ashford",
+        "url": "https://fr.wikipedia.org/wiki/Evelyn_Ashford"
+      },
+      "image": null
+    },
+    {
+      "id": "dodi-al-fayed",
+      "name": "Dodi Al-Fayed",
+      "year": 1955,
+      "country": "eg",
+      "domain": "macro",
+      "summary": "Personnalité égyptienne.",
+      "source": {
+        "label": "Wikipédia : Dodi Al-Fayed",
+        "url": "https://fr.wikipedia.org/wiki/Dodi_Al-Fayed"
+      },
+      "image": null
+    },
+    {
+      "id": "ilia-kovaltchouk",
+      "name": "Ilia Kovaltchouk",
+      "year": 1983,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace russe.",
+      "source": {
+        "label": "Wikipédia : Ilia Kovaltchouk",
+        "url": "https://fr.wikipedia.org/wiki/Ilia_Kovaltchouk"
+      },
+      "image": null
+    },
+    {
+      "id": "denis-shapovalov",
+      "name": "Denis Shapovalov",
+      "year": 1999,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de tennis canadien.",
+      "source": {
+        "label": "Wikipédia : Denis Shapovalov (tennis)",
+        "url": "https://fr.wikipedia.org/wiki/Denis_Shapovalov_(tennis)"
+      },
+      "image": null
+    },
+    {
+      "id": "mikhail-kornienko",
+      "name": "Mikhaïl Kornienko",
+      "year": 1960,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute russe.",
+      "source": {
+        "label": "Wikipédia : Mikhaïl Kornienko",
+        "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Kornienko"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-scheidt",
+      "name": "Robert Scheidt",
+      "year": 1973,
+      "country": "br",
+      "domain": "societe",
+      "summary": "Skipper brésilien.",
+      "source": {
+        "label": "Wikipédia : Robert Scheidt",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Scheidt"
+      },
+      "image": null
+    }
+  ]
+}

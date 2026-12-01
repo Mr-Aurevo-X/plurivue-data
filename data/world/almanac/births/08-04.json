@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "08-04",
+  "people": [
+    {
+      "id": "barack-obama",
+      "name": "Barack Obama",
+      "year": 1961,
+      "country": "us",
+      "domain": "politique",
+      "summary": "44e président des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Barack Obama",
+        "url": "https://fr.wikipedia.org/wiki/Barack_Obama"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-armstrong",
+      "name": "Louis Armstrong",
+      "year": 1901,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et trompettiste de jazz américain.",
+      "source": {
+        "label": "Wikipédia : Louis Armstrong",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Armstrong"
+      },
+      "image": null
+    },
+    {
+      "id": "percy-bysshe-shelley",
+      "name": "Percy Bysshe Shelley",
+      "year": 1792,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Poète et dramaturge britannique.",
+      "source": {
+        "label": "Wikipédia : Percy Bysshe Shelley",
+        "url": "https://fr.wikipedia.org/wiki/Percy_Bysshe_Shelley"
+      },
+      "image": null
+    },
+    {
+      "id": "knut-hamsun",
+      "name": "Knut Hamsun",
+      "year": 1859,
+      "country": "no",
+      "domain": "culture",
+      "summary": "Écrivain norvégien.",
+      "source": {
+        "label": "Wikipédia : Knut Hamsun",
+        "url": "https://fr.wikipedia.org/wiki/Knut_Hamsun"
+      },
+      "image": null
+    },
+    {
+      "id": "meghan-markle",
+      "name": "Meghan Markle",
+      "year": 1981,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Actrice américaine, devenue membre de la famille royale britannique.",
+      "source": {
+        "label": "Wikipédia : Meghan Markle",
+        "url": "https://fr.wikipedia.org/wiki/Meghan_Markle"
+      },
+      "image": null
+    },
+    {
+      "id": "elizabeth-bowes-lyon",
+      "name": "Elizabeth Bowes-Lyon",
+      "year": 1900,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Reine consort du Royaume-Uni de 1936 à 1952 sous le règne de George VI, mère d'Élisabeth II.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Bowes-Lyon",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Bowes-Lyon"
+      },
+      "image": null
+    },
+    {
+      "id": "william-rowan-hamilton",
+      "name": "William Rowan Hamilton",
+      "year": 1805,
+      "country": "ie",
+      "domain": "science",
+      "summary": "Mathématicien, physicien et astronome irlandais.",
+      "source": {
+        "label": "Wikipédia : William Rowan Hamilton",
+        "url": "https://fr.wikipedia.org/wiki/William_Rowan_Hamilton"
+      },
+      "image": null
+    },
+    {
+      "id": "ali-al-sistani",
+      "name": "Ali al-Sistani",
+      "year": 1930,
+      "country": "ir",
+      "domain": "societe",
+      "summary": "Ayatollah irako-iranien.",
+      "source": {
+        "label": "Wikipédia : Ali al-Sistani",
+        "url": "https://fr.wikipedia.org/wiki/Ali_al-Sistani"
+      },
+      "image": null
+    },
+    {
+      "id": "max-cavalera",
+      "name": "Max Cavalera",
+      "year": 1969,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Musicien brésilien.",
+      "source": {
+        "label": "Wikipédia : Max Cavalera",
+        "url": "https://fr.wikipedia.org/wiki/Max_Cavalera"
+      },
+      "image": null
+    },
+    {
+      "id": "david-lange",
+      "name": "David Lange",
+      "year": 1942,
+      "country": "nz",
+      "domain": "politique",
+      "summary": "Homme d'État néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : David Lange",
+        "url": "https://fr.wikipedia.org/wiki/David_Lange"
+      },
+      "image": null
+    },
+    {
+      "id": "jackson-porozo",
+      "name": "Jackson Porozo",
+      "year": 2000,
+      "country": "ec",
+      "domain": "sport",
+      "summary": "Footballeur équatorien.",
+      "source": {
+        "label": "Wikipédia : Jackson Porozo",
+        "url": "https://fr.wikipedia.org/wiki/Jackson_Porozo"
+      },
+      "image": null
+    },
+    {
+      "id": "domingo-santa-maria",
+      "name": "Domingo Santa María",
+      "year": 1825,
+      "country": "cl",
+      "domain": "politique",
+      "summary": "Homme politique chilien.",
+      "source": {
+        "label": "Wikipédia : Domingo Santa María",
+        "url": "https://fr.wikipedia.org/wiki/Domingo_Santa_Mar%C3%ADa"
+      },
+      "image": null
+    },
+    {
+      "id": "nathaniel-buzolic",
+      "name": "Nathaniel Buzolic",
+      "year": 1983,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Nathaniel Buzolic",
+        "url": "https://fr.wikipedia.org/wiki/Nathaniel_Buzolic"
+      },
+      "image": null
+    },
+    {
+      "id": "daniel-bautista",
+      "name": "Daniel Bautista",
+      "year": 1952,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Athlète mexicain.",
+      "source": {
+        "label": "Wikipédia : Daniel Bautista",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Bautista"
+      },
+      "image": null
+    }
+  ]
+}

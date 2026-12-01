@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-16",
+  "people": [
+    {
+      "id": "octave-mirbeau",
+      "name": "Octave Mirbeau",
+      "year": 1848,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Romancier, essayiste et dramaturge, journaliste et critique d'art français.",
+      "source": {
+        "label": "Wikipédia : Octave Mirbeau",
+        "url": "https://fr.wikipedia.org/wiki/Octave_Mirbeau"
+      },
+      "image": null
+    },
+    {
+      "id": "kim-jong-il",
+      "name": "Kim Jong-il",
+      "year": 1941,
+      "country": "kp",
+      "domain": "politique",
+      "summary": "Dirigeant suprême de la Corée du Nord de 1994 à 2011.",
+      "source": {
+        "label": "Wikipédia : Kim Jong-il",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Jong-il"
+      },
+      "image": null
+    },
+    {
+      "id": "ernst-haeckel",
+      "name": "Ernst Haeckel",
+      "year": 1834,
+      "country": "de",
+      "domain": "science",
+      "summary": "Biologiste, zoologiste, philosophe et artiste allemand.",
+      "source": {
+        "label": "Wikipédia : Ernst Haeckel",
+        "url": "https://fr.wikipedia.org/wiki/Ernst_Haeckel"
+      },
+      "image": null
+    },
+    {
+      "id": "elizabeth-olsen",
+      "name": "Elizabeth Olsen",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Olsen",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Olsen"
+      },
+      "image": null
+    },
+    {
+      "id": "diego-godin",
+      "name": "Diego Godín",
+      "year": 1986,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Diego Godín",
+        "url": "https://fr.wikipedia.org/wiki/Diego_God%C3%ADn"
+      },
+      "image": null
+    },
+    {
+      "id": "john-mcenroe",
+      "name": "John McEnroe",
+      "year": 1959,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de tennis américain.",
+      "source": {
+        "label": "Wikipédia : John McEnroe",
+        "url": "https://fr.wikipedia.org/wiki/John_McEnroe"
+      },
+      "image": null
+    },
+    {
+      "id": "the-weeknd",
+      "name": "The Weeknd",
+      "year": 1990,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur et auteur-compositeur canadien.",
+      "source": {
+        "label": "Wikipédia : The Weeknd",
+        "url": "https://fr.wikipedia.org/wiki/The_Weeknd"
+      },
+      "image": null
+    },
+    {
+      "id": "henry-adams",
+      "name": "Henry Adams",
+      "year": 1838,
+      "country": "us",
+      "domain": "science",
+      "summary": "Historien américain.",
+      "source": {
+        "label": "Wikipédia : Henry Adams (historien)",
+        "url": "https://fr.wikipedia.org/wiki/Henry_Adams_(historien)"
+      },
+      "image": null
+    },
+    {
+      "id": "bebeto",
+      "name": "Bebeto",
+      "year": 1964,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Bebeto",
+        "url": "https://fr.wikipedia.org/wiki/Bebeto"
+      },
+      "image": null
+    },
+    {
+      "id": "iain-banks",
+      "name": "Iain Banks",
+      "year": 1954,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur de romans de science-fiction et de littérature d'épouvante.",
+      "source": {
+        "label": "Wikipédia : Iain Banks",
+        "url": "https://fr.wikipedia.org/wiki/Iain_Banks"
+      },
+      "image": null
+    },
+    {
+      "id": "cathy-freeman",
+      "name": "Cathy Freeman",
+      "year": 1973,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Athlète australienne.",
+      "source": {
+        "label": "Wikipédia : Cathy Freeman",
+        "url": "https://fr.wikipedia.org/wiki/Cathy_Freeman"
+      },
+      "image": null
+    },
+    {
+      "id": "valerie-trierweiler",
+      "name": "Valérie Trierweiler",
+      "year": 1965,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Journaliste française.",
+      "source": {
+        "label": "Wikipédia : Valérie Trierweiler",
+        "url": "https://fr.wikipedia.org/wiki/Val%C3%A9rie_Trierweiler"
+      },
+      "image": null
+    },
+    {
+      "id": "ahmad-tejan-kabbah",
+      "name": "Ahmad Tejan Kabbah",
+      "year": 1932,
+      "country": "sl",
+      "domain": "politique",
+      "summary": "Homme d'État sierra-léonais, président de la République de 1996 à 2007.",
+      "source": {
+        "label": "Wikipédia : Ahmad Tejan Kabbah",
+        "url": "https://fr.wikipedia.org/wiki/Ahmad_Tejan_Kabbah"
+      },
+      "image": null
+    },
+    {
+      "id": "amine-gouiri",
+      "name": "Amine Gouiri",
+      "year": 2000,
+      "country": "dz",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Amine Gouiri",
+        "url": "https://fr.wikipedia.org/wiki/Amine_Gouiri"
+      },
+      "image": null
+    },
+    {
+      "id": "aharon-appelfeld",
+      "name": "Aharon Appelfeld",
+      "year": 1932,
+      "country": "il",
+      "domain": "culture",
+      "summary": "Écrivain israélien.",
+      "source": {
+        "label": "Wikipédia : Aharon Appelfeld",
+        "url": "https://fr.wikipedia.org/wiki/Aharon_Appelfeld"
+      },
+      "image": null
+    }
+  ]
+}

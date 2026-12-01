@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "07-25",
+  "people": [
+    {
+      "id": "rosalind-franklin",
+      "name": "Rosalind Franklin",
+      "year": 1920,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Biologiste moléculaire britannique.",
+      "source": {
+        "label": "Wikipédia : Rosalind Franklin",
+        "url": "https://fr.wikipedia.org/wiki/Rosalind_Franklin"
+      },
+      "image": null
+    },
+    {
+      "id": "elias-canetti",
+      "name": "Elias Canetti",
+      "year": 1905,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique germanophone.",
+      "source": {
+        "label": "Wikipédia : Elias Canetti",
+        "url": "https://fr.wikipedia.org/wiki/Elias_Canetti"
+      },
+      "image": null
+    },
+    {
+      "id": "matt-leblanc",
+      "name": "Matt LeBlanc",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Matt LeBlanc",
+        "url": "https://fr.wikipedia.org/wiki/Matt_LeBlanc"
+      },
+      "image": null
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "year": 1986,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Hulk (football)",
+        "url": "https://fr.wikipedia.org/wiki/Hulk_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "paulinho",
+      "name": "Paulinho",
+      "year": 1988,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Paulinho",
+        "url": "https://fr.wikipedia.org/wiki/Paulinho"
+      },
+      "image": null
+    },
+    {
+      "id": "walter-brennan",
+      "name": "Walter Brennan",
+      "year": 1894,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Walter Brennan",
+        "url": "https://fr.wikipedia.org/wiki/Walter_Brennan"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-applebaum",
+      "name": "Anne Applebaum",
+      "year": 1964,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste et écrivain américano-polonaise.",
+      "source": {
+        "label": "Wikipédia : Anne Applebaum",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Applebaum"
+      },
+      "image": null
+    },
+    {
+      "id": "elisabeth-en-baviere",
+      "name": "Élisabeth en Bavière",
+      "year": 1876,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Reine consort des Belges.",
+      "source": {
+        "label": "Wikipédia : Élisabeth en Bavière (1876-1965)",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_en_Bavi%C3%A8re_(1876-1965)"
+      },
+      "image": null
+    },
+    {
+      "id": "glenn-murcutt",
+      "name": "Glenn Murcutt",
+      "year": 1936,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Architecte australien.",
+      "source": {
+        "label": "Wikipédia : Glenn Murcutt",
+        "url": "https://fr.wikipedia.org/wiki/Glenn_Murcutt"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-zidi",
+      "name": "Claude Zidi",
+      "year": 1934,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Claude Zidi",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Zidi"
+      },
+      "image": null
+    },
+    {
+      "id": "raoul-ruiz",
+      "name": "Raoul Ruiz",
+      "year": 1941,
+      "country": "cl",
+      "domain": "culture",
+      "summary": "Cinéaste franco-chilien.",
+      "source": {
+        "label": "Wikipédia : Raoul Ruiz",
+        "url": "https://fr.wikipedia.org/wiki/Raoul_Ruiz"
+      },
+      "image": null
+    },
+    {
+      "id": "alperen-sengun",
+      "name": "Alperen Şengün",
+      "year": 2002,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball turc.",
+      "source": {
+        "label": "Wikipédia : Alperen Şengün",
+        "url": "https://fr.wikipedia.org/wiki/Alperen_%C5%9Eeng%C3%BCn"
+      },
+      "image": null
+    },
+    {
+      "id": "john-peers",
+      "name": "John Peers",
+      "year": 1988,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de tennis australien.",
+      "source": {
+        "label": "Wikipédia : John Peers",
+        "url": "https://fr.wikipedia.org/wiki/John_Peers"
+      },
+      "image": null
+    },
+    {
+      "id": "ievgueni-nabokov",
+      "name": "Ievgueni Nabokov",
+      "year": 1975,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur russe de hockey sur glace.",
+      "source": {
+        "label": "Wikipédia : Ievgueni Nabokov",
+        "url": "https://fr.wikipedia.org/wiki/Ievgueni_Nabokov"
+      },
+      "image": null
+    }
+  ]
+}

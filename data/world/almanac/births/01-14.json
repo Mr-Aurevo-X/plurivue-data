@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-14",
+  "people": [
+    {
+      "id": "albert-schweitzer",
+      "name": "Albert Schweitzer",
+      "year": 1875,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Théologien, philosophe, organiste et médecin alsacien.",
+      "source": {
+        "label": "Wikipédia : Albert Schweitzer",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Schweitzer"
+      },
+      "image": null
+    },
+    {
+      "id": "yukio-mishima",
+      "name": "Yukio Mishima",
+      "year": 1925,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais.",
+      "source": {
+        "label": "Wikipédia : Yukio Mishima",
+        "url": "https://fr.wikipedia.org/wiki/Yukio_Mishima"
+      },
+      "image": null
+    },
+    {
+      "id": "jason-bateman",
+      "name": "Jason Bateman",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jason Bateman",
+        "url": "https://fr.wikipedia.org/wiki/Jason_Bateman"
+      },
+      "image": null
+    },
+    {
+      "id": "giulio-andreotti",
+      "name": "Giulio Andreotti",
+      "year": 1919,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Journaliste, écrivain et homme d'État italien.",
+      "source": {
+        "label": "Wikipédia : Giulio Andreotti",
+        "url": "https://fr.wikipedia.org/wiki/Giulio_Andreotti"
+      },
+      "image": null
+    },
+    {
+      "id": "mehmed-vi",
+      "name": "Mehmed VI",
+      "year": 1861,
+      "country": "tr",
+      "domain": "politique",
+      "summary": "Sultan ottoman et calife de 1918 à 1922.",
+      "source": {
+        "label": "Wikipédia : Mehmed VI",
+        "url": "https://fr.wikipedia.org/wiki/Mehmed_VI"
+      },
+      "image": null
+    },
+    {
+      "id": "berthe-morisot",
+      "name": "Berthe Morisot",
+      "year": 1841,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Artiste peintre française.",
+      "source": {
+        "label": "Wikipédia : Berthe Morisot",
+        "url": "https://fr.wikipedia.org/wiki/Berthe_Morisot"
+      },
+      "image": null
+    },
+    {
+      "id": "faye-dunaway",
+      "name": "Faye Dunaway",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Faye Dunaway",
+        "url": "https://fr.wikipedia.org/wiki/Faye_Dunaway"
+      },
+      "image": null
+    },
+    {
+      "id": "ralph-steinman",
+      "name": "Ralph Steinman",
+      "year": 1943,
+      "country": "us",
+      "domain": "sante",
+      "summary": "Scientifique américain lauréat du prix Nobel de médecine.",
+      "source": {
+        "label": "Wikipédia : Ralph Steinman",
+        "url": "https://fr.wikipedia.org/wiki/Ralph_Steinman"
+      },
+      "image": null
+    },
+    {
+      "id": "emily-watson",
+      "name": "Emily Watson",
+      "year": 1967,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Emily Watson",
+        "url": "https://fr.wikipedia.org/wiki/Emily_Watson"
+      },
+      "image": null
+    },
+    {
+      "id": "mahasweta-devi",
+      "name": "Mahasweta Devi",
+      "year": 1926,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Écrivaine indienne.",
+      "source": {
+        "label": "Wikipédia : Mahasweta Devi",
+        "url": "https://fr.wikipedia.org/wiki/Mahasweta_Devi"
+      },
+      "image": null
+    },
+    {
+      "id": "valeri-kharlamov",
+      "name": "Valeri Kharlamov",
+      "year": 1948,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace russe.",
+      "source": {
+        "label": "Wikipédia : Valeri Kharlamov",
+        "url": "https://fr.wikipedia.org/wiki/Valeri_Kharlamov"
+      },
+      "image": null
+    },
+    {
+      "id": "narain-karthikeyan",
+      "name": "Narain Karthikeyan",
+      "year": 1977,
+      "country": "in",
+      "domain": "sport",
+      "summary": "Pilote automobile.",
+      "source": {
+        "label": "Wikipédia : Narain Karthikeyan",
+        "url": "https://fr.wikipedia.org/wiki/Narain_Karthikeyan"
+      },
+      "image": null
+    },
+    {
+      "id": "nakamikado",
+      "name": "Nakamikado",
+      "year": 1702,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Empereur du Japon de 1709 à 1735.",
+      "source": {
+        "label": "Wikipédia : Nakamikado",
+        "url": "https://fr.wikipedia.org/wiki/Nakamikado"
+      },
+      "image": null
+    },
+    {
+      "id": "mauricio-soler",
+      "name": "Mauricio Soler",
+      "year": 1983,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Coureur cycliste colombien.",
+      "source": {
+        "label": "Wikipédia : Mauricio Soler",
+        "url": "https://fr.wikipedia.org/wiki/Mauricio_Soler"
+      },
+      "image": null
+    },
+    {
+      "id": "lioudmila-khvedossiouk-pinaieva",
+      "name": "Lioudmila Khvedossiouk-Pinaïeva",
+      "year": 1936,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Kayakiste soviétique.",
+      "source": {
+        "label": "Wikipédia : Lioudmila Khvedossiouk-Pinaïeva",
+        "url": "https://fr.wikipedia.org/wiki/Lioudmila_Khvedossiouk-Pina%C3%AFeva"
+      },
+      "image": null
+    }
+  ]
+}

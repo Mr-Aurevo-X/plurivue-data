@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "11-25",
+  "people": [
+    {
+      "id": "jean-xxiii",
+      "name": "Jean XXIII",
+      "year": 1881,
+      "country": "it",
+      "domain": "societe",
+      "summary": "261e pape de l'Église catholique, de 1958 à 1963.",
+      "source": {
+        "label": "Wikipédia : Jean XXIII",
+        "url": "https://fr.wikipedia.org/wiki/Jean_XXIII"
+      },
+      "image": null
+    },
+    {
+      "id": "augusto-pinochet",
+      "name": "Augusto Pinochet",
+      "year": 1915,
+      "country": "cl",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État chilien.",
+      "source": {
+        "label": "Wikipédia : Augusto Pinochet",
+        "url": "https://fr.wikipedia.org/wiki/Augusto_Pinochet"
+      },
+      "image": null
+    },
+    {
+      "id": "andrew-carnegie",
+      "name": "Andrew Carnegie",
+      "year": 1835,
+      "country": "gb",
+      "domain": "macro",
+      "summary": "Industriel et philanthrope britannique naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Andrew Carnegie",
+        "url": "https://fr.wikipedia.org/wiki/Andrew_Carnegie"
+      },
+      "image": null
+    },
+    {
+      "id": "carl-benz",
+      "name": "Carl Benz",
+      "year": 1844,
+      "country": "de",
+      "domain": "science",
+      "summary": "Inventeur allemand, pionnier de l'automobile.",
+      "source": {
+        "label": "Wikipédia : Carl Benz",
+        "url": "https://fr.wikipedia.org/wiki/Carl_Benz"
+      },
+      "image": null
+    },
+    {
+      "id": "christina-applegate",
+      "name": "Christina Applegate",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Christina Applegate",
+        "url": "https://fr.wikipedia.org/wiki/Christina_Applegate"
+      },
+      "image": null
+    },
+    {
+      "id": "ludvik-svoboda",
+      "name": "Ludvík Svoboda",
+      "year": 1895,
+      "country": "cz",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État tchécoslovaque.",
+      "source": {
+        "label": "Wikipédia : Ludvík Svoboda",
+        "url": "https://fr.wikipedia.org/wiki/Ludv%C3%ADk_Svoboda"
+      },
+      "image": null
+    },
+    {
+      "id": "poul-anderson",
+      "name": "Poul Anderson",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Poul Anderson",
+        "url": "https://fr.wikipedia.org/wiki/Poul_Anderson"
+      },
+      "image": null
+    },
+    {
+      "id": "amy-grant",
+      "name": "Amy Grant",
+      "year": 1960,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Amy Grant",
+        "url": "https://fr.wikipedia.org/wiki/Amy_Grant"
+      },
+      "image": null
+    },
+    {
+      "id": "jill-hennessy",
+      "name": "Jill Hennessy",
+      "year": 1968,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Jill Hennessy",
+        "url": "https://fr.wikipedia.org/wiki/Jill_Hennessy"
+      },
+      "image": null
+    },
+    {
+      "id": "guillermo-canas",
+      "name": "Guillermo Cañas",
+      "year": 1977,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Joueur de tennis argentin.",
+      "source": {
+        "label": "Wikipédia : Guillermo Cañas",
+        "url": "https://fr.wikipedia.org/wiki/Guillermo_Ca%C3%B1as"
+      },
+      "image": null
+    },
+    {
+      "id": "riaz-ahmed-gohar-shahi",
+      "name": "Riaz Ahmed Gohar Shahi",
+      "year": 1941,
+      "country": "pk",
+      "domain": "culture",
+      "summary": "Soufi pakistanais.",
+      "source": {
+        "label": "Wikipédia : Riaz Ahmed Gohar Shahi",
+        "url": "https://fr.wikipedia.org/wiki/Riaz_Ahmed_Gohar_Shahi"
+      },
+      "image": null
+    },
+    {
+      "id": "anthony-nesty",
+      "name": "Anthony Nesty",
+      "year": 1967,
+      "country": "sr",
+      "domain": "sport",
+      "summary": "Nageur de Suriname.",
+      "source": {
+        "label": "Wikipédia : Anthony Nesty",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Nesty"
+      },
+      "image": null
+    },
+    {
+      "id": "aleen-bailey",
+      "name": "Aleen Bailey",
+      "year": 1980,
+      "country": "jm",
+      "domain": "sport",
+      "summary": "Sprinteuse jamaïcaine.",
+      "source": {
+        "label": "Wikipédia : Aleen Bailey",
+        "url": "https://fr.wikipedia.org/wiki/Aleen_Bailey"
+      },
+      "image": null
+    },
+    {
+      "id": "noboru-terada",
+      "name": "Noboru Terada",
+      "year": 1917,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Nageur japonais.",
+      "source": {
+        "label": "Wikipédia : Noboru Terada",
+        "url": "https://fr.wikipedia.org/wiki/Noboru_Terada"
+      },
+      "image": null
+    },
+    {
+      "id": "mukhriz-mahathir",
+      "name": "Mukhriz Mahathir",
+      "year": 1964,
+      "country": "my",
+      "domain": "politique",
+      "summary": "Homme politique malaisien.",
+      "source": {
+        "label": "Wikipédia : Mukhriz Mahathir",
+        "url": "https://fr.wikipedia.org/wiki/Mukhriz_Mahathir"
+      },
+      "image": null
+    }
+  ]
+}

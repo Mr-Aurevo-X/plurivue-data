@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-10",
+  "people": [
+    {
+      "id": "emily-dickinson",
+      "name": "Emily Dickinson",
+      "year": 1830,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Poétesse américaine.",
+      "source": {
+        "label": "Wikipédia : Emily Dickinson",
+        "url": "https://fr.wikipedia.org/wiki/Emily_Dickinson"
+      },
+      "image": null
+    },
+    {
+      "id": "ada-lovelace",
+      "name": "Ada Lovelace",
+      "year": 1815,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Mathématicienne britannique.",
+      "source": {
+        "label": "Wikipédia : Ada Lovelace",
+        "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-clarke-duncan",
+      "name": "Michael Clarke Duncan",
+      "year": 1957,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Clarke Duncan",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Clarke_Duncan"
+      },
+      "image": null
+    },
+    {
+      "id": "gonzalo-higuain",
+      "name": "Gonzalo Higuaín",
+      "year": 1987,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Gonzalo Higuaín",
+        "url": "https://fr.wikipedia.org/wiki/Gonzalo_Higua%C3%ADn"
+      },
+      "image": null
+    },
+    {
+      "id": "clarice-lispector",
+      "name": "Clarice Lispector",
+      "year": 1920,
+      "country": "br",
+      "domain": "societe",
+      "summary": "Écrivaine, poète et journaliste ukraino-brésilienne.",
+      "source": {
+        "label": "Wikipédia : Clarice Lispector",
+        "url": "https://fr.wikipedia.org/wiki/Clarice_Lispector"
+      },
+      "image": null
+    },
+    {
+      "id": "jigoro-kano",
+      "name": "Jigorō Kanō",
+      "year": 1860,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Créateur du judo.",
+      "source": {
+        "label": "Wikipédia : Jigorō Kanō",
+        "url": "https://fr.wikipedia.org/wiki/Jigor%C5%8D_Kan%C5%8D"
+      },
+      "image": null
+    },
+    {
+      "id": "cornelia-funke",
+      "name": "Cornelia Funke",
+      "year": 1958,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Romancière et illustratrice allemande pour la jeunesse.",
+      "source": {
+        "label": "Wikipédia : Cornelia Funke",
+        "url": "https://fr.wikipedia.org/wiki/Cornelia_Funke"
+      },
+      "image": null
+    },
+    {
+      "id": "antonin-novotny",
+      "name": "Antonín Novotný",
+      "year": 1904,
+      "country": "cz",
+      "domain": "politique",
+      "summary": "Homme d'État tchécoslovaque.",
+      "source": {
+        "label": "Wikipédia : Antonín Novotný",
+        "url": "https://fr.wikipedia.org/wiki/Anton%C3%ADn_Novotn%C3%BD"
+      },
+      "image": null
+    },
+    {
+      "id": "dorothy-lamour",
+      "name": "Dorothy Lamour",
+      "year": 1914,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Dorothy Lamour",
+        "url": "https://fr.wikipedia.org/wiki/Dorothy_Lamour"
+      },
+      "image": null
+    },
+    {
+      "id": "george-kearsley-shaw",
+      "name": "George Kearsley Shaw",
+      "year": 1751,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Botaniste et zoologiste britannique.",
+      "source": {
+        "label": "Wikipédia : George Kearsley Shaw",
+        "url": "https://fr.wikipedia.org/wiki/George_Kearsley_Shaw"
+      },
+      "image": null
+    },
+    {
+      "id": "kyu-sakamoto",
+      "name": "Kyū Sakamoto",
+      "year": 1941,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteur et acteur japonais.",
+      "source": {
+        "label": "Wikipédia : Kyū Sakamoto",
+        "url": "https://fr.wikipedia.org/wiki/Ky%C5%AB_Sakamoto"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-manley",
+      "name": "Michael Manley",
+      "year": 1924,
+      "country": "jm",
+      "domain": "politique",
+      "summary": "Homme politique jamaïcain.",
+      "source": {
+        "label": "Wikipédia : Michael Manley",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Manley"
+      },
+      "image": null
+    },
+    {
+      "id": "mario-evaristo",
+      "name": "Mario Evaristo",
+      "year": 1908,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Mario Evaristo",
+        "url": "https://fr.wikipedia.org/wiki/Mario_Evaristo"
+      },
+      "image": null
+    },
+    {
+      "id": "anatoli-tarassov",
+      "name": "Anatoli Tarassov",
+      "year": 1918,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Entraîneur de hockey russe.",
+      "source": {
+        "label": "Wikipédia : Anatoli Tarassov",
+        "url": "https://fr.wikipedia.org/wiki/Anatoli_Tarassov"
+      },
+      "image": null
+    },
+    {
+      "id": "fabio-rochemback",
+      "name": "Fábio Rochemback",
+      "year": 1981,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Joueur de football brésilien.",
+      "source": {
+        "label": "Wikipédia : Fábio Rochemback",
+        "url": "https://fr.wikipedia.org/wiki/F%C3%A1bio_Rochemback"
+      },
+      "image": null
+    }
+  ]
+}

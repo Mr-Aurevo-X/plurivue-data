@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-08",
+  "people": [
+    {
+      "id": "elvis-presley",
+      "name": "Elvis Presley",
+      "year": 1935,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Elvis Presley",
+        "url": "https://fr.wikipedia.org/wiki/Elvis_Presley"
+      },
+      "image": null
+    },
+    {
+      "id": "stephen-hawking",
+      "name": "Stephen Hawking",
+      "year": 1942,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien théoricien et cosmologiste britannique.",
+      "source": {
+        "label": "Wikipédia : Stephen Hawking",
+        "url": "https://fr.wikipedia.org/wiki/Stephen_Hawking"
+      },
+      "image": null
+    },
+    {
+      "id": "kim-jong-un",
+      "name": "Kim Jong-un",
+      "year": 1984,
+      "country": "kp",
+      "domain": "politique",
+      "summary": "Dirigeant suprême de la Corée du Nord depuis 2011.",
+      "source": {
+        "label": "Wikipédia : Kim Jong-un",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Jong-un"
+      },
+      "image": null
+    },
+    {
+      "id": "jun-ichiro-koizumi",
+      "name": "Jun'ichirō Koizumi",
+      "year": 1942,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Premier ministre du Japon de 2001 à 2006.",
+      "source": {
+        "label": "Wikipédia : Jun'ichirō Koizumi",
+        "url": "https://fr.wikipedia.org/wiki/Jun'ichir%C5%8D_Koizumi"
+      },
+      "image": null
+    },
+    {
+      "id": "emily-greene-balch",
+      "name": "Emily Greene Balch",
+      "year": 1867,
+      "country": "us",
+      "domain": "science",
+      "summary": "Économiste, sociologue, pacifiste et syndicaliste américaine, prix Nobel de la paix en 1946.",
+      "source": {
+        "label": "Wikipédia : Emily Greene Balch",
+        "url": "https://fr.wikipedia.org/wiki/Emily_Greene_Balch"
+      },
+      "image": null
+    },
+    {
+      "id": "miguel-primo-de-rivera",
+      "name": "Miguel Primo de Rivera",
+      "year": 1870,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État espagnol, président du Conseil des ministres d'Espagne de 1923 à 1930.",
+      "source": {
+        "label": "Wikipédia : Miguel Primo de Rivera",
+        "url": "https://fr.wikipedia.org/wiki/Miguel_Primo_de_Rivera"
+      },
+      "image": null
+    },
+    {
+      "id": "shirley-bassey",
+      "name": "Shirley Bassey",
+      "year": 1937,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse galloise de musique pop.",
+      "source": {
+        "label": "Wikipédia : Shirley Bassey",
+        "url": "https://fr.wikipedia.org/wiki/Shirley_Bassey"
+      },
+      "image": null
+    },
+    {
+      "id": "lawrence-alma-tadema",
+      "name": "Lawrence Alma-Tadema",
+      "year": 1836,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Peintre, dessinateur, graveur et illustrateur néerlando-britannique.",
+      "source": {
+        "label": "Wikipédia : Lawrence Alma-Tadema",
+        "url": "https://fr.wikipedia.org/wiki/Lawrence_Alma-Tadema"
+      },
+      "image": null
+    },
+    {
+      "id": "noah-cyrus",
+      "name": "Noah Cyrus",
+      "year": 2000,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteure-compositrice-interprète et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Noah Cyrus",
+        "url": "https://fr.wikipedia.org/wiki/Noah_Cyrus"
+      },
+      "image": null
+    },
+    {
+      "id": "peng-shuai",
+      "name": "Peng Shuai",
+      "year": 1986,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Joueuse de tennis chinoise.",
+      "source": {
+        "label": "Wikipédia : Peng Shuai",
+        "url": "https://fr.wikipedia.org/wiki/Peng_Shuai"
+      },
+      "image": null
+    },
+    {
+      "id": "oliver-bozanic",
+      "name": "Oliver Bozanić",
+      "year": 1989,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Footballeur australien.",
+      "source": {
+        "label": "Wikipédia : Oliver Bozanić",
+        "url": "https://fr.wikipedia.org/wiki/Oliver_Bozani%C4%87"
+      },
+      "image": null
+    },
+    {
+      "id": "john-utaka",
+      "name": "John Utaka",
+      "year": 1982,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeur nigérian.",
+      "source": {
+        "label": "Wikipédia : John Utaka",
+        "url": "https://fr.wikipedia.org/wiki/John_Utaka"
+      },
+      "image": null
+    },
+    {
+      "id": "sarah-polley",
+      "name": "Sarah Polley",
+      "year": 1979,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Sarah Polley",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Polley"
+      },
+      "image": null
+    },
+    {
+      "id": "carolina-herrera",
+      "name": "Carolina Herrera",
+      "year": 1939,
+      "country": "ve",
+      "domain": "culture",
+      "summary": "Styliste vénézuélienne.",
+      "source": {
+        "label": "Wikipédia : Carolina Herrera",
+        "url": "https://fr.wikipedia.org/wiki/Carolina_Herrera"
+      },
+      "image": null
+    },
+    {
+      "id": "viatcheslav-zoudov",
+      "name": "Viatcheslav Zoudov",
+      "year": 1942,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Viatcheslav Zoudov",
+        "url": "https://fr.wikipedia.org/wiki/Viatcheslav_Zoudov"
+      },
+      "image": null
+    }
+  ]
+}

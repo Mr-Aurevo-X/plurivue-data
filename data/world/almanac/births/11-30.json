@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "11-30",
+  "people": [
+    {
+      "id": "winston-churchill",
+      "name": "Winston Churchill",
+      "year": 1874,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Écrivain et homme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Winston Churchill",
+        "url": "https://fr.wikipedia.org/wiki/Winston_Churchill"
+      },
+      "image": null
+    },
+    {
+      "id": "mark-twain",
+      "name": "Mark Twain",
+      "year": 1835,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Romancier, journaliste et humoriste américain.",
+      "source": {
+        "label": "Wikipédia : Mark Twain",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Twain"
+      },
+      "image": null
+    },
+    {
+      "id": "jonathan-swift",
+      "name": "Jonathan Swift",
+      "year": 1667,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Écrivain, satiriste, essayiste, pamphlétaire anglo-irlandais.",
+      "source": {
+        "label": "Wikipédia : Jonathan Swift",
+        "url": "https://fr.wikipedia.org/wiki/Jonathan_Swift"
+      },
+      "image": null
+    },
+    {
+      "id": "elisha-cuthbert",
+      "name": "Elisha Cuthbert",
+      "year": 1982,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Elisha Cuthbert",
+        "url": "https://fr.wikipedia.org/wiki/Elisha_Cuthbert"
+      },
+      "image": null
+    },
+    {
+      "id": "magnus-carlsen",
+      "name": "Magnus Carlsen",
+      "year": 1990,
+      "country": "no",
+      "domain": "sport",
+      "summary": "Joueur d'échecs norvégien.",
+      "source": {
+        "label": "Wikipédia : Magnus Carlsen",
+        "url": "https://fr.wikipedia.org/wiki/Magnus_Carlsen"
+      },
+      "image": null
+    },
+    {
+      "id": "ridley-scott",
+      "name": "Ridley Scott",
+      "year": 1937,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Réalisateur et producteur britannique.",
+      "source": {
+        "label": "Wikipédia : Ridley Scott",
+        "url": "https://fr.wikipedia.org/wiki/Ridley_Scott"
+      },
+      "image": null
+    },
+    {
+      "id": "kaley-cuoco",
+      "name": "Kaley Cuoco",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kaley Cuoco",
+        "url": "https://fr.wikipedia.org/wiki/Kaley_Cuoco"
+      },
+      "image": null
+    },
+    {
+      "id": "lucy-maud-montgomery",
+      "name": "Lucy Maud Montgomery",
+      "year": 1874,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Romancière et nouvelliste canadienne.",
+      "source": {
+        "label": "Wikipédia : Lucy Maud Montgomery",
+        "url": "https://fr.wikipedia.org/wiki/Lucy_Maud_Montgomery"
+      },
+      "image": null
+    },
+    {
+      "id": "shirley-chisholm",
+      "name": "Shirley Chisholm",
+      "year": 1924,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Première femme afro-américaine élue au Congrès des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Shirley Chisholm",
+        "url": "https://fr.wikipedia.org/wiki/Shirley_Chisholm"
+      },
+      "image": null
+    },
+    {
+      "id": "jagadish-chandra-bose",
+      "name": "Jagadish Chandra Bose",
+      "year": 1858,
+      "country": "bd",
+      "domain": "science",
+      "summary": "Physicien et botaniste indien, pionnier de la radio.",
+      "source": {
+        "label": "Wikipédia : Jagadish Chandra Bose",
+        "url": "https://fr.wikipedia.org/wiki/Jagadish_Chandra_Bose"
+      },
+      "image": null
+    },
+    {
+      "id": "gael-garcia-bernal",
+      "name": "Gael García Bernal",
+      "year": 1978,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur mexicain.",
+      "source": {
+        "label": "Wikipédia : Gael García Bernal",
+        "url": "https://fr.wikipedia.org/wiki/Gael_Garc%C3%ADa_Bernal"
+      },
+      "image": null
+    },
+    {
+      "id": "fumihito-d-akishino",
+      "name": "Fumihito d'Akishino",
+      "year": 1965,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Prince héritier du Japon.",
+      "source": {
+        "label": "Wikipédia : Fumihito d'Akishino",
+        "url": "https://fr.wikipedia.org/wiki/Fumihito_d'Akishino"
+      },
+      "image": null
+    },
+    {
+      "id": "chandra-bahadur-dangi",
+      "name": "Chandra Bahadur Dangi",
+      "year": 1939,
+      "country": "np",
+      "domain": "societe",
+      "summary": "Homme népalais atteint de nanisme.",
+      "source": {
+        "label": "Wikipédia : Chandra Bahadur Dangi",
+        "url": "https://fr.wikipedia.org/wiki/Chandra_Bahadur_Dangi"
+      },
+      "image": null
+    },
+    {
+      "id": "phillip-hughes",
+      "name": "Phillip Hughes",
+      "year": 1988,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de cricket australien.",
+      "source": {
+        "label": "Wikipédia : Phillip Hughes (cricket)",
+        "url": "https://fr.wikipedia.org/wiki/Phillip_Hughes_(cricket)"
+      },
+      "image": null
+    },
+    {
+      "id": "deborra-lee-furness",
+      "name": "Deborra-Lee Furness",
+      "year": 1955,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Deborra-Lee Furness",
+        "url": "https://fr.wikipedia.org/wiki/Deborra-Lee_Furness"
+      },
+      "image": null
+    }
+  ]
+}

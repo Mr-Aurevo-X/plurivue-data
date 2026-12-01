@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "05-25",
+  "people": [
+    {
+      "id": "ralph-waldo-emerson",
+      "name": "Ralph Waldo Emerson",
+      "year": 1803,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Philosophe, essayiste et poète américain.",
+      "source": {
+        "label": "Wikipédia : Ralph Waldo Emerson",
+        "url": "https://fr.wikipedia.org/wiki/Ralph_Waldo_Emerson"
+      },
+      "image": null
+    },
+    {
+      "id": "pieter-zeeman",
+      "name": "Pieter Zeeman",
+      "year": 1865,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Physicien néerlandais.",
+      "source": {
+        "label": "Wikipédia : Pieter Zeeman",
+        "url": "https://fr.wikipedia.org/wiki/Pieter_Zeeman"
+      },
+      "image": null
+    },
+    {
+      "id": "ian-mckellen",
+      "name": "Ian McKellen",
+      "year": 1939,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur anglais.",
+      "source": {
+        "label": "Wikipédia : Ian McKellen",
+        "url": "https://fr.wikipedia.org/wiki/Ian_McKellen"
+      },
+      "image": null
+    },
+    {
+      "id": "cillian-murphy",
+      "name": "Cillian Murphy",
+      "year": 1976,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Acteur irlandais.",
+      "source": {
+        "label": "Wikipédia : Cillian Murphy",
+        "url": "https://fr.wikipedia.org/wiki/Cillian_Murphy"
+      },
+      "image": null
+    },
+    {
+      "id": "edward-bulwer-lytton",
+      "name": "Edward Bulwer-Lytton",
+      "year": 1803,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique, poète, dramaturge et romancier britannique.",
+      "source": {
+        "label": "Wikipédia : Edward Bulwer-Lytton",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Bulwer-Lytton"
+      },
+      "image": null
+    },
+    {
+      "id": "dixie-carter",
+      "name": "Dixie Carter",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Dixie Carter",
+        "url": "https://fr.wikipedia.org/wiki/Dixie_Carter"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-heche",
+      "name": "Anne Heche",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Anne Heche",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Heche"
+      },
+      "image": null
+    },
+    {
+      "id": "rosario-castellanos",
+      "name": "Rosario Castellanos",
+      "year": 1925,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Romancière, poétesse et essayiste mexicaine.",
+      "source": {
+        "label": "Wikipédia : Rosario Castellanos",
+        "url": "https://fr.wikipedia.org/wiki/Rosario_Castellanos"
+      },
+      "image": null
+    },
+    {
+      "id": "u-nu",
+      "name": "U Nu",
+      "year": 1907,
+      "country": "mm",
+      "domain": "politique",
+      "summary": "Homme politique birman.",
+      "source": {
+        "label": "Wikipédia : U Nu",
+        "url": "https://fr.wikipedia.org/wiki/U_Nu"
+      },
+      "image": null
+    },
+    {
+      "id": "gueorgui-gretchko",
+      "name": "Gueorgui Gretchko",
+      "year": 1931,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Gueorgui Gretchko",
+        "url": "https://fr.wikipedia.org/wiki/Gueorgui_Gretchko"
+      },
+      "image": null
+    },
+    {
+      "id": "minh-mang",
+      "name": "Minh Mạng",
+      "year": 1791,
+      "country": "vn",
+      "domain": "politique",
+      "summary": "Deuxième empereur de la dynastie des Nguyễn du Vietnam.",
+      "source": {
+        "label": "Wikipédia : Minh Mạng",
+        "url": "https://fr.wikipedia.org/wiki/Minh_M%E1%BA%A1ng"
+      },
+      "image": null
+    },
+    {
+      "id": "ezekiel-kemboi",
+      "name": "Ezekiel Kemboi",
+      "year": 1982,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kényan, pratiquant le 3 000 mètres steeple.",
+      "source": {
+        "label": "Wikipédia : Ezekiel Kemboi",
+        "url": "https://fr.wikipedia.org/wiki/Ezekiel_Kemboi"
+      },
+      "image": null
+    },
+    {
+      "id": "heng-samrin",
+      "name": "Heng Samrin",
+      "year": 1934,
+      "country": "kh",
+      "domain": "politique",
+      "summary": "Homme politique cambodgien.",
+      "source": {
+        "label": "Wikipédia : Heng Samrin",
+        "url": "https://fr.wikipedia.org/wiki/Heng_Samrin"
+      },
+      "image": null
+    },
+    {
+      "id": "cameron-van-der-burgh",
+      "name": "Cameron van der Burgh",
+      "year": 1988,
+      "country": "za",
+      "domain": "sport",
+      "summary": "Nageur sud-africain.",
+      "source": {
+        "label": "Wikipédia : Cameron van der Burgh",
+        "url": "https://fr.wikipedia.org/wiki/Cameron_van_der_Burgh"
+      },
+      "image": null
+    },
+    {
+      "id": "marcelinho-huertas",
+      "name": "Marcelinho Huertas",
+      "year": 1983,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball brésilien.",
+      "source": {
+        "label": "Wikipédia : Marcelinho Huertas",
+        "url": "https://fr.wikipedia.org/wiki/Marcelinho_Huertas"
+      },
+      "image": null
+    }
+  ]
+}

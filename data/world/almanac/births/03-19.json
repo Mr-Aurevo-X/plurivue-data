@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "03-19",
+  "people": [
+    {
+      "id": "bruce-willis",
+      "name": "Bruce Willis",
+      "year": 1955,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Bruce Willis",
+        "url": "https://fr.wikipedia.org/wiki/Bruce_Willis"
+      },
+      "image": null
+    },
+    {
+      "id": "david-livingstone",
+      "name": "David Livingstone",
+      "year": 1813,
+      "country": "gb",
+      "domain": "sante",
+      "summary": "Médecin, missionnaire protestant et explorateur écossais.",
+      "source": {
+        "label": "Wikipédia : David Livingstone",
+        "url": "https://fr.wikipedia.org/wiki/David_Livingstone"
+      },
+      "image": null
+    },
+    {
+      "id": "philip-roth",
+      "name": "Philip Roth",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Philip Roth",
+        "url": "https://fr.wikipedia.org/wiki/Philip_Roth"
+      },
+      "image": null
+    },
+    {
+      "id": "glenn-close",
+      "name": "Glenn Close",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Glenn Close",
+        "url": "https://fr.wikipedia.org/wiki/Glenn_Close"
+      },
+      "image": null
+    },
+    {
+      "id": "frederic-joliot-curie",
+      "name": "Frédéric Joliot-Curie",
+      "year": 1900,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien et chimiste français.",
+      "source": {
+        "label": "Wikipédia : Frédéric Joliot-Curie",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-francis-burton",
+      "name": "Richard Francis Burton",
+      "year": 1821,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Explorateur, aventurier, écrivain et orientaliste britannique.",
+      "source": {
+        "label": "Wikipédia : Richard Francis Burton",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Francis_Burton"
+      },
+      "image": null
+    },
+    {
+      "id": "ursula-andress",
+      "name": "Ursula Andress",
+      "year": 1936,
+      "country": "ch",
+      "domain": "culture",
+      "summary": "Actrice suisse.",
+      "source": {
+        "label": "Wikipédia : Ursula Andress",
+        "url": "https://fr.wikipedia.org/wiki/Ursula_Andress"
+      },
+      "image": null
+    },
+    {
+      "id": "hakim-ziyech",
+      "name": "Hakim Ziyech",
+      "year": 1993,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain.",
+      "source": {
+        "label": "Wikipédia : Hakim Ziyech",
+        "url": "https://fr.wikipedia.org/wiki/Hakim_Ziyech"
+      },
+      "image": null
+    },
+    {
+      "id": "kolo-toure",
+      "name": "Kolo Touré",
+      "year": 1981,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Kolo Touré",
+        "url": "https://fr.wikipedia.org/wiki/Kolo_Tour%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "egon-krenz",
+      "name": "Egon Krenz",
+      "year": 1937,
+      "country": "dd",
+      "domain": "politique",
+      "summary": "Homme d'État est-allemand.",
+      "source": {
+        "label": "Wikipédia : Egon Krenz",
+        "url": "https://fr.wikipedia.org/wiki/Egon_Krenz"
+      },
+      "image": null
+    },
+    {
+      "id": "roque-saenz-pena",
+      "name": "Roque Sáenz Peña",
+      "year": 1851,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Personnalité politique argentine.",
+      "source": {
+        "label": "Wikipédia : Roque Sáenz Peña",
+        "url": "https://fr.wikipedia.org/wiki/Roque_S%C3%A1enz_Pe%C3%B1a"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-maria-velasco-ibarra",
+      "name": "José María Velasco Ibarra",
+      "year": 1893,
+      "country": "ec",
+      "domain": "politique",
+      "summary": "Homme d'État équatorien.",
+      "source": {
+        "label": "Wikipédia : José María Velasco Ibarra",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Velasco_Ibarra"
+      },
+      "image": null
+    },
+    {
+      "id": "sakura-miyawaki",
+      "name": "Sakura Miyawaki",
+      "year": 1998,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice japonaise.",
+      "source": {
+        "label": "Wikipédia : Sakura Miyawaki",
+        "url": "https://fr.wikipedia.org/wiki/Sakura_Miyawaki"
+      },
+      "image": null
+    },
+    {
+      "id": "attilio-demaria",
+      "name": "Attilio Demaría",
+      "year": 1909,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Attilio Demaría",
+        "url": "https://fr.wikipedia.org/wiki/Attilio_Demar%C3%ADa"
+      },
+      "image": null
+    },
+    {
+      "id": "chris-o-neil",
+      "name": "Chris O'Neil",
+      "year": 1956,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueuse de tennis australienne.",
+      "source": {
+        "label": "Wikipédia : Chris O'Neil",
+        "url": "https://fr.wikipedia.org/wiki/Chris_O'Neil"
+      },
+      "image": null
+    }
+  ]
+}

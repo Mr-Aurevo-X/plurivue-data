@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "05-24",
+  "people": [
+    {
+      "id": "bob-dylan",
+      "name": "Bob Dylan",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète américain.",
+      "source": {
+        "label": "Wikipédia : Bob Dylan",
+        "url": "https://fr.wikipedia.org/wiki/Bob_Dylan"
+      },
+      "image": null
+    },
+    {
+      "id": "victoria",
+      "name": "Victoria",
+      "year": 1819,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Reine du Royaume-Uni de 1837 à 1901 et impératrice des Indes de 1876 à 1901.",
+      "source": {
+        "label": "Wikipédia : Victoria (reine)",
+        "url": "https://fr.wikipedia.org/wiki/Victoria_(reine)"
+      },
+      "image": null
+    },
+    {
+      "id": "joseph-brodsky",
+      "name": "Joseph Brodsky",
+      "year": 1940,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Poète russe lauréat du prix Nobel de littérature en 1987.",
+      "source": {
+        "label": "Wikipédia : Joseph Brodsky",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Brodsky"
+      },
+      "image": null
+    },
+    {
+      "id": "suzanne-lenglen",
+      "name": "Suzanne Lenglen",
+      "year": 1899,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueuse de tennis française.",
+      "source": {
+        "label": "Wikipédia : Suzanne Lenglen",
+        "url": "https://fr.wikipedia.org/wiki/Suzanne_Lenglen"
+      },
+      "image": null
+    },
+    {
+      "id": "kristin-scott-thomas",
+      "name": "Kristin Scott Thomas",
+      "year": 1960,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique et française.",
+      "source": {
+        "label": "Wikipédia : Kristin Scott Thomas",
+        "url": "https://fr.wikipedia.org/wiki/Kristin_Scott_Thomas"
+      },
+      "image": null
+    },
+    {
+      "id": "deborah-francois",
+      "name": "Déborah François",
+      "year": 1987,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Actrice belge.",
+      "source": {
+        "label": "Wikipédia : Déborah François",
+        "url": "https://fr.wikipedia.org/wiki/D%C3%A9borah_Fran%C3%A7ois"
+      },
+      "image": null
+    },
+    {
+      "id": "tracy-mcgrady",
+      "name": "Tracy McGrady",
+      "year": 1979,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Tracy McGrady",
+        "url": "https://fr.wikipedia.org/wiki/Tracy_McGrady"
+      },
+      "image": null
+    },
+    {
+      "id": "adel-taarabt",
+      "name": "Adel Taarabt",
+      "year": 1989,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain et français.",
+      "source": {
+        "label": "Wikipédia : Adel Taarabt",
+        "url": "https://fr.wikipedia.org/wiki/Adel_Taarabt"
+      },
+      "image": null
+    },
+    {
+      "id": "driss-jettou",
+      "name": "Driss Jettou",
+      "year": 1945,
+      "country": "ma",
+      "domain": "politique",
+      "summary": "Homme d'État marocain.",
+      "source": {
+        "label": "Wikipédia : Driss Jettou",
+        "url": "https://fr.wikipedia.org/wiki/Driss_Jettou"
+      },
+      "image": null
+    },
+    {
+      "id": "maxime-souraiev",
+      "name": "Maxime Souraïev",
+      "year": 1972,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute russe.",
+      "source": {
+        "label": "Wikipédia : Maxime Souraïev",
+        "url": "https://fr.wikipedia.org/wiki/Maxime_Soura%C3%AFev"
+      },
+      "image": null
+    },
+    {
+      "id": "harry-hess",
+      "name": "Harry Hess",
+      "year": 1906,
+      "country": "us",
+      "domain": "science",
+      "summary": "Géologue américain.",
+      "source": {
+        "label": "Wikipédia : Harry Hess",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Hess"
+      },
+      "image": null
+    },
+    {
+      "id": "seijun-suzuki",
+      "name": "Seijun Suzuki",
+      "year": 1923,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Réalisateur japonais.",
+      "source": {
+        "label": "Wikipédia : Seijun Suzuki",
+        "url": "https://fr.wikipedia.org/wiki/Seijun_Suzuki"
+      },
+      "image": null
+    }
+  ]
+}

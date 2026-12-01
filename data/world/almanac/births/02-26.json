@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-26",
+  "people": [
+    {
+      "id": "victor-hugo",
+      "name": "Victor Hugo",
+      "year": 1802,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancier, poète, dramaturge, dessinateur et politicien français.",
+      "source": {
+        "label": "Wikipédia : Victor Hugo",
+        "url": "https://fr.wikipedia.org/wiki/Victor_Hugo"
+      },
+      "image": null
+    },
+    {
+      "id": "recep-tayyip-erdogan",
+      "name": "Recep Tayyip Erdoğan",
+      "year": 1954,
+      "country": "tr",
+      "domain": "politique",
+      "summary": "Homme d'État turc.",
+      "source": {
+        "label": "Wikipédia : Recep Tayyip Erdoğan",
+        "url": "https://fr.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan"
+      },
+      "image": null
+    },
+    {
+      "id": "johnny-cash",
+      "name": "Johnny Cash",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et parolier américain de musique country.",
+      "source": {
+        "label": "Wikipédia : Johnny Cash",
+        "url": "https://fr.wikipedia.org/wiki/Johnny_Cash"
+      },
+      "image": null
+    },
+    {
+      "id": "helen-clark",
+      "name": "Helen Clark",
+      "year": 1950,
+      "country": "nz",
+      "domain": "politique",
+      "summary": "Femme d'État néo-zélandaise.",
+      "source": {
+        "label": "Wikipédia : Helen Clark",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Clark"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-arago",
+      "name": "François Arago",
+      "year": 1786,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Mathématicien, physicien, astronome et homme politique français.",
+      "source": {
+        "label": "Wikipédia : François Arago",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Arago"
+      },
+      "image": null
+    },
+    {
+      "id": "emmanuel-adebayor",
+      "name": "Emmanuel Adebayor",
+      "year": 1984,
+      "country": "tg",
+      "domain": "sport",
+      "summary": "Footballeur togolais.",
+      "source": {
+        "label": "Wikipédia : Emmanuel Adebayor",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuel_Adebayor"
+      },
+      "image": null
+    },
+    {
+      "id": "li-na",
+      "name": "Li Na",
+      "year": 1982,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Joueuse de tennis chinoise.",
+      "source": {
+        "label": "Wikipédia : Li Na (tennis)",
+        "url": "https://fr.wikipedia.org/wiki/Li_Na_(tennis)"
+      },
+      "image": null
+    },
+    {
+      "id": "ferdinand-ier",
+      "name": "Ferdinand Ier",
+      "year": 1861,
+      "country": "bg",
+      "domain": "politique",
+      "summary": "Prince souverain puis roi des Bulgares.",
+      "source": {
+        "label": "Wikipédia : Ferdinand Ier (roi des Bulgares)",
+        "url": "https://fr.wikipedia.org/wiki/Ferdinand_Ier_(roi_des_Bulgares)"
+      },
+      "image": null
+    },
+    {
+      "id": "erykah-badu",
+      "name": "Erykah Badu",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine de soul.",
+      "source": {
+        "label": "Wikipédia : Erykah Badu",
+        "url": "https://fr.wikipedia.org/wiki/Erykah_Badu"
+      },
+      "image": null
+    },
+    {
+      "id": "sandie-shaw",
+      "name": "Sandie Shaw",
+      "year": 1947,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse pop anglaise.",
+      "source": {
+        "label": "Wikipédia : Sandie Shaw",
+        "url": "https://fr.wikipedia.org/wiki/Sandie_Shaw"
+      },
+      "image": null
+    },
+    {
+      "id": "cl",
+      "name": "CL",
+      "year": 1991,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Rappeuse et chanteuse sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : CL (rappeuse)",
+        "url": "https://fr.wikipedia.org/wiki/CL_(rappeuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "susan-j-helms",
+      "name": "Susan J. Helms",
+      "year": 1958,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : Susan J. Helms",
+        "url": "https://fr.wikipedia.org/wiki/Susan_J._Helms"
+      },
+      "image": null
+    },
+    {
+      "id": "anatoli-filiptchenko",
+      "name": "Anatoli Filiptchenko",
+      "year": 1928,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Anatoli Filiptchenko",
+        "url": "https://fr.wikipedia.org/wiki/Anatoli_Filiptchenko"
+      },
+      "image": null
+    },
+    {
+      "id": "wang-dan",
+      "name": "Wang Dan",
+      "year": 1969,
+      "country": "cn",
+      "domain": "societe",
+      "summary": "Leader étudiant des manifestations de la place Tian'anmen en 1989, docteur en histoire à Harvard.",
+      "source": {
+        "label": "Wikipédia : Wang Dan",
+        "url": "https://fr.wikipedia.org/wiki/Wang_Dan"
+      },
+      "image": null
+    },
+    {
+      "id": "ramon-heredia",
+      "name": "Ramón Heredia",
+      "year": 1951,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Ramón Heredia",
+        "url": "https://fr.wikipedia.org/wiki/Ram%C3%B3n_Heredia"
+      },
+      "image": null
+    }
+  ]
+}

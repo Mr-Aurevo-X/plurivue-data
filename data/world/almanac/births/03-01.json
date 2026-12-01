@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "03-01",
+  "people": [
+    {
+      "id": "frederic-chopin",
+      "name": "Frédéric Chopin",
+      "year": 1810,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur et pianiste franco-polonais.",
+      "source": {
+        "label": "Wikipédia : Frédéric Chopin",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+      },
+      "image": null
+    },
+    {
+      "id": "justin-bieber",
+      "name": "Justin Bieber",
+      "year": 1994,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur et auteur-compositeur canadien.",
+      "source": {
+        "label": "Wikipédia : Justin Bieber",
+        "url": "https://fr.wikipedia.org/wiki/Justin_Bieber"
+      },
+      "image": null
+    },
+    {
+      "id": "ryunosuke-akutagawa",
+      "name": "Ryūnosuke Akutagawa",
+      "year": 1892,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais du début du XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Ryūnosuke Akutagawa",
+        "url": "https://fr.wikipedia.org/wiki/Ry%C5%ABnosuke_Akutagawa"
+      },
+      "image": null
+    },
+    {
+      "id": "dalia-grybauskaite",
+      "name": "Dalia Grybauskaitė",
+      "year": 1956,
+      "country": "lt",
+      "domain": "politique",
+      "summary": "Femme d'état lituanienne.",
+      "source": {
+        "label": "Wikipédia : Dalia Grybauskaitė",
+        "url": "https://fr.wikipedia.org/wiki/Dalia_Grybauskait%C4%97"
+      },
+      "image": null
+    },
+    {
+      "id": "denis-mukwege",
+      "name": "Denis Mukwege",
+      "year": 1955,
+      "country": "cd",
+      "domain": "societe",
+      "summary": "Gynécologue et militant des droits de l'homme kino-congolais.",
+      "source": {
+        "label": "Wikipédia : Denis Mukwege",
+        "url": "https://fr.wikipedia.org/wiki/Denis_Mukwege"
+      },
+      "image": null
+    },
+    {
+      "id": "harry-belafonte",
+      "name": "Harry Belafonte",
+      "year": 1927,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Chanteur, acteur et militant américain.",
+      "source": {
+        "label": "Wikipédia : Harry Belafonte",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Belafonte"
+      },
+      "image": null
+    },
+    {
+      "id": "carlos-vela",
+      "name": "Carlos Vela",
+      "year": 1989,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Footballeur mexicain.",
+      "source": {
+        "label": "Wikipédia : Carlos Vela",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Vela"
+      },
+      "image": null
+    },
+    {
+      "id": "sophie-chotek",
+      "name": "Sophie Chotek",
+      "year": 1868,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Femme de l'archiduc François-Ferdinand.",
+      "source": {
+        "label": "Wikipédia : Sophie Chotek",
+        "url": "https://fr.wikipedia.org/wiki/Sophie_Chotek"
+      },
+      "image": null
+    },
+    {
+      "id": "caroline-d-ansbach",
+      "name": "Caroline d'Ansbach",
+      "year": 1683,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Reine consort d'Angleterre.",
+      "source": {
+        "label": "Wikipédia : Caroline d'Ansbach",
+        "url": "https://fr.wikipedia.org/wiki/Caroline_d'Ansbach"
+      },
+      "image": null
+    },
+    {
+      "id": "tsangyang-gyatso",
+      "name": "Tsangyang Gyatso",
+      "year": 1683,
+      "country": "in",
+      "domain": "societe",
+      "summary": "VIe dalaï-lama.",
+      "source": {
+        "label": "Wikipédia : Tsangyang Gyatso",
+        "url": "https://fr.wikipedia.org/wiki/Tsangyang_Gyatso"
+      },
+      "image": null
+    },
+    {
+      "id": "chris-webber",
+      "name": "Chris Webber",
+      "year": 1973,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Chris Webber",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Webber"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-do-nascimento",
+      "name": "Alexandre do Nascimento",
+      "year": 1925,
+      "country": "ao",
+      "domain": "societe",
+      "summary": "Prélat catholique angolais.",
+      "source": {
+        "label": "Wikipédia : Alexandre do Nascimento",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_do_Nascimento"
+      },
+      "image": null
+    },
+    {
+      "id": "leryn-franco",
+      "name": "Leryn Franco",
+      "year": 1982,
+      "country": "py",
+      "domain": "culture",
+      "summary": "Winner Ilenda Ël wik's.",
+      "source": {
+        "label": "Wikipédia : Leryn Franco",
+        "url": "https://fr.wikipedia.org/wiki/Leryn_Franco"
+      },
+      "image": null
+    },
+    {
+      "id": "tomas-walsh",
+      "name": "Tomas Walsh",
+      "year": 1992,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Athlète néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Tomas Walsh",
+        "url": "https://fr.wikipedia.org/wiki/Tomas_Walsh"
+      },
+      "image": null
+    },
+    {
+      "id": "peter-ebere-okpaleke",
+      "name": "Peter Ebere Okpaleke",
+      "year": 1963,
+      "country": "ng",
+      "domain": "societe",
+      "summary": "Cardinal catholique nigérian.",
+      "source": {
+        "label": "Wikipédia : Peter Ebere Okpaleke",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Ebere_Okpaleke"
+      },
+      "image": null
+    }
+  ]
+}

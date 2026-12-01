@@ -1,0 +1,136 @@
+{
+  "schema_version": "1",
+  "month_day": "01-22",
+  "people": [
+    {
+      "id": "antonio-gramsci",
+      "name": "Antonio Gramsci",
+      "year": 1891,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Écrivain et théoricien politique italien.",
+      "source": {
+        "label": "Wikipédia : Antonio Gramsci",
+        "url": "https://fr.wikipedia.org/wiki/Antonio_Gramsci"
+      },
+      "image": null
+    },
+    {
+      "id": "august-strindberg",
+      "name": "August Strindberg",
+      "year": 1849,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Écrivain, dramaturge et peintre suédois.",
+      "source": {
+        "label": "Wikipédia : August Strindberg",
+        "url": "https://fr.wikipedia.org/wiki/August_Strindberg"
+      },
+      "image": null
+    },
+    {
+      "id": "gotthold-ephraim-lessing",
+      "name": "Gotthold Ephraim Lessing",
+      "year": 1729,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Auteur dramatique et théoricien de la littérature allemande.",
+      "source": {
+        "label": "Wikipédia : Gotthold Ephraim Lessing",
+        "url": "https://fr.wikipedia.org/wiki/Gotthold_Ephraim_Lessing"
+      },
+      "image": null
+    },
+    {
+      "id": "diane-lane",
+      "name": "Diane Lane",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Diane Lane",
+        "url": "https://fr.wikipedia.org/wiki/Diane_Lane"
+      },
+      "image": null
+    },
+    {
+      "id": "vincent-aboubakar",
+      "name": "Vincent Aboubakar",
+      "year": 1992,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur camerounais.",
+      "source": {
+        "label": "Wikipédia : Vincent Aboubakar",
+        "url": "https://fr.wikipedia.org/wiki/Vincent_Aboubakar"
+      },
+      "image": null
+    },
+    {
+      "id": "mohamed-sissoko",
+      "name": "Mohamed Sissoko",
+      "year": 1985,
+      "country": "ml",
+      "domain": "sport",
+      "summary": "Footballeur malien et français.",
+      "source": {
+        "label": "Wikipédia : Mohamed Sissoko",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Sissoko"
+      },
+      "image": null
+    },
+    {
+      "id": "beatrice-webb",
+      "name": "Beatrice Webb",
+      "year": 1858,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Sociologue, économiste et militante socialiste britannique.",
+      "source": {
+        "label": "Wikipédia : Beatrice Webb",
+        "url": "https://fr.wikipedia.org/wiki/Beatrice_Webb"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-hutchence",
+      "name": "Michael Hutchence",
+      "year": 1960,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteur et compositeur australien.",
+      "source": {
+        "label": "Wikipédia : Michael Hutchence",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Hutchence"
+      },
+      "image": null
+    },
+    {
+      "id": "caitlin-clark",
+      "name": "Caitlin Clark",
+      "year": 2002,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de basket-ball américaine.",
+      "source": {
+        "label": "Wikipédia : Caitlin Clark",
+        "url": "https://fr.wikipedia.org/wiki/Caitlin_Clark"
+      },
+      "image": null
+    },
+    {
+      "id": "wilbur-scoville",
+      "name": "Wilbur Scoville",
+      "year": 1865,
+      "country": "us",
+      "domain": "sante",
+      "summary": "Pharmacien américain.",
+      "source": {
+        "label": "Wikipédia : Wilbur Scoville",
+        "url": "https://fr.wikipedia.org/wiki/Wilbur_Scoville"
+      },
+      "image": null
+    }
+  ]
+}

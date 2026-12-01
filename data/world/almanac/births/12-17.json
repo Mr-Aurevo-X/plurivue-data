@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-17",
+  "people": [
+    {
+      "id": "humphry-davy",
+      "name": "Humphry Davy",
+      "year": 1778,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste et philosophe des sciences britannique.",
+      "source": {
+        "label": "Wikipédia : Humphry Davy",
+        "url": "https://fr.wikipedia.org/wiki/Humphry_Davy"
+      },
+      "image": null
+    },
+    {
+      "id": "milla-jovovich",
+      "name": "Milla Jovovich",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine d'origine serbo-ukrainienne.",
+      "source": {
+        "label": "Wikipédia : Milla Jovovich",
+        "url": "https://fr.wikipedia.org/wiki/Milla_Jovovich"
+      },
+      "image": null
+    },
+    {
+      "id": "willard-frank-libby",
+      "name": "Willard Frank Libby",
+      "year": 1908,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Willard Frank Libby",
+        "url": "https://fr.wikipedia.org/wiki/Willard_Frank_Libby"
+      },
+      "image": null
+    },
+    {
+      "id": "emilie-du-chatelet",
+      "name": "Émilie du Châtelet",
+      "year": 1706,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicienne et physicienne française.",
+      "source": {
+        "label": "Wikipédia : Émilie du Châtelet",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet"
+      },
+      "image": null
+    },
+    {
+      "id": "giovanni-ribisi",
+      "name": "Giovanni Ribisi",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Giovanni Ribisi",
+        "url": "https://fr.wikipedia.org/wiki/Giovanni_Ribisi"
+      },
+      "image": null
+    },
+    {
+      "id": "andre-ayew",
+      "name": "André Ayew",
+      "year": 1989,
+      "country": "gh",
+      "domain": "sport",
+      "summary": "Footballeur ghanéen.",
+      "source": {
+        "label": "Wikipédia : André Ayew",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Ayew"
+      },
+      "image": null
+    },
+    {
+      "id": "laurie-holden",
+      "name": "Laurie Holden",
+      "year": 1969,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice américaine et canadienne.",
+      "source": {
+        "label": "Wikipédia : Laurie Holden",
+        "url": "https://fr.wikipedia.org/wiki/Laurie_Holden"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-ire",
+      "name": "Marie Ire",
+      "year": 1734,
+      "country": "pt",
+      "domain": "politique",
+      "summary": "Reine de Portugal et des Algarves de 1777 à 1816.",
+      "source": {
+        "label": "Wikipédia : Marie Ire (reine de Portugal)",
+        "url": "https://fr.wikipedia.org/wiki/Marie_Ire_(reine_de_Portugal)"
+      },
+      "image": null
+    },
+    {
+      "id": "william-lyon-mackenzie-king",
+      "name": "William Lyon Mackenzie King",
+      "year": 1874,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme d'État canadien, premier ministre du Canada de 1921 à 1926, de 1926 à 1930 et de 1935 à 1948.",
+      "source": {
+        "label": "Wikipédia : William Lyon Mackenzie King",
+        "url": "https://fr.wikipedia.org/wiki/William_Lyon_Mackenzie_King"
+      },
+      "image": null
+    },
+    {
+      "id": "armin-mueller-stahl",
+      "name": "Armin Mueller-Stahl",
+      "year": 1930,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Acteur allemand.",
+      "source": {
+        "label": "Wikipédia : Armin Mueller-Stahl",
+        "url": "https://fr.wikipedia.org/wiki/Armin_Mueller-Stahl"
+      },
+      "image": null
+    },
+    {
+      "id": "david-rudisha",
+      "name": "David Rudisha",
+      "year": 1988,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kényan spécialiste du 800 mètres.",
+      "source": {
+        "label": "Wikipédia : David Rudisha",
+        "url": "https://fr.wikipedia.org/wiki/David_Rudisha"
+      },
+      "image": null
+    },
+    {
+      "id": "peter-snell",
+      "name": "Peter Snell",
+      "year": 1938,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Athlète néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Peter Snell",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Snell"
+      },
+      "image": null
+    },
+    {
+      "id": "ivan-pedroso",
+      "name": "Iván Pedroso",
+      "year": 1972,
+      "country": "cu",
+      "domain": "sport",
+      "summary": "Athlète cubain.",
+      "source": {
+        "label": "Wikipédia : Iván Pedroso",
+        "url": "https://fr.wikipedia.org/wiki/Iv%C3%A1n_Pedroso"
+      },
+      "image": null
+    },
+    {
+      "id": "valeriy-lyukin",
+      "name": "Valeriy Lyukin",
+      "year": 1966,
+      "country": "kz",
+      "domain": "sport",
+      "summary": "Gymnaste russe.",
+      "source": {
+        "label": "Wikipédia : Valeriy Lyukin",
+        "url": "https://fr.wikipedia.org/wiki/Valeriy_Lyukin"
+      },
+      "image": null
+    },
+    {
+      "id": "alicia-lourteig",
+      "name": "Alicia Lourteig",
+      "year": 1913,
+      "country": "ar",
+      "domain": "science",
+      "summary": "Botaniste argentine.",
+      "source": {
+        "label": "Wikipédia : Alicia Lourteig",
+        "url": "https://fr.wikipedia.org/wiki/Alicia_Lourteig"
+      },
+      "image": null
+    }
+  ]
+}

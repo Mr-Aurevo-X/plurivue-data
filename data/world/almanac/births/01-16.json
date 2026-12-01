@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-16",
+  "people": [
+    {
+      "id": "susan-sontag",
+      "name": "Susan Sontag",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Essayiste et romancière américaine.",
+      "source": {
+        "label": "Wikipédia : Susan Sontag",
+        "url": "https://fr.wikipedia.org/wiki/Susan_Sontag"
+      },
+      "image": null
+    },
+    {
+      "id": "dian-fossey",
+      "name": "Dian Fossey",
+      "year": 1932,
+      "country": "us",
+      "domain": "science",
+      "summary": "Primatologue américaine assassinée en 1985.",
+      "source": {
+        "label": "Wikipédia : Dian Fossey",
+        "url": "https://fr.wikipedia.org/wiki/Dian_Fossey"
+      },
+      "image": null
+    },
+    {
+      "id": "aaliyah",
+      "name": "Aaliyah",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse de R&B américain.",
+      "source": {
+        "label": "Wikipédia : Aaliyah",
+        "url": "https://fr.wikipedia.org/wiki/Aaliyah"
+      },
+      "image": null
+    },
+    {
+      "id": "johannes-rau",
+      "name": "Johannes Rau",
+      "year": 1931,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme d'État allemand.",
+      "source": {
+        "label": "Wikipédia : Johannes Rau",
+        "url": "https://fr.wikipedia.org/wiki/Johannes_Rau"
+      },
+      "image": null
+    },
+    {
+      "id": "nicklas-bendtner",
+      "name": "Nicklas Bendtner",
+      "year": 1988,
+      "country": "dk",
+      "domain": "sport",
+      "summary": "Footballeur danois.",
+      "source": {
+        "label": "Wikipédia : Nicklas Bendtner",
+        "url": "https://fr.wikipedia.org/wiki/Nicklas_Bendtner"
+      },
+      "image": null
+    },
+    {
+      "id": "seydou-keita",
+      "name": "Seydou Keita",
+      "year": 1980,
+      "country": "ml",
+      "domain": "sport",
+      "summary": "Footballeur malien.",
+      "source": {
+        "label": "Wikipédia : Seydou Keita (football)",
+        "url": "https://fr.wikipedia.org/wiki/Seydou_Keita_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "katy-jurado",
+      "name": "Katy Jurado",
+      "year": 1924,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Actrice de cinéma.",
+      "source": {
+        "label": "Wikipédia : Katy Jurado",
+        "url": "https://fr.wikipedia.org/wiki/Katy_Jurado"
+      },
+      "image": null
+    },
+    {
+      "id": "edith-frank",
+      "name": "Edith Frank",
+      "year": 1900,
+      "country": "de",
+      "domain": "societe",
+      "summary": "Victime de la Shoah, mère d'Anne Frank.",
+      "source": {
+        "label": "Wikipédia : Edith Frank",
+        "url": "https://fr.wikipedia.org/wiki/Edith_Frank"
+      },
+      "image": null
+    },
+    {
+      "id": "justin-ahomadegbe",
+      "name": "Justin Ahomadegbé",
+      "year": 1917,
+      "country": "bj",
+      "domain": "politique",
+      "summary": "Homme politique dahoméen / béninois.",
+      "source": {
+        "label": "Wikipédia : Justin Ahomadegbé",
+        "url": "https://fr.wikipedia.org/wiki/Justin_Ahomadegb%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-de-rouvroy-de-saint-simon",
+      "name": "Louis de Rouvroy de Saint-Simon",
+      "year": 1675,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Mémorialiste français, duc de Saint-Simon.",
+      "source": {
+        "label": "Wikipédia : Louis de Rouvroy de Saint-Simon",
+        "url": "https://fr.wikipedia.org/wiki/Louis_de_Rouvroy_de_Saint-Simon"
+      },
+      "image": null
+    },
+    {
+      "id": "debbie-ferguson-mckenzie",
+      "name": "Debbie Ferguson-McKenzie",
+      "year": 1976,
+      "country": "bs",
+      "domain": "sport",
+      "summary": "Athlète bahaméenne.",
+      "source": {
+        "label": "Wikipédia : Debbie Ferguson-McKenzie",
+        "url": "https://fr.wikipedia.org/wiki/Debbie_Ferguson-McKenzie"
+      },
+      "image": null
+    },
+    {
+      "id": "anatoli-soloviov",
+      "name": "Anatoli Soloviov",
+      "year": 1948,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Anatoli Soloviov",
+        "url": "https://fr.wikipedia.org/wiki/Anatoli_Soloviov"
+      },
+      "image": null
+    },
+    {
+      "id": "rene-angelil",
+      "name": "René Angélil",
+      "year": 1942,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur et agent artistique canadien.",
+      "source": {
+        "label": "Wikipédia : René Angélil",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Ang%C3%A9lil"
+      },
+      "image": null
+    },
+    {
+      "id": "somluck-kamsing",
+      "name": "Somluck Kamsing",
+      "year": 1973,
+      "country": "th",
+      "domain": "sport",
+      "summary": "Nak muay, boxeur, acteur et chanteur thaïlandais.",
+      "source": {
+        "label": "Wikipédia : Somluck Kamsing",
+        "url": "https://fr.wikipedia.org/wiki/Somluck_Kamsing"
+      },
+      "image": null
+    },
+    {
+      "id": "stephane-ii-ghattas",
+      "name": "Stéphane II Ghattas",
+      "year": 1920,
+      "country": "eg",
+      "domain": "societe",
+      "summary": "Cardinal de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Stéphane II Ghattas",
+        "url": "https://fr.wikipedia.org/wiki/St%C3%A9phane_II_Ghattas"
+      },
+      "image": null
+    }
+  ]
+}

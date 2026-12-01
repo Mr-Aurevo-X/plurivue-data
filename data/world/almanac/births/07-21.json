@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "07-21",
+  "people": [
+    {
+      "id": "ernest-hemingway",
+      "name": "Ernest Hemingway",
+      "year": 1899,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Écrivain, journaliste et correspondant de guerre américain.",
+      "source": {
+        "label": "Wikipédia : Ernest Hemingway",
+        "url": "https://fr.wikipedia.org/wiki/Ernest_Hemingway"
+      },
+      "image": null
+    },
+    {
+      "id": "robin-williams",
+      "name": "Robin Williams",
+      "year": 1951,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, humoriste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Robin Williams",
+        "url": "https://fr.wikipedia.org/wiki/Robin_Williams"
+      },
+      "image": null
+    },
+    {
+      "id": "marshall-mcluhan",
+      "name": "Marshall McLuhan",
+      "year": 1911,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Intellectuel canadien, professeur de littérature anglaise, théoricien de la communication, un des fondateurs des études contemporaines sur les médias.",
+      "source": {
+        "label": "Wikipédia : Marshall McLuhan",
+        "url": "https://fr.wikipedia.org/wiki/Marshall_McLuhan"
+      },
+      "image": null
+    },
+    {
+      "id": "charlotte-gainsbourg",
+      "name": "Charlotte Gainsbourg",
+      "year": 1971,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse franco-britannique.",
+      "source": {
+        "label": "Wikipédia : Charlotte Gainsbourg",
+        "url": "https://fr.wikipedia.org/wiki/Charlotte_Gainsbourg"
+      },
+      "image": null
+    },
+    {
+      "id": "rudolph-marcus",
+      "name": "Rudolph Marcus",
+      "year": 1923,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Chimiste canadien.",
+      "source": {
+        "label": "Wikipédia : Rudolph Marcus",
+        "url": "https://fr.wikipedia.org/wiki/Rudolph_Marcus"
+      },
+      "image": null
+    },
+    {
+      "id": "endrick",
+      "name": "Endrick",
+      "year": 2006,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Endrick",
+        "url": "https://fr.wikipedia.org/wiki/Endrick"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-christine-d-autriche",
+      "name": "Marie-Christine d'Autriche",
+      "year": 1858,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Régente d'Espagne.",
+      "source": {
+        "label": "Wikipédia : Marie-Christine d'Autriche (1858-1929)",
+        "url": "https://fr.wikipedia.org/wiki/Marie-Christine_d'Autriche_(1858-1929)"
+      },
+      "image": null
+    },
+    {
+      "id": "sarah-waters",
+      "name": "Sarah Waters",
+      "year": 1966,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivaine britannique.",
+      "source": {
+        "label": "Wikipédia : Sarah Waters",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Waters"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-connelly",
+      "name": "Michael Connelly",
+      "year": 1956,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste et écrivain américain de romans policiers.",
+      "source": {
+        "label": "Wikipédia : Michael Connelly",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Connelly"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-julius-reuter",
+      "name": "Paul Julius Reuter",
+      "year": 1816,
+      "country": "de",
+      "domain": "macro",
+      "summary": "Entrepreneur allemand.",
+      "source": {
+        "label": "Wikipédia : Paul Julius Reuter",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Julius_Reuter"
+      },
+      "image": null
+    },
+    {
+      "id": "damian-marley",
+      "name": "Damian Marley",
+      "year": 1978,
+      "country": "jm",
+      "domain": "culture",
+      "summary": "Chanteur de reggae jamaïcain.",
+      "source": {
+        "label": "Wikipédia : Damian Marley",
+        "url": "https://fr.wikipedia.org/wiki/Damian_Marley"
+      },
+      "image": null
+    },
+    {
+      "id": "rikako-kobayashi",
+      "name": "Rikako Kobayashi",
+      "year": 1997,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Joueuse de football japonaise.",
+      "source": {
+        "label": "Wikipédia : Rikako Kobayashi",
+        "url": "https://fr.wikipedia.org/wiki/Rikako_Kobayashi"
+      },
+      "image": null
+    },
+    {
+      "id": "marco-fabian",
+      "name": "Marco Fabián",
+      "year": 1989,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Footballeur mexicain.",
+      "source": {
+        "label": "Wikipédia : Marco Fabián",
+        "url": "https://fr.wikipedia.org/wiki/Marco_Fabi%C3%A1n"
+      },
+      "image": null
+    },
+    {
+      "id": "mohammed-dib",
+      "name": "Mohammed Dib",
+      "year": 1920,
+      "country": "dz",
+      "domain": "culture",
+      "summary": "Écrivain algérien.",
+      "source": {
+        "label": "Wikipédia : Mohammed Dib",
+        "url": "https://fr.wikipedia.org/wiki/Mohammed_Dib"
+      },
+      "image": null
+    },
+    {
+      "id": "veronique-tadjo",
+      "name": "Véronique Tadjo",
+      "year": 1955,
+      "country": "ci",
+      "domain": "culture",
+      "summary": "Femme de lettres et peintre ivoirienne.",
+      "source": {
+        "label": "Wikipédia : Véronique Tadjo",
+        "url": "https://fr.wikipedia.org/wiki/V%C3%A9ronique_Tadjo"
+      },
+      "image": null
+    }
+  ]
+}

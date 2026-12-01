@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-09",
+  "people": [
+    {
+      "id": "john-lennon",
+      "name": "John Lennon",
+      "year": 1940,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète britannique.",
+      "source": {
+        "label": "Wikipédia : John Lennon",
+        "url": "https://fr.wikipedia.org/wiki/John_Lennon"
+      },
+      "image": null
+    },
+    {
+      "id": "david-cameron",
+      "name": "David Cameron",
+      "year": 1966,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Premier ministre du Royaume-Uni de 2010 à 2016.",
+      "source": {
+        "label": "Wikipédia : David Cameron",
+        "url": "https://fr.wikipedia.org/wiki/David_Cameron"
+      },
+      "image": null
+    },
+    {
+      "id": "max-von-laue",
+      "name": "Max von Laue",
+      "year": 1879,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien allemand.",
+      "source": {
+        "label": "Wikipédia : Max von Laue",
+        "url": "https://fr.wikipedia.org/wiki/Max_von_Laue"
+      },
+      "image": null
+    },
+    {
+      "id": "nikolai-boukharine",
+      "name": "Nikolaï Boukharine",
+      "year": 1888,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Intellectuel, révolutionnaire et homme politique soviétique.",
+      "source": {
+        "label": "Wikipédia : Nikolaï Boukharine",
+        "url": "https://fr.wikipedia.org/wiki/Nikola%C3%AF_Boukharine"
+      },
+      "image": null
+    },
+    {
+      "id": "guillermo-del-toro",
+      "name": "Guillermo del Toro",
+      "year": 1964,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste et producteur mexicain.",
+      "source": {
+        "label": "Wikipédia : Guillermo del Toro",
+        "url": "https://fr.wikipedia.org/wiki/Guillermo_del_Toro"
+      },
+      "image": null
+    },
+    {
+      "id": "bella-hadid",
+      "name": "Bella Hadid",
+      "year": 1996,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Mannequin féminin américain.",
+      "source": {
+        "label": "Wikipédia : Bella Hadid",
+        "url": "https://fr.wikipedia.org/wiki/Bella_Hadid"
+      },
+      "image": null
+    },
+    {
+      "id": "france-gall",
+      "name": "France Gall",
+      "year": 1947,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse française.",
+      "source": {
+        "label": "Wikipédia : France Gall",
+        "url": "https://fr.wikipedia.org/wiki/France_Gall"
+      },
+      "image": null
+    },
+    {
+      "id": "jackson-browne",
+      "name": "Jackson Browne",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Jackson Browne",
+        "url": "https://fr.wikipedia.org/wiki/Jackson_Browne"
+      },
+      "image": null
+    },
+    {
+      "id": "jorge-burruchaga",
+      "name": "Jorge Burruchaga",
+      "year": 1962,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Jorge Burruchaga",
+        "url": "https://fr.wikipedia.org/wiki/Jorge_Burruchaga"
+      },
+      "image": null
+    },
+    {
+      "id": "sean-lennon",
+      "name": "Sean Lennon",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : Sean Lennon",
+        "url": "https://fr.wikipedia.org/wiki/Sean_Lennon"
+      },
+      "image": null
+    },
+    {
+      "id": "asisat-oshoala",
+      "name": "Asisat Oshoala",
+      "year": 1994,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeuse nigériane.",
+      "source": {
+        "label": "Wikipédia : Asisat Oshoala",
+        "url": "https://fr.wikipedia.org/wiki/Asisat_Oshoala"
+      },
+      "image": null
+    },
+    {
+      "id": "leonardo-padura",
+      "name": "Leonardo Padura",
+      "year": 1955,
+      "country": "cu",
+      "domain": "societe",
+      "summary": "Journaliste, scénariste et écrivain cubain.",
+      "source": {
+        "label": "Wikipédia : Leonardo Padura",
+        "url": "https://fr.wikipedia.org/wiki/Leonardo_Padura"
+      },
+      "image": null
+    },
+    {
+      "id": "simon-fairweather",
+      "name": "Simon Fairweather",
+      "year": 1969,
+      "country": "au",
+      "domain": "societe",
+      "summary": "Archer australien.",
+      "source": {
+        "label": "Wikipédia : Simon Fairweather",
+        "url": "https://fr.wikipedia.org/wiki/Simon_Fairweather"
+      },
+      "image": null
+    },
+    {
+      "id": "kusuo-kitamura",
+      "name": "Kusuo Kitamura",
+      "year": 1917,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Nageur japonais.",
+      "source": {
+        "label": "Wikipédia : Kusuo Kitamura",
+        "url": "https://fr.wikipedia.org/wiki/Kusuo_Kitamura"
+      },
+      "image": null
+    },
+    {
+      "id": "ge-fei",
+      "name": "Ge Fei",
+      "year": 1975,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Joueuse de badminton chinoise.",
+      "source": {
+        "label": "Wikipédia : Ge Fei (badminton)",
+        "url": "https://fr.wikipedia.org/wiki/Ge_Fei_(badminton)"
+      },
+      "image": null
+    }
+  ]
+}

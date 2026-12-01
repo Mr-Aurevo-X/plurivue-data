@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-07",
+  "people": [
+    {
+      "id": "charles-dickens",
+      "name": "Charles Dickens",
+      "year": 1812,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Romancier, dramaturge et journaliste anglais.",
+      "source": {
+        "label": "Wikipédia : Charles Dickens",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Dickens"
+      },
+      "image": null
+    },
+    {
+      "id": "sinclair-lewis",
+      "name": "Sinclair Lewis",
+      "year": 1885,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain, prix Nobel de littérature.",
+      "source": {
+        "label": "Wikipédia : Sinclair Lewis",
+        "url": "https://fr.wikipedia.org/wiki/Sinclair_Lewis"
+      },
+      "image": null
+    },
+    {
+      "id": "puyi",
+      "name": "Puyi",
+      "year": 1906,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Dernier empereur chinois mandchou de la dynastie Qing, plus tard gouverneur puis empereur du Mandchoukouo.",
+      "source": {
+        "label": "Wikipédia : Puyi",
+        "url": "https://fr.wikipedia.org/wiki/Puyi"
+      },
+      "image": null
+    },
+    {
+      "id": "godfrey-harold-hardy",
+      "name": "Godfrey Harold Hardy",
+      "year": 1877,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Mathématicien britannique.",
+      "source": {
+        "label": "Wikipédia : Godfrey Harold Hardy",
+        "url": "https://fr.wikipedia.org/wiki/Godfrey_Harold_Hardy"
+      },
+      "image": null
+    },
+    {
+      "id": "ashton-kutcher",
+      "name": "Ashton Kutcher",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Ashton Kutcher",
+        "url": "https://fr.wikipedia.org/wiki/Ashton_Kutcher"
+      },
+      "image": null
+    },
+    {
+      "id": "laura-ingalls-wilder",
+      "name": "Laura Ingalls Wilder",
+      "year": 1867,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivaine américaine des livres pour enfants.",
+      "source": {
+        "label": "Wikipédia : Laura Ingalls Wilder",
+        "url": "https://fr.wikipedia.org/wiki/Laura_Ingalls_Wilder"
+      },
+      "image": null
+    },
+    {
+      "id": "sergi-roberto",
+      "name": "Sergi Roberto",
+      "year": 1992,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Sergi Roberto",
+        "url": "https://fr.wikipedia.org/wiki/Sergi_Roberto"
+      },
+      "image": null
+    },
+    {
+      "id": "tony-tan-keng-yam",
+      "name": "Tony Tan Keng Yam",
+      "year": 1940,
+      "country": "sg",
+      "domain": "politique",
+      "summary": "Mathématicien, banquier et homme d'État singapourien.",
+      "source": {
+        "label": "Wikipédia : Tony Tan Keng Yam",
+        "url": "https://fr.wikipedia.org/wiki/Tony_Tan_Keng_Yam"
+      },
+      "image": null
+    },
+    {
+      "id": "juliette-greco",
+      "name": "Juliette Gréco",
+      "year": 1927,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse française de variétés et artiste dramatique.",
+      "source": {
+        "label": "Wikipédia : Juliette Gréco",
+        "url": "https://fr.wikipedia.org/wiki/Juliette_Gr%C3%A9co"
+      },
+      "image": null
+    },
+    {
+      "id": "helder-camara",
+      "name": "Hélder Câmara",
+      "year": 1909,
+      "country": "br",
+      "domain": "societe",
+      "summary": "Prélat catholique.",
+      "source": {
+        "label": "Wikipédia : Hélder Câmara",
+        "url": "https://fr.wikipedia.org/wiki/H%C3%A9lder_C%C3%A2mara"
+      },
+      "image": null
+    },
+    {
+      "id": "hector-babenco",
+      "name": "Héctor Babenco",
+      "year": 1946,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste et producteur de cinéma brésilien d'origine argentine.",
+      "source": {
+        "label": "Wikipédia : Héctor Babenco",
+        "url": "https://fr.wikipedia.org/wiki/H%C3%A9ctor_Babenco"
+      },
+      "image": null
+    },
+    {
+      "id": "volodymyr-kuts",
+      "name": "Volodymyr Kuts",
+      "year": 1927,
+      "country": "su",
+      "domain": "sport",
+      "summary": "Athlète soviétique.",
+      "source": {
+        "label": "Wikipédia : Volodymyr Kuts",
+        "url": "https://fr.wikipedia.org/wiki/Volodymyr_Kuts"
+      },
+      "image": null
+    },
+    {
+      "id": "estanislao-esteban-karlic",
+      "name": "Estanislao Esteban Karlic",
+      "year": 1926,
+      "country": "ar",
+      "domain": "societe",
+      "summary": "Prélat catholique argentin.",
+      "source": {
+        "label": "Wikipédia : Estanislao Esteban Karlic",
+        "url": "https://fr.wikipedia.org/wiki/Estanislao_Esteban_Karlic"
+      },
+      "image": null
+    },
+    {
+      "id": "nujabes",
+      "name": "Nujabes",
+      "year": 1974,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Musicien japonais.",
+      "source": {
+        "label": "Wikipédia : Nujabes",
+        "url": "https://fr.wikipedia.org/wiki/Nujabes"
+      },
+      "image": null
+    },
+    {
+      "id": "rafik-saifi",
+      "name": "Rafik Saïfi",
+      "year": 1975,
+      "country": "dz",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Rafik Saïfi",
+        "url": "https://fr.wikipedia.org/wiki/Rafik_Sa%C3%AFfi"
+      },
+      "image": null
+    }
+  ]
+}

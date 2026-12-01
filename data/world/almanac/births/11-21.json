@@ -1,0 +1,136 @@
+{
+  "schema_version": "1",
+  "month_day": "11-21",
+  "people": [
+    {
+      "id": "voltaire",
+      "name": "Voltaire",
+      "year": 1694,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Écrivain et philosophe français.",
+      "source": {
+        "label": "Wikipédia : Voltaire",
+        "url": "https://fr.wikipedia.org/wiki/Voltaire"
+      },
+      "image": null
+    },
+    {
+      "id": "benoit-xv",
+      "name": "Benoît XV",
+      "year": 1854,
+      "country": "it",
+      "domain": "societe",
+      "summary": "258e pape de l’Église catholique, de 1914 à 1922.",
+      "source": {
+        "label": "Wikipédia : Benoît XV",
+        "url": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_XV"
+      },
+      "image": null
+    },
+    {
+      "id": "bjork",
+      "name": "Björk",
+      "year": 1965,
+      "country": "is",
+      "domain": "culture",
+      "summary": "Chanteuse, compositrice, musicienne et actrice islandaise.",
+      "source": {
+        "label": "Wikipédia : Björk",
+        "url": "https://fr.wikipedia.org/wiki/Bj%C3%B6rk"
+      },
+      "image": null
+    },
+    {
+      "id": "goldie-hawn",
+      "name": "Goldie Hawn",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Goldie Hawn",
+        "url": "https://fr.wikipedia.org/wiki/Goldie_Hawn"
+      },
+      "image": null
+    },
+    {
+      "id": "jesus-navas",
+      "name": "Jesús Navas",
+      "year": 1985,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Jesús Navas",
+        "url": "https://fr.wikipedia.org/wiki/Jes%C3%BAs_Navas"
+      },
+      "image": null
+    },
+    {
+      "id": "carly-rae-jepsen",
+      "name": "Carly Rae Jepsen",
+      "year": 1985,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse et auteure-compositrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Carly Rae Jepsen",
+        "url": "https://fr.wikipedia.org/wiki/Carly_Rae_Jepsen"
+      },
+      "image": null
+    },
+    {
+      "id": "jena-malone",
+      "name": "Jena Malone",
+      "year": 1984,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et musicienne américaine.",
+      "source": {
+        "label": "Wikipédia : Jena Malone",
+        "url": "https://fr.wikipedia.org/wiki/Jena_Malone"
+      },
+      "image": null
+    },
+    {
+      "id": "dick-durbin",
+      "name": "Dick Durbin",
+      "year": 1944,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Sénateur des États-Unis pour l'Illinois depuis 1997.",
+      "source": {
+        "label": "Wikipédia : Dick Durbin",
+        "url": "https://fr.wikipedia.org/wiki/Dick_Durbin"
+      },
+      "image": null
+    },
+    {
+      "id": "park-hae-soo",
+      "name": "Park Hae-soo",
+      "year": 1981,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Park Hae-soo",
+        "url": "https://fr.wikipedia.org/wiki/Park_Hae-soo"
+      },
+      "image": null
+    },
+    {
+      "id": "toshihiko-koga",
+      "name": "Toshihiko Koga",
+      "year": 1967,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Judoka japonais.",
+      "source": {
+        "label": "Wikipédia : Toshihiko Koga",
+        "url": "https://fr.wikipedia.org/wiki/Toshihiko_Koga"
+      },
+      "image": null
+    }
+  ]
+}

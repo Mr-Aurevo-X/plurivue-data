@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-25",
+  "people": [
+    {
+      "id": "george-orwell",
+      "name": "George Orwell",
+      "year": 1903,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : George Orwell",
+        "url": "https://fr.wikipedia.org/wiki/George_Orwell"
+      },
+      "image": null
+    },
+    {
+      "id": "antoni-gaudi",
+      "name": "Antoni Gaudí",
+      "year": 1852,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Architecte catalan.",
+      "source": {
+        "label": "Wikipédia : Antoni Gaudí",
+        "url": "https://fr.wikipedia.org/wiki/Antoni_Gaud%C3%AD"
+      },
+      "image": null
+    },
+    {
+      "id": "george-michael",
+      "name": "George Michael",
+      "year": 1963,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur anglais.",
+      "source": {
+        "label": "Wikipédia : George Michael",
+        "url": "https://fr.wikipedia.org/wiki/George_Michael"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-kramnik",
+      "name": "Vladimir Kramnik",
+      "year": 1975,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur d'échecs russe.",
+      "source": {
+        "label": "Wikipédia : Vladimir Kramnik",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Kramnik"
+      },
+      "image": null
+    },
+    {
+      "id": "sidney-lumet",
+      "name": "Sidney Lumet",
+      "year": 1924,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Sidney Lumet",
+        "url": "https://fr.wikipedia.org/wiki/Sidney_Lumet"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-castex",
+      "name": "Jean Castex",
+      "year": 1965,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Haut fonctionnaire et homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Jean Castex",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Castex"
+      },
+      "image": null
+    },
+    {
+      "id": "sonia-sotomayor",
+      "name": "Sonia Sotomayor",
+      "year": 1954,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Juge à la Cour suprême des États-Unis depuis 2009.",
+      "source": {
+        "label": "Wikipédia : Sonia Sotomayor",
+        "url": "https://fr.wikipedia.org/wiki/Sonia_Sotomayor"
+      },
+      "image": null
+    },
+    {
+      "id": "karisma-kapoor",
+      "name": "Karisma Kapoor",
+      "year": 1974,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Actrice indienne.",
+      "source": {
+        "label": "Wikipédia : Karisma Kapoor",
+        "url": "https://fr.wikipedia.org/wiki/Karisma_Kapoor"
+      },
+      "image": null
+    },
+    {
+      "id": "yann-martel",
+      "name": "Yann Martel",
+      "year": 1963,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Écrivain canadien.",
+      "source": {
+        "label": "Wikipédia : Yann Martel",
+        "url": "https://fr.wikipedia.org/wiki/Yann_Martel"
+      },
+      "image": null
+    },
+    {
+      "id": "rodrigo-bentancur",
+      "name": "Rodrigo Bentancur",
+      "year": 1997,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Rodrigo Bentancur",
+        "url": "https://fr.wikipedia.org/wiki/Rodrigo_Bentancur"
+      },
+      "image": null
+    },
+    {
+      "id": "william-howard-stein",
+      "name": "William Howard Stein",
+      "year": 1911,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : William Howard Stein",
+        "url": "https://fr.wikipedia.org/wiki/William_Howard_Stein"
+      },
+      "image": null
+    },
+    {
+      "id": "mikhail-youzhny",
+      "name": "Mikhail Youzhny",
+      "year": 1982,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Mikhail Youzhny",
+        "url": "https://fr.wikipedia.org/wiki/Mikhail_Youzhny"
+      },
+      "image": null
+    },
+    {
+      "id": "romeo-dallaire",
+      "name": "Roméo Dallaire",
+      "year": 1946,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Militaire à la retraite et personnalité politique canadienne.",
+      "source": {
+        "label": "Wikipédia : Roméo Dallaire",
+        "url": "https://fr.wikipedia.org/wiki/Rom%C3%A9o_Dallaire"
+      },
+      "image": null
+    },
+    {
+      "id": "william-goh",
+      "name": "William Goh",
+      "year": 1957,
+      "country": "sg",
+      "domain": "societe",
+      "summary": "Cardinal catholique singapourien.",
+      "source": {
+        "label": "Wikipédia : William Goh",
+        "url": "https://fr.wikipedia.org/wiki/William_Goh"
+      },
+      "image": null
+    }
+  ]
+}

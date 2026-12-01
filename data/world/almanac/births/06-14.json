@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-14",
+  "people": [
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "year": 1946,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme d'affaires et homme d'État américain.",
+      "source": {
+        "label": "Wikipédia : Donald Trump",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Trump"
+      },
+      "image": null
+    },
+    {
+      "id": "harriet-beecher-stowe",
+      "name": "Harriet Beecher Stowe",
+      "year": 1811,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Romancière, journaliste et militante abolitionniste américaine.",
+      "source": {
+        "label": "Wikipédia : Harriet Beecher Stowe",
+        "url": "https://fr.wikipedia.org/wiki/Harriet_Beecher_Stowe"
+      },
+      "image": null
+    },
+    {
+      "id": "steffi-graf",
+      "name": "Steffi Graf",
+      "year": 1969,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Joueuse de tennis allemande.",
+      "source": {
+        "label": "Wikipédia : Steffi Graf",
+        "url": "https://fr.wikipedia.org/wiki/Steffi_Graf"
+      },
+      "image": null
+    },
+    {
+      "id": "karl-landsteiner",
+      "name": "Karl Landsteiner",
+      "year": 1868,
+      "country": "at",
+      "domain": "sante",
+      "summary": "Biologiste et médecin autrichien, a distingué les premiers groupes sanguins.",
+      "source": {
+        "label": "Wikipédia : Karl Landsteiner",
+        "url": "https://fr.wikipedia.org/wiki/Karl_Landsteiner"
+      },
+      "image": null
+    },
+    {
+      "id": "lucy-hale",
+      "name": "Lucy Hale",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et auteure-compositrice-interprète américaine.",
+      "source": {
+        "label": "Wikipédia : Lucy Hale",
+        "url": "https://fr.wikipedia.org/wiki/Lucy_Hale"
+      },
+      "image": null
+    },
+    {
+      "id": "lang-lang",
+      "name": "Lang Lang",
+      "year": 1982,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Pianiste et concertiste chinois de renommée internationale.",
+      "source": {
+        "label": "Wikipédia : Lang Lang",
+        "url": "https://fr.wikipedia.org/wiki/Lang_Lang"
+      },
+      "image": null
+    },
+    {
+      "id": "sayat-nova",
+      "name": "Sayat-Nova",
+      "year": 1712,
+      "country": "ge",
+      "domain": "culture",
+      "summary": "Musicien et poète arménien.",
+      "source": {
+        "label": "Wikipédia : Sayat-Nova",
+        "url": "https://fr.wikipedia.org/wiki/Sayat-Nova"
+      },
+      "image": null
+    },
+    {
+      "id": "massimo-oddo",
+      "name": "Massimo Oddo",
+      "year": 1976,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Massimo Oddo",
+        "url": "https://fr.wikipedia.org/wiki/Massimo_Oddo"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-adelaide",
+      "name": "Marie-Adélaïde",
+      "year": 1894,
+      "country": "lu",
+      "domain": "societe",
+      "summary": "Grande-duchesse de Luxembourg de 1912 à 1919.",
+      "source": {
+        "label": "Wikipédia : Marie-Adélaïde (grande-duchesse de Luxembourg)",
+        "url": "https://fr.wikipedia.org/wiki/Marie-Ad%C3%A9la%C3%AFde_(grande-duchesse_de_Luxembourg)"
+      },
+      "image": null
+    },
+    {
+      "id": "papa-wemba",
+      "name": "Papa Wemba",
+      "year": 1949,
+      "country": "cd",
+      "domain": "culture",
+      "summary": "Chanteur, musicien et acteur congolais.",
+      "source": {
+        "label": "Wikipédia : Papa Wemba",
+        "url": "https://fr.wikipedia.org/wiki/Papa_Wemba"
+      },
+      "image": null
+    },
+    {
+      "id": "paradorn-srichaphan",
+      "name": "Paradorn Srichaphan",
+      "year": 1979,
+      "country": "th",
+      "domain": "sport",
+      "summary": "Joueur de tennis thaïlandais.",
+      "source": {
+        "label": "Wikipédia : Paradorn Srichaphan",
+        "url": "https://fr.wikipedia.org/wiki/Paradorn_Srichaphan"
+      },
+      "image": null
+    },
+    {
+      "id": "bora-kostic",
+      "name": "Bora Kostić",
+      "year": 1930,
+      "country": "yu",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball yougoslave.",
+      "source": {
+        "label": "Wikipédia : Bora Kostić",
+        "url": "https://fr.wikipedia.org/wiki/Bora_Kosti%C4%87"
+      },
+      "image": null
+    },
+    {
+      "id": "sullivan-stapleton",
+      "name": "Sullivan Stapleton",
+      "year": 1977,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Sullivan Stapleton",
+        "url": "https://fr.wikipedia.org/wiki/Sullivan_Stapleton"
+      },
+      "image": null
+    },
+    {
+      "id": "ahmad-zahir",
+      "name": "Ahmad Zahir",
+      "year": 1946,
+      "country": "af",
+      "domain": "culture",
+      "summary": "Musicien afghan.",
+      "source": {
+        "label": "Wikipédia : Ahmad Zahir",
+        "url": "https://fr.wikipedia.org/wiki/Ahmad_Zahir"
+      },
+      "image": null
+    },
+    {
+      "id": "claudia-tagbo",
+      "name": "Claudia Tagbo",
+      "year": 1973,
+      "country": "ci",
+      "domain": "culture",
+      "summary": "Actrice ivoirienne.",
+      "source": {
+        "label": "Wikipédia : Claudia Tagbo",
+        "url": "https://fr.wikipedia.org/wiki/Claudia_Tagbo"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-17",
+  "people": [
+    {
+      "id": "michael-jordan",
+      "name": "Michael Jordan",
+      "year": 1963,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Michael Jordan",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Jordan"
+      },
+      "image": null
+    },
+    {
+      "id": "paris-hilton",
+      "name": "Paris Hilton",
+      "year": 1981,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Entrepreneure américaine.",
+      "source": {
+        "label": "Wikipédia : Paris Hilton",
+        "url": "https://fr.wikipedia.org/wiki/Paris_Hilton"
+      },
+      "image": null
+    },
+    {
+      "id": "ed-sheeran",
+      "name": "Ed Sheeran",
+      "year": 1991,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète et guitariste anglais.",
+      "source": {
+        "label": "Wikipédia : Ed Sheeran",
+        "url": "https://fr.wikipedia.org/wiki/Ed_Sheeran"
+      },
+      "image": null
+    },
+    {
+      "id": "otto-stern",
+      "name": "Otto Stern",
+      "year": 1888,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien allemand.",
+      "source": {
+        "label": "Wikipédia : Otto Stern",
+        "url": "https://fr.wikipedia.org/wiki/Otto_Stern"
+      },
+      "image": null
+    },
+    {
+      "id": "bonnie-wright",
+      "name": "Bonnie Wright",
+      "year": 1991,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique connue principalement pour son rôle de  Ginny Weasley dans la série des films à succès Harry Potter.",
+      "source": {
+        "label": "Wikipédia : Bonnie Wright",
+        "url": "https://fr.wikipedia.org/wiki/Bonnie_Wright"
+      },
+      "image": null
+    },
+    {
+      "id": "alejandro-jodorowsky",
+      "name": "Alejandro Jodorowsky",
+      "year": 1929,
+      "country": "cl",
+      "domain": "culture",
+      "summary": "Réalisateur, acteur, auteur de film et scénariste de bande dessinée.",
+      "source": {
+        "label": "Wikipédia : Alejandro Jodorowsky",
+        "url": "https://fr.wikipedia.org/wiki/Alejandro_Jodorowsky"
+      },
+      "image": null
+    },
+    {
+      "id": "adriano",
+      "name": "Adriano",
+      "year": 1982,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Adriano (football, février 1982)",
+        "url": "https://fr.wikipedia.org/wiki/Adriano_(football,_f%C3%A9vrier_1982)"
+      },
+      "image": null
+    },
+    {
+      "id": "rene-laennec",
+      "name": "René Laennec",
+      "year": 1781,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin français, inventeur du stéthoscope.",
+      "source": {
+        "label": "Wikipédia : René Laennec",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Laennec"
+      },
+      "image": null
+    },
+    {
+      "id": "dominic-purcell",
+      "name": "Dominic Purcell",
+      "year": 1970,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Dominic Purcell",
+        "url": "https://fr.wikipedia.org/wiki/Dominic_Purcell"
+      },
+      "image": null
+    },
+    {
+      "id": "andrei-korotaiev",
+      "name": "Andreï Korotaïev",
+      "year": 1961,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Orientaliste russe.",
+      "source": {
+        "label": "Wikipédia : Andreï Korotaïev",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Korota%C3%AFev"
+      },
+      "image": null
+    },
+    {
+      "id": "loreena-mckennitt",
+      "name": "Loreena McKennitt",
+      "year": 1957,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse, compositrice et musicienne canadienne.",
+      "source": {
+        "label": "Wikipédia : Loreena McKennitt",
+        "url": "https://fr.wikipedia.org/wiki/Loreena_McKennitt"
+      },
+      "image": null
+    },
+    {
+      "id": "thomas-j-watson",
+      "name": "Thomas J. Watson",
+      "year": 1874,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Entrepreneur américain.",
+      "source": {
+        "label": "Wikipédia : Thomas J. Watson",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_J._Watson"
+      },
+      "image": null
+    },
+    {
+      "id": "cara-black",
+      "name": "Cara Black",
+      "year": 1979,
+      "country": "zw",
+      "domain": "sport",
+      "summary": "Joueuse de tennis zimbabwéenne.",
+      "source": {
+        "label": "Wikipédia : Cara Black",
+        "url": "https://fr.wikipedia.org/wiki/Cara_Black"
+      },
+      "image": null
+    },
+    {
+      "id": "alex-de-minaur",
+      "name": "Alex de Minaur",
+      "year": 1999,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de tennis australien.",
+      "source": {
+        "label": "Wikipédia : Alex de Minaur",
+        "url": "https://fr.wikipedia.org/wiki/Alex_de_Minaur"
+      },
+      "image": null
+    },
+    {
+      "id": "meena-alexander",
+      "name": "Meena Alexander",
+      "year": 1951,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Écrivaine indienne.",
+      "source": {
+        "label": "Wikipédia : Meena Alexander",
+        "url": "https://fr.wikipedia.org/wiki/Meena_Alexander"
+      },
+      "image": null
+    }
+  ]
+}

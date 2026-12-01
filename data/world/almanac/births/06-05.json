@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-05",
+  "people": [
+    {
+      "id": "john-maynard-keynes",
+      "name": "John Maynard Keynes",
+      "year": 1883,
+      "country": "gb",
+      "domain": "macro",
+      "summary": "Économiste britannique.",
+      "source": {
+        "label": "Wikipédia : John Maynard Keynes",
+        "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes"
+      },
+      "image": null
+    },
+    {
+      "id": "federico-garcia-lorca",
+      "name": "Federico García Lorca",
+      "year": 1898,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Poète, dramaturge, peintre, pianiste et compositeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Federico García Lorca",
+        "url": "https://fr.wikipedia.org/wiki/Federico_Garc%C3%ADa_Lorca"
+      },
+      "image": null
+    },
+    {
+      "id": "mark-wahlberg",
+      "name": "Mark Wahlberg",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, chanteur et producteur de cinéma et télévision américain.",
+      "source": {
+        "label": "Wikipédia : Mark Wahlberg",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Wahlberg"
+      },
+      "image": null
+    },
+    {
+      "id": "teodoro-obiang-nguema-mbasogo",
+      "name": "Teodoro Obiang Nguema Mbasogo",
+      "year": 1942,
+      "country": "gq",
+      "domain": "politique",
+      "summary": "Homme d'État équatoguinéen.",
+      "source": {
+        "label": "Wikipédia : Teodoro Obiang Nguema Mbasogo",
+        "url": "https://fr.wikipedia.org/wiki/Teodoro_Obiang_Nguema_Mbasogo"
+      },
+      "image": null
+    },
+    {
+      "id": "pancho-villa",
+      "name": "Pancho Villa",
+      "year": 1878,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Chef révolutionnaire mexicain.",
+      "source": {
+        "label": "Wikipédia : Pancho Villa",
+        "url": "https://fr.wikipedia.org/wiki/Pancho_Villa"
+      },
+      "image": null
+    },
+    {
+      "id": "ioulia-lipnitskaia",
+      "name": "Ioulia Lipnitskaïa",
+      "year": 1998,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Patineuse artistique russe.",
+      "source": {
+        "label": "Wikipédia : Ioulia Lipnitskaïa",
+        "url": "https://fr.wikipedia.org/wiki/Ioulia_Lipnitska%C3%AFa"
+      },
+      "image": null
+    },
+    {
+      "id": "martha-argerich",
+      "name": "Martha Argerich",
+      "year": 1941,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Pianiste argentine.",
+      "source": {
+        "label": "Wikipédia : Martha Argerich",
+        "url": "https://fr.wikipedia.org/wiki/Martha_Argerich"
+      },
+      "image": null
+    },
+    {
+      "id": "troye-sivan",
+      "name": "Troye Sivan",
+      "year": 1995,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteur et acteur australien.",
+      "source": {
+        "label": "Wikipédia : Troye Sivan",
+        "url": "https://fr.wikipedia.org/wiki/Troye_Sivan"
+      },
+      "image": null
+    },
+    {
+      "id": "helene-cixous",
+      "name": "Hélène Cixous",
+      "year": 1937,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Écrivaine et philosophe française.",
+      "source": {
+        "label": "Wikipédia : Hélène Cixous",
+        "url": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Cixous"
+      },
+      "image": null
+    },
+    {
+      "id": "laurie-anderson",
+      "name": "Laurie Anderson",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Artiste expérimentale et musicienne.",
+      "source": {
+        "label": "Wikipédia : Laurie Anderson",
+        "url": "https://fr.wikipedia.org/wiki/Laurie_Anderson"
+      },
+      "image": null
+    },
+    {
+      "id": "elena-cornaro-piscopia",
+      "name": "Elena Cornaro Piscopia",
+      "year": 1646,
+      "country": "it",
+      "domain": "science",
+      "summary": "Philosophe et mathématicienne italienne.",
+      "source": {
+        "label": "Wikipédia : Elena Cornaro Piscopia",
+        "url": "https://fr.wikipedia.org/wiki/Elena_Cornaro_Piscopia"
+      },
+      "image": null
+    },
+    {
+      "id": "joe-clark",
+      "name": "Joe Clark",
+      "year": 1939,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme d'État canadien.",
+      "source": {
+        "label": "Wikipédia : Joe Clark",
+        "url": "https://fr.wikipedia.org/wiki/Joe_Clark"
+      },
+      "image": null
+    },
+    {
+      "id": "emily-seebohm",
+      "name": "Emily Seebohm",
+      "year": 1992,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Nageuse australienne.",
+      "source": {
+        "label": "Wikipédia : Emily Seebohm",
+        "url": "https://fr.wikipedia.org/wiki/Emily_Seebohm"
+      },
+      "image": null
+    },
+    {
+      "id": "roger-michell",
+      "name": "Roger Michell",
+      "year": 1956,
+      "country": "za",
+      "domain": "culture",
+      "summary": "Régisseur de théâtre, télévision et cinéma sud-africain.",
+      "source": {
+        "label": "Wikipédia : Roger Michell",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Michell"
+      },
+      "image": null
+    },
+    {
+      "id": "joe-deloach",
+      "name": "Joe DeLoach",
+      "year": 1967,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américain.",
+      "source": {
+        "label": "Wikipédia : Joe DeLoach",
+        "url": "https://fr.wikipedia.org/wiki/Joe_DeLoach"
+      },
+      "image": null
+    }
+  ]
+}

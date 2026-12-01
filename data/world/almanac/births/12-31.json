@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-31",
+  "people": [
+    {
+      "id": "henri-matisse",
+      "name": "Henri Matisse",
+      "year": 1869,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre, dessinateur, sculpteur et graveur français.",
+      "source": {
+        "label": "Wikipédia : Henri Matisse",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Matisse"
+      },
+      "image": null
+    },
+    {
+      "id": "anthony-hopkins",
+      "name": "Anthony Hopkins",
+      "year": 1937,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur, compositeur, scénariste, réalisateur et producteur de cinéma britannique naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Anthony Hopkins",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Hopkins"
+      },
+      "image": null
+    },
+    {
+      "id": "alex-ferguson",
+      "name": "Alex Ferguson",
+      "year": 1941,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur écossais.",
+      "source": {
+        "label": "Wikipédia : Alex Ferguson",
+        "url": "https://fr.wikipedia.org/wiki/Alex_Ferguson"
+      },
+      "image": null
+    },
+    {
+      "id": "george-marshall",
+      "name": "George Marshall",
+      "year": 1880,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Général américain du XXe siècle.",
+      "source": {
+        "label": "Wikipédia : George Marshall (général)",
+        "url": "https://fr.wikipedia.org/wiki/George_Marshall_(g%C3%A9n%C3%A9ral)"
+      },
+      "image": null
+    },
+    {
+      "id": "salmane-ben-abdelaziz-al-saoud",
+      "name": "Salmane ben Abdelaziz Al Saoud",
+      "year": 1935,
+      "country": "sa",
+      "domain": "politique",
+      "summary": "Roi d'Arabie Saoudite.",
+      "source": {
+        "label": "Wikipédia : Salmane ben Abdelaziz Al Saoud",
+        "url": "https://fr.wikipedia.org/wiki/Salmane_ben_Abdelaziz_Al_Saoud"
+      },
+      "image": null
+    },
+    {
+      "id": "psy",
+      "name": "Psy",
+      "year": 1977,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur et danseur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Psy (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Psy_(chanteur)"
+      },
+      "image": null
+    },
+    {
+      "id": "donna-summer",
+      "name": "Donna Summer",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Donna Summer",
+        "url": "https://fr.wikipedia.org/wiki/Donna_Summer"
+      },
+      "image": null
+    },
+    {
+      "id": "donald-trump-jr",
+      "name": "Donald Trump, Jr.",
+      "year": 1977,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Fils de Donald Trump.",
+      "source": {
+        "label": "Wikipédia : Donald Trump, Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Trump,_Jr."
+      },
+      "image": null
+    },
+    {
+      "id": "seydou-doumbia",
+      "name": "Seydou Doumbia",
+      "year": 1987,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Seydou Doumbia",
+        "url": "https://fr.wikipedia.org/wiki/Seydou_Doumbia"
+      },
+      "image": null
+    },
+    {
+      "id": "rita-lee",
+      "name": "Rita Lee",
+      "year": 1947,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Musicienne, chanteuse et multi-instrumentiste brésilienne.",
+      "source": {
+        "label": "Wikipédia : Rita Lee",
+        "url": "https://fr.wikipedia.org/wiki/Rita_Lee"
+      },
+      "image": null
+    },
+    {
+      "id": "gerhard-ludwig-muller",
+      "name": "Gerhard Ludwig Müller",
+      "year": 1947,
+      "country": "de",
+      "domain": "societe",
+      "summary": "Prélat catholique allemand.",
+      "source": {
+        "label": "Wikipédia : Gerhard Ludwig Müller",
+        "url": "https://fr.wikipedia.org/wiki/Gerhard_Ludwig_M%C3%BCller"
+      },
+      "image": null
+    },
+    {
+      "id": "alexander-bolshunov",
+      "name": "Alexander Bolshunov",
+      "year": 1996,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Fondeur russe.",
+      "source": {
+        "label": "Wikipédia : Alexander Bolshunov",
+        "url": "https://fr.wikipedia.org/wiki/Alexander_Bolshunov"
+      },
+      "image": null
+    },
+    {
+      "id": "viktor-afanassiev",
+      "name": "Viktor Afanassiev",
+      "year": 1948,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Viktor Afanassiev",
+        "url": "https://fr.wikipedia.org/wiki/Viktor_Afanassiev"
+      },
+      "image": null
+    },
+    {
+      "id": "elizabeth-arden",
+      "name": "Elizabeth Arden",
+      "year": 1881,
+      "country": "ca",
+      "domain": "macro",
+      "summary": "Femme d'affaires canadienne.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Arden",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Arden"
+      },
+      "image": null
+    },
+    {
+      "id": "richie-mccaw",
+      "name": "Richie McCaw",
+      "year": 1980,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Joueur néo-zélandais de rugby à XV.",
+      "source": {
+        "label": "Wikipédia : Richie McCaw",
+        "url": "https://fr.wikipedia.org/wiki/Richie_McCaw"
+      },
+      "image": null
+    }
+  ]
+}

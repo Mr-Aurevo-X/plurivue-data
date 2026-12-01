@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "03-30",
+  "people": [
+    {
+      "id": "vincent-van-gogh",
+      "name": "Vincent van Gogh",
+      "year": 1853,
+      "country": "nl",
+      "domain": "culture",
+      "summary": "Peintre néerlandais.",
+      "source": {
+        "label": "Wikipédia : Vincent van Gogh",
+        "url": "https://fr.wikipedia.org/wiki/Vincent_van_Gogh"
+      },
+      "image": null
+    },
+    {
+      "id": "francisco-de-goya",
+      "name": "Francisco de Goya",
+      "year": 1746,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Peintre et graveur espagnol.",
+      "source": {
+        "label": "Wikipédia : Francisco de Goya",
+        "url": "https://fr.wikipedia.org/wiki/Francisco_de_Goya"
+      },
+      "image": null
+    },
+    {
+      "id": "celine-dion",
+      "name": "Céline Dion",
+      "year": 1968,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Céline Dion",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9line_Dion"
+      },
+      "image": null
+    },
+    {
+      "id": "norah-jones",
+      "name": "Norah Jones",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Norah Jones",
+        "url": "https://fr.wikipedia.org/wiki/Norah_Jones"
+      },
+      "image": null
+    },
+    {
+      "id": "warren-beatty",
+      "name": "Warren Beatty",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Warren Beatty",
+        "url": "https://fr.wikipedia.org/wiki/Warren_Beatty"
+      },
+      "image": null
+    },
+    {
+      "id": "samantha-stosur",
+      "name": "Samantha Stosur",
+      "year": 1984,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueuse de tennis australienne.",
+      "source": {
+        "label": "Wikipédia : Samantha Stosur",
+        "url": "https://fr.wikipedia.org/wiki/Samantha_Stosur"
+      },
+      "image": null
+    },
+    {
+      "id": "erwin-panofsky",
+      "name": "Erwin Panofsky",
+      "year": 1892,
+      "country": "de",
+      "domain": "science",
+      "summary": "Historien de l'art et essayiste allemand.",
+      "source": {
+        "label": "Wikipédia : Erwin Panofsky",
+        "url": "https://fr.wikipedia.org/wiki/Erwin_Panofsky"
+      },
+      "image": null
+    },
+    {
+      "id": "anitta",
+      "name": "Anitta",
+      "year": 1993,
+      "country": "br",
+      "domain": "macro",
+      "summary": "Chanteuse, compositrice, danseuse, mannequin, actrice, femme d'affaires et présentatrice brésilienne.",
+      "source": {
+        "label": "Wikipédia : Anitta (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Anitta_(chanteuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-badinter",
+      "name": "Robert Badinter",
+      "year": 1928,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique, juriste et essayiste français.",
+      "source": {
+        "label": "Wikipédia : Robert Badinter",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Badinter"
+      },
+      "image": null
+    },
+    {
+      "id": "cha-eun-woo",
+      "name": "Cha Eun-woo",
+      "year": 1997,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur et chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Cha Eun-woo",
+        "url": "https://fr.wikipedia.org/wiki/Cha_Eun-woo"
+      },
+      "image": null
+    },
+    {
+      "id": "jerry-lucas",
+      "name": "Jerry Lucas",
+      "year": 1940,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Jerry Lucas",
+        "url": "https://fr.wikipedia.org/wiki/Jerry_Lucas"
+      },
+      "image": null
+    },
+    {
+      "id": "megumi-hayashibara",
+      "name": "Megumi Hayashibara",
+      "year": 1967,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Doubleuse et chanteuse japonaise.",
+      "source": {
+        "label": "Wikipédia : Megumi Hayashibara",
+        "url": "https://fr.wikipedia.org/wiki/Megumi_Hayashibara"
+      },
+      "image": null
+    },
+    {
+      "id": "elena-kondakova",
+      "name": "Elena Kondakova",
+      "year": 1957,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Personnalité politique russe.",
+      "source": {
+        "label": "Wikipédia : Elena Kondakova",
+        "url": "https://fr.wikipedia.org/wiki/Elena_Kondakova"
+      },
+      "image": null
+    },
+    {
+      "id": "obadele-thompson",
+      "name": "Obadele Thompson",
+      "year": 1976,
+      "country": "bb",
+      "domain": "sport",
+      "summary": "Athlète barbadien spécialiste du sprint.",
+      "source": {
+        "label": "Wikipédia : Obadele Thompson",
+        "url": "https://fr.wikipedia.org/wiki/Obadele_Thompson"
+      },
+      "image": null
+    }
+  ]
+}

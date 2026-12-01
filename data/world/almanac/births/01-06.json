@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-06",
+  "people": [
+    {
+      "id": "rowan-atkinson",
+      "name": "Rowan Atkinson",
+      "year": 1955,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur, humoriste et scénariste britannique.",
+      "source": {
+        "label": "Wikipédia : Rowan Atkinson",
+        "url": "https://fr.wikipedia.org/wiki/Rowan_Atkinson"
+      },
+      "image": null
+    },
+    {
+      "id": "adriano-celentano",
+      "name": "Adriano Celentano",
+      "year": 1938,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète italien.",
+      "source": {
+        "label": "Wikipédia : Adriano Celentano",
+        "url": "https://fr.wikipedia.org/wiki/Adriano_Celentano"
+      },
+      "image": null
+    },
+    {
+      "id": "carl-sandburg",
+      "name": "Carl Sandburg",
+      "year": 1878,
+      "country": "us",
+      "domain": "science",
+      "summary": "Poète, historien, écrivain, journaliste américain.",
+      "source": {
+        "label": "Wikipédia : Carl Sandburg",
+        "url": "https://fr.wikipedia.org/wiki/Carl_Sandburg"
+      },
+      "image": null
+    },
+    {
+      "id": "heinrich-schliemann",
+      "name": "Heinrich Schliemann",
+      "year": 1822,
+      "country": "de",
+      "domain": "science",
+      "summary": "Archéologue allemand.",
+      "source": {
+        "label": "Wikipédia : Heinrich Schliemann",
+        "url": "https://fr.wikipedia.org/wiki/Heinrich_Schliemann"
+      },
+      "image": null
+    },
+    {
+      "id": "loretta-young",
+      "name": "Loretta Young",
+      "year": 1913,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Loretta Young",
+        "url": "https://fr.wikipedia.org/wiki/Loretta_Young"
+      },
+      "image": null
+    },
+    {
+      "id": "norman-reedus",
+      "name": "Norman Reedus",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Norman Reedus",
+        "url": "https://fr.wikipedia.org/wiki/Norman_Reedus"
+      },
+      "image": null
+    },
+    {
+      "id": "capucine",
+      "name": "Capucine",
+      "year": 1928,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Mannequin et actrice française, XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Capucine (actrice)",
+        "url": "https://fr.wikipedia.org/wiki/Capucine_(actrice)"
+      },
+      "image": null
+    },
+    {
+      "id": "abel-aguilar",
+      "name": "Abel Aguilar",
+      "year": 1985,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Footballeur colombien.",
+      "source": {
+        "label": "Wikipédia : Abel Aguilar",
+        "url": "https://fr.wikipedia.org/wiki/Abel_Aguilar"
+      },
+      "image": null
+    },
+    {
+      "id": "kapil-dev",
+      "name": "Kapil Dev",
+      "year": 1959,
+      "country": "in",
+      "domain": "sport",
+      "summary": "Joueur de cricket indien.",
+      "source": {
+        "label": "Wikipédia : Kapil Dev",
+        "url": "https://fr.wikipedia.org/wiki/Kapil_Dev"
+      },
+      "image": null
+    },
+    {
+      "id": "eliza-scanlen",
+      "name": "Eliza Scanlen",
+      "year": 1999,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Eliza Scanlen",
+        "url": "https://fr.wikipedia.org/wiki/Eliza_Scanlen"
+      },
+      "image": null
+    },
+    {
+      "id": "oleg-grigorievitch-makarov",
+      "name": "Oleg Grigorievitch Makarov",
+      "year": 1933,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Oleg Grigorievitch Makarov",
+        "url": "https://fr.wikipedia.org/wiki/Oleg_Grigorievitch_Makarov"
+      },
+      "image": null
+    },
+    {
+      "id": "lee-seung-woo",
+      "name": "Lee Seung-woo",
+      "year": 1998,
+      "country": "kr",
+      "domain": "sport",
+      "summary": "Footballeur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Lee Seung-woo",
+        "url": "https://fr.wikipedia.org/wiki/Lee_Seung-woo"
+      },
+      "image": null
+    },
+    {
+      "id": "courtney-eaton",
+      "name": "Courtney Eaton",
+      "year": 1996,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Mannequin et actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Courtney Eaton",
+        "url": "https://fr.wikipedia.org/wiki/Courtney_Eaton"
+      },
+      "image": null
+    },
+    {
+      "id": "mohamed-camara",
+      "name": "Mohamed Camara",
+      "year": 2000,
+      "country": "ml",
+      "domain": "sport",
+      "summary": "Footballeur malien.",
+      "source": {
+        "label": "Wikipédia : Mohamed Camara (football, 2000)",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Camara_(football,_2000)"
+      },
+      "image": null
+    },
+    {
+      "id": "david-saint-jacques",
+      "name": "David Saint-Jacques",
+      "year": 1970,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Astronaute québécois.",
+      "source": {
+        "label": "Wikipédia : David Saint-Jacques",
+        "url": "https://fr.wikipedia.org/wiki/David_Saint-Jacques"
+      },
+      "image": null
+    }
+  ]
+}

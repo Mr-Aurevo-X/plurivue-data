@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "05-29",
+  "people": [
+    {
+      "id": "peter-higgs",
+      "name": "Peter Higgs",
+      "year": 1929,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien britannique.",
+      "source": {
+        "label": "Wikipédia : Peter Higgs",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Higgs"
+      },
+      "image": null
+    },
+    {
+      "id": "oswald-spengler",
+      "name": "Oswald Spengler",
+      "year": 1880,
+      "country": "de",
+      "domain": "science",
+      "summary": "Historien et philosophe allemand.",
+      "source": {
+        "label": "Wikipédia : Oswald Spengler",
+        "url": "https://fr.wikipedia.org/wiki/Oswald_Spengler"
+      },
+      "image": null
+    },
+    {
+      "id": "bob-hope",
+      "name": "Bob Hope",
+      "year": 1903,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Bob Hope",
+        "url": "https://fr.wikipedia.org/wiki/Bob_Hope"
+      },
+      "image": null
+    },
+    {
+      "id": "annette-bening",
+      "name": "Annette Bening",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Annette Bening",
+        "url": "https://fr.wikipedia.org/wiki/Annette_Bening"
+      },
+      "image": null
+    },
+    {
+      "id": "andrei-archavine",
+      "name": "Andreï Archavine",
+      "year": 1981,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Footballeur russe.",
+      "source": {
+        "label": "Wikipédia : Andreï Archavine",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Archavine"
+      },
+      "image": null
+    },
+    {
+      "id": "louise-michel",
+      "name": "Louise Michel",
+      "year": 1830,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Institutrice et anarchiste française.",
+      "source": {
+        "label": "Wikipédia : Louise Michel",
+        "url": "https://fr.wikipedia.org/wiki/Louise_Michel"
+      },
+      "image": null
+    },
+    {
+      "id": "leon-bourgeois",
+      "name": "Léon Bourgeois",
+      "year": 1851,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État français.",
+      "source": {
+        "label": "Wikipédia : Léon Bourgeois",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Bourgeois"
+      },
+      "image": null
+    },
+    {
+      "id": "abdoulaye-wade",
+      "name": "Abdoulaye Wade",
+      "year": 1926,
+      "country": "sn",
+      "domain": "politique",
+      "summary": "Homme d'État sénégalais.",
+      "source": {
+        "label": "Wikipédia : Abdoulaye Wade",
+        "url": "https://fr.wikipedia.org/wiki/Abdoulaye_Wade"
+      },
+      "image": null
+    },
+    {
+      "id": "la-toya-jackson",
+      "name": "La Toya Jackson",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : La Toya Jackson",
+        "url": "https://fr.wikipedia.org/wiki/La_Toya_Jackson"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-ii-makoun",
+      "name": "Jean II Makoun",
+      "year": 1983,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur camerounais.",
+      "source": {
+        "label": "Wikipédia : Jean II Makoun",
+        "url": "https://fr.wikipedia.org/wiki/Jean_II_Makoun"
+      },
+      "image": null
+    },
+    {
+      "id": "ramil-guliyev",
+      "name": "Ramil Guliyev",
+      "year": 1990,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Athlète azéri naturalisé turc.",
+      "source": {
+        "label": "Wikipédia : Ramil Guliyev",
+        "url": "https://fr.wikipedia.org/wiki/Ramil_Guliyev"
+      },
+      "image": null
+    },
+    {
+      "id": "leah-goldberg",
+      "name": "Leah Goldberg",
+      "year": 1911,
+      "country": "il",
+      "domain": "culture",
+      "summary": "Poétesse israélienne.",
+      "source": {
+        "label": "Wikipédia : Leah Goldberg",
+        "url": "https://fr.wikipedia.org/wiki/Leah_Goldberg"
+      },
+      "image": null
+    },
+    {
+      "id": "varkey-vithayathil",
+      "name": "Varkey Vithayathil",
+      "year": 1927,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Cardinal de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Varkey Vithayathil",
+        "url": "https://fr.wikipedia.org/wiki/Varkey_Vithayathil"
+      },
+      "image": null
+    },
+    {
+      "id": "claudio-cacapa",
+      "name": "Cláudio Caçapa",
+      "year": 1976,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur brésilien et français.",
+      "source": {
+        "label": "Wikipédia : Cláudio Caçapa",
+        "url": "https://fr.wikipedia.org/wiki/Cl%C3%A1udio_Ca%C3%A7apa"
+      },
+      "image": null
+    },
+    {
+      "id": "abdel-rahman-mounif",
+      "name": "Abdel Rahman Mounif",
+      "year": 1933,
+      "country": "jo",
+      "domain": "culture",
+      "summary": "Écrivain saoudien.",
+      "source": {
+        "label": "Wikipédia : Abdel Rahman Mounif",
+        "url": "https://fr.wikipedia.org/wiki/Abdel_Rahman_Mounif"
+      },
+      "image": null
+    }
+  ]
+}

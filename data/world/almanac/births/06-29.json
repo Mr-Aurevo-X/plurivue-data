@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "month_day": "06-29",
+  "people": [
+    {
+      "id": "antoine-de-saint-exupery",
+      "name": "Antoine de Saint-Exupéry",
+      "year": 1900,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Écrivain et aviateur français.",
+      "source": {
+        "label": "Wikipédia : Antoine de Saint-Exupéry",
+        "url": "https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry"
+      },
+      "image": null
+    },
+    {
+      "id": "giacomo-leopardi",
+      "name": "Giacomo Leopardi",
+      "year": 1798,
+      "country": "it",
+      "domain": "societe",
+      "summary": "Aristocrate, moraliste, poète et philosophe italien.",
+      "source": {
+        "label": "Wikipédia : Giacomo Leopardi",
+        "url": "https://fr.wikipedia.org/wiki/Giacomo_Leopardi"
+      },
+      "image": null
+    },
+    {
+      "id": "giorgio-napolitano",
+      "name": "Giorgio Napolitano",
+      "year": 1925,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme d'État italien.",
+      "source": {
+        "label": "Wikipédia : Giorgio Napolitano",
+        "url": "https://fr.wikipedia.org/wiki/Giorgio_Napolitano"
+      },
+      "image": null
+    },
+    {
+      "id": "nicole-scherzinger",
+      "name": "Nicole Scherzinger",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse, danseuse, parolière et actrice américaine d'origine hawaïenne.",
+      "source": {
+        "label": "Wikipédia : Nicole Scherzinger",
+        "url": "https://fr.wikipedia.org/wiki/Nicole_Scherzinger"
+      },
+      "image": null
+    },
+    {
+      "id": "chandrika-kumaratunga",
+      "name": "Chandrika Kumaratunga",
+      "year": 1945,
+      "country": "lk",
+      "domain": "politique",
+      "summary": "Femme politique sri-lankaise.",
+      "source": {
+        "label": "Wikipédia : Chandrika Kumaratunga",
+        "url": "https://fr.wikipedia.org/wiki/Chandrika_Kumaratunga"
+      },
+      "image": null
+    },
+    {
+      "id": "samantha-smith",
+      "name": "Samantha Smith",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écolière américaine.",
+      "source": {
+        "label": "Wikipédia : Samantha Smith",
+        "url": "https://fr.wikipedia.org/wiki/Samantha_Smith"
+      },
+      "image": null
+    },
+    {
+      "id": "kawhi-leonard",
+      "name": "Kawhi Leonard",
+      "year": 1991,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Kawhi Leonard",
+        "url": "https://fr.wikipedia.org/wiki/Kawhi_Leonard"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-sophie-mutter",
+      "name": "Anne-Sophie Mutter",
+      "year": 1963,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Violoniste allemande.",
+      "source": {
+        "label": "Wikipédia : Anne-Sophie Mutter",
+        "url": "https://fr.wikipedia.org/wiki/Anne-Sophie_Mutter"
+      },
+      "image": null
+    },
+    {
+      "id": "theoren-fleury",
+      "name": "Theoren Fleury",
+      "year": 1968,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Theoren Fleury",
+        "url": "https://fr.wikipedia.org/wiki/Theoren_Fleury"
+      },
+      "image": null
+    }
+  ]
+}

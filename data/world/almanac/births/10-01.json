@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-01",
+  "people": [
+    {
+      "id": "theresa-may",
+      "name": "Theresa May",
+      "year": 1956,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Femme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Theresa May",
+        "url": "https://fr.wikipedia.org/wiki/Theresa_May"
+      },
+      "image": null
+    },
+    {
+      "id": "julie-andrews",
+      "name": "Julie Andrews",
+      "year": 1935,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse, metteuse en scène, danseuse et écrivaine britannique.",
+      "source": {
+        "label": "Wikipédia : Julie Andrews",
+        "url": "https://fr.wikipedia.org/wiki/Julie_Andrews"
+      },
+      "image": null
+    },
+    {
+      "id": "george-weah",
+      "name": "George Weah",
+      "year": 1966,
+      "country": "lr",
+      "domain": "politique",
+      "summary": "Footballeur et homme d'État libérien.",
+      "source": {
+        "label": "Wikipédia : George Weah",
+        "url": "https://fr.wikipedia.org/wiki/George_Weah"
+      },
+      "image": null
+    },
+    {
+      "id": "brie-larson",
+      "name": "Brie Larson",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Brie Larson",
+        "url": "https://fr.wikipedia.org/wiki/Brie_Larson"
+      },
+      "image": null
+    },
+    {
+      "id": "chen-ning-yang",
+      "name": "Chen Ning Yang",
+      "year": 1922,
+      "country": "cn",
+      "domain": "science",
+      "summary": "Physicien chinois.",
+      "source": {
+        "label": "Wikipédia : Chen Ning Yang",
+        "url": "https://fr.wikipedia.org/wiki/Chen_Ning_Yang"
+      },
+      "image": null
+    },
+    {
+      "id": "mia-mottley",
+      "name": "Mia Mottley",
+      "year": 1965,
+      "country": "bb",
+      "domain": "politique",
+      "summary": "Femme d'État barbadienne.",
+      "source": {
+        "label": "Wikipédia : Mia Mottley",
+        "url": "https://fr.wikipedia.org/wiki/Mia_Mottley"
+      },
+      "image": null
+    },
+    {
+      "id": "youssou-n-dour",
+      "name": "Youssou N'Dour",
+      "year": 1959,
+      "country": "sn",
+      "domain": "politique",
+      "summary": "Chanteur, compositeur et homme politique sénégalais.",
+      "source": {
+        "label": "Wikipédia : Youssou N'Dour",
+        "url": "https://fr.wikipedia.org/wiki/Youssou_N'Dour"
+      },
+      "image": null
+    },
+    {
+      "id": "lev-goumilev",
+      "name": "Lev Goumilev",
+      "year": 1912,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Universitaire russe.",
+      "source": {
+        "label": "Wikipédia : Lev Goumilev",
+        "url": "https://fr.wikipedia.org/wiki/Lev_Goumilev"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-dukas",
+      "name": "Paul Dukas",
+      "year": 1865,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Paul Dukas",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Dukas"
+      },
+      "image": null
+    },
+    {
+      "id": "otto-frisch",
+      "name": "Otto Frisch",
+      "year": 1904,
+      "country": "at",
+      "domain": "science",
+      "summary": "Physicien autrichien.",
+      "source": {
+        "label": "Wikipédia : Otto Frisch",
+        "url": "https://fr.wikipedia.org/wiki/Otto_Frisch"
+      },
+      "image": null
+    },
+    {
+      "id": "cariba-heine",
+      "name": "Cariba Heine",
+      "year": 1988,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Cariba Heine",
+        "url": "https://fr.wikipedia.org/wiki/Cariba_Heine"
+      },
+      "image": null
+    },
+    {
+      "id": "dwight-phillips",
+      "name": "Dwight Phillips",
+      "year": 1977,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américain.",
+      "source": {
+        "label": "Wikipédia : Dwight Phillips",
+        "url": "https://fr.wikipedia.org/wiki/Dwight_Phillips"
+      },
+      "image": null
+    },
+    {
+      "id": "moses-kiptanui",
+      "name": "Moses Kiptanui",
+      "year": 1970,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kényan.",
+      "source": {
+        "label": "Wikipédia : Moses Kiptanui",
+        "url": "https://fr.wikipedia.org/wiki/Moses_Kiptanui"
+      },
+      "image": null
+    },
+    {
+      "id": "bartholomew-ogbeche",
+      "name": "Bartholomew Ogbeche",
+      "year": 1984,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeur nigérian et français.",
+      "source": {
+        "label": "Wikipédia : Bartholomew Ogbeche",
+        "url": "https://fr.wikipedia.org/wiki/Bartholomew_Ogbeche"
+      },
+      "image": null
+    },
+    {
+      "id": "julio-jaramillo",
+      "name": "Julio Jaramillo",
+      "year": 1935,
+      "country": "ec",
+      "domain": "culture",
+      "summary": "Chanteur équatorien.",
+      "source": {
+        "label": "Wikipédia : Julio Jaramillo",
+        "url": "https://fr.wikipedia.org/wiki/Julio_Jaramillo"
+      },
+      "image": null
+    }
+  ]
+}

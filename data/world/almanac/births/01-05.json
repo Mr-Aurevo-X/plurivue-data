@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-05",
+  "people": [
+    {
+      "id": "umberto-eco",
+      "name": "Umberto Eco",
+      "year": 1932,
+      "country": "it",
+      "domain": "societe",
+      "summary": "Sémioticien, érudit, traducteur, philosophe, romancier et universitaire italien.",
+      "source": {
+        "label": "Wikipédia : Umberto Eco",
+        "url": "https://fr.wikipedia.org/wiki/Umberto_Eco"
+      },
+      "image": null
+    },
+    {
+      "id": "konrad-adenauer",
+      "name": "Konrad Adenauer",
+      "year": 1876,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme d'État allemand.",
+      "source": {
+        "label": "Wikipédia : Konrad Adenauer",
+        "url": "https://fr.wikipedia.org/wiki/Konrad_Adenauer"
+      },
+      "image": null
+    },
+    {
+      "id": "bradley-cooper",
+      "name": "Bradley Cooper",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Bradley Cooper",
+        "url": "https://fr.wikipedia.org/wiki/Bradley_Cooper"
+      },
+      "image": null
+    },
+    {
+      "id": "hayao-miyazaki",
+      "name": "Hayao Miyazaki",
+      "year": 1941,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Animateur et réalisateur de film d'animation japonais.",
+      "source": {
+        "label": "Wikipédia : Hayao Miyazaki",
+        "url": "https://fr.wikipedia.org/wiki/Hayao_Miyazaki"
+      },
+      "image": null
+    },
+    {
+      "id": "rudolf-christoph-eucken",
+      "name": "Rudolf Christoph Eucken",
+      "year": 1846,
+      "country": "de",
+      "domain": "societe",
+      "summary": "Philosophe allemand.",
+      "source": {
+        "label": "Wikipédia : Rudolf Christoph Eucken",
+        "url": "https://fr.wikipedia.org/wiki/Rudolf_Christoph_Eucken"
+      },
+      "image": null
+    },
+    {
+      "id": "diane-keaton",
+      "name": "Diane Keaton",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et réalisatrice de cinéma américaine.",
+      "source": {
+        "label": "Wikipédia : Diane Keaton",
+        "url": "https://fr.wikipedia.org/wiki/Diane_Keaton"
+      },
+      "image": null
+    },
+    {
+      "id": "zulfikar-ali-bhutto",
+      "name": "Zulfikar Ali Bhutto",
+      "year": 1928,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Homme d'État pakistanais.",
+      "source": {
+        "label": "Wikipédia : Zulfikar Ali Bhutto",
+        "url": "https://fr.wikipedia.org/wiki/Zulfikar_Ali_Bhutto"
+      },
+      "image": null
+    },
+    {
+      "id": "ngugi-wa-thiong-o",
+      "name": "Ngugi wa Thiong'o",
+      "year": 1938,
+      "country": "ke",
+      "domain": "culture",
+      "summary": "Écrivain kenyan.",
+      "source": {
+        "label": "Wikipédia : Ngugi wa Thiong'o",
+        "url": "https://fr.wikipedia.org/wiki/Ngugi_wa_Thiong'o"
+      },
+      "image": null
+    },
+    {
+      "id": "jane-wyman",
+      "name": "Jane Wyman",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jane Wyman",
+        "url": "https://fr.wikipedia.org/wiki/Jane_Wyman"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-baptiste-say",
+      "name": "Jean-Baptiste Say",
+      "year": 1767,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Économiste classique français.",
+      "source": {
+        "label": "Wikipédia : Jean-Baptiste Say",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Say"
+      },
+      "image": null
+    },
+    {
+      "id": "jack-lovelock",
+      "name": "Jack Lovelock",
+      "year": 1910,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Athlète néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Jack Lovelock",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Lovelock"
+      },
+      "image": null
+    },
+    {
+      "id": "roger-spottiswoode",
+      "name": "Roger Spottiswoode",
+      "year": 1945,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Roger Spottiswoode",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Spottiswoode"
+      },
+      "image": null
+    },
+    {
+      "id": "tino-kadewere",
+      "name": "Tino Kadewere",
+      "year": 1996,
+      "country": "zw",
+      "domain": "sport",
+      "summary": "Footballeur zimbabwéen.",
+      "source": {
+        "label": "Wikipédia : Tino Kadewere",
+        "url": "https://fr.wikipedia.org/wiki/Tino_Kadewere"
+      },
+      "image": null
+    },
+    {
+      "id": "elijah-manangoi",
+      "name": "Elijah Manangoi",
+      "year": 1993,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kenyan.",
+      "source": {
+        "label": "Wikipédia : Elijah Manangoi",
+        "url": "https://fr.wikipedia.org/wiki/Elijah_Manangoi"
+      },
+      "image": null
+    },
+    {
+      "id": "zhang-yuning",
+      "name": "Zhang Yuning",
+      "year": 1997,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Footballeur chinois.",
+      "source": {
+        "label": "Wikipédia : Zhang Yuning",
+        "url": "https://fr.wikipedia.org/wiki/Zhang_Yuning"
+      },
+      "image": null
+    }
+  ]
+}

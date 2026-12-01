@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "03-11",
+  "people": [
+    {
+      "id": "douglas-adams",
+      "name": "Douglas Adams",
+      "year": 1952,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain de science-fiction et humoriste anglais.",
+      "source": {
+        "label": "Wikipédia : Douglas Adams",
+        "url": "https://fr.wikipedia.org/wiki/Douglas_Adams"
+      },
+      "image": null
+    },
+    {
+      "id": "harold-wilson",
+      "name": "Harold Wilson",
+      "year": 1916,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Harold Wilson",
+        "url": "https://fr.wikipedia.org/wiki/Harold_Wilson"
+      },
+      "image": null
+    },
+    {
+      "id": "rupert-murdoch",
+      "name": "Rupert Murdoch",
+      "year": 1931,
+      "country": "au",
+      "domain": "macro",
+      "summary": "Homme d'affaires et magnat de la presse australo-américain.",
+      "source": {
+        "label": "Wikipédia : Rupert Murdoch",
+        "url": "https://fr.wikipedia.org/wiki/Rupert_Murdoch"
+      },
+      "image": null
+    },
+    {
+      "id": "didier-drogba",
+      "name": "Didier Drogba",
+      "year": 1978,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien et français.",
+      "source": {
+        "label": "Wikipédia : Didier Drogba",
+        "url": "https://fr.wikipedia.org/wiki/Didier_Drogba"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolaas-bloembergen",
+      "name": "Nicolaas Bloembergen",
+      "year": 1920,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Nicolaas Bloembergen",
+        "url": "https://fr.wikipedia.org/wiki/Nicolaas_Bloembergen"
+      },
+      "image": null
+    },
+    {
+      "id": "nina-hagen",
+      "name": "Nina Hagen",
+      "year": 1955,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Chanteuse allemande.",
+      "source": {
+        "label": "Wikipédia : Nina Hagen",
+        "url": "https://fr.wikipedia.org/wiki/Nina_Hagen"
+      },
+      "image": null
+    },
+    {
+      "id": "astor-piazzolla",
+      "name": "Astor Piazzolla",
+      "year": 1921,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Bandonéoniste et compositeur de musique de tango argentin.",
+      "source": {
+        "label": "Wikipédia : Astor Piazzolla",
+        "url": "https://fr.wikipedia.org/wiki/Astor_Piazzolla"
+      },
+      "image": null
+    },
+    {
+      "id": "agatha-barbara",
+      "name": "Agatha Barbara",
+      "year": 1923,
+      "country": "mt",
+      "domain": "politique",
+      "summary": "Femme politique maltaise.",
+      "source": {
+        "label": "Wikipédia : Agatha Barbara",
+        "url": "https://fr.wikipedia.org/wiki/Agatha_Barbara"
+      },
+      "image": null
+    },
+    {
+      "id": "anthony-davis",
+      "name": "Anthony Davis",
+      "year": 1993,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Anthony Davis (basket-ball)",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Davis_(basket-ball)"
+      },
+      "image": null
+    },
+    {
+      "id": "thora-birch",
+      "name": "Thora Birch",
+      "year": 1982,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Thora Birch",
+        "url": "https://fr.wikipedia.org/wiki/Thora_Birch"
+      },
+      "image": null
+    },
+    {
+      "id": "buvaysar-saytiev",
+      "name": "Buvaysar Saytiev",
+      "year": 1975,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Lutteur russe.",
+      "source": {
+        "label": "Wikipédia : Buvaysar Saytiev",
+        "url": "https://fr.wikipedia.org/wiki/Buvaysar_Saytiev"
+      },
+      "image": null
+    },
+    {
+      "id": "elias-koteas",
+      "name": "Elias Koteas",
+      "year": 1961,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Elias Koteas",
+        "url": "https://fr.wikipedia.org/wiki/Elias_Koteas"
+      },
+      "image": null
+    },
+    {
+      "id": "aleksandra-zabelina",
+      "name": "Aleksandra Zabelina",
+      "year": 1937,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Fleurettiste soviétique.",
+      "source": {
+        "label": "Wikipédia : Aleksandra Zabelina",
+        "url": "https://fr.wikipedia.org/wiki/Aleksandra_Zabelina"
+      },
+      "image": null
+    },
+    {
+      "id": "anna-tsuchiya",
+      "name": "Anna Tsuchiya",
+      "year": 1984,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse de J-rock, actrice, réalisatrice, mannequin japonaise.",
+      "source": {
+        "label": "Wikipédia : Anna Tsuchiya",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Tsuchiya"
+      },
+      "image": null
+    },
+    {
+      "id": "noboru-shimura",
+      "name": "Noboru Shimura",
+      "year": 1993,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Joueur de football japonais.",
+      "source": {
+        "label": "Wikipédia : Noboru Shimura",
+        "url": "https://fr.wikipedia.org/wiki/Noboru_Shimura"
+      },
+      "image": null
+    }
+  ]
+}

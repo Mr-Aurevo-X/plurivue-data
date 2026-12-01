@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-08",
+  "people": [
+    {
+      "id": "jules-verne",
+      "name": "Jules Verne",
+      "year": 1828,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Jules Verne",
+        "url": "https://fr.wikipedia.org/wiki/Jules_Verne"
+      },
+      "image": null
+    },
+    {
+      "id": "john-ruskin",
+      "name": "John Ruskin",
+      "year": 1819,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur, poète, artiste et critique d’art britannique.",
+      "source": {
+        "label": "Wikipédia : John Ruskin",
+        "url": "https://fr.wikipedia.org/wiki/John_Ruskin"
+      },
+      "image": null
+    },
+    {
+      "id": "james-dean",
+      "name": "James Dean",
+      "year": 1931,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : James Dean",
+        "url": "https://fr.wikipedia.org/wiki/James_Dean"
+      },
+      "image": null
+    },
+    {
+      "id": "daniel-bernoulli",
+      "name": "Daniel Bernoulli",
+      "year": 1700,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Mathématicien et physicien suisse.",
+      "source": {
+        "label": "Wikipédia : Daniel Bernoulli",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Bernoulli"
+      },
+      "image": null
+    },
+    {
+      "id": "martin-buber",
+      "name": "Martin Buber",
+      "year": 1878,
+      "country": "il",
+      "domain": "education",
+      "summary": "Philosophe, conteur et pédagogue israélien et autrichien.",
+      "source": {
+        "label": "Wikipédia : Martin Buber",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Buber"
+      },
+      "image": null
+    },
+    {
+      "id": "joseph-schumpeter",
+      "name": "Joseph Schumpeter",
+      "year": 1883,
+      "country": "at",
+      "domain": "macro",
+      "summary": "Économiste autrichien.",
+      "source": {
+        "label": "Wikipédia : Joseph Schumpeter",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Schumpeter"
+      },
+      "image": null
+    },
+    {
+      "id": "zakir-hussain",
+      "name": "Zakir Hussain",
+      "year": 1897,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme politique indien.",
+      "source": {
+        "label": "Wikipédia : Zakir Hussain (homme politique)",
+        "url": "https://fr.wikipedia.org/wiki/Zakir_Hussain_(homme_politique)"
+      },
+      "image": null
+    },
+    {
+      "id": "lana-turner",
+      "name": "Lana Turner",
+      "year": 1921,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lana Turner",
+        "url": "https://fr.wikipedia.org/wiki/Lana_Turner"
+      },
+      "image": null
+    },
+    {
+      "id": "elizabeth-bishop",
+      "name": "Elizabeth Bishop",
+      "year": 1911,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Poétesse américaine.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Bishop",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Bishop"
+      },
+      "image": null
+    },
+    {
+      "id": "hakan-calhanoglu",
+      "name": "Hakan Çalhanoğlu",
+      "year": 1994,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Hakan Çalhanoğlu",
+        "url": "https://fr.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu"
+      },
+      "image": null
+    },
+    {
+      "id": "wahbi-khazri",
+      "name": "Wahbi Khazri",
+      "year": 1991,
+      "country": "tn",
+      "domain": "sport",
+      "summary": "Footballeur tunisien et français.",
+      "source": {
+        "label": "Wikipédia : Wahbi Khazri",
+        "url": "https://fr.wikipedia.org/wiki/Wahbi_Khazri"
+      },
+      "image": null
+    },
+    {
+      "id": "kathryn-newton",
+      "name": "Kathryn Newton",
+      "year": 1997,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kathryn Newton",
+        "url": "https://fr.wikipedia.org/wiki/Kathryn_Newton"
+      },
+      "image": null
+    },
+    {
+      "id": "genzebe-dibaba",
+      "name": "Genzebe Dibaba",
+      "year": 1991,
+      "country": "et",
+      "domain": "sport",
+      "summary": "Athlète éthiopienne.",
+      "source": {
+        "label": "Wikipédia : Genzebe Dibaba",
+        "url": "https://fr.wikipedia.org/wiki/Genzebe_Dibaba"
+      },
+      "image": null
+    },
+    {
+      "id": "yacine-brahimi",
+      "name": "Yacine Brahimi",
+      "year": 1990,
+      "country": "dz",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Yacine Brahimi",
+        "url": "https://fr.wikipedia.org/wiki/Yacine_Brahimi"
+      },
+      "image": null
+    },
+    {
+      "id": "bronte-barratt",
+      "name": "Bronte Barratt",
+      "year": 1989,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Nageuse australienne.",
+      "source": {
+        "label": "Wikipédia : Bronte Barratt",
+        "url": "https://fr.wikipedia.org/wiki/Bronte_Barratt"
+      },
+      "image": null
+    }
+  ]
+}

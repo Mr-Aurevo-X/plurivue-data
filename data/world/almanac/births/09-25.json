@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "09-25",
+  "people": [
+    {
+      "id": "william-faulkner",
+      "name": "William Faulkner",
+      "year": 1897,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : William Faulkner",
+        "url": "https://fr.wikipedia.org/wiki/William_Faulkner"
+      },
+      "image": null
+    },
+    {
+      "id": "will-smith",
+      "name": "Will Smith",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Will Smith",
+        "url": "https://fr.wikipedia.org/wiki/Will_Smith"
+      },
+      "image": null
+    },
+    {
+      "id": "dmitri-chostakovitch",
+      "name": "Dmitri Chostakovitch",
+      "year": 1906,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Compositeur russe de la période soviétique.",
+      "source": {
+        "label": "Wikipédia : Dmitri Chostakovitch",
+        "url": "https://fr.wikipedia.org/wiki/Dmitri_Chostakovitch"
+      },
+      "image": null
+    },
+    {
+      "id": "catherine-zeta-jones",
+      "name": "Catherine Zeta-Jones",
+      "year": 1969,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice, danseuse et chanteuse britannique.",
+      "source": {
+        "label": "Wikipédia : Catherine Zeta-Jones",
+        "url": "https://fr.wikipedia.org/wiki/Catherine_Zeta-Jones"
+      },
+      "image": null
+    },
+    {
+      "id": "pedro-almodovar",
+      "name": "Pedro Almodóvar",
+      "year": 1949,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste et producteur espagnol.",
+      "source": {
+        "label": "Wikipédia : Pedro Almodóvar",
+        "url": "https://fr.wikipedia.org/wiki/Pedro_Almod%C3%B3var"
+      },
+      "image": null
+    },
+    {
+      "id": "ole-christensen-r-mer",
+      "name": "Ole Christensen Rømer",
+      "year": 1644,
+      "country": "dk",
+      "domain": "science",
+      "summary": "Astronome danois.",
+      "source": {
+        "label": "Wikipédia : Ole Christensen Rømer",
+        "url": "https://fr.wikipedia.org/wiki/Ole_Christensen_R%C3%B8mer"
+      },
+      "image": null
+    },
+    {
+      "id": "adolfo-suarez",
+      "name": "Adolfo Suárez",
+      "year": 1932,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Homme d'État espagnol.",
+      "source": {
+        "label": "Wikipédia : Adolfo Suárez",
+        "url": "https://fr.wikipedia.org/wiki/Adolfo_Su%C3%A1rez"
+      },
+      "image": null
+    },
+    {
+      "id": "qianlong",
+      "name": "Qianlong",
+      "year": 1711,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Empereur chinois.",
+      "source": {
+        "label": "Wikipédia : Qianlong",
+        "url": "https://fr.wikipedia.org/wiki/Qianlong"
+      },
+      "image": null
+    },
+    {
+      "id": "barbara-walters",
+      "name": "Barbara Walters",
+      "year": 1929,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste, personnalité de la télévision et de la radio américaine.",
+      "source": {
+        "label": "Wikipédia : Barbara Walters",
+        "url": "https://fr.wikipedia.org/wiki/Barbara_Walters"
+      },
+      "image": null
+    },
+    {
+      "id": "glenn-gould",
+      "name": "Glenn Gould",
+      "year": 1932,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Pianiste canadien.",
+      "source": {
+        "label": "Wikipédia : Glenn Gould",
+        "url": "https://fr.wikipedia.org/wiki/Glenn_Gould"
+      },
+      "image": null
+    },
+    {
+      "id": "plutarco-elias-calles",
+      "name": "Plutarco Elías Calles",
+      "year": 1877,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Président du Mexique de 1924 à 1928.",
+      "source": {
+        "label": "Wikipédia : Plutarco Elías Calles",
+        "url": "https://fr.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles"
+      },
+      "image": null
+    },
+    {
+      "id": "moussa-traore",
+      "name": "Moussa Traoré",
+      "year": 1936,
+      "country": "ml",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État malien.",
+      "source": {
+        "label": "Wikipédia : Moussa Traoré",
+        "url": "https://fr.wikipedia.org/wiki/Moussa_Traor%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "hammer-deroburt",
+      "name": "Hammer DeRoburt",
+      "year": 1922,
+      "country": "nr",
+      "domain": "politique",
+      "summary": "Homme politique nauruan.",
+      "source": {
+        "label": "Wikipédia : Hammer DeRoburt",
+        "url": "https://fr.wikipedia.org/wiki/Hammer_DeRoburt"
+      },
+      "image": null
+    }
+  ]
+}

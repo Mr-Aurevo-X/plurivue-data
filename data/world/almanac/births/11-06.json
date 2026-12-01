@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "11-06",
+  "people": [
+    {
+      "id": "emma-stone",
+      "name": "Emma Stone",
+      "year": 1988,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Emma Stone",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Stone"
+      },
+      "image": null
+    },
+    {
+      "id": "sally-field",
+      "name": "Sally Field",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sally Field",
+        "url": "https://fr.wikipedia.org/wiki/Sally_Field"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-musil",
+      "name": "Robert Musil",
+      "year": 1880,
+      "country": "at",
+      "domain": "science",
+      "summary": "Ingénieur, écrivain, essayiste et dramaturge autrichien.",
+      "source": {
+        "label": "Wikipédia : Robert Musil",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Musil"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-ii",
+      "name": "Charles II",
+      "year": 1661,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Roi d'Espagne.",
+      "source": {
+        "label": "Wikipédia : Charles II (roi d'Espagne)",
+        "url": "https://fr.wikipedia.org/wiki/Charles_II_(roi_d'Espagne)"
+      },
+      "image": null
+    },
+    {
+      "id": "ana-ivanovic",
+      "name": "Ana Ivanović",
+      "year": 1987,
+      "country": "rs",
+      "domain": "sport",
+      "summary": "Joueuse de tennis serbe.",
+      "source": {
+        "label": "Wikipédia : Ana Ivanović",
+        "url": "https://fr.wikipedia.org/wiki/Ana_Ivanovi%C4%87"
+      },
+      "image": null
+    },
+    {
+      "id": "rebecca-romijn",
+      "name": "Rebecca Romijn",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et mannequin américaine.",
+      "source": {
+        "label": "Wikipédia : Rebecca Romijn",
+        "url": "https://fr.wikipedia.org/wiki/Rebecca_Romijn"
+      },
+      "image": null
+    },
+    {
+      "id": "james-naismith",
+      "name": "James Naismith",
+      "year": 1861,
+      "country": "ca",
+      "domain": "sante",
+      "summary": "Professeur de médecine canadien naturalisé américain et inventeur du basket-ball.",
+      "source": {
+        "label": "Wikipédia : James Naismith",
+        "url": "https://fr.wikipedia.org/wiki/James_Naismith"
+      },
+      "image": null
+    },
+    {
+      "id": "thandiwe-newton",
+      "name": "Thandiwe Newton",
+      "year": 1972,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Thandiwe Newton",
+        "url": "https://fr.wikipedia.org/wiki/Thandiwe_Newton"
+      },
+      "image": null
+    },
+    {
+      "id": "mesut-y-lmaz",
+      "name": "Mesut Yılmaz",
+      "year": 1947,
+      "country": "tr",
+      "domain": "politique",
+      "summary": "Homme politique turc.",
+      "source": {
+        "label": "Wikipédia : Mesut Yılmaz",
+        "url": "https://fr.wikipedia.org/wiki/Mesut_Y%C4%B1lmaz"
+      },
+      "image": null
+    },
+    {
+      "id": "kris-wu",
+      "name": "Kris Wu",
+      "year": 1990,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Chanteur sino-canadien.",
+      "source": {
+        "label": "Wikipédia : Kris Wu",
+        "url": "https://fr.wikipedia.org/wiki/Kris_Wu"
+      },
+      "image": null
+    },
+    {
+      "id": "arturo-sandoval",
+      "name": "Arturo Sandoval",
+      "year": 1949,
+      "country": "cu",
+      "domain": "culture",
+      "summary": "Compositeur et musicien de jazz cubain.",
+      "source": {
+        "label": "Wikipédia : Arturo Sandoval",
+        "url": "https://fr.wikipedia.org/wiki/Arturo_Sandoval"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-gemayel",
+      "name": "Pierre Gemayel",
+      "year": 1905,
+      "country": "lb",
+      "domain": "politique",
+      "summary": "Homme politique libanais.",
+      "source": {
+        "label": "Wikipédia : Pierre Gemayel",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Gemayel"
+      },
+      "image": null
+    },
+    {
+      "id": "leonardo-ulrich-steiner",
+      "name": "Leonardo Ulrich Steiner",
+      "year": 1950,
+      "country": "br",
+      "domain": "societe",
+      "summary": "Prélat catholique brésilien.",
+      "source": {
+        "label": "Wikipédia : Leonardo Ulrich Steiner",
+        "url": "https://fr.wikipedia.org/wiki/Leonardo_Ulrich_Steiner"
+      },
+      "image": null
+    },
+    {
+      "id": "george-young",
+      "name": "George Young",
+      "year": 1946,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Compositeur, interprète et producteur australien.",
+      "source": {
+        "label": "Wikipédia : George Young",
+        "url": "https://fr.wikipedia.org/wiki/George_Young"
+      },
+      "image": null
+    },
+    {
+      "id": "otozo-yamada",
+      "name": "Otozō Yamada",
+      "year": 1881,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Militaire japonais, poursuivi pour crimes de guerre, jugé et condamné à 25 ans de camp de travail, libéré en 1956.",
+      "source": {
+        "label": "Wikipédia : Otozō Yamada",
+        "url": "https://fr.wikipedia.org/wiki/Otoz%C5%8D_Yamada"
+      },
+      "image": null
+    }
+  ]
+}

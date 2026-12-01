@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-02",
+  "people": [
+    {
+      "id": "isaac-asimov",
+      "name": "Isaac Asimov",
+      "year": 1920,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Écrivain russe naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Isaac Asimov",
+        "url": "https://fr.wikipedia.org/wiki/Isaac_Asimov"
+      },
+      "image": null
+    },
+    {
+      "id": "therese-de-lisieux",
+      "name": "Thérèse de Lisieux",
+      "year": 1873,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Carmélite française du XIXe siècle, déclarée sainte et docteur de l’Église.",
+      "source": {
+        "label": "Wikipédia : Thérèse de Lisieux",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_de_Lisieux"
+      },
+      "image": null
+    },
+    {
+      "id": "rudolf-clausius",
+      "name": "Rudolf Clausius",
+      "year": 1822,
+      "country": "pl",
+      "domain": "science",
+      "summary": "Physicien allemand.",
+      "source": {
+        "label": "Wikipédia : Rudolf Clausius",
+        "url": "https://fr.wikipedia.org/wiki/Rudolf_Clausius"
+      },
+      "image": null
+    },
+    {
+      "id": "cuba-gooding-jr",
+      "name": "Cuba Gooding Jr.",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Cuba Gooding Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Cuba_Gooding_Jr."
+      },
+      "image": null
+    },
+    {
+      "id": "maxi-rodriguez",
+      "name": "Maxi Rodríguez",
+      "year": 1981,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Maxi Rodríguez",
+        "url": "https://fr.wikipedia.org/wiki/Maxi_Rodr%C3%ADguez"
+      },
+      "image": null
+    },
+    {
+      "id": "kate-bosworth",
+      "name": "Kate Bosworth",
+      "year": 1983,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kate Bosworth",
+        "url": "https://fr.wikipedia.org/wiki/Kate_Bosworth"
+      },
+      "image": null
+    },
+    {
+      "id": "dziga-vertov",
+      "name": "Dziga Vertov",
+      "year": 1896,
+      "country": "su",
+      "domain": "culture",
+      "summary": "Cinéaste soviétique.",
+      "source": {
+        "label": "Wikipédia : Dziga Vertov",
+        "url": "https://fr.wikipedia.org/wiki/Dziga_Vertov"
+      },
+      "image": null
+    },
+    {
+      "id": "paz-vega",
+      "name": "Paz Vega",
+      "year": 1976,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Actrice espagnole.",
+      "source": {
+        "label": "Wikipédia : Paz Vega",
+        "url": "https://fr.wikipedia.org/wiki/Paz_Vega"
+      },
+      "image": null
+    },
+    {
+      "id": "barry-goldwater",
+      "name": "Barry Goldwater",
+      "year": 1909,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Politicien américain.",
+      "source": {
+        "label": "Wikipédia : Barry Goldwater",
+        "url": "https://fr.wikipedia.org/wiki/Barry_Goldwater"
+      },
+      "image": null
+    },
+    {
+      "id": "kane-tanaka",
+      "name": "Kane Tanaka",
+      "year": 1903,
+      "country": "jp",
+      "domain": "societe",
+      "summary": "Supercentenaire japonaise.",
+      "source": {
+        "label": "Wikipédia : Kane Tanaka",
+        "url": "https://fr.wikipedia.org/wiki/Kane_Tanaka"
+      },
+      "image": null
+    },
+    {
+      "id": "folke-bernadotte",
+      "name": "Folke Bernadotte",
+      "year": 1895,
+      "country": "se",
+      "domain": "politique",
+      "summary": "Diplomate suédois.",
+      "source": {
+        "label": "Wikipédia : Folke Bernadotte",
+        "url": "https://fr.wikipedia.org/wiki/Folke_Bernadotte"
+      },
+      "image": null
+    },
+    {
+      "id": "fozil-musaev",
+      "name": "Fozil Musaev",
+      "year": 1989,
+      "country": "uz",
+      "domain": "sport",
+      "summary": "Footballeur ouzbek.",
+      "source": {
+        "label": "Wikipédia : Fozil Musaev",
+        "url": "https://fr.wikipedia.org/wiki/Fozil_Musaev"
+      },
+      "image": null
+    },
+    {
+      "id": "daisaku-ikeda",
+      "name": "Daisaku Ikeda",
+      "year": 1928,
+      "country": "jp",
+      "domain": "societe",
+      "summary": "Écrivain et responsable religieux japonais.",
+      "source": {
+        "label": "Wikipédia : Daisaku Ikeda",
+        "url": "https://fr.wikipedia.org/wiki/Daisaku_Ikeda"
+      },
+      "image": null
+    },
+    {
+      "id": "ismael-bangoura",
+      "name": "Ismaël Bangoura",
+      "year": 1985,
+      "country": "gn",
+      "domain": "sport",
+      "summary": "Footballeur guinéen et français.",
+      "source": {
+        "label": "Wikipédia : Ismaël Bangoura",
+        "url": "https://fr.wikipedia.org/wiki/Isma%C3%ABl_Bangoura"
+      },
+      "image": null
+    },
+    {
+      "id": "dustin-clare",
+      "name": "Dustin Clare",
+      "year": 1982,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Dustin Clare",
+        "url": "https://fr.wikipedia.org/wiki/Dustin_Clare"
+      },
+      "image": null
+    }
+  ]
+}

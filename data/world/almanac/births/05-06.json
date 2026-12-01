@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "05-06",
+  "people": [
+    {
+      "id": "sigmund-freud",
+      "name": "Sigmund Freud",
+      "year": 1856,
+      "country": "at",
+      "domain": "sante",
+      "summary": "Neurologue et psychanalyste autrichien.",
+      "source": {
+        "label": "Wikipédia : Sigmund Freud",
+        "url": "https://fr.wikipedia.org/wiki/Sigmund_Freud"
+      },
+      "image": null
+    },
+    {
+      "id": "tony-blair",
+      "name": "Tony Blair",
+      "year": 1953,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Tony Blair",
+        "url": "https://fr.wikipedia.org/wiki/Tony_Blair"
+      },
+      "image": null
+    },
+    {
+      "id": "maximilien-de-robespierre",
+      "name": "Maximilien de Robespierre",
+      "year": 1758,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Avocat, homme d'État et révolutionnaire français.",
+      "source": {
+        "label": "Wikipédia : Maximilien de Robespierre",
+        "url": "https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre"
+      },
+      "image": null
+    },
+    {
+      "id": "george-clooney",
+      "name": "George Clooney",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur, scénariste et producteur de cinéma américano-français.",
+      "source": {
+        "label": "Wikipédia : George Clooney",
+        "url": "https://fr.wikipedia.org/wiki/George_Clooney"
+      },
+      "image": null
+    },
+    {
+      "id": "orson-welles",
+      "name": "Orson Welles",
+      "year": 1915,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur, acteur, producteur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Orson Welles",
+        "url": "https://fr.wikipedia.org/wiki/Orson_Welles"
+      },
+      "image": null
+    },
+    {
+      "id": "dani-alves",
+      "name": "Dani Alves",
+      "year": 1983,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Dani Alves",
+        "url": "https://fr.wikipedia.org/wiki/Dani_Alves"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-peary",
+      "name": "Robert Peary",
+      "year": 1856,
+      "country": "us",
+      "domain": "science",
+      "summary": "Explorateur polaire américain.",
+      "source": {
+        "label": "Wikipédia : Robert Peary",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Peary"
+      },
+      "image": null
+    },
+    {
+      "id": "samuel-doe",
+      "name": "Samuel Doe",
+      "year": 1951,
+      "country": "lr",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État libérien.",
+      "source": {
+        "label": "Wikipédia : Samuel Doe",
+        "url": "https://fr.wikipedia.org/wiki/Samuel_Doe"
+      },
+      "image": null
+    },
+    {
+      "id": "motilal-nehru",
+      "name": "Motilal Nehru",
+      "year": 1861,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme politique indien.",
+      "source": {
+        "label": "Wikipédia : Motilal Nehru",
+        "url": "https://fr.wikipedia.org/wiki/Motilal_Nehru"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-parillaud",
+      "name": "Anne Parillaud",
+      "year": 1960,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Anne Parillaud",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Parillaud"
+      },
+      "image": null
+    },
+    {
+      "id": "chiaki-mukai",
+      "name": "Chiaki Mukai",
+      "year": 1952,
+      "country": "jp",
+      "domain": "sante",
+      "summary": "Médecin et première astronaute japonaise.",
+      "source": {
+        "label": "Wikipédia : Chiaki Mukai",
+        "url": "https://fr.wikipedia.org/wiki/Chiaki_Mukai"
+      },
+      "image": null
+    },
+    {
+      "id": "alan-dale",
+      "name": "Alan Dale",
+      "year": 1947,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Acteur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Alan Dale",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Dale"
+      },
+      "image": null
+    },
+    {
+      "id": "ricardo-oliveira",
+      "name": "Ricardo Oliveira",
+      "year": 1980,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Ricardo Oliveira",
+        "url": "https://fr.wikipedia.org/wiki/Ricardo_Oliveira"
+      },
+      "image": null
+    },
+    {
+      "id": "martin-brodeur",
+      "name": "Martin Brodeur",
+      "year": 1972,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Martin Brodeur",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Brodeur"
+      },
+      "image": null
+    },
+    {
+      "id": "yasushi-inoue",
+      "name": "Yasushi Inoue",
+      "year": 1907,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais.",
+      "source": {
+        "label": "Wikipédia : Yasushi Inoue",
+        "url": "https://fr.wikipedia.org/wiki/Yasushi_Inoue"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "05-05",
+  "people": [
+    {
+      "id": "karl-marx",
+      "name": "Karl Marx",
+      "year": 1818,
+      "country": "de",
+      "domain": "science",
+      "summary": "Philosophe, sociologue, historien et économiste allemand.",
+      "source": {
+        "label": "Wikipédia : Karl Marx",
+        "url": "https://fr.wikipedia.org/wiki/Karl_Marx"
+      },
+      "image": null
+    },
+    {
+      "id": "s-ren-kierkegaard",
+      "name": "Søren Kierkegaard",
+      "year": 1813,
+      "country": "dk",
+      "domain": "societe",
+      "summary": "Écrivain, théologien protestant et philosophe danois.",
+      "source": {
+        "label": "Wikipédia : Søren Kierkegaard",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard"
+      },
+      "image": null
+    },
+    {
+      "id": "henryk-sienkiewicz",
+      "name": "Henryk Sienkiewicz",
+      "year": 1846,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Écrivain polonais, lauréat du prix Nobel de littérature en 1905.",
+      "source": {
+        "label": "Wikipédia : Henryk Sienkiewicz",
+        "url": "https://fr.wikipedia.org/wiki/Henryk_Sienkiewicz"
+      },
+      "image": null
+    },
+    {
+      "id": "adele",
+      "name": "Adele",
+      "year": 1988,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse britannique.",
+      "source": {
+        "label": "Wikipédia : Adele",
+        "url": "https://fr.wikipedia.org/wiki/Adele"
+      },
+      "image": null
+    },
+    {
+      "id": "chris-brown",
+      "name": "Chris Brown",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Chris Brown",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Brown"
+      },
+      "image": null
+    },
+    {
+      "id": "arthur-leonard-schawlow",
+      "name": "Arthur Leonard Schawlow",
+      "year": 1921,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Arthur Leonard Schawlow",
+        "url": "https://fr.wikipedia.org/wiki/Arthur_Leonard_Schawlow"
+      },
+      "image": null
+    },
+    {
+      "id": "nellie-bly",
+      "name": "Nellie Bly",
+      "year": 1864,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste américaine.",
+      "source": {
+        "label": "Wikipédia : Nellie Bly",
+        "url": "https://fr.wikipedia.org/wiki/Nellie_Bly"
+      },
+      "image": null
+    },
+    {
+      "id": "yossi-benayoun",
+      "name": "Yossi Benayoun",
+      "year": 1980,
+      "country": "il",
+      "domain": "sport",
+      "summary": "Footballeur israélien.",
+      "source": {
+        "label": "Wikipédia : Yossi Benayoun",
+        "url": "https://fr.wikipedia.org/wiki/Yossi_Benayoun"
+      },
+      "image": null
+    },
+    {
+      "id": "malam-bacai-sanha",
+      "name": "Malam Bacai Sanhá",
+      "year": 1947,
+      "country": "gw",
+      "domain": "politique",
+      "summary": "Homme politique bissau-guinéen.",
+      "source": {
+        "label": "Wikipédia : Malam Bacai Sanhá",
+        "url": "https://fr.wikipedia.org/wiki/Malam_Bacai_Sanh%C3%A1"
+      },
+      "image": null
+    },
+    {
+      "id": "juan-pablo-sorin",
+      "name": "Juan Pablo Sorín",
+      "year": 1976,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Juan Pablo Sorín",
+        "url": "https://fr.wikipedia.org/wiki/Juan_Pablo_Sor%C3%ADn"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-konan-bedie",
+      "name": "Henri Konan Bédié",
+      "year": 1934,
+      "country": "ci",
+      "domain": "politique",
+      "summary": "Homme d'État ivoirien.",
+      "source": {
+        "label": "Wikipédia : Henri Konan Bédié",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Konan_B%C3%A9di%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "james-labrie",
+      "name": "James LaBrie",
+      "year": 1963,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur du groupe Dream Theater.",
+      "source": {
+        "label": "Wikipédia : James LaBrie",
+        "url": "https://fr.wikipedia.org/wiki/James_LaBrie"
+      },
+      "image": null
+    },
+    {
+      "id": "fei-junlong",
+      "name": "Fei Junlong",
+      "year": 1965,
+      "country": "cn",
+      "domain": "science",
+      "summary": "Astronaute chinois.",
+      "source": {
+        "label": "Wikipédia : Fei Junlong",
+        "url": "https://fr.wikipedia.org/wiki/Fei_Junlong"
+      },
+      "image": null
+    },
+    {
+      "id": "shawn-drover",
+      "name": "Shawn Drover",
+      "year": 1966,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Musicien canadien.",
+      "source": {
+        "label": "Wikipédia : Shawn Drover",
+        "url": "https://fr.wikipedia.org/wiki/Shawn_Drover"
+      },
+      "image": null
+    },
+    {
+      "id": "song-jieun",
+      "name": "Song Jieun",
+      "year": 1990,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteuse sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Song Jieun",
+        "url": "https://fr.wikipedia.org/wiki/Song_Jieun"
+      },
+      "image": null
+    }
+  ]
+}

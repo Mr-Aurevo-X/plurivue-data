@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "06-08",
+  "people": [
+    {
+      "id": "frank-lloyd-wright",
+      "name": "Frank Lloyd Wright",
+      "year": 1867,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Architecte et concepteur américain.",
+      "source": {
+        "label": "Wikipédia : Frank Lloyd Wright",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Lloyd_Wright"
+      },
+      "image": null
+    },
+    {
+      "id": "tim-berners-lee",
+      "name": "Tim Berners-Lee",
+      "year": 1955,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Informaticien anglais, principal inventeur du World Wide Web.",
+      "source": {
+        "label": "Wikipédia : Tim Berners-Lee",
+        "url": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-schumann",
+      "name": "Robert Schumann",
+      "year": 1810,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Compositeur allemand.",
+      "source": {
+        "label": "Wikipédia : Robert Schumann",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Schumann"
+      },
+      "image": null
+    },
+    {
+      "id": "marguerite-yourcenar",
+      "name": "Marguerite Yourcenar",
+      "year": 1903,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Femme de lettres française.",
+      "source": {
+        "label": "Wikipédia : Marguerite Yourcenar",
+        "url": "https://fr.wikipedia.org/wiki/Marguerite_Yourcenar"
+      },
+      "image": null
+    },
+    {
+      "id": "joan-rivers",
+      "name": "Joan Rivers",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Animatrice de télévision, humoriste, auteure et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Joan Rivers",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Rivers"
+      },
+      "image": null
+    },
+    {
+      "id": "javier-mascherano",
+      "name": "Javier Mascherano",
+      "year": 1984,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur argentin.",
+      "source": {
+        "label": "Wikipédia : Javier Mascherano",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Mascherano"
+      },
+      "image": null
+    },
+    {
+      "id": "kim-clijsters",
+      "name": "Kim Clijsters",
+      "year": 1983,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Kim Clijsters",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Clijsters"
+      },
+      "image": null
+    },
+    {
+      "id": "lindsay-davenport",
+      "name": "Lindsay Davenport",
+      "year": 1976,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de tennis américaine.",
+      "source": {
+        "label": "Wikipédia : Lindsay Davenport",
+        "url": "https://fr.wikipedia.org/wiki/Lindsay_Davenport"
+      },
+      "image": null
+    },
+    {
+      "id": "nadia-petrova",
+      "name": "Nadia Petrova",
+      "year": 1982,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueuse de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Nadia Petrova",
+        "url": "https://fr.wikipedia.org/wiki/Nadia_Petrova"
+      },
+      "image": null
+    },
+    {
+      "id": "maxi-pereira",
+      "name": "Maxi Pereira",
+      "year": 1984,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Maxi Pereira",
+        "url": "https://fr.wikipedia.org/wiki/Maxi_Pereira"
+      },
+      "image": null
+    },
+    {
+      "id": "george-pell",
+      "name": "George Pell",
+      "year": 1941,
+      "country": "au",
+      "domain": "societe",
+      "summary": "Cardinal catholique australien.",
+      "source": {
+        "label": "Wikipédia : George Pell",
+        "url": "https://fr.wikipedia.org/wiki/George_Pell"
+      },
+      "image": null
+    },
+    {
+      "id": "marc-ouellet",
+      "name": "Marc Ouellet",
+      "year": 1944,
+      "country": "ca",
+      "domain": "societe",
+      "summary": "Prélat catholique canadien.",
+      "source": {
+        "label": "Wikipédia : Marc Ouellet",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Ouellet"
+      },
+      "image": null
+    },
+    {
+      "id": "alexis-smith",
+      "name": "Alexis Smith",
+      "year": 1921,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Alexis Smith",
+        "url": "https://fr.wikipedia.org/wiki/Alexis_Smith"
+      },
+      "image": null
+    },
+    {
+      "id": "soumeylou-boubeye-maiga",
+      "name": "Soumeylou Boubèye Maïga",
+      "year": 1954,
+      "country": "ml",
+      "domain": "politique",
+      "summary": "Homme d'État malien.",
+      "source": {
+        "label": "Wikipédia : Soumeylou Boubèye Maïga",
+        "url": "https://fr.wikipedia.org/wiki/Soumeylou_Boub%C3%A8ye_Ma%C3%AFga"
+      },
+      "image": null
+    }
+  ]
+}

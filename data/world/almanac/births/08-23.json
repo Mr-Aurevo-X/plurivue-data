@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "08-23",
+  "people": [
+    {
+      "id": "louis-xvi",
+      "name": "Louis XVI",
+      "year": 1754,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Roi de France et de Navarre de 1774 à 1791, puis roi des Français de 1791 à 1792.",
+      "source": {
+        "label": "Wikipédia : Louis XVI",
+        "url": "https://fr.wikipedia.org/wiki/Louis_XVI"
+      },
+      "image": null
+    },
+    {
+      "id": "kobe-bryant",
+      "name": "Kobe Bryant",
+      "year": 1978,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Kobe Bryant",
+        "url": "https://fr.wikipedia.org/wiki/Kobe_Bryant"
+      },
+      "image": null
+    },
+    {
+      "id": "gene-kelly",
+      "name": "Gene Kelly",
+      "year": 1912,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Danseur, chanteur, acteur, réalisateur et producteur américain, XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Gene Kelly",
+        "url": "https://fr.wikipedia.org/wiki/Gene_Kelly"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-cuvier",
+      "name": "Georges Cuvier",
+      "year": 1769,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Anatomiste français.",
+      "source": {
+        "label": "Wikipédia : Georges Cuvier",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Cuvier"
+      },
+      "image": null
+    },
+    {
+      "id": "kenneth-arrow",
+      "name": "Kenneth Arrow",
+      "year": 1921,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Kenneth Arrow",
+        "url": "https://fr.wikipedia.org/wiki/Kenneth_Arrow"
+      },
+      "image": null
+    },
+    {
+      "id": "houari-boumediene",
+      "name": "Houari Boumédiène",
+      "year": 1932,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État algérien.",
+      "source": {
+        "label": "Wikipédia : Houari Boumédiène",
+        "url": "https://fr.wikipedia.org/wiki/Houari_Boum%C3%A9di%C3%A8ne"
+      },
+      "image": null
+    },
+    {
+      "id": "akhmad-kadyrov",
+      "name": "Akhmad Kadyrov",
+      "year": 1951,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Homme politique russe.",
+      "source": {
+        "label": "Wikipédia : Akhmad Kadyrov",
+        "url": "https://fr.wikipedia.org/wiki/Akhmad_Kadyrov"
+      },
+      "image": null
+    },
+    {
+      "id": "park-chan-wook",
+      "name": "Park Chan-wook",
+      "year": 1963,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Park Chan-wook",
+        "url": "https://fr.wikipedia.org/wiki/Park_Chan-wook"
+      },
+      "image": null
+    },
+    {
+      "id": "vicky-leandros",
+      "name": "Vicky Leandros",
+      "year": 1949,
+      "country": "gr",
+      "domain": "culture",
+      "summary": "Chanteuse grecque.",
+      "source": {
+        "label": "Wikipédia : Vicky Leandros",
+        "url": "https://fr.wikipedia.org/wiki/Vicky_Leandros"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-henriette-de-habsbourg-lorraine",
+      "name": "Marie-Henriette de Habsbourg-Lorraine",
+      "year": 1836,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Reine consort des Belges.",
+      "source": {
+        "label": "Wikipédia : Marie-Henriette de Habsbourg-Lorraine",
+        "url": "https://fr.wikipedia.org/wiki/Marie-Henriette_de_Habsbourg-Lorraine"
+      },
+      "image": null
+    },
+    {
+      "id": "souad-massi",
+      "name": "Souad Massi",
+      "year": 1972,
+      "country": "dz",
+      "domain": "culture",
+      "summary": "Auteure-compositrice-interprète et guitariste algérienne.",
+      "source": {
+        "label": "Wikipédia : Souad Massi",
+        "url": "https://fr.wikipedia.org/wiki/Souad_Massi"
+      },
+      "image": null
+    },
+    {
+      "id": "rick-springfield",
+      "name": "Rick Springfield",
+      "year": 1949,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète australien naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Rick Springfield",
+        "url": "https://fr.wikipedia.org/wiki/Rick_Springfield"
+      },
+      "image": null
+    },
+    {
+      "id": "jennifer-abel",
+      "name": "Jennifer Abel",
+      "year": 1991,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Plongeuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Jennifer Abel",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Abel"
+      },
+      "image": null
+    },
+    {
+      "id": "douglas-sequeira",
+      "name": "Douglas Sequeira",
+      "year": 1977,
+      "country": "cr",
+      "domain": "sport",
+      "summary": "Footballeur costaricien.",
+      "source": {
+        "label": "Wikipédia : Douglas Sequeira",
+        "url": "https://fr.wikipedia.org/wiki/Douglas_Sequeira"
+      },
+      "image": null
+    },
+    {
+      "id": "abdoul-tapsoba",
+      "name": "Abdoul Tapsoba",
+      "year": 2001,
+      "country": "bf",
+      "domain": "sport",
+      "summary": "Footballeur burkinabé.",
+      "source": {
+        "label": "Wikipédia : Abdoul Tapsoba",
+        "url": "https://fr.wikipedia.org/wiki/Abdoul_Tapsoba"
+      },
+      "image": null
+    }
+  ]
+}

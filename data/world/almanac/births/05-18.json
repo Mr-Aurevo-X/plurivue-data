@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "05-18",
+  "people": [
+    {
+      "id": "jean-paul-ii",
+      "name": "Jean-Paul II",
+      "year": 1920,
+      "country": "pl",
+      "domain": "societe",
+      "summary": "264e pape de l’Église catholique, de 1978 à 2005.",
+      "source": {
+        "label": "Wikipédia : Jean-Paul II",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Paul_II"
+      },
+      "image": null
+    },
+    {
+      "id": "bertrand-russell",
+      "name": "Bertrand Russell",
+      "year": 1872,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Mathématicien, logicien, philosophe, épistémologue et homme politique britannique.",
+      "source": {
+        "label": "Wikipédia : Bertrand Russell",
+        "url": "https://fr.wikipedia.org/wiki/Bertrand_Russell"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolas-ii",
+      "name": "Nicolas II",
+      "year": 1868,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Dernier empereur de Russie, roi de Pologne et grand-duc de Finlande.",
+      "source": {
+        "label": "Wikipédia : Nicolas II",
+        "url": "https://fr.wikipedia.org/wiki/Nicolas_II"
+      },
+      "image": null
+    },
+    {
+      "id": "frank-capra",
+      "name": "Frank Capra",
+      "year": 1897,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Frank Capra",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Capra"
+      },
+      "image": null
+    },
+    {
+      "id": "tina-fey",
+      "name": "Tina Fey",
+      "year": 1970,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, scénariste, productrice et humoriste américaine.",
+      "source": {
+        "label": "Wikipédia : Tina Fey",
+        "url": "https://fr.wikipedia.org/wiki/Tina_Fey"
+      },
+      "image": null
+    },
+    {
+      "id": "margot-fonteyn",
+      "name": "Margot Fonteyn",
+      "year": 1919,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Danseuse britannique.",
+      "source": {
+        "label": "Wikipédia : Margot Fonteyn",
+        "url": "https://fr.wikipedia.org/wiki/Margot_Fonteyn"
+      },
+      "image": null
+    },
+    {
+      "id": "yuya-osako",
+      "name": "Yuya Osako",
+      "year": 1990,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Yuya Osako",
+        "url": "https://fr.wikipedia.org/wiki/Yuya_Osako"
+      },
+      "image": null
+    },
+    {
+      "id": "chow-yun-fat",
+      "name": "Chow Yun-fat",
+      "year": 1955,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Acteur hong-kongais.",
+      "source": {
+        "label": "Wikipédia : Chow Yun-fat",
+        "url": "https://fr.wikipedia.org/wiki/Chow_Yun-fat"
+      },
+      "image": null
+    },
+    {
+      "id": "augusto-sandino",
+      "name": "Augusto Sandino",
+      "year": 1895,
+      "country": "ni",
+      "domain": "politique",
+      "summary": "Général, révolutionnaire anti-impérialiste et héros national nicaraguayen, né à Niquinohomo ; fondateur de l’EDSN, chef contre l’occupation américaine ; assassiné à Managua par la Garde nationale sur ordre de Somoza.",
+      "source": {
+        "label": "Wikipédia : Augusto Sandino",
+        "url": "https://fr.wikipedia.org/wiki/Augusto_Sandino"
+      },
+      "image": null
+    },
+    {
+      "id": "vincent-du-vigneaud",
+      "name": "Vincent du Vigneaud",
+      "year": 1901,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Vincent du Vigneaud",
+        "url": "https://fr.wikipedia.org/wiki/Vincent_du_Vigneaud"
+      },
+      "image": null
+    },
+    {
+      "id": "sandra",
+      "name": "Sandra",
+      "year": 1962,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Chanteuse pop germano-française.",
+      "source": {
+        "label": "Wikipédia : Sandra (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Sandra_(chanteuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "eurico-gaspar-dutra",
+      "name": "Eurico Gaspar Dutra",
+      "year": 1883,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Politicien brésilien.",
+      "source": {
+        "label": "Wikipédia : Eurico Gaspar Dutra",
+        "url": "https://fr.wikipedia.org/wiki/Eurico_Gaspar_Dutra"
+      },
+      "image": null
+    },
+    {
+      "id": "kevin-anderson",
+      "name": "Kevin Anderson",
+      "year": 1986,
+      "country": "za",
+      "domain": "sport",
+      "summary": "Joueur de tennis sud-africain.",
+      "source": {
+        "label": "Wikipédia : Kevin Anderson (tennis)",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Anderson_(tennis)"
+      },
+      "image": null
+    },
+    {
+      "id": "mahamadou-diarra",
+      "name": "Mahamadou Diarra",
+      "year": 1981,
+      "country": "ml",
+      "domain": "sport",
+      "summary": "Footballeur malien.",
+      "source": {
+        "label": "Wikipédia : Mahamadou Diarra",
+        "url": "https://fr.wikipedia.org/wiki/Mahamadou_Diarra"
+      },
+      "image": null
+    },
+    {
+      "id": "luisana-lopilato",
+      "name": "Luisana Lopilato",
+      "year": 1987,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse et danseuse argentine.",
+      "source": {
+        "label": "Wikipédia : Luisana Lopilato",
+        "url": "https://fr.wikipedia.org/wiki/Luisana_Lopilato"
+      },
+      "image": null
+    }
+  ]
+}

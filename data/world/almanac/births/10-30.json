@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "10-30",
+  "people": [
+    {
+      "id": "diego-maradona",
+      "name": "Diego Maradona",
+      "year": 1960,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur argentin.",
+      "source": {
+        "label": "Wikipédia : Diego Maradona",
+        "url": "https://fr.wikipedia.org/wiki/Diego_Maradona"
+      },
+      "image": null
+    },
+    {
+      "id": "ezra-pound",
+      "name": "Ezra Pound",
+      "year": 1885,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Poète et critique américain.",
+      "source": {
+        "label": "Wikipédia : Ezra Pound",
+        "url": "https://fr.wikipedia.org/wiki/Ezra_Pound"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-valery",
+      "name": "Paul Valéry",
+      "year": 1871,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Écrivain, poète et philosophe français.",
+      "source": {
+        "label": "Wikipédia : Paul Valéry",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Val%C3%A9ry"
+      },
+      "image": null
+    },
+    {
+      "id": "gerhard-domagk",
+      "name": "Gerhard Domagk",
+      "year": 1895,
+      "country": "de",
+      "domain": "science",
+      "summary": "Chimiste allemand.",
+      "source": {
+        "label": "Wikipédia : Gerhard Domagk",
+        "url": "https://fr.wikipedia.org/wiki/Gerhard_Domagk"
+      },
+      "image": null
+    },
+    {
+      "id": "angelica-kauffmann",
+      "name": "Angelica Kauffmann",
+      "year": 1741,
+      "country": "ch",
+      "domain": "culture",
+      "summary": "Peintre suisse.",
+      "source": {
+        "label": "Wikipédia : Angelica Kauffmann",
+        "url": "https://fr.wikipedia.org/wiki/Angelica_Kauffmann"
+      },
+      "image": null
+    },
+    {
+      "id": "ruth-gordon",
+      "name": "Ruth Gordon",
+      "year": 1896,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Ruth Gordon",
+        "url": "https://fr.wikipedia.org/wiki/Ruth_Gordon"
+      },
+      "image": null
+    },
+    {
+      "id": "homi-jehangir-bhabha",
+      "name": "Homi Jehangir Bhabha",
+      "year": 1909,
+      "country": "in",
+      "domain": "science",
+      "summary": "Physicien nucléaire indien.",
+      "source": {
+        "label": "Wikipédia : Homi Jehangir Bhabha",
+        "url": "https://fr.wikipedia.org/wiki/Homi_Jehangir_Bhabha"
+      },
+      "image": null
+    },
+    {
+      "id": "agota-kristof",
+      "name": "Agota Kristof",
+      "year": 1935,
+      "country": "hu",
+      "domain": "culture",
+      "summary": "Écrivaine, poétesse, romancière et dramaturge hongroise naturalisée suisse.",
+      "source": {
+        "label": "Wikipédia : Agota Kristof",
+        "url": "https://fr.wikipedia.org/wiki/Agota_Kristof"
+      },
+      "image": null
+    },
+    {
+      "id": "grace-slick",
+      "name": "Grace Slick",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Grace Slick",
+        "url": "https://fr.wikipedia.org/wiki/Grace_Slick"
+      },
+      "image": null
+    },
+    {
+      "id": "adam-copeland",
+      "name": "Adam Copeland",
+      "year": 1973,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Catcheur et acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Adam Copeland",
+        "url": "https://fr.wikipedia.org/wiki/Adam_Copeland"
+      },
+      "image": null
+    },
+    {
+      "id": "snow",
+      "name": "Snow",
+      "year": 1969,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Rappeur dancehall canadien.",
+      "source": {
+        "label": "Wikipédia : Snow (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Snow_(chanteur)"
+      },
+      "image": null
+    },
+    {
+      "id": "giselle",
+      "name": "Giselle",
+      "year": 2000,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse japonaise.",
+      "source": {
+        "label": "Wikipédia : Giselle (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Giselle_(chanteuse)"
+      },
+      "image": null
+    }
+  ]
+}

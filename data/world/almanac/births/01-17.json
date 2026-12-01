@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-17",
+  "people": [
+    {
+      "id": "benjamin-franklin",
+      "name": "Benjamin Franklin",
+      "year": 1706,
+      "country": "us",
+      "domain": "science",
+      "summary": "Père fondateur des États-Unis d'Amérique, politicien, écrivain, philosophe, physicien, publiciste et imprimeur américain.",
+      "source": {
+        "label": "Wikipédia : Benjamin Franklin",
+        "url": "https://fr.wikipedia.org/wiki/Benjamin_Franklin"
+      },
+      "image": null
+    },
+    {
+      "id": "mohamed-ali",
+      "name": "Mohamed Ali",
+      "year": 1942,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Boxeur américain.",
+      "source": {
+        "label": "Wikipédia : Mohamed Ali",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Ali"
+      },
+      "image": null
+    },
+    {
+      "id": "michelle-obama",
+      "name": "Michelle Obama",
+      "year": 1964,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Première dame des États-Unis de 2009 à 2017.",
+      "source": {
+        "label": "Wikipédia : Michelle Obama",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Obama"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-bronte",
+      "name": "Anne Brontë",
+      "year": 1820,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivaine britannique.",
+      "source": {
+        "label": "Wikipédia : Anne Brontë",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Bront%C3%AB"
+      },
+      "image": null
+    },
+    {
+      "id": "dalida",
+      "name": "Dalida",
+      "year": 1933,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice italienne naturalisée française.",
+      "source": {
+        "label": "Wikipédia : Dalida",
+        "url": "https://fr.wikipedia.org/wiki/Dalida"
+      },
+      "image": null
+    },
+    {
+      "id": "katalin-kariko",
+      "name": "Katalin Karikó",
+      "year": 1955,
+      "country": "hu",
+      "domain": "science",
+      "summary": "Biochimiste hongroise à l’origine d’applications thérapeutiques faisant appel à l’ARN messager.",
+      "source": {
+        "label": "Wikipédia : Katalin Karikó",
+        "url": "https://fr.wikipedia.org/wiki/Katalin_Karik%C3%B3"
+      },
+      "image": null
+    },
+    {
+      "id": "francoise-hardy",
+      "name": "Françoise Hardy",
+      "year": 1944,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice française.",
+      "source": {
+        "label": "Wikipédia : Françoise Hardy",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Hardy"
+      },
+      "image": null
+    },
+    {
+      "id": "enzo-fernandez",
+      "name": "Enzo Fernández",
+      "year": 2001,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Enzo Fernández",
+        "url": "https://fr.wikipedia.org/wiki/Enzo_Fern%C3%A1ndez"
+      },
+      "image": null
+    },
+    {
+      "id": "ryuichi-sakamoto",
+      "name": "Ryūichi Sakamoto",
+      "year": 1952,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Musicien, compositeur, producteur et acteur japonais.",
+      "source": {
+        "label": "Wikipédia : Ryūichi Sakamoto",
+        "url": "https://fr.wikipedia.org/wiki/Ry%C5%ABichi_Sakamoto"
+      },
+      "image": null
+    },
+    {
+      "id": "rene-preval",
+      "name": "René Préval",
+      "year": 1943,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Homme d’État haïtien.",
+      "source": {
+        "label": "Wikipédia : René Préval",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Pr%C3%A9val"
+      },
+      "image": null
+    },
+    {
+      "id": "mack-sennett",
+      "name": "Mack Sennett",
+      "year": 1880,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Cinéaste, producteur, acteur et chanteur.",
+      "source": {
+        "label": "Wikipédia : Mack Sennett",
+        "url": "https://fr.wikipedia.org/wiki/Mack_Sennett"
+      },
+      "image": null
+    },
+    {
+      "id": "luis-echeverria",
+      "name": "Luis Echeverría",
+      "year": 1922,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Homme d'État mexicain.",
+      "source": {
+        "label": "Wikipédia : Luis Echeverría",
+        "url": "https://fr.wikipedia.org/wiki/Luis_Echeverr%C3%ADa"
+      },
+      "image": null
+    },
+    {
+      "id": "kipchoge-keino",
+      "name": "Kipchoge Keino",
+      "year": 1940,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kenyan.",
+      "source": {
+        "label": "Wikipédia : Kipchoge Keino",
+        "url": "https://fr.wikipedia.org/wiki/Kipchoge_Keino"
+      },
+      "image": null
+    },
+    {
+      "id": "m-g-ramachandran",
+      "name": "M. G. Ramachandran",
+      "year": 1917,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme politique indien et ministre en chef de Tamil Nadu.",
+      "source": {
+        "label": "Wikipédia : M. G. Ramachandran",
+        "url": "https://fr.wikipedia.org/wiki/M._G._Ramachandran"
+      },
+      "image": null
+    },
+    {
+      "id": "antonio-ignacio-velasco-garcia",
+      "name": "Antonio Ignacio Velasco García",
+      "year": 1929,
+      "country": "ve",
+      "domain": "societe",
+      "summary": "Prélat catholique vénézuélien.",
+      "source": {
+        "label": "Wikipédia : Antonio Ignacio Velasco García",
+        "url": "https://fr.wikipedia.org/wiki/Antonio_Ignacio_Velasco_Garc%C3%ADa"
+      },
+      "image": null
+    }
+  ]
+}

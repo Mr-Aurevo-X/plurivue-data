@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "04-02",
+  "people": [
+    {
+      "id": "hans-christian-andersen",
+      "name": "Hans Christian Andersen",
+      "year": 1805,
+      "country": "dk",
+      "domain": "culture",
+      "summary": "Romancier, dramaturge, conteur et poète danois.",
+      "source": {
+        "label": "Wikipédia : Hans Christian Andersen",
+        "url": "https://fr.wikipedia.org/wiki/Hans_Christian_Andersen"
+      },
+      "image": null
+    },
+    {
+      "id": "emile-zola",
+      "name": "Émile Zola",
+      "year": 1840,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Romancier, auteur dramatique, critique littéraire, journaliste et photographe français.",
+      "source": {
+        "label": "Wikipédia : Émile Zola",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Zola"
+      },
+      "image": null
+    },
+    {
+      "id": "giacomo-casanova",
+      "name": "Giacomo Casanova",
+      "year": 1725,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Aventurier et écrivain d’origine italienne.",
+      "source": {
+        "label": "Wikipédia : Giacomo Casanova",
+        "url": "https://fr.wikipedia.org/wiki/Giacomo_Casanova"
+      },
+      "image": null
+    },
+    {
+      "id": "marvin-gaye",
+      "name": "Marvin Gaye",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur de soul music américain.",
+      "source": {
+        "label": "Wikipédia : Marvin Gaye",
+        "url": "https://fr.wikipedia.org/wiki/Marvin_Gaye"
+      },
+      "image": null
+    },
+    {
+      "id": "anna-maria-sibylla-merian",
+      "name": "Anna Maria Sibylla Merian",
+      "year": 1647,
+      "country": "de",
+      "domain": "science",
+      "summary": "Naturaliste et artiste-peintre allemande.",
+      "source": {
+        "label": "Wikipédia : Anna Maria Sibylla Merian",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Maria_Sibylla_Merian"
+      },
+      "image": null
+    },
+    {
+      "id": "andre-onana",
+      "name": "André Onana",
+      "year": 1996,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur camerounais.",
+      "source": {
+        "label": "Wikipédia : André Onana",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Onana"
+      },
+      "image": null
+    },
+    {
+      "id": "linda-hunt",
+      "name": "Linda Hunt",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Linda Hunt",
+        "url": "https://fr.wikipedia.org/wiki/Linda_Hunt"
+      },
+      "image": null
+    },
+    {
+      "id": "emma-myers",
+      "name": "Emma Myers",
+      "year": 2002,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Emma Myers",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Myers"
+      },
+      "image": null
+    },
+    {
+      "id": "todd-woodbridge",
+      "name": "Todd Woodbridge",
+      "year": 1971,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de tennis australien.",
+      "source": {
+        "label": "Wikipédia : Todd Woodbridge",
+        "url": "https://fr.wikipedia.org/wiki/Todd_Woodbridge"
+      },
+      "image": null
+    },
+    {
+      "id": "badou-zaki",
+      "name": "Badou Zaki",
+      "year": 1959,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Entraîneur de football marocain.",
+      "source": {
+        "label": "Wikipédia : Badou Zaki",
+        "url": "https://fr.wikipedia.org/wiki/Badou_Zaki"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-petion",
+      "name": "Alexandre Pétion",
+      "year": 1770,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Militaire et premier président de la République d'Haïti.",
+      "source": {
+        "label": "Wikipédia : Alexandre Pétion",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_P%C3%A9tion"
+      },
+      "image": null
+    },
+    {
+      "id": "moriteru-ueshiba",
+      "name": "Moriteru Ueshiba",
+      "year": 1951,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Aïkidoka japonais.",
+      "source": {
+        "label": "Wikipédia : Moriteru Ueshiba",
+        "url": "https://fr.wikipedia.org/wiki/Moriteru_Ueshiba"
+      },
+      "image": null
+    },
+    {
+      "id": "delfo-cabrera",
+      "name": "Delfo Cabrera",
+      "year": 1919,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Athlète argentin.",
+      "source": {
+        "label": "Wikipédia : Delfo Cabrera",
+        "url": "https://fr.wikipedia.org/wiki/Delfo_Cabrera"
+      },
+      "image": null
+    },
+    {
+      "id": "roshan-seth",
+      "name": "Roshan Seth",
+      "year": 1942,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Acteur indo-britannique.",
+      "source": {
+        "label": "Wikipédia : Roshan Seth",
+        "url": "https://fr.wikipedia.org/wiki/Roshan_Seth"
+      },
+      "image": null
+    },
+    {
+      "id": "francisco-candido-xavier",
+      "name": "Francisco Cándido Xavier",
+      "year": 1910,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Médium et auteur spirite brésilien du 20e siècle.",
+      "source": {
+        "label": "Wikipédia : Francisco Cándido Xavier",
+        "url": "https://fr.wikipedia.org/wiki/Francisco_C%C3%A1ndido_Xavier"
+      },
+      "image": null
+    }
+  ]
+}

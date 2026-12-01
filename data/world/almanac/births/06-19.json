@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-19",
+  "people": [
+    {
+      "id": "blaise-pascal",
+      "name": "Blaise Pascal",
+      "year": 1623,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien, physicien, inventeur, écrivain et philosophe chrétien français.",
+      "source": {
+        "label": "Wikipédia : Blaise Pascal",
+        "url": "https://fr.wikipedia.org/wiki/Blaise_Pascal"
+      },
+      "image": null
+    },
+    {
+      "id": "aung-san-suu-kyi",
+      "name": "Aung San Suu Kyi",
+      "year": 1945,
+      "country": "mm",
+      "domain": "politique",
+      "summary": "Femme politique birmane.",
+      "source": {
+        "label": "Wikipédia : Aung San Suu Kyi",
+        "url": "https://fr.wikipedia.org/wiki/Aung_San_Suu_Kyi"
+      },
+      "image": null
+    },
+    {
+      "id": "boris-johnson",
+      "name": "Boris Johnson",
+      "year": 1964,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Boris Johnson",
+        "url": "https://fr.wikipedia.org/wiki/Boris_Johnson"
+      },
+      "image": null
+    },
+    {
+      "id": "salman-rushdie",
+      "name": "Salman Rushdie",
+      "year": 1947,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Écrivain américano-britannique d'origine indienne.",
+      "source": {
+        "label": "Wikipédia : Salman Rushdie",
+        "url": "https://fr.wikipedia.org/wiki/Salman_Rushdie"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-rizal",
+      "name": "José Rizal",
+      "year": 1861,
+      "country": "ph",
+      "domain": "culture",
+      "summary": "Poète, romancier, et artiste philippin.",
+      "source": {
+        "label": "Wikipédia : José Rizal",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Rizal"
+      },
+      "image": null
+    },
+    {
+      "id": "wallis-simpson",
+      "name": "Wallis Simpson",
+      "year": 1896,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Duchesse de Windsor.",
+      "source": {
+        "label": "Wikipédia : Wallis Simpson",
+        "url": "https://fr.wikipedia.org/wiki/Wallis_Simpson"
+      },
+      "image": null
+    },
+    {
+      "id": "kathleen-turner",
+      "name": "Kathleen Turner",
+      "year": 1954,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kathleen Turner",
+        "url": "https://fr.wikipedia.org/wiki/Kathleen_Turner"
+      },
+      "image": null
+    },
+    {
+      "id": "osamu-dazai",
+      "name": "Osamu Dazai",
+      "year": 1909,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais.",
+      "source": {
+        "label": "Wikipédia : Osamu Dazai",
+        "url": "https://fr.wikipedia.org/wiki/Osamu_Dazai"
+      },
+      "image": null
+    },
+    {
+      "id": "paula-abdul",
+      "name": "Paula Abdul",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et danseuse américano-canado-syrienne.",
+      "source": {
+        "label": "Wikipédia : Paula Abdul",
+        "url": "https://fr.wikipedia.org/wiki/Paula_Abdul"
+      },
+      "image": null
+    },
+    {
+      "id": "cyril-norman-hinshelwood",
+      "name": "Cyril Norman Hinshelwood",
+      "year": 1897,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste britannique.",
+      "source": {
+        "label": "Wikipédia : Cyril Norman Hinshelwood",
+        "url": "https://fr.wikipedia.org/wiki/Cyril_Norman_Hinshelwood"
+      },
+      "image": null
+    },
+    {
+      "id": "anne-hidalgo",
+      "name": "Anne Hidalgo",
+      "year": 1959,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Anne Hidalgo",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Hidalgo"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-gervasio-artigas",
+      "name": "José Gervasio Artigas",
+      "year": 1764,
+      "country": "uy",
+      "domain": "politique",
+      "summary": "Héros national de l'Uruguay.",
+      "source": {
+        "label": "Wikipédia : José Gervasio Artigas",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Gervasio_Artigas"
+      },
+      "image": null
+    },
+    {
+      "id": "viktor-patsaiev",
+      "name": "Viktor Patsaïev",
+      "year": 1933,
+      "country": "su",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Viktor Patsaïev",
+        "url": "https://fr.wikipedia.org/wiki/Viktor_Patsa%C3%AFev"
+      },
+      "image": null
+    },
+    {
+      "id": "abdelaziz-barrada",
+      "name": "Abdelaziz Barrada",
+      "year": 1989,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain et français.",
+      "source": {
+        "label": "Wikipédia : Abdelaziz Barrada",
+        "url": "https://fr.wikipedia.org/wiki/Abdelaziz_Barrada"
+      },
+      "image": null
+    },
+    {
+      "id": "serguei-makarov",
+      "name": "Sergueï Makarov",
+      "year": 1958,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace russe.",
+      "source": {
+        "label": "Wikipédia : Sergueï Makarov (hockey sur glace)",
+        "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Makarov_(hockey_sur_glace)"
+      },
+      "image": null
+    }
+  ]
+}

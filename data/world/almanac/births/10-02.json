@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-02",
+  "people": [
+    {
+      "id": "graham-greene",
+      "name": "Graham Greene",
+      "year": 1904,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain et scénariste britannique.",
+      "source": {
+        "label": "Wikipédia : Graham Greene",
+        "url": "https://fr.wikipedia.org/wiki/Graham_Greene"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-von-hindenburg",
+      "name": "Paul von Hindenburg",
+      "year": 1847,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État allemand.",
+      "source": {
+        "label": "Wikipédia : Paul von Hindenburg",
+        "url": "https://fr.wikipedia.org/wiki/Paul_von_Hindenburg"
+      },
+      "image": null
+    },
+    {
+      "id": "sting",
+      "name": "Sting",
+      "year": 1951,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique.",
+      "source": {
+        "label": "Wikipédia : Sting",
+        "url": "https://fr.wikipedia.org/wiki/Sting"
+      },
+      "image": null
+    },
+    {
+      "id": "groucho-marx",
+      "name": "Groucho Marx",
+      "year": 1890,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Comédien américain faisant partie des Marx Brothers.",
+      "source": {
+        "label": "Wikipédia : Groucho Marx",
+        "url": "https://fr.wikipedia.org/wiki/Groucho_Marx"
+      },
+      "image": null
+    },
+    {
+      "id": "cordell-hull",
+      "name": "Cordell Hull",
+      "year": 1871,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Secrétaire d'État des États-Unis de 1933 à 1944.",
+      "source": {
+        "label": "Wikipédia : Cordell Hull",
+        "url": "https://fr.wikipedia.org/wiki/Cordell_Hull"
+      },
+      "image": null
+    },
+    {
+      "id": "ayumi-hamasaki",
+      "name": "Ayumi Hamasaki",
+      "year": 1978,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse japonaise.",
+      "source": {
+        "label": "Wikipédia : Ayumi Hamasaki",
+        "url": "https://fr.wikipedia.org/wiki/Ayumi_Hamasaki"
+      },
+      "image": null
+    },
+    {
+      "id": "marion-bartoli",
+      "name": "Marion Bartoli",
+      "year": 1984,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueuse de tennis française.",
+      "source": {
+        "label": "Wikipédia : Marion Bartoli",
+        "url": "https://fr.wikipedia.org/wiki/Marion_Bartoli"
+      },
+      "image": null
+    },
+    {
+      "id": "annie-leibovitz",
+      "name": "Annie Leibovitz",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Photographe américaine.",
+      "source": {
+        "label": "Wikipédia : Annie Leibovitz",
+        "url": "https://fr.wikipedia.org/wiki/Annie_Leibovitz"
+      },
+      "image": null
+    },
+    {
+      "id": "victor-paz-estenssoro",
+      "name": "Víctor Paz Estenssoro",
+      "year": 1907,
+      "country": "bo",
+      "domain": "politique",
+      "summary": "Homme d'État bolivien.",
+      "source": {
+        "label": "Wikipédia : Víctor Paz Estenssoro",
+        "url": "https://fr.wikipedia.org/wiki/V%C3%ADctor_Paz_Estenssoro"
+      },
+      "image": null
+    },
+    {
+      "id": "frank-fredericks",
+      "name": "Frank Fredericks",
+      "year": 1967,
+      "country": "na",
+      "domain": "sport",
+      "summary": "Athlète namibien.",
+      "source": {
+        "label": "Wikipédia : Frank Fredericks",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Fredericks"
+      },
+      "image": null
+    },
+    {
+      "id": "carlos-bonet",
+      "name": "Carlos Bonet",
+      "year": 1977,
+      "country": "py",
+      "domain": "sport",
+      "summary": "Footballeur paraguayen.",
+      "source": {
+        "label": "Wikipédia : Carlos Bonet",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Bonet"
+      },
+      "image": null
+    },
+    {
+      "id": "iouri-glazkov",
+      "name": "Iouri Glazkov",
+      "year": 1939,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Iouri Glazkov",
+        "url": "https://fr.wikipedia.org/wiki/Iouri_Glazkov"
+      },
+      "image": null
+    },
+    {
+      "id": "makharbek-khadartsev",
+      "name": "Makharbek Khadartsev",
+      "year": 1964,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Lutteur olympique puis homme politique russe.",
+      "source": {
+        "label": "Wikipédia : Makharbek Khadartsev",
+        "url": "https://fr.wikipedia.org/wiki/Makharbek_Khadartsev"
+      },
+      "image": null
+    },
+    {
+      "id": "youcef-yousfi",
+      "name": "Youcef Yousfi",
+      "year": 1941,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Homme politique algérien.",
+      "source": {
+        "label": "Wikipédia : Youcef Yousfi",
+        "url": "https://fr.wikipedia.org/wiki/Youcef_Yousfi"
+      },
+      "image": null
+    },
+    {
+      "id": "glenn-anderson",
+      "name": "Glenn Anderson",
+      "year": 1960,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Glenn Anderson",
+        "url": "https://fr.wikipedia.org/wiki/Glenn_Anderson"
+      },
+      "image": null
+    }
+  ]
+}

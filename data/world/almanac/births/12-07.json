@@ -1,0 +1,149 @@
+{
+  "schema_version": "1",
+  "month_day": "12-07",
+  "people": [
+    {
+      "id": "noam-chomsky",
+      "name": "Noam Chomsky",
+      "year": 1928,
+      "country": "us",
+      "domain": "science",
+      "summary": "Linguiste et philosophe américain.",
+      "source": {
+        "label": "Wikipédia : Noam Chomsky",
+        "url": "https://fr.wikipedia.org/wiki/Noam_Chomsky"
+      },
+      "image": null
+    },
+    {
+      "id": "larry-bird",
+      "name": "Larry Bird",
+      "year": 1956,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur, entraîneur et dirigeant américain de basket-ball.",
+      "source": {
+        "label": "Wikipédia : Larry Bird",
+        "url": "https://fr.wikipedia.org/wiki/Larry_Bird"
+      },
+      "image": null
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "year": 1980,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : John Terry (football)",
+        "url": "https://fr.wikipedia.org/wiki/John_Terry_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "ellen-burstyn",
+      "name": "Ellen Burstyn",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Ellen Burstyn",
+        "url": "https://fr.wikipedia.org/wiki/Ellen_Burstyn"
+      },
+      "image": null
+    },
+    {
+      "id": "pietro-mascagni",
+      "name": "Pietro Mascagni",
+      "year": 1863,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Compositeur et chef d'orchestre italien.",
+      "source": {
+        "label": "Wikipédia : Pietro Mascagni",
+        "url": "https://fr.wikipedia.org/wiki/Pietro_Mascagni"
+      },
+      "image": null
+    },
+    {
+      "id": "leopold-kronecker",
+      "name": "Leopold Kronecker",
+      "year": 1823,
+      "country": "pl",
+      "domain": "science",
+      "summary": "Mathématicien allemand.",
+      "source": {
+        "label": "Wikipédia : Leopold Kronecker",
+        "url": "https://fr.wikipedia.org/wiki/Leopold_Kronecker"
+      },
+      "image": null
+    },
+    {
+      "id": "theodor-schwann",
+      "name": "Theodor Schwann",
+      "year": 1810,
+      "country": "de",
+      "domain": "sante",
+      "summary": "Physiologiste, histologiste et cytologiste allemand.",
+      "source": {
+        "label": "Wikipédia : Theodor Schwann",
+        "url": "https://fr.wikipedia.org/wiki/Theodor_Schwann"
+      },
+      "image": null
+    },
+    {
+      "id": "emily-browning",
+      "name": "Emily Browning",
+      "year": 1988,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse et mannequin australienne.",
+      "source": {
+        "label": "Wikipédia : Emily Browning",
+        "url": "https://fr.wikipedia.org/wiki/Emily_Browning"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-artemov",
+      "name": "Vladimir Artemov",
+      "year": 1964,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Gymnaste soviétique.",
+      "source": {
+        "label": "Wikipédia : Vladimir Artemov",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Artemov"
+      },
+      "image": null
+    },
+    {
+      "id": "son-ngoc-thanh",
+      "name": "Son Ngoc Thanh",
+      "year": 1908,
+      "country": "vn",
+      "domain": "politique",
+      "summary": "Leader nationaliste cambodgien.",
+      "source": {
+        "label": "Wikipédia : Son Ngoc Thanh",
+        "url": "https://fr.wikipedia.org/wiki/Son_Ngoc_Thanh"
+      },
+      "image": null
+    },
+    {
+      "id": "cameron-bairstow",
+      "name": "Cameron Bairstow",
+      "year": 1990,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball australien.",
+      "source": {
+        "label": "Wikipédia : Cameron Bairstow",
+        "url": "https://fr.wikipedia.org/wiki/Cameron_Bairstow"
+      },
+      "image": null
+    }
+  ]
+}

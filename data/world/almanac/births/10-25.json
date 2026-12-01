@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-25",
+  "people": [
+    {
+      "id": "pablo-picasso",
+      "name": "Pablo Picasso",
+      "year": 1881,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Peintre, dessinateur, sculpteur et graveur espagnol.",
+      "source": {
+        "label": "Wikipédia : Pablo Picasso",
+        "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso"
+      },
+      "image": null
+    },
+    {
+      "id": "katy-perry",
+      "name": "Katy Perry",
+      "year": 1984,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Autrice-compositrice-interprète américaine.",
+      "source": {
+        "label": "Wikipédia : Katy Perry",
+        "url": "https://fr.wikipedia.org/wiki/Katy_Perry"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-bizet",
+      "name": "Georges Bizet",
+      "year": 1838,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Georges Bizet",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Bizet"
+      },
+      "image": null
+    },
+    {
+      "id": "evariste-galois",
+      "name": "Évariste Galois",
+      "year": 1811,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : Évariste Galois",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89variste_Galois"
+      },
+      "image": null
+    },
+    {
+      "id": "thomas-babington-macaulay",
+      "name": "Thomas Babington Macaulay",
+      "year": 1800,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Politicien et historien britannique.",
+      "source": {
+        "label": "Wikipédia : Thomas Babington Macaulay",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Babington_Macaulay"
+      },
+      "image": null
+    },
+    {
+      "id": "levi-eshkol",
+      "name": "Levi Eshkol",
+      "year": 1895,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Homme d'État israélien.",
+      "source": {
+        "label": "Wikipédia : Levi Eshkol",
+        "url": "https://fr.wikipedia.org/wiki/Levi_Eshkol"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-byrd",
+      "name": "Richard Byrd",
+      "year": 1888,
+      "country": "us",
+      "domain": "science",
+      "summary": "Explorateur américain.",
+      "source": {
+        "label": "Wikipédia : Richard Byrd",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Byrd"
+      },
+      "image": null
+    },
+    {
+      "id": "ciara",
+      "name": "Ciara",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur, auteur-compositeur et danseur américain.",
+      "source": {
+        "label": "Wikipédia : Ciara (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Ciara_(chanteuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "oleg-salenko",
+      "name": "Oleg Salenko",
+      "year": 1969,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de football russe.",
+      "source": {
+        "label": "Wikipédia : Oleg Salenko",
+        "url": "https://fr.wikipedia.org/wiki/Oleg_Salenko"
+      },
+      "image": null
+    },
+    {
+      "id": "helen-reddy",
+      "name": "Helen Reddy",
+      "year": 1941,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Helen Reddy",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Reddy"
+      },
+      "image": null
+    },
+    {
+      "id": "paulo-mendes-da-rocha",
+      "name": "Paulo Mendes da Rocha",
+      "year": 1928,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Architecte brésilien.",
+      "source": {
+        "label": "Wikipédia : Paulo Mendes da Rocha",
+        "url": "https://fr.wikipedia.org/wiki/Paulo_Mendes_da_Rocha"
+      },
+      "image": null
+    },
+    {
+      "id": "idir",
+      "name": "Idir",
+      "year": 1945,
+      "country": "dz",
+      "domain": "culture",
+      "summary": "Chanteur, auteur-compositeur-interprète et musicien algérien.",
+      "source": {
+        "label": "Wikipédia : Idir",
+        "url": "https://fr.wikipedia.org/wiki/Idir"
+      },
+      "image": null
+    },
+    {
+      "id": "samir-geagea",
+      "name": "Samir Geagea",
+      "year": 1952,
+      "country": "lb",
+      "domain": "politique",
+      "summary": "Homme politique libanais.",
+      "source": {
+        "label": "Wikipédia : Samir Geagea",
+        "url": "https://fr.wikipedia.org/wiki/Samir_Geagea"
+      },
+      "image": null
+    },
+    {
+      "id": "rosa-mendes",
+      "name": "Rosa Mendes",
+      "year": 1979,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Catcheuse canadienne et ancien mannequin.",
+      "source": {
+        "label": "Wikipédia : Rosa Mendes",
+        "url": "https://fr.wikipedia.org/wiki/Rosa_Mendes"
+      },
+      "image": null
+    },
+    {
+      "id": "pedro-martinez",
+      "name": "Pedro Martínez",
+      "year": 1971,
+      "country": "do",
+      "domain": "sport",
+      "summary": "Joueur de baseball dominicain.",
+      "source": {
+        "label": "Wikipédia : Pedro Martínez (baseball)",
+        "url": "https://fr.wikipedia.org/wiki/Pedro_Mart%C3%ADnez_(baseball)"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "08-06",
+  "people": [
+    {
+      "id": "andy-warhol",
+      "name": "Andy Warhol",
+      "year": 1928,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Artiste américain.",
+      "source": {
+        "label": "Wikipédia : Andy Warhol",
+        "url": "https://fr.wikipedia.org/wiki/Andy_Warhol"
+      },
+      "image": null
+    },
+    {
+      "id": "alexander-fleming",
+      "name": "Alexander Fleming",
+      "year": 1881,
+      "country": "gb",
+      "domain": "sante",
+      "summary": "Biologiste et pharmacologue britannique.",
+      "source": {
+        "label": "Wikipédia : Alexander Fleming",
+        "url": "https://fr.wikipedia.org/wiki/Alexander_Fleming"
+      },
+      "image": null
+    },
+    {
+      "id": "alfred-tennyson",
+      "name": "Alfred Tennyson",
+      "year": 1809,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Baron et poète britannique.",
+      "source": {
+        "label": "Wikipédia : Alfred Tennyson",
+        "url": "https://fr.wikipedia.org/wiki/Alfred_Tennyson"
+      },
+      "image": null
+    },
+    {
+      "id": "lucille-ball",
+      "name": "Lucille Ball",
+      "year": 1911,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisatrice, productrice et actrice comique américaine, XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Lucille Ball",
+        "url": "https://fr.wikipedia.org/wiki/Lucille_Ball"
+      },
+      "image": null
+    },
+    {
+      "id": "michelle-yeoh",
+      "name": "Michelle Yeoh",
+      "year": 1962,
+      "country": "my",
+      "domain": "culture",
+      "summary": "Actrice et productrice malaisienne de cinéma d'arts martiaux.",
+      "source": {
+        "label": "Wikipédia : Michelle Yeoh",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Yeoh"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-claudel",
+      "name": "Paul Claudel",
+      "year": 1868,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Dramaturge, poète, essayiste et diplomate français.",
+      "source": {
+        "label": "Wikipédia : Paul Claudel",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Claudel"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-mitchum",
+      "name": "Robert Mitchum",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain, XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Robert Mitchum",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Mitchum"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-vii",
+      "name": "Charles VII",
+      "year": 1697,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Empereur du Saint-Empire, roi de Bohème et duc électeur de Bavière.",
+      "source": {
+        "label": "Wikipédia : Charles VII (empereur du Saint-Empire)",
+        "url": "https://fr.wikipedia.org/wiki/Charles_VII_(empereur_du_Saint-Empire)"
+      },
+      "image": null
+    },
+    {
+      "id": "douglas",
+      "name": "Douglas",
+      "year": 1990,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Douglas (football, août 1990)",
+        "url": "https://fr.wikipedia.org/wiki/Douglas_(football,_ao%C3%BBt_1990)"
+      },
+      "image": null
+    },
+    {
+      "id": "kader-keita",
+      "name": "Kader Keita",
+      "year": 1981,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien et français.",
+      "source": {
+        "label": "Wikipédia : Kader Keita",
+        "url": "https://fr.wikipedia.org/wiki/Kader_Keita"
+      },
+      "image": null
+    },
+    {
+      "id": "sofia-essaidi",
+      "name": "Sofia Essaïdi",
+      "year": 1984,
+      "country": "ma",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse franco-marocaine.",
+      "source": {
+        "label": "Wikipédia : Sofia Essaïdi",
+        "url": "https://fr.wikipedia.org/wiki/Sofia_Essa%C3%AFdi"
+      },
+      "image": null
+    },
+    {
+      "id": "stuart-o-grady",
+      "name": "Stuart O'Grady",
+      "year": 1973,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Coureur cycliste australien.",
+      "source": {
+        "label": "Wikipédia : Stuart O'Grady",
+        "url": "https://fr.wikipedia.org/wiki/Stuart_O'Grady"
+      },
+      "image": null
+    },
+    {
+      "id": "mykola-avilov",
+      "name": "Mykola Avilov",
+      "year": 1948,
+      "country": "su",
+      "domain": "sport",
+      "summary": "Athlète soviétique.",
+      "source": {
+        "label": "Wikipédia : Mykola Avilov",
+        "url": "https://fr.wikipedia.org/wiki/Mykola_Avilov"
+      },
+      "image": null
+    },
+    {
+      "id": "matias-gonzalez",
+      "name": "Matías González",
+      "year": 1925,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Matías González",
+        "url": "https://fr.wikipedia.org/wiki/Mat%C3%ADas_Gonz%C3%A1lez"
+      },
+      "image": null
+    },
+    {
+      "id": "baden-powell",
+      "name": "Baden Powell",
+      "year": 1937,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Musicien brésilien.",
+      "source": {
+        "label": "Wikipédia : Baden Powell (guitariste)",
+        "url": "https://fr.wikipedia.org/wiki/Baden_Powell_(guitariste)"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-11",
+  "people": [
+    {
+      "id": "eleanor-roosevelt",
+      "name": "Eleanor Roosevelt",
+      "year": 1884,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Première Dame des États-Unis, personnalité politique , militante au sein des mouvements de défense des droits civique.",
+      "source": {
+        "label": "Wikipédia : Eleanor Roosevelt",
+        "url": "https://fr.wikipedia.org/wiki/Eleanor_Roosevelt"
+      },
+      "image": null
+    },
+    {
+      "id": "amitabh-bachchan",
+      "name": "Amitabh Bachchan",
+      "year": 1942,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Acteur indien.",
+      "source": {
+        "label": "Wikipédia : Amitabh Bachchan",
+        "url": "https://fr.wikipedia.org/wiki/Amitabh_Bachchan"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-mauriac",
+      "name": "François Mauriac",
+      "year": 1885,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : François Mauriac",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mauriac"
+      },
+      "image": null
+    },
+    {
+      "id": "cardi-b",
+      "name": "Cardi B",
+      "year": 1992,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeuse américaine.",
+      "source": {
+        "label": "Wikipédia : Cardi B",
+        "url": "https://fr.wikipedia.org/wiki/Cardi_B"
+      },
+      "image": null
+    },
+    {
+      "id": "heinrich-olbers",
+      "name": "Heinrich Olbers",
+      "year": 1758,
+      "country": "de",
+      "domain": "science",
+      "summary": "Astronome allemand.",
+      "source": {
+        "label": "Wikipédia : Heinrich Olbers",
+        "url": "https://fr.wikipedia.org/wiki/Heinrich_Olbers"
+      },
+      "image": null
+    },
+    {
+      "id": "thich-nhat-hanh",
+      "name": "Thích Nhất Hạnh",
+      "year": 1926,
+      "country": "vn",
+      "domain": "societe",
+      "summary": "Moine bouddhiste vietnamien et militant pacifique.",
+      "source": {
+        "label": "Wikipédia : Thích Nhất Hạnh",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+      },
+      "image": null
+    },
+    {
+      "id": "michelle-trachtenberg",
+      "name": "Michelle Trachtenberg",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Michelle Trachtenberg",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Trachtenberg"
+      },
+      "image": null
+    },
+    {
+      "id": "loukas-papadimos",
+      "name": "Loukás Papadímos",
+      "year": 1947,
+      "country": "gr",
+      "domain": "politique",
+      "summary": "Économiste et homme politique grec.",
+      "source": {
+        "label": "Wikipédia : Loukás Papadímos",
+        "url": "https://fr.wikipedia.org/wiki/Louk%C3%A1s_Papad%C3%ADmos"
+      },
+      "image": null
+    },
+    {
+      "id": "ruslan-ponomariov",
+      "name": "Ruslan Ponomariov",
+      "year": 1983,
+      "country": "ua",
+      "domain": "sport",
+      "summary": "Joueur d'échecs ukrainien.",
+      "source": {
+        "label": "Wikipédia : Ruslan Ponomariov",
+        "url": "https://fr.wikipedia.org/wiki/Ruslan_Ponomariov"
+      },
+      "image": null
+    },
+    {
+      "id": "maria-bueno",
+      "name": "Maria Bueno",
+      "year": 1939,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Joueuse de tennis brésilienne.",
+      "source": {
+        "label": "Wikipédia : Maria Bueno",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Bueno"
+      },
+      "image": null
+    },
+    {
+      "id": "sawao-kato",
+      "name": "Sawao Katō",
+      "year": 1946,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Gymnaste japonais.",
+      "source": {
+        "label": "Wikipédia : Sawao Katō",
+        "url": "https://fr.wikipedia.org/wiki/Sawao_Kat%C5%8D"
+      },
+      "image": null
+    },
+    {
+      "id": "claudia-black",
+      "name": "Claudia Black",
+      "year": 1972,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Claudia Black",
+        "url": "https://fr.wikipedia.org/wiki/Claudia_Black"
+      },
+      "image": null
+    },
+    {
+      "id": "takeshi-kaneshiro",
+      "name": "Takeshi Kaneshiro",
+      "year": 1973,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Acteur japonais.",
+      "source": {
+        "label": "Wikipédia : Takeshi Kaneshiro",
+        "url": "https://fr.wikipedia.org/wiki/Takeshi_Kaneshiro"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-daniel-akpa-akpro",
+      "name": "Jean-Daniel Akpa-Akpro",
+      "year": 1992,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien et français.",
+      "source": {
+        "label": "Wikipédia : Jean-Daniel Akpa-Akpro",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Daniel_Akpa-Akpro"
+      },
+      "image": null
+    },
+    {
+      "id": "viktor-kravchenko",
+      "name": "Viktor Kravchenko",
+      "year": 1905,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Haut-fonctionnaire soviétique.",
+      "source": {
+        "label": "Wikipédia : Viktor Kravchenko (transfuge)",
+        "url": "https://fr.wikipedia.org/wiki/Viktor_Kravchenko_(transfuge)"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "08-16",
+  "people": [
+    {
+      "id": "madonna",
+      "name": "Madonna",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Autrice-compositrice-interprète et actrice américaine de pop.",
+      "source": {
+        "label": "Wikipédia : Madonna",
+        "url": "https://fr.wikipedia.org/wiki/Madonna"
+      },
+      "image": null
+    },
+    {
+      "id": "james-cameron",
+      "name": "James Cameron",
+      "year": 1954,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Cinéaste et explorateur de fonds marins canadien.",
+      "source": {
+        "label": "Wikipédia : James Cameron",
+        "url": "https://fr.wikipedia.org/wiki/James_Cameron"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-bukowski",
+      "name": "Charles Bukowski",
+      "year": 1920,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Écrivain allemand naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Charles Bukowski",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Bukowski"
+      },
+      "image": null
+    },
+    {
+      "id": "menahem-begin",
+      "name": "Menahem Begin",
+      "year": 1913,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Homme d'État israélien.",
+      "source": {
+        "label": "Wikipédia : Menahem Begin",
+        "url": "https://fr.wikipedia.org/wiki/Menahem_Begin"
+      },
+      "image": null
+    },
+    {
+      "id": "gabriel-lippmann",
+      "name": "Gabriel Lippmann",
+      "year": 1845,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français.",
+      "source": {
+        "label": "Wikipédia : Gabriel Lippmann",
+        "url": "https://fr.wikipedia.org/wiki/Gabriel_Lippmann"
+      },
+      "image": null
+    },
+    {
+      "id": "thomas-edward-lawrence",
+      "name": "Thomas Edward Lawrence",
+      "year": 1888,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Archéologue, officier, aventurier, espion et écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Thomas Edward Lawrence",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Edward_Lawrence"
+      },
+      "image": null
+    },
+    {
+      "id": "umaru-yar-adua",
+      "name": "Umaru Yar'Adua",
+      "year": 1951,
+      "country": "ng",
+      "domain": "politique",
+      "summary": "Homme d'État nigérian.",
+      "source": {
+        "label": "Wikipédia : Umaru Yar'Adua",
+        "url": "https://fr.wikipedia.org/wiki/Umaru_Yar'Adua"
+      },
+      "image": null
+    },
+    {
+      "id": "angela-bassett",
+      "name": "Angela Bassett",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Angela Bassett",
+        "url": "https://fr.wikipedia.org/wiki/Angela_Bassett"
+      },
+      "image": null
+    },
+    {
+      "id": "saif-ali-khan",
+      "name": "Saif Ali Khan",
+      "year": 1970,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Acteur indien.",
+      "source": {
+        "label": "Wikipédia : Saif Ali Khan",
+        "url": "https://fr.wikipedia.org/wiki/Saif_Ali_Khan"
+      },
+      "image": null
+    },
+    {
+      "id": "taika-waititi",
+      "name": "Taika Waititi",
+      "year": 1975,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Réalisateur et acteur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Taika Waititi",
+        "url": "https://fr.wikipedia.org/wiki/Taika_Waititi"
+      },
+      "image": null
+    },
+    {
+      "id": "evanna-lynch",
+      "name": "Evanna Lynch",
+      "year": 1991,
+      "country": "ie",
+      "domain": "macro",
+      "summary": "Actrice et entrepreneuse irlandaise.",
+      "source": {
+        "label": "Wikipédia : Evanna Lynch",
+        "url": "https://fr.wikipedia.org/wiki/Evanna_Lynch"
+      },
+      "image": null
+    },
+    {
+      "id": "hugo-gernsback",
+      "name": "Hugo Gernsback",
+      "year": 1884,
+      "country": "us",
+      "domain": "science",
+      "summary": "Inventeur, écrivain et éditeur américain.",
+      "source": {
+        "label": "Wikipédia : Hugo Gernsback",
+        "url": "https://fr.wikipedia.org/wiki/Hugo_Gernsback"
+      },
+      "image": null
+    },
+    {
+      "id": "valeri-rioumine",
+      "name": "Valeri Rioumine",
+      "year": 1939,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Valeri Rioumine",
+        "url": "https://fr.wikipedia.org/wiki/Valeri_Rioumine"
+      },
+      "image": null
+    },
+    {
+      "id": "hasely-crawford",
+      "name": "Hasely Crawford",
+      "year": 1950,
+      "country": "tt",
+      "domain": "sport",
+      "summary": "Athlète trinidadien.",
+      "source": {
+        "label": "Wikipédia : Hasely Crawford",
+        "url": "https://fr.wikipedia.org/wiki/Hasely_Crawford"
+      },
+      "image": null
+    },
+    {
+      "id": "carey-price",
+      "name": "Carey Price",
+      "year": 1987,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Carey Price",
+        "url": "https://fr.wikipedia.org/wiki/Carey_Price"
+      },
+      "image": null
+    }
+  ]
+}

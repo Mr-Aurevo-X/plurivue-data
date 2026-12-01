@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "06-09",
+  "people": [
+    {
+      "id": "johnny-depp",
+      "name": "Johnny Depp",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, cinéaste et musicien américain.",
+      "source": {
+        "label": "Wikipédia : Johnny Depp",
+        "url": "https://fr.wikipedia.org/wiki/Johnny_Depp"
+      },
+      "image": null
+    },
+    {
+      "id": "natalie-portman",
+      "name": "Natalie Portman",
+      "year": 1981,
+      "country": "il",
+      "domain": "culture",
+      "summary": "Actrice israélo-américaine.",
+      "source": {
+        "label": "Wikipédia : Natalie Portman",
+        "url": "https://fr.wikipedia.org/wiki/Natalie_Portman"
+      },
+      "image": null
+    },
+    {
+      "id": "bertha-von-suttner",
+      "name": "Bertha von Suttner",
+      "year": 1843,
+      "country": "cz",
+      "domain": "societe",
+      "summary": "Pacifiste autrichienne, lauréate en 1905 du prix Nobel de la paix.",
+      "source": {
+        "label": "Wikipédia : Bertha von Suttner",
+        "url": "https://fr.wikipedia.org/wiki/Bertha_von_Suttner"
+      },
+      "image": null
+    },
+    {
+      "id": "miroslav-klose",
+      "name": "Miroslav Klose",
+      "year": 1978,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur germano-polonais.",
+      "source": {
+        "label": "Wikipédia : Miroslav Klose",
+        "url": "https://fr.wikipedia.org/wiki/Miroslav_Klose"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-j-fox",
+      "name": "Michael J. Fox",
+      "year": 1961,
+      "country": "ca",
+      "domain": "societe",
+      "summary": "Acteur et activiste canado-américain.",
+      "source": {
+        "label": "Wikipédia : Michael J. Fox",
+        "url": "https://fr.wikipedia.org/wiki/Michael_J._Fox"
+      },
+      "image": null
+    },
+    {
+      "id": "george-stephenson",
+      "name": "George Stephenson",
+      "year": 1781,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Ingénieur britannique.",
+      "source": {
+        "label": "Wikipédia : George Stephenson",
+        "url": "https://fr.wikipedia.org/wiki/George_Stephenson"
+      },
+      "image": null
+    },
+    {
+      "id": "leopold-ier",
+      "name": "Léopold Ier",
+      "year": 1640,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Empereur allemand.",
+      "source": {
+        "label": "Wikipédia : Léopold Ier (empereur du Saint-Empire)",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_Ier_(empereur_du_Saint-Empire)"
+      },
+      "image": null
+    },
+    {
+      "id": "les-paul",
+      "name": "Les Paul",
+      "year": 1915,
+      "country": "us",
+      "domain": "science",
+      "summary": "Guitariste et inventeur américain.",
+      "source": {
+        "label": "Wikipédia : Les Paul",
+        "url": "https://fr.wikipedia.org/wiki/Les_Paul"
+      },
+      "image": null
+    },
+    {
+      "id": "youssouf-raza-gilani",
+      "name": "Youssouf Raza Gilani",
+      "year": 1952,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Homme d'État pakistanais.",
+      "source": {
+        "label": "Wikipédia : Youssouf Raza Gilani",
+        "url": "https://fr.wikipedia.org/wiki/Youssouf_Raza_Gilani"
+      },
+      "image": null
+    },
+    {
+      "id": "patricia-cornwell",
+      "name": "Patricia Cornwell",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivaine américaine de romans policiers.",
+      "source": {
+        "label": "Wikipédia : Patricia Cornwell",
+        "url": "https://fr.wikipedia.org/wiki/Patricia_Cornwell"
+      },
+      "image": null
+    },
+    {
+      "id": "faina-melnyk",
+      "name": "Faïna Melnyk",
+      "year": 1945,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Athlète soviétique.",
+      "source": {
+        "label": "Wikipédia : Faïna Melnyk",
+        "url": "https://fr.wikipedia.org/wiki/Fa%C3%AFna_Melnyk"
+      },
+      "image": null
+    },
+    {
+      "id": "gloria-reuben",
+      "name": "Gloria Reuben",
+      "year": 1964,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Gloria Reuben",
+        "url": "https://fr.wikipedia.org/wiki/Gloria_Reuben"
+      },
+      "image": null
+    },
+    {
+      "id": "nandini-satpathy",
+      "name": "Nandini Satpathy",
+      "year": 1931,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Femme politique.",
+      "source": {
+        "label": "Wikipédia : Nandini Satpathy",
+        "url": "https://fr.wikipedia.org/wiki/Nandini_Satpathy"
+      },
+      "image": null
+    }
+  ]
+}

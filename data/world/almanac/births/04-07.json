@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "04-07",
+  "people": [
+    {
+      "id": "jackie-chan",
+      "name": "Jackie Chan",
+      "year": 1954,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur, scénariste et producteur, chanteur hongkongais.",
+      "source": {
+        "label": "Wikipédia : Jackie Chan",
+        "url": "https://fr.wikipedia.org/wiki/Jackie_Chan"
+      },
+      "image": null
+    },
+    {
+      "id": "william-wordsworth",
+      "name": "William Wordsworth",
+      "year": 1770,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Poète romantique britannique.",
+      "source": {
+        "label": "Wikipédia : William Wordsworth",
+        "url": "https://fr.wikipedia.org/wiki/William_Wordsworth"
+      },
+      "image": null
+    },
+    {
+      "id": "gabriela-mistral",
+      "name": "Gabriela Mistral",
+      "year": 1889,
+      "country": "cl",
+      "domain": "politique",
+      "summary": "Diplomate et écrivaine chilienne, prix Nobel de Littérature.",
+      "source": {
+        "label": "Wikipédia : Gabriela Mistral",
+        "url": "https://fr.wikipedia.org/wiki/Gabriela_Mistral"
+      },
+      "image": null
+    },
+    {
+      "id": "russell-crowe",
+      "name": "Russell Crowe",
+      "year": 1964,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Russell Crowe",
+        "url": "https://fr.wikipedia.org/wiki/Russell_Crowe"
+      },
+      "image": null
+    },
+    {
+      "id": "gerhard-schroder",
+      "name": "Gerhard Schröder",
+      "year": 1944,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme d'État allemand.",
+      "source": {
+        "label": "Wikipédia : Gerhard Schröder",
+        "url": "https://fr.wikipedia.org/wiki/Gerhard_Schr%C3%B6der"
+      },
+      "image": null
+    },
+    {
+      "id": "francis-ford-coppola",
+      "name": "Francis Ford Coppola",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Francis Ford Coppola",
+        "url": "https://fr.wikipedia.org/wiki/Francis_Ford_Coppola"
+      },
+      "image": null
+    },
+    {
+      "id": "billie-holiday",
+      "name": "Billie Holiday",
+      "year": 1915,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse de jazz afro-américaine.",
+      "source": {
+        "label": "Wikipédia : Billie Holiday",
+        "url": "https://fr.wikipedia.org/wiki/Billie_Holiday"
+      },
+      "image": null
+    },
+    {
+      "id": "franck-ribery",
+      "name": "Franck Ribéry",
+      "year": 1983,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Franck Ribéry",
+        "url": "https://fr.wikipedia.org/wiki/Franck_Rib%C3%A9ry"
+      },
+      "image": null
+    },
+    {
+      "id": "clement-xii",
+      "name": "Clément XII",
+      "year": 1652,
+      "country": "it",
+      "domain": "societe",
+      "summary": "246e pape de l’Église catholique, de 1730 à 1740.",
+      "source": {
+        "label": "Wikipédia : Clément XII",
+        "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_XII"
+      },
+      "image": null
+    },
+    {
+      "id": "martin-caceres",
+      "name": "Martín Cáceres",
+      "year": 1987,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Martín Cáceres",
+        "url": "https://fr.wikipedia.org/wiki/Mart%C3%ADn_C%C3%A1ceres"
+      },
+      "image": null
+    },
+    {
+      "id": "jerry-brown",
+      "name": "Jerry Brown",
+      "year": 1938,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Gouverneur de Californie de 1975 à 1983 et de 2011 à 2019.",
+      "source": {
+        "label": "Wikipédia : Jerry Brown",
+        "url": "https://fr.wikipedia.org/wiki/Jerry_Brown"
+      },
+      "image": null
+    },
+    {
+      "id": "victoria-ocampo",
+      "name": "Victoria Ocampo",
+      "year": 1890,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Écrivaine argentine.",
+      "source": {
+        "label": "Wikipédia : Victoria Ocampo",
+        "url": "https://fr.wikipedia.org/wiki/Victoria_Ocampo"
+      },
+      "image": null
+    },
+    {
+      "id": "percy-faith",
+      "name": "Percy Faith",
+      "year": 1908,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Compositeur, arrangeur et chef d'orchestre.",
+      "source": {
+        "label": "Wikipédia : Percy Faith",
+        "url": "https://fr.wikipedia.org/wiki/Percy_Faith"
+      },
+      "image": null
+    }
+  ]
+}

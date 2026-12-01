@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "09-20",
+  "people": [
+    {
+      "id": "sophia-loren",
+      "name": "Sophia Loren",
+      "year": 1934,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice italienne.",
+      "source": {
+        "label": "Wikipédia : Sophia Loren",
+        "url": "https://fr.wikipedia.org/wiki/Sophia_Loren"
+      },
+      "image": null
+    },
+    {
+      "id": "taro-aso",
+      "name": "Tarō Asō",
+      "year": 1940,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Homme d'État japonais.",
+      "source": {
+        "label": "Wikipédia : Tarō Asō",
+        "url": "https://fr.wikipedia.org/wiki/Tar%C5%8D_As%C5%8D"
+      },
+      "image": null
+    },
+    {
+      "id": "rama-v",
+      "name": "Rama V",
+      "year": 1853,
+      "country": "th",
+      "domain": "politique",
+      "summary": "Roi de Siam.",
+      "source": {
+        "label": "Wikipédia : Rama V",
+        "url": "https://fr.wikipedia.org/wiki/Rama_V"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-jacques-dessalines",
+      "name": "Jean-Jacques Dessalines",
+      "year": 1758,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Esclave affranchi, militaire français et empereur d'Haïti.",
+      "source": {
+        "label": "Wikipédia : Jean-Jacques Dessalines",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Dessalines"
+      },
+      "image": null
+    },
+    {
+      "id": "burhanuddin-rabbani",
+      "name": "Burhanuddin Rabbani",
+      "year": 1940,
+      "country": "af",
+      "domain": "politique",
+      "summary": "Homme d'État afghan.",
+      "source": {
+        "label": "Wikipédia : Burhanuddin Rabbani",
+        "url": "https://fr.wikipedia.org/wiki/Burhanuddin_Rabbani"
+      },
+      "image": null
+    },
+    {
+      "id": "james-dewar",
+      "name": "James Dewar",
+      "year": 1842,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste britannique.",
+      "source": {
+        "label": "Wikipédia : James Dewar",
+        "url": "https://fr.wikipedia.org/wiki/James_Dewar"
+      },
+      "image": null
+    },
+    {
+      "id": "maggie-cheung",
+      "name": "Maggie Cheung",
+      "year": 1964,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Actrice chinoise.",
+      "source": {
+        "label": "Wikipédia : Maggie Cheung",
+        "url": "https://fr.wikipedia.org/wiki/Maggie_Cheung"
+      },
+      "image": null
+    },
+    {
+      "id": "asia-argento",
+      "name": "Asia Argento",
+      "year": 1975,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice et réalisatrice italienne.",
+      "source": {
+        "label": "Wikipédia : Asia Argento",
+        "url": "https://fr.wikipedia.org/wiki/Asia_Argento"
+      },
+      "image": null
+    },
+    {
+      "id": "namie-amuro",
+      "name": "Namie Amuro",
+      "year": 1977,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse japonaise.",
+      "source": {
+        "label": "Wikipédia : Namie Amuro",
+        "url": "https://fr.wikipedia.org/wiki/Namie_Amuro"
+      },
+      "image": null
+    },
+    {
+      "id": "obdulio-varela",
+      "name": "Obdulio Varela",
+      "year": 1917,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Obdulio Varela",
+        "url": "https://fr.wikipedia.org/wiki/Obdulio_Varela"
+      },
+      "image": null
+    },
+    {
+      "id": "sabine-azema",
+      "name": "Sabine Azéma",
+      "year": 1949,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Sabine Azéma",
+        "url": "https://fr.wikipedia.org/wiki/Sabine_Az%C3%A9ma"
+      },
+      "image": null
+    },
+    {
+      "id": "hanya-yanagihara",
+      "name": "Hanya Yanagihara",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancière américaine.",
+      "source": {
+        "label": "Wikipédia : Hanya Yanagihara",
+        "url": "https://fr.wikipedia.org/wiki/Hanya_Yanagihara"
+      },
+      "image": null
+    },
+    {
+      "id": "red-auerbach",
+      "name": "Red Auerbach",
+      "year": 1917,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Red Auerbach",
+        "url": "https://fr.wikipedia.org/wiki/Red_Auerbach"
+      },
+      "image": null
+    },
+    {
+      "id": "gary-cole",
+      "name": "Gary Cole",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Gary Cole",
+        "url": "https://fr.wikipedia.org/wiki/Gary_Cole"
+      },
+      "image": null
+    },
+    {
+      "id": "orlando-pecanha",
+      "name": "Orlando Peçanha",
+      "year": 1935,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Orlando Peçanha",
+        "url": "https://fr.wikipedia.org/wiki/Orlando_Pe%C3%A7anha"
+      },
+      "image": null
+    }
+  ]
+}

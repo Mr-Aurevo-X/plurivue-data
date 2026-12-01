@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "09-04",
+  "people": [
+    {
+      "id": "beyonce",
+      "name": "Beyoncé",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et rappeuse américaine.",
+      "source": {
+        "label": "Wikipédia : Beyoncé",
+        "url": "https://fr.wikipedia.org/wiki/Beyonc%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-rene-de-chateaubriand",
+      "name": "François-René de Chateaubriand",
+      "year": 1768,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Écrivain, homme politique et diplomate français.",
+      "source": {
+        "label": "Wikipédia : François-René de Chateaubriand",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Ren%C3%A9_de_Chateaubriand"
+      },
+      "image": null
+    },
+    {
+      "id": "anton-bruckner",
+      "name": "Anton Bruckner",
+      "year": 1824,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Compositeur autrichien.",
+      "source": {
+        "label": "Wikipédia : Anton Bruckner",
+        "url": "https://fr.wikipedia.org/wiki/Anton_Bruckner"
+      },
+      "image": null
+    },
+    {
+      "id": "antonin-artaud",
+      "name": "Antonin Artaud",
+      "year": 1896,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Théoricien du théâtre, acteur, écrivain, essayiste, dessinateur et poète français.",
+      "source": {
+        "label": "Wikipédia : Antonin Artaud",
+        "url": "https://fr.wikipedia.org/wiki/Antonin_Artaud"
+      },
+      "image": null
+    },
+    {
+      "id": "raul-albiol",
+      "name": "Raúl Albiol",
+      "year": 1985,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Raúl Albiol",
+        "url": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Albiol"
+      },
+      "image": null
+    },
+    {
+      "id": "stanford-moore",
+      "name": "Stanford Moore",
+      "year": 1913,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Stanford Moore",
+        "url": "https://fr.wikipedia.org/wiki/Stanford_Moore"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-wright",
+      "name": "Richard Wright",
+      "year": 1908,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Romancier, poète, essayiste et journaliste américain naturalisé français.",
+      "source": {
+        "label": "Wikipédia : Richard Wright (écrivain)",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Wright_(%C3%A9crivain)"
+      },
+      "image": null
+    },
+    {
+      "id": "dadabhai-naoroji",
+      "name": "Dadabhai Naoroji",
+      "year": 1825,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Intellectuel parsi and politicien indien.",
+      "source": {
+        "label": "Wikipédia : Dadabhai Naoroji",
+        "url": "https://fr.wikipedia.org/wiki/Dadabhai_Naoroji"
+      },
+      "image": null
+    },
+    {
+      "id": "edouard-khil",
+      "name": "Édouard Khil",
+      "year": 1934,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Chanteur russe.",
+      "source": {
+        "label": "Wikipédia : Édouard Khil",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Khil"
+      },
+      "image": null
+    },
+    {
+      "id": "dawn-fraser",
+      "name": "Dawn Fraser",
+      "year": 1937,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Nageuse australienne.",
+      "source": {
+        "label": "Wikipédia : Dawn Fraser",
+        "url": "https://fr.wikipedia.org/wiki/Dawn_Fraser"
+      },
+      "image": null
+    },
+    {
+      "id": "stefania-fernandez",
+      "name": "Stefanía Fernández",
+      "year": 1990,
+      "country": "ve",
+      "domain": "culture",
+      "summary": "Mannequin vénézuélienne.",
+      "source": {
+        "label": "Wikipédia : Stefanía Fernández",
+        "url": "https://fr.wikipedia.org/wiki/Stefan%C3%ADa_Fern%C3%A1ndez"
+      },
+      "image": null
+    },
+    {
+      "id": "daniel-nestor",
+      "name": "Daniel Nestor",
+      "year": 1972,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de tennis canadien.",
+      "source": {
+        "label": "Wikipédia : Daniel Nestor",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Nestor"
+      },
+      "image": null
+    },
+    {
+      "id": "charlotte-le-bon",
+      "name": "Charlotte Le Bon",
+      "year": 1986,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice, réalisatrice, scénariste et mannequin canadienne.",
+      "source": {
+        "label": "Wikipédia : Charlotte Le Bon",
+        "url": "https://fr.wikipedia.org/wiki/Charlotte_Le_Bon"
+      },
+      "image": null
+    },
+    {
+      "id": "mark-knowles",
+      "name": "Mark Knowles",
+      "year": 1971,
+      "country": "bs",
+      "domain": "sport",
+      "summary": "Joueur de tennis bahamien.",
+      "source": {
+        "label": "Wikipédia : Mark Knowles",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Knowles"
+      },
+      "image": null
+    },
+    {
+      "id": "kota-takai",
+      "name": "Kōta Takai",
+      "year": 2004,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Kōta Takai",
+        "url": "https://fr.wikipedia.org/wiki/K%C5%8Dta_Takai"
+      },
+      "image": null
+    }
+  ]
+}

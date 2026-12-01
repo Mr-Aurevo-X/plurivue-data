@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "03-16",
+  "people": [
+    {
+      "id": "james-madison",
+      "name": "James Madison",
+      "year": 1751,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Théoricien politique et homme d'État américain.",
+      "source": {
+        "label": "Wikipédia : James Madison",
+        "url": "https://fr.wikipedia.org/wiki/James_Madison"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-stallman",
+      "name": "Richard Stallman",
+      "year": 1953,
+      "country": "us",
+      "domain": "science",
+      "summary": "Créateur du projet GNU et père du logiciel libre.",
+      "source": {
+        "label": "Wikipédia : Richard Stallman",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Stallman"
+      },
+      "image": null
+    },
+    {
+      "id": "sully-prudhomme",
+      "name": "Sully Prudhomme",
+      "year": 1839,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Poète français.",
+      "source": {
+        "label": "Wikipédia : Sully Prudhomme",
+        "url": "https://fr.wikipedia.org/wiki/Sully_Prudhomme"
+      },
+      "image": null
+    },
+    {
+      "id": "mark-carney",
+      "name": "Mark Carney",
+      "year": 1965,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme d'État canadien.",
+      "source": {
+        "label": "Wikipédia : Mark Carney",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Carney"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandra-daddario",
+      "name": "Alexandra Daddario",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Alexandra Daddario",
+        "url": "https://fr.wikipedia.org/wiki/Alexandra_Daddario"
+      },
+      "image": null
+    },
+    {
+      "id": "isabelle-huppert",
+      "name": "Isabelle Huppert",
+      "year": 1953,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice et productrice française.",
+      "source": {
+        "label": "Wikipédia : Isabelle Huppert",
+        "url": "https://fr.wikipedia.org/wiki/Isabelle_Huppert"
+      },
+      "image": null
+    },
+    {
+      "id": "caroline-herschel",
+      "name": "Caroline Herschel",
+      "year": 1750,
+      "country": "de",
+      "domain": "science",
+      "summary": "Astronome britannique d'origine allemande.",
+      "source": {
+        "label": "Wikipédia : Caroline Herschel",
+        "url": "https://fr.wikipedia.org/wiki/Caroline_Herschel"
+      },
+      "image": null
+    },
+    {
+      "id": "cesar-vallejo",
+      "name": "César Vallejo",
+      "year": 1892,
+      "country": "pe",
+      "domain": "culture",
+      "summary": "Poète péruvien.",
+      "source": {
+        "label": "Wikipédia : César Vallejo",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9sar_Vallejo"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-komarov",
+      "name": "Vladimir Komarov",
+      "year": 1927,
+      "country": "su",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Vladimir Komarov",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Komarov"
+      },
+      "image": null
+    },
+    {
+      "id": "traudl-junge",
+      "name": "Traudl Junge",
+      "year": 1920,
+      "country": "de",
+      "domain": "societe",
+      "summary": "Secrétaire personnelle d'Adolf Hitler.",
+      "source": {
+        "label": "Wikipédia : Traudl Junge",
+        "url": "https://fr.wikipedia.org/wiki/Traudl_Junge"
+      },
+      "image": null
+    },
+    {
+      "id": "ninko",
+      "name": "Ninkō",
+      "year": 1800,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Empereur du Japon de 1817 à 1846.",
+      "source": {
+        "label": "Wikipédia : Ninkō",
+        "url": "https://fr.wikipedia.org/wiki/Nink%C5%8D"
+      },
+      "image": null
+    },
+    {
+      "id": "augusto-boal",
+      "name": "Augusto Boal",
+      "year": 1931,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Dramaturge, metteur en scène, directeur de théâtre et homme politique brésilien.",
+      "source": {
+        "label": "Wikipédia : Augusto Boal",
+        "url": "https://fr.wikipedia.org/wiki/Augusto_Boal"
+      },
+      "image": null
+    },
+    {
+      "id": "fabiana-murer",
+      "name": "Fabiana Murer",
+      "year": 1981,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Athlète brésilienne spécialiste du saut à la perche.",
+      "source": {
+        "label": "Wikipédia : Fabiana Murer",
+        "url": "https://fr.wikipedia.org/wiki/Fabiana_Murer"
+      },
+      "image": null
+    },
+    {
+      "id": "sharon-cherop",
+      "name": "Sharon Cherop",
+      "year": 1984,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kényane.",
+      "source": {
+        "label": "Wikipédia : Sharon Cherop",
+        "url": "https://fr.wikipedia.org/wiki/Sharon_Cherop"
+      },
+      "image": null
+    },
+    {
+      "id": "leo-mckern",
+      "name": "Leo McKern",
+      "year": 1920,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Leo McKern",
+        "url": "https://fr.wikipedia.org/wiki/Leo_McKern"
+      },
+      "image": null
+    }
+  ]
+}

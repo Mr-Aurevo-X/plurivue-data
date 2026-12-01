@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-09",
+  "people": [
+    {
+      "id": "john-milton",
+      "name": "John Milton",
+      "year": 1608,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Poète, essayiste, pamphlétaire et fonctionnaire anglais.",
+      "source": {
+        "label": "Wikipédia : John Milton",
+        "url": "https://fr.wikipedia.org/wiki/John_Milton"
+      },
+      "image": null
+    },
+    {
+      "id": "kirk-douglas",
+      "name": "Kirk Douglas",
+      "year": 1916,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, producteur, réalisateur et écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Kirk Douglas",
+        "url": "https://fr.wikipedia.org/wiki/Kirk_Douglas"
+      },
+      "image": null
+    },
+    {
+      "id": "fritz-haber",
+      "name": "Fritz Haber",
+      "year": 1868,
+      "country": "pl",
+      "domain": "science",
+      "summary": "Chimiste allemand.",
+      "source": {
+        "label": "Wikipédia : Fritz Haber",
+        "url": "https://fr.wikipedia.org/wiki/Fritz_Haber"
+      },
+      "image": null
+    },
+    {
+      "id": "sonia-gandhi",
+      "name": "Sonia Gandhi",
+      "year": 1946,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Femme politique indienne d'origine italienne.",
+      "source": {
+        "label": "Wikipédia : Sonia Gandhi",
+        "url": "https://fr.wikipedia.org/wiki/Sonia_Gandhi"
+      },
+      "image": null
+    },
+    {
+      "id": "grace-hopper",
+      "name": "Grace Hopper",
+      "year": 1906,
+      "country": "us",
+      "domain": "science",
+      "summary": "Officier de marine et informaticienne américaine.",
+      "source": {
+        "label": "Wikipédia : Grace Hopper",
+        "url": "https://fr.wikipedia.org/wiki/Grace_Hopper"
+      },
+      "image": null
+    },
+    {
+      "id": "dolores-ibarruri",
+      "name": "Dolores Ibárruri",
+      "year": 1895,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Femme politique espagnole.",
+      "source": {
+        "label": "Wikipédia : Dolores Ibárruri",
+        "url": "https://fr.wikipedia.org/wiki/Dolores_Ib%C3%A1rruri"
+      },
+      "image": null
+    },
+    {
+      "id": "felicity-huffman",
+      "name": "Felicity Huffman",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Felicity Huffman",
+        "url": "https://fr.wikipedia.org/wiki/Felicity_Huffman"
+      },
+      "image": null
+    },
+    {
+      "id": "kwadwo-asamoah",
+      "name": "Kwadwo Asamoah",
+      "year": 1988,
+      "country": "gh",
+      "domain": "sport",
+      "summary": "Footballeur ghanéen.",
+      "source": {
+        "label": "Wikipédia : Kwadwo Asamoah",
+        "url": "https://fr.wikipedia.org/wiki/Kwadwo_Asamoah"
+      },
+      "image": null
+    },
+    {
+      "id": "elisabeth-schwarzkopf",
+      "name": "Elisabeth Schwarzkopf",
+      "year": 1915,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Artiste lyrique allemande.",
+      "source": {
+        "label": "Wikipédia : Elisabeth Schwarzkopf",
+        "url": "https://fr.wikipedia.org/wiki/Elisabeth_Schwarzkopf"
+      },
+      "image": null
+    },
+    {
+      "id": "gaston-gaudio",
+      "name": "Gastón Gaudio",
+      "year": 1978,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Joueur de tennis argentin.",
+      "source": {
+        "label": "Wikipédia : Gastón Gaudio",
+        "url": "https://fr.wikipedia.org/wiki/Gast%C3%B3n_Gaudio"
+      },
+      "image": null
+    },
+    {
+      "id": "choi-minho",
+      "name": "Choi Minho",
+      "year": 1991,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Rappeur, chanteur et acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Choi Minho",
+        "url": "https://fr.wikipedia.org/wiki/Choi_Minho"
+      },
+      "image": null
+    },
+    {
+      "id": "ryder-hesjedal",
+      "name": "Ryder Hesjedal",
+      "year": 1980,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Coureur cycliste canadien.",
+      "source": {
+        "label": "Wikipédia : Ryder Hesjedal",
+        "url": "https://fr.wikipedia.org/wiki/Ryder_Hesjedal"
+      },
+      "image": null
+    },
+    {
+      "id": "venuste-niyongabo",
+      "name": "Vénuste Niyongabo",
+      "year": 1973,
+      "country": "bi",
+      "domain": "sport",
+      "summary": "Athlète burundais.",
+      "source": {
+        "label": "Wikipédia : Vénuste Niyongabo",
+        "url": "https://fr.wikipedia.org/wiki/V%C3%A9nuste_Niyongabo"
+      },
+      "image": null
+    },
+    {
+      "id": "homai-vyarawalla",
+      "name": "Homai Vyarawalla",
+      "year": 1913,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Photojournaliste indienne.",
+      "source": {
+        "label": "Wikipédia : Homai Vyarawalla",
+        "url": "https://fr.wikipedia.org/wiki/Homai_Vyarawalla"
+      },
+      "image": null
+    },
+    {
+      "id": "maikro-romero",
+      "name": "Maikro Romero",
+      "year": 1972,
+      "country": "cu",
+      "domain": "sport",
+      "summary": "Boxeur cubain.",
+      "source": {
+        "label": "Wikipédia : Maikro Romero",
+        "url": "https://fr.wikipedia.org/wiki/Maikro_Romero"
+      },
+      "image": null
+    }
+  ]
+}

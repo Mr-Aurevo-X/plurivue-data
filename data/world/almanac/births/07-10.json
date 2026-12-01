@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "07-10",
+  "people": [
+    {
+      "id": "nikola-tesla",
+      "name": "Nikola Tesla",
+      "year": 1856,
+      "country": "us",
+      "domain": "science",
+      "summary": "Inventeur et ingénieur serbe naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Nikola Tesla",
+        "url": "https://fr.wikipedia.org/wiki/Nikola_Tesla"
+      },
+      "image": null
+    },
+    {
+      "id": "marcel-proust",
+      "name": "Marcel Proust",
+      "year": 1871,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, critique et essayiste français.",
+      "source": {
+        "label": "Wikipédia : Marcel Proust",
+        "url": "https://fr.wikipedia.org/wiki/Marcel_Proust"
+      },
+      "image": null
+    },
+    {
+      "id": "mahathir-mohamad",
+      "name": "Mahathir Mohamad",
+      "year": 1925,
+      "country": "my",
+      "domain": "politique",
+      "summary": "Homme d’État malaisien.",
+      "source": {
+        "label": "Wikipédia : Mahathir Mohamad",
+        "url": "https://fr.wikipedia.org/wiki/Mahathir_Mohamad"
+      },
+      "image": null
+    },
+    {
+      "id": "alice-munro",
+      "name": "Alice Munro",
+      "year": 1931,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Écrivaine canadienne.",
+      "source": {
+        "label": "Wikipédia : Alice Munro",
+        "url": "https://fr.wikipedia.org/wiki/Alice_Munro"
+      },
+      "image": null
+    },
+    {
+      "id": "jessica-simpson",
+      "name": "Jessica Simpson",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jessica Simpson",
+        "url": "https://fr.wikipedia.org/wiki/Jessica_Simpson"
+      },
+      "image": null
+    },
+    {
+      "id": "arthur-ashe",
+      "name": "Arthur Ashe",
+      "year": 1943,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de tennis américain.",
+      "source": {
+        "label": "Wikipédia : Arthur Ashe",
+        "url": "https://fr.wikipedia.org/wiki/Arthur_Ashe"
+      },
+      "image": null
+    },
+    {
+      "id": "gong-yoo",
+      "name": "Gong Yoo",
+      "year": 1979,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Gong Yoo",
+        "url": "https://fr.wikipedia.org/wiki/Gong_Yoo"
+      },
+      "image": null
+    },
+    {
+      "id": "fiona-shaw",
+      "name": "Fiona Shaw",
+      "year": 1958,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Actrice irlandaise.",
+      "source": {
+        "label": "Wikipédia : Fiona Shaw",
+        "url": "https://fr.wikipedia.org/wiki/Fiona_Shaw"
+      },
+      "image": null
+    },
+    {
+      "id": "ada-hegerberg",
+      "name": "Ada Hegerberg",
+      "year": 1995,
+      "country": "no",
+      "domain": "sport",
+      "summary": "Footballeuse norvégienne.",
+      "source": {
+        "label": "Wikipédia : Ada Hegerberg",
+        "url": "https://fr.wikipedia.org/wiki/Ada_Hegerberg"
+      },
+      "image": null
+    },
+    {
+      "id": "william-blackstone",
+      "name": "William Blackstone",
+      "year": 1723,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Personnalité politique britannique.",
+      "source": {
+        "label": "Wikipédia : William Blackstone",
+        "url": "https://fr.wikipedia.org/wiki/William_Blackstone"
+      },
+      "image": null
+    },
+    {
+      "id": "hassiba-boulmerka",
+      "name": "Hassiba Boulmerka",
+      "year": 1968,
+      "country": "dz",
+      "domain": "sport",
+      "summary": "Athlète algérienne.",
+      "source": {
+        "label": "Wikipédia : Hassiba Boulmerka",
+        "url": "https://fr.wikipedia.org/wiki/Hassiba_Boulmerka"
+      },
+      "image": null
+    },
+    {
+      "id": "lee-hae-chan",
+      "name": "Lee Hae-chan",
+      "year": 1952,
+      "country": "kr",
+      "domain": "politique",
+      "summary": "Homme d'État sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Lee Hae-chan",
+        "url": "https://fr.wikipedia.org/wiki/Lee_Hae-chan"
+      },
+      "image": null
+    },
+    {
+      "id": "atsuko-maeda",
+      "name": "Atsuko Maeda",
+      "year": 1991,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice japonaise.",
+      "source": {
+        "label": "Wikipédia : Atsuko Maeda",
+        "url": "https://fr.wikipedia.org/wiki/Atsuko_Maeda"
+      },
+      "image": null
+    },
+    {
+      "id": "yang-chuan-kwang",
+      "name": "Yang Chuan-Kwang",
+      "year": 1933,
+      "country": "tw",
+      "domain": "sport",
+      "summary": "Athlète taïwanais.",
+      "source": {
+        "label": "Wikipédia : Yang Chuan-Kwang",
+        "url": "https://fr.wikipedia.org/wiki/Yang_Chuan-Kwang"
+      },
+      "image": null
+    },
+    {
+      "id": "herb-mckenley",
+      "name": "Herb McKenley",
+      "year": 1922,
+      "country": "jm",
+      "domain": "sport",
+      "summary": "Sprinteur jamaïcain.",
+      "source": {
+        "label": "Wikipédia : Herb McKenley",
+        "url": "https://fr.wikipedia.org/wiki/Herb_McKenley"
+      },
+      "image": null
+    }
+  ]
+}

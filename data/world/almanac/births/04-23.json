@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "04-23",
+  "people": [
+    {
+      "id": "max-planck",
+      "name": "Max Planck",
+      "year": 1858,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien allemand.",
+      "source": {
+        "label": "Wikipédia : Max Planck",
+        "url": "https://fr.wikipedia.org/wiki/Max_Planck"
+      },
+      "image": null
+    },
+    {
+      "id": "james-buchanan",
+      "name": "James Buchanan",
+      "year": 1791,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Diplomate et homme d'État américain.",
+      "source": {
+        "label": "Wikipédia : James Buchanan",
+        "url": "https://fr.wikipedia.org/wiki/James_Buchanan"
+      },
+      "image": null
+    },
+    {
+      "id": "halldor-laxness",
+      "name": "Halldór Laxness",
+      "year": 1902,
+      "country": "is",
+      "domain": "culture",
+      "summary": "Écrivain islandais.",
+      "source": {
+        "label": "Wikipédia : Halldór Laxness",
+        "url": "https://fr.wikipedia.org/wiki/Halld%C3%B3r_Laxness"
+      },
+      "image": null
+    },
+    {
+      "id": "shirley-temple",
+      "name": "Shirley Temple",
+      "year": 1928,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Actrice et diplomate américaine.",
+      "source": {
+        "label": "Wikipédia : Shirley Temple",
+        "url": "https://fr.wikipedia.org/wiki/Shirley_Temple"
+      },
+      "image": null
+    },
+    {
+      "id": "lester-b-pearson",
+      "name": "Lester B. Pearson",
+      "year": 1897,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme d'État canadien, premier ministre du Canada de 1963 à 1968.",
+      "source": {
+        "label": "Wikipédia : Lester B. Pearson",
+        "url": "https://fr.wikipedia.org/wiki/Lester_B._Pearson"
+      },
+      "image": null
+    },
+    {
+      "id": "gigi-hadid",
+      "name": "Gigi Hadid",
+      "year": 1995,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Mannequin et personnalité médiatique américaine.",
+      "source": {
+        "label": "Wikipédia : Gigi Hadid",
+        "url": "https://fr.wikipedia.org/wiki/Gigi_Hadid"
+      },
+      "image": null
+    },
+    {
+      "id": "arash",
+      "name": "Arash",
+      "year": 1977,
+      "country": "ir",
+      "domain": "culture",
+      "summary": "Chanteur iranien.",
+      "source": {
+        "label": "Wikipédia : Arash",
+        "url": "https://fr.wikipedia.org/wiki/Arash"
+      },
+      "image": null
+    },
+    {
+      "id": "george-steiner",
+      "name": "George Steiner",
+      "year": 1929,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Critique littéraire, linguiste, écrivain et philosophe anglo-franco-américain.",
+      "source": {
+        "label": "Wikipédia : George Steiner",
+        "url": "https://fr.wikipedia.org/wiki/George_Steiner"
+      },
+      "image": null
+    },
+    {
+      "id": "daniela-hantuchova",
+      "name": "Daniela Hantuchová",
+      "year": 1983,
+      "country": "sk",
+      "domain": "sport",
+      "summary": "Joueuse de tennis slovaque.",
+      "source": {
+        "label": "Wikipédia : Daniela Hantuchová",
+        "url": "https://fr.wikipedia.org/wiki/Daniela_Hantuchov%C3%A1"
+      },
+      "image": null
+    },
+    {
+      "id": "judy-davis",
+      "name": "Judy Davis",
+      "year": 1955,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Judy Davis",
+        "url": "https://fr.wikipedia.org/wiki/Judy_Davis"
+      },
+      "image": null
+    },
+    {
+      "id": "son-chae-young",
+      "name": "Son Chae-young",
+      "year": 1999,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Rappeuse sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Son Chae-young",
+        "url": "https://fr.wikipedia.org/wiki/Son_Chae-young"
+      },
+      "image": null
+    },
+    {
+      "id": "tobi-amusan",
+      "name": "Tobi Amusan",
+      "year": 1997,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Athlète nigériane.",
+      "source": {
+        "label": "Wikipédia : Tobi Amusan",
+        "url": "https://fr.wikipedia.org/wiki/Tobi_Amusan"
+      },
+      "image": null
+    },
+    {
+      "id": "song-kang",
+      "name": "Song Kang",
+      "year": 1994,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Song Kang",
+        "url": "https://fr.wikipedia.org/wiki/Song_Kang"
+      },
+      "image": null
+    },
+    {
+      "id": "yelena-shushunova",
+      "name": "Yelena Shushunova",
+      "year": 1969,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Gymnaste russe.",
+      "source": {
+        "label": "Wikipédia : Yelena Shushunova",
+        "url": "https://fr.wikipedia.org/wiki/Yelena_Shushunova"
+      },
+      "image": null
+    },
+    {
+      "id": "santiago-lovell",
+      "name": "Santiago Lovell",
+      "year": 1912,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Boxeur argentin.",
+      "source": {
+        "label": "Wikipédia : Santiago Lovell",
+        "url": "https://fr.wikipedia.org/wiki/Santiago_Lovell"
+      },
+      "image": null
+    }
+  ]
+}

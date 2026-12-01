@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-27",
+  "people": [
+    {
+      "id": "louis-pasteur",
+      "name": "Louis Pasteur",
+      "year": 1822,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Chimiste et biologiste français, fondateur de la microbiologie.",
+      "source": {
+        "label": "Wikipédia : Louis Pasteur",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur"
+      },
+      "image": null
+    },
+    {
+      "id": "salman-khan",
+      "name": "Salman Khan",
+      "year": 1965,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Acteur indien.",
+      "source": {
+        "label": "Wikipédia : Salman Khan",
+        "url": "https://fr.wikipedia.org/wiki/Salman_Khan"
+      },
+      "image": null
+    },
+    {
+      "id": "gerard-depardieu",
+      "name": "Gérard Depardieu",
+      "year": 1948,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur, chanteur, réalisateur et producteur français, condamné pour agressions sexuelles.",
+      "source": {
+        "label": "Wikipédia : Gérard Depardieu",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Depardieu"
+      },
+      "image": null
+    },
+    {
+      "id": "timothee-chalamet",
+      "name": "Timothée Chalamet",
+      "year": 1995,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur franco-américain.",
+      "source": {
+        "label": "Wikipédia : Timothée Chalamet",
+        "url": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+      },
+      "image": null
+    },
+    {
+      "id": "larissa-latynina",
+      "name": "Larissa Latynina",
+      "year": 1934,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Gymnaste soviétique.",
+      "source": {
+        "label": "Wikipédia : Larissa Latynina",
+        "url": "https://fr.wikipedia.org/wiki/Larissa_Latynina"
+      },
+      "image": null
+    },
+    {
+      "id": "guido-westerwelle",
+      "name": "Guido Westerwelle",
+      "year": 1961,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Politicien allemand (FDP).",
+      "source": {
+        "label": "Wikipédia : Guido Westerwelle",
+        "url": "https://fr.wikipedia.org/wiki/Guido_Westerwelle"
+      },
+      "image": null
+    },
+    {
+      "id": "emilie-de-ravin",
+      "name": "Emilie de Ravin",
+      "year": 1981,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australo-américaine.",
+      "source": {
+        "label": "Wikipédia : Emilie de Ravin",
+        "url": "https://fr.wikipedia.org/wiki/Emilie_de_Ravin"
+      },
+      "image": null
+    },
+    {
+      "id": "hiroki-yamada",
+      "name": "Hiroki Yamada",
+      "year": 1988,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Hiroki Yamada (football)",
+        "url": "https://fr.wikipedia.org/wiki/Hiroki_Yamada_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "ernesto-zedillo",
+      "name": "Ernesto Zedillo",
+      "year": 1951,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Président du Mexique.",
+      "source": {
+        "label": "Wikipédia : Ernesto Zedillo",
+        "url": "https://fr.wikipedia.org/wiki/Ernesto_Zedillo"
+      },
+      "image": null
+    },
+    {
+      "id": "gaspar-noe",
+      "name": "Gaspar Noé",
+      "year": 1963,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Producteur, réalisateur et scénariste argentin.",
+      "source": {
+        "label": "Wikipédia : Gaspar Noé",
+        "url": "https://fr.wikipedia.org/wiki/Gaspar_No%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "naoko-yamazaki",
+      "name": "Naoko Yamazaki",
+      "year": 1970,
+      "country": "jp",
+      "domain": "science",
+      "summary": "Astronaute japonaise.",
+      "source": {
+        "label": "Wikipédia : Naoko Yamazaki",
+        "url": "https://fr.wikipedia.org/wiki/Naoko_Yamazaki"
+      },
+      "image": null
+    },
+    {
+      "id": "george-cayley",
+      "name": "George Cayley",
+      "year": 1773,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Politicien britannique.",
+      "source": {
+        "label": "Wikipédia : George Cayley",
+        "url": "https://fr.wikipedia.org/wiki/George_Cayley"
+      },
+      "image": null
+    },
+    {
+      "id": "marshall-sahlins",
+      "name": "Marshall Sahlins",
+      "year": 1930,
+      "country": "us",
+      "domain": "science",
+      "summary": "Anthropologue américain, spécialiste de l'anthropologie économique.",
+      "source": {
+        "label": "Wikipédia : Marshall Sahlins",
+        "url": "https://fr.wikipedia.org/wiki/Marshall_Sahlins"
+      },
+      "image": null
+    },
+    {
+      "id": "mackenzie-bowell",
+      "name": "Mackenzie Bowell",
+      "year": 1823,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Homme d'État canadien, premier ministre du Canada de 1894 à 1896.",
+      "source": {
+        "label": "Wikipédia : Mackenzie Bowell",
+        "url": "https://fr.wikipedia.org/wiki/Mackenzie_Bowell"
+      },
+      "image": null
+    },
+    {
+      "id": "ghislain-konan",
+      "name": "Ghislain Konan",
+      "year": 1995,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Ghislain Konan",
+        "url": "https://fr.wikipedia.org/wiki/Ghislain_Konan"
+      },
+      "image": null
+    }
+  ]
+}

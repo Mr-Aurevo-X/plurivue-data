@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-27",
+  "people": [
+    {
+      "id": "wolfgang-amadeus-mozart",
+      "name": "Wolfgang Amadeus Mozart",
+      "year": 1756,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Compositeur, pianiste, violoniste, organiste et chef d'orchestre autrichien.",
+      "source": {
+        "label": "Wikipédia : Wolfgang Amadeus Mozart",
+        "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+      },
+      "image": null
+    },
+    {
+      "id": "lewis-carroll",
+      "name": "Lewis Carroll",
+      "year": 1832,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Romancier, essayiste, photographe et mathématicien britannique.",
+      "source": {
+        "label": "Wikipédia : Lewis Carroll",
+        "url": "https://fr.wikipedia.org/wiki/Lewis_Carroll"
+      },
+      "image": null
+    },
+    {
+      "id": "guillaume-ii",
+      "name": "Guillaume II",
+      "year": 1859,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Empereur allemand et roi de Prusse.",
+      "source": {
+        "label": "Wikipédia : Guillaume II (empereur allemand)",
+        "url": "https://fr.wikipedia.org/wiki/Guillaume_II_(empereur_allemand)"
+      },
+      "image": null
+    },
+    {
+      "id": "rosamund-pike",
+      "name": "Rosamund Pike",
+      "year": 1979,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Rosamund Pike",
+        "url": "https://fr.wikipedia.org/wiki/Rosamund_Pike"
+      },
+      "image": null
+    },
+    {
+      "id": "marat-safin",
+      "name": "Marat Safin",
+      "year": 1980,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Marat Safin",
+        "url": "https://fr.wikipedia.org/wiki/Marat_Safin"
+      },
+      "image": null
+    },
+    {
+      "id": "samuel-ting",
+      "name": "Samuel Ting",
+      "year": 1936,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Samuel Ting",
+        "url": "https://fr.wikipedia.org/wiki/Samuel_Ting"
+      },
+      "image": null
+    },
+    {
+      "id": "bridget-fonda",
+      "name": "Bridget Fonda",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Bridget Fonda",
+        "url": "https://fr.wikipedia.org/wiki/Bridget_Fonda"
+      },
+      "image": null
+    },
+    {
+      "id": "song-qingling",
+      "name": "Song Qingling",
+      "year": 1893,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Personnalité politique chinoise.",
+      "source": {
+        "label": "Wikipédia : Song Qingling",
+        "url": "https://fr.wikipedia.org/wiki/Song_Qingling"
+      },
+      "image": null
+    },
+    {
+      "id": "donna-reed",
+      "name": "Donna Reed",
+      "year": 1921,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Donna Reed",
+        "url": "https://fr.wikipedia.org/wiki/Donna_Reed"
+      },
+      "image": null
+    },
+    {
+      "id": "nkosazana-dlamini-zuma",
+      "name": "Nkosazana Dlamini-Zuma",
+      "year": 1949,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Femme politique sud-africaine.",
+      "source": {
+        "label": "Wikipédia : Nkosazana Dlamini-Zuma",
+        "url": "https://fr.wikipedia.org/wiki/Nkosazana_Dlamini-Zuma"
+      },
+      "image": null
+    },
+    {
+      "id": "jeremy-hansen",
+      "name": "Jeremy Hansen",
+      "year": 1976,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Astronaute canadien.",
+      "source": {
+        "label": "Wikipédia : Jeremy Hansen",
+        "url": "https://fr.wikipedia.org/wiki/Jeremy_Hansen"
+      },
+      "image": null
+    },
+    {
+      "id": "kerlon",
+      "name": "Kerlon",
+      "year": 1988,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Kerlon",
+        "url": "https://fr.wikipedia.org/wiki/Kerlon"
+      },
+      "image": null
+    },
+    {
+      "id": "mordecai-richler",
+      "name": "Mordecai Richler",
+      "year": 1931,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Écrivain, romancier, essayiste et scénariste canadien.",
+      "source": {
+        "label": "Wikipédia : Mordecai Richler",
+        "url": "https://fr.wikipedia.org/wiki/Mordecai_Richler"
+      },
+      "image": null
+    },
+    {
+      "id": "tyler-bindon",
+      "name": "Tyler Bindon",
+      "year": 2005,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Footballeur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Tyler Bindon",
+        "url": "https://fr.wikipedia.org/wiki/Tyler_Bindon"
+      },
+      "image": null
+    },
+    {
+      "id": "radhabinod-pal",
+      "name": "Radhabinod Pal",
+      "year": 1886,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Juge et juriste indien.",
+      "source": {
+        "label": "Wikipédia : Radhabinod Pal",
+        "url": "https://fr.wikipedia.org/wiki/Radhabinod_Pal"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "04-25",
+  "people": [
+    {
+      "id": "al-pacino",
+      "name": "Al Pacino",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, scénariste et producteur de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Al Pacino",
+        "url": "https://fr.wikipedia.org/wiki/Al_Pacino"
+      },
+      "image": null
+    },
+    {
+      "id": "guglielmo-marconi",
+      "name": "Guglielmo Marconi",
+      "year": 1874,
+      "country": "it",
+      "domain": "science",
+      "summary": "Physicien, inventeur et homme d'affaires italien.",
+      "source": {
+        "label": "Wikipédia : Guglielmo Marconi",
+        "url": "https://fr.wikipedia.org/wiki/Guglielmo_Marconi"
+      },
+      "image": null
+    },
+    {
+      "id": "johan-cruyff",
+      "name": "Johan Cruyff",
+      "year": 1947,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Joueur et entraîneur de football néerlandais.",
+      "source": {
+        "label": "Wikipédia : Johan Cruyff",
+        "url": "https://fr.wikipedia.org/wiki/Johan_Cruyff"
+      },
+      "image": null
+    },
+    {
+      "id": "ella-fitzgerald",
+      "name": "Ella Fitzgerald",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine de jazz.",
+      "source": {
+        "label": "Wikipédia : Ella Fitzgerald",
+        "url": "https://fr.wikipedia.org/wiki/Ella_Fitzgerald"
+      },
+      "image": null
+    },
+    {
+      "id": "renee-zellweger",
+      "name": "Renée Zellweger",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Renée Zellweger",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9e_Zellweger"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-jirinovski",
+      "name": "Vladimir Jirinovski",
+      "year": 1946,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Homme politique russe.",
+      "source": {
+        "label": "Wikipédia : Vladimir Jirinovski",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Jirinovski"
+      },
+      "image": null
+    },
+    {
+      "id": "felix-klein",
+      "name": "Felix Klein",
+      "year": 1849,
+      "country": "de",
+      "domain": "science",
+      "summary": "Mathématicien allemand.",
+      "source": {
+        "label": "Wikipédia : Felix Klein",
+        "url": "https://fr.wikipedia.org/wiki/Felix_Klein"
+      },
+      "image": null
+    },
+    {
+      "id": "felipe-massa",
+      "name": "Felipe Massa",
+      "year": 1981,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Pilote automobile brésilien.",
+      "source": {
+        "label": "Wikipédia : Felipe Massa",
+        "url": "https://fr.wikipedia.org/wiki/Felipe_Massa"
+      },
+      "image": null
+    },
+    {
+      "id": "dominique-strauss-kahn",
+      "name": "Dominique Strauss-Kahn",
+      "year": 1949,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Économiste et homme politique français.",
+      "source": {
+        "label": "Wikipédia : Dominique Strauss-Kahn",
+        "url": "https://fr.wikipedia.org/wiki/Dominique_Strauss-Kahn"
+      },
+      "image": null
+    },
+    {
+      "id": "vladislav-tretiak",
+      "name": "Vladislav Tretiak",
+      "year": 1952,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Personnalité politique russe.",
+      "source": {
+        "label": "Wikipédia : Vladislav Tretiak",
+        "url": "https://fr.wikipedia.org/wiki/Vladislav_Tretiak"
+      },
+      "image": null
+    },
+    {
+      "id": "gedhun-choekyi-nyima",
+      "name": "Gedhun Choekyi Nyima",
+      "year": 1989,
+      "country": "cn",
+      "domain": "societe",
+      "summary": "Chef religieux tibétain, reconnu comme le 11e panchen-lama par le 14e dalaï-lama mais pas par le gouvernement chinois.",
+      "source": {
+        "label": "Wikipédia : Gedhun Choekyi Nyima",
+        "url": "https://fr.wikipedia.org/wiki/Gedhun_Choekyi_Nyima"
+      },
+      "image": null
+    },
+    {
+      "id": "cheick-diabate",
+      "name": "Cheick Diabaté",
+      "year": 1988,
+      "country": "ml",
+      "domain": "sport",
+      "summary": "Footballeur malien.",
+      "source": {
+        "label": "Wikipédia : Cheick Diabaté",
+        "url": "https://fr.wikipedia.org/wiki/Cheick_Diabat%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "yoon-chan-young",
+      "name": "Yoon Chan-young",
+      "year": 2001,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Yoon Chan-young",
+        "url": "https://fr.wikipedia.org/wiki/Yoon_Chan-young"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-paryguin",
+      "name": "Alexandre Paryguin",
+      "year": 1973,
+      "country": "kz",
+      "domain": "societe",
+      "summary": "Pentathlonien kazakh.",
+      "source": {
+        "label": "Wikipédia : Alexandre Paryguin",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Paryguin"
+      },
+      "image": null
+    },
+    {
+      "id": "milena-duchkova",
+      "name": "Milena Duchková",
+      "year": 1952,
+      "country": "ca",
+      "domain": "sante",
+      "summary": "Plongeuse tchécoslovaque.",
+      "source": {
+        "label": "Wikipédia : Milena Duchková",
+        "url": "https://fr.wikipedia.org/wiki/Milena_Duchkov%C3%A1"
+      },
+      "image": null
+    }
+  ]
+}

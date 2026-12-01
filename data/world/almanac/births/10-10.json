@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-10",
+  "people": [
+    {
+      "id": "giuseppe-verdi",
+      "name": "Giuseppe Verdi",
+      "year": 1813,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Compositeur italien de l'ère romantique.",
+      "source": {
+        "label": "Wikipédia : Giuseppe Verdi",
+        "url": "https://fr.wikipedia.org/wiki/Giuseppe_Verdi"
+      },
+      "image": null
+    },
+    {
+      "id": "harold-pinter",
+      "name": "Harold Pinter",
+      "year": 1930,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain, dramaturge et metteur en scène britannique, prix Nobel de littérature.",
+      "source": {
+        "label": "Wikipédia : Harold Pinter",
+        "url": "https://fr.wikipedia.org/wiki/Harold_Pinter"
+      },
+      "image": null
+    },
+    {
+      "id": "fridtjof-nansen",
+      "name": "Fridtjof Nansen",
+      "year": 1861,
+      "country": "no",
+      "domain": "politique",
+      "summary": "Explorateur polaire, scientifique, homme d’État et diplomate norvégien.",
+      "source": {
+        "label": "Wikipédia : Fridtjof Nansen",
+        "url": "https://fr.wikipedia.org/wiki/Fridtjof_Nansen"
+      },
+      "image": null
+    },
+    {
+      "id": "isabelle-ii",
+      "name": "Isabelle II",
+      "year": 1830,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Reine d'Espagne de 1833 à 1868.",
+      "source": {
+        "label": "Wikipédia : Isabelle II",
+        "url": "https://fr.wikipedia.org/wiki/Isabelle_II"
+      },
+      "image": null
+    },
+    {
+      "id": "helen-hayes",
+      "name": "Helen Hayes",
+      "year": 1900,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Helen Hayes",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Hayes"
+      },
+      "image": null
+    },
+    {
+      "id": "gavin-newsom",
+      "name": "Gavin Newsom",
+      "year": 1967,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, gouverneur de Californie depuis 2019.",
+      "source": {
+        "label": "Wikipédia : Gavin Newsom",
+        "url": "https://fr.wikipedia.org/wiki/Gavin_Newsom"
+      },
+      "image": null
+    },
+    {
+      "id": "r-k-narayan",
+      "name": "R. K. Narayan",
+      "year": 1906,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Écrivain indien.",
+      "source": {
+        "label": "Wikipédia : R. K. Narayan",
+        "url": "https://fr.wikipedia.org/wiki/R._K._Narayan"
+      },
+      "image": null
+    },
+    {
+      "id": "ievgueni-kissine",
+      "name": "Ievgueni Kissine",
+      "year": 1971,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Pianiste et compositeur russe.",
+      "source": {
+        "label": "Wikipédia : Ievgueni Kissine",
+        "url": "https://fr.wikipedia.org/wiki/Ievgueni_Kissine"
+      },
+      "image": null
+    },
+    {
+      "id": "yigal-allon",
+      "name": "Yigal Allon",
+      "year": 1918,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Politicien israélien.",
+      "source": {
+        "label": "Wikipédia : Yigal Allon",
+        "url": "https://fr.wikipedia.org/wiki/Yigal_Allon"
+      },
+      "image": null
+    },
+    {
+      "id": "gabriella-cilmi",
+      "name": "Gabriella Cilmi",
+      "year": 1991,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteuse australienne.",
+      "source": {
+        "label": "Wikipédia : Gabriella Cilmi",
+        "url": "https://fr.wikipedia.org/wiki/Gabriella_Cilmi"
+      },
+      "image": null
+    },
+    {
+      "id": "daniel-pearl",
+      "name": "Daniel Pearl",
+      "year": 1963,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste américain.",
+      "source": {
+        "label": "Wikipédia : Daniel Pearl",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Pearl"
+      },
+      "image": null
+    },
+    {
+      "id": "brown-ideye",
+      "name": "Brown Ideye",
+      "year": 1988,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeur nigérian.",
+      "source": {
+        "label": "Wikipédia : Brown Ideye",
+        "url": "https://fr.wikipedia.org/wiki/Brown_Ideye"
+      },
+      "image": null
+    },
+    {
+      "id": "rose-mciver",
+      "name": "Rose McIver",
+      "year": 1988,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Actrice néo-zélandaise.",
+      "source": {
+        "label": "Wikipédia : Rose McIver",
+        "url": "https://fr.wikipedia.org/wiki/Rose_McIver"
+      },
+      "image": null
+    },
+    {
+      "id": "nathan-jawai",
+      "name": "Nathan Jawai",
+      "year": 1986,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur australien de basket-ball.",
+      "source": {
+        "label": "Wikipédia : Nathan Jawai",
+        "url": "https://fr.wikipedia.org/wiki/Nathan_Jawai"
+      },
+      "image": null
+    },
+    {
+      "id": "maxi-gnauck",
+      "name": "Maxi Gnauck",
+      "year": 1964,
+      "country": "dd",
+      "domain": "sport",
+      "summary": "Gymnaste est-allemand.",
+      "source": {
+        "label": "Wikipédia : Maxi Gnauck",
+        "url": "https://fr.wikipedia.org/wiki/Maxi_Gnauck"
+      },
+      "image": null
+    }
+  ]
+}

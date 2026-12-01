@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-31",
+  "people": [
+    {
+      "id": "hokusai",
+      "name": "Hokusai",
+      "year": 1760,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Peintre, dessinateur et graveur japonais.",
+      "source": {
+        "label": "Wikipédia : Hokusai",
+        "url": "https://fr.wikipedia.org/wiki/Hokusai"
+      },
+      "image": null
+    },
+    {
+      "id": "john-keats",
+      "name": "John Keats",
+      "year": 1795,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Poète romantique britannique.",
+      "source": {
+        "label": "Wikipédia : John Keats",
+        "url": "https://fr.wikipedia.org/wiki/John_Keats"
+      },
+      "image": null
+    },
+    {
+      "id": "tchang-kai-chek",
+      "name": "Tchang Kaï-chek",
+      "year": 1887,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État chinois nationaliste puis taïwanais.",
+      "source": {
+        "label": "Wikipédia : Tchang Kaï-chek",
+        "url": "https://fr.wikipedia.org/wiki/Tchang_Ka%C3%AF-chek"
+      },
+      "image": null
+    },
+    {
+      "id": "peter-jackson",
+      "name": "Peter Jackson",
+      "year": 1961,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste et producteur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Peter Jackson",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Jackson"
+      },
+      "image": null
+    },
+    {
+      "id": "zaha-hadid",
+      "name": "Zaha Hadid",
+      "year": 1950,
+      "country": "iq",
+      "domain": "culture",
+      "summary": "Architecte irako-britannique.",
+      "source": {
+        "label": "Wikipédia : Zaha Hadid",
+        "url": "https://fr.wikipedia.org/wiki/Zaha_Hadid"
+      },
+      "image": null
+    },
+    {
+      "id": "herman-van-rompuy",
+      "name": "Herman Van Rompuy",
+      "year": 1947,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Homme politique belge.",
+      "source": {
+        "label": "Wikipédia : Herman Van Rompuy",
+        "url": "https://fr.wikipedia.org/wiki/Herman_Van_Rompuy"
+      },
+      "image": null
+    },
+    {
+      "id": "norodom-sihanouk",
+      "name": "Norodom Sihanouk",
+      "year": 1922,
+      "country": "kh",
+      "domain": "politique",
+      "summary": "Homme d'État cambodgien, roi du Cambodge.",
+      "source": {
+        "label": "Wikipédia : Norodom Sihanouk",
+        "url": "https://fr.wikipedia.org/wiki/Norodom_Sihanouk"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-collins",
+      "name": "Michael Collins",
+      "year": 1930,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : Michael Collins (astronaute)",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Collins_(astronaute)"
+      },
+      "image": null
+    },
+    {
+      "id": "karl-weierstrass",
+      "name": "Karl Weierstrass",
+      "year": 1815,
+      "country": "de",
+      "domain": "science",
+      "summary": "Mathématicien allemand.",
+      "source": {
+        "label": "Wikipédia : Karl Weierstrass",
+        "url": "https://fr.wikipedia.org/wiki/Karl_Weierstrass"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-alekhine",
+      "name": "Alexandre Alekhine",
+      "year": 1892,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur d'échecs russe puis français.",
+      "source": {
+        "label": "Wikipédia : Alexandre Alekhine",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Alekhine"
+      },
+      "image": null
+    },
+    {
+      "id": "dunga",
+      "name": "Dunga",
+      "year": 1963,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur brésilien.",
+      "source": {
+        "label": "Wikipédia : Dunga",
+        "url": "https://fr.wikipedia.org/wiki/Dunga"
+      },
+      "image": null
+    },
+    {
+      "id": "emiliano-sala",
+      "name": "Emiliano Sala",
+      "year": 1990,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Emiliano Sala",
+        "url": "https://fr.wikipedia.org/wiki/Emiliano_Sala"
+      },
+      "image": null
+    },
+    {
+      "id": "louise-de-suede",
+      "name": "Louise de Suède",
+      "year": 1851,
+      "country": "se",
+      "domain": "politique",
+      "summary": "Reine consort de Danemark.",
+      "source": {
+        "label": "Wikipédia : Louise de Suède",
+        "url": "https://fr.wikipedia.org/wiki/Louise_de_Su%C3%A8de"
+      },
+      "image": null
+    },
+    {
+      "id": "ali-farka-toure",
+      "name": "Ali Farka Touré",
+      "year": 1939,
+      "country": "ml",
+      "domain": "culture",
+      "summary": "Musicien malien.",
+      "source": {
+        "label": "Wikipédia : Ali Farka Touré",
+        "url": "https://fr.wikipedia.org/wiki/Ali_Farka_Tour%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "abraham-wald",
+      "name": "Abraham Wald",
+      "year": 1902,
+      "country": "us",
+      "domain": "science",
+      "summary": "Mathématicien hongrois.",
+      "source": {
+        "label": "Wikipédia : Abraham Wald",
+        "url": "https://fr.wikipedia.org/wiki/Abraham_Wald"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-12",
+  "people": [
+    {
+      "id": "gustave-flaubert",
+      "name": "Gustave Flaubert",
+      "year": 1821,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancier et auteur dramatique français.",
+      "source": {
+        "label": "Wikipédia : Gustave Flaubert",
+        "url": "https://fr.wikipedia.org/wiki/Gustave_Flaubert"
+      },
+      "image": null
+    },
+    {
+      "id": "edvard-munch",
+      "name": "Edvard Munch",
+      "year": 1863,
+      "country": "no",
+      "domain": "culture",
+      "summary": "Peintre et graveur expressionniste norvégien.",
+      "source": {
+        "label": "Wikipédia : Edvard Munch",
+        "url": "https://fr.wikipedia.org/wiki/Edvard_Munch"
+      },
+      "image": null
+    },
+    {
+      "id": "jennifer-connelly",
+      "name": "Jennifer Connelly",
+      "year": 1970,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Connelly",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Connelly"
+      },
+      "image": null
+    },
+    {
+      "id": "alfred-werner",
+      "name": "Alfred Werner",
+      "year": 1866,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Chimiste suisse et lauréat du Prix Nobel.",
+      "source": {
+        "label": "Wikipédia : Alfred Werner",
+        "url": "https://fr.wikipedia.org/wiki/Alfred_Werner"
+      },
+      "image": null
+    },
+    {
+      "id": "marcelo-rebelo-de-sousa",
+      "name": "Marcelo Rebelo de Sousa",
+      "year": 1948,
+      "country": "pt",
+      "domain": "politique",
+      "summary": "Président de la République portugaise de 2016 à 2026.",
+      "source": {
+        "label": "Wikipédia : Marcelo Rebelo de Sousa",
+        "url": "https://fr.wikipedia.org/wiki/Marcelo_Rebelo_de_Sousa"
+      },
+      "image": null
+    },
+    {
+      "id": "dionne-warwick",
+      "name": "Dionne Warwick",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Dionne Warwick",
+        "url": "https://fr.wikipedia.org/wiki/Dionne_Warwick"
+      },
+      "image": null
+    },
+    {
+      "id": "emerson-fittipaldi",
+      "name": "Emerson Fittipaldi",
+      "year": 1946,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Pilote automobile brésilien.",
+      "source": {
+        "label": "Wikipédia : Emerson Fittipaldi",
+        "url": "https://fr.wikipedia.org/wiki/Emerson_Fittipaldi"
+      },
+      "image": null
+    },
+    {
+      "id": "shogo-kamo",
+      "name": "Shogo Kamo",
+      "year": 1915,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Shogo Kamo",
+        "url": "https://fr.wikipedia.org/wiki/Shogo_Kamo"
+      },
+      "image": null
+    },
+    {
+      "id": "tracy-austin",
+      "name": "Tracy Austin",
+      "year": 1962,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de tennis américaine.",
+      "source": {
+        "label": "Wikipédia : Tracy Austin",
+        "url": "https://fr.wikipedia.org/wiki/Tracy_Austin"
+      },
+      "image": null
+    },
+    {
+      "id": "marc-ravalomanana",
+      "name": "Marc Ravalomanana",
+      "year": 1949,
+      "country": "mg",
+      "domain": "politique",
+      "summary": "Homme d'État malgache.",
+      "source": {
+        "label": "Wikipédia : Marc Ravalomanana",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Ravalomanana"
+      },
+      "image": null
+    },
+    {
+      "id": "miguel-de-la-madrid",
+      "name": "Miguel de la Madrid",
+      "year": 1934,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Avocat et homme d'État mexicain.",
+      "source": {
+        "label": "Wikipédia : Miguel de la Madrid",
+        "url": "https://fr.wikipedia.org/wiki/Miguel_de_la_Madrid"
+      },
+      "image": null
+    },
+    {
+      "id": "hilla-limann",
+      "name": "Hilla Limann",
+      "year": 1934,
+      "country": "gh",
+      "domain": "politique",
+      "summary": "Diplomate et homme d'État ghanéen.",
+      "source": {
+        "label": "Wikipédia : Hilla Limann",
+        "url": "https://fr.wikipedia.org/wiki/Hilla_Limann"
+      },
+      "image": null
+    },
+    {
+      "id": "dmitri-toursounov",
+      "name": "Dmitri Toursounov",
+      "year": 1982,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Dmitri Toursounov",
+        "url": "https://fr.wikipedia.org/wiki/Dmitri_Toursounov"
+      },
+      "image": null
+    },
+    {
+      "id": "seungri",
+      "name": "Seungri",
+      "year": 1990,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Seungri",
+        "url": "https://fr.wikipedia.org/wiki/Seungri"
+      },
+      "image": null
+    },
+    {
+      "id": "chen-dong",
+      "name": "Chen Dong",
+      "year": 1978,
+      "country": "cn",
+      "domain": "science",
+      "summary": "Astronaute chinois.",
+      "source": {
+        "label": "Wikipédia : Chen Dong",
+        "url": "https://fr.wikipedia.org/wiki/Chen_Dong"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "09-27",
+  "people": [
+    {
+      "id": "avril-lavigne",
+      "name": "Avril Lavigne",
+      "year": 1984,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Avril Lavigne",
+        "url": "https://fr.wikipedia.org/wiki/Avril_Lavigne"
+      },
+      "image": null
+    },
+    {
+      "id": "gwyneth-paltrow",
+      "name": "Gwyneth Paltrow",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Gwyneth Paltrow",
+        "url": "https://fr.wikipedia.org/wiki/Gwyneth_Paltrow"
+      },
+      "image": null
+    },
+    {
+      "id": "francesco-totti",
+      "name": "Francesco Totti",
+      "year": 1976,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Francesco Totti",
+        "url": "https://fr.wikipedia.org/wiki/Francesco_Totti"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-xiii",
+      "name": "Louis XIII",
+      "year": 1601,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Roi de France et de Navarre de 1610 à 1643.",
+      "source": {
+        "label": "Wikipédia : Louis XIII",
+        "url": "https://fr.wikipedia.org/wiki/Louis_XIII"
+      },
+      "image": null
+    },
+    {
+      "id": "jenna-ortega",
+      "name": "Jenna Ortega",
+      "year": 2002,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jenna Ortega",
+        "url": "https://fr.wikipedia.org/wiki/Jenna_Ortega"
+      },
+      "image": null
+    },
+    {
+      "id": "simona-halep",
+      "name": "Simona Halep",
+      "year": 1991,
+      "country": "ro",
+      "domain": "sport",
+      "summary": "Joueuse de tennis roumaine.",
+      "source": {
+        "label": "Wikipédia : Simona Halep",
+        "url": "https://fr.wikipedia.org/wiki/Simona_Halep"
+      },
+      "image": null
+    },
+    {
+      "id": "samuel-adams",
+      "name": "Samuel Adams",
+      "year": 1722,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Politicien américain.",
+      "source": {
+        "label": "Wikipédia : Samuel Adams",
+        "url": "https://fr.wikipedia.org/wiki/Samuel_Adams"
+      },
+      "image": null
+    },
+    {
+      "id": "henri-frederic-amiel",
+      "name": "Henri-Frédéric Amiel",
+      "year": 1821,
+      "country": "ch",
+      "domain": "societe",
+      "summary": "Écrivain et philosophe suisse romand.",
+      "source": {
+        "label": "Wikipédia : Henri-Frédéric Amiel",
+        "url": "https://fr.wikipedia.org/wiki/Henri-Fr%C3%A9d%C3%A9ric_Amiel"
+      },
+      "image": null
+    },
+    {
+      "id": "andy-lau",
+      "name": "Andy Lau",
+      "year": 1961,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Acteur et chanteur hongkongais.",
+      "source": {
+        "label": "Wikipédia : Andy Lau",
+        "url": "https://fr.wikipedia.org/wiki/Andy_Lau"
+      },
+      "image": null
+    },
+    {
+      "id": "mata-amritanandamayi",
+      "name": "Mata Amritanandamayi",
+      "year": 1953,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Figure spirituelle indienne.",
+      "source": {
+        "label": "Wikipédia : Mata Amritanandamayi",
+        "url": "https://fr.wikipedia.org/wiki/Mata_Amritanandamayi"
+      },
+      "image": null
+    },
+    {
+      "id": "park-tae-hwan",
+      "name": "Park Tae-hwan",
+      "year": 1989,
+      "country": "kr",
+      "domain": "sport",
+      "summary": "Nageur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Park Tae-hwan",
+        "url": "https://fr.wikipedia.org/wiki/Park_Tae-hwan"
+      },
+      "image": null
+    },
+    {
+      "id": "tamara-taylor",
+      "name": "Tamara Taylor",
+      "year": 1970,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Tamara Taylor (actrice)",
+        "url": "https://fr.wikipedia.org/wiki/Tamara_Taylor_(actrice)"
+      },
+      "image": null
+    },
+    {
+      "id": "stanislav-pozdniakov",
+      "name": "Stanislav Pozdniakov",
+      "year": 1973,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Escrimeur russe.",
+      "source": {
+        "label": "Wikipédia : Stanislav Pozdniakov",
+        "url": "https://fr.wikipedia.org/wiki/Stanislav_Pozdniakov"
+      },
+      "image": null
+    },
+    {
+      "id": "lucas-bernardi",
+      "name": "Lucas Bernardi",
+      "year": 1977,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur argentin.",
+      "source": {
+        "label": "Wikipédia : Lucas Bernardi",
+        "url": "https://fr.wikipedia.org/wiki/Lucas_Bernardi"
+      },
+      "image": null
+    }
+  ]
+}

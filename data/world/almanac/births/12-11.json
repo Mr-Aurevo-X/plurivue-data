@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-11",
+  "people": [
+    {
+      "id": "naguib-mahfouz",
+      "name": "Naguib Mahfouz",
+      "year": 1911,
+      "country": "eg",
+      "domain": "culture",
+      "summary": "Auteur et scénariste égyptien.",
+      "source": {
+        "label": "Wikipédia : Naguib Mahfouz",
+        "url": "https://fr.wikipedia.org/wiki/Naguib_Mahfouz"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-soljenitsyne",
+      "name": "Alexandre Soljenitsyne",
+      "year": 1918,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Écrivain, essayiste-publiciste, poète, personnalité publique et politique russe.",
+      "source": {
+        "label": "Wikipédia : Alexandre Soljenitsyne",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Soljenitsyne"
+      },
+      "image": null
+    },
+    {
+      "id": "hector-berlioz",
+      "name": "Hector Berlioz",
+      "year": 1803,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur et critique musical français.",
+      "source": {
+        "label": "Wikipédia : Hector Berlioz",
+        "url": "https://fr.wikipedia.org/wiki/Hector_Berlioz"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-koch",
+      "name": "Robert Koch",
+      "year": 1843,
+      "country": "de",
+      "domain": "sante",
+      "summary": "Médecin et bactériologiste allemand.",
+      "source": {
+        "label": "Wikipédia : Robert Koch",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Koch"
+      },
+      "image": null
+    },
+    {
+      "id": "max-born",
+      "name": "Max Born",
+      "year": 1882,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Mathématicien et physicien germano-britannique détenteur du prix Nobel de physique.",
+      "source": {
+        "label": "Wikipédia : Max Born",
+        "url": "https://fr.wikipedia.org/wiki/Max_Born"
+      },
+      "image": null
+    },
+    {
+      "id": "john-kerry",
+      "name": "John Kerry",
+      "year": 1943,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique et diplomate américain.",
+      "source": {
+        "label": "Wikipédia : John Kerry",
+        "url": "https://fr.wikipedia.org/wiki/John_Kerry"
+      },
+      "image": null
+    },
+    {
+      "id": "viswanathan-anand",
+      "name": "Viswanathan Anand",
+      "year": 1969,
+      "country": "in",
+      "domain": "sport",
+      "summary": "Joueur d'échecs indien.",
+      "source": {
+        "label": "Wikipédia : Viswanathan Anand",
+        "url": "https://fr.wikipedia.org/wiki/Viswanathan_Anand"
+      },
+      "image": null
+    },
+    {
+      "id": "pranab-mukherjee",
+      "name": "Pranab Mukherjee",
+      "year": 1935,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme d'État indien.",
+      "source": {
+        "label": "Wikipédia : Pranab Mukherjee",
+        "url": "https://fr.wikipedia.org/wiki/Pranab_Mukherjee"
+      },
+      "image": null
+    },
+    {
+      "id": "emmanuelle-charpentier",
+      "name": "Emmanuelle Charpentier",
+      "year": 1968,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Microbiologiste, généticienne et biochimiste française.",
+      "source": {
+        "label": "Wikipédia : Emmanuelle Charpentier",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuelle_Charpentier"
+      },
+      "image": null
+    },
+    {
+      "id": "macky-sall",
+      "name": "Macky Sall",
+      "year": 1961,
+      "country": "sn",
+      "domain": "politique",
+      "summary": "Homme d'État sénégalais.",
+      "source": {
+        "label": "Wikipédia : Macky Sall",
+        "url": "https://fr.wikipedia.org/wiki/Macky_Sall"
+      },
+      "image": null
+    },
+    {
+      "id": "annie-jump-cannon",
+      "name": "Annie Jump Cannon",
+      "year": 1863,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronome américaine.",
+      "source": {
+        "label": "Wikipédia : Annie Jump Cannon",
+        "url": "https://fr.wikipedia.org/wiki/Annie_Jump_Cannon"
+      },
+      "image": null
+    },
+    {
+      "id": "rita-moreno",
+      "name": "Rita Moreno",
+      "year": 1931,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice portoricaine.",
+      "source": {
+        "label": "Wikipédia : Rita Moreno",
+        "url": "https://fr.wikipedia.org/wiki/Rita_Moreno"
+      },
+      "image": null
+    },
+    {
+      "id": "carlos-gardel",
+      "name": "Carlos Gardel",
+      "year": 1890,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Chanteur-compositeur argentin, créateur du tango chanté.",
+      "source": {
+        "label": "Wikipédia : Carlos Gardel",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Gardel"
+      },
+      "image": null
+    },
+    {
+      "id": "javier-saviola",
+      "name": "Javier Saviola",
+      "year": 1981,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Javier Saviola",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Saviola"
+      },
+      "image": null
+    },
+    {
+      "id": "carolyn-waldo",
+      "name": "Carolyn Waldo",
+      "year": 1964,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Nageuse synchronisée canadienne.",
+      "source": {
+        "label": "Wikipédia : Carolyn Waldo",
+        "url": "https://fr.wikipedia.org/wiki/Carolyn_Waldo"
+      },
+      "image": null
+    }
+  ]
+}

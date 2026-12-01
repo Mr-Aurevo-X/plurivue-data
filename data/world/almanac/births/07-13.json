@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "07-13",
+  "people": [
+    {
+      "id": "harrison-ford",
+      "name": "Harrison Ford",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Harrison Ford",
+        "url": "https://fr.wikipedia.org/wiki/Harrison_Ford"
+      },
+      "image": null
+    },
+    {
+      "id": "wole-soyinka",
+      "name": "Wole Soyinka",
+      "year": 1934,
+      "country": "ng",
+      "domain": "culture",
+      "summary": "Écrivain nigérian.",
+      "source": {
+        "label": "Wikipédia : Wole Soyinka",
+        "url": "https://fr.wikipedia.org/wiki/Wole_Soyinka"
+      },
+      "image": null
+    },
+    {
+      "id": "patrick-stewart",
+      "name": "Patrick Stewart",
+      "year": 1940,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Patrick Stewart",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Stewart"
+      },
+      "image": null
+    },
+    {
+      "id": "ma-ying-jeou",
+      "name": "Ma Ying-jeou",
+      "year": 1950,
+      "country": "tw",
+      "domain": "politique",
+      "summary": "Homme d'État taïwanais.",
+      "source": {
+        "label": "Wikipédia : Ma Ying-jeou",
+        "url": "https://fr.wikipedia.org/wiki/Ma_Ying-jeou"
+      },
+      "image": null
+    },
+    {
+      "id": "simone-veil",
+      "name": "Simone Veil",
+      "year": 1927,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Simone Veil",
+        "url": "https://fr.wikipedia.org/wiki/Simone_Veil"
+      },
+      "image": null
+    },
+    {
+      "id": "ferdinand-iii",
+      "name": "Ferdinand III",
+      "year": 1608,
+      "country": "hu",
+      "domain": "politique",
+      "summary": "Empereur du Saint-Empire.",
+      "source": {
+        "label": "Wikipédia : Ferdinand III (empereur du Saint-Empire)",
+        "url": "https://fr.wikipedia.org/wiki/Ferdinand_III_(empereur_du_Saint-Empire)"
+      },
+      "image": null
+    },
+    {
+      "id": "alberto-ascari",
+      "name": "Alberto Ascari",
+      "year": 1918,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Pilote  automobile italien.",
+      "source": {
+        "label": "Wikipédia : Alberto Ascari",
+        "url": "https://fr.wikipedia.org/wiki/Alberto_Ascari"
+      },
+      "image": null
+    },
+    {
+      "id": "liu-xiang",
+      "name": "Liu Xiang",
+      "year": 1983,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Athlète chinois.",
+      "source": {
+        "label": "Wikipédia : Liu Xiang (athlétisme)",
+        "url": "https://fr.wikipedia.org/wiki/Liu_Xiang_(athl%C3%A9tisme)"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-forster",
+      "name": "Robert Forster",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Robert Forster (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Forster_(acteur)"
+      },
+      "image": null
+    },
+    {
+      "id": "john-jacob-astor-iv",
+      "name": "John Jacob Astor IV",
+      "year": 1864,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme d'affaires, inventeur, écrivain et militaire américain.",
+      "source": {
+        "label": "Wikipédia : John Jacob Astor IV",
+        "url": "https://fr.wikipedia.org/wiki/John_Jacob_Astor_IV"
+      },
+      "image": null
+    },
+    {
+      "id": "hubert-reeves",
+      "name": "Hubert Reeves",
+      "year": 1932,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Astrophysicien, vulgarisateur scientifique et écologiste franco-québécois.",
+      "source": {
+        "label": "Wikipédia : Hubert Reeves",
+        "url": "https://fr.wikipedia.org/wiki/Hubert_Reeves"
+      },
+      "image": null
+    },
+    {
+      "id": "aleksei-ielisseiev",
+      "name": "Alekseï Ielisseïev",
+      "year": 1934,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Alekseï Ielisseïev",
+        "url": "https://fr.wikipedia.org/wiki/Alekse%C3%AF_Ielisse%C3%AFev"
+      },
+      "image": null
+    },
+    {
+      "id": "ricardo-delgado",
+      "name": "Ricardo Delgado",
+      "year": 1947,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Boxeur mexicain.",
+      "source": {
+        "label": "Wikipédia : Ricardo Delgado (boxe anglaise)",
+        "url": "https://fr.wikipedia.org/wiki/Ricardo_Delgado_(boxe_anglaise)"
+      },
+      "image": null
+    }
+  ]
+}

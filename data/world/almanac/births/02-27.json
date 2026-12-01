@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-27",
+  "people": [
+    {
+      "id": "john-steinbeck",
+      "name": "John Steinbeck",
+      "year": 1902,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : John Steinbeck",
+        "url": "https://fr.wikipedia.org/wiki/John_Steinbeck"
+      },
+      "image": null
+    },
+    {
+      "id": "elizabeth-taylor",
+      "name": "Elizabeth Taylor",
+      "year": 1932,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice américano-britannique.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Taylor",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Taylor"
+      },
+      "image": null
+    },
+    {
+      "id": "henry-longfellow",
+      "name": "Henry Longfellow",
+      "year": 1807,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Poète américain.",
+      "source": {
+        "label": "Wikipédia : Henry Longfellow",
+        "url": "https://fr.wikipedia.org/wiki/Henry_Longfellow"
+      },
+      "image": null
+    },
+    {
+      "id": "joanne-woodward",
+      "name": "Joanne Woodward",
+      "year": 1930,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Joanne Woodward",
+        "url": "https://fr.wikipedia.org/wiki/Joanne_Woodward"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-ric-ur",
+      "name": "Paul Ricœur",
+      "year": 1913,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Paul Ricœur",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Ric%C5%93ur"
+      },
+      "image": null
+    },
+    {
+      "id": "hou-yifan",
+      "name": "Hou Yifan",
+      "year": 1994,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Joueuse d'échecs chinoise.",
+      "source": {
+        "label": "Wikipédia : Hou Yifan",
+        "url": "https://fr.wikipedia.org/wiki/Hou_Yifan"
+      },
+      "image": null
+    },
+    {
+      "id": "djalma-santos",
+      "name": "Djalma Santos",
+      "year": 1929,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Djalma Santos",
+        "url": "https://fr.wikipedia.org/wiki/Djalma_Santos"
+      },
+      "image": null
+    },
+    {
+      "id": "david-hunter-hubel",
+      "name": "David Hunter Hubel",
+      "year": 1926,
+      "country": "ca",
+      "domain": "sante",
+      "summary": "Neurophysiologiste canadien.",
+      "source": {
+        "label": "Wikipédia : David Hunter Hubel",
+        "url": "https://fr.wikipedia.org/wiki/David_Hunter_Hubel"
+      },
+      "image": null
+    },
+    {
+      "id": "thiago-neves",
+      "name": "Thiago Neves",
+      "year": 1985,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Thiago Neves",
+        "url": "https://fr.wikipedia.org/wiki/Thiago_Neves"
+      },
+      "image": null
+    },
+    {
+      "id": "luitzen-egbertus-jan-brouwer",
+      "name": "Luitzen Egbertus Jan Brouwer",
+      "year": 1881,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Mathématicien et logicien néerlandais.",
+      "source": {
+        "label": "Wikipédia : Luitzen Egbertus Jan Brouwer",
+        "url": "https://fr.wikipedia.org/wiki/Luitzen_Egbertus_Jan_Brouwer"
+      },
+      "image": null
+    },
+    {
+      "id": "paddy-ashdown",
+      "name": "Paddy Ashdown",
+      "year": 1941,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Politicien britannique.",
+      "source": {
+        "label": "Wikipédia : Paddy Ashdown",
+        "url": "https://fr.wikipedia.org/wiki/Paddy_Ashdown"
+      },
+      "image": null
+    },
+    {
+      "id": "donal-logue",
+      "name": "Donal Logue",
+      "year": 1966,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Donal Logue",
+        "url": "https://fr.wikipedia.org/wiki/Donal_Logue"
+      },
+      "image": null
+    },
+    {
+      "id": "pascal-feindouno",
+      "name": "Pascal Feindouno",
+      "year": 1981,
+      "country": "gn",
+      "domain": "sport",
+      "summary": "Footballeur guinéen.",
+      "source": {
+        "label": "Wikipédia : Pascal Feindouno",
+        "url": "https://fr.wikipedia.org/wiki/Pascal_Feindouno"
+      },
+      "image": null
+    },
+    {
+      "id": "gabriel-zubeir-wako",
+      "name": "Gabriel Zubeir Wako",
+      "year": 1941,
+      "country": "sd",
+      "domain": "societe",
+      "summary": "Prélat catholique soudanais.",
+      "source": {
+        "label": "Wikipédia : Gabriel Zubeir Wako",
+        "url": "https://fr.wikipedia.org/wiki/Gabriel_Zubeir_Wako"
+      },
+      "image": null
+    },
+    {
+      "id": "louise-caroline-radziwi",
+      "name": "Louise-Caroline Radziwiłł",
+      "year": 1667,
+      "country": "su",
+      "domain": "societe",
+      "summary": "Noble lithanienne.",
+      "source": {
+        "label": "Wikipédia : Louise-Caroline Radziwiłł",
+        "url": "https://fr.wikipedia.org/wiki/Louise-Caroline_Radziwi%C5%82%C5%82"
+      },
+      "image": null
+    }
+  ]
+}

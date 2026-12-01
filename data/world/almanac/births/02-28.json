@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-28",
+  "people": [
+    {
+      "id": "linus-pauling",
+      "name": "Linus Pauling",
+      "year": 1901,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Linus Pauling",
+        "url": "https://fr.wikipedia.org/wiki/Linus_Pauling"
+      },
+      "image": null
+    },
+    {
+      "id": "ernest-renan",
+      "name": "Ernest Renan",
+      "year": 1823,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Écrivain, philologue, philosophe et historien français.",
+      "source": {
+        "label": "Wikipédia : Ernest Renan",
+        "url": "https://fr.wikipedia.org/wiki/Ernest_Renan"
+      },
+      "image": null
+    },
+    {
+      "id": "marcel-pagnol",
+      "name": "Marcel Pagnol",
+      "year": 1895,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, dramaturge, cinéaste et producteur français.",
+      "source": {
+        "label": "Wikipédia : Marcel Pagnol",
+        "url": "https://fr.wikipedia.org/wiki/Marcel_Pagnol"
+      },
+      "image": null
+    },
+    {
+      "id": "peter-medawar",
+      "name": "Peter Medawar",
+      "year": 1915,
+      "country": "gb",
+      "domain": "sante",
+      "summary": "Médecin britannique.",
+      "source": {
+        "label": "Wikipédia : Peter Medawar",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Medawar"
+      },
+      "image": null
+    },
+    {
+      "id": "natalia-vodianova",
+      "name": "Natalia Vodianova",
+      "year": 1982,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Mannequin et actrice russe.",
+      "source": {
+        "label": "Wikipédia : Natalia Vodianova",
+        "url": "https://fr.wikipedia.org/wiki/Natalia_Vodianova"
+      },
+      "image": null
+    },
+    {
+      "id": "philip-showalter-hench",
+      "name": "Philip Showalter Hench",
+      "year": 1896,
+      "country": "us",
+      "domain": "sante",
+      "summary": "Médecin américain.",
+      "source": {
+        "label": "Wikipédia : Philip Showalter Hench",
+        "url": "https://fr.wikipedia.org/wiki/Philip_Showalter_Hench"
+      },
+      "image": null
+    },
+    {
+      "id": "clara-petacci",
+      "name": "Clara Petacci",
+      "year": 1912,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Maîtresse de Benito Mussolini.",
+      "source": {
+        "label": "Wikipédia : Clara Petacci",
+        "url": "https://fr.wikipedia.org/wiki/Clara_Petacci"
+      },
+      "image": null
+    },
+    {
+      "id": "mercedes-ruehl",
+      "name": "Mercedes Ruehl",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Mercedes Ruehl",
+        "url": "https://fr.wikipedia.org/wiki/Mercedes_Ruehl"
+      },
+      "image": null
+    },
+    {
+      "id": "djamolidine-abdoujaparov",
+      "name": "Djamolidine Abdoujaparov",
+      "year": 1964,
+      "country": "uz",
+      "domain": "sport",
+      "summary": "Coureur cycliste soviétique puis ouzbek.",
+      "source": {
+        "label": "Wikipédia : Djamolidine Abdoujaparov",
+        "url": "https://fr.wikipedia.org/wiki/Djamolidine_Abdoujaparov"
+      },
+      "image": null
+    },
+    {
+      "id": "suzanne-moubarak",
+      "name": "Suzanne Moubarak",
+      "year": 1941,
+      "country": "eg",
+      "domain": "politique",
+      "summary": "Femme politique égyptienne.",
+      "source": {
+        "label": "Wikipédia : Suzanne Moubarak",
+        "url": "https://fr.wikipedia.org/wiki/Suzanne_Moubarak"
+      },
+      "image": null
+    },
+    {
+      "id": "angelababy",
+      "name": "Angelababy",
+      "year": 1989,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Actrice et mannequin chinoise.",
+      "source": {
+        "label": "Wikipédia : Angelababy",
+        "url": "https://fr.wikipedia.org/wiki/Angelababy"
+      },
+      "image": null
+    },
+    {
+      "id": "amir-hamzah",
+      "name": "Amir Hamzah",
+      "year": 1911,
+      "country": "id",
+      "domain": "culture",
+      "summary": "Poète et nationaliste indonésien.",
+      "source": {
+        "label": "Wikipédia : Amir Hamzah",
+        "url": "https://fr.wikipedia.org/wiki/Amir_Hamzah"
+      },
+      "image": null
+    },
+    {
+      "id": "lucas-boye",
+      "name": "Lucas Boyé",
+      "year": 1996,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Lucas Boyé",
+        "url": "https://fr.wikipedia.org/wiki/Lucas_Boy%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "szeto-wah",
+      "name": "Szeto Wah",
+      "year": 1931,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Personnalité politique de Hong-Kong.",
+      "source": {
+        "label": "Wikipédia : Szeto Wah",
+        "url": "https://fr.wikipedia.org/wiki/Szeto_Wah"
+      },
+      "image": null
+    },
+    {
+      "id": "jenny-lamy",
+      "name": "Jenny Lamy",
+      "year": 1949,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Athlète australienne.",
+      "source": {
+        "label": "Wikipédia : Jenny Lamy",
+        "url": "https://fr.wikipedia.org/wiki/Jenny_Lamy"
+      },
+      "image": null
+    }
+  ]
+}

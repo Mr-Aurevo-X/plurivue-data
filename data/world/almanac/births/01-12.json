@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-12",
+  "people": [
+    {
+      "id": "jack-london",
+      "name": "Jack London",
+      "year": 1876,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Jack London",
+        "url": "https://fr.wikipedia.org/wiki/Jack_London"
+      },
+      "image": null
+    },
+    {
+      "id": "haruki-murakami",
+      "name": "Haruki Murakami",
+      "year": 1949,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais.",
+      "source": {
+        "label": "Wikipédia : Haruki Murakami",
+        "url": "https://fr.wikipedia.org/wiki/Haruki_Murakami"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-perrault",
+      "name": "Charles Perrault",
+      "year": 1628,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Homme de lettres français.",
+      "source": {
+        "label": "Wikipédia : Charles Perrault",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Perrault"
+      },
+      "image": null
+    },
+    {
+      "id": "alfred-rosenberg",
+      "name": "Alfred Rosenberg",
+      "year": 1893,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Homme politique, architecte et idéologue allemand.",
+      "source": {
+        "label": "Wikipédia : Alfred Rosenberg",
+        "url": "https://fr.wikipedia.org/wiki/Alfred_Rosenberg"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-mayor",
+      "name": "Michel Mayor",
+      "year": 1942,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Astrophysicien suisse.",
+      "source": {
+        "label": "Wikipédia : Michel Mayor",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Mayor"
+      },
+      "image": null
+    },
+    {
+      "id": "luise-rainer",
+      "name": "Luise Rainer",
+      "year": 1910,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Actrice allemande.",
+      "source": {
+        "label": "Wikipédia : Luise Rainer",
+        "url": "https://fr.wikipedia.org/wiki/Luise_Rainer"
+      },
+      "image": null
+    },
+    {
+      "id": "kirstie-alley",
+      "name": "Kirstie Alley",
+      "year": 1951,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kirstie Alley",
+        "url": "https://fr.wikipedia.org/wiki/Kirstie_Alley"
+      },
+      "image": null
+    },
+    {
+      "id": "pieter-willem-botha",
+      "name": "Pieter Willem Botha",
+      "year": 1916,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Homme politique sud-africain.",
+      "source": {
+        "label": "Wikipédia : Pieter Willem Botha",
+        "url": "https://fr.wikipedia.org/wiki/Pieter_Willem_Botha"
+      },
+      "image": null
+    },
+    {
+      "id": "melanie-c",
+      "name": "Melanie C",
+      "year": 1974,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice anglaise.",
+      "source": {
+        "label": "Wikipédia : Melanie C",
+        "url": "https://fr.wikipedia.org/wiki/Melanie_C"
+      },
+      "image": null
+    },
+    {
+      "id": "emile-lahoud",
+      "name": "Émile Lahoud",
+      "year": 1936,
+      "country": "lb",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État libanais.",
+      "source": {
+        "label": "Wikipédia : Émile Lahoud",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Lahoud"
+      },
+      "image": null
+    },
+    {
+      "id": "marie-colvin",
+      "name": "Marie Colvin",
+      "year": 1956,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste américaine.",
+      "source": {
+        "label": "Wikipédia : Marie Colvin",
+        "url": "https://fr.wikipedia.org/wiki/Marie_Colvin"
+      },
+      "image": null
+    },
+    {
+      "id": "oliver-platt",
+      "name": "Oliver Platt",
+      "year": 1960,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Oliver Platt",
+        "url": "https://fr.wikipedia.org/wiki/Oliver_Platt"
+      },
+      "image": null
+    },
+    {
+      "id": "takehiko-inoue",
+      "name": "Takehiko Inoue",
+      "year": 1967,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Dessinateur japonais.",
+      "source": {
+        "label": "Wikipédia : Takehiko Inoue",
+        "url": "https://fr.wikipedia.org/wiki/Takehiko_Inoue"
+      },
+      "image": null
+    },
+    {
+      "id": "john-walker",
+      "name": "John Walker",
+      "year": 1952,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Coureur de demi-fond néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : John Walker (athlétisme)",
+        "url": "https://fr.wikipedia.org/wiki/John_Walker_(athl%C3%A9tisme)"
+      },
+      "image": null
+    },
+    {
+      "id": "claude-giroux",
+      "name": "Claude Giroux",
+      "year": 1988,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Claude Giroux",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Giroux"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-22",
+  "people": [
+    {
+      "id": "meryl-streep",
+      "name": "Meryl Streep",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Meryl Streep",
+        "url": "https://fr.wikipedia.org/wiki/Meryl_Streep"
+      },
+      "image": null
+    },
+    {
+      "id": "erich-maria-remarque",
+      "name": "Erich Maria Remarque",
+      "year": 1898,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Écrivain allemand naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Erich Maria Remarque",
+        "url": "https://fr.wikipedia.org/wiki/Erich_Maria_Remarque"
+      },
+      "image": null
+    },
+    {
+      "id": "dan-brown",
+      "name": "Dan Brown",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancier américain.",
+      "source": {
+        "label": "Wikipédia : Dan Brown",
+        "url": "https://fr.wikipedia.org/wiki/Dan_Brown"
+      },
+      "image": null
+    },
+    {
+      "id": "wilhelm-von-humboldt",
+      "name": "Wilhelm von Humboldt",
+      "year": 1767,
+      "country": "de",
+      "domain": "science",
+      "summary": "Philosophe, linguiste et haut fonctionnaire prussien.",
+      "source": {
+        "label": "Wikipédia : Wilhelm von Humboldt",
+        "url": "https://fr.wikipedia.org/wiki/Wilhelm_von_Humboldt"
+      },
+      "image": null
+    },
+    {
+      "id": "ada-yonath",
+      "name": "Ada Yonath",
+      "year": 1939,
+      "country": "il",
+      "domain": "science",
+      "summary": "Biologiste structurale israélienne.",
+      "source": {
+        "label": "Wikipédia : Ada Yonath",
+        "url": "https://fr.wikipedia.org/wiki/Ada_Yonath"
+      },
+      "image": null
+    },
+    {
+      "id": "lee-min-ho",
+      "name": "Lee Min-ho",
+      "year": 1987,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur et mannequin sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Lee Min-ho",
+        "url": "https://fr.wikipedia.org/wiki/Lee_Min-ho"
+      },
+      "image": null
+    },
+    {
+      "id": "hermann-minkowski",
+      "name": "Hermann Minkowski",
+      "year": 1864,
+      "country": "lt",
+      "domain": "science",
+      "summary": "Mathématicien allemand.",
+      "source": {
+        "label": "Wikipédia : Hermann Minkowski",
+        "url": "https://fr.wikipedia.org/wiki/Hermann_Minkowski"
+      },
+      "image": null
+    },
+    {
+      "id": "cyndi-lauper",
+      "name": "Cyndi Lauper",
+      "year": 1953,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Cyndi Lauper",
+        "url": "https://fr.wikipedia.org/wiki/Cyndi_Lauper"
+      },
+      "image": null
+    },
+    {
+      "id": "abbas-kiarostami",
+      "name": "Abbas Kiarostami",
+      "year": 1940,
+      "country": "ir",
+      "domain": "culture",
+      "summary": "Cinéaste iranien.",
+      "source": {
+        "label": "Wikipédia : Abbas Kiarostami",
+        "url": "https://fr.wikipedia.org/wiki/Abbas_Kiarostami"
+      },
+      "image": null
+    },
+    {
+      "id": "amrish-puri",
+      "name": "Amrish Puri",
+      "year": 1932,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Acteur indien.",
+      "source": {
+        "label": "Wikipédia : Amrish Puri",
+        "url": "https://fr.wikipedia.org/wiki/Amrish_Puri"
+      },
+      "image": null
+    },
+    {
+      "id": "jo-cox",
+      "name": "Jo Cox",
+      "year": 1974,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Députée britannique.",
+      "source": {
+        "label": "Wikipédia : Jo Cox",
+        "url": "https://fr.wikipedia.org/wiki/Jo_Cox"
+      },
+      "image": null
+    },
+    {
+      "id": "omri-casspi",
+      "name": "Omri Casspi",
+      "year": 1988,
+      "country": "il",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball israélien.",
+      "source": {
+        "label": "Wikipédia : Omri Casspi",
+        "url": "https://fr.wikipedia.org/wiki/Omri_Casspi"
+      },
+      "image": null
+    },
+    {
+      "id": "cedric-mongongu",
+      "name": "Cédric Mongongu",
+      "year": 1989,
+      "country": "cd",
+      "domain": "sport",
+      "summary": "Footballeur congolais (RDC).",
+      "source": {
+        "label": "Wikipédia : Cédric Mongongu",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Mongongu"
+      },
+      "image": null
+    },
+    {
+      "id": "dean-woods",
+      "name": "Dean Woods",
+      "year": 1966,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Coureur cycliste australien.",
+      "source": {
+        "label": "Wikipédia : Dean Woods",
+        "url": "https://fr.wikipedia.org/wiki/Dean_Woods"
+      },
+      "image": null
+    },
+    {
+      "id": "stoppila-sunzu",
+      "name": "Stoppila Sunzu",
+      "year": 1989,
+      "country": "zm",
+      "domain": "sport",
+      "summary": "Footballeur zambien.",
+      "source": {
+        "label": "Wikipédia : Stoppila Sunzu",
+        "url": "https://fr.wikipedia.org/wiki/Stoppila_Sunzu"
+      },
+      "image": null
+    }
+  ]
+}

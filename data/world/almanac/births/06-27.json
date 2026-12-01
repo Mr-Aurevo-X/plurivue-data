@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "month_day": "06-27",
+  "people": [
+    {
+      "id": "emma-goldman",
+      "name": "Emma Goldman",
+      "year": 1869,
+      "country": "lt",
+      "domain": "societe",
+      "summary": "Anarchiste et féministe d’origine lituanienne.",
+      "source": {
+        "label": "Wikipédia : Emma Goldman",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Goldman"
+      },
+      "image": null
+    },
+    {
+      "id": "isabelle-adjani",
+      "name": "Isabelle Adjani",
+      "year": 1955,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Isabelle Adjani",
+        "url": "https://fr.wikipedia.org/wiki/Isabelle_Adjani"
+      },
+      "image": null
+    },
+    {
+      "id": "tobey-maguire",
+      "name": "Tobey Maguire",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Tobey Maguire",
+        "url": "https://fr.wikipedia.org/wiki/Tobey_Maguire"
+      },
+      "image": null
+    },
+    {
+      "id": "mary-mcaleese",
+      "name": "Mary McAleese",
+      "year": 1951,
+      "country": "ie",
+      "domain": "politique",
+      "summary": "8e président de la République d'Irlande.",
+      "source": {
+        "label": "Wikipédia : Mary McAleese",
+        "url": "https://fr.wikipedia.org/wiki/Mary_McAleese"
+      },
+      "image": null
+    },
+    {
+      "id": "khloe-kardashian",
+      "name": "Khloé Kardashian",
+      "year": 1984,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Star de télé-réalité.",
+      "source": {
+        "label": "Wikipédia : Khloé Kardashian",
+        "url": "https://fr.wikipedia.org/wiki/Khlo%C3%A9_Kardashian"
+      },
+      "image": null
+    },
+    {
+      "id": "gaston-bachelard",
+      "name": "Gaston Bachelard",
+      "year": 1884,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Gaston Bachelard",
+        "url": "https://fr.wikipedia.org/wiki/Gaston_Bachelard"
+      },
+      "image": null
+    },
+    {
+      "id": "svetlana-kuznetsova",
+      "name": "Svetlana Kuznetsova",
+      "year": 1985,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueuse de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Svetlana Kuznetsova",
+        "url": "https://fr.wikipedia.org/wiki/Svetlana_Kuznetsova"
+      },
+      "image": null
+    },
+    {
+      "id": "ross-perot",
+      "name": "Ross Perot",
+      "year": 1930,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Milliardaire et politicien américain.",
+      "source": {
+        "label": "Wikipédia : Ross Perot",
+        "url": "https://fr.wikipedia.org/wiki/Ross_Perot"
+      },
+      "image": null
+    },
+    {
+      "id": "anatoli-iline",
+      "name": "Anatoli Iline",
+      "year": 1931,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de football russe.",
+      "source": {
+        "label": "Wikipédia : Anatoli Iline",
+        "url": "https://fr.wikipedia.org/wiki/Anatoli_Iline"
+      },
+      "image": null
+    }
+  ]
+}

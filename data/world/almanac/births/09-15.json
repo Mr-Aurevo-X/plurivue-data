@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "09-15",
+  "people": [
+    {
+      "id": "agatha-christie",
+      "name": "Agatha Christie",
+      "year": 1890,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivaine britannique.",
+      "source": {
+        "label": "Wikipédia : Agatha Christie",
+        "url": "https://fr.wikipedia.org/wiki/Agatha_Christie"
+      },
+      "image": null
+    },
+    {
+      "id": "william-howard-taft",
+      "name": "William Howard Taft",
+      "year": 1857,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme d'État et juriste américain.",
+      "source": {
+        "label": "Wikipédia : William Howard Taft",
+        "url": "https://fr.wikipedia.org/wiki/William_Howard_Taft"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-de-la-rochefoucauld",
+      "name": "François de La Rochefoucauld",
+      "year": 1613,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain, moraliste et mémorialiste français.",
+      "source": {
+        "label": "Wikipédia : François de La Rochefoucauld",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_de_La_Rochefoucauld"
+      },
+      "image": null
+    },
+    {
+      "id": "chimamanda-ngozi-adichie",
+      "name": "Chimamanda Ngozi Adichie",
+      "year": 1977,
+      "country": "ng",
+      "domain": "culture",
+      "summary": "Écrivaine nigériane.",
+      "source": {
+        "label": "Wikipédia : Chimamanda Ngozi Adichie",
+        "url": "https://fr.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie"
+      },
+      "image": null
+    },
+    {
+      "id": "murray-gell-mann",
+      "name": "Murray Gell-Mann",
+      "year": 1929,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain.",
+      "source": {
+        "label": "Wikipédia : Murray Gell-Mann",
+        "url": "https://fr.wikipedia.org/wiki/Murray_Gell-Mann"
+      },
+      "image": null
+    },
+    {
+      "id": "wen-jiabao",
+      "name": "Wen Jiabao",
+      "year": 1942,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Homme d'État chinois.",
+      "source": {
+        "label": "Wikipédia : Wen Jiabao",
+        "url": "https://fr.wikipedia.org/wiki/Wen_Jiabao"
+      },
+      "image": null
+    },
+    {
+      "id": "porfirio-diaz",
+      "name": "Porfirio Díaz",
+      "year": 1830,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État mexicain.",
+      "source": {
+        "label": "Wikipédia : Porfirio Díaz",
+        "url": "https://fr.wikipedia.org/wiki/Porfirio_D%C3%ADaz"
+      },
+      "image": null
+    },
+    {
+      "id": "letizia-ortiz",
+      "name": "Letizia Ortiz",
+      "year": 1972,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Reine consort d'Espagne depuis 2014.",
+      "source": {
+        "label": "Wikipédia : Letizia Ortiz",
+        "url": "https://fr.wikipedia.org/wiki/Letizia_Ortiz"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-e-lucas",
+      "name": "Robert E. Lucas",
+      "year": 1937,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Robert E. Lucas",
+        "url": "https://fr.wikipedia.org/wiki/Robert_E._Lucas"
+      },
+      "image": null
+    },
+    {
+      "id": "hrant-dink",
+      "name": "Hrant Dink",
+      "year": 1954,
+      "country": "tr",
+      "domain": "societe",
+      "summary": "Journaliste et écrivain turc d'origine arménienne.",
+      "source": {
+        "label": "Wikipédia : Hrant Dink",
+        "url": "https://fr.wikipedia.org/wiki/Hrant_Dink"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-de-foucauld",
+      "name": "Charles de Foucauld",
+      "year": 1858,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Officier, explorateur, géographe, linguiste, ermite, ecclésiastique et saint catholique français.",
+      "source": {
+        "label": "Wikipédia : Charles de Foucauld",
+        "url": "https://fr.wikipedia.org/wiki/Charles_de_Foucauld"
+      },
+      "image": null
+    },
+    {
+      "id": "adolfo-bioy-casares",
+      "name": "Adolfo Bioy Casares",
+      "year": 1914,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Écrivain argentin.",
+      "source": {
+        "label": "Wikipédia : Adolfo Bioy Casares",
+        "url": "https://fr.wikipedia.org/wiki/Adolfo_Bioy_Casares"
+      },
+      "image": null
+    },
+    {
+      "id": "fay-wray",
+      "name": "Fay Wray",
+      "year": 1907,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Fay Wray",
+        "url": "https://fr.wikipedia.org/wiki/Fay_Wray"
+      },
+      "image": null
+    },
+    {
+      "id": "saliou-ciss",
+      "name": "Saliou Ciss",
+      "year": 1989,
+      "country": "sn",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais.",
+      "source": {
+        "label": "Wikipédia : Saliou Ciss",
+        "url": "https://fr.wikipedia.org/wiki/Saliou_Ciss"
+      },
+      "image": null
+    },
+    {
+      "id": "patrick-marleau",
+      "name": "Patrick Marleau",
+      "year": 1979,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Patrick Marleau",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Marleau"
+      },
+      "image": null
+    }
+  ]
+}

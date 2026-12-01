@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "10-23",
+  "people": [
+    {
+      "id": "sarah-bernhardt",
+      "name": "Sarah Bernhardt",
+      "year": 1844,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Peintre, sculptrice et comédienne française.",
+      "source": {
+        "label": "Wikipédia : Sarah Bernhardt",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Bernhardt"
+      },
+      "image": null
+    },
+    {
+      "id": "pele",
+      "name": "Pelé",
+      "year": 1940,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Pelé",
+        "url": "https://fr.wikipedia.org/wiki/Pel%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "emilia-clarke",
+      "name": "Emilia Clarke",
+      "year": 1986,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice et mannequin britannique.",
+      "source": {
+        "label": "Wikipédia : Emilia Clarke",
+        "url": "https://fr.wikipedia.org/wiki/Emilia_Clarke"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-kagame",
+      "name": "Paul Kagame",
+      "year": 1957,
+      "country": "rw",
+      "domain": "politique",
+      "summary": "Homme d'État rwandais.",
+      "source": {
+        "label": "Wikipédia : Paul Kagame",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Kagame"
+      },
+      "image": null
+    },
+    {
+      "id": "ryan-reynolds",
+      "name": "Ryan Reynolds",
+      "year": 1976,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Ryan Reynolds",
+        "url": "https://fr.wikipedia.org/wiki/Ryan_Reynolds"
+      },
+      "image": null
+    },
+    {
+      "id": "ang-lee",
+      "name": "Ang Lee",
+      "year": 1954,
+      "country": "tw",
+      "domain": "culture",
+      "summary": "Cinéaste taïwanais.",
+      "source": {
+        "label": "Wikipédia : Ang Lee",
+        "url": "https://fr.wikipedia.org/wiki/Ang_Lee"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-crichton",
+      "name": "Michael Crichton",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Crichton",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Crichton"
+      },
+      "image": null
+    },
+    {
+      "id": "felix-bloch",
+      "name": "Félix Bloch",
+      "year": 1905,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Physicien suisse et américain.",
+      "source": {
+        "label": "Wikipédia : Félix Bloch",
+        "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Bloch"
+      },
+      "image": null
+    },
+    {
+      "id": "gilbert-lewis",
+      "name": "Gilbert Lewis",
+      "year": 1875,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain.",
+      "source": {
+        "label": "Wikipédia : Gilbert Lewis",
+        "url": "https://fr.wikipedia.org/wiki/Gilbert_Lewis"
+      },
+      "image": null
+    },
+    {
+      "id": "fabinho",
+      "name": "Fabinho",
+      "year": 1993,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Fabinho (football, 1993)",
+        "url": "https://fr.wikipedia.org/wiki/Fabinho_(football,_1993)"
+      },
+      "image": null
+    },
+    {
+      "id": "aravind-adiga",
+      "name": "Aravind Adiga",
+      "year": 1974,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Journaliste et écrivain indien.",
+      "source": {
+        "label": "Wikipédia : Aravind Adiga",
+        "url": "https://fr.wikipedia.org/wiki/Aravind_Adiga"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-larousse",
+      "name": "Pierre Larousse",
+      "year": 1817,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Grammairien, lexicographe et encyclopédiste français.",
+      "source": {
+        "label": "Wikipédia : Pierre Larousse",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Larousse"
+      },
+      "image": null
+    },
+    {
+      "id": "milan-borjan",
+      "name": "Milan Borjan",
+      "year": 1987,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Joueur canadien de soccer.",
+      "source": {
+        "label": "Wikipédia : Milan Borjan",
+        "url": "https://fr.wikipedia.org/wiki/Milan_Borjan"
+      },
+      "image": null
+    },
+    {
+      "id": "igor-smirnov",
+      "name": "Igor Smirnov",
+      "year": 1941,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Personnalité politique russe.",
+      "source": {
+        "label": "Wikipédia : Igor Smirnov",
+        "url": "https://fr.wikipedia.org/wiki/Igor_Smirnov"
+      },
+      "image": null
+    },
+    {
+      "id": "jim-bunning",
+      "name": "Jim Bunning",
+      "year": 1931,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Jim Bunning",
+        "url": "https://fr.wikipedia.org/wiki/Jim_Bunning"
+      },
+      "image": null
+    }
+  ]
+}

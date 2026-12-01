@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "month_day": "10-13",
+  "people": [
+    {
+      "id": "margaret-thatcher",
+      "name": "Margaret Thatcher",
+      "year": 1925,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Femme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Margaret Thatcher",
+        "url": "https://fr.wikipedia.org/wiki/Margaret_Thatcher"
+      },
+      "image": null
+    },
+    {
+      "id": "rudolf-virchow",
+      "name": "Rudolf Virchow",
+      "year": 1821,
+      "country": "pl",
+      "domain": "politique",
+      "summary": "Médecin et homme politique allemand.",
+      "source": {
+        "label": "Wikipédia : Rudolf Virchow",
+        "url": "https://fr.wikipedia.org/wiki/Rudolf_Virchow"
+      },
+      "image": null
+    },
+    {
+      "id": "nana-mouskouri",
+      "name": "Nana Mouskouri",
+      "year": 1934,
+      "country": "gr",
+      "domain": "politique",
+      "summary": "Chanteuse et femme politique grecque.",
+      "source": {
+        "label": "Wikipédia : Nana Mouskouri",
+        "url": "https://fr.wikipedia.org/wiki/Nana_Mouskouri"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-simon",
+      "name": "Paul Simon",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète et musicien américain.",
+      "source": {
+        "label": "Wikipédia : Paul Simon (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Simon_(chanteur)"
+      },
+      "image": null
+    },
+    {
+      "id": "nusrat-fateh-ali-khan",
+      "name": "Nusrat Fateh Ali Khan",
+      "year": 1948,
+      "country": "pk",
+      "domain": "culture",
+      "summary": "Musicien pakistanais, principalement chanteur de qawwali.",
+      "source": {
+        "label": "Wikipédia : Nusrat Fateh Ali Khan",
+        "url": "https://fr.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan"
+      },
+      "image": null
+    },
+    {
+      "id": "ian-thorpe",
+      "name": "Ian Thorpe",
+      "year": 1982,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Nageur australien.",
+      "source": {
+        "label": "Wikipédia : Ian Thorpe",
+        "url": "https://fr.wikipedia.org/wiki/Ian_Thorpe"
+      },
+      "image": null
+    },
+    {
+      "id": "raymond-kopa",
+      "name": "Raymond Kopa",
+      "year": 1931,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Raymond Kopa",
+        "url": "https://fr.wikipedia.org/wiki/Raymond_Kopa"
+      },
+      "image": null
+    },
+    {
+      "id": "kelly-preston",
+      "name": "Kelly Preston",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Kelly Preston",
+        "url": "https://fr.wikipedia.org/wiki/Kelly_Preston"
+      },
+      "image": null
+    },
+    {
+      "id": "ashanti",
+      "name": "Ashanti",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et auteur-compositeur américain.",
+      "source": {
+        "label": "Wikipédia : Ashanti (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Ashanti_(chanteuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "javier-sotomayor",
+      "name": "Javier Sotomayor",
+      "year": 1967,
+      "country": "cu",
+      "domain": "sport",
+      "summary": "Athlète cubain spécialiste du saut en hauteur.",
+      "source": {
+        "label": "Wikipédia : Javier Sotomayor",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Sotomayor"
+      },
+      "image": null
+    },
+    {
+      "id": "roberto-eduardo-viola",
+      "name": "Roberto Eduardo Viola",
+      "year": 1924,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Militaire et chef d'état argentin.",
+      "source": {
+        "label": "Wikipédia : Roberto Eduardo Viola",
+        "url": "https://fr.wikipedia.org/wiki/Roberto_Eduardo_Viola"
+      },
+      "image": null
+    },
+    {
+      "id": "abderrahmane-sissako",
+      "name": "Abderrahmane Sissako",
+      "year": 1961,
+      "country": "mr",
+      "domain": "culture",
+      "summary": "Réalisateur mauritanien.",
+      "source": {
+        "label": "Wikipédia : Abderrahmane Sissako",
+        "url": "https://fr.wikipedia.org/wiki/Abderrahmane_Sissako"
+      },
+      "image": null
+    },
+    {
+      "id": "mamadou-niang",
+      "name": "Mamadou Niang",
+      "year": 1979,
+      "country": "sn",
+      "domain": "sport",
+      "summary": "Footballeur sénégalais et français.",
+      "source": {
+        "label": "Wikipédia : Mamadou Niang",
+        "url": "https://fr.wikipedia.org/wiki/Mamadou_Niang"
+      },
+      "image": null
+    }
+  ]
+}

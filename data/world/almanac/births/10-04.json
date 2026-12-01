@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "10-04",
+  "people": [
+    {
+      "id": "susan-sarandon",
+      "name": "Susan Sarandon",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Susan Sarandon",
+        "url": "https://fr.wikipedia.org/wiki/Susan_Sarandon"
+      },
+      "image": null
+    },
+    {
+      "id": "buster-keaton",
+      "name": "Buster Keaton",
+      "year": 1895,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Buster Keaton",
+        "url": "https://fr.wikipedia.org/wiki/Buster_Keaton"
+      },
+      "image": null
+    },
+    {
+      "id": "charlton-heston",
+      "name": "Charlton Heston",
+      "year": 1923,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Charlton Heston",
+        "url": "https://fr.wikipedia.org/wiki/Charlton_Heston"
+      },
+      "image": null
+    },
+    {
+      "id": "francois-guizot",
+      "name": "François Guizot",
+      "year": 1787,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Historien, traducteur et homme d'État français.",
+      "source": {
+        "label": "Wikipédia : François Guizot",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Guizot"
+      },
+      "image": null
+    },
+    {
+      "id": "engelbert-dollfuss",
+      "name": "Engelbert Dollfuss",
+      "year": 1892,
+      "country": "at",
+      "domain": "politique",
+      "summary": "Homme d'État autrichien.",
+      "source": {
+        "label": "Wikipédia : Engelbert Dollfuss",
+        "url": "https://fr.wikipedia.org/wiki/Engelbert_Dollfuss"
+      },
+      "image": null
+    },
+    {
+      "id": "kurt-wuthrich",
+      "name": "Kurt Wüthrich",
+      "year": 1938,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Chimiste suisse.",
+      "source": {
+        "label": "Wikipédia : Kurt Wüthrich",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_W%C3%BCthrich"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-sorge",
+      "name": "Richard Sorge",
+      "year": 1895,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Espion soviétique d'origine allemande.",
+      "source": {
+        "label": "Wikipédia : Richard Sorge",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Sorge"
+      },
+      "image": null
+    },
+    {
+      "id": "rupi-kaur",
+      "name": "Rupi Kaur",
+      "year": 1992,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Poétesse canadienne.",
+      "source": {
+        "label": "Wikipédia : Rupi Kaur",
+        "url": "https://fr.wikipedia.org/wiki/Rupi_Kaur"
+      },
+      "image": null
+    },
+    {
+      "id": "violeta-parra",
+      "name": "Violeta Parra",
+      "year": 1917,
+      "country": "cl",
+      "domain": "culture",
+      "summary": "Musicienne chilienne.",
+      "source": {
+        "label": "Wikipédia : Violeta Parra",
+        "url": "https://fr.wikipedia.org/wiki/Violeta_Parra"
+      },
+      "image": null
+    },
+    {
+      "id": "luis-sepulveda",
+      "name": "Luis Sepúlveda",
+      "year": 1949,
+      "country": "cl",
+      "domain": "culture",
+      "summary": "Écrivain chilien.",
+      "source": {
+        "label": "Wikipédia : Luis Sepúlveda",
+        "url": "https://fr.wikipedia.org/wiki/Luis_Sep%C3%BAlveda"
+      },
+      "image": null
+    },
+    {
+      "id": "najat-vallaud-belkacem",
+      "name": "Najat Vallaud-Belkacem",
+      "year": 1977,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Najat Vallaud-Belkacem",
+        "url": "https://fr.wikipedia.org/wiki/Najat_Vallaud-Belkacem"
+      },
+      "image": null
+    },
+    {
+      "id": "tcheky-karyo",
+      "name": "Tchéky Karyo",
+      "year": 1953,
+      "country": "tr",
+      "domain": "culture",
+      "summary": "Acteur et chanteur franco-turc.",
+      "source": {
+        "label": "Wikipédia : Tchéky Karyo",
+        "url": "https://fr.wikipedia.org/wiki/Tch%C3%A9ky_Karyo"
+      },
+      "image": null
+    }
+  ]
+}

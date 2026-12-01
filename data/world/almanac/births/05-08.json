@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "05-08",
+  "people": [
+    {
+      "id": "henry-dunant",
+      "name": "Henry Dunant",
+      "year": 1828,
+      "country": "ch",
+      "domain": "macro",
+      "summary": "Homme d'affaires et humaniste suisse, fondateur de la Croix-Rouge.",
+      "source": {
+        "label": "Wikipédia : Henry Dunant",
+        "url": "https://fr.wikipedia.org/wiki/Henry_Dunant"
+      },
+      "image": null
+    },
+    {
+      "id": "edward-gibbon",
+      "name": "Edward Gibbon",
+      "year": 1737,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Historien et homme politique anglais.",
+      "source": {
+        "label": "Wikipédia : Edward Gibbon",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Gibbon"
+      },
+      "image": null
+    },
+    {
+      "id": "enrique-iglesias",
+      "name": "Enrique Iglesias",
+      "year": 1975,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Chanteur espagnol.",
+      "source": {
+        "label": "Wikipédia : Enrique Iglesias",
+        "url": "https://fr.wikipedia.org/wiki/Enrique_Iglesias"
+      },
+      "image": null
+    },
+    {
+      "id": "david-attenborough",
+      "name": "David Attenborough",
+      "year": 1926,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Rédacteur scientifique et chercheur naturaliste britannique.",
+      "source": {
+        "label": "Wikipédia : David Attenborough",
+        "url": "https://fr.wikipedia.org/wiki/David_Attenborough"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-johnson",
+      "name": "Robert Johnson",
+      "year": 1911,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Guitariste et chanteur de blues américain.",
+      "source": {
+        "label": "Wikipédia : Robert Johnson",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Johnson"
+      },
+      "image": null
+    },
+    {
+      "id": "bill-de-blasio",
+      "name": "Bill de Blasio",
+      "year": 1961,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Maire de New York de 2014 à 2021.",
+      "source": {
+        "label": "Wikipédia : Bill de Blasio",
+        "url": "https://fr.wikipedia.org/wiki/Bill_de_Blasio"
+      },
+      "image": null
+    },
+    {
+      "id": "6ix9ine",
+      "name": "6ix9ine",
+      "year": 1996,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeur américain.",
+      "source": {
+        "label": "Wikipédia : 6ix9ine",
+        "url": "https://fr.wikipedia.org/wiki/6ix9ine"
+      },
+      "image": null
+    },
+    {
+      "id": "stephen-amell",
+      "name": "Stephen Amell",
+      "year": 1981,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Stephen Amell",
+        "url": "https://fr.wikipedia.org/wiki/Stephen_Amell"
+      },
+      "image": null
+    },
+    {
+      "id": "charbel-makhlouf",
+      "name": "Charbel Makhlouf",
+      "year": 1828,
+      "country": "lb",
+      "domain": "societe",
+      "summary": "Prêtre et moine-ermite libanais de l'Église maronite, canonisé saint catholique.",
+      "source": {
+        "label": "Wikipédia : Charbel Makhlouf",
+        "url": "https://fr.wikipedia.org/wiki/Charbel_Makhlouf"
+      },
+      "image": null
+    },
+    {
+      "id": "pedro-lascurain-paredes",
+      "name": "Pedro Lascuráin Paredes",
+      "year": 1856,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Président du Mexique.",
+      "source": {
+        "label": "Wikipédia : Pedro Lascuráin Paredes",
+        "url": "https://fr.wikipedia.org/wiki/Pedro_Lascur%C3%A1in_Paredes"
+      },
+      "image": null
+    },
+    {
+      "id": "darren-hayes",
+      "name": "Darren Hayes",
+      "year": 1972,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteur australien.",
+      "source": {
+        "label": "Wikipédia : Darren Hayes",
+        "url": "https://fr.wikipedia.org/wiki/Darren_Hayes"
+      },
+      "image": null
+    },
+    {
+      "id": "bernardin-gantin",
+      "name": "Bernardin Gantin",
+      "year": 1922,
+      "country": "bj",
+      "domain": "societe",
+      "summary": "Cardinal de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Bernardin Gantin",
+        "url": "https://fr.wikipedia.org/wiki/Bernardin_Gantin"
+      },
+      "image": null
+    },
+    {
+      "id": "martha-wainwright",
+      "name": "Martha Wainwright",
+      "year": 1976,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Compositrice-interprète canado-américaine.",
+      "source": {
+        "label": "Wikipédia : Martha Wainwright",
+        "url": "https://fr.wikipedia.org/wiki/Martha_Wainwright"
+      },
+      "image": null
+    },
+    {
+      "id": "natalia-molchanova",
+      "name": "Natalia Molchanova",
+      "year": 1962,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Apnéiste russe.",
+      "source": {
+        "label": "Wikipédia : Natalia Molchanova",
+        "url": "https://fr.wikipedia.org/wiki/Natalia_Molchanova"
+      },
+      "image": null
+    }
+  ]
+}

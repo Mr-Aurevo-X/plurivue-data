@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "01-10",
+  "people": [
+    {
+      "id": "donald-knuth",
+      "name": "Donald Knuth",
+      "year": 1938,
+      "country": "us",
+      "domain": "science",
+      "summary": "Informaticien américain.",
+      "source": {
+        "label": "Wikipédia : Donald Knuth",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Knuth"
+      },
+      "image": null
+    },
+    {
+      "id": "leonid-kravtchouk",
+      "name": "Leonid Kravtchouk",
+      "year": 1934,
+      "country": "ua",
+      "domain": "politique",
+      "summary": "Homme politique ukrainien.",
+      "source": {
+        "label": "Wikipédia : Leonid Kravtchouk",
+        "url": "https://fr.wikipedia.org/wiki/Leonid_Kravtchouk"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-ney",
+      "name": "Michel Ney",
+      "year": 1769,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Maréchal d'Empire français.",
+      "source": {
+        "label": "Wikipédia : Michel Ney",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Ney"
+      },
+      "image": null
+    },
+    {
+      "id": "john-emerich-edward-dalberg-acton",
+      "name": "John Emerich Edward Dalberg-Acton",
+      "year": 1834,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Personnalité politique britannique.",
+      "source": {
+        "label": "Wikipédia : John Emerich Edward Dalberg-Acton",
+        "url": "https://fr.wikipedia.org/wiki/John_Emerich_Edward_Dalberg-Acton"
+      },
+      "image": null
+    },
+    {
+      "id": "fukuzawa-yukichi",
+      "name": "Fukuzawa Yukichi",
+      "year": 1835,
+      "country": "jp",
+      "domain": "macro",
+      "summary": "Penseur des Lumières modernes, éducateur, philosophe, universitaire, auteur, écrivain, journaliste, traducteur, entrepreneur et fondateur de l'Université Keio à l'ère Meiji au Japon.",
+      "source": {
+        "label": "Wikipédia : Fukuzawa Yukichi",
+        "url": "https://fr.wikipedia.org/wiki/Fukuzawa_Yukichi"
+      },
+      "image": null
+    },
+    {
+      "id": "pat-benatar",
+      "name": "Pat Benatar",
+      "year": 1953,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Pat Benatar",
+        "url": "https://fr.wikipedia.org/wiki/Pat_Benatar"
+      },
+      "image": null
+    },
+    {
+      "id": "kalki-koechlin",
+      "name": "Kalki Koechlin",
+      "year": 1984,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Actrice indienne.",
+      "source": {
+        "label": "Wikipédia : Kalki Koechlin",
+        "url": "https://fr.wikipedia.org/wiki/Kalki_Koechlin"
+      },
+      "image": null
+    },
+    {
+      "id": "sarah-shahi",
+      "name": "Sarah Shahi",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sarah Shahi",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Shahi"
+      },
+      "image": null
+    },
+    {
+      "id": "christian-atsu",
+      "name": "Christian Atsu",
+      "year": 1992,
+      "country": "gh",
+      "domain": "sport",
+      "summary": "Footballeur ghanéen.",
+      "source": {
+        "label": "Wikipédia : Christian Atsu",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Atsu"
+      },
+      "image": null
+    },
+    {
+      "id": "marouane-chamakh",
+      "name": "Marouane Chamakh",
+      "year": 1984,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain et français.",
+      "source": {
+        "label": "Wikipédia : Marouane Chamakh",
+        "url": "https://fr.wikipedia.org/wiki/Marouane_Chamakh"
+      },
+      "image": null
+    },
+    {
+      "id": "faith-kipyegon",
+      "name": "Faith Kipyegon",
+      "year": 1994,
+      "country": "ke",
+      "domain": "sport",
+      "summary": "Athlète kényane.",
+      "source": {
+        "label": "Wikipédia : Faith Kipyegon",
+        "url": "https://fr.wikipedia.org/wiki/Faith_Kipyegon"
+      },
+      "image": null
+    },
+    {
+      "id": "barbara-hepworth",
+      "name": "Barbara Hepworth",
+      "year": 1903,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Sculptrice et artiste peintre britannique.",
+      "source": {
+        "label": "Wikipédia : Barbara Hepworth",
+        "url": "https://fr.wikipedia.org/wiki/Barbara_Hepworth"
+      },
+      "image": null
+    },
+    {
+      "id": "yasmina-khadra",
+      "name": "Yasmina Khadra",
+      "year": 1955,
+      "country": "dz",
+      "domain": "culture",
+      "summary": "Écrivain algérien d'expression française.",
+      "source": {
+        "label": "Wikipédia : Yasmina Khadra",
+        "url": "https://fr.wikipedia.org/wiki/Yasmina_Khadra"
+      },
+      "image": null
+    },
+    {
+      "id": "tim-payne",
+      "name": "Tim Payne",
+      "year": 1994,
+      "country": "nz",
+      "domain": "sport",
+      "summary": "Footballeur néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Tim Payne (football)",
+        "url": "https://fr.wikipedia.org/wiki/Tim_Payne_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "louis-rwagasore",
+      "name": "Louis Rwagasore",
+      "year": 1932,
+      "country": "bi",
+      "domain": "politique",
+      "summary": "Personnalité politique burundaise.",
+      "source": {
+        "label": "Wikipédia : Louis Rwagasore",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Rwagasore"
+      },
+      "image": null
+    }
+  ]
+}

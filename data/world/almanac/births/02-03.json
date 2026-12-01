@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-03",
+  "people": [
+    {
+      "id": "felix-mendelssohn",
+      "name": "Felix Mendelssohn",
+      "year": 1809,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Compositeur, chef d'orchestre et pianiste allemand.",
+      "source": {
+        "label": "Wikipédia : Felix Mendelssohn",
+        "url": "https://fr.wikipedia.org/wiki/Felix_Mendelssohn"
+      },
+      "image": null
+    },
+    {
+      "id": "simone-weil",
+      "name": "Simone Weil",
+      "year": 1909,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe française.",
+      "source": {
+        "label": "Wikipédia : Simone Weil",
+        "url": "https://fr.wikipedia.org/wiki/Simone_Weil"
+      },
+      "image": null
+    },
+    {
+      "id": "alvar-aalto",
+      "name": "Alvar Aalto",
+      "year": 1898,
+      "country": "fi",
+      "domain": "culture",
+      "summary": "Architecte et designer finlandais.",
+      "source": {
+        "label": "Wikipédia : Alvar Aalto",
+        "url": "https://fr.wikipedia.org/wiki/Alvar_Aalto"
+      },
+      "image": null
+    },
+    {
+      "id": "gertrude-stein",
+      "name": "Gertrude Stein",
+      "year": 1874,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Poète, romancière, dramaturge et critique artistique américaine.",
+      "source": {
+        "label": "Wikipédia : Gertrude Stein",
+        "url": "https://fr.wikipedia.org/wiki/Gertrude_Stein"
+      },
+      "image": null
+    },
+    {
+      "id": "elizabeth-blackwell",
+      "name": "Elizabeth Blackwell",
+      "year": 1821,
+      "country": "gb",
+      "domain": "sante",
+      "summary": "Médecin britannique et américaine.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Blackwell",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Blackwell"
+      },
+      "image": null
+    },
+    {
+      "id": "blaise-compaore",
+      "name": "Blaise Compaoré",
+      "year": 1951,
+      "country": "bf",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État burkinabè.",
+      "source": {
+        "label": "Wikipédia : Blaise Compaoré",
+        "url": "https://fr.wikipedia.org/wiki/Blaise_Compaor%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "carlos-filipe-ximenes-belo",
+      "name": "Carlos Filipe Ximenes Belo",
+      "year": 1948,
+      "country": "tl",
+      "domain": "politique",
+      "summary": "Prélat catholique timorais.",
+      "source": {
+        "label": "Wikipédia : Carlos Filipe Ximenes Belo",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Filipe_Ximenes_Belo"
+      },
+      "image": null
+    },
+    {
+      "id": "isla-fisher",
+      "name": "Isla Fisher",
+      "year": 1976,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Isla Fisher",
+        "url": "https://fr.wikipedia.org/wiki/Isla_Fisher"
+      },
+      "image": null
+    },
+    {
+      "id": "lao-she",
+      "name": "Lao She",
+      "year": 1899,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Écrivain chinois.",
+      "source": {
+        "label": "Wikipédia : Lao She",
+        "url": "https://fr.wikipedia.org/wiki/Lao_She"
+      },
+      "image": null
+    },
+    {
+      "id": "horace-greeley",
+      "name": "Horace Greeley",
+      "year": 1811,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Abolitionniste, patron de presse et homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Horace Greeley",
+        "url": "https://fr.wikipedia.org/wiki/Horace_Greeley"
+      },
+      "image": null
+    },
+    {
+      "id": "spencer-fullerton-baird",
+      "name": "Spencer Fullerton Baird",
+      "year": 1823,
+      "country": "us",
+      "domain": "science",
+      "summary": "Naturaliste et conservateur de musée américain.",
+      "source": {
+        "label": "Wikipédia : Spencer Fullerton Baird",
+        "url": "https://fr.wikipedia.org/wiki/Spencer_Fullerton_Baird"
+      },
+      "image": null
+    },
+    {
+      "id": "cho-kyu-hyun",
+      "name": "Cho Kyu-hyun",
+      "year": 1988,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Cho Kyu-hyun",
+        "url": "https://fr.wikipedia.org/wiki/Cho_Kyu-hyun"
+      },
+      "image": null
+    },
+    {
+      "id": "kanna-hashimoto",
+      "name": "Kanna Hashimoto",
+      "year": 1999,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse et idole japonaise.",
+      "source": {
+        "label": "Wikipédia : Kanna Hashimoto",
+        "url": "https://fr.wikipedia.org/wiki/Kanna_Hashimoto"
+      },
+      "image": null
+    },
+    {
+      "id": "daniel-igali",
+      "name": "Daniel Igali",
+      "year": 1974,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Lutteur canadien.",
+      "source": {
+        "label": "Wikipédia : Daniel Igali",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Igali"
+      },
+      "image": null
+    },
+    {
+      "id": "felipe-munoz",
+      "name": "Felipe Muñoz",
+      "year": 1951,
+      "country": "mx",
+      "domain": "politique",
+      "summary": "Personnalité politique mexicaine.",
+      "source": {
+        "label": "Wikipédia : Felipe Muñoz",
+        "url": "https://fr.wikipedia.org/wiki/Felipe_Mu%C3%B1oz"
+      },
+      "image": null
+    }
+  ]
+}

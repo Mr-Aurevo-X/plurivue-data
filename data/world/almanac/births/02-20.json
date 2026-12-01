@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-20",
+  "people": [
+    {
+      "id": "rihanna",
+      "name": "Rihanna",
+      "year": 1988,
+      "country": "bb",
+      "domain": "culture",
+      "summary": "Chanteuse barbadienne.",
+      "source": {
+        "label": "Wikipédia : Rihanna",
+        "url": "https://fr.wikipedia.org/wiki/Rihanna"
+      },
+      "image": null
+    },
+    {
+      "id": "kurt-cobain",
+      "name": "Kurt Cobain",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien, chanteur et auteur-compositeur américain.",
+      "source": {
+        "label": "Wikipédia : Kurt Cobain",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_Cobain"
+      },
+      "image": null
+    },
+    {
+      "id": "gordon-brown",
+      "name": "Gordon Brown",
+      "year": 1951,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme d'État britannique.",
+      "source": {
+        "label": "Wikipédia : Gordon Brown",
+        "url": "https://fr.wikipedia.org/wiki/Gordon_Brown"
+      },
+      "image": null
+    },
+    {
+      "id": "ludwig-boltzmann",
+      "name": "Ludwig Boltzmann",
+      "year": 1844,
+      "country": "at",
+      "domain": "science",
+      "summary": "Physicien autrichien.",
+      "source": {
+        "label": "Wikipédia : Ludwig Boltzmann",
+        "url": "https://fr.wikipedia.org/wiki/Ludwig_Boltzmann"
+      },
+      "image": null
+    },
+    {
+      "id": "olivia-rodrigo",
+      "name": "Olivia Rodrigo",
+      "year": 2003,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Olivia Rodrigo",
+        "url": "https://fr.wikipedia.org/wiki/Olivia_Rodrigo"
+      },
+      "image": null
+    },
+    {
+      "id": "cindy-crawford",
+      "name": "Cindy Crawford",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Mannequin américaine.",
+      "source": {
+        "label": "Wikipédia : Cindy Crawford",
+        "url": "https://fr.wikipedia.org/wiki/Cindy_Crawford"
+      },
+      "image": null
+    },
+    {
+      "id": "ivana-trump",
+      "name": "Ivana Trump",
+      "year": 1949,
+      "country": "cz",
+      "domain": "macro",
+      "summary": "Personnalité mondaine et médiatique américaine d'origine tchèque.",
+      "source": {
+        "label": "Wikipédia : Ivana Trump",
+        "url": "https://fr.wikipedia.org/wiki/Ivana_Trump"
+      },
+      "image": null
+    },
+    {
+      "id": "mohammed-naguib",
+      "name": "Mohammed Naguib",
+      "year": 1901,
+      "country": "eg",
+      "domain": "politique",
+      "summary": "Président de la république d'Égypte de 1953 à 1954.",
+      "source": {
+        "label": "Wikipédia : Mohammed Naguib",
+        "url": "https://fr.wikipedia.org/wiki/Mohammed_Naguib"
+      },
+      "image": null
+    },
+    {
+      "id": "artur-boruc",
+      "name": "Artur Boruc",
+      "year": 1980,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Footballeur polonais.",
+      "source": {
+        "label": "Wikipédia : Artur Boruc",
+        "url": "https://fr.wikipedia.org/wiki/Artur_Boruc"
+      },
+      "image": null
+    },
+    {
+      "id": "ibrahim-ferrer",
+      "name": "Ibrahim Ferrer",
+      "year": 1927,
+      "country": "cu",
+      "domain": "culture",
+      "summary": "Chanteur de variétés cubaines, membre du groupe \"Los Jovens del son\" en 1940.",
+      "source": {
+        "label": "Wikipédia : Ibrahim Ferrer",
+        "url": "https://fr.wikipedia.org/wiki/Ibrahim_Ferrer"
+      },
+      "image": null
+    },
+    {
+      "id": "aleksandr-pavlovitch-aleksandrov",
+      "name": "Aleksandr Pavlovitch Aleksandrov",
+      "year": 1943,
+      "country": "su",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Aleksandr Pavlovitch Aleksandrov",
+        "url": "https://fr.wikipedia.org/wiki/Aleksandr_Pavlovitch_Aleksandrov"
+      },
+      "image": null
+    },
+    {
+      "id": "jennifer-o-neill",
+      "name": "Jennifer O'Neill",
+      "year": 1948,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer O'Neill",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_O'Neill"
+      },
+      "image": null
+    },
+    {
+      "id": "gaetan-dugas",
+      "name": "Gaëtan Dugas",
+      "year": 1953,
+      "country": "ca",
+      "domain": "societe",
+      "summary": "Agent de bord québécois, surnommé à tort patient zéro du sida aux États-Unis.",
+      "source": {
+        "label": "Wikipédia : Gaëtan Dugas",
+        "url": "https://fr.wikipedia.org/wiki/Ga%C3%ABtan_Dugas"
+      },
+      "image": null
+    },
+    {
+      "id": "vassili-tsibliev",
+      "name": "Vassili Tsibliev",
+      "year": 1954,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute russe.",
+      "source": {
+        "label": "Wikipédia : Vassili Tsibliev",
+        "url": "https://fr.wikipedia.org/wiki/Vassili_Tsibliev"
+      },
+      "image": null
+    },
+    {
+      "id": "majandra-delfino",
+      "name": "Majandra Delfino",
+      "year": 1981,
+      "country": "ve",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse, auteure-compositrice-interprète et mannequin américaine.",
+      "source": {
+        "label": "Wikipédia : Majandra Delfino",
+        "url": "https://fr.wikipedia.org/wiki/Majandra_Delfino"
+      },
+      "image": null
+    }
+  ]
+}

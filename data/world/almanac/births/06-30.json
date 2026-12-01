@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-30",
+  "people": [
+    {
+      "id": "mike-tyson",
+      "name": "Mike Tyson",
+      "year": 1966,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Boxeur et personnalité médiatique américaine.",
+      "source": {
+        "label": "Wikipédia : Mike Tyson",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Tyson"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-phelps",
+      "name": "Michael Phelps",
+      "year": 1985,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Nageur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Phelps",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Phelps"
+      },
+      "image": null
+    },
+    {
+      "id": "walter-ulbricht",
+      "name": "Walter Ulbricht",
+      "year": 1893,
+      "country": "dd",
+      "domain": "politique",
+      "summary": "Homme d'État est-allemand.",
+      "source": {
+        "label": "Wikipédia : Walter Ulbricht",
+        "url": "https://fr.wikipedia.org/wiki/Walter_Ulbricht"
+      },
+      "image": null
+    },
+    {
+      "id": "frederic-bastiat",
+      "name": "Frédéric Bastiat",
+      "year": 1801,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Économiste et homme politique libéral français.",
+      "source": {
+        "label": "Wikipédia : Frédéric Bastiat",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Bastiat"
+      },
+      "image": null
+    },
+    {
+      "id": "assia-djebar",
+      "name": "Assia Djebar",
+      "year": 1936,
+      "country": "dz",
+      "domain": "culture",
+      "summary": "Écrivaine, traductrice et réalisatrice franco-algérienne.",
+      "source": {
+        "label": "Wikipédia : Assia Djebar",
+        "url": "https://fr.wikipedia.org/wiki/Assia_Djebar"
+      },
+      "image": null
+    },
+    {
+      "id": "susan-hayward",
+      "name": "Susan Hayward",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Susan Hayward",
+        "url": "https://fr.wikipedia.org/wiki/Susan_Hayward"
+      },
+      "image": null
+    },
+    {
+      "id": "cheryl",
+      "name": "Cheryl",
+      "year": 1983,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse pop anglaise.",
+      "source": {
+        "label": "Wikipédia : Cheryl (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Cheryl_(chanteuse)"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-duhamel",
+      "name": "Georges Duhamel",
+      "year": 1884,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Médecin, poète et écrivain français.",
+      "source": {
+        "label": "Wikipédia : Georges Duhamel",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Duhamel"
+      },
+      "image": null
+    },
+    {
+      "id": "ralf-schumacher",
+      "name": "Ralf Schumacher",
+      "year": 1975,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Pilote automobile.",
+      "source": {
+        "label": "Wikipédia : Ralf Schumacher",
+        "url": "https://fr.wikipedia.org/wiki/Ralf_Schumacher"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandra-manley",
+      "name": "Alexandra Manley",
+      "year": 1964,
+      "country": "cn",
+      "domain": "societe",
+      "summary": "Comtesse de Frederiksborg.",
+      "source": {
+        "label": "Wikipédia : Alexandra Manley",
+        "url": "https://fr.wikipedia.org/wiki/Alexandra_Manley"
+      },
+      "image": null
+    },
+    {
+      "id": "juan-bosch",
+      "name": "Juan Bosch",
+      "year": 1909,
+      "country": "do",
+      "domain": "politique",
+      "summary": "Écrivain et homme politique dominicain.",
+      "source": {
+        "label": "Wikipédia : Juan Bosch (1909-2001)",
+        "url": "https://fr.wikipedia.org/wiki/Juan_Bosch_(1909-2001)"
+      },
+      "image": null
+    },
+    {
+      "id": "olha-bryzhina",
+      "name": "Olha Bryzhina",
+      "year": 1963,
+      "country": "su",
+      "domain": "sport",
+      "summary": "Sprinteuse soviétique.",
+      "source": {
+        "label": "Wikipédia : Olha Bryzhina",
+        "url": "https://fr.wikipedia.org/wiki/Olha_Bryzhina"
+      },
+      "image": null
+    },
+    {
+      "id": "alfonso-lopez-michelsen",
+      "name": "Alfonso López Michelsen",
+      "year": 1913,
+      "country": "co",
+      "domain": "politique",
+      "summary": "Juriste et homme d'État colombien.",
+      "source": {
+        "label": "Wikipédia : Alfonso López Michelsen",
+        "url": "https://fr.wikipedia.org/wiki/Alfonso_L%C3%B3pez_Michelsen"
+      },
+      "image": null
+    },
+    {
+      "id": "mongo-beti",
+      "name": "Mongo Beti",
+      "year": 1932,
+      "country": "cm",
+      "domain": "education",
+      "summary": "Écrivain et enseignant camerounais.",
+      "source": {
+        "label": "Wikipédia : Mongo Beti",
+        "url": "https://fr.wikipedia.org/wiki/Mongo_Beti"
+      },
+      "image": null
+    },
+    {
+      "id": "bbno",
+      "name": "Bbno$",
+      "year": 1995,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Rappeur et auteur-compositeur-interprète canadien.",
+      "source": {
+        "label": "Wikipédia : Bbno$",
+        "url": "https://fr.wikipedia.org/wiki/Bbno$"
+      },
+      "image": null
+    }
+  ]
+}

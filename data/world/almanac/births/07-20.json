@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "07-20",
+  "people": [
+    {
+      "id": "gregor-mendel",
+      "name": "Gregor Mendel",
+      "year": 1822,
+      "country": "cz",
+      "domain": "science",
+      "summary": "Moine, naturaliste et biologiste morave, fondateur des lois de l'hérédité.",
+      "source": {
+        "label": "Wikipédia : Gregor Mendel",
+        "url": "https://fr.wikipedia.org/wiki/Gregor_Mendel"
+      },
+      "image": null
+    },
+    {
+      "id": "gisele-bundchen",
+      "name": "Gisele Bündchen",
+      "year": 1980,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Mannequin brésilien.",
+      "source": {
+        "label": "Wikipédia : Gisele Bündchen",
+        "url": "https://fr.wikipedia.org/wiki/Gisele_B%C3%BCndchen"
+      },
+      "image": null
+    },
+    {
+      "id": "erik-axel-karlfeldt",
+      "name": "Erik Axel Karlfeldt",
+      "year": 1864,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Poète suédois.",
+      "source": {
+        "label": "Wikipédia : Erik Axel Karlfeldt",
+        "url": "https://fr.wikipedia.org/wiki/Erik_Axel_Karlfeldt"
+      },
+      "image": null
+    },
+    {
+      "id": "carlos-santana",
+      "name": "Carlos Santana",
+      "year": 1947,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Guitariste, compositeur et chanteur mexicano-américain.",
+      "source": {
+        "label": "Wikipédia : Carlos Santana",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Santana"
+      },
+      "image": null
+    },
+    {
+      "id": "natalie-wood",
+      "name": "Natalie Wood",
+      "year": 1938,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Natalie Wood",
+        "url": "https://fr.wikipedia.org/wiki/Natalie_Wood"
+      },
+      "image": null
+    },
+    {
+      "id": "cormac-mccarthy",
+      "name": "Cormac McCarthy",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Cormac McCarthy",
+        "url": "https://fr.wikipedia.org/wiki/Cormac_McCarthy"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-owen",
+      "name": "Richard Owen",
+      "year": 1804,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Paléontologue et biologiste anglais.",
+      "source": {
+        "label": "Wikipédia : Richard Owen",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Owen"
+      },
+      "image": null
+    },
+    {
+      "id": "ray-allen",
+      "name": "Ray Allen",
+      "year": 1975,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Ray Allen",
+        "url": "https://fr.wikipedia.org/wiki/Ray_Allen"
+      },
+      "image": null
+    },
+    {
+      "id": "wendie-renard",
+      "name": "Wendie Renard",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeuse française.",
+      "source": {
+        "label": "Wikipédia : Wendie Renard",
+        "url": "https://fr.wikipedia.org/wiki/Wendie_Renard"
+      },
+      "image": null
+    },
+    {
+      "id": "nam-june-paik",
+      "name": "Nam June Paik",
+      "year": 1932,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Artiste sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Nam June Paik",
+        "url": "https://fr.wikipedia.org/wiki/Nam_June_Paik"
+      },
+      "image": null
+    },
+    {
+      "id": "alycia-debnam-carey",
+      "name": "Alycia Debnam-Carey",
+      "year": 1993,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice et mannequin australienne.",
+      "source": {
+        "label": "Wikipédia : Alycia Debnam-Carey",
+        "url": "https://fr.wikipedia.org/wiki/Alycia_Debnam-Carey"
+      },
+      "image": null
+    },
+    {
+      "id": "pavel-datsiouk",
+      "name": "Pavel Datsiouk",
+      "year": 1978,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace russe.",
+      "source": {
+        "label": "Wikipédia : Pavel Datsiouk",
+        "url": "https://fr.wikipedia.org/wiki/Pavel_Datsiouk"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-liakhov",
+      "name": "Vladimir Liakhov",
+      "year": 1941,
+      "country": "su",
+      "domain": "science",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Vladimir Liakhov (cosmonaute)",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Liakhov_(cosmonaute)"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-yoshigoro-taguchi",
+      "name": "Paul Yoshigoro Taguchi",
+      "year": 1902,
+      "country": "jp",
+      "domain": "societe",
+      "summary": "Prélat catholique.",
+      "source": {
+        "label": "Wikipédia : Paul Yoshigoro Taguchi",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Yoshigoro_Taguchi"
+      },
+      "image": null
+    },
+    {
+      "id": "ian-ferguson",
+      "name": "Ian Ferguson",
+      "year": 1952,
+      "country": "nz",
+      "domain": "societe",
+      "summary": "Kayakiste néo-zélandais.",
+      "source": {
+        "label": "Wikipédia : Ian Ferguson (canoë-kayak)",
+        "url": "https://fr.wikipedia.org/wiki/Ian_Ferguson_(cano%C3%AB-kayak)"
+      },
+      "image": null
+    }
+  ]
+}

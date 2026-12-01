@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-04",
+  "people": [
+    {
+      "id": "rosa-parks",
+      "name": "Rosa Parks",
+      "year": 1913,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Militante afro-américaine du mouvement des droits civiques.",
+      "source": {
+        "label": "Wikipédia : Rosa Parks",
+        "url": "https://fr.wikipedia.org/wiki/Rosa_Parks"
+      },
+      "image": null
+    },
+    {
+      "id": "dan-quayle",
+      "name": "Dan Quayle",
+      "year": 1947,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme d'État américain.",
+      "source": {
+        "label": "Wikipédia : Dan Quayle",
+        "url": "https://fr.wikipedia.org/wiki/Dan_Quayle"
+      },
+      "image": null
+    },
+    {
+      "id": "ludwig-erhard",
+      "name": "Ludwig Erhard",
+      "year": 1897,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme d'État allemand.",
+      "source": {
+        "label": "Wikipédia : Ludwig Erhard",
+        "url": "https://fr.wikipedia.org/wiki/Ludwig_Erhard"
+      },
+      "image": null
+    },
+    {
+      "id": "conrad-bain",
+      "name": "Conrad Bain",
+      "year": 1923,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Conrad Bain",
+        "url": "https://fr.wikipedia.org/wiki/Conrad_Bain"
+      },
+      "image": null
+    },
+    {
+      "id": "friedrich-ebert",
+      "name": "Friedrich Ebert",
+      "year": 1871,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme d'État allemand.",
+      "source": {
+        "label": "Wikipédia : Friedrich Ebert",
+        "url": "https://fr.wikipedia.org/wiki/Friedrich_Ebert"
+      },
+      "image": null
+    },
+    {
+      "id": "betty-friedan",
+      "name": "Betty Friedan",
+      "year": 1921,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Essayiste et militante féministe américaine.",
+      "source": {
+        "label": "Wikipédia : Betty Friedan",
+        "url": "https://fr.wikipedia.org/wiki/Betty_Friedan"
+      },
+      "image": null
+    },
+    {
+      "id": "natalie-imbruglia",
+      "name": "Natalie Imbruglia",
+      "year": 1975,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice australo-britannique.",
+      "source": {
+        "label": "Wikipédia : Natalie Imbruglia",
+        "url": "https://fr.wikipedia.org/wiki/Natalie_Imbruglia"
+      },
+      "image": null
+    },
+    {
+      "id": "bozena-nemcova",
+      "name": "Božena Němcová",
+      "year": 1820,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Écrivaine tchèque.",
+      "source": {
+        "label": "Wikipédia : Božena Němcová",
+        "url": "https://fr.wikipedia.org/wiki/Bo%C5%BEena_N%C4%9Bmcov%C3%A1"
+      },
+      "image": null
+    },
+    {
+      "id": "ida-lupino",
+      "name": "Ida Lupino",
+      "year": 1918,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Ida Lupino",
+        "url": "https://fr.wikipedia.org/wiki/Ida_Lupino"
+      },
+      "image": null
+    },
+    {
+      "id": "lotfi-zadeh",
+      "name": "Lotfi Zadeh",
+      "year": 1921,
+      "country": "su",
+      "domain": "science",
+      "summary": "Mathématicien et ingénieur iranien.",
+      "source": {
+        "label": "Wikipédia : Lotfi Zadeh",
+        "url": "https://fr.wikipedia.org/wiki/Lotfi_Zadeh"
+      },
+      "image": null
+    },
+    {
+      "id": "belisario-betancur-cuartas",
+      "name": "Belisario Betancur Cuartas",
+      "year": 1923,
+      "country": "co",
+      "domain": "politique",
+      "summary": "Homme d'État colombien.",
+      "source": {
+        "label": "Wikipédia : Belisario Betancur Cuartas",
+        "url": "https://fr.wikipedia.org/wiki/Belisario_Betancur_Cuartas"
+      },
+      "image": null
+    },
+    {
+      "id": "nairo-quintana",
+      "name": "Nairo Quintana",
+      "year": 1990,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Coureur cycliste colombien.",
+      "source": {
+        "label": "Wikipédia : Nairo Quintana",
+        "url": "https://fr.wikipedia.org/wiki/Nairo_Quintana"
+      },
+      "image": null
+    },
+    {
+      "id": "viatcheslav-ekimov",
+      "name": "Viatcheslav Ekimov",
+      "year": 1966,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Coureur cycliste russe puis directeur sportif.",
+      "source": {
+        "label": "Wikipédia : Viatcheslav Ekimov",
+        "url": "https://fr.wikipedia.org/wiki/Viatcheslav_Ekimov"
+      },
+      "image": null
+    },
+    {
+      "id": "bhimsen-joshi",
+      "name": "Bhimsen Joshi",
+      "year": 1922,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Chanteur indien.",
+      "source": {
+        "label": "Wikipédia : Bhimsen Joshi",
+        "url": "https://fr.wikipedia.org/wiki/Bhimsen_Joshi"
+      },
+      "image": null
+    },
+    {
+      "id": "john-devitt",
+      "name": "John Devitt",
+      "year": 1937,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Nageur australien.",
+      "source": {
+        "label": "Wikipédia : John Devitt",
+        "url": "https://fr.wikipedia.org/wiki/John_Devitt"
+      },
+      "image": null
+    }
+  ]
+}

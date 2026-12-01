@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "07-30",
+  "people": [
+    {
+      "id": "henry-ford",
+      "name": "Henry Ford",
+      "year": 1863,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Entrepreneur américain fondateur du constructeur automobile Ford.",
+      "source": {
+        "label": "Wikipédia : Henry Ford",
+        "url": "https://fr.wikipedia.org/wiki/Henry_Ford"
+      },
+      "image": null
+    },
+    {
+      "id": "arnold-schwarzenegger",
+      "name": "Arnold Schwarzenegger",
+      "year": 1947,
+      "country": "at",
+      "domain": "politique",
+      "summary": "Acteur, culturiste et homme politique autrichien naturalisé américain.",
+      "source": {
+        "label": "Wikipédia : Arnold Schwarzenegger",
+        "url": "https://fr.wikipedia.org/wiki/Arnold_Schwarzenegger"
+      },
+      "image": null
+    },
+    {
+      "id": "emily-bronte",
+      "name": "Emily Brontë",
+      "year": 1818,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivaine britannique.",
+      "source": {
+        "label": "Wikipédia : Emily Brontë",
+        "url": "https://fr.wikipedia.org/wiki/Emily_Bront%C3%AB"
+      },
+      "image": null
+    },
+    {
+      "id": "hilary-swank",
+      "name": "Hilary Swank",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Hilary Swank",
+        "url": "https://fr.wikipedia.org/wiki/Hilary_Swank"
+      },
+      "image": null
+    },
+    {
+      "id": "lisa-kudrow",
+      "name": "Lisa Kudrow",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, productrice et scénariste américaine.",
+      "source": {
+        "label": "Wikipédia : Lisa Kudrow",
+        "url": "https://fr.wikipedia.org/wiki/Lisa_Kudrow"
+      },
+      "image": null
+    },
+    {
+      "id": "kate-bush",
+      "name": "Kate Bush",
+      "year": 1958,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse, pianiste et compositrice anglaise.",
+      "source": {
+        "label": "Wikipédia : Kate Bush",
+        "url": "https://fr.wikipedia.org/wiki/Kate_Bush"
+      },
+      "image": null
+    },
+    {
+      "id": "jurgen-klinsmann",
+      "name": "Jürgen Klinsmann",
+      "year": 1964,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur allemand.",
+      "source": {
+        "label": "Wikipédia : Jürgen Klinsmann",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%BCrgen_Klinsmann"
+      },
+      "image": null
+    },
+    {
+      "id": "simon-baker",
+      "name": "Simon Baker",
+      "year": 1969,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Simon Baker",
+        "url": "https://fr.wikipedia.org/wiki/Simon_Baker"
+      },
+      "image": null
+    },
+    {
+      "id": "yvonne-strahovski",
+      "name": "Yvonne Strahovski",
+      "year": 1982,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Yvonne Strahovski",
+        "url": "https://fr.wikipedia.org/wiki/Yvonne_Strahovski"
+      },
+      "image": null
+    },
+    {
+      "id": "vladimir-dejourov",
+      "name": "Vladimir Dejourov",
+      "year": 1962,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute russe.",
+      "source": {
+        "label": "Wikipédia : Vladimir Dejourov",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Dejourov"
+      },
+      "image": null
+    },
+    {
+      "id": "vyacheslav-ivanov",
+      "name": "Vyacheslav Ivanov",
+      "year": 1938,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Rameur soviétique.",
+      "source": {
+        "label": "Wikipédia : Vyacheslav Ivanov (aviron)",
+        "url": "https://fr.wikipedia.org/wiki/Vyacheslav_Ivanov_(aviron)"
+      },
+      "image": null
+    },
+    {
+      "id": "sota-kawasaki",
+      "name": "Sota Kawasaki",
+      "year": 2001,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Sota Kawasaki",
+        "url": "https://fr.wikipedia.org/wiki/Sota_Kawasaki"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "08-05",
+  "people": [
+    {
+      "id": "neil-armstrong",
+      "name": "Neil Armstrong",
+      "year": 1930,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain, premier homme ayant marché sur la Lune.",
+      "source": {
+        "label": "Wikipédia : Neil Armstrong",
+        "url": "https://fr.wikipedia.org/wiki/Neil_Armstrong"
+      },
+      "image": null
+    },
+    {
+      "id": "guy-de-maupassant",
+      "name": "Guy de Maupassant",
+      "year": 1850,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Écrivain et journaliste littéraire français.",
+      "source": {
+        "label": "Wikipédia : Guy de Maupassant",
+        "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant"
+      },
+      "image": null
+    },
+    {
+      "id": "marine-le-pen",
+      "name": "Marine Le Pen",
+      "year": 1968,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Marine Le Pen",
+        "url": "https://fr.wikipedia.org/wiki/Marine_Le_Pen"
+      },
+      "image": null
+    },
+    {
+      "id": "niels-henrik-abel",
+      "name": "Niels Henrik Abel",
+      "year": 1802,
+      "country": "no",
+      "domain": "science",
+      "summary": "Mathématicien norvégien.",
+      "source": {
+        "label": "Wikipédia : Niels Henrik Abel",
+        "url": "https://fr.wikipedia.org/wiki/Niels_Henrik_Abel"
+      },
+      "image": null
+    },
+    {
+      "id": "john-huston",
+      "name": "John Huston",
+      "year": 1906,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur et acteur américain, XXe siècle.",
+      "source": {
+        "label": "Wikipédia : John Huston",
+        "url": "https://fr.wikipedia.org/wiki/John_Huston"
+      },
+      "image": null
+    },
+    {
+      "id": "salomon-kalou",
+      "name": "Salomon Kalou",
+      "year": 1985,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Salomon Kalou",
+        "url": "https://fr.wikipedia.org/wiki/Salomon_Kalou"
+      },
+      "image": null
+    },
+    {
+      "id": "helene-fischer",
+      "name": "Helene Fischer",
+      "year": 1984,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Chanteuse allemande.",
+      "source": {
+        "label": "Wikipédia : Helene Fischer",
+        "url": "https://fr.wikipedia.org/wiki/Helene_Fischer"
+      },
+      "image": null
+    },
+    {
+      "id": "loni-anderson",
+      "name": "Loni Anderson",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Loni Anderson",
+        "url": "https://fr.wikipedia.org/wiki/Loni_Anderson"
+      },
+      "image": null
+    },
+    {
+      "id": "esteban-gutierrez",
+      "name": "Esteban Gutiérrez",
+      "year": 1991,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Pilote automobile mexicain.",
+      "source": {
+        "label": "Wikipédia : Esteban Gutiérrez",
+        "url": "https://fr.wikipedia.org/wiki/Esteban_Guti%C3%A9rrez"
+      },
+      "image": null
+    },
+    {
+      "id": "manuel-pinto-da-costa",
+      "name": "Manuel Pinto da Costa",
+      "year": 1937,
+      "country": "st",
+      "domain": "politique",
+      "summary": "Homme politique santoméen.",
+      "source": {
+        "label": "Wikipédia : Manuel Pinto da Costa",
+        "url": "https://fr.wikipedia.org/wiki/Manuel_Pinto_da_Costa"
+      },
+      "image": null
+    },
+    {
+      "id": "polycarp-pengo",
+      "name": "Polycarp Pengo",
+      "year": 1944,
+      "country": "tz",
+      "domain": "societe",
+      "summary": "Prélat catholique tanzanien.",
+      "source": {
+        "label": "Wikipédia : Polycarp Pengo",
+        "url": "https://fr.wikipedia.org/wiki/Polycarp_Pengo"
+      },
+      "image": null
+    },
+    {
+      "id": "wi-ha-joon",
+      "name": "Wi Ha-joon",
+      "year": 1991,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Wi Ha-joon",
+        "url": "https://fr.wikipedia.org/wiki/Wi_Ha-joon"
+      },
+      "image": null
+    },
+    {
+      "id": "tom-thomson",
+      "name": "Tom Thomson",
+      "year": 1877,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Artiste canadien.",
+      "source": {
+        "label": "Wikipédia : Tom Thomson",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Thomson"
+      },
+      "image": null
+    },
+    {
+      "id": "alexei-popyrin",
+      "name": "Alexei Popyrin",
+      "year": 1999,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de tennis australien.",
+      "source": {
+        "label": "Wikipédia : Alexei Popyrin",
+        "url": "https://fr.wikipedia.org/wiki/Alexei_Popyrin"
+      },
+      "image": null
+    },
+    {
+      "id": "erik-guay",
+      "name": "Erik Guay",
+      "year": 1981,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Skieur alpin canadien.",
+      "source": {
+        "label": "Wikipédia : Erik Guay",
+        "url": "https://fr.wikipedia.org/wiki/Erik_Guay"
+      },
+      "image": null
+    }
+  ]
+}

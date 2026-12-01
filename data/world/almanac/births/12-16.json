@@ -1,0 +1,149 @@
+{
+  "schema_version": "1",
+  "month_day": "12-16",
+  "people": [
+    {
+      "id": "jane-austen",
+      "name": "Jane Austen",
+      "year": 1775,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Romancière et femme de lettres anglaise.",
+      "source": {
+        "label": "Wikipédia : Jane Austen",
+        "url": "https://fr.wikipedia.org/wiki/Jane_Austen"
+      },
+      "image": null
+    },
+    {
+      "id": "margaret-mead",
+      "name": "Margaret Mead",
+      "year": 1901,
+      "country": "us",
+      "domain": "science",
+      "summary": "Anthropologue américaine.",
+      "source": {
+        "label": "Wikipédia : Margaret Mead",
+        "url": "https://fr.wikipedia.org/wiki/Margaret_Mead"
+      },
+      "image": null
+    },
+    {
+      "id": "leopold-ier",
+      "name": "Léopold Ier",
+      "year": 1790,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Prince allemand devenu le premier roi des Belges.",
+      "source": {
+        "label": "Wikipédia : Léopold Ier (roi des Belges)",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_Ier_(roi_des_Belges)"
+      },
+      "image": null
+    },
+    {
+      "id": "liv-ullmann",
+      "name": "Liv Ullmann",
+      "year": 1938,
+      "country": "no",
+      "domain": "culture",
+      "summary": "Actrice, réalisatrice et scénariste norvégienne.",
+      "source": {
+        "label": "Wikipédia : Liv Ullmann",
+        "url": "https://fr.wikipedia.org/wiki/Liv_Ullmann"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-ier",
+      "name": "Alexandre Ier",
+      "year": 1888,
+      "country": "me",
+      "domain": "politique",
+      "summary": "Roi de Yougoslavie, de 1921 à 1934.",
+      "source": {
+        "label": "Wikipédia : Alexandre Ier (roi de Yougoslavie)",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Ier_(roi_de_Yougoslavie)"
+      },
+      "image": null
+    },
+    {
+      "id": "miranda-otto",
+      "name": "Miranda Otto",
+      "year": 1967,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Miranda Otto",
+        "url": "https://fr.wikipedia.org/wiki/Miranda_Otto"
+      },
+      "image": null
+    },
+    {
+      "id": "benjamin-bratt",
+      "name": "Benjamin Bratt",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Benjamin Bratt",
+        "url": "https://fr.wikipedia.org/wiki/Benjamin_Bratt"
+      },
+      "image": null
+    },
+    {
+      "id": "donovan-bailey",
+      "name": "Donovan Bailey",
+      "year": 1967,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Sprinteur canadien, médaillé olympique.",
+      "source": {
+        "label": "Wikipédia : Donovan Bailey",
+        "url": "https://fr.wikipedia.org/wiki/Donovan_Bailey"
+      },
+      "image": null
+    },
+    {
+      "id": "gueorgui-sviridov",
+      "name": "Gueorgui Sviridov",
+      "year": 1915,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Compositeur russe.",
+      "source": {
+        "label": "Wikipédia : Gueorgui Sviridov",
+        "url": "https://fr.wikipedia.org/wiki/Gueorgui_Sviridov"
+      },
+      "image": null
+    },
+    {
+      "id": "grace-alele-williams",
+      "name": "Grace Alele-Williams",
+      "year": 1932,
+      "country": "ng",
+      "domain": "science",
+      "summary": "Mathématicienne nigériane.",
+      "source": {
+        "label": "Wikipédia : Grace Alele-Williams",
+        "url": "https://fr.wikipedia.org/wiki/Grace_Alele-Williams"
+      },
+      "image": null
+    },
+    {
+      "id": "nicole-haislett",
+      "name": "Nicole Haislett",
+      "year": 1972,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Nageuse américaine.",
+      "source": {
+        "label": "Wikipédia : Nicole Haislett",
+        "url": "https://fr.wikipedia.org/wiki/Nicole_Haislett"
+      },
+      "image": null
+    }
+  ]
+}

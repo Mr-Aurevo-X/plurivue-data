@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "06-04",
+  "people": [
+    {
+      "id": "angelina-jolie",
+      "name": "Angelina Jolie",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, réalisatrice, scénariste, productrice, écrivaine et mannequin américaine.",
+      "source": {
+        "label": "Wikipédia : Angelina Jolie",
+        "url": "https://fr.wikipedia.org/wiki/Angelina_Jolie"
+      },
+      "image": null
+    },
+    {
+      "id": "lukas-podolski",
+      "name": "Lukas Podolski",
+      "year": 1985,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Lukas Podolski",
+        "url": "https://fr.wikipedia.org/wiki/Lukas_Podolski"
+      },
+      "image": null
+    },
+    {
+      "id": "joseph-kabila",
+      "name": "Joseph Kabila",
+      "year": 1971,
+      "country": "cd",
+      "domain": "politique",
+      "summary": "Homme d'État congolais.",
+      "source": {
+        "label": "Wikipédia : Joseph Kabila",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Kabila"
+      },
+      "image": null
+    },
+    {
+      "id": "rosalind-russell",
+      "name": "Rosalind Russell",
+      "year": 1907,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Rosalind Russell",
+        "url": "https://fr.wikipedia.org/wiki/Rosalind_Russell"
+      },
+      "image": null
+    },
+    {
+      "id": "bar-refaeli",
+      "name": "Bar Refaeli",
+      "year": 1985,
+      "country": "il",
+      "domain": "culture",
+      "summary": "Mannequin israélien.",
+      "source": {
+        "label": "Wikipédia : Bar Refaeli",
+        "url": "https://fr.wikipedia.org/wiki/Bar_Refaeli"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-furchgott",
+      "name": "Robert Furchgott",
+      "year": 1916,
+      "country": "us",
+      "domain": "sante",
+      "summary": "Biochimiste et pharmacologue américain.",
+      "source": {
+        "label": "Wikipédia : Robert Furchgott",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Furchgott"
+      },
+      "image": null
+    },
+    {
+      "id": "modibo-keita",
+      "name": "Modibo Keïta",
+      "year": 1915,
+      "country": "ml",
+      "domain": "politique",
+      "summary": "Homme d'État malien.",
+      "source": {
+        "label": "Wikipédia : Modibo Keïta (1915-1977)",
+        "url": "https://fr.wikipedia.org/wiki/Modibo_Ke%C3%AFta_(1915-1977)"
+      },
+      "image": null
+    },
+    {
+      "id": "maria-bakalova",
+      "name": "Maria Bakalova",
+      "year": 1996,
+      "country": "bg",
+      "domain": "culture",
+      "summary": "Actrice bulgare.",
+      "source": {
+        "label": "Wikipédia : Maria Bakalova",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Bakalova"
+      },
+      "image": null
+    },
+    {
+      "id": "izabella-scorupco",
+      "name": "Izabella Scorupco",
+      "year": 1970,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Actrice suédoise.",
+      "source": {
+        "label": "Wikipédia : Izabella Scorupco",
+        "url": "https://fr.wikipedia.org/wiki/Izabella_Scorupco"
+      },
+      "image": null
+    },
+    {
+      "id": "emmanuel-eboue",
+      "name": "Emmanuel Eboué",
+      "year": 1983,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Emmanuel Eboué",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuel_Ebou%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "godfried-danneels",
+      "name": "Godfried Danneels",
+      "year": 1933,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Cardinal de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Godfried Danneels",
+        "url": "https://fr.wikipedia.org/wiki/Godfried_Danneels"
+      },
+      "image": null
+    },
+    {
+      "id": "romaric",
+      "name": "Romaric",
+      "year": 1983,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Romaric (football)",
+        "url": "https://fr.wikipedia.org/wiki/Romaric_(football)"
+      },
+      "image": null
+    },
+    {
+      "id": "ievgueni-mravinski",
+      "name": "Ievgueni Mravinski",
+      "year": 1903,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Compositeur et chef d'orchestre soviétique et russe.",
+      "source": {
+        "label": "Wikipédia : Ievgueni Mravinski",
+        "url": "https://fr.wikipedia.org/wiki/Ievgueni_Mravinski"
+      },
+      "image": null
+    },
+    {
+      "id": "viktor-tikhonov",
+      "name": "Viktor Tikhonov",
+      "year": 1930,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de hockey sur glace soviétique.",
+      "source": {
+        "label": "Wikipédia : Viktor Tikhonov (hockey sur glace, 1930)",
+        "url": "https://fr.wikipedia.org/wiki/Viktor_Tikhonov_(hockey_sur_glace,_1930)"
+      },
+      "image": null
+    },
+    {
+      "id": "michael-doohan",
+      "name": "Michael Doohan",
+      "year": 1965,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Pilote de vitesse moto australien.",
+      "source": {
+        "label": "Wikipédia : Michael Doohan",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Doohan"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "08-21",
+  "people": [
+    {
+      "id": "usain-bolt",
+      "name": "Usain Bolt",
+      "year": 1986,
+      "country": "jm",
+      "domain": "sport",
+      "summary": "Athlète jamaïcain spécialiste des épreuves de sprint.",
+      "source": {
+        "label": "Wikipédia : Usain Bolt",
+        "url": "https://fr.wikipedia.org/wiki/Usain_Bolt"
+      },
+      "image": null
+    },
+    {
+      "id": "robert-lewandowski",
+      "name": "Robert Lewandowski",
+      "year": 1988,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Footballeur polonais.",
+      "source": {
+        "label": "Wikipédia : Robert Lewandowski",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Lewandowski"
+      },
+      "image": null
+    },
+    {
+      "id": "mohammed-vi",
+      "name": "Mohammed VI",
+      "year": 1963,
+      "country": "ma",
+      "domain": "politique",
+      "summary": "Roi du Maroc depuis 1999.",
+      "source": {
+        "label": "Wikipédia : Mohammed VI",
+        "url": "https://fr.wikipedia.org/wiki/Mohammed_VI"
+      },
+      "image": null
+    },
+    {
+      "id": "sergey-brin",
+      "name": "Sergey Brin",
+      "year": 1973,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Entrepreneur américain d'origine russe.",
+      "source": {
+        "label": "Wikipédia : Sergey Brin",
+        "url": "https://fr.wikipedia.org/wiki/Sergey_Brin"
+      },
+      "image": null
+    },
+    {
+      "id": "guillaume-iv",
+      "name": "Guillaume IV",
+      "year": 1765,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Roi du Royaume-Uni et de Hanovre de 1830 à 1837.",
+      "source": {
+        "label": "Wikipédia : Guillaume IV (roi du Royaume-Uni)",
+        "url": "https://fr.wikipedia.org/wiki/Guillaume_IV_(roi_du_Royaume-Uni)"
+      },
+      "image": null
+    },
+    {
+      "id": "hayden-panettiere",
+      "name": "Hayden Panettiere",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Hayden Panettiere",
+        "url": "https://fr.wikipedia.org/wiki/Hayden_Panettiere"
+      },
+      "image": null
+    },
+    {
+      "id": "alizee",
+      "name": "Alizée",
+      "year": 1984,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse et danseuse française.",
+      "source": {
+        "label": "Wikipédia : Alizée",
+        "url": "https://fr.wikipedia.org/wiki/Aliz%C3%A9e"
+      },
+      "image": null
+    },
+    {
+      "id": "carrie-anne-moss",
+      "name": "Carrie-Anne Moss",
+      "year": 1967,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Carrie-Anne Moss",
+        "url": "https://fr.wikipedia.org/wiki/Carrie-Anne_Moss"
+      },
+      "image": null
+    },
+    {
+      "id": "festus-mogae",
+      "name": "Festus Mogae",
+      "year": 1939,
+      "country": "bw",
+      "domain": "politique",
+      "summary": "Homme d'État botswanais.",
+      "source": {
+        "label": "Wikipédia : Festus Mogae",
+        "url": "https://fr.wikipedia.org/wiki/Festus_Mogae"
+      },
+      "image": null
+    },
+    {
+      "id": "kim-cattrall",
+      "name": "Kim Cattrall",
+      "year": 1956,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice canado-britannico-américaine.",
+      "source": {
+        "label": "Wikipédia : Kim Cattrall",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Cattrall"
+      },
+      "image": null
+    },
+    {
+      "id": "peter-weir",
+      "name": "Peter Weir",
+      "year": 1944,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Réalisateur australien.",
+      "source": {
+        "label": "Wikipédia : Peter Weir",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Weir"
+      },
+      "image": null
+    },
+    {
+      "id": "liezel-huber",
+      "name": "Liezel Huber",
+      "year": 1976,
+      "country": "za",
+      "domain": "sport",
+      "summary": "Joueuse de tennis américaine.",
+      "source": {
+        "label": "Wikipédia : Liezel Huber",
+        "url": "https://fr.wikipedia.org/wiki/Liezel_Huber"
+      },
+      "image": null
+    },
+    {
+      "id": "emiliano-mercado-del-toro",
+      "name": "Emiliano Mercado del Toro",
+      "year": 1891,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Vétéran de la Première Guerre Mondiale.",
+      "source": {
+        "label": "Wikipédia : Emiliano Mercado del Toro",
+        "url": "https://fr.wikipedia.org/wiki/Emiliano_Mercado_del_Toro"
+      },
+      "image": null
+    },
+    {
+      "id": "youssef-amyn",
+      "name": "Youssef Amyn",
+      "year": 2003,
+      "country": "iq",
+      "domain": "sport",
+      "summary": "Footballeur irakien.",
+      "source": {
+        "label": "Wikipédia : Youssef Amyn",
+        "url": "https://fr.wikipedia.org/wiki/Youssef_Amyn"
+      },
+      "image": null
+    }
+  ]
+}

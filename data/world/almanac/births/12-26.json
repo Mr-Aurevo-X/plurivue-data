@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "12-26",
+  "people": [
+    {
+      "id": "mao-zedong",
+      "name": "Mao Zedong",
+      "year": 1893,
+      "country": "cn",
+      "domain": "politique",
+      "summary": "Homme d'État chinois et fondateur de la république populaire de Chine.",
+      "source": {
+        "label": "Wikipédia : Mao Zedong",
+        "url": "https://fr.wikipedia.org/wiki/Mao_Zedong"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-babbage",
+      "name": "Charles Babbage",
+      "year": 1791,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Mathématicien britannique.",
+      "source": {
+        "label": "Wikipédia : Charles Babbage",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Babbage"
+      },
+      "image": null
+    },
+    {
+      "id": "henry-miller",
+      "name": "Henry Miller",
+      "year": 1891,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Henry Miller",
+        "url": "https://fr.wikipedia.org/wiki/Henry_Miller"
+      },
+      "image": null
+    },
+    {
+      "id": "jared-leto",
+      "name": "Jared Leto",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Jared Leto",
+        "url": "https://fr.wikipedia.org/wiki/Jared_Leto"
+      },
+      "image": null
+    },
+    {
+      "id": "hugo-lloris",
+      "name": "Hugo Lloris",
+      "year": 1986,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Hugo Lloris",
+        "url": "https://fr.wikipedia.org/wiki/Hugo_Lloris"
+      },
+      "image": null
+    },
+    {
+      "id": "jose-ramos-horta",
+      "name": "José Ramos-Horta",
+      "year": 1949,
+      "country": "tl",
+      "domain": "politique",
+      "summary": "Homme d'État est-timorais.",
+      "source": {
+        "label": "Wikipédia : José Ramos-Horta",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Ramos-Horta"
+      },
+      "image": null
+    },
+    {
+      "id": "jo-jeong-seok",
+      "name": "Jo Jeong-seok",
+      "year": 1980,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Jo Jeong-seok",
+        "url": "https://fr.wikipedia.org/wiki/Jo_Jeong-seok"
+      },
+      "image": null
+    },
+    {
+      "id": "sofiane-feghouli",
+      "name": "Sofiane Feghouli",
+      "year": 1989,
+      "country": "dz",
+      "domain": "sport",
+      "summary": "Footballeur algérien et français.",
+      "source": {
+        "label": "Wikipédia : Sofiane Feghouli",
+        "url": "https://fr.wikipedia.org/wiki/Sofiane_Feghouli"
+      },
+      "image": null
+    },
+    {
+      "id": "john-horton-conway",
+      "name": "John Horton Conway",
+      "year": 1937,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Mathématicien britannique.",
+      "source": {
+        "label": "Wikipédia : John Horton Conway",
+        "url": "https://fr.wikipedia.org/wiki/John_Horton_Conway"
+      },
+      "image": null
+    },
+    {
+      "id": "richard-widmark",
+      "name": "Richard Widmark",
+      "year": 1914,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain du XXe siècle.",
+      "source": {
+        "label": "Wikipédia : Richard Widmark",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Widmark"
+      },
+      "image": null
+    },
+    {
+      "id": "marcelo-rios",
+      "name": "Marcelo Ríos",
+      "year": 1975,
+      "country": "cl",
+      "domain": "sport",
+      "summary": "Joueur de tennis chilien.",
+      "source": {
+        "label": "Wikipédia : Marcelo Ríos",
+        "url": "https://fr.wikipedia.org/wiki/Marcelo_R%C3%ADos"
+      },
+      "image": null
+    },
+    {
+      "id": "julie-clary",
+      "name": "Julie Clary",
+      "year": 1771,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Reine consort de Naples et d'Espagne.",
+      "source": {
+        "label": "Wikipédia : Julie Clary",
+        "url": "https://fr.wikipedia.org/wiki/Julie_Clary"
+      },
+      "image": null
+    },
+    {
+      "id": "alexandre-ankvab",
+      "name": "Alexandre Ankvab",
+      "year": 1952,
+      "country": "ge",
+      "domain": "politique",
+      "summary": "Homme politique abkhaze.",
+      "source": {
+        "label": "Wikipédia : Alexandre Ankvab",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Ankvab"
+      },
+      "image": null
+    },
+    {
+      "id": "fred-schepisi",
+      "name": "Fred Schepisi",
+      "year": 1939,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Réalisateur australien.",
+      "source": {
+        "label": "Wikipédia : Fred Schepisi",
+        "url": "https://fr.wikipedia.org/wiki/Fred_Schepisi"
+      },
+      "image": null
+    },
+    {
+      "id": "abdoulrazak-issoufou-alfaga",
+      "name": "Abdoulrazak Issoufou Alfaga",
+      "year": 1994,
+      "country": "ne",
+      "domain": "societe",
+      "summary": "Taekwondoïste nigérien.",
+      "source": {
+        "label": "Wikipédia : Abdoulrazak Issoufou Alfaga",
+        "url": "https://fr.wikipedia.org/wiki/Abdoulrazak_Issoufou_Alfaga"
+      },
+      "image": null
+    }
+  ]
+}

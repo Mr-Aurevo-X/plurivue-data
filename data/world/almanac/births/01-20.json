@@ -1,0 +1,188 @@
+{
+  "schema_version": "1",
+  "month_day": "01-20",
+  "people": [
+    {
+      "id": "federico-fellini",
+      "name": "Federico Fellini",
+      "year": 1920,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Cinéaste italien.",
+      "source": {
+        "label": "Wikipédia : Federico Fellini",
+        "url": "https://fr.wikipedia.org/wiki/Federico_Fellini"
+      },
+      "image": null
+    },
+    {
+      "id": "david-lynch",
+      "name": "David Lynch",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Cinéaste, photographe, musicien et peintre américain.",
+      "source": {
+        "label": "Wikipédia : David Lynch",
+        "url": "https://fr.wikipedia.org/wiki/David_Lynch"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-iii",
+      "name": "Charles III",
+      "year": 1716,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Roi de l'Espagne et des Indes de 1759 à 1788.",
+      "source": {
+        "label": "Wikipédia : Charles III (roi d'Espagne)",
+        "url": "https://fr.wikipedia.org/wiki/Charles_III_(roi_d'Espagne)"
+      },
+      "image": null
+    },
+    {
+      "id": "patricia-neal",
+      "name": "Patricia Neal",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Patricia Neal",
+        "url": "https://fr.wikipedia.org/wiki/Patricia_Neal"
+      },
+      "image": null
+    },
+    {
+      "id": "goran-persson",
+      "name": "Göran Persson",
+      "year": 1949,
+      "country": "se",
+      "domain": "politique",
+      "summary": "Homme d'État suédois.",
+      "source": {
+        "label": "Wikipédia : Göran Persson",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%B6ran_Persson"
+      },
+      "image": null
+    },
+    {
+      "id": "omar-sy",
+      "name": "Omar Sy",
+      "year": 1978,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur, producteur de cinéma, scénariste et humoriste français.",
+      "source": {
+        "label": "Wikipédia : Omar Sy",
+        "url": "https://fr.wikipedia.org/wiki/Omar_Sy"
+      },
+      "image": null
+    },
+    {
+      "id": "george-burns",
+      "name": "George Burns",
+      "year": 1896,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : George Burns",
+        "url": "https://fr.wikipedia.org/wiki/George_Burns"
+      },
+      "image": null
+    },
+    {
+      "id": "ghulam-ishaq-khan",
+      "name": "Ghulam Ishaq Khan",
+      "year": 1915,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Homme d'État pakistanais.",
+      "source": {
+        "label": "Wikipédia : Ghulam Ishaq Khan",
+        "url": "https://fr.wikipedia.org/wiki/Ghulam_Ishaq_Khan"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-webo",
+      "name": "Pierre Webó",
+      "year": 1982,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur camerounais.",
+      "source": {
+        "label": "Wikipédia : Pierre Webó",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Web%C3%B3"
+      },
+      "image": null
+    },
+    {
+      "id": "mahamane-ousmane",
+      "name": "Mahamane Ousmane",
+      "year": 1950,
+      "country": "ne",
+      "domain": "politique",
+      "summary": "Homme d'État nigérien.",
+      "source": {
+        "label": "Wikipédia : Mahamane Ousmane",
+        "url": "https://fr.wikipedia.org/wiki/Mahamane_Ousmane"
+      },
+      "image": null
+    },
+    {
+      "id": "selemon-barega",
+      "name": "Selemon Barega",
+      "year": 2000,
+      "country": "et",
+      "domain": "sport",
+      "summary": "Athlète éthiopien.",
+      "source": {
+        "label": "Wikipédia : Selemon Barega",
+        "url": "https://fr.wikipedia.org/wiki/Selemon_Barega"
+      },
+      "image": null
+    },
+    {
+      "id": "huseyin-ozkan",
+      "name": "Hüseyin Özkan",
+      "year": 1972,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Judoka turc.",
+      "source": {
+        "label": "Wikipédia : Hüseyin Özkan",
+        "url": "https://fr.wikipedia.org/wiki/H%C3%BCseyin_%C3%96zkan"
+      },
+      "image": null
+    },
+    {
+      "id": "norberto-fontana",
+      "name": "Norberto Fontana",
+      "year": 1975,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Pilote automobile.",
+      "source": {
+        "label": "Wikipédia : Norberto Fontana",
+        "url": "https://fr.wikipedia.org/wiki/Norberto_Fontana"
+      },
+      "image": null
+    },
+    {
+      "id": "isao-okano",
+      "name": "Isao Okano",
+      "year": 1944,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Judoka japonais.",
+      "source": {
+        "label": "Wikipédia : Isao Okano",
+        "url": "https://fr.wikipedia.org/wiki/Isao_Okano"
+      },
+      "image": null
+    }
+  ]
+}

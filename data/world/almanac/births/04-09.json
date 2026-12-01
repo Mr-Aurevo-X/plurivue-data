@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "04-09",
+  "people": [
+    {
+      "id": "charles-baudelaire",
+      "name": "Charles Baudelaire",
+      "year": 1821,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Poète français.",
+      "source": {
+        "label": "Wikipédia : Charles Baudelaire",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Baudelaire"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-paul-belmondo",
+      "name": "Jean-Paul Belmondo",
+      "year": 1933,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur, producteur et cascadeur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Paul Belmondo",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Belmondo"
+      },
+      "image": null
+    },
+    {
+      "id": "kristen-stewart",
+      "name": "Kristen Stewart",
+      "year": 1990,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kristen Stewart",
+        "url": "https://fr.wikipedia.org/wiki/Kristen_Stewart"
+      },
+      "image": null
+    },
+    {
+      "id": "leopold-ii",
+      "name": "Léopold II",
+      "year": 1835,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Deuxième roi des Belges.",
+      "source": {
+        "label": "Wikipédia : Léopold II (roi des Belges)",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_II_(roi_des_Belges)"
+      },
+      "image": null
+    },
+    {
+      "id": "hugh-hefner",
+      "name": "Hugh Hefner",
+      "year": 1926,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Fondateur et propriétaire du magazine de charme Playboy.",
+      "source": {
+        "label": "Wikipédia : Hugh Hefner",
+        "url": "https://fr.wikipedia.org/wiki/Hugh_Hefner"
+      },
+      "image": null
+    },
+    {
+      "id": "elias-lonnrot",
+      "name": "Elias Lönnrot",
+      "year": 1802,
+      "country": "fi",
+      "domain": "sante",
+      "summary": "Médecin, philologue et collectionneur de poésie orale traditionnelle finlandaise.",
+      "source": {
+        "label": "Wikipédia : Elias Lönnrot",
+        "url": "https://fr.wikipedia.org/wiki/Elias_L%C3%B6nnrot"
+      },
+      "image": null
+    },
+    {
+      "id": "elle-fanning",
+      "name": "Elle Fanning",
+      "year": 1998,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Elle Fanning",
+        "url": "https://fr.wikipedia.org/wiki/Elle_Fanning"
+      },
+      "image": null
+    },
+    {
+      "id": "jacques-villeneuve",
+      "name": "Jacques Villeneuve",
+      "year": 1971,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Pilote automobile québécois.",
+      "source": {
+        "label": "Wikipédia : Jacques Villeneuve",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Villeneuve"
+      },
+      "image": null
+    },
+    {
+      "id": "yitzhak-navon",
+      "name": "Yitzhak Navon",
+      "year": 1921,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Politicien israélien.",
+      "source": {
+        "label": "Wikipédia : Yitzhak Navon",
+        "url": "https://fr.wikipedia.org/wiki/Yitzhak_Navon"
+      },
+      "image": null
+    },
+    {
+      "id": "jay-baruchel",
+      "name": "Jay Baruchel",
+      "year": 1982,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Jay Baruchel",
+        "url": "https://fr.wikipedia.org/wiki/Jay_Baruchel"
+      },
+      "image": null
+    },
+    {
+      "id": "christian-noboa",
+      "name": "Christian Noboa",
+      "year": 1985,
+      "country": "ec",
+      "domain": "sport",
+      "summary": "Footballeur équatorien.",
+      "source": {
+        "label": "Wikipédia : Christian Noboa",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Noboa"
+      },
+      "image": null
+    },
+    {
+      "id": "tomohisa-yamashita",
+      "name": "Tomohisa Yamashita",
+      "year": 1985,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Acteur, chanteur et compositeur japonais.",
+      "source": {
+        "label": "Wikipédia : Tomohisa Yamashita",
+        "url": "https://fr.wikipedia.org/wiki/Tomohisa_Yamashita"
+      },
+      "image": null
+    },
+    {
+      "id": "juliet-cuthbert",
+      "name": "Juliet Cuthbert",
+      "year": 1964,
+      "country": "jm",
+      "domain": "sport",
+      "summary": "Sprinteuse jamaïcaine.",
+      "source": {
+        "label": "Wikipédia : Juliet Cuthbert",
+        "url": "https://fr.wikipedia.org/wiki/Juliet_Cuthbert"
+      },
+      "image": null
+    },
+    {
+      "id": "ram-bahadur-bomjon",
+      "name": "Ram Bahadur Bomjon",
+      "year": 1990,
+      "country": "np",
+      "domain": "societe",
+      "summary": "Chef religieux népalais.",
+      "source": {
+        "label": "Wikipédia : Ram Bahadur Bomjon",
+        "url": "https://fr.wikipedia.org/wiki/Ram_Bahadur_Bomjon"
+      },
+      "image": null
+    },
+    {
+      "id": "mason-ewing",
+      "name": "Mason Ewing",
+      "year": 1982,
+      "country": "cm",
+      "domain": "culture",
+      "summary": "Styliste, producteur, réalisateur, scénariste camerounais.",
+      "source": {
+        "label": "Wikipédia : Mason Ewing",
+        "url": "https://fr.wikipedia.org/wiki/Mason_Ewing"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1",
+  "month_day": "02-02",
+  "people": [
+    {
+      "id": "shakira",
+      "name": "Shakira",
+      "year": 1977,
+      "country": "co",
+      "domain": "culture",
+      "summary": "Chanteuse, compositrice et actrice colombienne.",
+      "source": {
+        "label": "Wikipédia : Shakira",
+        "url": "https://fr.wikipedia.org/wiki/Shakira"
+      },
+      "image": null
+    },
+    {
+      "id": "james-joyce",
+      "name": "James Joyce",
+      "year": 1882,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Romancier, auteur dramatique, poète, critique et professeur irlandais.",
+      "source": {
+        "label": "Wikipédia : James Joyce",
+        "url": "https://fr.wikipedia.org/wiki/James_Joyce"
+      },
+      "image": null
+    },
+    {
+      "id": "ayn-rand",
+      "name": "Ayn Rand",
+      "year": 1905,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Philosophe, scénariste et romancière américaine d'origine russe.",
+      "source": {
+        "label": "Wikipédia : Ayn Rand",
+        "url": "https://fr.wikipedia.org/wiki/Ayn_Rand"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-maurice-de-talleyrand-perigord",
+      "name": "Charles-Maurice de Talleyrand-Périgord",
+      "year": 1754,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme d'État et diplomate français.",
+      "source": {
+        "label": "Wikipédia : Charles-Maurice de Talleyrand-Périgord",
+        "url": "https://fr.wikipedia.org/wiki/Charles-Maurice_de_Talleyrand-P%C3%A9rigord"
+      },
+      "image": null
+    },
+    {
+      "id": "farrah-fawcett",
+      "name": "Farrah Fawcett",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Farrah Fawcett",
+        "url": "https://fr.wikipedia.org/wiki/Farrah_Fawcett"
+      },
+      "image": null
+    },
+    {
+      "id": "gemma-arterton",
+      "name": "Gemma Arterton",
+      "year": 1986,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Gemma Arterton",
+        "url": "https://fr.wikipedia.org/wiki/Gemma_Arterton"
+      },
+      "image": null
+    },
+    {
+      "id": "stan-getz",
+      "name": "Stan Getz",
+      "year": 1927,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Saxophoniste américain.",
+      "source": {
+        "label": "Wikipédia : Stan Getz",
+        "url": "https://fr.wikipedia.org/wiki/Stan_Getz"
+      },
+      "image": null
+    },
+    {
+      "id": "dale-mortensen",
+      "name": "Dale Mortensen",
+      "year": 1939,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Dale Mortensen",
+        "url": "https://fr.wikipedia.org/wiki/Dale_Mortensen"
+      },
+      "image": null
+    },
+    {
+      "id": "alpha-oumar-konare",
+      "name": "Alpha Oumar Konaré",
+      "year": 1946,
+      "country": "ml",
+      "domain": "politique",
+      "summary": "Homme d'État et historien malien.",
+      "source": {
+        "label": "Wikipédia : Alpha Oumar Konaré",
+        "url": "https://fr.wikipedia.org/wiki/Alpha_Oumar_Konar%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "abba-eban",
+      "name": "Abba Eban",
+      "year": 1915,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Diplomate et homme politique israélien.",
+      "source": {
+        "label": "Wikipédia : Abba Eban",
+        "url": "https://fr.wikipedia.org/wiki/Abba_Eban"
+      },
+      "image": null
+    },
+    {
+      "id": "carolina-kluft",
+      "name": "Carolina Klüft",
+      "year": 1983,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Athlète suédoise.",
+      "source": {
+        "label": "Wikipédia : Carolina Klüft",
+        "url": "https://fr.wikipedia.org/wiki/Carolina_Kl%C3%BCft"
+      },
+      "image": null
+    },
+    {
+      "id": "miguel-obando-bravo",
+      "name": "Miguel Obando Bravo",
+      "year": 1926,
+      "country": "ni",
+      "domain": "societe",
+      "summary": "Prélat catholique.",
+      "source": {
+        "label": "Wikipédia : Miguel Obando Bravo",
+        "url": "https://fr.wikipedia.org/wiki/Miguel_Obando_Bravo"
+      },
+      "image": null
+    },
+    {
+      "id": "fatih-portakal",
+      "name": "Fatih Portakal",
+      "year": 1967,
+      "country": "tr",
+      "domain": "societe",
+      "summary": "Journaliste turc.",
+      "source": {
+        "label": "Wikipédia : Fatih Portakal",
+        "url": "https://fr.wikipedia.org/wiki/Fatih_Portakal"
+      },
+      "image": null
+    },
+    {
+      "id": "frederick-lane",
+      "name": "Frederick Lane",
+      "year": 1880,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Nageur australien.",
+      "source": {
+        "label": "Wikipédia : Frederick Lane",
+        "url": "https://fr.wikipedia.org/wiki/Frederick_Lane"
+      },
+      "image": null
+    },
+    {
+      "id": "andrei-chesnokov",
+      "name": "Andrei Chesnokov",
+      "year": 1966,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Andrei Chesnokov",
+        "url": "https://fr.wikipedia.org/wiki/Andrei_Chesnokov"
+      },
+      "image": null
+    }
+  ]
+}
