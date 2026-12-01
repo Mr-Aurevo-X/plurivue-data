@@ -1,0 +1,65 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1954,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1954",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "lancement-letzebuerger-land-1954",
+      "date": "1954-01-01",
+      "title": "Lancement de l'hebdomadaire d'Lëtzebuerger Land",
+      "summary": "D'Lëtzebuerger Land est lancé le 1er janvier 1954 comme hebdomadaire indépendant. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1954_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "elections-1954",
+      "date": "1954-05-30",
+      "title": "Élections générales : forte remontée du CSV",
+      "summary": "Lors des élections générales du 30 mai 1954, le CSV obtient 26 sièges sur un total de 52 et frôle, pour la deuxième fois après 1945, la majorité absolue. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1954-g",
+      "date": "1954-05-30",
+      "kind": "election",
+      "title": "Élections législatives du 30 mai 1954",
+      "summary": "Le CSV obtient 26 des 52 sièges de la Chambre des députés. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "lancement-letzebuerger-land-1954"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1939,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1939",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "jean-grand-duc-heritier-1939",
+      "date": "1939-01-05",
+      "title": "Le prince Jean reçoit le titre de grand-duc héritier",
+      "summary": "Le 5 janvier 1939, à sa majorité, la grande-duchesse Charlotte confère au prince Jean le titre de grand-duc héritier.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Jean,_Grand_Duke_of_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "centenaire-independance-1939",
+      "date": "1939-04-22",
+      "title": "Début des fêtes du centenaire de l'indépendance",
+      "summary": "Le 22 avril 1939 débutent les fêtes commémoratives du centenaire de l'indépendance ; la grande-duchesse Charlotte prononce un discours lors d'une séance solennelle de la Chambre des députés.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        }
+      ]
+    },
+    {
+      "id": "fermeture-radio-1939",
+      "date": "1939-09-21",
+      "title": "Le gouvernement ferme Radio Luxembourg",
+      "summary": "Le 21 septembre 1939, le gouvernement luxembourgeois ferme la station de Radio Luxembourg pour protéger la neutralité du pays pendant la Seconde Guerre mondiale. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Radio_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "liberaux-quittent-coalition-1939",
+      "date": "1939-07-11",
+      "kind": "government",
+      "title": "Les libéraux quittent la coalition gouvernementale",
+      "summary": "Faute de successeur accepté par les autres partis après le décès d'Étienne Schmit, les libéraux se retirent officiellement de la coalition gouvernementale le 11 juillet 1939. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "centenaire-independance-1939"
+  ]
+}

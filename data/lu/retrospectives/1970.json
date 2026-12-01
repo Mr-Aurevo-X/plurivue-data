@@ -1,0 +1,86 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1970,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1970",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "tva-entree-vigueur-1970",
+      "date": "1970-01-01",
+      "title": "Entrée en vigueur de la TVA",
+      "summary": "Le 1er janvier 1970, la taxe sur la valeur ajoutée est introduite au taux de 8 %, avec un taux réduit de 4 %. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1970_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fondation-cargolux-1970",
+      "date": "1970-03-04",
+      "title": "Fondation de Cargolux",
+      "summary": "La compagnie aérienne de fret Cargolux est fondée le 4 mars 1970. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1970_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "traite-portugal-1970",
+      "date": "1970-05-20",
+      "title": "Traité avec le Portugal sur la population portugaise du Luxembourg",
+      "summary": "Le 20 mai 1970, le Luxembourg et le Portugal signent un traité encadrant la population portugaise croissante au Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1970_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-40-heures-1970",
+      "title": "Loi du 9 décembre 1970 fixant la semaine de travail à 40 heures",
+      "summary": "La loi du 9 décembre 1970 réduit et réglemente la durée de travail des ouvriers des secteurs public et privé, la semaine de travail étant fixée à 40 heures.",
+      "adopted_on": "1970-12-09",
+      "law_date": "1970-12-09",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1970_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "fondation-cargolux-1970"
+  ]
+}

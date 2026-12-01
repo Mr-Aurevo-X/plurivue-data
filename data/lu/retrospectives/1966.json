@@ -1,0 +1,54 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1966,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1966",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "eurovision-luxembourg-1966",
+      "date": "1966-03-05",
+      "title": "Luxembourg accueille de nouveau l'Eurovision",
+      "summary": "Le 5 mars 1966, la ville de Luxembourg accueille le Concours Eurovision de la chanson après la victoire de France Gall l'année précédente. Michèle Torr, représentant le Luxembourg, termine dixième. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1966_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-conseil-economique-social-1966",
+      "title": "Loi du 21 mars 1966 instituant le Conseil économique et social",
+      "summary": "La loi du 21 mars 1966 institue un Conseil économique et social, chargé d'appuyer les relations entre employeurs, salariés et gouvernement.",
+      "adopted_on": "1966-03-21",
+      "law_date": "1966-03-21",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1966_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "eurovision-luxembourg-1966"
+  ]
+}

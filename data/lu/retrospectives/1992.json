@@ -1,0 +1,104 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1992,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1992",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "girardelli-argent-1992",
+      "date": "1992-02-16",
+      "title": "Marc Girardelli médaillé d'argent aux Jeux d'Albertville",
+      "summary": "Le 16 février 1992, Marc Girardelli remporte la médaille d'argent du super-G aux Jeux olympiques d'hiver, puis une seconde médaille d'argent en slalom géant le 18 février. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1992_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "creation-ept-1992",
+      "date": "1992-08-10",
+      "title": "Les P&T deviennent un établissement public",
+      "summary": "Le 10 août 1992, l'entreprise des P&T Luxembourg est créée sous la forme d'une société publique. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1992_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "edimbourg-siege-1992",
+      "date": "1992-12-12",
+      "title": "Luxembourg confirmé comme siège des institutions européennes",
+      "summary": "Le 12 décembre 1992, lors du sommet européen d'Édimbourg, il est décidé que la ville de Luxembourg restera l'un des trois sièges des institutions de l'Union européenne. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1992_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Chronologie_du_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fin-radio-luxembourg-anglais-1992",
+      "date": "1992-12-30",
+      "title": "Fin des émissions en anglais de Radio Luxembourg",
+      "summary": "Le 30 décembre 1992, Radio Luxembourg cesse sa diffusion en anglais par satellite, mettant fin à ses programmes en anglais ; le signal terrestre en ondes moyennes avait été arrêté le 1er janvier. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1992_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-assurance-maladie-1992",
+      "title": "Loi du 27 juillet 1992 portant réforme de l'assurance maladie",
+      "summary": "La loi du 27 juillet 1992 réforme l'assurance maladie et le secteur de la santé. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1992-07-27",
+      "law_date": "1992-07-27",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "girardelli-argent-1992",
+    "edimbourg-siege-1992"
+  ]
+}

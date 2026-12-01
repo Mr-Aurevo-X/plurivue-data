@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1964,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1964",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "charlotte-annonce-abdication-1964",
+      "date": "1964-03-21",
+      "title": "La grande-duchesse Charlotte annonce son intention d'abdiquer",
+      "summary": "Après 45 ans de règne, la grande-duchesse Charlotte annonce le 21 mars 1964 son intention d'abdiquer. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/former-sovereigns/hrh-grand-duchess-charlotte"
+        }
+      ]
+    },
+    {
+      "id": "elections-1964",
+      "date": "1964-06-07",
+      "title": "Élections législatives : le LSAP devance le CSV en voix",
+      "summary": "Lors des élections du 7 juin 1964, le Parti ouvrier socialiste luxembourgeois obtient, pour la première fois, plus de voix que le Parti chrétien-social, qui reste toutefois le premier parti en sièges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1964_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "abdication-charlotte-1964",
+      "date": "1964-11-12",
+      "title": "Abdication de la grande-duchesse Charlotte, avènement du grand-duc Jean",
+      "summary": "Le 12 novembre 1964, la grande-duchesse Charlotte abdique en faveur de son fils Jean, qui devient le premier chef d'État masculin du Luxembourg depuis Guillaume IV en 1905. La cérémonie d'accession a lieu à la Chambre des députés.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/monarchy/former-sovereigns/hrh-grand-duke-jean"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1964_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1964-g",
+      "date": "1964-06-07",
+      "kind": "election",
+      "title": "Élections législatives du 7 juin 1964",
+      "summary": "Le LSAP obtient pour la première fois plus de voix que le CSV, qui reste le premier parti en sièges.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1964_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-werner-cravatte-1964",
+      "date": "1964-07-15",
+      "kind": "government",
+      "title": "Gouvernement Werner/Cravatte (CSV-LSAP)",
+      "summary": "Pierre Werner forme un nouveau gouvernement avec le LSAP, Henry Cravatte remplaçant Eugène Schaus comme vice-Premier ministre. Le gouvernement est en fonction du 15 juillet 1964 au 1er février 1969.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1964_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1964",
+    "abdication-charlotte-1964"
+  ]
+}

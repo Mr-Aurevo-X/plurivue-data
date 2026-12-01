@@ -1,0 +1,87 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1963,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1963",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "visite-etat-charlotte-usa-1963",
+      "date": "1963-04-29",
+      "title": "Visite d'État de la grande-duchesse Charlotte aux États-Unis",
+      "summary": "Du 29 avril au 4 mai 1963, la grande-duchesse Charlotte effectue une visite d'État aux États-Unis.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1963_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "jeunesse-esch-coupe-europe-1963",
+      "date": "1963-10-09",
+      "title": "La Jeunesse d'Esch en huitièmes de finale de la Coupe d'Europe",
+      "summary": "Le 9 octobre 1963, la Jeunesse d'Esch bat le FC Haka 4-0 et devient le seul club luxembourgeois à atteindre les huitièmes de finale de la Coupe d'Europe. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1963_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "football-pays-bas-1963",
+      "date": "1963-10-30",
+      "title": "Le Luxembourg élimine les Pays-Bas en qualifications européennes",
+      "summary": "Le 30 octobre 1963, l'équipe nationale bat les Pays-Bas 2-1 au deuxième tour des qualifications du Championnat d'Europe des nations 1964 et se qualifie sur le score cumulé de 3-2. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1963_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-reforme-armee-1963",
+      "title": "Loi du 23 juillet 1963 sur la réforme de l'armée",
+      "summary": "La loi du 23 juillet 1963 réforme l'armée luxembourgeoise. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1963-07-23",
+      "law_date": "1963-07-23",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "visite-etat-charlotte-usa-1963"
+  ]
+}

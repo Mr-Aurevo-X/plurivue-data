@@ -1,0 +1,102 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1965,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1965",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "luxembourg-siege-traite-fusion-1965",
+      "date": "1965-03-02",
+      "title": "Luxembourg confirmé comme l'un des sièges des institutions européennes",
+      "summary": "Le 2 mars 1965, dans le cadre des négociations sur le traité de fusion des exécutifs, il est convenu que la ville de Luxembourg reste l'un des sièges des institutions européennes. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1965_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "eurovision-france-gall-1965",
+      "date": "1965-03-20",
+      "title": "France Gall gagne l'Eurovision pour le Luxembourg",
+      "summary": "Le 20 mars 1965, France Gall, représentant le Luxembourg, remporte le Concours Eurovision de la chanson avec « Poupée de cire, poupée de son ». (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1965_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-conventions-collectives-1965",
+      "title": "Loi du 12 juin 1965 sur les conventions collectives de travail",
+      "summary": "La loi du 12 juin 1965 régit les conventions collectives de travail et les relations professionnelles, avec un arbitrage obligatoire.",
+      "adopted_on": "1965-06-12",
+      "law_date": "1965-06-12",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1965_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "loi-service-militaire-six-mois-1965",
+      "title": "Loi du 30 décembre 1965 réduisant le service militaire à six mois",
+      "summary": "La loi du 30 décembre 1965 réduit la durée du service militaire obligatoire à six mois.",
+      "adopted_on": "1965-12-30",
+      "law_date": "1965-12-30",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1965_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "remaniement-krier-1965",
+      "date": "1965-08-23",
+      "kind": "government",
+      "title": "Antoine Krier remplace Nicolas Biever",
+      "summary": "Le 23 août 1965, Antoine Krier entre au gouvernement en remplacement de Nicolas Biever, mort le mois précédent. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1965_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "eurovision-france-gall-1965"
+  ]
+}

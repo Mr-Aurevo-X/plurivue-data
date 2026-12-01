@@ -1,0 +1,72 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1952,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1952",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "luxembourg-siege-ceca-1952",
+      "date": "1952-07-23",
+      "title": "Luxembourg choisi comme siège provisoire de la CECA",
+      "summary": "Le 23 juillet 1952, réunis à Paris, les ministres des Affaires étrangères des six pays de la CECA retiennent, sur proposition de Joseph Bech, la ville de Luxembourg comme siège de travail provisoire de l'organisation. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1952_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "barthel-or-olympique-1952",
+      "date": "1952-07-26",
+      "title": "Josy Barthel champion olympique du 1 500 mètres",
+      "summary": "Le 26 juillet 1952, aux Jeux olympiques d'Helsinki, Josy Barthel remporte la médaille d'or du 1 500 mètres en battant le record olympique.",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1952_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-organisation-militaire-1952",
+      "title": "Loi du 23 juillet 1952 sur l'organisation militaire",
+      "summary": "La loi du 23 juillet 1952 porte sur l'organisation militaire du pays. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1952-07-23",
+      "law_date": "1952-07-23",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "luxembourg-siege-ceca-1952",
+    "barthel-or-olympique-1952"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1958,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1958",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "rasquin-commission-1958",
+      "date": "1958-01-20",
+      "title": "Michel Rasquin quitte le gouvernement pour la Commission européenne",
+      "summary": "Le 20 janvier 1958, Michel Rasquin démissionne du gouvernement pour devenir le membre luxembourgeois de la première Commission européenne, chargé des Transports. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1958_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-frieden-1958-m",
+      "date": "1958-03-29",
+      "title": "Pierre Frieden succède à Joseph Bech",
+      "summary": "Le gouvernement de Pierre Frieden (CSV-LSAP) entre en fonction le 29 mars 1958, succédant au gouvernement Bech/Bodson. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convention-vianden-1958",
+      "date": "1958-07-10",
+      "title": "Convention avec la Rhénanie-Palatinat sur la centrale de Vianden",
+      "summary": "Le 10 juillet 1958, le Luxembourg signe avec le Land allemand de Rhénanie-Palatinat une convention sur la construction de la centrale de pompage-turbinage de Vianden. (Information non recoupée : une seule source disponible.)",
+      "category": "energie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1958_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gaul-tour-de-france-1958",
+      "date": "1958-07-19",
+      "title": "Charly Gaul remporte le Tour de France",
+      "summary": "Le Luxembourgeois Charly Gaul remporte le Tour de France 1958, disputé du 26 juin au 19 juillet 1958. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1958_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1958"
+        }
+      ]
+    },
+    {
+      "id": "elsy-jacobs-championne-monde-1958",
+      "date": "1958-08-30",
+      "title": "Elsy Jacobs première championne du monde de cyclisme sur route",
+      "summary": "Le 30 août 1958, à Reims, la Luxembourgeoise Elsy Jacobs remporte le premier titre mondial de cyclisme sur route féminin créé par l'UCI. Le 9 novembre suivant, elle établit à Milan un record du monde de l'heure (41,347 km). (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Elsy_Jacobs"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-bibliotheque-archives-1958",
+      "title": "Loi du 5 décembre 1958 sur la Bibliothèque nationale et les Archives de l'État",
+      "summary": "La loi du 5 décembre 1958 a pour objet l'organisation de la Bibliothèque nationale et des Archives de l'État. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1958-12-05",
+      "law_date": "1958-12-05",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-frieden-1958",
+      "date": "1958-03-29",
+      "kind": "government",
+      "title": "Gouvernement Frieden",
+      "summary": "Pierre Frieden succède à Joseph Bech à la présidence du gouvernement ; le gouvernement Frieden est en fonction du 29 mars 1958 au 2 mars 1959. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "gaul-tour-de-france-1958",
+    "elsy-jacobs-championne-monde-1958"
+  ]
+}

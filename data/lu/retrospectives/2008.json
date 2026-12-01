@@ -1,0 +1,139 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2008,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2008",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "premiere-lecture-euthanasie-2008",
+      "date": "2008-02-20",
+      "title": "La Chambre adopte en première lecture la proposition sur l'euthanasie",
+      "summary": "Le 20 février 2008, la Chambre des députés vote par 30 voix contre 26 en faveur de la première lecture d'une proposition de loi légalisant l'euthanasie dans certaines circonstances. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2008_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "terminal-a-findel-2008",
+      "date": "2008-04-25",
+      "title": "Inauguration du nouveau terminal A de l'aéroport",
+      "summary": "Le 25 avril 2008, le grand-duc Henri inaugure le nouveau terminal A de l'aéroport de Luxembourg-Findel.",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2008_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "nouveau-traite-benelux-2008",
+      "date": "2008-06-17",
+      "title": "Signature du nouveau traité Benelux",
+      "summary": "Le 17 juin 2008, le Luxembourg, la Belgique et les Pays-Bas signent un nouveau traité Benelux.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2008_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "sauvetage-fortis-2008",
+      "date": "2008-09-28",
+      "title": "L'État entre au capital de Fortis Luxembourg",
+      "summary": "Le 28 septembre 2008, les gouvernements du Benelux décident de nationaliser partiellement Fortis ; le Luxembourg injecte 2,5 milliards d'euros et reçoit 49 % des activités luxembourgeoises de la banque. Le 30 septembre, le Luxembourg prête 400 millions d'euros à Dexia. (Information non recoupée : une seule source disponible.)",
+      "category": "bourse",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2008_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "henri-refus-euthanasie-2008",
+      "date": "2008-12-02",
+      "title": "Le grand-duc annonce qu'il ne signera pas la loi sur l'euthanasie",
+      "summary": "Le 2 décembre 2008, le grand-duc Henri annonce qu'il ne signera pas la loi sur l'euthanasie si elle est adoptée, ouvrant une crise constitutionnelle. Le 11 décembre, la Chambre vote par 56 voix et une abstention le retrait de son droit de refuser sa sanction aux lois. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2008_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-statut-unique-2008",
+      "title": "Loi du 13 mai 2008 instaurant le statut unique",
+      "summary": "La loi du 13 mai 2008 introduit un statut unique pour les salariés du secteur privé. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "2008-05-13",
+      "law_date": "2008-05-13",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "loi-nationalite-2008",
+      "title": "Loi du 23 octobre 2008 sur la nationalité luxembourgeoise",
+      "summary": "La loi du 23 octobre 2008 réforme la nationalité luxembourgeoise. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "2008-10-23",
+      "law_date": "2008-10-23",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "sauvetage-fortis-2008",
+    "henri-refus-euthanasie-2008"
+  ]
+}

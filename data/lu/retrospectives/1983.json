@@ -1,0 +1,80 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1983,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1983",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "eurovision-hermes-1983",
+      "date": "1983-04-23",
+      "title": "Corinne Hermès gagne l'Eurovision, cinquième victoire luxembourgeoise",
+      "summary": "Le 23 avril 1983, Corinne Hermès, représentant le Luxembourg, remporte le Concours Eurovision de la chanson avec « Si la vie est cadeau », égalant le record de cinq victoires de la France. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1983_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fondation-verts-1983",
+      "date": "1983-06-23",
+      "title": "Fondation des Verts",
+      "summary": "Le parti des Verts est fondé le 23 juin 1983. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1983_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-institut-monetaire-1983",
+      "title": "Loi du 20 mai 1983 créant l'Institut monétaire luxembourgeois",
+      "summary": "La loi du 20 mai 1983 crée l'Institut monétaire luxembourgeois, chargé d'émettre pièces et billets à la place du gouvernement. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1983-05-20",
+      "law_date": "1983-05-20",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "loi-opc-1983",
+      "title": "Loi du 25 août 1983 sur les organismes de placement collectif",
+      "summary": "La loi du 25 août 1983 régit les organismes de placement collectif. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1983-08-25",
+      "law_date": "1983-08-25",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "eurovision-hermes-1983"
+  ]
+}

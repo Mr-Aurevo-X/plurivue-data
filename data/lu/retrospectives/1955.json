@@ -1,0 +1,92 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1955,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1955",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "debut-tele-luxembourg-1955",
+      "date": "1955-01-23",
+      "title": "Début des émissions de Télé-Luxembourg",
+      "summary": "Télé-Luxembourg commence à émettre le 23 janvier 1955. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "naissance-prince-henri-1955",
+      "date": "1955-04-16",
+      "title": "Naissance du prince Henri",
+      "summary": "Le prince Henri, futur grand-duc, naît le 16 avril 1955 au château de Betzdorf.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/former-sovereigns/hrh-grand-duke-henri"
+        }
+      ]
+    },
+    {
+      "id": "fondation-parti-democratique-1955",
+      "date": "1955-04-24",
+      "title": "Fondation du Parti démocratique",
+      "summary": "Le Parti démocratique est fondé le 24 avril 1955 à partir du Groupement démocratique. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1955_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-amnistie-1955",
+      "title": "Loi d'amnistie du 12 janvier 1955",
+      "summary": "La loi du 12 janvier 1955 porte amnistie de certains faits punissables liés à l'occupation et institue des mesures de clémence en matière d'épuration administrative.",
+      "adopted_on": "1955-01-12",
+      "law_date": "1955-01-12",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1955_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "debut-tele-luxembourg-1955",
+    "naissance-prince-henri-1955"
+  ]
+}

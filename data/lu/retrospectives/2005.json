@@ -1,0 +1,145 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2005,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2005",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "presidence-ue-2005",
+      "date": "2005-01-01",
+      "title": "Présidence luxembourgeoise du Conseil de l'UE",
+      "summary": "Du 1er janvier au 30 juin 2005, le Luxembourg exerce la présidence du Conseil de l'Union européenne.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2005_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "deces-josephine-charlotte-2005",
+      "date": "2005-01-10",
+      "title": "Mort de la grande-duchesse Joséphine-Charlotte",
+      "summary": "La grande-duchesse Joséphine-Charlotte, épouse du grand-duc Jean, meurt le 10 janvier 2005. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "philharmonie-2005",
+      "date": "2005-06-27",
+      "title": "Ouverture de la Philharmonie Luxembourg",
+      "summary": "La Philharmonie Luxembourg est inaugurée le 27 juin 2005 à Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2005_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "adhesion-esa-2005",
+      "date": "2005-06-30",
+      "title": "Le Luxembourg rejoint l'Agence spatiale européenne",
+      "summary": "Le 30 juin 2005, le Luxembourg devient membre de l'Agence spatiale européenne. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2005_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "referendum-constitution-europeenne-2005",
+      "date": "2005-07-10",
+      "title": "Référendum : oui au traité constitutionnel européen",
+      "summary": "Le 10 juillet 2005, le traité établissant une Constitution pour l'Europe est approuvé par référendum avec 56,52 % des voix. Le Premier ministre Juncker avait promis de démissionner en cas de rejet.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2005_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "rockhal-2005",
+      "date": "2005-09-23",
+      "title": "Ouverture de la Rockhal à Esch-sur-Alzette",
+      "summary": "Le 23 septembre 2005, la Rockhal, plus grande salle de concert du pays, ouvre à Esch-sur-Alzette. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2005_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-constitution-europeenne-2005",
+      "title": "Loi du 25 novembre 2005 approuvant le traité constitutionnel européen",
+      "summary": "La loi du 25 novembre 2005 approuve le traité établissant une Constitution pour l'Europe et achève la ratification luxembourgeoise.",
+      "adopted_on": "2005-11-25",
+      "law_date": "2005-11-25",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/2005_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "deces-josephine-charlotte-2005",
+    "referendum-constitution-europeenne-2005"
+  ]
+}

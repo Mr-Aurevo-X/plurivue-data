@@ -1,0 +1,66 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1993,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1993",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "derniere-eurovision-1993",
+      "date": "1993-05-15",
+      "title": "Dernière participation du Luxembourg à l'Eurovision avant 31 ans",
+      "summary": "Le 15 mai 1993, le groupe Modern Times termine vingtième au Concours Eurovision de la chanson ; c'est la dernière participation du Luxembourg jusqu'en 2024. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1993_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "elections-communales-1993",
+      "date": "1993-10-10",
+      "title": "Élections communales",
+      "summary": "Des élections communales ont lieu le 10 octobre 1993. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1993_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-secteur-financier-1993",
+      "title": "Loi du 5 avril 1993 relative au secteur financier",
+      "summary": "La loi du 5 avril 1993 encadre le secteur financier. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1993-04-05",
+      "law_date": "1993-04-05",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "derniere-eurovision-1993"
+  ]
+}

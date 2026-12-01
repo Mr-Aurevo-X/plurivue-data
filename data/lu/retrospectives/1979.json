@@ -1,0 +1,139 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1979,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1979",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "fusion-rambrouch-1979",
+      "date": "1979-01-01",
+      "title": "Créations des communes de Rambrouch et du Lac de la Haute-Sûre",
+      "summary": "Le 1er janvier 1979, Arsdorf, Bigonville, Folschette et Perlé fusionnent pour former Rambrouch, et Harlange et Mecher forment la commune du Lac de la Haute-Sûre. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1979_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "cargolux-747-1979",
+      "date": "1979-01-30",
+      "title": "Cargolux reçoit son premier Boeing 747",
+      "summary": "Le 30 janvier 1979, Cargolux reçoit son premier Boeing 747-200 et devient la première compagnie européenne exclusivement cargo à exploiter un gros-porteur. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1979_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "accord-siderurgie-1979",
+      "date": "1979-03-19",
+      "title": "Accord tripartite sur la restructuration de la sidérurgie",
+      "summary": "Le 19 mars 1979, le gouvernement, les entreprises sidérurgiques et les syndicats concluent un accord sur la restructuration de la sidérurgie. (Information non recoupée : une seule source disponible.)",
+      "category": "matieres",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1979_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "elections-1979",
+      "date": "1979-06-10",
+      "title": "Élections législatives : victoire du CSV",
+      "summary": "Le Parti chrétien-social sort vainqueur du scrutin du 10 juin 1979 et passe de 18 à 24 députés ; le Parti démocratique gagne un siège.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1979_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-abolition-peine-mort-1979",
+      "title": "Loi du 20 juin 1979 portant abolition de la peine de mort",
+      "summary": "La loi du 20 juin 1979 abolit la peine de mort. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1979-06-20",
+      "law_date": "1979-06-20",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1979-g",
+      "date": "1979-06-10",
+      "kind": "election",
+      "title": "Élections législatives du 10 juin 1979",
+      "summary": "Le CSV passe de 18 à 24 députés ; le DP gagne un siège.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1979_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-werner-thorn-1979",
+      "date": "1979-07-16",
+      "kind": "government",
+      "title": "Gouvernement Werner/Thorn/Flesch (CSV-DP)",
+      "summary": "Pierre Werner redevient Premier ministre, avec son prédécesseur Gaston Thorn comme vice-Premier ministre. Le gouvernement est en fonction du 16 juillet 1979 au 20 juillet 1984.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1979_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "accord-siderurgie-1979",
+    "elections-1979"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1926,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1926",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "demission-pruem-gouvernement-bech",
+      "date": "1926-07-15",
+      "title": "Démission du gouvernement Prüm, Joseph Bech forme le nouveau gouvernement",
+      "summary": "Privé de majorité parlementaire, le gouvernement de Pierre Prüm présente sa démission le 15 juillet 1926. Le gouvernement de Joseph Bech (Parti de la droite), en coalition avec les libéraux, est en fonction à partir de cette date, selon la chronologie officielle des gouvernements.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Pr%C3%BCm"
+        }
+      ]
+    },
+    {
+      "id": "devaluation-franc-belge-1926",
+      "date": "1926-10-25",
+      "title": "La dévaluation du franc belge touche le franc luxembourgeois",
+      "summary": "Le 25 octobre 1926, le gouvernement belge décrète la dévaluation du franc belge, auquel le franc luxembourgeois est rattaché. Le directeur général des Finances, Pierre Dupong, prend ensuite des mesures pour stabiliser le franc luxembourgeois. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-conge-ouvrier-1926",
+      "title": "Loi du 6 décembre 1926 sur le congé ouvrier",
+      "summary": "La loi du 6 décembre 1926 instaure un congé ouvrier de 4 à 12 jours suivant les années de service. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1926-12-06",
+      "law_date": "1926-12-06",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-bech-1926",
+      "date": "1926-07-15",
+      "kind": "government",
+      "title": "Le gouvernement Bech succède au gouvernement Prüm",
+      "summary": "Le gouvernement Bech, coalition du Parti de la droite et des libéraux, est en fonction du 15 juillet 1926 au 5 novembre 1937. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "demission-pruem-gouvernement-bech"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1935,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1935",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "accords-uebl-1935",
+      "date": "1935-05-23",
+      "title": "Accords belgo-luxembourgeois complémentaires sur l'UEBL",
+      "summary": "Le 23 mai 1935, des accords belgo-luxembourgeois complémentaires relatifs à l'Union économique belgo-luxembourgeoise (UEBL) sont signés à Bruxelles. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-emprunt-chomage-1935",
+      "title": "Loi du 10 mai 1935 sur un emprunt pour travaux de chômage",
+      "summary": "La loi du 10 mai 1935 autorise le gouvernement à émettre un emprunt de 50 millions de francs pour l'exécution de travaux extraordinaires de chômage. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1935-05-10",
+      "law_date": "1935-05-10",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "accords-uebl-1935"
+  ]
+}

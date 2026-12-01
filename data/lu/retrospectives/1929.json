@@ -1,0 +1,101 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1929,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1929",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "premiere-seance-bourse-1929",
+      "date": "1929-05-06",
+      "title": "Première séance de la Bourse de Luxembourg",
+      "summary": "La première séance boursière a lieu à Luxembourg le 6 mai 1929.",
+      "category": "bourse",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bourse_de_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "creation-sler-1929",
+      "date": "1929-05-11",
+      "title": "Création de la Société luxembourgeoise d'études radiophoniques",
+      "summary": "Le 11 mai 1929 est créée la Société luxembourgeoise d'études radiophoniques (SLER), à l'origine du projet de Radio Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/RTL"
+        }
+      ]
+    },
+    {
+      "id": "naissance-princesse-alix-1929",
+      "date": "1929-08-24",
+      "title": "Naissance de la princesse Alix de Luxembourg",
+      "summary": "La princesse Alix, quatrième fille et plus jeune enfant de la grande-duchesse Charlotte et du prince Félix, naît le 24 août 1929. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Princess_Alix_of_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-holdings-1929",
+      "title": "Loi du 31 juillet 1929 sur les sociétés holding",
+      "summary": "La loi du 31 juillet 1929 fixe le régime fiscal des sociétés de participations financières (holding companies) et leur accorde un régime fiscal très libéral. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1929-07-31",
+      "law_date": "1929-07-31",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "loi-stabilisation-monnaie-1929",
+      "title": "Loi du 19 décembre 1929 de stabilisation de la monnaie",
+      "summary": "La loi du 19 décembre 1929, dite de stabilisation, a pour objet la stabilisation de la monnaie luxembourgeoise. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1929-12-19",
+      "law_date": "1929-12-19",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "premiere-seance-bourse-1929"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2006,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2006",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "opa-mittal-arcelor-2006",
+      "date": "2006-01-27",
+      "title": "Mittal Steel lance une OPA hostile sur Arcelor",
+      "summary": "Le 27 janvier 2006, Mittal Steel lance une offre publique d'achat sur le groupe sidérurgique Arcelor, au prix de 28,21 euros par action. Le 31 janvier, Jean-Claude Juncker annonce l'opposition de son gouvernement.",
+      "category": "bourse",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2006_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "adr-nouveau-nom-2006",
+      "date": "2006-04-02",
+      "title": "Le Comité d'action pour la démocratie et la justice des pensions devient l'ADR",
+      "summary": "Le 2 avril 2006, le Comité d'action pour la démocratie et la justice des pensions change de nom et devient le Parti réformiste d'alternative démocratique (ADR). (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2006_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fusion-arcelormittal-2006",
+      "date": "2006-06-25",
+      "title": "Accord de fusion entre Arcelor et Mittal Steel",
+      "summary": "Le 25 juin 2006, le conseil d'administration d'Arcelor accepte la fusion avec Mittal Steel pour former ArcelorMittal, l'offre finale valorisant chaque action Arcelor à 40,40 euros.",
+      "category": "bourse",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2006_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "ouverture-mudam-2006",
+      "date": "2006-07-01",
+      "title": "Ouverture du Mudam",
+      "summary": "Le Musée d'art moderne Grand-Duc Jean (Mudam) ouvre à Luxembourg le 1er juillet 2006. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2006_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "accident-zoufftgen-2006",
+      "date": "2006-10-11",
+      "title": "Collision ferroviaire de Zoufftgen",
+      "summary": "Le 11 octobre 2006, à Zoufftgen (France), un train luxembourgeois et un train français entrent en collision frontale, faisant 6 morts et 20 blessés. Le 15 octobre, le ministre Lucien Lux reconnaît la responsabilité des CFL.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2006_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-antitabac-2006",
+      "title": "Loi du 11 août 2006 relative à la lutte antitabac",
+      "summary": "La loi du 11 août 2006 porte sur la lutte antitabac. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "2006-08-11",
+      "law_date": "2006-08-11",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "opa-mittal-arcelor-2006",
+    "fusion-arcelormittal-2006",
+    "accident-zoufftgen-2006"
+  ]
+}

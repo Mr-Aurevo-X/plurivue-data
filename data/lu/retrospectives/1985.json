@@ -1,0 +1,111 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1985,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1985",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "fondation-ses-1985",
+      "date": "1985-03-01",
+      "title": "Création de la Société européenne des satellites (SES)",
+      "summary": "Le 1er mars 1985, SES est créée, premier opérateur privé de satellites en Europe. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1985_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "incendie-cathedrale-1985",
+      "date": "1985-04-05",
+      "title": "Incendie à la cathédrale Notre-Dame de Luxembourg",
+      "summary": "Le 5 avril 1985, un incendie détruit le beffroi de la cathédrale Notre-Dame de Luxembourg et endommage la toiture de la nef. La reconstruction s'achève le 17 octobre 1985. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1985_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "visite-jean-paul-ii-1985",
+      "date": "1985-05-15",
+      "title": "Visite du pape Jean-Paul II",
+      "summary": "Les 15 et 16 mai 1985, le pape Jean-Paul II effectue une visite au Grand-Duché de Luxembourg.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1985_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "serie-attentats-1985",
+      "date": "1985-06-25",
+      "title": "Début d'une série d'attentats au Luxembourg",
+      "summary": "Du 25 juin au 21 octobre 1985, une série d'attentats frappe le Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "deces-grande-duchesse-charlotte-1985",
+      "date": "1985-07-09",
+      "title": "Mort de la grande-duchesse Charlotte",
+      "summary": "La grande-duchesse Charlotte, qui avait régné de 1919 à 1964, meurt le 9 juillet 1985 à l'âge de 89 ans.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/former-sovereigns/hrh-grand-duchess-charlotte"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1985_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "fondation-ses-1985",
+    "visite-jean-paul-ii-1985",
+    "deces-grande-duchesse-charlotte-1985"
+  ]
+}

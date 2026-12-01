@@ -1,0 +1,132 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1947,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1947",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "deces-pierre-krier-1947",
+      "date": "1947-01-20",
+      "title": "Mort du ministre socialiste Pierre Krier",
+      "summary": "Le ministre du Travail Pierre Krier (LSAP) meurt le 20 janvier 1947 ; son décès accentue la crise du gouvernement d'union nationale.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1947_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-dupong-schaus-1947-m",
+      "date": "1947-03-01",
+      "title": "Coalition chrétienne-sociale et démocrate sous Pierre Dupong",
+      "summary": "Le 1er mars 1947, après la démission du gouvernement d'union nationale, le Parti chrétien-social et le Groupement démocratique forment une coalition sous Pierre Dupong, avec 34 députés sur 51 ; les socialistes passent dans l'opposition.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1947_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "crypte-grand-ducale-1947",
+      "date": "1947-10-22",
+      "title": "Translation des cercueils des grandes-duchesses dans la crypte de la cathédrale",
+      "summary": "Le 22 octobre 1947, lors d'une cérémonie solennelle, les cercueils de la grande-duchesse Marie-Adélaïde et d'autres membres de la famille sont déposés dans la crypte grand-ducale de la cathédrale Notre-Dame de Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-cfl-1947",
+      "title": "Loi du 16 juin 1947 confiant le réseau ferroviaire aux CFL pour 99 ans",
+      "summary": "La loi du 16 juin 1947 confie la gestion du réseau ferroviaire grand-ducal à la Société nationale des chemins de fer luxembourgeois pour une durée de 99 ans.",
+      "adopted_on": "1947-06-16",
+      "law_date": "1947-06-16",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1947_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "loi-allocations-familiales-1947",
+      "title": "Loi du 20 octobre 1947 sur les allocations familiales",
+      "summary": "La loi du 20 octobre 1947 étend les allocations familiales à tous les salariés.",
+      "adopted_on": "1947-10-20",
+      "law_date": "1947-10-20",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1947_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-dupong-schaus-1947",
+      "date": "1947-03-01",
+      "kind": "government",
+      "title": "Gouvernement Dupong/Schaus (CSV-Groupement démocratique)",
+      "summary": "Le Parti chrétien-social et le Groupement démocratique forment une coalition qui s'appuie sur 34 députés sur 51. Le gouvernement Dupong/Schaus est en fonction du 1er mars 1947 au 3 juillet 1951.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1947_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "gouvernement-dupong-schaus-1947-m"
+  ]
+}

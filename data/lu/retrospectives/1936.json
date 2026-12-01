@@ -1,0 +1,87 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1936,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1936",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "manifestation-syndicale-1936",
+      "date": "1936-01-12",
+      "title": "Grande manifestation syndicale à Luxembourg",
+      "summary": "Le 12 janvier 1936, une grande manifestation organisée par les syndicats réunit 40 000 participants dans la capitale.",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_luxembourgeois_de_1937"
+        }
+      ]
+    },
+    {
+      "id": "conseil-national-travail-1936",
+      "date": "1936-01-23",
+      "title": "Création du Conseil national du travail",
+      "summary": "Un arrêté grand-ducal du 23 janvier 1936 crée le Conseil national du travail, organe paritaire de conciliation des conflits collectifs de travail réunissant patronat et salariat sous la direction du gouvernement. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "maternite-grande-duchesse-charlotte-1936",
+      "date": "1936-03-10",
+      "title": "Inauguration de la maternité Grande-Duchesse Charlotte",
+      "summary": "La maternité « Grande-Duchesse Charlotte » est inaugurée le 10 mars 1936 en présence de la grande-duchesse et du prince Félix. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-abrogation-310-1936",
+      "title": "Loi du 11 mai 1936 abrogeant l'article 310 du code pénal",
+      "summary": "La loi du 11 mai 1936 abroge l'article 310 du code pénal, qui limitait l'exercice du droit d'association. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1936-05-11",
+      "law_date": "1936-05-11",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "manifestation-syndicale-1936"
+  ]
+}

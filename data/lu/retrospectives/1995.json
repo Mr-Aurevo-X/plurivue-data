@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1995,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1995",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "ville-europeenne-culture-1995",
+      "date": "1995-01-01",
+      "title": "Luxembourg ville européenne de la culture",
+      "summary": "Du 1er janvier au 31 décembre 1995, Luxembourg est ville européenne de la culture.",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1995_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "juncker-premier-ministre-1995",
+      "date": "1995-01-20",
+      "title": "Jean-Claude Juncker devient Premier ministre",
+      "summary": "Le 20 janvier 1995, Jacques Santer quitte la présidence du gouvernement pour la Commission européenne et Jean-Claude Juncker est nommé Premier ministre, ministre d'État. Il forme son gouvernement le 26 janvier.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1995_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "sommet-grande-region-1995",
+      "date": "1995-09-20",
+      "title": "Premier sommet de la Grande Région à Mondorf-les-Bains",
+      "summary": "Le premier sommet de la Grande Région se tient le 20 septembre 1995 à Mondorf-les-Bains. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "centre-national-litterature-1995",
+      "date": "1995-10-13",
+      "title": "Ouverture du Centre national de littérature à Mersch",
+      "summary": "Le Centre national de littérature ouvre à Mersch le 13 octobre 1995. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1995_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-vote-communal-ue-1995",
+      "title": "Loi du 28 décembre 1995 sur le droit de vote communal des citoyens européens",
+      "summary": "La loi du 28 décembre 1995 confère aux citoyens non luxembourgeois de l'Union européenne le droit de vote aux élections communales. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1995-12-28",
+      "law_date": "1995-12-28",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-juncker-poos-1995",
+      "date": "1995-01-26",
+      "kind": "government",
+      "title": "Gouvernement Juncker/Poos II",
+      "summary": "Jean-Claude Juncker forme un gouvernement CSV-LSAP avec Jacques Poos comme vice-Premier ministre, en fonction du 26 janvier 1995 au 7 août 1999.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1995_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "juncker-premier-ministre-1995"
+  ]
+}

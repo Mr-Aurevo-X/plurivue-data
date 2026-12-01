@@ -1,0 +1,121 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1953,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1953",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "mariage-jean-josephine-charlotte-1953",
+      "date": "1953-04-09",
+      "title": "Mariage du grand-duc héritier Jean et de la princesse Joséphine-Charlotte",
+      "summary": "Le 9 avril 1953, le grand-duc héritier Jean épouse la princesse Joséphine-Charlotte de Belgique en la cathédrale Notre-Dame de Luxembourg.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/monarchy/former-sovereigns/hrh-grand-duke-jean"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1953_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "premiere-coulee-ceca-belval-1953",
+      "date": "1953-05-01",
+      "title": "Première coulée d'acier CECA à Belval",
+      "summary": "Le 1er mai 1953, la première coulée d'acier de la Communauté européenne du charbon et de l'acier a lieu à l'usine de Belval, à Esch-sur-Alzette.",
+      "category": "matieres",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1953_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "deces-pierre-dupong-1953",
+      "date": "1953-12-23",
+      "title": "Mort du Premier ministre Pierre Dupong",
+      "summary": "Le Premier ministre Pierre Dupong meurt en fonction à Luxembourg le 23 décembre 1953. Joseph Bech reprend le ministère d'État ; le gouvernement Bech/Bodson entre en fonction le 29 décembre 1953.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Dupong"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-barrage-haute-sure-1953",
+      "title": "Loi du 24 juin 1953 sur l'aménagement hydroélectrique de la Haute-Sûre",
+      "summary": "La loi du 24 juin 1953 autorise le gouvernement à réaliser l'aménagement hydroélectrique de la Haute-Sûre en amont d'Esch-sur-Sûre, qui créera le lac de la Haute-Sûre.",
+      "adopted_on": "1953-06-24",
+      "law_date": "1953-06-24",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1953_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-bech-bodson-1953",
+      "date": "1953-12-29",
+      "kind": "government",
+      "title": "Gouvernement Bech/Bodson",
+      "summary": "Après la mort de Pierre Dupong, Joseph Bech reprend la présidence du gouvernement. Le gouvernement Bech/Bodson (CSV-LSAP) est en fonction du 29 décembre 1953 au 29 mars 1958. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "mariage-jean-josephine-charlotte-1953",
+    "deces-pierre-dupong-1953"
+  ]
+}

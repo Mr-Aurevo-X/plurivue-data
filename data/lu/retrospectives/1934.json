@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1934,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1934",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "auberges-jeunesse-1934",
+      "date": "1934-08-03",
+      "title": "Fondation de la Ligue nationale luxembourgeoise pour les auberges de jeunesse",
+      "summary": "La Ligue nationale luxembourgeoise pour les auberges de jeunesse est fondée le 3 août 1934. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-partielles-1934",
+      "date": "1934-06-03",
+      "kind": "election",
+      "title": "Élections législatives partielles du 3 juin 1934",
+      "summary": "Élections partielles pour 29 des 54 sièges de la Chambre des députés, dans le Sud et l'Est. La coalition au pouvoir reste en place.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1934_Luxembourg_general_election"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "auberges-jeunesse-1934"
+  ]
+}

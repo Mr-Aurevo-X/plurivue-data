@@ -1,0 +1,49 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1932,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1932",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "clr-villa-louvigny-1932",
+      "date": "1932-11-19",
+      "title": "La Compagnie luxembourgeoise de radiodiffusion s'installe à la Villa Louvigny",
+      "summary": "Le 19 novembre 1932, la Compagnie luxembourgeoise de radiodiffusion (CLR) installe son siège à la Villa Louvigny, dans le parc municipal de Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/RTL"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "remaniement-clemang-1932",
+      "date": "1932-04-11",
+      "kind": "government",
+      "title": "Albert Clemang quitte le gouvernement, remplacé par Étienne Schmit",
+      "summary": "Le 11 avril 1932, Albert Clemang démissionne lors des débats sur la nationalisation de certains réseaux de chemins de fer dans lesquels il a des intérêts personnels. Il est remplacé par Étienne Schmit. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "clr-villa-louvigny-1932"
+  ]
+}

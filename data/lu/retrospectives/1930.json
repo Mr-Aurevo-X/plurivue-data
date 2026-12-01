@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1930,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1930",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "radio-projet-sler-retenu-1930",
+      "date": "1930-04-03",
+      "title": "Le projet de la SLER est retenu pour la radio luxembourgeoise",
+      "summary": "Le 3 avril 1930, le projet de la Société luxembourgeoise d'études radiophoniques (SLER) est choisi face à ceux de ses concurrents pour l'exploitation de la radiodiffusion au Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/RTL"
+        }
+      ]
+    },
+    {
+      "id": "convention-radio-1930",
+      "date": "1930-09-29",
+      "title": "Convention exclusive de 25 ans entre l'État et la SLER",
+      "summary": "Après un cahier des charges signé le 28 août 1930, l'État luxembourgeois et la SLER signent le 29 septembre 1930 une convention exclusive d'une durée de 25 ans pour la radiodiffusion. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/RTL"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "radio-projet-sler-retenu-1930"
+  ]
+}

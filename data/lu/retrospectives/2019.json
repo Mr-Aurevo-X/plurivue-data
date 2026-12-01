@@ -1,0 +1,137 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2019,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2019",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "revis-2019",
+      "date": "2019-01-01",
+      "title": "Le revenu d'inclusion sociale remplace le RMG",
+      "summary": "Le 1er janvier 2019, le revenu d'inclusion sociale (REVIS) entre en vigueur et succède au revenu minimum garanti, en place depuis 1986. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "marche-climat-2019",
+      "date": "2019-03-15",
+      "title": "Marche pour le climat de 15 000 personnes",
+      "summary": "Le 15 mars 2019, 15 000 manifestants, essentiellement des jeunes, défilent dans les rues de la capitale lors d'une marche pour le climat. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "deces-grand-duc-jean-2019",
+      "date": "2019-04-23",
+      "title": "Mort du grand-duc Jean",
+      "summary": "Le grand-duc Jean, qui avait régné de 1964 à 2000, meurt d'une pneumonie le 23 avril 2019, à l'âge de 98 ans.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/monarchy/former-sovereigns/hrh-grand-duke-jean"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2019_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "journee-europe-ferie-2019",
+      "date": "2019-05-09",
+      "title": "La Journée de l'Europe devient jour férié",
+      "summary": "Le 9 mai 2019, la Journée de l'Europe est pour la première fois un jour férié au Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "tornade-petange-2019",
+      "date": "2019-08-09",
+      "title": "Tornade à Pétange et Rodange",
+      "summary": "Le 9 août 2019, une tornade traverse Rodange, Lamadelaine et Pétange, blessant 19 personnes et rendant jusqu'à 100 bâtiments inhabitables. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2019_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "cardinal-hollerich-2019",
+      "date": "2019-10-05",
+      "title": "Jean-Claude Hollerich, premier cardinal luxembourgeois",
+      "summary": "Le 5 octobre 2019, l'archevêque Jean-Claude Hollerich est créé cardinal par le pape François ; il est le premier cardinal luxembourgeois. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "visite-etat-belges-2019",
+      "date": "2019-10-15",
+      "title": "Visite d'État du roi et de la reine des Belges",
+      "summary": "Du 15 au 17 octobre 2019, le roi Philippe et la reine Mathilde effectuent une visite d'État au Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_au_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "deces-grand-duc-jean-2019",
+    "tornade-petange-2019"
+  ]
+}

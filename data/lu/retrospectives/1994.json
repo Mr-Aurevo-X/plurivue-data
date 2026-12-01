@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1994,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1994",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "elections-1994",
+      "date": "1994-06-12",
+      "title": "Élections législatives de 1994",
+      "summary": "Lors des élections législatives du 12 juin 1994, le CSV et le LSAP restent les deux premiers partis ; les Verts et l'ADR consolident leurs positions.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1994_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "santer-designe-commission-1994",
+      "date": "1994-07-15",
+      "title": "Jacques Santer désigné à la présidence de la Commission européenne",
+      "summary": "Le 15 juillet 1994, les chefs d'État ou de gouvernement de l'Union européenne désignent Jacques Santer pour succéder à Jacques Delors à la tête de la Commission européenne.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1994_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "mariage-prince-guillaume-1994",
+      "date": "1994-09-24",
+      "title": "Mariage du prince Guillaume avec Sibilla Weiller",
+      "summary": "Le 24 septembre 1994, le prince Guillaume, frère du grand-duc héritier Henri, épouse Sibilla Sandra Weiller Torlonia. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1994_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "unesco-vieille-ville-1994",
+      "date": "1994-12-19",
+      "title": "La vieille ville et les fortifications de Luxembourg inscrites au patrimoine mondial",
+      "summary": "Le 19 décembre 1994, la vieille ville et les fortifications de Luxembourg sont inscrites sur la liste du patrimoine mondial de l'Unesco.",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1994_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-santer-poos-3-1994",
+      "date": "1994-07-13",
+      "kind": "government",
+      "title": "Gouvernement Santer/Poos III",
+      "summary": "Troisième gouvernement Santer/Poos (CSV-LSAP), en fonction du 13 juillet 1994 au 20 janvier 1995, selon la chronologie officielle. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1994",
+    "santer-designe-commission-1994",
+    "unesco-vieille-ville-1994"
+  ]
+}

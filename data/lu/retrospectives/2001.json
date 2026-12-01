@@ -1,0 +1,91 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2001,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2001",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "armoiries-grand-ducales-2001",
+      "date": "2001-02-23",
+      "title": "Le grand-duc Henri modifie les armoiries grand-ducales",
+      "summary": "Par des arrêtés grand-ducaux du 23 février et du 23 juin 2001, le grand-duc Henri modifie les armoiries du chef de l'État, 109 ans après leur dessin initial.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2001_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "enquete-clearstream-2001",
+      "date": "2001-02-26",
+      "title": "Ouverture d'une enquête sur l'affaire Clearstream",
+      "summary": "Le 26 février 2001, le tribunal d'arrondissement de Luxembourg ouvre une enquête sur l'affaire Clearstream. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2001_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "lancement-la-voix-2001",
+      "date": "2001-10-02",
+      "title": "La Voix du Luxembourg devient un quotidien distinct",
+      "summary": "Le 2 octobre 2001, La Voix du Luxembourg est lancée comme journal à part entière, après avoir été un supplément en français du Luxemburger Wort. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2001_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-kyoto-2001",
+      "title": "Loi du 29 novembre 2001 approuvant le protocole de Kyoto",
+      "summary": "La loi du 29 novembre 2001 approuve le protocole de Kyoto à la Convention-cadre des Nations unies sur les changements climatiques.",
+      "adopted_on": "2001-11-29",
+      "law_date": "2001-11-29",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/2001_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "enquete-clearstream-2001"
+  ]
+}

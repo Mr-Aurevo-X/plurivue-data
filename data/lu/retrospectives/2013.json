@@ -1,0 +1,106 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2013,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2013",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "demission-juncker-2013",
+      "date": "2013-07-11",
+      "title": "Jean-Claude Juncker remet sa démission",
+      "summary": "Le 11 juillet 2013, après la publication d'informations sur les services de renseignement et le retrait du LSAP de la coalition, le Premier ministre Jean-Claude Juncker remet sa démission au grand-duc. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2013_Luxembourg_general_election"
+        }
+      ]
+    },
+    {
+      "id": "elections-anticipees-2013",
+      "date": "2013-10-20",
+      "title": "Élections législatives anticipées de 2013",
+      "summary": "Des élections législatives anticipées ont lieu le 20 octobre 2013 ; elles sont remportées par le Parti chrétien-social. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2013_Luxembourg_general_election"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2013_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "bettel-premier-ministre-2013",
+      "date": "2013-12-04",
+      "title": "Xavier Bettel devient Premier ministre",
+      "summary": "Le 4 décembre 2013, Xavier Bettel est nommé Premier ministre et succède à Jean-Claude Juncker, à la tête d'une coalition DP-LSAP-Verts. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Xavier_Bettel"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2013_au_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-2013-g",
+      "date": "2013-10-20",
+      "kind": "election",
+      "title": "Élections législatives anticipées du 20 octobre 2013",
+      "summary": "Scrutin anticipé après la démission de Jean-Claude Juncker ; le CSV arrive en tête. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/2013_Luxembourg_general_election"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-bettel-1-2013",
+      "date": "2013-12-04",
+      "kind": "government",
+      "title": "Gouvernement Bettel-Schneider",
+      "summary": "Le gouvernement Bettel-Schneider est assermenté le 4 décembre 2013. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "demission-juncker-2013",
+    "elections-anticipees-2013",
+    "bettel-premier-ministre-2013"
+  ]
+}

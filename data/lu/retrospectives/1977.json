@@ -1,0 +1,70 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1977,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1977",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "abandon-remerschen-1977",
+      "date": "1977-06-22",
+      "title": "Abandon du projet de centrale nucléaire de Remerschen",
+      "summary": "Le 22 juin 1977, le gouvernement abandonne le projet de centrale nucléaire à Remerschen. (Information non recoupée : une seule source disponible.)",
+      "category": "energie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1977_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "cargolux-hangar-visite-1977",
+      "date": "1977-10-19",
+      "title": "Le grand-duc héritier Henri visite les nouvelles installations de Cargolux",
+      "summary": "Le 19 octobre 1977, le grand-duc héritier Henri visite les nouveaux locaux de Cargolux. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-snci-1977",
+      "title": "Loi du 2 août 1977 créant la Société nationale de crédit et d'investissement",
+      "summary": "La loi du 2 août 1977 crée la Société nationale de crédit et d'investissement (SNCI).",
+      "adopted_on": "1977-08-02",
+      "law_date": "1977-08-02",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1977_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "abandon-remerschen-1977"
+  ]
+}

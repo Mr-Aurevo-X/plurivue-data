@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1937,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1937",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "vote-loi-museliere-1937",
+      "date": "1937-04-20",
+      "title": "La Chambre adopte la loi « pour la défense de l'ordre politique et social »",
+      "summary": "Le 20 avril 1937, la loi pour la défense de l'ordre politique et social, dite « loi muselière », est approuvée par la Chambre par 30 voix contre 19. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_luxembourgeois_de_1937"
+        }
+      ]
+    },
+    {
+      "id": "referendum-loi-musel-1937",
+      "date": "1937-06-06",
+      "title": "Référendum sur la « loi muselière » et élections partielles",
+      "summary": "Le 6 juin 1937, la loi dite « muselière » est soumise à référendum, le même jour que les élections législatives partielles dans le Nord et le Centre. Après l'échec subi lors du référendum, Joseph Bech présente la démission de son gouvernement.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_luxembourgeois_de_1937"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-dupong-krier-1937",
+      "date": "1937-11-05",
+      "title": "Pierre Dupong forme un gouvernement avec les socialistes",
+      "summary": "Après cinq mois de négociations, Pierre Dupong forme le 5 novembre 1937 un gouvernement de coalition, présidé par lui, avec Joseph Bech aux Affaires étrangères et deux socialistes, Pierre Krier et René Blum.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Dupong"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-partielles-1937",
+      "date": "1937-06-06",
+      "kind": "election",
+      "title": "Élections législatives partielles du 6 juin 1937",
+      "summary": "Élections partielles pour 26 des 55 sièges de la Chambre des députés, dans le Centre et le Nord, tenues le même jour que le référendum sur la « loi muselière ».",
+      "sources": [
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1937_Luxembourg_general_election"
+        },
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-dupong-krier",
+      "date": "1937-11-05",
+      "kind": "government",
+      "title": "Le gouvernement Dupong/Krier succède au gouvernement Bech",
+      "summary": "Le gouvernement Dupong/Krier, qui associe le Parti de la droite, les socialistes et les libéraux, est en fonction du 5 novembre 1937 au 10 mai 1940.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Bech"
+        }
+      ]
+    },
+    {
+      "id": "deces-etienne-schmit-1937",
+      "date": "1937-12-19",
+      "kind": "government",
+      "title": "Décès du ministre libéral Étienne Schmit",
+      "summary": "Le ministre de l'Intérieur Étienne Schmit, représentant des libéraux au gouvernement, meurt le 19 décembre 1937. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "referendum-loi-musel-1937",
+    "gouvernement-dupong-krier-1937"
+  ]
+}

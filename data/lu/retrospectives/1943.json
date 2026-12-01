@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1943,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1943",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "judenfrei-1943",
+      "date": "1943-06-17",
+      "title": "L'occupant déclare le Luxembourg « judenfrei »",
+      "summary": "Le 17 juin 1943, Gustav Simon proclame le Luxembourg « judenfrei ». Ce jour-là part le dernier des sept trains de déportation de Juifs depuis le Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II"
+        }
+      ]
+    },
+    {
+      "id": "jean-officier-1943",
+      "date": "1943-07-30",
+      "title": "Le grand-duc héritier Jean devient officier de l'armée britannique",
+      "summary": "Après sa formation à l'Académie royale militaire de Sandhurst, le grand-duc héritier Jean est nommé lieutenant le 30 juillet 1943. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Jean,_Grand_Duke_of_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "judenfrei-1943"
+  ]
+}

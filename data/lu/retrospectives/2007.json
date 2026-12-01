@@ -1,0 +1,109 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2007,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2007",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "capitale-culture-2007",
+      "date": "2007-01-01",
+      "title": "Luxembourg et la Grande Région, capitale européenne de la culture",
+      "summary": "Du 1er janvier au 31 décembre 2007, Luxembourg et la Grande Région sont capitale européenne de la culture.",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2007_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fin-holdings-1929-2007",
+      "date": "2007-01-01",
+      "title": "Fin du régime des holdings de 1929",
+      "summary": "Le 1er janvier 2007, le régime luxembourgeois des sociétés holding, jugé incompatible avec le marché commun européen, prend fin ; les sociétés existantes en conservent les avantages jusqu'au 31 décembre 2010. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2007_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "concession-rtl-2007",
+      "date": "2007-02-15",
+      "title": "Renouvellement de la concession de RTL",
+      "summary": "Le 15 février 2007, l'État luxembourgeois, RTL Group et Bertelsmann renouvellent leur contrat de concession, jusqu'en 2020. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2007_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "tgv-est-2007",
+      "date": "2007-06-10",
+      "title": "Luxembourg relié au TGV Est",
+      "summary": "Le 10 juin 2007, le service régulier commence sur la LGV Est, qui relie Luxembourg à Paris à grande vitesse.",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2007_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "lancement-lessentiel-2007",
+      "date": "2007-10-10",
+      "title": "Lancement du quotidien gratuit L'essentiel",
+      "summary": "Le 10 octobre 2007, le quotidien gratuit L'essentiel est lancé par Tamedia et Editpress. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2007_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "tgv-est-2007"
+  ]
+}

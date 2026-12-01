@@ -1,0 +1,89 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2014,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2014",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "remaniement-bettel-2014",
+      "date": "2014-03-28",
+      "title": "Remaniement du gouvernement Bettel-Schneider",
+      "summary": "Le gouvernement Bettel-Schneider est remanié le 28 mars 2014. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2014_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "mariage-pour-tous-2014",
+      "date": "2014-06-18",
+      "title": "La Chambre adopte le mariage et l'adoption pour les couples de même sexe",
+      "summary": "Le 18 juin 2014, la Chambre des députés adopte par 56 voix contre 4 la loi ouvrant le mariage et l'adoption aux couples de même sexe, à compter du 1er janvier 2015. Le grand-duc la signe le 4 juillet. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2014_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "espirito-santo-2014",
+      "date": "2014-07-18",
+      "title": "Espírito Santo Financial Group se place sous protection au Luxembourg",
+      "summary": "Le 18 juillet 2014, Espírito Santo Financial Group, holding de la deuxième banque portugaise, demande la protection contre ses créanciers au Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "bourse",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2014_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "luxleaks-2014",
+      "date": "2014-11-05",
+      "title": "Révélations LuxLeaks sur les rescrits fiscaux",
+      "summary": "Le 5 novembre 2014, le Consortium international des journalistes d'investigation (ICIJ) publie une première vague de révélations sur les rescrits fiscaux accordés au Luxembourg à de grandes entreprises (LuxLeaks). Une deuxième vague suit le 9 décembre 2014. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/LuxLeaks"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "mariage-pour-tous-2014",
+    "luxleaks-2014"
+  ]
+}

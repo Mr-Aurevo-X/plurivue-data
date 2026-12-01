@@ -1,0 +1,71 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1986,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1986",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "prix-charlemagne-1986",
+      "date": "1986-05-08",
+      "title": "Le prix Charlemagne décerné au peuple luxembourgeois",
+      "summary": "Le 8 mai 1986, le prix Charlemagne est attribué au peuple luxembourgeois en reconnaissance de ses efforts pour l'unité de l'Europe ; le grand-duc Jean le reçoit en son nom.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1986_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "prince-jean-renonce-1986",
+      "date": "1986-09-26",
+      "title": "Le prince Jean renonce à ses droits de succession",
+      "summary": "Le 26 septembre 1986, le prince Jean, frère du grand-duc héritier Henri, renonce au droit de succession pour lui-même et ses descendants. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1986_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-rmg-1986",
+      "title": "Loi du 26 juillet 1986 créant le revenu minimum garanti",
+      "summary": "La loi du 26 juillet 1986 crée le droit à un revenu minimum garanti (RMG). (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1986-07-26",
+      "law_date": "1986-07-26",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "prix-charlemagne-1986"
+  ]
+}

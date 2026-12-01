@@ -1,0 +1,100 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2000,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2000",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "police-grand-ducale-2000",
+      "date": "2000-01-01",
+      "title": "Fusion de la police et de la gendarmerie en Police grand-ducale",
+      "summary": "Le 1er janvier 2000, la police et la gendarmerie fusionnent en un seul corps, la Police grand-ducale.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2000_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "prise-otages-wasserbillig-2000",
+      "date": "2000-05-31",
+      "title": "Prise d'otages dans une crèche à Wasserbillig",
+      "summary": "Le 31 mai 2000, à Wasserbillig, un homme armé prend en otage 45 enfants et 7 adultes dans une crèche. Le lendemain, il est blessé par un tir de la police ; il n'y a pas d'autre victime. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2000_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "accord-esa-artes-2000",
+      "date": "2000-09-12",
+      "title": "Accord avec l'Agence spatiale européenne",
+      "summary": "Le 12 septembre 2000, le Luxembourg signe un accord avec l'Agence spatiale européenne lui permettant de participer au programme ARTES. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2000_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "abdication-jean-avenement-henri-2000",
+      "date": "2000-10-07",
+      "title": "Abdication du grand-duc Jean, avènement du grand-duc Henri",
+      "summary": "Le 7 octobre 2000, le grand-duc Jean abdique en faveur de son fils aîné Henri, qui prête serment à la Chambre des députés et devient chef de l'État.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/former-sovereigns/hrh-grand-duke-henri"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2000_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "police-grand-ducale-2000",
+    "prise-otages-wasserbillig-2000",
+    "abdication-jean-avenement-henri-2000"
+  ]
+}

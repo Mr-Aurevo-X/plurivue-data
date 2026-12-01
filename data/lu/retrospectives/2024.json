@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2024,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2024",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "eurovision-retour-2024",
+      "date": "2024-05-11",
+      "title": "Retour du Luxembourg à l'Eurovision",
+      "summary": "Le Luxembourg participe au Concours Eurovision de la chanson pour la première fois depuis 1993, du 7 au 11 mai 2024 ; la chanteuse Tali termine 13e avec « Fighter ». (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "elections-europeennes-2024",
+      "date": "2024-06-09",
+      "title": "Élections européennes de 2024",
+      "summary": "Aux élections européennes du 9 juin 2024, qui désignent 6 députés luxembourgeois, le DP perd un siège et l'ADR en remporte un pour la première fois. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "annonce-lieutenance-guillaume-2024",
+      "date": "2024-06-23",
+      "title": "Le grand-duc Henri annonce la lieutenance du prince Guillaume",
+      "summary": "Le 23 juin 2024, jour de la Fête nationale, le grand-duc Henri annonce qu'il nommera le grand-duc héritier Guillaume lieutenant-représentant à partir d'octobre, en vue de son abdication. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Guillaume_V_of_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "tram-cloche-dor-2024",
+      "date": "2024-07-07",
+      "title": "Le tramway atteint la Cloche d'Or",
+      "summary": "Le 7 juillet 2024, le tramway est prolongé de Bonnevoie, via la gare de Howald, jusqu'au quartier d'affaires de la Cloche d'Or, à Gasperich. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Trams_in_Luxembourg_City"
+        }
+      ]
+    },
+    {
+      "id": "visite-pape-francois-2024",
+      "date": "2024-09-26",
+      "title": "Visite du pape François",
+      "summary": "Le 26 septembre 2024, le pape François effectue une visite d'une journée au Luxembourg, la première visite papale depuis 1985. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "annonce-date-abdication-2024",
+      "date": "2024-12-24",
+      "title": "Le grand-duc Henri fixe la date de son abdication",
+      "summary": "Dans son message de Noël du 24 décembre 2024, le grand-duc Henri annonce que son abdication et la transmission à Guillaume auront lieu le 3 octobre 2025. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Guillaume_V_of_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "annonce-lieutenance-guillaume-2024",
+    "visite-pape-francois-2024"
+  ]
+}

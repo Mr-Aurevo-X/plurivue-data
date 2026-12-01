@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2025,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2025",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "tram-aeroport-2025",
+      "date": "2025-03-02",
+      "title": "Le tramway atteint l'aéroport",
+      "summary": "Le 2 mars 2025, la dernière phase du tramway est achevée, prolongeant la ligne vers l'est jusqu'au Findel via Senningerberg. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Trams_in_Luxembourg_City"
+        }
+      ]
+    },
+    {
+      "id": "accident-goodyear-2025",
+      "date": "2025-03-29",
+      "title": "Accident mortel à l'usine Goodyear de Colmar-Berg",
+      "summary": "Le 29 mars 2025, un ouvrier de l'usine Goodyear de Colmar-Berg est tué dans un accident du travail. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2025_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "reconnaissance-palestine-2025",
+      "date": "2025-09-22",
+      "title": "Le Luxembourg reconnaît l'État de Palestine",
+      "summary": "Le 22 septembre 2025, le Luxembourg reconnaît formellement l'État de Palestine. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2025_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "abdication-henri-2025",
+      "date": "2025-10-03",
+      "title": "Abdication du grand-duc Henri, avènement du grand-duc Guillaume",
+      "summary": "Le 3 octobre 2025, le grand-duc Henri abdique en faveur de son fils aîné, Guillaume, qui devient grand-duc ; le prince Charles devient héritier.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2025_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Prince_Charles_of_Luxembourg_(born_2020)"
+        }
+      ]
+    },
+    {
+      "id": "demission-mischo-2025",
+      "date": "2025-12-11",
+      "title": "Démission du ministre du Travail Georges Mischo",
+      "summary": "Le 11 décembre 2025, Georges Mischo démissionne de ses fonctions de ministre du Travail et des Sports, sur fond de controverse avec les syndicats ; Marc Spautz et Martine Hansen reprennent ses attributions. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2025_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "reconnaissance-palestine-2025",
+    "abdication-henri-2025"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2021,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2021",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "bettel-hospitalise-2021",
+      "date": "2021-07-04",
+      "title": "Xavier Bettel hospitalisé pour le Covid-19",
+      "summary": "Le 4 juillet 2021, le Premier ministre Xavier Bettel est hospitalisé après un diagnostic de Covid-19 posé le 27 juin ; il quitte l'hôpital le 8 juillet. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Xavier_Bettel"
+        }
+      ]
+    },
+    {
+      "id": "vote-reforme-justice-constitution-2021",
+      "date": "2021-10-20",
+      "title": "Premier vote sur la réforme constitutionnelle de la justice",
+      "summary": "Le 20 octobre 2021, la Chambre des députés procède à un premier vote sur la première des quatre propositions de révision constitutionnelle, consacrée à la justice. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Constitution_of_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "manifestation-anti-covid-2021",
+      "date": "2021-12-11",
+      "title": "Manifestation contre les mesures anti-Covid",
+      "summary": "Le 11 décembre 2021, plusieurs centaines de personnes manifestent à Luxembourg contre les mesures anti-Covid, sous l'encadrement de la police, renforcée par des agents belges. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2021_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "bettel-hospitalise-2021"
+  ]
+}

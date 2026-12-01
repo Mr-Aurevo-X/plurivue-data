@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1948,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1948",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "fondation-luxembourg-airlines-1948",
+      "date": "1948-01-09",
+      "title": "Fondation de la Luxembourg Airlines Company",
+      "summary": "La Luxembourg Airlines Company est fondée le 9 janvier 1948. Son premier vol relie Luxembourg-Findel à Paris-Le Bourget le 2 février 1948. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1948_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "conference-benelux-1948",
+      "date": "1948-01-29",
+      "title": "Première conférence des ministres des Affaires étrangères du Benelux à Luxembourg",
+      "summary": "La première conférence des ministres des Affaires étrangères du Benelux se tient à Luxembourg du 29 au 31 janvier 1948.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1948_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "lancement-letzebuerger-journal-1948",
+      "date": "1948-04-05",
+      "title": "Premier numéro du Lëtzebuerger Journal",
+      "summary": "Le Lëtzebuerger Journal paraît pour la première fois le 5 avril 1948, après la fusion de l'Obermosel-Zeitung et de l'Unio'n, qui ont cessé de paraître le 3 avril. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1948_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "football-jo-1948",
+      "date": "1948-07-26",
+      "title": "Plus large victoire de l'équipe nationale de football aux JO de Londres",
+      "summary": "Le 26 juillet 1948, aux Jeux olympiques de Londres, l'équipe nationale de football du Luxembourg bat l'Afghanistan 6-0, sa plus large victoire. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1948_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-partielles-1948",
+      "date": "1948-06-06",
+      "kind": "election",
+      "title": "Élections législatives partielles du 6 juin 1948",
+      "summary": "Lors des élections partielles du 6 juin 1948, le LSAP redevient le parti le plus fort dans la circonscription du Sud, tandis que le Parti communiste recule.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1948_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "remaniement-1948",
+      "date": "1948-07-14",
+      "kind": "government",
+      "title": "Remaniement du gouvernement Dupong/Schaus",
+      "summary": "Le 14 juillet 1948, à la suite des élections de juin, le gouvernement est remanié : Nicolas Margue et Lambert Schaus sont remplacés par Pierre Frieden et Aloyse Hentgen.",
+      "sources": [
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1948_in_Luxembourg"
+        },
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "fondation-luxembourg-airlines-1948"
+  ]
+}

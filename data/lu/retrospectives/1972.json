@@ -1,0 +1,70 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1972,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1972",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "eurovision-leandros-1972",
+      "date": "1972-03-25",
+      "title": "Vicky Leandros gagne l'Eurovision pour le Luxembourg",
+      "summary": "Le 25 mars 1972, Vicky Leandros, représentant le Luxembourg, remporte le Concours Eurovision de la chanson avec « Après toi ». (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1972_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "achat-chateau-bourscheid-1972",
+      "date": "1972-04-12",
+      "title": "L'État achète le château de Bourscheid",
+      "summary": "Le 12 avril 1972, le gouvernement achète le château de Bourscheid, classé monument historique en 1936. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1972_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-droits-devoirs-epoux-1972",
+      "title": "Loi du 12 décembre 1972 relative aux droits et devoirs des époux",
+      "summary": "La loi du 12 décembre 1972 règle les droits et devoirs des époux.",
+      "adopted_on": "1972-12-12",
+      "law_date": "1972-12-12",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1972_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "eurovision-leandros-1972"
+  ]
+}

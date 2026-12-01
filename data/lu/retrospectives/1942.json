@@ -1,0 +1,78 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1942,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1942",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "service-militaire-force-1942",
+      "date": "1942-08-30",
+      "title": "L'occupant introduit le service militaire obligatoire",
+      "summary": "Le 30 août 1942, le gauleiter Gustav Simon annonce l'introduction du service militaire obligatoire dans la Wehrmacht pour les jeunes Luxembourgeois.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Gustav_Simon"
+        }
+      ]
+    },
+    {
+      "id": "greve-generale-1942",
+      "date": "1942-08-31",
+      "title": "Grève contre l'enrôlement de force",
+      "summary": "Le 31 août 1942, des grèves spontanées éclatent pour protester contre l'enrôlement de force ; le mouvement commence officiellement à Wiltz. L'occupant répond par des exécutions sommaires et des déportations.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_g%C3%A9n%C3%A9rale_de_1942_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "executions-grevistes-1942",
+      "date": "1942-09-02",
+      "title": "Premières exécutions de grévistes",
+      "summary": "Le 2 septembre 1942, Michel Worré et Nicolas Müller, de Wiltz, sont les deux premiers grévistes fusillés par l'occupant. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_g%C3%A9n%C3%A9rale_de_1942_au_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "service-militaire-force-1942",
+    "greve-generale-1942"
+  ]
+}

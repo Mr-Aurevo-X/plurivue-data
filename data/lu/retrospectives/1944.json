@@ -1,0 +1,190 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1944,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1944",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "union-resistance-1944",
+      "date": "1944-05-23",
+      "title": "Regroupement des mouvements de résistance",
+      "summary": "Le 23 mai 1944, la plupart des mouvements de résistance se regroupent dans une Union des mouvements de résistance luxembourgeois. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "liberation-luxembourg-1944",
+      "date": "1944-09-10",
+      "title": "Libération de la ville de Luxembourg",
+      "summary": "Le 10 septembre 1944, la ville de Luxembourg est libérée par l'armée américaine ; les Allemands se retirent sans combattre. Le prince Félix et le grand-duc héritier Jean entrent dans la capitale avec les troupes alliées.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/monarchy/former-sovereigns/hrh-grand-duke-jean"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg_in_World_War_II"
+        }
+      ]
+    },
+    {
+      "id": "retour-gouvernement-1944",
+      "date": "1944-09-23",
+      "title": "Retour d'exil du gouvernement",
+      "summary": "Le 23 septembre 1944, à peine deux semaines après la libération de la capitale par l'armée américaine, le gouvernement luxembourgeois revient d'exil. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "bataille-vianden-1944",
+      "date": "1944-11-15",
+      "title": "Bataille du château de Vianden",
+      "summary": "La bataille de Vianden, aussi appelée bataille du château de Vianden, a lieu du 15 au 19 novembre 1944. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Vianden"
+        }
+      ]
+    },
+    {
+      "id": "chambre-premiere-seance-1944",
+      "date": "1944-12-06",
+      "title": "Première réunion de la Chambre des députés après la guerre",
+      "summary": "Le 6 décembre 1944, la Chambre des députés se réunit pour la première fois après la guerre ; seuls 25 députés sur un total de 55 sont présents. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "offensive-ardennes-1944",
+      "date": "1944-12-16",
+      "title": "L'offensive des Ardennes frappe le Luxembourg",
+      "summary": "Le 16 décembre 1944, le pays est surpris par l'offensive allemande des Ardennes, qui dévaste le nord et l'est du pays.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Chronologie_du_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "cimetiere-americain-hamm-1944",
+      "date": "1944-12-29",
+      "title": "Création du cimetière militaire américain de Hamm",
+      "summary": "Le cimetière américain de Luxembourg est établi le 29 décembre 1944 par la 609e compagnie du Quartermaster de l'armée américaine. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg_American_Cemetery_and_Memorial"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "service-militaire-obligatoire-1944",
+      "title": "Arrêté grand-ducal du 30 novembre 1944 introduisant le service militaire obligatoire",
+      "summary": "L'arrêté grand-ducal du 30 novembre 1944 introduit le service militaire obligatoire, le gouvernement voulant assumer ses responsabilités internationales. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1944-11-30",
+      "law_date": "1944-11-30",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "salaire-minimum-1944",
+      "title": "Arrêté grand-ducal du 30 décembre 1944 fixant les salaires minima",
+      "summary": "L'arrêté grand-ducal du 30 décembre 1944 introduit un salaire social minimum. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1944-12-30",
+      "law_date": "1944-12-30",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-liberation-1944",
+      "date": "1944-09-23",
+      "kind": "government",
+      "title": "Le gouvernement de la Libération",
+      "summary": "Le gouvernement de la Libération, présidé par Pierre Dupong, est en fonction du 23 septembre 1944 au 14 novembre 1945. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "liberation-luxembourg-1944",
+    "offensive-ardennes-1944"
+  ]
+}

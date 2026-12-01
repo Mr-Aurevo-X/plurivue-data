@@ -1,0 +1,153 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2020,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2020",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "transports-gratuits-2020",
+      "date": "2020-02-29",
+      "title": "Le Luxembourg rend les transports publics gratuits",
+      "summary": "Le 29 février 2020, le Luxembourg devient le premier pays au monde à rendre gratuits l'ensemble de ses transports publics (bus, trams et trains). (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2020_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Xavier_Bettel"
+        }
+      ]
+    },
+    {
+      "id": "premier-cas-covid-2020",
+      "date": "2020-02-29",
+      "title": "Premier cas de Covid-19 au Luxembourg",
+      "summary": "Le premier cas de Covid-19 est confirmé au Luxembourg le 29 février 2020. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fermeture-ecoles-covid-2020",
+      "date": "2020-03-16",
+      "title": "Fermeture des écoles et des commerces non essentiels",
+      "summary": "Le 16 mars 2020, les écoles, crèches, restaurants, cafés, salles de spectacle, cinémas et salles de sport ferment en raison de la pandémie de Covid-19. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "etat-de-crise-2020",
+      "date": "2020-03-18",
+      "title": "Déclaration de l'état de crise",
+      "summary": "L'état de crise est déclaré le 18 mars 2020 face à la pandémie de Covid-19. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "naissance-prince-charles-2020",
+      "date": "2020-05-10",
+      "title": "Naissance du prince Charles",
+      "summary": "Le prince Charles, fils du grand-duc héritier Guillaume et de la grande-duchesse héritière Stéphanie, naît le 10 mai 2020.",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/former-sovereigns/hrh-grand-duke-henri"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Prince_Charles_of_Luxembourg_(born_2020)"
+        }
+      ]
+    },
+    {
+      "id": "tram-gare-2020",
+      "date": "2020-12-13",
+      "title": "Le tramway atteint la gare centrale",
+      "summary": "Le 13 décembre 2020, le tramway est prolongé par la Ville-Haute et le pont Adolphe jusqu'à la gare centrale. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Trams_in_Luxembourg_City"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "vaccination-covid-2020",
+      "date": "2020-12-28",
+      "title": "Début de la vaccination contre le Covid-19",
+      "summary": "La campagne de vaccination contre le Covid-19 débute le 28 décembre 2020. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_au_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "transports-gratuits-2020",
+    "premier-cas-covid-2020",
+    "etat-de-crise-2020"
+  ]
+}

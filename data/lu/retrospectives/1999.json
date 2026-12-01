@@ -1,0 +1,105 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1999,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1999",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "elections-1999",
+      "date": "1999-06-13",
+      "title": "Élections législatives de 1999",
+      "summary": "Lors des élections législatives du 13 juin 1999, le CSV et le LSAP subissent des pertes importantes ; le CSV a désormais 19 députés, et le DP et l'ADR progressent.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1999_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "eclipse-1999",
+      "date": "1999-08-11",
+      "title": "Éclipse totale de Soleil visible au Luxembourg",
+      "summary": "Le 11 août 1999, une éclipse totale de Soleil est visible au Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1999_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "annonce-abdication-jean-1999",
+      "date": "1999-12-24",
+      "title": "Le grand-duc Jean annonce son abdication",
+      "summary": "Le 24 décembre 1999, le grand-duc Jean annonce qu'il abdiquera en faveur de son fils aîné, le grand-duc héritier Henri, sans fixer de date. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1999_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-conge-parental-1999",
+      "title": "Loi du 12 février 1999 créant le congé parental",
+      "summary": "La loi du 12 février 1999 crée un congé parental et un congé pour raisons familiales. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1999-02-12",
+      "law_date": "1999-02-12",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-juncker-polfer-1999",
+      "date": "1999-08-07",
+      "kind": "government",
+      "title": "Gouvernement Juncker/Polfer (CSV-DP)",
+      "summary": "Jean-Claude Juncker forme un gouvernement avec le DP, Lydie Polfer étant vice-Première ministre, en fonction du 7 août 1999 au 31 juillet 2004.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1999_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1999"
+  ]
+}

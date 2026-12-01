@@ -1,0 +1,52 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1973,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1973",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "eurovision-anne-marie-david-1973",
+      "date": "1973-04-07",
+      "title": "Le Luxembourg remporte l'Eurovision chez lui",
+      "summary": "Le 7 avril 1973, la ville de Luxembourg accueille le Concours Eurovision de la chanson ; Anne-Marie David, représentant le Luxembourg, conserve le titre avec « Tu te reconnaîtras ». (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1973_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "greve-generale-1973",
+      "date": "1973-10-09",
+      "title": "Grève générale au Luxembourg",
+      "summary": "Le 9 octobre 1973, une grève générale est organisée dans tout le Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1973_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "eurovision-anne-marie-david-1973",
+    "greve-generale-1973"
+  ]
+}

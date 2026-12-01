@@ -1,0 +1,88 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2015,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2015",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "premier-mariage-homosexuel-2015",
+      "date": "2015-01-01",
+      "title": "Premier mariage entre personnes de même sexe à Differdange",
+      "summary": "Le 1er janvier 2015, jour de l'entrée en vigueur de la loi, le premier mariage entre personnes de même sexe est célébré au Luxembourg, à Differdange. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_au_Luxembourg"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Same-sex_marriage_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "referendum-2015",
+      "date": "2015-06-07",
+      "title": "Référendum : rejet des trois réformes proposées",
+      "summary": "Lors du référendum constitutionnel du 7 juin 2015, une large majorité rejette l'abaissement du droit de vote à 16 ans, le droit de vote des résidents étrangers aux législatives et la limitation de la durée des mandats ministériels. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2015_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "presidence-ue-2015",
+      "date": "2015-07-01",
+      "title": "Le Luxembourg prend la présidence du Conseil de l'UE",
+      "summary": "Le 1er juillet 2015, le Luxembourg prend la présidence tournante du Conseil de l'Union européenne, succédant à la Lettonie. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "remaniement-2015",
+      "date": "2015-12-18",
+      "title": "Remaniement du gouvernement Bettel-Schneider",
+      "summary": "Le gouvernement Bettel-Schneider est remanié le 18 décembre 2015. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_au_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "referendum-2015"
+  ]
+}

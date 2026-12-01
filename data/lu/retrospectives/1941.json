@@ -1,0 +1,89 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1941,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1941",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "deces-joseph-kutter-1941",
+      "date": "1941-01-02",
+      "title": "Mort du peintre Joseph Kutter",
+      "summary": "Le peintre luxembourgeois Joseph Kutter meurt à Luxembourg le 2 janvier 1941 des suites d'un accident vasculaire cérébral. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Joseph_Kutter"
+        }
+      ]
+    },
+    {
+      "id": "germanisation-noms-1941",
+      "date": "1941-01-31",
+      "title": "Germanisation forcée des noms",
+      "summary": "Le 31 janvier 1941, l'administration civile allemande ordonne la germanisation des noms de famille, prénoms, noms de rues, de localités, de commerces et d'entreprises à consonance française. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II"
+        }
+      ]
+    },
+    {
+      "id": "recensement-1941",
+      "date": "1941-10-10",
+      "title": "Recensement de l'occupant : la population répond « lëtzebuergesch »",
+      "summary": "Le 10 octobre 1941, l'occupant organise un recensement avec trois questions sur la nationalité, la langue maternelle et l'appartenance ethnique. La grande majorité de la population répond par trois fois « lëtzeburgesch ».",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Volksdeutsche_Bewegung"
+        }
+      ]
+    },
+    {
+      "id": "deportations-juifs-1941",
+      "date": "1941-10-16",
+      "title": "Début des déportations de Juifs du Luxembourg",
+      "summary": "À partir du 16 octobre 1941 et jusqu'au 17 juin 1943, des Juifs du Luxembourg sont déportés par sept trains vers le ghetto de Litzmannstadt et les camps de concentration de Lublin et Theresienstadt. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "recensement-1941",
+    "deportations-juifs-1941"
+  ]
+}

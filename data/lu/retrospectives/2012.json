@@ -1,0 +1,89 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2012,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2012",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "fusion-kaerjeng-2012",
+      "date": "2012-01-01",
+      "title": "Création de la commune de Käerjeng",
+      "summary": "Le 1er janvier 2012, les communes de Bascharage et de Clemency fusionnent pour former la nouvelle commune de Käerjeng. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2011_Luxembourg_communal_elections"
+        }
+      ]
+    },
+    {
+      "id": "schleck-vainqueur-tour-2010-2012",
+      "date": "2012-02-06",
+      "title": "Andy Schleck déclaré vainqueur du Tour de France 2010",
+      "summary": "Le 6 février 2012, le Tribunal arbitral du sport retire à Alberto Contador le titre du Tour de France 2010, faisant du Luxembourgeois Andy Schleck le vainqueur. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2010_Tour_de_France"
+        }
+      ]
+    },
+    {
+      "id": "fiancailles-guillaume-2012",
+      "date": "2012-04-26",
+      "title": "Fiançailles du grand-duc héritier Guillaume",
+      "summary": "Le 26 avril 2012, la Cour annonce les fiançailles du grand-duc héritier Guillaume avec la comtesse belge Stéphanie de Lannoy. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Guillaume_V_of_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "mariage-guillaume-stephanie-2012",
+      "date": "2012-10-20",
+      "title": "Mariage du grand-duc héritier Guillaume et de la comtesse Stéphanie de Lannoy",
+      "summary": "Le grand-duc héritier Guillaume épouse la comtesse Stéphanie de Lannoy civilement le 19 octobre 2012, puis religieusement le 20 octobre 2012 en la cathédrale Notre-Dame de Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Wedding_of_Guillaume,_Hereditary_Grand_Duke_of_Luxembourg,_and_Countess_St%C3%A9phanie_de_Lannoy"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2012_au_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "schleck-vainqueur-tour-2010-2012",
+    "mariage-guillaume-stephanie-2012"
+  ]
+}

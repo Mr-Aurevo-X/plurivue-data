@@ -1,0 +1,89 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2002,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2002",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "traite-tgv-est-2002",
+      "date": "2002-01-28",
+      "title": "Traité avec la France sur le TGV Est",
+      "summary": "Le 28 janvier 2002, le gouvernement signe à Rémilly un traité avec la France prévoyant l'extension du TGV Est jusqu'à Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2002_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fin-franc-luxembourgeois-2002",
+      "date": "2002-02-28",
+      "title": "Le franc luxembourgeois cesse d'avoir cours légal",
+      "summary": "Le 28 février 2002, les billets et pièces en francs luxembourgeois cessent d'avoir cours légal, après deux mois de double circulation avec l'euro. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2002_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "grand-depart-tour-2002",
+      "date": "2002-07-07",
+      "title": "Grand départ du Tour de France à Luxembourg",
+      "summary": "Le 7 juillet 2002, la ville de Luxembourg accueille le grand départ du Tour de France 2002. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2002_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "crash-luxair-9642-2002",
+      "date": "2002-11-06",
+      "title": "Accident du vol Luxair 9642 près de Niederanven",
+      "summary": "Le 6 novembre 2002, le vol Luxair 9642 s'écrase près de Niederanven, à l'approche de l'aéroport de Luxembourg-Findel. 20 des 22 passagers et membres d'équipage meurent.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2002_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "fin-franc-luxembourgeois-2002",
+    "crash-luxair-9642-2002"
+  ]
+}

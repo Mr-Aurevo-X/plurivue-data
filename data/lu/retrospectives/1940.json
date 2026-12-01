@@ -1,0 +1,124 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1940,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1940",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "invasion-allemande-exil-1940",
+      "date": "1940-05-10",
+      "title": "Invasion allemande : la grande-duchesse et le gouvernement partent en exil",
+      "summary": "Le 10 mai 1940, l'Allemagne attaque le Luxembourg, alors neutre, en même temps que la France, les Pays-Bas et la Belgique. La grande-duchesse Charlotte et son gouvernement choisissent le chemin de l'exil. Au soir du 10 mai, la majeure partie du pays, à l'exception du sud, est occupée.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/German_invasion_of_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gustav-simon-chef-administration-civile-1940",
+      "date": "1940-07-29",
+      "title": "Gustav Simon nommé chef de l'administration civile",
+      "summary": "Le 29 juillet 1940, Gustav Simon, gauleiter du Gau Coblence-Trèves, est nommé Chef der Zivilverwaltung (chef de l'administration civile) au Luxembourg. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "allemand-langue-officielle-1940",
+      "date": "1940-08-06",
+      "title": "L'occupant impose l'allemand comme seule langue officielle",
+      "summary": "Le 6 août 1940, un décret de l'administration civile allemande fait de l'allemand la seule langue officielle et interdit l'usage du français. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II"
+        }
+      ]
+    },
+    {
+      "id": "charlotte-angleterre-1940",
+      "date": "1940-08-29",
+      "title": "La grande-duchesse Charlotte quitte le Portugal pour l'Angleterre",
+      "summary": "Le 29 août 1940, la grande-duchesse Charlotte quitte le Portugal et se rend en Angleterre, où elle est accueillie par le roi et Winston Churchill. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dissolution-chambre-conseil-etat-1940",
+      "date": "1940-10-23",
+      "title": "Gustav Simon dissout la Chambre des députés et le Conseil d'État",
+      "summary": "Le 23 octobre 1940, Gustav Simon publie des proclamations dissolvant le Parlement et le Conseil d'État luxembourgeois. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Gustav_Simon"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-exil-1940",
+      "date": "1940-05-10",
+      "kind": "government",
+      "title": "Le gouvernement Dupong part en exil",
+      "summary": "Le gouvernement en exil, présidé par Pierre Dupong avec Joseph Bech aux Affaires étrangères, siège du 10 mai 1940 au 23 septembre 1944. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "invasion-allemande-exil-1940",
+    "gustav-simon-chef-administration-civile-1940"
+  ]
+}

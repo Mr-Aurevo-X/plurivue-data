@@ -1,0 +1,72 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1988,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1988",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "tunnel-saint-esprit-1988",
+      "date": "1988-06-18",
+      "title": "Ouverture du tunnel du Saint-Esprit",
+      "summary": "Le tunnel du Saint-Esprit, à Luxembourg, est officiellement ouvert le 18 juin 1988. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1988_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "autoroute-a6-1988",
+      "date": "1988-12-05",
+      "title": "Ouverture de l'autoroute A6 vers Bruxelles",
+      "summary": "Le 5 décembre 1988, le grand-duc Jean et le roi Baudouin ouvrent l'autoroute A6, qui relie le Luxembourg à l'A4 belge et à Bruxelles. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1988_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "lancement-astra-1a-1988",
+      "date": "1988-12-11",
+      "title": "Lancement du premier satellite Astra",
+      "summary": "Le 11 décembre 1988, SES lance son premier satellite, Astra 1A, depuis Kourou en Guyane française.",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1988_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "lancement-astra-1a-1988"
+  ]
+}

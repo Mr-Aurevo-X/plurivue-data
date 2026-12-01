@@ -1,0 +1,68 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1969,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1969",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "accident-luxair-findel-1969",
+      "date": "1969-11-22",
+      "title": "Sortie de piste d'un avion de Luxair à Findel",
+      "summary": "Le 22 novembre 1969, un avion de Luxair en provenance de Francfort heurte un talus de neige à l'atterrissage à Luxembourg-Findel. Personne n'est tué, mais l'appareil est détruit. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1969_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-tva-1969",
+      "title": "Loi du 5 août 1969 sur la taxe sur la valeur ajoutée",
+      "summary": "La loi du 5 août 1969 introduit la taxe sur la valeur ajoutée (TVA), entrée en application le 1er janvier 1970 au taux de 8 %.",
+      "adopted_on": "1969-08-05",
+      "law_date": "1969-08-05",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1970_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-werner-schaus-2-1969",
+      "date": "1969-02-01",
+      "kind": "government",
+      "title": "Gouvernement Werner/Schaus II (CSV-DP)",
+      "summary": "Pierre Werner forme un gouvernement avec le Parti démocratique, Eugène Schaus remplaçant Henry Cravatte comme vice-Premier ministre. Le gouvernement Werner/Schaus II est en fonction du 1er février 1969 au 15 juin 1974. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "accident-luxair-findel-1969"
+  ]
+}

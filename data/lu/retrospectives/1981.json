@@ -1,0 +1,91 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1981,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1981",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "mariage-henri-maria-teresa-1981",
+      "date": "1981-02-14",
+      "title": "Mariage du grand-duc héritier Henri et de Maria Teresa Mestre",
+      "summary": "Le 14 février 1981, le grand-duc héritier Henri épouse Maria Teresa Mestre en la cathédrale Notre-Dame de Luxembourg.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/former-sovereigns/hrh-grand-duke-henri"
+        }
+      ]
+    },
+    {
+      "id": "avion-tour-dudelange-1981",
+      "date": "1981-07-31",
+      "title": "Un avion de chasse belge détruit l'émetteur de Dudelange",
+      "summary": "Le 31 juillet 1981, un avion de chasse belge percute la tour émettrice de 285 m de Dudelange, détruisant la tour et tuant un couple dans une maison voisine. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1981_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "elections-communales-1981",
+      "date": "1981-10-10",
+      "title": "Élections communales",
+      "summary": "Des élections communales ont lieu dans tout le Luxembourg le 10 octobre 1981. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1981_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-secret-bancaire-1981",
+      "title": "Loi du 23 avril 1981 sur le secret bancaire",
+      "summary": "La loi du 23 avril 1981 étend aux banquiers et à leurs clients une obligation de confidentialité comparable au secret médical.",
+      "adopted_on": "1981-04-23",
+      "law_date": "1981-04-23",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1981_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "mariage-henri-maria-teresa-1981"
+  ]
+}

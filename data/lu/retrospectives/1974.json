@@ -1,0 +1,108 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1974,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1974",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "elections-1974",
+      "date": "1974-05-26",
+      "title": "Élections de 1974 : le CSV passe dans l'opposition",
+      "summary": "Les élections du 26 mai 1974 bouleversent le paysage politique. Le Parti chrétien-social, qui avait dirigé tous les gouvernements depuis 1944, passe dans l'opposition ; le DP et le nouveau SDP gagnent respectivement trois et cinq sièges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1974_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-comites-mixtes-1974",
+      "title": "Loi du 6 mai 1974 instituant des comités mixtes d'entreprise",
+      "summary": "La loi du 6 mai 1974 institue des comités mixtes dans les entreprises du secteur privé, obligatoires au-delà de 150 salariés, et organise la représentation des salariés dans les sociétés anonymes.",
+      "adopted_on": "1974-05-06",
+      "law_date": "1974-05-06",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1974_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "loi-adultere-1974",
+      "title": "Loi du 11 novembre 1974 supprimant la sanction pénale de l'adultère",
+      "summary": "La loi du 11 novembre 1974 supprime la sanction pénale de l'adultère. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1974-11-11",
+      "law_date": "1974-11-11",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1974-g",
+      "date": "1974-05-26",
+      "kind": "election",
+      "title": "Élections législatives du 26 mai 1974",
+      "summary": "Le DP gagne trois sièges et le nouveau SDP cinq ; le CSV perd la direction du gouvernement.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1974_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-thorn-1974",
+      "date": "1974-06-15",
+      "kind": "government",
+      "title": "Gouvernement Thorn/Vouel/Berg (DP-LSAP)",
+      "summary": "Gaston Thorn (DP) forme une coalition avec le LSAP ; le CSV passe dans l'opposition pour la première fois depuis sa formation. Le gouvernement est en fonction du 15 juin 1974 au 16 juillet 1979.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1974_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1974"
+  ]
+}

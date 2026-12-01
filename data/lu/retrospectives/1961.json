@@ -1,0 +1,103 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1961,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1961",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "eurovision-pascal-1961",
+      "date": "1961-03-18",
+      "title": "Première victoire du Luxembourg à l'Eurovision",
+      "summary": "Le 18 mars 1961, Jean-Claude Pascal, représentant le Luxembourg, remporte le Concours Eurovision de la chanson avec « Nous les amoureux ». (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1961_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "jean-lieutenant-representant-1961",
+      "date": "1961-05-04",
+      "title": "Le grand-duc héritier Jean nommé lieutenant-représentant",
+      "summary": "Le 4 mai 1961, le grand-duc héritier Jean est nommé lieutenant-représentant de la grande-duchesse Charlotte et exerce à ce titre certaines prérogatives du chef de l'État. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/monarchy/former-sovereigns/hrh-grand-duke-jean"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        }
+      ]
+    },
+    {
+      "id": "football-portugal-1961",
+      "date": "1961-10-08",
+      "title": "Le Luxembourg bat le Portugal au football",
+      "summary": "Le 8 octobre 1961, l'équipe du Luxembourg bat le Portugal 4-2, sa première victoire internationale depuis 1951. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1961_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fete-nationale-23-juin-1961",
+      "date": "1961-12-23",
+      "title": "Le 23 juin devient jour de célébration publique de l'anniversaire du souverain",
+      "summary": "Par arrêté grand-ducal du 23 décembre 1961, le 23 juin devient officiellement le « jour de célébration publique de l'anniversaire du Grand-Duc », quelle que soit la date de naissance du chef de l'État. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-fonds-kirchberg-1961",
+      "title": "Loi du 7 août 1961 créant le Fonds du plateau de Kirchberg",
+      "summary": "La loi du 7 août 1961 crée un Fonds d'urbanisation et d'aménagement du plateau de Kirchberg. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1961-08-07",
+      "law_date": "1961-08-07",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "eurovision-pascal-1961"
+  ]
+}

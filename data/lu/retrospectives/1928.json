@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1928,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1928",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "fondation-cegedel-1928",
+      "date": "1928-03-27",
+      "title": "Fondation de la Compagnie grand-ducale d'électricité du Luxembourg",
+      "summary": "La Compagnie grand-ducale d'électricité du Luxembourg, future Cegedel, est fondée le 27 mars 1928.",
+      "category": "energie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cegedel"
+        }
+      ]
+    },
+    {
+      "id": "constitution-bourse-1928",
+      "date": "1928-04-05",
+      "title": "Constitution de la Société anonyme de la Bourse de Luxembourg",
+      "summary": "La Société anonyme de la Bourse de Luxembourg est constituée le 5 avril 1928, avec une émission initiale de 7 000 actions de 1 000 francs chacune. (Information non recoupée : une seule source disponible.)",
+      "category": "bourse",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bourse_de_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "frantz-tour-de-france-1928",
+      "date": "1928-07-15",
+      "title": "Nicolas Frantz remporte un second Tour de France",
+      "summary": "Le Tour de France 1928, 22e édition, disputé du 17 juin au 15 juillet 1928, est de nouveau remporté par le Luxembourgeois Nicolas Frantz. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1928"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Frantz"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-reseaux-electricite-1928",
+      "title": "Loi du 4 janvier 1928 sur les réseaux de distribution d'électricité",
+      "summary": "La loi du 4 janvier 1928 concerne l'établissement et l'exploitation des réseaux de distribution d'énergie électrique dans le Grand-Duché. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1928-01-04",
+      "law_date": "1928-01-04",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-partielles-1928",
+      "date": "1928-06-03",
+      "kind": "election",
+      "title": "Élections législatives partielles du 3 juin 1928",
+      "summary": "Élections partielles pour 28 des 52 sièges de la Chambre des députés, dans les circonscriptions du Sud et de l'Est. Elles ne modifient pas la coalition au pouvoir.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1928_Luxembourg_general_election"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "frantz-tour-de-france-1928"
+  ]
+}

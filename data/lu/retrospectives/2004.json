@@ -1,0 +1,106 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2004,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2004",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "elections-2004",
+      "date": "2004-06-13",
+      "title": "Élections législatives de 2004 : victoire du CSV",
+      "summary": "Lors des élections du 13 juin 2004, le Parti chrétien-social sort vainqueur du scrutin et gagne cinq sièges à la Chambre, principalement aux dépens du DP.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2004_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "wikipedia-luxembourgeois-2004",
+      "date": "2004-07-21",
+      "title": "Lancement de la Wikipédia en luxembourgeois",
+      "summary": "La version en luxembourgeois de Wikipédia est lancée le 21 juillet 2004. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2004_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "juncker-eurogroupe-2004",
+      "date": "2004-09-10",
+      "title": "Jean-Claude Juncker nommé président de l'Eurogroupe",
+      "summary": "Le 10 septembre 2004, Jean-Claude Juncker est nommé pour la première fois à la présidence de l'Eurogroupe. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    },
+    {
+      "id": "clearstream-prescription-2004",
+      "date": "2004-11-30",
+      "title": "Abandon de l'enquête luxembourgeoise sur l'affaire Clearstream",
+      "summary": "Le 30 novembre 2004, l'enquête luxembourgeoise sur l'affaire Clearstream est abandonnée pour cause de prescription. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2004_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouvernement-juncker-asselborn-2004",
+      "date": "2004-07-31",
+      "kind": "government",
+      "title": "Gouvernement Juncker/Asselborn I (CSV-LSAP)",
+      "summary": "Jean-Claude Juncker forme un gouvernement avec le LSAP, Jean Asselborn étant vice-Premier ministre, en fonction du 31 juillet 2004 au 23 juillet 2009.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/2004_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-2004"
+  ]
+}

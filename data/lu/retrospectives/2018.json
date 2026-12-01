@@ -1,0 +1,136 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2018,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2018",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "turmes-secretaire-etat-2018",
+      "date": "2018-06-20",
+      "title": "Claude Turmes nommé secrétaire d'État",
+      "summary": "Le 20 juin 2018, Claude Turmes est nommé secrétaire d'État au Développement durable et aux Infrastructures, en remplacement de Camille Gira, mort le 16 mai 2018. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "cgdis-2018",
+      "date": "2018-07-01",
+      "title": "Création du Corps grand-ducal d'incendie et de secours",
+      "summary": "Le 1er juillet 2018 est créé le Corps grand-ducal d'incendie et de secours (CGDIS), qui regroupe les services d'incendie et de secours sur la base d'une loi du 27 mars 2018. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "tram-etoile-2018",
+      "date": "2018-07-27",
+      "title": "Extension du tramway jusqu'à la place de l'Étoile",
+      "summary": "Le 27 juillet 2018, la ligne de tramway est prolongée par le pont Grande-Duchesse Charlotte jusqu'à la place de l'Étoile, au Limpertsberg. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Trams_in_Luxembourg_City"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2018_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "elections-2018",
+      "date": "2018-10-14",
+      "title": "Élections législatives de 2018",
+      "summary": "Aux élections du 14 octobre 2018, le CSV reste le premier parti, mais la coalition de Xavier Bettel conserve sa majorité grâce au bon résultat des Verts. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2018_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-bettel-2-2018-m",
+      "date": "2018-12-05",
+      "title": "Formation du gouvernement Bettel-Schneider-Braz",
+      "summary": "Le 5 décembre 2018, Xavier Bettel forme son deuxième gouvernement, avec François Bausch et Dan Kersch comme vice-Premiers ministres. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Xavier_Bettel"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_au_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-2018-g",
+      "date": "2018-10-14",
+      "kind": "election",
+      "title": "Élections législatives du 14 octobre 2018",
+      "summary": "Le CSV reste le premier parti ; la coalition DP-LSAP-Verts garde la majorité. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/2018_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-bettel-2-2018",
+      "date": "2018-12-05",
+      "kind": "government",
+      "title": "Gouvernement Bettel II",
+      "summary": "Le second gouvernement de Xavier Bettel est formé le 5 décembre 2018, avec François Bausch et Dan Kersch comme vice-Premiers ministres. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Xavier_Bettel"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-2018"
+  ]
+}

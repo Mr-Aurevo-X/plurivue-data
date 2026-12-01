@@ -1,0 +1,58 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1931,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1931",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "elections-partielles-1931-m",
+      "date": "1931-06-07",
+      "title": "Élections législatives partielles de 1931",
+      "summary": "Le 7 juin 1931, des élections partielles renouvellent 25 des 54 sièges de la Chambre des députés dans le Centre et le Nord, ainsi que deux sièges dans le Sud. Elles ne changent rien à la coalition entre le Parti de la droite et les libéraux.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1931_Luxembourg_general_election"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-partielles-1931",
+      "date": "1931-06-07",
+      "kind": "election",
+      "title": "Élections législatives partielles du 7 juin 1931",
+      "summary": "Élections partielles pour 25 des 54 sièges de la Chambre des députés dans le Centre et le Nord, ainsi que deux sièges dans le Sud. La coalition au pouvoir reste en place.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1931_Luxembourg_general_election"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-partielles-1931-m"
+  ]
+}

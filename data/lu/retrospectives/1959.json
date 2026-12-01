@@ -1,0 +1,134 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1959,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1959",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "elections-anticipees-1959",
+      "date": "1959-02-01",
+      "title": "Élections anticipées : fin de la coalition CSV-LSAP",
+      "summary": "Les élections anticipées du 1er février 1959 mettent fin à la coalition entre chrétiens-sociaux et socialistes qui avait dominé la décennie ; le CSV perd 5 sièges et le Parti démocratique en gagne 5.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1959_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "deces-pierre-frieden-1959",
+      "date": "1959-02-23",
+      "title": "Mort du Premier ministre Pierre Frieden",
+      "summary": "Le Premier ministre Pierre Frieden meurt à Zurich le 23 février 1959, vingt-deux jours après les élections.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1959_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "werner-premier-ministre-1959",
+      "date": "1959-03-02",
+      "title": "Pierre Werner devient Premier ministre",
+      "summary": "Le 2 mars 1959, Pierre Werner (CSV) devient Premier ministre et forme un gouvernement de coalition avec le Parti démocratique.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1959_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gaul-giro-1959",
+      "date": "1959-06-07",
+      "title": "Charly Gaul remporte un second Tour d'Italie",
+      "summary": "Le 7 juin 1959, Charly Gaul remporte le Tour d'Italie 1959. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1959_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1959-g",
+      "date": "1959-02-01",
+      "kind": "election",
+      "title": "Élections législatives anticipées du 1er février 1959",
+      "summary": "Le CSV perd cinq sièges, le Parti démocratique en gagne cinq ; la coalition CSV-LSAP prend fin.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1959_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-werner-schaus-1959",
+      "date": "1959-03-02",
+      "kind": "government",
+      "title": "Premier gouvernement Werner (CSV-DP)",
+      "summary": "Pierre Werner devient Premier ministre et forme une coalition avec le Parti démocratique, Eugène Schaus étant vice-Premier ministre. Le gouvernement Werner/Schaus I est en fonction du 2 mars 1959 au 15 juillet 1964.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1959_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-anticipees-1959",
+    "werner-premier-ministre-1959"
+  ]
+}

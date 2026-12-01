@@ -1,0 +1,75 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1927,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1927",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "frantz-tour-de-france-1927",
+      "date": "1927-07-17",
+      "title": "Nicolas Frantz remporte le Tour de France 1927",
+      "summary": "Le Tour de France 1927, 21e édition, disputé du 19 juin au 17 juillet 1927, est remporté par le coureur luxembourgeois Nicolas Frantz. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1927"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Frantz"
+        }
+      ]
+    },
+    {
+      "id": "naissance-prince-charles-1927",
+      "date": "1927-08-07",
+      "title": "Naissance du prince Charles de Luxembourg",
+      "summary": "Le prince Charles, fils cadet de la grande-duchesse Charlotte et du prince Félix, naît le 7 août 1927. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Prince_Charles_of_Luxembourg_(1927%E2%80%931977)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-bourse-1927",
+      "title": "Loi du 30 décembre 1927 sur la création d'une bourse",
+      "summary": "La loi du 30 décembre 1927 autorise la création d'une bourse à Luxembourg.",
+      "adopted_on": "1927-12-30",
+      "law_date": "1927-12-30",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/Bourse_de_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "frantz-tour-de-france-1927"
+  ]
+}

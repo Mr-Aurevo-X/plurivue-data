@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2010,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2010",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "cargolux-7933-2010",
+      "date": "2010-01-21",
+      "title": "Incident du vol Cargolux 7933 à Findel",
+      "summary": "Le 21 janvier 2010, le Boeing 747 du vol Cargolux 7933, venu de Hong Kong, heurte une camionnette en atterrissant à l'aéroport de Luxembourg-Findel. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg_Airport"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2010_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "succession-egalitaire-2010",
+      "date": "2010-09-16",
+      "title": "Succession au trône ouverte à l'aîné quel que soit son sexe",
+      "summary": "Un arrêté grand-ducal du 16 septembre 2010 modifie l'ordre de succession : désormais, l'aîné des enfants du souverain accède au trône, quel que soit son sexe. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "succession-egalitaire-2010"
+  ]
+}

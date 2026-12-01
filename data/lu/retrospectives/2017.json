@@ -1,0 +1,73 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2017,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2017",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "accident-dudelange-2017",
+      "date": "2017-02-14",
+      "title": "Accident ferroviaire de Dudelange",
+      "summary": "Un accident ferroviaire se produit à Dudelange le 14 février 2017. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2017_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "loi-ressources-spatiales-2017",
+      "date": "2017-07-20",
+      "title": "Loi sur l'exploitation des ressources de l'espace",
+      "summary": "Le 20 juillet 2017, le Luxembourg promulgue la première loi européenne sur l'exploitation des ressources spatiales. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2017_au_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "tramway-2017",
+      "date": "2017-12-10",
+      "title": "Retour du tramway à Luxembourg",
+      "summary": "Le 10 décembre 2017, la ligne T1 du tramway de Luxembourg est inaugurée entre Luxexpo et Rout Bréck-Pafendall, marquant le retour du tram après 53 ans ; la gare et le funiculaire Pfaffenthal-Kirchberg sont inaugurés le même jour. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2017_in_Luxembourg"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Trams_in_Luxembourg_City"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "loi-ressources-spatiales-2017",
+    "tramway-2017"
+  ]
+}

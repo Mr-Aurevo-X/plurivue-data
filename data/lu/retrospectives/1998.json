@@ -1,0 +1,78 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1998,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1998",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "henri-lieutenant-representant-1998",
+      "date": "1998-03-04",
+      "title": "Le grand-duc héritier Henri devient lieutenant-représentant",
+      "summary": "Le 4 mars 1998, le grand-duc héritier Henri est nommé lieutenant-représentant du grand-duc Jean et exerce dès lors certaines prérogatives du chef de l'État.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/former-sovereigns/hrh-grand-duke-henri"
+        }
+      ]
+    },
+    {
+      "id": "banque-centrale-1998",
+      "date": "1998-06-01",
+      "title": "Création de la Banque centrale du Luxembourg",
+      "summary": "La Banque centrale du Luxembourg est créée le 1er juin 1998.",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1998_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "taux-conversion-franc-1998",
+      "date": "1998-12-31",
+      "title": "Fixation du taux de conversion du franc luxembourgeois",
+      "summary": "Le 31 décembre 1998, le taux de change du franc luxembourgeois face à l'écu à la clôture est de 40,3399 ; ce taux devient le taux fixe d'entrée du Luxembourg dans l'euro. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1998_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "henri-lieutenant-representant-1998",
+    "banque-centrale-1998"
+  ]
+}

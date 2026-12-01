@@ -1,0 +1,70 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1976,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1976",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "explosion-pfaffenthal-1976",
+      "date": "1976-05-30",
+      "title": "Explosion meurtrière au Pfaffenthal",
+      "summary": "Le 30 mai 1976, une explosion provoquée par une fuite d'essence détruit un bloc de maisons au Pfaffenthal, faisant 3 morts et au moins 20 blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1976_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "greve-fonction-publique-1976",
+      "date": "1976-12-18",
+      "title": "Grève de 10 000 agents du secteur public",
+      "summary": "Le 18 décembre 1976, 10 000 agents du secteur public se mettent en grève. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1976_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-aide-presse-1976",
+      "title": "Loi du 11 mars 1976 sur l'aide directe de l'État à la presse",
+      "summary": "La loi du 11 mars 1976 instaure une aide directe de l'État à la presse écrite.",
+      "adopted_on": "1976-03-11",
+      "law_date": "1976-03-11",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1976_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "explosion-pfaffenthal-1976"
+  ]
+}

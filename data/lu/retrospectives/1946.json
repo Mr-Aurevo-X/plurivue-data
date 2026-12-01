@@ -1,0 +1,132 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1946,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1946",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "convention-chemins-de-fer-1946",
+      "date": "1946-04-17",
+      "title": "Convention avec la France et la Belgique sur les chemins de fer",
+      "summary": "Le 17 avril 1946, le Luxembourg signe avec la France et la Belgique une convention confiant le réseau ferroviaire luxembourgeois à la Société nationale des chemins de fer luxembourgeois, dont la France et la Belgique détiennent chacune 24,5 %. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1946_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fondation-cfl-1946",
+      "date": "1946-05-14",
+      "title": "Fondation de la Société nationale des chemins de fer luxembourgeois",
+      "summary": "La Société nationale des chemins de fer luxembourgeois (CFL) est fondée le 14 mai 1946.",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1946_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "deces-charles-marx-1946",
+      "date": "1946-06-13",
+      "title": "Mort du ministre communiste Charles Marx",
+      "summary": "Le ministre de l'Assistance sociale et de la Santé publique Charles Marx (Parti communiste) meurt le 13 juin 1946 dans un accident de voiture. Dominique Urbany le remplace au gouvernement à partir du 22 juin 1946.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1946_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "visite-churchill-1946",
+      "date": "1946-07-14",
+      "title": "Visite de Winston Churchill à Luxembourg",
+      "summary": "L'ancien Premier ministre britannique Winston Churchill effectue une visite de deux jours à Luxembourg, les 14 et 15 juillet 1946.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Gouvernement luxembourgeois (SIP) — Les gouvernements depuis 1848",
+          "language": "fr",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1946_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "condamnation-prum-1946",
+      "date": "1946-11-28",
+      "title": "L'ancien Premier ministre Pierre Prüm condamné pour collaboration",
+      "summary": "Le 28 novembre 1946, l'ancien Premier ministre Pierre Prüm est condamné à quatre ans de prison pour collaboration avec l'Allemagne nazie. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1946_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "remaniement-1946",
+      "date": "1946-08-29",
+      "kind": "government",
+      "title": "Remaniement du gouvernement d'union nationale",
+      "summary": "Le 29 août 1946, l'indépendant Guillaume Konsbruck est remplacé au gouvernement par le chrétien-social Lambert Schaus.",
+      "sources": [
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1946_in_Luxembourg"
+        },
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "fondation-cfl-1946"
+  ]
+}

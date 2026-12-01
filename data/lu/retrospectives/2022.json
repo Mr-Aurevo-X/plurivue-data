@@ -1,0 +1,67 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 2022,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 2022",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "bettel-dea-2022",
+      "date": "2022-02-01",
+      "title": "Xavier Bettel demande le retrait de son DEA",
+      "summary": "Le 1er février 2022, Xavier Bettel annonce dans un communiqué du ministère d'État qu'il demande à l'université de lui retirer son diplôme d'études approfondies (DEA). (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Xavier_Bettel"
+        }
+      ]
+    },
+    {
+      "id": "variole-singe-2022",
+      "date": "2022-06-17",
+      "title": "Premiers cas de variole du singe",
+      "summary": "Le 17 juin 2022, le Luxembourg signale ses premiers cas confirmés de variole du singe. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/2022_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "constitution-chapitre-3-2022",
+      "date": "2022-12-22",
+      "title": "Adoption définitive du chapitre de la Constitution sur le grand-duc",
+      "summary": "Le chapitre III de la nouvelle Constitution, qui définit les pouvoirs, responsabilités et l'autorité du grand-duc, reçoit son approbation définitive le 22 décembre 2022. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Cour grand-ducale (monarchie.lu)",
+          "language": "en",
+          "url": "https://monarchie.lu/en/luxembourg-monarchy/history-nassau-dynasty"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "constitution-chapitre-3-2022"
+  ]
+}

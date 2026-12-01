@@ -1,0 +1,105 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "lu",
+  "year": 1951,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Luxembourg — rétrospective 1951",
+  "sources_note": "Faits datés au jour près, chacun vérifié dans le texte des sources citées : Wikipédia (FR/EN), la publication officielle du Service information et presse « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (gouvernement.lu, édition 2011) et le site de la Cour grand-ducale (monarchie.lu). Wikipédia, toutes langues confondues, compte pour une seule source. Les faits européens et mondiaux figurent dans les rétrospectives eu et world.",
+  "moments": [
+    {
+      "id": "cimetiere-hamm-perpetuite-1951",
+      "date": "1951-03-20",
+      "title": "Concession à perpétuité du cimetière américain de Hamm",
+      "summary": "Le 20 mars 1951, les États-Unis obtiennent le droit d'utiliser à perpétuité le terrain du cimetière et mémorial américain de Hamm. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1951_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "fondation-seo-1951",
+      "date": "1951-05-29",
+      "title": "Fondation de la Société électrique de l'Our",
+      "summary": "La Société électrique de l'Our (SEO) est fondée le 29 mai 1951. (Information non recoupée : une seule source disponible.)",
+      "category": "energie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1951_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-assurance-maladie-1951",
+      "title": "Loi du 29 août 1951 sur l'assurance maladie des fonctionnaires et employés",
+      "summary": "La loi du 29 août 1951 rend l'assurance maladie obligatoire pour les fonctionnaires et les employés.",
+      "adopted_on": "1951-08-29",
+      "law_date": "1951-08-29",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1951_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-partielles-1951",
+      "date": "1951-06-03",
+      "kind": "election",
+      "title": "Élections législatives partielles du 3 juin 1951",
+      "summary": "Lors des élections partielles du 3 juin 1951 dans le Centre et le Nord, le LSAP passe de 15 à 19 sièges et devient la principale force concurrente du CSV (21 sièges).",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1951_in_Luxembourg"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-dupong-bodson-1951",
+      "date": "1951-07-03",
+      "kind": "government",
+      "title": "Gouvernement Dupong/Bodson (CSV-LSAP)",
+      "summary": "Après les élections, le CSV change de partenaire : le gouvernement Dupong/Bodson, coalition du Parti chrétien-social et du Parti ouvrier socialiste, est en fonction du 3 juillet 1951 au 29 décembre 1953.",
+      "sources": [
+        {
+          "label": "SIP, « Les gouvernements du Grand-Duché de Luxembourg depuis 1848 » (2011)",
+          "url": "https://sip.gouvernement.lu/dam-assets/publications/brochure-livre/minist-etat/sip/livre/gouvernements_depuis_1848_-_version_2011/Gouvernements_depuis_1848-version_2011.pdf"
+        },
+        {
+          "label": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/1951_in_Luxembourg"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "cimetiere-hamm-perpetuite-1951"
+  ]
+}
