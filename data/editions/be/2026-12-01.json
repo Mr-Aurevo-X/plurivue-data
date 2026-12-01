@@ -1,0 +1,2700 @@
+{
+  "schema_version": "2",
+  "scope": "country",
+  "cadence": "daily",
+  "country": "be",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T12:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — édition du mardi 1er décembre 2026",
+  "title_i18n": {
+    "nl": "België — editie van dinsdag 1 december 2026",
+    "en": "Belgium — edition of Tuesday 1 December 2026"
+  },
+  "sources_note": "Édition complète du 1er décembre 2026 : chaque catégorie de l'application est couverte par deux dépêches, le maximum permis par le format (40 dépêches par édition). Quelques sujets de l'édition du 30 novembre sont repris tels quels lorsqu'ils restent d'actualité (effort budgétaire fédéral, Groupe des Dix, accueil de la petite enfance en Wallonie, urgences de Grammont, inflation, BCE). Les chiffres régionaux du budget proviennent de sources différentes (budget initial, projet de budget, budget ajusté) et ne sont pas directement comparables entre entités. Pas de cotation boursière intrajournalière : le BEL 20 est celui de la clôture du 30 novembre.",
+  "sources": [
+    {
+      "id": "rtbf",
+      "outlet": "RTBF",
+      "language": "fr",
+      "url": "https://www.rtbf.be/"
+    },
+    {
+      "id": "vrt",
+      "outlet": "VRT NWS",
+      "language": "nl",
+      "url": "https://www.vrt.be/vrtnws/"
+    },
+    {
+      "id": "vrtfr",
+      "outlet": "VRT NWS (français)",
+      "language": "fr",
+      "url": "https://www.vrt.be/vrtnws/fr/"
+    },
+    {
+      "id": "brf",
+      "outlet": "BRF",
+      "language": "de",
+      "url": "https://brf.be/"
+    },
+    {
+      "id": "lalibre",
+      "outlet": "La Libre",
+      "language": "fr",
+      "url": "https://www.lalibre.be/"
+    },
+    {
+      "id": "dhnet",
+      "outlet": "La DH",
+      "language": "fr",
+      "url": "https://www.dhnet.be/"
+    },
+    {
+      "id": "lavenir",
+      "outlet": "L'Avenir",
+      "language": "fr",
+      "url": "https://www.lavenir.net/"
+    },
+    {
+      "id": "sporza",
+      "outlet": "Sporza",
+      "language": "nl",
+      "url": "https://sporza.be/"
+    },
+    {
+      "id": "investing",
+      "outlet": "Investing.com",
+      "language": "fr",
+      "url": "https://fr.investing.com/"
+    },
+    {
+      "id": "politico",
+      "outlet": "Politico Europe",
+      "language": "en",
+      "url": "https://www.politico.eu/"
+    },
+    {
+      "id": "globenewswire",
+      "outlet": "GlobeNewswire (communiqué AvH)",
+      "language": "fr",
+      "url": "https://www.globenewswire.com/"
+    },
+    {
+      "id": "nbb-conso",
+      "outlet": "BNB — confiance des consommateurs (novembre 2026)",
+      "language": "fr",
+      "url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/indicateur-de-confiance-des-consommateurs-2026m11"
+    },
+    {
+      "id": "nbb-barometre",
+      "outlet": "BNB — baromètre de conjoncture (novembre 2026)",
+      "language": "fr",
+      "url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/barometre-de-conjoncture-2026m11"
+    },
+    {
+      "id": "sfp",
+      "outlet": "Service fédéral des Pensions — réforme 2025-2029",
+      "language": "fr",
+      "url": "https://www.sfpd.fgov.be/fr/changements/reforme-des-pensions"
+    },
+    {
+      "id": "csc",
+      "outlet": "CSC — recours contre les lois de flexibilisation",
+      "language": "fr",
+      "url": "https://www.lacsc.be/actualite/actualites-et-communiques-de-presse/newsdetail/2026/11/27/les-syndicats-saisissent-la-cour-constitutionnelle-contre-les-lois-de-flexibilisation-de-clarinval"
+    },
+    {
+      "id": "synova",
+      "outlet": "SYNOVA — lois Clarinval",
+      "language": "fr",
+      "url": "https://www.synova.be/fr/actualites-et-informations/lois-clarinval-cour-constitutionnelle"
+    },
+    {
+      "id": "engie",
+      "outlet": "ENGIE Belgique — communiqué du 4 novembre 2026",
+      "language": "fr",
+      "url": "https://corporate.engie.be/fr/presse/letat-belge-et-le-groupe-engie-ont-convenu-de-se-donner-un-delai-supplementaire-jusquau-12-decembre-2026-pour-la-conclusion-des-heads-of-terms"
+    },
+    {
+      "id": "rbfa",
+      "outlet": "Union belge de football (RBFA)",
+      "language": "fr",
+      "url": "https://www.rbfa.be/fr/nouvelles/25-red-flames-pour-affronter-la-coree-du-sud"
+    },
+    {
+      "id": "lesoir",
+      "outlet": "Le Soir",
+      "language": "fr",
+      "url": "https://www.lesoir.be/"
+    },
+    {
+      "id": "demain",
+      "outlet": "De Morgen",
+      "language": "nl",
+      "url": "https://www.demorgen.be/"
+    },
+    {
+      "id": "statbel-ipc",
+      "outlet": "Statbel — indice des prix de novembre 2026",
+      "language": "fr",
+      "url": "https://statbel.fgov.be/fr/nouvelles/linflation-seleve-509"
+    },
+    {
+      "id": "bosa-mc",
+      "outlet": "BOSA — Comité de monitoring (juillet 2026)",
+      "language": "fr",
+      "url": "https://bosa.belgium.be/fr/news/comite-de-monitoring-actualisation-2026-estimation-2027-et-estimation-pluriannuelle-2028-2031"
+    },
+    {
+      "id": "nbb",
+      "outlet": "Banque nationale de Belgique",
+      "language": "fr",
+      "url": "https://www.nbb.be/fr/actualites/decisions-de-politique-monetaire-octobre-2026"
+    },
+    {
+      "id": "ecb",
+      "outlet": "Banque centrale européenne — calendrier",
+      "language": "en",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "id": "lescrenier",
+      "outlet": "Ministre V. Lescrenier (Wallonie/FWB)",
+      "language": "fr",
+      "url": "https://lescrenier.wallonie.be/home/communiques-de-presse/presses/petite-enfance-creer-de-nouvelles-places-sauver-celles-qui-existent-et-soutenir-le-secteur-le-plan-d-action-de-la-ministre-lescrenier-s-accelere.html"
+    }
+  ],
+  "stories": [
+    {
+      "id": "vooruit-absent-mercredi",
+      "category": "politique",
+      "region": "federal",
+      "importance": "important",
+      "title": "Crise budgétaire : Vooruit ne viendra pas à la réunion de mercredi, Bart De Wever maintient l'invitation",
+      "summary": "Après une réunion de cinq heures lundi entre le Premier ministre et les présidents de la N-VA, du MR, des Engagés et du CD&V, Vooruit a fait savoir que Conner Rousseau ne compte pas, à ce stade, se rendre à la nouvelle réunion fixée mercredi 2 décembre. Vooruit dit ne pas avoir obtenu de garanties sur ses deux conditions : une taxe sur les millionnaires et la préservation de l'indexation.",
+      "summary_simple": "Le gouvernement fédéral ne s'entend pas sur le budget. Vooruit refuse pour l'instant de revenir à la table. Une réunion est prévue mercredi sans certitude sur sa présence.",
+      "summary_detailed": "Selon la RTBF, c'est le communiqué diffusé par le cabinet du Premier ministre après la réunion de lundi qui n'a pas convaincu Vooruit. Le parti estime que les quatre autres partenaires « devaient accepter la proposition d'accord entre Conner et le Premier ministre ». D'après des sources citées par la RTBF, le volet indexation de cet « accord » porterait sur l'exécution des modalités de réforme de l'indexation adoptées par les partenaires sociaux. Lundi, Vooruit avait d'abord vu dans cette réunion « un pas dans sa direction » (VRT). La réunion de mercredi doit se tenir sur la base des chiffres actualisés du Comité de monitoring.",
+      "why": "Sans accord des cinq partis, le gouvernement fédéral ne peut pas boucler le budget 2027.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Réunion de cinq heures lundi 30 novembre sans Vooruit ; nouvelle réunion convoquée mercredi 2 décembre.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Vooruit : les partenaires « devaient accepter la proposition d'accord entre Conner et le Premier ministre, et ils ne le font pas ».",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Vooruit voyait lundi « un pas dans sa direction ».",
+          "source_id": "vrtfr",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/conner-rousseau-refroidit-a-nouveau-les-ardeurs-de-l-arizona-11823486"
+        },
+        {
+          "outlet_id": "vrtfr",
+          "outlet": "VRT NWS (français)",
+          "language": "fr",
+          "url": "https://www.vrt.be/vrtnws/fr/2026/11/30/valerie-van-peel-espere-que-conner-rousseau-participera-finaleme/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "gravy-quitte-engages",
+      "category": "politique",
+      "region": "namur",
+      "importance": "standard",
+      "title": "Namur : inculpé dans un dossier financier, l'avocat Olivier Gravy quitte Les Engagés et ses mandats",
+      "summary": "L'avocat namurois et conseiller provincial Olivier Gravy a démissionné de l'ensemble de ses mandats et fonctions politiques et quitte Les Engagés. Son avocat confirme l'ouverture d'une instruction sur des opérations financières ; le parquet de Namur n'a pas encore communiqué. Le parti affirme que les faits concernent exclusivement son activité professionnelle.",
+      "summary_simple": "Un élu provincial de Namur quitte son parti et ses mandats. La justice enquête sur des opérations financières liées à son métier d'avocat. Il est présumé innocent.",
+      "why": "Le départ modifie la composition du conseil provincial de Namur.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Olivier Gravy démissionne de l'ensemble de ses mandats et fonctions politiques.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Les Engagés (fédération namuroise) : les faits « se rapportent exclusivement à l'activité professionnelle » de M. Gravy.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/30/inculpe-dans-un-dossier-financier-lavocat-namurois-olivier-gravy-quitte-les-engages-T77U2S3WEVBH3DJ3NCBGP3SHD4/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "prison-depistage-arrete",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Prisons : un arrêté royal fixe à partir du 1er décembre la procédure des tests de dépistage de drogues",
+      "summary": "Un arrêté royal complète la loi portée par la ministre de la Justice Annelies Verlinden : les directeurs de prison peuvent ordonner un test de salive ou d'urine sur indices individuels ou par échantillonnage aléatoire. Le contrôle se fait dans un espace fermé, en présence de deux membres du personnel du même sexe, sans contrainte physique. Un refus a les mêmes conséquences qu'un test positif.",
+      "summary_simple": "Les prisons ont désormais des règles précises pour tester les détenus aux drogues. Refuser le test compte comme un test positif. Le personnel sera formé avant.",
+      "summary_detailed": "Les détenus peuvent être soumis à des tests obligatoires depuis le 1er mai 2026, mais les modalités pratiques n'étaient pas fixées. En cas de résultat positif, le détenu dispose de 24 heures pour demander un réexamen de l'échantillon. Le déploiement sera progressif, via des projets pilotes, après une formation obligatoire du personnel de surveillance.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Tests possibles sur indices individuels ou par échantillonnage aléatoire, à partir de salive ou d'urine.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Un refus entraîne les mêmes conséquences qu'un test positif ; 24 heures pour demander un réexamen.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wallonie-hebergements-touristiques",
+      "category": "lois",
+      "region": "luxembourg",
+      "importance": "standard",
+      "title": "Wallonie : un projet de décret renforce le contrôle de tous les hébergements touristiques",
+      "summary": "Le projet de décret de la ministre wallonne du Tourisme Valérie Lescrenier (Les Engagés), adopté en commission du Tourisme du Parlement de Wallonie, prévoit un numéro d'enregistrement et des contrôles renforcés pour tous les hébergements touristiques : gîtes, chambres d'hôtes, hôtels, campings et aires de motor-home. Il vise notamment les locations de courte durée proposées sur des plateformes comme Airbnb ou Booking.com.",
+      "summary_simple": "La Wallonie veut savoir combien de logements sont loués aux touristes et où. Chaque logement aura un numéro. Le texte doit encore être voté en séance.",
+      "why": "La province de Luxembourg concentre une grande partie de l'offre touristique wallonne.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Projet de décret adopté en commission du Tourisme du Parlement de Wallonie.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Numéro d'enregistrement et contrôles renforcés pour tous les hébergements touristiques.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/luxembourg/2026/12/01/en-province-de-luxembourg-comme-partout-ailleurs-la-wallonie-va-controler-davantage-tous-les-hebergements-touristiques-WZVCFWED55FMZG7LSF45LBA334/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "assises-liege-verjans",
+      "category": "police-justice",
+      "region": "liege",
+      "importance": "standard",
+      "title": "Assises de Liège : Thomas Verjans reconnaît avoir immolé sa compagne à Ans en mai 2024",
+      "summary": "Lors de son interrogatoire lundi devant la cour d'assises de Liège, Thomas Verjans a reconnu être l'auteur de l'immolation de sa compagne, âgée de 44 ans, le 29 mai 2024 à Ans. La victime, brûlée aux deuxième et troisième degrés sur tout le corps, est décédée de ses blessures. L'accusé a parlé d'« une espèce de pulsion ».",
+      "summary_simple": "Un homme jugé à Liège reconnaît avoir brûlé sa compagne en 2024. Elle est morte de ses blessures. Le procès continue devant un jury.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Faits du 29 mai 2024 à Ans ; victime de 44 ans.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "L'accusé : « Je ne me sers pas de l'alcool comme une excuse. [...] J'ai explosé. »",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/assises-de-liege-thomas-verjans-reconnait-avoir-immole-sa-compagne-a-ans-11823385"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "brabant-wallon-tentatives-meurtre",
+      "category": "police-justice",
+      "region": "brabant-wallon",
+      "importance": "standard",
+      "title": "Brabant wallon : 318 meurtres et tentatives recensés entre 2015 et 2025",
+      "summary": "Entre 2015 et 2025, la police a recensé 318 faits de meurtre ou de tentative de meurtre dans les 27 communes du Brabant wallon, soit environ une tentative toutes les deux semaines. Dans 48 cas, le meurtre a été accompli ; les tentatives représentent près de 85 % des faits. Braine-l'Alleud arrive en tête avec 40 faits, devant Nivelles et Wavre.",
+      "summary_simple": "En onze ans, 48 meurtres et 270 tentatives ont été comptés en Brabant wallon. La plupart des tentatives échouent. Braine-l'Alleud compte le plus de faits.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "318 faits (48 meurtres accomplis, 270 tentatives) entre 2015 et 2025.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Braine-l'Alleud : 40 faits sur la période.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/brabant/2026/12/01/une-tentative-de-meurtre-toutes-les-deux-semaines-en-brabant-wallon-P57A3G2AW5BHDKFR6VOQELPBUY/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "aarschot-discrimination-excursion",
+      "category": "education",
+      "region": "brabant-flamand",
+      "importance": "standard",
+      "title": "Aarschot : l'Institut flamand des droits humains conclut à une discrimination envers une élève écartée d'une excursion",
+      "summary": "L'Institut flamand des droits humains estime que le Sint-Jozefscollege d'Aarschot a discriminé une élève de sixième en refusant sa participation à une randonnée de trois jours dans les Ardennes, en mars 2026, parce qu'elle s'était déjà évanouie ou sentie mal à l'école.",
+      "summary_simple": "Une école d'Aarschot n'a pas laissé une élève partir en excursion à cause de malaises passés. Un institut officiel dit que c'est de la discrimination.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Excursion prévue du 4 au 6 mars 2026 ; l'élève avait choisi la randonnée de trois jours.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/sint-jozefscollege-aarschot-klasuitstap/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "fwb-ecoles-privees",
+      "category": "education",
+      "region": "communaute-francaise",
+      "importance": "standard",
+      "title": "Fédération Wallonie-Bruxelles : environ 1.200 élèves en école privée, un chiffre en hausse",
+      "summary": "En 2025-2026, un peu plus de 3.600 élèves étaient inscrits dans l'enseignement à domicile en Fédération Wallonie-Bruxelles : plus de 2.400 suivaient « l'école à la maison » et environ 1.200 une école privée, dont le coût peut atteindre 51.000 euros par an. La Belgique francophone compte 867.000 élèves.",
+      "summary_simple": "Peu d'élèves francophones vont dans une école privée, mais leur nombre augmente. Certaines écoles coûtent très cher.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Environ 1.200 élèves en école privée en 2025-2026, sur 867.000 élèves en Belgique francophone.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/enseignement/2026/12/01/malgre-leurs-prix-pouvant-atteindre-jusqua-51000-par-an-les-ecoles-privees-ont-la-cote-SR5ZK7ACW5B33P3VJFZW4NX64I/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "flandre-onthaalouders-economie-annulee",
+      "category": "petite-enfance",
+      "region": "flandre",
+      "importance": "important",
+      "title": "Flandre : la ministre Zuhal Demir renonce à l'économie de 8,4 millions sur les accueillantes d'enfants",
+      "summary": "La ministre flamande du Travail Zuhal Demir (N-VA) revient sur la suppression, prévue au 1er avril, de la réduction de cotisations sociales des accueillantes d'enfants sous statut sui generis, une économie de 8,4 millions d'euros. Elle qualifie la mesure de « fautive » et promet une « indemnité correcte et durable ». Le secteur craignait la disparition d'environ 20.000 places d'accueil.",
+      "summary_simple": "Le gouvernement flamand voulait économiser sur les accueillantes d'enfants. Le secteur craignait la perte de 20.000 places. La ministre a fait marche arrière.",
+      "why": "Selon le secteur, environ une place d'accueil sur cinq en Flandre était concernée.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Zuhal Demir qualifie l'économie de « fautive » et « malheureuse ».",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Le secteur estimait que 3.000 accueillantes pourraient être licenciées et 20.000 places disparaître.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/minister-demir-erkent-fout-bij-besparing-op-onthaalouders-en-bel/"
+        },
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/19/de-sector-van-kinderopvang-vreest-dat-20-000-kinderopvangplaatse/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "wallonie-places-accueil",
+      "category": "petite-enfance",
+      "region": "wallonie",
+      "importance": "standard",
+      "title": "Petite enfance : la Wallonie annonce 34 millions pour créer 719 places d'accueil et en préserver 2.581",
+      "summary": "Le cabinet de la ministre Valérie Lescrenier annonce près de 34 millions d'euros d'investissements en Région wallonne pour créer 719 places d'accueil de la petite enfance et en préserver 2.581. En Fédération Wallonie-Bruxelles, une aide exceptionnelle de 5,7 millions d'euros vise les milieux non subventionnés et 3,45 millions la revalorisation du personnel.",
+      "summary_simple": "La Wallonie veut ouvrir 719 nouvelles places de crèche et rénover des crèches pour en sauver 2.581. Elle met environ 34 millions d'euros. Il y a aussi de l'argent pour le personnel.",
+      "summary_detailed": "Le plan de rénovation RENO mobilise 16,97 millions d'euros pour 70 projets couvrant 2.581 places existantes et 39 nouvelles places. Un appel à projets « mini-accueil » vise 680 nouvelles places dans des bâtiments existants. Selon le communiqué, 2.093 places ont fermé entre 2019 et 2025 et plus de 4.500 places pourraient être menacées d'ici cinq ans en raison de l'état des bâtiments. Les projets financés sur les crédits 2027 dépendent de l'approbation du budget et d'une décision de l'ONE.",
+      "why": "Le manque de places d'accueil pèse sur l'emploi des parents et l'accès aux crèches.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Communiqué du 21 novembre 2026 : près de 34 millions d'euros pour créer 719 places et en préserver 2.581 en Région wallonne.",
+          "source_id": "lescrenier",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon le même communiqué, 2.093 places ont fermé entre 2019 et 2025.",
+          "source_id": "lescrenier",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [],
+      "image": null
+    },
+    {
+      "id": "pensions-recours-cour-constitutionnelle",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "important",
+      "title": "Réforme des pensions : deux recours en annulation déposés devant la Cour constitutionnelle",
+      "summary": "Un recours collectif de 26.000 requérants réunis par le PTB a été déposé le 26 novembre contre la réforme des pensions, suivi le 27 novembre de celui de la Coalition Pension, qui regroupe une vingtaine d'organisations dont des syndicats. Les requérants contestent notamment le malus pour pension anticipée, jugé discriminatoire pour les temps partiels, et le changement des règles en cours de carrière.",
+      "summary_simple": "Des citoyens et des associations demandent à la Cour constitutionnelle d'annuler une partie de la réforme des pensions. Ils la jugent injuste pour les temps partiels.",
+      "summary_detailed": "Le malus vise ceux qui partent en pension anticipée sans 35 années de carrière d'au moins 156 jours chacune et 7.020 jours au total. Le PTB attaque aussi le durcissement de l'accès à la pension anticipée et des changements dans les pensions des fonctionnaires. La Coalition Pension invoque notamment le principe de standstill, qui interdit de réduire significativement la protection sociale sans but légitime et proportionné. La loi a été votée le 28 mai 2026 et publiée au Moniteur le 1er juin 2026.",
+      "why": "Un recours en annulation ne suspend pas la loi : la réforme reste applicable tant que la Cour ne s'est pas prononcée.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Recours de 26.000 requérants (PTB) déposé le 26 novembre ; recours de la Coalition Pension le 27 novembre.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Loi votée le 28 mai 2026, publiée au Moniteur belge le 1er juin 2026.",
+          "source_id": "sfp",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/la-reforme-des-pensions-contestee-des-recours-collectifs-en-annulation-depose-devant-la-cour-constitutionnelle-11821582"
+        }
+      ],
+      "opposing_views": {
+        "sides": [
+          {
+            "label": "Requérants",
+            "arguments": [
+              {
+                "text": "Le malus est discriminatoire pour les personnes à temps partiel, surtout des femmes, et pour les personnes peu diplômées qui ont commencé tôt.",
+                "attribution": "Kim De Witte, député PTB",
+                "source_id": "rtbf"
+              }
+            ]
+          },
+          {
+            "label": "Gouvernement",
+            "arguments": [
+              {
+                "text": "La réforme a été votée par la Chambre le 28 mai 2026 ; elle s'applique aux pensions prenant cours à partir de 2027, avec des exceptions pour ceux qui remplissent déjà les conditions.",
+                "attribution": "Service fédéral des Pensions",
+                "source_id": "sfp"
+              }
+            ]
+          }
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "pensions-regles-2027",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Pensions : ce qui change au 1er janvier 2027 pour la pension anticipée",
+      "summary": "Selon le Service fédéral des Pensions, à partir de 2027, une année de carrière ne compte pour la pension anticipée que si elle comporte au moins 156 jours de travail ou assimilés. Une nouvelle possibilité de départ à 60 ans est créée pour les carrières d'au moins 42 ans comptant chacune au moins 234 jours de travail effectif.",
+      "summary_simple": "En 2027, les règles de la pension anticipée changent. Il faut au moins 156 jours de travail par année. Après 42 longues années de travail, on pourra partir à 60 ans.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "À partir de 2027 : 156 jours minimum par année de carrière pour la pension anticipée.",
+          "source_id": "sfp",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Départ possible à 60 ans avec 42 années de carrière d'au moins 234 jours effectifs.",
+          "source_id": "sfp",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "sfp",
+          "outlet": "Service fédéral des Pensions — réforme 2025-2029",
+          "language": "fr",
+          "url": "https://www.sfpd.fgov.be/fr/changements/reforme-des-pensions"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "malades-longue-duree-1er-decembre",
+      "category": "travail",
+      "region": "federal",
+      "importance": "important",
+      "title": "Malades de longue durée : un suivi plus serré entre en vigueur ce 1er décembre",
+      "summary": "Un nouveau volet de la réforme de l'incapacité de travail du ministre de la Santé Frank Vandenbroucke (Vooruit) s'applique depuis ce mardi. Les malades de longue durée doivent revoir chaque année leur médecin traitant, qui confirme l'incapacité ; un certificat est valable trois mois au plus la première année. Les mutualités réexaminent 218.000 dossiers et organisent au moins un entretien tous les quatre ans.",
+      "summary_simple": "Les personnes malades depuis longtemps seront plus suivies. Elles verront leur médecin chaque année. L'objectif est d'aider plus de personnes à reprendre le travail.",
+      "summary_detailed": "Un accompagnement professionnel est possible dès le septième mois de maladie pour qui veut reprendre le travail, et les employeurs qui réintègrent un malade de longue durée reçoivent une prime plus élevée. L'an dernier, plus de 576.000 personnes percevaient une indemnité d'invalidité, c'est-à-dire une incapacité de plus d'un an. Des exceptions sont prévues pour certaines situations.",
+      "why": "Plus d'un demi-million de personnes sont en invalidité en Belgique.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "218.000 dossiers réexaminés par les mutualités ; entretien au moins tous les quatre ans.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Plus de 576.000 personnes percevaient une indemnité d'invalidité l'an dernier.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/nieuwe-regels-voor-langdurig-zieken-wat-verandert-er/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bruxelles-economie-sociale-700-emplois",
+      "category": "travail",
+      "region": "bruxelles",
+      "importance": "standard",
+      "title": "Bruxelles : 700 emplois menacés dans l'économie sociale d'insertion selon le secteur, manifestation devant le cabinet Hublet",
+      "summary": "Selon les fédérations FeBISP et FeBIO et les syndicats FGTB, CSC et Synova, près de 700 personnes pourraient perdre leur emploi au 1er janvier 2027 dans l'économie sociale mandatée en insertion (ESMI) à Bruxelles. Le secteur manifestait mardi devant le cabinet du ministre bruxellois de l'Emploi Laurent Hublet (Les Engagés), qui assure que « le dialogue n'a pas été rompu » et dit travailler à des ajustements.",
+      "summary_simple": "Le secteur de l'insertion à Bruxelles craint 700 pertes d'emploi en 2027. Il manifeste. Le ministre dit qu'il continue à discuter.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "FeBISP, FeBIO, FGTB, CSC et Synova : près de 700 emplois menacés au 1er janvier 2027.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Laurent Hublet : « le dialogue n'a pas été rompu ».",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/bruxelles/2026/12/01/700-emplois-menaces-dans-leconomie-sociale-bruxelloise-laurent-hublet-assure-travailler-a-des-ajustements-6UKMU55P3ZC7RECGRIXIDBJPAU/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "syndicats-recours-lois-clarinval",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "important",
+      "title": "Lois de flexibilisation : FGTB, CSC et SYNOVA demandent leur annulation à la Cour constitutionnelle",
+      "summary": "Le 27 novembre, la FGTB, la CSC et SYNOVA ont introduit des recours en annulation contre les lois de flexibilisation du ministre de l'Emploi David Clarinval (MR) adoptées en mai et juin 2026. Elles visent la réduction des délais de préavis, les contrats d'un dixième de temps (3,8 heures par semaine), la levée de l'interdiction du travail de nuit et la baisse des primes de nuit. Les syndicats attendent un arrêt au printemps 2028.",
+      "summary_simple": "Les syndicats demandent à la Cour constitutionnelle d'annuler des lois sur le travail plus flexible. Ils les jugent contraires aux droits des travailleurs.",
+      "summary_detailed": "Selon les syndicats, un travailleur licencié après cinq mois n'a plus qu'une semaine de préavis, contre cinq auparavant, et le plafonnement du préavis à 52 semaines pourrait constituer une discrimination indirecte liée à l'âge. Ils invoquent le principe d'égalité, le principe de standstill (article 23 de la Constitution) et la Charte sociale européenne révisée.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Recours introduits le vendredi 27 novembre 2026 par la FGTB, la CSC et SYNOVA.",
+          "source_id": "csc",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Les syndicats : préavis d'une semaine après cinq mois d'occupation, contre cinq semaines auparavant.",
+          "source_id": "synova",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Arrêt attendu « en principe » au printemps 2028, selon les syndicats.",
+          "source_id": "csc",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/27/les-syndicats-saisissent-la-cour-constitutionnelle-contre-les-lois-de-flexibilisation-NCD66Y2U4JB3JML34MXDZ23FVU/"
+        },
+        {
+          "outlet_id": "csc",
+          "outlet": "CSC — recours contre les lois de flexibilisation",
+          "language": "fr",
+          "url": "https://www.lacsc.be/actualite/actualites-et-communiques-de-presse/newsdetail/2026/11/27/les-syndicats-saisissent-la-cour-constitutionnelle-contre-les-lois-de-flexibilisation-de-clarinval"
+        },
+        {
+          "outlet_id": "synova",
+          "outlet": "SYNOVA — lois Clarinval",
+          "language": "fr",
+          "url": "https://www.synova.be/fr/actualites-et-informations/lois-clarinval-cour-constitutionnelle"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "groupe-des-dix-sans-accord",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "important",
+      "title": "Groupe des Dix : pas d'accord sur la réforme de l'indexation et de la norme salariale",
+      "summary": "Les négociations du Groupe des Dix, principale instance de concertation entre syndicats et employeurs, se sont terminées lundi à 19 h 45 sans accord, selon la FEB. Elles portent sur la loi sur la modération salariale et sur l'indexation automatique des salaires. Les partenaires sociaux ont en principe jusqu'à la fin de l'année pour aboutir.",
+      "summary_simple": "Les syndicats et les patrons n'ont pas trouvé d'accord lundi sur la façon de calculer les hausses de salaire. Ils ont encore jusqu'à la fin de l'année. Ce dossier est lié au budget fédéral.",
+      "summary_detailed": "Le Groupe des Dix tente depuis des mois de réformer la loi de 1996 sur la modération salariale, qui empêche les salaires de croître plus vite que chez les voisins, et le mécanisme d'indexation automatique. Les discussions de lundi ont pris fin à 19 h 45 sans accord, selon la porte-parole de la FEB. Les employeurs se disent « constructifs » et disponibles pour poursuivre. Le résultat de cette concertation est lié au budget fédéral : Vooruit demande que le gouvernement n'intervienne pas sur l'index au-delà de ce que les partenaires sociaux concluront.",
+      "why": "Le résultat de cette concertation influence l'évolution des salaires de millions de travailleurs et une partie des économies budgétaires prévues.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les négociations du Groupe des Dix ont pris fin le 30 novembre à 19 h 45 sans accord, selon la FEB.",
+          "source_id": "lesoir",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Les partenaires sociaux disposent en principe jusqu'à la fin de l'année pour mener ces discussions.",
+          "source_id": "lalibre",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "FEB : « Les employeurs restent constructifs à la table des négociations et demeurent disponibles pour la poursuite des discussions. »",
+          "source_id": "lalibre",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lesoir",
+          "outlet": "Le Soir",
+          "language": "fr",
+          "url": "https://www.lesoir.be/785829/article/2026-11-30/indexation-salariale-syndicats-et-patronat-ne-sont-pas-parvenus-un-accord"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/30/le-groupe-des-dix-nest-pas-parvenu-a-un-accord-sur-la-reforme-des-salaires-HBACFRLWFFFHDM76FUWHWKQYM4/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "effort-budgetaire-index",
+      "category": "budget",
+      "region": "federal",
+      "importance": "important",
+      "title": "Effort budgétaire fédéral : l'objectif relevé à au moins 11 milliards, l'index au centre du désaccord",
+      "summary": "Selon De Morgen, les présidents de la majorité ont décidé la semaine dernière de porter l'effort budgétaire de 10 à au moins 11 milliards d'euros, en raison d'une facture d'intérêts supplémentaire pouvant atteindre 2 milliards. Le tableau budgétaire du Premier ministre prévoit 1,1 milliard d'économies liées à l'indexation, un volet que Vooruit veut réduire. Les chiffres actualisés du Comité de monitoring sont attendus mercredi.",
+      "summary_simple": "Le gouvernement doit trouver plus d'argent qu'annoncé, au moins 11 milliards d'euros. Une partie des économies touche l'indexation des revenus. C'est le point qui bloque avec Vooruit.",
+      "summary_detailed": "En juillet 2026, le Comité de monitoring estimait le déficit de l'entité I (pouvoir fédéral et sécurité sociale) à 25,7 milliards d'euros en 2026, soit 3,9 % du PIB, et à 30,3 milliards en 2027 (4,4 % du PIB), sans nouvelles mesures. Selon De Morgen, l'effort négocié est passé de 10 à au moins 11 milliards d'euros ; Les Engagés seraient prêts à aller jusqu'à 13 milliards. Le tableau du Premier ministre contient 1,1 milliard d'euros d'économies sur l'index. Selon des sources citées par L'Avenir, il a été question lundi de limiter cette intervention à 500 millions d'euros et de renforcer la taxe sur les comptes-titres ; la N-VA dément toute « fiscalité supplémentaire », selon De Morgen. Une nouvelle estimation officielle est attendue mercredi.",
+      "why": "L'ampleur de l'effort et la répartition des économies déterminent l'évolution des revenus indexés, des impôts et des services publics fédéraux.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Comité de monitoring (juillet 2026) : déficit de l'entité I de 25,7 milliards d'euros (3,9 % du PIB) en 2026 et 30,3 milliards (4,4 % du PIB) en 2027.",
+          "source_id": "bosa-mc",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon De Morgen, l'effort budgétaire est passé de 10 à au moins 11 milliards d'euros, en raison d'une facture d'intérêts supplémentaire pouvant atteindre 2 milliards.",
+          "source_id": "demain",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon De Morgen, le tableau budgétaire du Premier ministre prévoit 1,1 milliard d'euros d'économies sur l'index ; Vooruit veut réduire ce montant de moitié.",
+          "source_id": "demain",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon des sources citées par L'Avenir, une limitation de l'intervention sur l'index à 500 millions d'euros a été évoquée lundi.",
+          "source_id": "lavenir",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "À la N-VA, selon De Morgen : « Il n'est pas question de fiscalité supplémentaire. »",
+          "source_id": "demain",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "demain",
+          "outlet": "De Morgen",
+          "language": "nl",
+          "url": "https://www.demorgen.be/politiek/de-wever-staat-voor-cruciale-vergadering-overleeft-zijn-arizona-regering-de-dag~b64a7dd8/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/30/budget-federal-larizona-senlise-dans-un-dialogue-de-sourds-ce-quil-faut-retenir-de-cette-journee-de-negociations-infructueuses-YBP67R5FSBEX3PP4QDAZNVLLQI/"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/crise-gouvernementale-bart-de-wever-lance-une-nouvelle-invitation-aux-cinq-presidents-de-parti-vooruit-decline-11823289"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "f35-inspection-finances",
+      "category": "budget",
+      "region": "federal",
+      "importance": "important",
+      "title": "F-35 supplémentaires : l'Inspection des finances émet des réserves avant l'examen en commission mercredi",
+      "summary": "L'Inspection des finances s'interroge sur l'achat de onze F-35 supplémentaires, selon un rapport consulté par L'Echo et De Tijd et relayé par La Libre. Elle estime le marché à un peu moins de 2,4 milliards d'euros entre 2026 et 2035, dont 1,38 milliard pour les appareils. Le dossier doit être examiné mercredi par la commission des achats militaires de la Chambre.",
+      "summary_simple": "Le gouvernement veut acheter onze avions de chasse en plus. Un organe de contrôle des dépenses a des doutes. Les députés en parlent mercredi.",
+      "why": "La décision engage le budget de la Défense jusqu'en 2035, en pleine crise budgétaire.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Coût estimé : un peu moins de 2,4 milliards d'euros étalés entre 2026 et 2035, dont 1,38 milliard (euros de 2026) pour les 11 appareils.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Examen par la commission des achats militaires de la Chambre le mercredi 2 décembre.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/conjoncture/2026/12/01/achat-de-11-avions-f-35-supplementaires-linspection-des-finances-doute-du-choix-du-gouvernement-et-demande-NDIA7LLVSVADPPH4UUAFJYMQGQ/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "sint-truiden-regles-commerces",
+      "category": "regions",
+      "region": "limbourg",
+      "importance": "standard",
+      "title": "Saint-Trond impose de nouvelles règles aux commerces, plus strictes pour les night-shops et librairies",
+      "summary": "Le conseil communal de Saint-Trond a décidé lundi qu'à partir du 1er janvier, tout nouveau commerce accessible au public devra d'abord se déclarer à la ville. Des règles plus strictes s'appliqueront aux minimarkets et aux librairies. La ville dit vouloir mieux informer les exploitants sur les permis, la sécurité incendie et les assurances, et veiller à la qualité de vie.",
+      "summary_simple": "À Saint-Trond, les nouveaux magasins devront s'inscrire à la ville. Les petites épiceries auront plus de règles.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Obligation de déclaration préalable pour les nouveaux commerces à partir du 1er janvier.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/sint-truiden-wil-vanaf-2027-nieuwe-regels-voor-handelszaken-du/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "beloeil-taxe-friches",
+      "category": "regions",
+      "region": "hainaut",
+      "importance": "standard",
+      "title": "Beloeil : une taxe sur les friches industrielles de plus de 1.000 m² dès 2027",
+      "summary": "Le conseil communal de Beloeil a voté à l'unanimité un règlement-taxe visant, de 2027 à 2032, les propriétaires de sites d'activité économique désaffectés de plus de 1.000 m². La commune veut les inciter à entretenir, rénover ou assainir leurs bâtiments et éviter l'apparition de nouveaux chancres.",
+      "summary_simple": "Beloeil va taxer les vieux sites industriels abandonnés. Le but est que les propriétaires les entretiennent ou les rénovent.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Taxe votée à l'unanimité ; période 2027-2032 ; sites de plus de 1.000 m².",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/tournai-ath-mouscron/beloeil-peruwelz-leuze/2026/12/01/beloeil-une-nouvelle-taxe-pour-lutter-contre-les-friches-industrielles-des-2027-CCNPCIUZNJDVJJYCJBTHMCHCIU/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bnb-confiance-chefs-entreprise",
+      "category": "macro",
+      "region": "federal",
+      "importance": "important",
+      "title": "Conjoncture : la confiance des chefs d'entreprise recule à -14,7, au plus bas depuis mai 2025",
+      "summary": "Selon le baromètre de conjoncture de la Banque nationale publié le 24 novembre, la courbe synthétique globale est passée de -9,8 en octobre à -14,7 en novembre. Le recul est surtout marqué dans l'industrie manufacturière (de -9,2 à -16,6) ; la confiance progresse dans la construction pour le deuxième mois consécutif.",
+      "summary_simple": "Les patrons belges sont plus pessimistes en novembre. C'est surtout vrai dans l'industrie. Seule la construction va un peu mieux.",
+      "summary_detailed": "Dans l'enquête trimestrielle d'octobre sur les conditions de crédit, la part d'entreprises jugeant les conditions restrictives est passée de 19,8 % en juillet à 34,3 %, avec un durcissement particulièrement marqué dans la construction (de 16,7 à 42,2 %). La courbe synthétique lissée, qui reflète la tendance de fond, reste légèrement orientée à la hausse.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Courbe synthétique globale : -9,8 en octobre, -14,7 en novembre 2026.",
+          "source_id": "nbb-barometre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Industrie manufacturière : de -9,2 à -16,6 ; construction : de -8,3 à -6,4.",
+          "source_id": "nbb-barometre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "nbb-barometre",
+          "outlet": "BNB — baromètre de conjoncture (novembre 2026)",
+          "language": "fr",
+          "url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/barometre-de-conjoncture-2026m11"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bnb-confiance-consommateurs",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Consommateurs : la confiance reste à -13 en novembre, les craintes de chômage augmentent",
+      "summary": "L'indicateur de confiance des consommateurs de la BNB est resté à -13 en novembre, son niveau le plus bas depuis avril 2025, après trois baisses consécutives. Les ménages sont un peu moins pessimistes sur la situation économique (-43 contre -44) et leurs finances (-5 contre -7), mais leurs prévisions de chômage se dégradent (23 contre 19).",
+      "summary_simple": "Les ménages belges restent pessimistes. Ils craignent davantage le chômage. Ils voient un peu mieux leur situation financière.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Indicateur de confiance des consommateurs : -13 en octobre et en novembre 2026.",
+          "source_id": "nbb-conso",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Prévisions de chômage : 19 en octobre, 23 en novembre (une hausse est défavorable).",
+          "source_id": "nbb-conso",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "nbb-conso",
+          "outlet": "BNB — confiance des consommateurs (novembre 2026)",
+          "language": "fr",
+          "url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/indicateur-de-confiance-des-consommateurs-2026m11"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "geraardsbergen-urgences",
+      "category": "sante",
+      "region": "flandre-orientale",
+      "importance": "standard",
+      "title": "Grammont : marche blanche contre la fermeture des urgences spécialisées au 1er janvier",
+      "summary": "Plusieurs centaines de personnes ont participé dimanche à Grammont (Geraardsbergen) à une marche blanche contre le projet du groupe hospitalier AZORG de fermer le service d'urgences spécialisées et le SMUR du site au 1er janvier 2027. Un poste de soins plus léger le remplacerait, pour les blessures légères.",
+      "summary_simple": "À Grammont, des centaines de personnes ont marché contre la fermeture des urgences de l'hôpital. La fermeture est prévue le 1er janvier. Les habitants craignent des secours plus lents.",
+      "summary_detailed": "La marche était organisée par les communes de Grammont, Pajottegem et Bever. Le bourgmestre Fernand Van Trimpont a mis le groupe hospitalier en demeure. Selon les autorités flamandes citées par VRT NWS, le service ne doit pas nécessairement fermer : le problème est qu'un neurologue n'est pas toujours de garde, et la question peut être réglée en interne. AZORG affirme que la qualité des soins restera assurée. Le personnel indique que le SMUR intervient plus de 1.000 fois par an.",
+      "why": "La fermeture modifierait l'accès aux soins urgents pour plusieurs communes du sud de la Flandre-Orientale.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "AZORG a annoncé la fermeture des urgences spécialisées et du SMUR du site de Grammont au 1er janvier 2027.",
+          "source_id": "vrt",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Les autorités flamandes, selon VRT NWS : si l'hôpital règle en interne la garde de neurologie, le service d'urgences peut rester ouvert.",
+          "source_id": "vrt",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Le personnel des urgences : « Notre SMUR intervient plus de 1.000 fois par an. » (traduction)",
+          "source_id": "vrt",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/29/geraardsbergen-spoed-witte-mars/"
+        }
+      ],
+      "image": {
+        "url": "https://images.vrt.be/vrtnws_share/2026/11/29/c04b67d7-acb0-4190-bea6-d440a6670ba6.jpg",
+        "credit": "VRT NWS — image de l'article",
+        "source_url": "https://www.vrt.be/vrtnws/nl/2026/11/29/geraardsbergen-spoed-witte-mars/"
+      }
+    },
+    {
+      "id": "moustique-tigre-22-communes",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Moustique tigre : détecté dans 22 communes belges cette année, dont 11 pour la première fois",
+      "summary": "Le moustique tigre a été détecté dans 22 communes belges entre mai et octobre, dont 11 pour la première fois, signalent Sciensano et l'Institut de médecine tropicale. Les deux institutions demandent d'agir aussi en hiver pour empêcher la survie des œufs et ralentir la propagation de cette espèce, vectrice de maladies.",
+      "summary_simple": "Le moustique tigre est présent dans plus de communes belges. Il peut transmettre des maladies. Il faut détruire ses œufs aussi en hiver.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "22 communes concernées entre mai et octobre 2026, dont 11 nouvelles.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/sciensano-declare-ouverte-la-chasse-au-moustique-tigre-son-territoire-s-est-elargi-il-faut-detruire-ses-oeufs-11823279"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "elia-augmentation-capital",
+      "category": "energie",
+      "region": "federal",
+      "importance": "important",
+      "title": "Elia lève 1,625 milliard d'euros pour financer ses investissements dans le réseau électrique",
+      "summary": "Elia Group, maison mère du gestionnaire du réseau de transport d'électricité, a placé 13 millions d'actions nouvelles à 125 euros auprès d'investisseurs qualifiés, soit 1,625 milliard d'euros. Les fonds financeront ses activités régulées et son programme d'investissement 2027-2031. Les nouvelles actions doivent être admises sur Euronext Brussels le 4 décembre.",
+      "summary_simple": "Elia, qui gère les grandes lignes électriques, récolte 1,6 milliard d'euros auprès d'investisseurs. L'argent servira à moderniser le réseau.",
+      "why": "Elia gère le réseau belge de transport d'électricité à haute tension ; la levée finance son programme d'investissement 2027-2031.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "13 millions d'actions nouvelles à 125 euros, décote d'environ 4,2 % sur la clôture du 30 novembre (132,50 euros).",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Livraison et admission des nouvelles actions prévues le vendredi 4 décembre 2026.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/01/le-groupe-elia-boucle-avec-succes-son-augmentation-de-capital-d1625-milliard-deuros-H63HU5L2FFCT7LPC5DQBIRUZK4/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "nucleaire-engie-etat-12-decembre",
+      "category": "energie",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Nucléaire : l'État et ENGIE ont jusqu'au 12 décembre pour conclure les grandes lignes d'une reprise",
+      "summary": "L'État belge, ENGIE et Electrabel ont reporté au 12 décembre 2026 la date cible pour conclure les « Heads of Terms » d'une éventuelle acquisition des activités nucléaires par l'État, prévus par la lettre d'intention du 29 avril. Selon ENGIE, des divergences significatives subsistent, notamment sur la valorisation de la transaction.",
+      "summary_simple": "L'État belge discute avec ENGIE pour racheter les centrales nucléaires. Ils se sont donné jusqu'au 12 décembre. Ils ne sont pas d'accord sur le prix.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Nouvelle date cible : 12 décembre 2026 (communiqué du 4 novembre).",
+          "source_id": "engie",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "ENGIE : « des divergences significatives subsistent, notamment sur la valorisation ».",
+          "source_id": "engie",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "engie",
+          "outlet": "ENGIE Belgique — communiqué du 4 novembre 2026",
+          "language": "fr",
+          "url": "https://corporate.engie.be/fr/presse/letat-belge-et-le-groupe-engie-ont-convenu-de-se-donner-un-delai-supplementaire-jusquau-12-decembre-2026-pour-la-conclusion-des-heads-of-terms"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "nationalite-belge-record-2025",
+      "category": "societe",
+      "region": "federal",
+      "importance": "important",
+      "title": "Nationalité belge : 69.017 acquisitions en 2025, un record en hausse de 15 %",
+      "summary": "Un nombre record de 69.017 personnes ont obtenu la nationalité belge en 2025, soit 15 % de plus qu'en 2024, selon Myria. Le centre l'explique notamment par la hausse annoncée des droits d'enregistrement fédéraux et par la réforme de la législation, que de nombreux demandeurs ont anticipées. Pour la première fois, plus de 20.000 ressortissants de l'UE sont devenus belges en un an (+31 %).",
+      "summary_simple": "Près de 70.000 personnes sont devenues belges en 2025. C'est un record. Beaucoup ont fait la demande avant que la procédure coûte plus cher.",
+      "summary_detailed": "La hausse est particulièrement nette chez les Français (+51 %) et les Polonais (+36 %). En nombres absolus, les principaux groupes sont les (ex-)ressortissants marocains (6.502), roumains (4.366) et syriens (4.200).",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "69.017 acquisitions de la nationalité belge en 2025 (+15 %), selon Myria.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Plus de 20.000 ressortissants de l'UE (+31 %) ; Français +51 %, Polonais +36 %.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/augmentation-record-pres-de-70-000-personnes-ont-acquis-la-nationalite-belge-en-2025-soit-15-de-plus-11823546"
+        },
+        {
+          "outlet_id": "brf",
+          "outlet": "BRF",
+          "language": "de",
+          "url": "https://brf.be/national/2130133/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "112-trois-langues",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le 112 répond désormais en français, en néerlandais et en allemand partout en Belgique",
+      "summary": "Depuis ce mardi, un menu linguistique généralisé permet d'appeler les ambulances ou les pompiers au 112 dans l'une des trois langues nationales, où que l'on se trouve en Belgique. Testé dans les provinces de Namur, de Limbourg, de Liège et d'Anvers, il facilite l'évaluation de l'urgence et réduit les transferts d'appels, selon le SPF Intérieur.",
+      "summary_simple": "En appelant le 112, on peut maintenant choisir sa langue : français, néerlandais ou allemand. C'est valable dans tout le pays.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "SPF Intérieur : « l'urgence est plus facile à évaluer et il faut moins souvent transférer l'appel ».",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/en-situation-d-urgence-comprendre-et-etre-compris-peut-faire-toute-la-difference-le-112-repond-desormais-dans-les-trois-langues-nationales-11823545"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bruges-spectacle-beffroi-annule",
+      "category": "culture",
+      "region": "flandre-occidentale",
+      "importance": "standard",
+      "title": "Bruges : pas de nouveau spectacle de lumière sur l'hôtel de ville l'été prochain, faute de budget",
+      "summary": "Le successeur du spectacle « Het Belfort Vertelt », qui devait évoquer l'assassinat de Charles le Bon sur l'hôtel de ville de Bruges, n'aura pas lieu l'été prochain : le comité organisateur 11 Juli-Komitee ne parvient pas à réunir le budget prévu de 400.000 euros. Les deux éditions précédentes avaient attiré des dizaines de milliers de spectateurs.",
+      "summary_simple": "Un spectacle de lumière prévu à Bruges est annulé. Il coûtait trop cher pour les organisateurs.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Budget prévu de 400.000 euros non réuni par le 11 Juli-Komitee.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/geen-belfort-vertelt-dan-toch-niet-brugge-burg-karel-de-goede/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "dg-medienrat-publicite-reseaux",
+      "category": "culture",
+      "region": "germanophone",
+      "importance": "standard",
+      "title": "Communauté germanophone : le Conseil des médias publie des lignes directrices sur la publicité des influenceurs",
+      "summary": "Le Medienrat de la Communauté germanophone a publié des lignes directrices sur le signalement des contenus publicitaires sur les réseaux sociaux. Les créateurs de contenus relèvent du décret sur les médias en tant que services de médias audiovisuels : toute publicité doit être identifiable au premier coup d'œil et ne pas exploiter les enfants et les jeunes.",
+      "summary_simple": "En Communauté germanophone, les influenceurs doivent signaler clairement la publicité. Un conseil officiel a publié des règles.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Medienrat : la publicité doit être « clairement et immédiatement reconnaissable ».",
+          "source_id": "brf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "brf",
+          "outlet": "BRF",
+          "language": "de",
+          "url": "https://brf.be/regional/2130013/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "red-flames-onzia-coree",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Red Flames : premier match pour la sélectionneuse Lenie Onzia, en amical contre la Corée du Sud",
+      "summary": "Les Red Flames terminent l'année 2026 par un match amical contre la Corée du Sud ce mardi à Gérone (Espagne), coup d'envoi à 16 heures. C'est le premier match dirigé par la nouvelle sélectionneuse Lenie Onzia. Éliminées par la Pologne, les Belges ne disputent pas le second tour des barrages pour la Coupe du monde.",
+      "summary_simple": "L'équipe nationale féminine de football joue un match amical mardi. C'est le premier match de sa nouvelle entraîneuse.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Match amical Belgique - Corée du Sud le 1er décembre 2026 à Gérone.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/red-flames-bapteme-du-feu-pour-lenie-onzia-contre-la-coree-du-sud-direct-video-15h50-11823324"
+        },
+        {
+          "outlet_id": "rbfa",
+          "outlet": "Union belge de football (RBFA)",
+          "language": "fr",
+          "url": "https://www.rbfa.be/fr/nouvelles/25-red-flames-pour-affronter-la-coree-du-sud"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "standard-bat-bruges",
+      "category": "sport",
+      "region": "liege",
+      "importance": "standard",
+      "title": "Pro League : le Standard bat le Club Bruges 3-1 à Sclessin, troisième victoire d'affilée",
+      "summary": "Le Standard s'est imposé 3-1 face au Club Bruges dimanche lors de la 14e journée de Pro League, sa troisième victoire consécutive, avec 24 % de possession de balle selon le consultant de la RTBF Philippe Albert. L'Union Saint-Gilloise consolide sa première place, selon Sporza.",
+      "summary_simple": "Le Standard de Liège a battu Bruges 3 à 1. C'est sa troisième victoire de suite.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Standard - Club Bruges : 3-1, 14e journée de Pro League (29 novembre).",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/j-appelle-ca-la-perfection-philippe-albert-conquis-par-le-realisme-du-standard-contre-bruges-11823478"
+        },
+        {
+          "outlet_id": "sporza",
+          "outlet": "Sporza",
+          "language": "nl",
+          "url": "https://sporza.be/nl/2026/11/30/club-brugge-gaat-met-3-1-onderuit-in-luik-union-is-steviger-lei~1796041725326/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bel20-ucb-record",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Bourse de Bruxelles : le BEL 20 repasse 6.000 points, UCB gagne plus de 5 % en séance",
+      "summary": "Le BEL 20 a clôturé lundi à 6.005,00 points (+0,20 %). UCB a signé la plus forte hausse de l'indice (+2,28 % à 296,10 euros) après avoir gagné plus de 5 % en séance, un traitement concurrent de son médicament Bimzelx développé par Novartis n'ayant pas répondu aux attentes. Information, pas un conseil financier.",
+      "summary_simple": "La Bourse de Bruxelles a un peu monté lundi. L'action UCB a fortement progressé.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "BEL 20 : 6.005,00 points à la clôture du 30 novembre (+0,20 %).",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "UCB : +2,28 % à 296,10 euros.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/economie/2026/11/30/la-bourse-de-bruxelle-repasse-un-cap-symbolique-GX4TD36IMBCTLEG7VOSCI4CCIE/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "avh-confirme-previsions",
+      "category": "bourse",
+      "region": "anvers",
+      "importance": "standard",
+      "title": "Ackermans & van Haaren confirme viser une hausse d'au moins 10 % de son bénéfice net en 2026",
+      "summary": "Dans sa mise à jour du troisième trimestre publiée mardi, le holding anversois Ackermans & van Haaren confirme prévoir pour 2026 une hausse de son bénéfice net d'au moins 10 %, sauf circonstances imprévues. Sa filiale DEME affiche un chiffre d'affaires de plus de 3,2 milliards d'euros sur neuf mois (+6 %). Information, pas un conseil financier.",
+      "summary_simple": "Le groupe AvH, coté à Bruxelles, dit que ses bénéfices 2026 augmenteront d'au moins 10 %.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "AvH confirme une croissance du bénéfice net d'au moins 10 % en 2026, sauf circonstances imprévues.",
+          "source_id": "globenewswire",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/01/la-holding-avh-confirme-ses-previsions-pour-2026-7UC2UKHENNGQFN3GEIYRJNEBI4/"
+        },
+        {
+          "outlet_id": "globenewswire",
+          "outlet": "GlobeNewswire (communiqué AvH)",
+          "language": "fr",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/fr/ackermans-van-haaren-trading-update-q3-2026-les-activit%C3%A9s-cl%C3%A9s-d-avh-continuent-d-afficher-de-solides-performances.html"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "pcc-comptes-titres-crypto",
+      "category": "crypto",
+      "region": "federal",
+      "importance": "important",
+      "title": "Comptes-titres et cryptomonnaies : le registre de la BNB les recense dès le 1er décembre, le fisc pourra croiser les données",
+      "summary": "Depuis le 1er décembre, le Point de contact central (PCC) de la Banque nationale reprend les comptes-titres et les comptes en cryptomonnaies des clients des banques en Belgique, avec leurs soldes au 31 décembre 2025 et au 30 juin 2026, actualisés deux fois par an. Des spécialistes du SPF Finances pourront croiser ces données avec les informations fiscales pour cibler les dossiers à plus haut risque de fraude.",
+      "summary_simple": "Les comptes d'actions et de cryptomonnaies sont maintenant enregistrés dans un fichier de la Banque nationale. Le fisc pourra s'en servir contre la fraude.",
+      "summary_detailed": "Jusqu'ici, l'administration ne pouvait consulter le PCC qu'en cas d'indices d'infraction. La mise en œuvre sera progressive, avec une première série de systèmes mise en service le 1er décembre. Le registre recense les comptes bancaires belges depuis 2014 ; les Belges doivent aussi déclarer eux-mêmes leurs comptes à l'étranger.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Soldes au 31 décembre 2025 et au 30 juin 2026 transmis par les banques, actualisés deux fois par an.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le SPF Finances pourra croiser les données du PCC avec les informations fiscales à partir du 1er décembre.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bitcoin-60000-anthropic",
+      "category": "crypto",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Bitcoin : retour au-dessus de 60.000 dollars après une brève inquiétude sur la cryptographie",
+      "summary": "Le bitcoin gagnait 0,7 % à 60.496,5 dollars mardi à 6 h 34, selon Investing.com. Il était passé sous 60.000 dollars après qu'Anthropic a averti que des avancées en cryptographie assistées par l'IA, combinées à l'informatique quantique, pourraient exposer des failles ; l'entreprise a ensuite précisé que ces travaux ne menaçaient pas les normes de sécurité actuelles. Information, pas un conseil financier.",
+      "summary_simple": "Le bitcoin est remonté au-dessus de 60.000 dollars. Il avait baissé après une annonce sur la sécurité informatique.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Bitcoin à 60.496,5 dollars le 1er décembre à 6 h 34 (+0,7 %).",
+          "source_id": "investing",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "investing",
+          "outlet": "Investing.com",
+          "language": "fr",
+          "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-remonte-audessus-de-60-000--apres-des-craintes-cryptographiques-liees-a-anthropic-3716878"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "or-recul-2026",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "title": "L'or a perdu plus d'un tiers de sa valeur depuis son record de janvier",
+      "summary": "Après un record historique autour de 5.600 dollars l'once fin janvier, l'or se négocie autour de 3.600 dollars, soit environ 2.000 dollars de moins qu'en début d'année, selon la RTBF. Le recul intervient malgré les tensions géopolitiques, l'inflation et la hausse des taux longs. Information, pas un conseil financier.",
+      "summary_simple": "Le prix de l'or a beaucoup baissé cette année, malgré les crises. Il vaut environ 3.600 dollars l'once.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Record autour de 5.600 dollars l'once fin janvier 2026 ; environ 3.600 dollars fin novembre.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/le-prix-de-l-or-en-chute-libre-malgre-les-multiples-incertitudes-du-moment-le-grand-paradoxe-de-la-valeur-refuge-11823544"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "inflation-novembre",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Inflation à 5,09 % en novembre, l'énergie en hausse de 33,69 % sur un an",
+      "summary": "Selon Statbel, l'inflation est passée de 5,26 % en octobre à 5,09 % en novembre 2026. L'énergie affiche une hausse de 33,69 % sur un an, avec +65,6 % pour le gaz naturel et +25,6 % pour l'électricité. L'inflation sous-jacente recule à 2,47 %.",
+      "summary_simple": "Les prix ont augmenté de 5,09 % en un an. C'est un peu moins qu'en octobre. Le gaz et l'électricité ont beaucoup augmenté.",
+      "summary_detailed": "L'indice des prix à la consommation atteint 105,79 points (base 2025 = 100). L'inflation sur la base de l'indice santé monte de 4,53 % à 4,70 %. L'indice santé lissé s'établit à 102,25 points ; le prochain indice-pivot pour la fonction publique et les allocations sociales est fixé à 102,29 points. Les carburants coûtent 22 % de plus qu'il y a un an mais ont baissé de 7,5 % sur le mois. L'alimentation affiche une inflation de -0,04 %.",
+      "why": "L'inflation et l'indice santé déterminent l'indexation des salaires, des allocations et des loyers.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Inflation de 5,09 % en novembre 2026, contre 5,26 % en octobre.",
+          "source_id": "statbel-ipc",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Indice santé lissé à 102,25 points ; prochain indice-pivot fixé à 102,29 points.",
+          "source_id": "statbel-ipc",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Inflation de l'énergie : 33,69 % ; gaz naturel +65,6 %, électricité +25,6 % sur un an.",
+          "source_id": "statbel-ipc",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [],
+      "image": null
+    },
+    {
+      "id": "lagarde-derniere-audition",
+      "category": "taux",
+      "region": "federal",
+      "importance": "standard",
+      "title": "BCE : dernière audition de Christine Lagarde au Parlement européen avant son départ le 7 février",
+      "summary": "Christine Lagarde a défendu son bilan lundi lors de sa dernière audition devant les eurodéputés comme présidente de la BCE, avant son départ le 7 février. Elle a dit vouloir transmettre « une institution forte et résiliente ». Le taux de dépôt reste à 2,50 % ; la prochaine décision de politique monétaire est attendue le 17 décembre.",
+      "summary_simple": "La présidente de la Banque centrale européenne a été entendue une dernière fois par les députés européens. Elle part en février.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Christine Lagarde : « I will be working as hard as I can up until the last day ».",
+          "source_id": "politico",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Départ de Christine Lagarde le 7 février 2027.",
+          "source_id": "politico",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "politico",
+          "outlet": "Politico Europe",
+          "language": "en",
+          "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bce-taux-decembre",
+      "category": "taux",
+      "region": "federal",
+      "importance": "standard",
+      "title": "BCE : taux de dépôt à 2,50 % avant la réunion des 16 et 17 décembre",
+      "summary": "Le 29 octobre, le Conseil des gouverneurs de la BCE a laissé ses trois taux directeurs inchangés : 2,50 % pour la facilité de dépôt, 2,65 % pour les opérations principales de refinancement et 2,90 % pour la facilité de prêt marginal. La prochaine réunion de politique monétaire se tient les 16 et 17 décembre.",
+      "summary_simple": "La Banque centrale européenne n'a pas changé ses taux en octobre. Son taux de dépôt est de 2,50 %. Elle décidera à nouveau le 17 décembre.",
+      "summary_detailed": "Dans son communiqué d'octobre, la BCE indique que la hausse des prix de l'énergie fait peser des risques à la hausse sur l'inflation et à la baisse sur la croissance, et que les conditions de financement se sont durcies. Elle dit suivre une approche fondée sur les données, réunion par réunion, sans s'engager à l'avance sur une trajectoire. Information, pas un conseil financier.",
+      "why": "Les taux de la BCE influencent les taux des crédits hypothécaires, de l'épargne et le coût de la dette publique belge.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Taux directeurs inchangés le 29 octobre 2026 : dépôt 2,50 %, refinancement 2,65 %, prêt marginal 2,90 %.",
+          "source_id": "nbb",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Réunion de politique monétaire du Conseil des gouverneurs les 16 et 17 décembre 2026.",
+          "source_id": "ecb",
+          "verified_at": "2026-11-30T23:45:00+01:00"
+        }
+      ],
+      "covering_sources": [],
+      "image": null
+    }
+  ],
+  "laws": [
+    {
+      "id": "loi-visites-domiciliaires",
+      "title": "Loi sur les visites domiciliaires pour l'exécution des éloignements",
+      "level": "federal",
+      "status": "voted",
+      "summary": "Insère un article 74/7/1 dans la loi du 15 décembre 1980 : la police peut entrer dans un lieu de résidence avec l'autorisation préalable d'un juge d'instruction, sous six conditions cumulatives, pour éloigner un étranger considéré comme dangereux. Entrée en vigueur le 1er mars 2027 au plus tard.",
+      "timeline": [
+        {
+          "date": "2026-09-17",
+          "label": "Commission : articles adoptés en premier vote",
+          "status": "committee"
+        },
+        {
+          "date": "2026-10-07",
+          "label": "Commission de l'Intérieur : adoption en deuxième lecture",
+          "status": "committee"
+        },
+        {
+          "date": "2026-11-05",
+          "label": "Séance plénière de la Chambre : texte adopté (80 pour, 35 contre, 12 abstentions)",
+          "status": "voted"
+        },
+        {
+          "date": "2026-11-12",
+          "label": "Date de la loi",
+          "status": "voted"
+        }
+      ],
+      "votes": [
+        {
+          "party": "N-VA",
+          "choice": "for"
+        },
+        {
+          "party": "MR",
+          "choice": "for"
+        },
+        {
+          "party": "Les Engagés",
+          "choice": "for"
+        },
+        {
+          "party": "Vooruit",
+          "choice": "for"
+        },
+        {
+          "party": "CD&V",
+          "choice": "for"
+        },
+        {
+          "party": "Anders",
+          "choice": "for"
+        },
+        {
+          "party": "Vlaams Belang",
+          "choice": "abstain"
+        },
+        {
+          "party": "PS",
+          "choice": "against"
+        },
+        {
+          "party": "PTB-PVDA",
+          "choice": "against"
+        },
+        {
+          "party": "Ecolo",
+          "choice": "against"
+        },
+        {
+          "party": "Groen",
+          "choice": "against"
+        },
+        {
+          "party": "DéFI",
+          "choice": "against"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "loi-reforme-pensions",
+      "title": "Réforme des pensions (malus, bonus, régimes spéciaux)",
+      "level": "federal",
+      "status": "appealed",
+      "summary": "Introduit un malus pour les carrières de moins de 35 années d'au moins 156 jours, un bonus de 5 % par année travaillée après l'âge légal pour les personnes nées en 1973 ou après, et relève progressivement l'âge de départ des militaires et des conducteurs de train à 67 ans.",
+      "timeline": [
+        {
+          "date": "2026-04-15",
+          "label": "Commission : articles adoptés en premier vote",
+          "status": "committee"
+        },
+        {
+          "date": "2026-05-08",
+          "label": "Commission : texte adopté",
+          "status": "committee"
+        },
+        {
+          "date": "2026-05-28",
+          "label": "Séance plénière de la Chambre : texte adopté",
+          "status": "voted"
+        },
+        {
+          "date": "2026-06-01",
+          "label": "Publication au Moniteur belge",
+          "status": "published"
+        },
+        {
+          "date": "2026-11-26",
+          "label": "Recours en annulation de 26.000 requérants (PTB) devant la Cour constitutionnelle",
+          "status": "appealed"
+        },
+        {
+          "date": "2026-11-27",
+          "label": "Recours en annulation de la Coalition Pension",
+          "status": "appealed"
+        }
+      ],
+      "votes": [
+        {
+          "party": "N-VA",
+          "choice": "for"
+        },
+        {
+          "party": "MR",
+          "choice": "for"
+        },
+        {
+          "party": "Les Engagés",
+          "choice": "for"
+        },
+        {
+          "party": "Vooruit",
+          "choice": "for"
+        },
+        {
+          "party": "CD&V",
+          "choice": "for"
+        },
+        {
+          "party": "Anders",
+          "choice": "abstain"
+        },
+        {
+          "party": "Vlaams Belang",
+          "choice": "against"
+        },
+        {
+          "party": "PS",
+          "choice": "against"
+        },
+        {
+          "party": "PTB-PVDA",
+          "choice": "against"
+        },
+        {
+          "party": "Ecolo",
+          "choice": "against"
+        },
+        {
+          "party": "Groen",
+          "choice": "against"
+        },
+        {
+          "party": "DéFI",
+          "choice": "against"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "salarie",
+          "text": "Malus si la carrière compte moins de 35 années d'au moins 156 jours ; maternité, aidants proches, maladie et chômage temporaire restent assimilés."
+        },
+        {
+          "profile": "pensionne",
+          "text": "Bonus de 5 % par année travaillée après l'âge légal pour les personnes nées en 1973 ou après, après 35 années de travail effectif."
+        },
+        {
+          "profile": "salarie",
+          "text": "Pension anticipée possible dès 60 ans après 42 années de travail effectif."
+        }
+      ]
+    },
+    {
+      "id": "loi-zone-police-bruxelles",
+      "title": "Loi du 25 mai 2026 : zone de police unique à Bruxelles",
+      "level": "federal",
+      "status": "voted",
+      "summary": "Remplace les six zones de police de la Région de Bruxelles-Capitale par une zone unique à partir du 1er janvier 2028, avec une norme minimale d'un agent de quartier pour 2.000 habitants et une dotation de 65 millions d'euros.",
+      "timeline": [
+        {
+          "date": "2026-05-13",
+          "label": "Chambre : approbation définitive du projet de loi",
+          "status": "voted"
+        },
+        {
+          "date": "2026-05-25",
+          "label": "Date de la loi",
+          "status": "voted"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "region",
+          "region": "bruxelles",
+          "text": "Les six zones de police bruxelloises fusionnent en une zone unique à partir du 1er janvier 2028."
+        }
+      ]
+    },
+    {
+      "id": "loi-limitation-chomage",
+      "title": "Limitation dans le temps des allocations de chômage (loi-programme)",
+      "level": "federal",
+      "status": "voted",
+      "summary": "La loi-programme du 18 juillet 2025 limite les allocations de chômage à 12 mois, prolongeables de 12 mois au maximum selon le passé professionnel, et réduit les allocations d'insertion de 36 à 12 mois. La Cour constitutionnelle a annulé une partie du régime transitoire le 10 septembre 2026.",
+      "timeline": [
+        {
+          "date": "2025-07-18",
+          "label": "Date de la loi-programme",
+          "status": "voted"
+        },
+        {
+          "date": "2026-09-10",
+          "label": "Arrêt 96/2026 de la Cour constitutionnelle : annulation partielle du régime transitoire",
+          "status": "voted"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "salarie",
+          "text": "Droit aux allocations de chômage limité à 12 mois, prolongeable de 12 mois au maximum selon le passé professionnel."
+        }
+      ]
+    },
+    {
+      "id": "lois-flexibilisation-clarinval",
+      "title": "Lois de flexibilisation du travail (préavis, heures supplémentaires volontaires, travail de nuit, temps partiel)",
+      "level": "federal",
+      "status": "appealed",
+      "summary": "Lois de mai et juin 2026 portées par le ministre de l'Emploi David Clarinval (Dispositions diverses II, heures supplémentaires volontaires, travail à l'essai). Selon les syndicats, elles réduisent les délais de préavis des six premiers mois, permettent des contrats d'un dixième de temps, suppriment l'interdiction du travail de nuit et réduisent les primes de nuit.",
+      "timeline": [
+        {
+          "date": "2026-11-27",
+          "label": "Recours en annulation de la FGTB, de la CSC et de SYNOVA devant la Cour constitutionnelle",
+          "status": "appealed"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "salarie",
+          "text": "Selon les syndicats, un travailleur licencié après cinq mois n'a plus qu'une semaine de préavis, contre cinq auparavant."
+        }
+      ]
+    },
+    {
+      "id": "ar-depistage-drogues-prisons",
+      "title": "Arrêté royal sur la procédure des tests de dépistage de drogues en prison",
+      "level": "federal",
+      "status": "in_force",
+      "entry_into_force": "2026-12-01",
+      "summary": "L'arrêté complète la loi permettant des tests obligatoires depuis le 1er mai 2026 : tests sur indices ou aléatoires (salive ou urine), en présence de deux agents du même sexe, sans contrainte physique ; un refus vaut test positif ; réexamen possible dans les 24 heures.",
+      "timeline": [
+        {
+          "date": "2026-05-01",
+          "label": "Tests obligatoires possibles (loi)",
+          "status": "in_force"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Entrée en vigueur des modalités d'exécution",
+          "status": "in_force"
+        }
+      ],
+      "impacts": []
+    },
+    {
+      "id": "reforme-incapacite-travail-volet-4",
+      "title": "Réforme de l'incapacité de travail : suivi des malades de longue durée",
+      "level": "federal",
+      "status": "in_force",
+      "entry_into_force": "2026-12-01",
+      "summary": "Nouveau volet de la réforme du ministre Frank Vandenbroucke : visite annuelle chez le médecin traitant, certificats limités à trois mois la première année, réexamen de 218.000 dossiers par les mutualités et entretien au moins tous les quatre ans.",
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "label": "Entrée en vigueur",
+          "status": "in_force"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "salarie",
+          "text": "Les malades de longue durée doivent revoir chaque année leur médecin traitant ; accompagnement possible dès le septième mois."
+        }
+      ]
+    },
+    {
+      "id": "decret-wallon-hebergements-touristiques",
+      "title": "Projet de décret wallon sur l'enregistrement et le contrôle des hébergements touristiques",
+      "level": "regional",
+      "region": "wallonie",
+      "status": "committee",
+      "summary": "Le projet de la ministre Valérie Lescrenier impose un numéro d'enregistrement et des contrôles renforcés à tous les hébergements touristiques, y compris les locations de courte durée proposées sur des plateformes.",
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "label": "Adopté en commission du Tourisme (selon La DH du 1er décembre)",
+          "status": "committee"
+        }
+      ],
+      "impacts": [
+        {
+          "profile": "independant",
+          "region": "wallonie",
+          "text": "Les exploitants de gîtes, chambres d'hôtes, campings et locations de courte durée devront s'enregistrer."
+        }
+      ]
+    }
+  ],
+  "key_figures": [
+    {
+      "id": "inflation-ipc",
+      "title": "Inflation (indice des prix à la consommation)",
+      "unit": "%",
+      "source": "Statbel",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/linflation-seleve-509",
+      "series": [
+        {
+          "period": "2026-08",
+          "value": 3.97
+        },
+        {
+          "period": "2026-09",
+          "value": 4.69
+        },
+        {
+          "period": "2026-10",
+          "value": 5.26
+        },
+        {
+          "period": "2026-11",
+          "value": 5.09
+        }
+      ]
+    },
+    {
+      "id": "ipc-niveau",
+      "title": "Indice des prix à la consommation (base 2025 = 100)",
+      "unit": "points",
+      "source": "Statbel",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/linflation-seleve-509",
+      "series": [
+        {
+          "period": "2026-08",
+          "value": 104.01
+        },
+        {
+          "period": "2026-09",
+          "value": 104.42
+        },
+        {
+          "period": "2026-10",
+          "value": 105.37
+        },
+        {
+          "period": "2026-11",
+          "value": 105.79
+        }
+      ]
+    },
+    {
+      "id": "population",
+      "title": "Population au 1er janvier",
+      "unit": "habitants",
+      "source": "Statbel",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/la-belgique-comptait-11867634-habitants-au-1er-janvier-2026",
+      "series": [
+        {
+          "period": "2026",
+          "value": 11867634
+        }
+      ]
+    },
+    {
+      "id": "dette-pouvoirs-publics",
+      "title": "Taux d'endettement de l'ensemble des pouvoirs publics (2026-2031 : estimations)",
+      "unit": "% du PIB",
+      "source": "Comité de monitoring, juillet 2026",
+      "source_url": "https://bosa.belgium.be/fr/news/comite-de-monitoring-actualisation-2026-estimation-2027-et-estimation-pluriannuelle-2028-2031",
+      "series": [
+        {
+          "period": "2018",
+          "value": 100.2
+        },
+        {
+          "period": "2019",
+          "value": 97.7
+        },
+        {
+          "period": "2020",
+          "value": 111.4
+        },
+        {
+          "period": "2021",
+          "value": 108.7
+        },
+        {
+          "period": "2022",
+          "value": 103.4
+        },
+        {
+          "period": "2023",
+          "value": 102.5
+        },
+        {
+          "period": "2024",
+          "value": 103.9
+        },
+        {
+          "period": "2025",
+          "value": 107.9
+        },
+        {
+          "period": "2026",
+          "value": 110.7
+        },
+        {
+          "period": "2027",
+          "value": 112.7
+        },
+        {
+          "period": "2028",
+          "value": 114.9
+        },
+        {
+          "period": "2029",
+          "value": 117.1
+        },
+        {
+          "period": "2030",
+          "value": 119.7
+        },
+        {
+          "period": "2031",
+          "value": 122.6
+        }
+      ]
+    },
+    {
+      "id": "confiance-consommateurs",
+      "title": "Indicateur de confiance des consommateurs (BNB)",
+      "unit": "solde",
+      "source": "Banque nationale de Belgique",
+      "source_url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/indicateur-de-confiance-des-consommateurs-2026m11",
+      "series": [
+        {
+          "period": "2025-11",
+          "value": 2
+        },
+        {
+          "period": "2025-12",
+          "value": -1
+        },
+        {
+          "period": "2026-01",
+          "value": 4
+        },
+        {
+          "period": "2026-02",
+          "value": 1
+        },
+        {
+          "period": "2026-03",
+          "value": -6
+        },
+        {
+          "period": "2026-04",
+          "value": -9
+        },
+        {
+          "period": "2026-05",
+          "value": -10
+        },
+        {
+          "period": "2026-06",
+          "value": -7
+        },
+        {
+          "period": "2026-07",
+          "value": -5
+        },
+        {
+          "period": "2026-08",
+          "value": -7
+        },
+        {
+          "period": "2026-09",
+          "value": -10
+        },
+        {
+          "period": "2026-10",
+          "value": -13
+        },
+        {
+          "period": "2026-11",
+          "value": -13
+        }
+      ]
+    },
+    {
+      "id": "barometre-conjoncture",
+      "title": "Baromètre de conjoncture — courbe synthétique globale brute (BNB)",
+      "unit": "solde",
+      "source": "Banque nationale de Belgique",
+      "source_url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/barometre-de-conjoncture-2026m11",
+      "series": [
+        {
+          "period": "2026-10",
+          "value": -9.8
+        },
+        {
+          "period": "2026-11",
+          "value": -14.7
+        }
+      ]
+    },
+    {
+      "id": "bel20-cloture",
+      "title": "BEL 20 — clôtures quotidiennes",
+      "unit": "points",
+      "source": "Stooq / Euronext Brussels",
+      "source_url": "https://stooq.com/q/d/?s=%5Ebel20",
+      "series": [
+        {
+          "period": "2026-11-23",
+          "value": 5887.79
+        },
+        {
+          "period": "2026-11-24",
+          "value": 5884.12
+        },
+        {
+          "period": "2026-11-25",
+          "value": 5837.71
+        },
+        {
+          "period": "2026-11-26",
+          "value": 5929.44
+        },
+        {
+          "period": "2026-11-27",
+          "value": 5992.96
+        },
+        {
+          "period": "2026-11-30",
+          "value": 6005.0
+        }
+      ]
+    },
+    {
+      "id": "diesel-prix-max",
+      "title": "Diesel B7 — prix maximum officiel",
+      "unit": "€/litre",
+      "source": "SPF Économie via L'Avenir",
+      "source_url": "https://www.lavenir.net/actu/conso/2026/12/01/bonne-nouvelle-a-la-pompe-le-prix-du-diesel-en-baisse-de-4-centimes-ce-mercredi-le-mazout-egalement-moins-cher-infographies-HWUUXLPC7RF4XAPGNRQMV7VSQY/",
+      "series": [
+        {
+          "period": "avant 2 déc.",
+          "value": 2.241
+        },
+        {
+          "period": "2026-12-02",
+          "value": 2.201
+        }
+      ]
+    },
+    {
+      "id": "acquisitions-nationalite",
+      "title": "Acquisitions de la nationalité belge",
+      "unit": "personnes",
+      "source": "Myria via RTBF",
+      "source_url": "https://www.rtbf.be/article/augmentation-record-pres-de-70-000-personnes-ont-acquis-la-nationalite-belge-en-2025-soit-15-de-plus-11823546",
+      "series": [
+        {
+          "period": "2025",
+          "value": 69017
+        }
+      ]
+    },
+    {
+      "id": "wallonie-dette",
+      "title": "Dette de la Région wallonne (projection de la Cour des comptes)",
+      "unit": "milliards €",
+      "source": "Cour des comptes, cité par Le Soir",
+      "source_url": "https://www.lesoir.be/785802/article/2026-11-30/dans-le-budget-wallon-le-diable-se-cache-dans-les-details",
+      "region": "wallonie",
+      "series": [
+        {
+          "period": "2027",
+          "value": 36
+        },
+        {
+          "period": "2029",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": "brabant-wallon-meurtres",
+      "title": "Meurtres et tentatives de meurtre en Brabant wallon, 2015-2025",
+      "unit": "faits",
+      "source": "Police, via La DH",
+      "source_url": "https://www.dhnet.be/regions/brabant/2026/12/01/une-tentative-de-meurtre-toutes-les-deux-semaines-en-brabant-wallon-P57A3G2AW5BHDKFR6VOQELPBUY/",
+      "region": "brabant-wallon",
+      "series": [
+        {
+          "period": "meurtres accomplis",
+          "value": 48
+        },
+        {
+          "period": "tentatives",
+          "value": 270
+        }
+      ]
+    },
+    {
+      "id": "moustique-tigre-communes",
+      "title": "Communes où le moustique tigre a été détecté (mai-octobre 2026)",
+      "unit": "communes",
+      "source": "Sciensano / IMT via RTBF",
+      "source_url": "https://www.rtbf.be/article/sciensano-declare-ouverte-la-chasse-au-moustique-tigre-son-territoire-s-est-elargi-il-faut-detruire-ses-oeufs-11823279",
+      "series": [
+        {
+          "period": "dont nouvelles",
+          "value": 11
+        },
+        {
+          "period": "total 2026",
+          "value": 22
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "year": 2026,
+    "unit": "% du PIB",
+    "source": "Comité de monitoring, rapport de juillet 2026 (estimations à politique inchangée)",
+    "source_url": "https://bosa.belgium.be/fr/news/comite-de-monitoring-actualisation-2026-estimation-2027-et-estimation-pluriannuelle-2028-2031",
+    "federal": {
+      "label": "Entité I (pouvoir fédéral et sécurité sociale) — dépenses = primaires + intérêts",
+      "revenue": 30.5,
+      "expenditure": 34.4,
+      "deficit": -3.9,
+      "debt": 86.3,
+      "series": [
+        {
+          "year": 2026,
+          "revenue": 30.5,
+          "expenditure": 34.4,
+          "deficit": -3.9,
+          "debt": 86.3
+        },
+        {
+          "year": 2027,
+          "revenue": 30.1,
+          "expenditure": 34.7,
+          "deficit": -4.4,
+          "debt": 88.1
+        },
+        {
+          "year": 2028,
+          "revenue": 30.1,
+          "expenditure": 35.1,
+          "deficit": -4.8,
+          "debt": 90.2
+        },
+        {
+          "year": 2029,
+          "revenue": 29.7,
+          "expenditure": 35.2,
+          "deficit": -5.2,
+          "debt": 92.3
+        }
+      ]
+    },
+    "regional": [
+      {
+        "region": "wallonie",
+        "label": "Région wallonne — budget initial 2027 (solde SEC ; dette : projection Cour des comptes)",
+        "unit": "milliards €",
+        "revenue": 18.441,
+        "expenditure": 21.08,
+        "deficit": -1.351,
+        "debt": 36,
+        "series": [
+          {
+            "year": 2027,
+            "revenue": 18.441,
+            "expenditure": 21.08,
+            "deficit": -1.351,
+            "debt": 36
+          }
+        ]
+      },
+      {
+        "region": "flandre",
+        "label": "Communauté flamande — projet de budget 2027 (dette : contribution à la dette brute consolidée)",
+        "unit": "milliards €",
+        "revenue": 65.5,
+        "expenditure": 68.0,
+        "deficit": -0.9915,
+        "debt": 60.1,
+        "series": [
+          {
+            "year": 2027,
+            "revenue": 65.5,
+            "expenditure": 68.0,
+            "deficit": -0.9915,
+            "debt": 60.1
+          }
+        ]
+      },
+      {
+        "region": "bruxelles",
+        "label": "Région de Bruxelles-Capitale — budget ajusté 2026 (dette directe)",
+        "unit": "milliards €",
+        "deficit": -0.957,
+        "debt": 14.5,
+        "series": [
+          {
+            "year": 2026,
+            "deficit": -0.957,
+            "debt": 14.5
+          }
+        ]
+      }
+    ]
+  },
+  "funfact": {
+    "title": "Deux siècles de cristal à Seraing",
+    "text": "La cristallerie du Val Saint-Lambert, à Seraing, a fêté ses 200 ans en 2026. Les célébrations ont duré neuf mois et compté douze événements majeurs, primés cette semaine à Liège, à Bruxelles et à Venise.",
+    "source": "L'Avenir, 1er décembre 2026",
+    "source_url": "https://www.lavenir.net/regions/liege/seraing/2026/12/01/le-bicentenaire-du-val-saint-lambert-a-seraing-decroche-3-recompenses-dont-un-prix-mondial-a-venise-on-peut-rivaliser-avec-les-plus-grands-ZGTIORMDUFAAHE54KQDGA7LX4M/"
+  },
+  "fact_checks": [
+    {
+      "id": "vih-maladie-homosexuels",
+      "claim": "Le VIH est une maladie qui ne touche que les hommes homosexuels.",
+      "verdict": "faux",
+      "explanation": "Le VIH se transmet aussi entre partenaires hétérosexuels. En 2025, 53 % des personnes vivant avec le VIH dans le monde étaient des femmes ou des filles, selon les chiffres repris par VRT NWS à l'occasion de la Journée mondiale de lutte contre le sida.",
+      "sources": [
+        {
+          "outlet": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/factcheck-hiv-is-geen-homoziekte-of-doodvonnis-maar-waarom-bl/",
+          "language": "nl"
+        }
+      ],
+      "date": "2026-12-01",
+      "circulated_in": [
+        "idée reçue répandue",
+        "conversations courantes"
+      ]
+    }
+  ],
+  "market": {
+    "disclaimer": "information, pas un conseil financier",
+    "recap": {
+      "period": {
+        "start": "2026-11-30",
+        "end": "2026-12-01"
+      },
+      "title": "Marchés au mardi 1er décembre 2026, matin",
+      "summary": "Le BEL 20 a clôturé lundi à 6.005,00 points (+0,20 %), porté par UCB (+2,28 %). Le bitcoin est repassé au-dessus de 60.000 dollars mardi matin. L'or évolue autour de 3.600 dollars l'once, loin de son record de janvier. Le taux de dépôt de la BCE reste à 2,50 % avant la décision du 17 décembre.",
+      "highlights": [
+        {
+          "instrument_id": "bel20",
+          "label": "BEL 20",
+          "change_pct": 0.2,
+          "note": "Clôture du 30 novembre à 6.005,00 points ; UCB +2,28 % à 296,10 euros (La Libre)."
+        },
+        {
+          "instrument_id": "btc",
+          "label": "Bitcoin",
+          "change_pct": 0.7,
+          "note": "60.496,5 dollars le 1er décembre à 6 h 34 (Investing.com)."
+        }
+      ]
+    },
+    "quotes": [
+      {
+        "id": "bel20",
+        "kind": "index",
+        "symbol": "^BFX",
+        "name": "BEL 20",
+        "currency": "EUR",
+        "price": 6005.0,
+        "change_24h": 0.2,
+        "change_7d": 1.99,
+        "change_1y": null,
+        "change_unit": "percent",
+        "sparkline": [
+          5887.79,
+          5884.12,
+          5837.71,
+          5929.44,
+          5992.96,
+          6005.0
+        ],
+        "as_of": "2026-11-30T17:35:00+01:00",
+        "source": "Stooq / Euronext Brussels (clôtures du 23 au 30 novembre)"
+      },
+      {
+        "id": "btc",
+        "kind": "crypto",
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "currency": "USD",
+        "price": 60496.5,
+        "change_24h": 0.7,
+        "change_7d": null,
+        "change_1y": null,
+        "change_unit": "percent",
+        "sparkline": [
+          58873.0,
+          60496.5
+        ],
+        "as_of": "2026-12-01T06:34:00+01:00",
+        "source": "Investing.com (1er décembre, 6 h 34) ; point précédent : CoinGecko via CryptoTicker, 30 novembre 16 h 49"
+      },
+      {
+        "id": "bce-depot",
+        "kind": "rate",
+        "symbol": "DFR",
+        "name": "BCE — taux de la facilité de dépôt",
+        "currency": "%",
+        "price": 2.5,
+        "change_24h": 0.0,
+        "change_7d": 0.0,
+        "change_1y": null,
+        "change_unit": "points",
+        "sparkline": [
+          2.5,
+          2.5
+        ],
+        "as_of": "2026-10-29T14:15:00+01:00",
+        "source": "Banque nationale de Belgique, décision du 29 octobre 2026"
+      }
+    ]
+  },
+  "agenda": [
+    {
+      "id": "agenda-red-flames-coree",
+      "date": "2026-12-01",
+      "kind": "meeting",
+      "title": "Football : Red Flames - Corée du Sud (amical, Gérone)",
+      "summary": "Premier match de la sélectionneuse Lenie Onzia, coup d'envoi à 16 heures.",
+      "related_id": "red-flames-onzia-coree",
+      "sources": [
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/red-flames-bapteme-du-feu-pour-lenie-onzia-contre-la-coree-du-sud-direct-video-15h50-11823324"
+        }
+      ]
+    },
+    {
+      "id": "agenda-f35-chambre",
+      "date": "2026-12-02",
+      "kind": "vote",
+      "title": "Chambre : examen de l'achat de onze F-35 supplémentaires",
+      "summary": "La commission des achats militaires de la Chambre examine l'achat de onze F-35A supplémentaires ; l'Inspection des finances a émis des réserves.",
+      "related_id": "f35-inspection-finances",
+      "sources": [
+        {
+          "label": "Business AM",
+          "url": "https://fr.businessam.be/lachat-de-onze-avions-de-combat-f-35-supplementaires-sera-a-lordre-du-jour-la-semaine-prochaine-groen-fait-pression-sur-vooruit/"
+        },
+        {
+          "label": "De Morgen",
+          "url": "https://www.demorgen.be/politiek/vooruit-liegt-regering-de-wever-valt-volledig-uit-elkaar-na-mislukte-verzoening-met-socialisten~bbcc999e/"
+        },
+        {
+          "label": "La Libre",
+          "url": "https://www.lalibre.be/economie/conjoncture/2026/12/01/achat-de-11-avions-f-35-supplementaires-linspection-des-finances-doute-du-choix-du-gouvernement-et-demande-NDIA7LLVSVADPPH4UUAFJYMQGQ/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-monitoring-presidents",
+      "date": "2026-12-02",
+      "kind": "budget",
+      "title": "Comité de monitoring et nouvelle réunion des présidents de la majorité",
+      "summary": "Le Comité de monitoring actualise les chiffres budgétaires ; Bart De Wever réunit les présidents de la majorité, Vooruit a annoncé ne pas venir à ce stade.",
+      "related_id": "vooruit-absent-mercredi",
+      "sources": [
+        {
+          "label": "Sudinfo",
+          "url": "https://www.sudinfo.be/id1233602/article/2026-11-30/bart-de-wever-donne-un-nouveau-rendez-vous-aux-presidents-de-parti-mercredi-mais"
+        },
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/crise-gouvernementale-bart-de-wever-lance-une-nouvelle-invitation-aux-cinq-presidents-de-parti-vooruit-decline-11823289"
+        },
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/conner-rousseau-refroidit-a-nouveau-les-ardeurs-de-l-arizona-11823486"
+        }
+      ]
+    },
+    {
+      "id": "agenda-u17-italie",
+      "date": "2026-12-03",
+      "kind": "meeting",
+      "title": "Coupe du monde U17 : huitième de finale Belgique - Italie",
+      "summary": "Les Diablotins affrontent l'Italie, qui les avait battus en finale de l'Euro U17.",
+      "related_id": "u17-belgique-italie",
+      "sources": [
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/coupe-du-monde-u17-la-belgique-ecarte-l-arabie-saoudite-et-retrouvera-l-italie-en-1-8es-11823389"
+        }
+      ]
+    },
+    {
+      "id": "agenda-elia-actions",
+      "date": "2026-12-04",
+      "kind": "statistic",
+      "title": "Elia : admission des nouvelles actions sur Euronext Brussels",
+      "summary": "Émission et livraison des 13 millions d'actions nouvelles prévues le 4 décembre.",
+      "related_id": "elia-augmentation-capital",
+      "sources": [
+        {
+          "label": "La Libre",
+          "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/01/le-groupe-elia-boucle-avec-succes-son-augmentation-de-capital-d1625-milliard-deuros-H63HU5L2FFCT7LPC5DQBIRUZK4/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-net-brussel-voeux",
+      "date": "2026-12-05",
+      "kind": "meeting",
+      "title": "Bruxelles : début de la tournée des vœux de Bruxelles-Propreté",
+      "summary": "Du 5 au 18 décembre ; les agents ne demandent jamais de paiement par Payconiq ou QR-code.",
+      "related_id": "net-brussel-arnaque-voeux",
+      "sources": [
+        {
+          "label": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/01/net-brussel-waarschuwt-brusselaars-voor-oplichters-die-bij-nieuw/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-skeyes-preavis",
+      "date": "2026-12-09",
+      "kind": "strike",
+      "title": "Début de la période couverte par le préavis de grève chez Skeyes",
+      "summary": "Le préavis couvre la période du 9 décembre 2026 au 9 janvier 2027 ; aucune date d'action précise n'est fixée.",
+      "related_id": "skeyes-preavis-decembre",
+      "sources": [
+        {
+          "label": "Air Journal",
+          "url": "https://www.air-journal.fr/2026-11-27-belgique-le-controle-aerien-sous-la-menace-dun-preavis-de-greve-dun-mois-du-9-decembre-au-9-janvier-5279343.html"
+        }
+      ]
+    },
+    {
+      "id": "agenda-tubize-enquete",
+      "date": "2026-12-09",
+      "kind": "meeting",
+      "title": "Tubize : fin de l'enquête publique sur le parc de batteries Bstor",
+      "summary": "Les habitants peuvent donner leur avis jusqu'au 9 décembre.",
+      "related_id": "tubize-parc-batteries-enquete",
+      "sources": [
+        {
+          "label": "L'Avenir",
+          "url": "https://www.lavenir.net/regions/brabantwallon/tubize/2026/12/01/le-parc-des-batteries-a-lenquete-publique-tubize-et-bstor-en-pleines-negociations-5PJ5WLABNNHG3ITMLL5CWC5QCE/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-engie-hot",
+      "date": "2026-12-12",
+      "kind": "meeting",
+      "title": "Nucléaire : date cible pour les « Heads of Terms » entre l'État et ENGIE",
+      "summary": "Date cible reportée au 12 décembre pour les grandes lignes d'une éventuelle reprise des activités nucléaires.",
+      "related_id": "nucleaire-engie-etat-12-decembre",
+      "sources": [
+        {
+          "label": "ENGIE",
+          "url": "https://corporate.engie.be/fr/presse/letat-belge-et-le-groupe-engie-ont-convenu-de-se-donner-un-delai-supplementaire-jusquau-12-decembre-2026-pour-la-conclusion-des-heads-of-terms"
+        }
+      ]
+    },
+    {
+      "id": "agenda-bce-decembre",
+      "date": "2026-12-17",
+      "kind": "bce",
+      "title": "BCE : décision de politique monétaire",
+      "summary": "Réunion du Conseil des gouverneurs les 16 et 17 décembre ; décision annoncée le 17 décembre.",
+      "related_id": "bce-taux-decembre",
+      "sources": [
+        {
+          "label": "BCE — calendrier",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "agenda-budget-bruxelles",
+      "date": "2026-12-18",
+      "kind": "budget",
+      "title": "Parlement bruxellois : vote envisagé du budget 2027",
+      "summary": "Le vote en séance plénière du budget 2027 de la Région bruxelloise est envisagé le 18 décembre.",
+      "related_id": "bruxelles-budget-2027",
+      "sources": [
+        {
+          "label": "Gouvernance bruxelloise",
+          "url": "https://governance.brussels/fr/domaines/budget"
+        }
+      ]
+    },
+    {
+      "id": "agenda-budget-flandre",
+      "date": "2026-12-31",
+      "kind": "budget",
+      "title": "Date limite d'approbation du budget flamand 2027",
+      "summary": "Le Parlement flamand doit approuver le budget 2027 au plus tard le 31 décembre 2026.",
+      "related_id": "flandre-budget-2027",
+      "sources": [
+        {
+          "label": "KennisWest / Vlaamse Regering",
+          "url": "https://www.kenniswest.be/publicatie/ontwerpdecreten-middelen-en-uitgavenbegroting-vlaamse-gemeenschap-2027/305323"
+        }
+      ]
+    },
+    {
+      "id": "agenda-pensions-2027",
+      "date": "2027-01-01",
+      "kind": "entry_into_force",
+      "title": "Pension anticipée : 156 jours par année de carrière",
+      "summary": "Nouvelles conditions de carrière pour la pension anticipée ; départ à 60 ans possible après 42 années de 234 jours.",
+      "related_id": "pensions-regles-2027",
+      "sources": [
+        {
+          "label": "Service fédéral des Pensions",
+          "url": "https://www.sfpd.fgov.be/fr/changements/reforme-des-pensions"
+        }
+      ]
+    },
+    {
+      "id": "agenda-st-truiden-commerces",
+      "date": "2027-01-01",
+      "kind": "entry_into_force",
+      "title": "Saint-Trond : déclaration obligatoire des nouveaux commerces",
+      "summary": "Les nouveaux commerces devront se déclarer ; règles plus strictes pour minimarkets et librairies.",
+      "related_id": "sint-truiden-regles-commerces",
+      "sources": [
+        {
+          "label": "VRT NWS",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/sint-truiden-wil-vanaf-2027-nieuwe-regels-voor-handelszaken-du/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-lagarde-depart",
+      "date": "2027-02-07",
+      "kind": "bce",
+      "title": "Fin du mandat de Christine Lagarde à la tête de la BCE",
+      "summary": "Christine Lagarde quitte la présidence de la BCE le 7 février.",
+      "related_id": "lagarde-derniere-audition",
+      "sources": [
+        {
+          "label": "Politico Europe",
+          "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-visites-domiciliaires",
+      "date": "2027-03-01",
+      "kind": "entry_into_force",
+      "title": "Entrée en vigueur de la loi sur les visites domiciliaires",
+      "summary": "La loi entre en vigueur le 1er mars 2027, sauf date antérieure fixée par le Roi.",
+      "related_id": "loi-visites-domiciliaires",
+      "sources": [
+        {
+          "label": "Moniteur belge (Justel)",
+          "url": "https://www.ejustice.just.fgov.be/eli/loi/2026/11/12/2026008468/justel"
+        }
+      ]
+    },
+    {
+      "id": "agenda-zone-police-bruxelles",
+      "date": "2028-01-01",
+      "kind": "entry_into_force",
+      "title": "Zone de police unique à Bruxelles",
+      "summary": "Les six zones de police de la Région de Bruxelles-Capitale sont remplacées par une zone unique.",
+      "related_id": "loi-zone-police-bruxelles",
+      "sources": [
+        {
+          "label": "Ministre de l'Intérieur",
+          "url": "https://quintin.belgium.be/fr/actualites/une-zone-de-police-unique-bruxelles-partir-du-1er-janvier-2028"
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "id": "inflation",
+      "label": "Inflation (IPC)",
+      "value": 5.09,
+      "unit": "%",
+      "previous": 5.26,
+      "change": -0.17,
+      "released_on": "2026-11-27",
+      "source": "Statbel",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/linflation-seleve-509"
+    },
+    {
+      "id": "inflation-indice-sante",
+      "label": "Inflation (indice santé)",
+      "value": 4.7,
+      "unit": "%",
+      "previous": 4.53,
+      "change": 0.17,
+      "released_on": "2026-11-27",
+      "source": "Statbel",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/linflation-seleve-509"
+    },
+    {
+      "id": "inflation-sous-jacente",
+      "label": "Inflation sous-jacente",
+      "value": 2.47,
+      "unit": "%",
+      "previous": 2.8,
+      "change": -0.33,
+      "released_on": "2026-11-27",
+      "source": "Statbel",
+      "source_url": "https://statbel.fgov.be/fr/nouvelles/linflation-seleve-509"
+    },
+    {
+      "id": "confiance-consommateurs",
+      "label": "Confiance des consommateurs",
+      "value": -13,
+      "unit": "solde",
+      "previous": -13,
+      "previous_label": "octobre",
+      "change": 0,
+      "sense": "up_is_better",
+      "released_on": "2026-11-20",
+      "source": "BNB",
+      "source_url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/indicateur-de-confiance-des-consommateurs-2026m11"
+    },
+    {
+      "id": "barometre-conjoncture",
+      "label": "Confiance des chefs d'entreprise",
+      "value": -14.7,
+      "unit": "solde",
+      "previous": -9.8,
+      "previous_label": "octobre",
+      "change": -4.9,
+      "sense": "up_is_better",
+      "released_on": "2026-11-24",
+      "source": "BNB",
+      "source_url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/barometre-de-conjoncture-2026m11"
+    },
+    {
+      "id": "diesel-max",
+      "label": "Diesel B7, prix maximum",
+      "value": 2.201,
+      "unit": "€/l",
+      "previous": 2.241,
+      "change": -0.04,
+      "sense": "neutral",
+      "released_on": "2026-12-01",
+      "source": "SPF Économie via L'Avenir",
+      "source_url": "https://www.lavenir.net/actu/conso/2026/12/01/bonne-nouvelle-a-la-pompe-le-prix-du-diesel-en-baisse-de-4-centimes-ce-mercredi-le-mazout-egalement-moins-cher-infographies-HWUUXLPC7RF4XAPGNRQMV7VSQY/"
+    }
+  ]
+}
