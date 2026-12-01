@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-01",
+  "people": [
+    {
+      "id": "j-d-salinger",
+      "name": "J. D. Salinger",
+      "year": 1919,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : J. D. Salinger",
+        "url": "https://fr.wikipedia.org/wiki/J._D._Salinger"
+      }
+    },
+    {
+      "id": "christine-lagarde",
+      "name": "Christine Lagarde",
+      "year": 1956,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Sportive puis femme politique et femme d'affaires française, ministre puis directrice du FMI puis de la BCE.",
+      "source": {
+        "label": "Wikipédia : Christine Lagarde",
+        "url": "https://fr.wikipedia.org/wiki/Christine_Lagarde"
+      }
+    },
+    {
+      "id": "stepan-bandera",
+      "name": "Stepan Bandera",
+      "year": 1909,
+      "country": "ua",
+      "domain": "politique",
+      "summary": "Nationaliste ukrainien.",
+      "source": {
+        "label": "Wikipédia : Stepan Bandera",
+        "url": "https://fr.wikipedia.org/wiki/Stepan_Bandera"
+      }
+    },
+    {
+      "id": "alassane-ouattara",
+      "name": "Alassane Ouattara",
+      "year": 1942,
+      "country": "ci",
+      "domain": "politique",
+      "summary": "Homme politique et d'État ivoirien, président de la République ivoirienne depuis 2011.",
+      "source": {
+        "label": "Wikipédia : Alassane Ouattara",
+        "url": "https://fr.wikipedia.org/wiki/Alassane_Ouattara"
+      }
+    },
+    {
+      "id": "lilian-thuram",
+      "name": "Lilian Thuram",
+      "year": 1972,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Lilian Thuram",
+        "url": "https://fr.wikipedia.org/wiki/Lilian_Thuram"
+      }
+    },
+    {
+      "id": "jack-wilshere",
+      "name": "Jack Wilshere",
+      "year": 1992,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Jack Wilshere",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Wilshere"
+      }
+    },
+    {
+      "id": "eiichiro-oda",
+      "name": "Eiichirō Oda",
+      "year": 1975,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Mangaka japonais de One Piece.",
+      "source": {
+        "label": "Wikipédia : Eiichirō Oda",
+        "url": "https://fr.wikipedia.org/wiki/Eiichir%C5%8D_Oda"
+      }
+    },
+    {
+      "id": "verne-troyer",
+      "name": "Verne Troyer",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Verne Troyer",
+        "url": "https://fr.wikipedia.org/wiki/Verne_Troyer"
+      }
+    },
+    {
+      "id": "maurice-bejart",
+      "name": "Maurice Béjart",
+      "year": 1927,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Danseur et chorégraphe français.",
+      "source": {
+        "label": "Wikipédia : Maurice Béjart",
+        "url": "https://fr.wikipedia.org/wiki/Maurice_B%C3%A9jart"
+      }
+    },
+    {
+      "id": "martin-evans",
+      "name": "Martin Evans",
+      "year": 1941,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Généticien britannique.",
+      "source": {
+        "label": "Wikipédia : Martin Evans",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Evans"
+      }
+    },
+    {
+      "id": "jacques-le-goff",
+      "name": "Jacques Le Goff",
+      "year": 1924,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Historien médiéviste, universitaire et homme de radio français.",
+      "source": {
+        "label": "Wikipédia : Jacques Le Goff",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Le_Goff"
+      }
+    },
+    {
+      "id": "sardar-azmoun",
+      "name": "Sardar Azmoun",
+      "year": 1995,
+      "country": "ir",
+      "domain": "sport",
+      "summary": "Footballeur iranien.",
+      "source": {
+        "label": "Wikipédia : Sardar Azmoun",
+        "url": "https://fr.wikipedia.org/wiki/Sardar_Azmoun"
+      }
+    },
+    {
+      "id": "david-nalbandian",
+      "name": "David Nalbandian",
+      "year": 1982,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Joueur de tennis argentin.",
+      "source": {
+        "label": "Wikipédia : David Nalbandian",
+        "url": "https://fr.wikipedia.org/wiki/David_Nalbandian"
+      }
+    },
+    {
+      "id": "vernon-l-smith",
+      "name": "Vernon L. Smith",
+      "year": 1927,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Vernon L. Smith",
+        "url": "https://fr.wikipedia.org/wiki/Vernon_L._Smith"
+      }
+    },
+    {
+      "id": "jacky-ickx",
+      "name": "Jacky Ickx",
+      "year": 1945,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pilote automobile belge.",
+      "source": {
+        "label": "Wikipédia : Jacky Ickx",
+        "url": "https://fr.wikipedia.org/wiki/Jacky_Ickx"
+      }
+    }
+  ]
+}

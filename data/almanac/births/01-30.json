@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-30",
+  "people": [
+    {
+      "id": "abdallah-ii-de-jordanie",
+      "name": "Abdallah II de Jordanie",
+      "year": 1962,
+      "country": "jo",
+      "domain": "politique",
+      "summary": "Roi de Jordanie depuis 1999.",
+      "source": {
+        "label": "Wikipédia : Abdallah II",
+        "url": "https://fr.wikipedia.org/wiki/Abdallah_II"
+      }
+    },
+    {
+      "id": "christian-bale",
+      "name": "Christian Bale",
+      "year": 1974,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Christian Bale",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Bale"
+      }
+    },
+    {
+      "id": "phil-collins",
+      "name": "Phil Collins",
+      "year": 1951,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien et auteur-compositeur-interprète britannique, batteur de Genesis.",
+      "source": {
+        "label": "Wikipédia : Phil Collins",
+        "url": "https://fr.wikipedia.org/wiki/Phil_Collins"
+      }
+    },
+    {
+      "id": "olof-palme",
+      "name": "Olof Palme",
+      "year": 1927,
+      "country": "se",
+      "domain": "politique",
+      "summary": "Homme politique socialiste réformiste suédois.",
+      "source": {
+        "label": "Wikipédia : Olof Palme",
+        "url": "https://fr.wikipedia.org/wiki/Olof_Palme"
+      }
+    },
+    {
+      "id": "boris-spassky",
+      "name": "Boris Spassky",
+      "year": 1937,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Joueur d'échecs russe puis français, champion du monde d'échecs de 1969 à 1972.",
+      "source": {
+        "label": "Wikipédia : Boris Spassky",
+        "url": "https://fr.wikipedia.org/wiki/Boris_Spassky"
+      }
+    },
+    {
+      "id": "douglas-engelbart",
+      "name": "Douglas Engelbart",
+      "year": 1925,
+      "country": "us",
+      "domain": "science",
+      "summary": "Scientifique et pionnier de l’informatique américain, inventeur de la souris.",
+      "source": {
+        "label": "Wikipédia : Douglas Engelbart",
+        "url": "https://fr.wikipedia.org/wiki/Douglas_Engelbart"
+      }
+    },
+    {
+      "id": "vanessa-redgrave",
+      "name": "Vanessa Redgrave",
+      "year": 1937,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Vanessa Redgrave",
+        "url": "https://fr.wikipedia.org/wiki/Vanessa_Redgrave"
+      }
+    },
+    {
+      "id": "arda-turan",
+      "name": "Arda Turan",
+      "year": 1987,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Arda Turan",
+        "url": "https://fr.wikipedia.org/wiki/Arda_Turan"
+      }
+    },
+    {
+      "id": "amrita-sher-gil",
+      "name": "Amrita Sher-Gil",
+      "year": 1913,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Peintre indienne.",
+      "source": {
+        "label": "Wikipédia : Amrita Sher-Gil",
+        "url": "https://fr.wikipedia.org/wiki/Amrita_Sher-Gil"
+      }
+    },
+    {
+      "id": "dimitar-berbatov",
+      "name": "Dimitar Berbatov",
+      "year": 1981,
+      "country": "bg",
+      "domain": "sport",
+      "summary": "Joueur de football bulgare.",
+      "source": {
+        "label": "Wikipédia : Dimitar Berbatov",
+        "url": "https://fr.wikipedia.org/wiki/Dimitar_Berbatov"
+      }
+    },
+    {
+      "id": "peter-crouch",
+      "name": "Peter Crouch",
+      "year": 1981,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Joueur de football anglais.",
+      "source": {
+        "label": "Wikipédia : Peter Crouch",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Crouch"
+      }
+    },
+    {
+      "id": "kid-cudi",
+      "name": "Kid Cudi",
+      "year": 1984,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Artiste hip-hop américain.",
+      "source": {
+        "label": "Wikipédia : Kid Cudi",
+        "url": "https://fr.wikipedia.org/wiki/Kid_Cudi"
+      }
+    },
+    {
+      "id": "paul-frere",
+      "name": "Paul Frère",
+      "year": 1917,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Journaliste et pilote automobile belge.",
+      "source": {
+        "label": "Wikipédia : Paul Frère",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Fr%C3%A8re"
+      }
+    },
+    {
+      "id": "yves-vanderhaeghe",
+      "name": "Yves Vanderhaeghe",
+      "year": 1970,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Yves Vanderhaeghe",
+        "url": "https://fr.wikipedia.org/wiki/Yves_Vanderhaeghe"
+      }
+    },
+    {
+      "id": "henri-isemborghs",
+      "name": "Henri Isemborghs",
+      "year": 1914,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Henri Isemborghs",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Isemborghs"
+      }
+    }
+  ]
+}

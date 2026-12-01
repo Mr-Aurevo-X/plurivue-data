@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "01-22",
+  "people": [
+    {
+      "id": "john-hurt",
+      "name": "John Hurt",
+      "year": 1940,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : John Hurt",
+        "url": "https://fr.wikipedia.org/wiki/John_Hurt"
+      }
+    },
+    {
+      "id": "diane-lane",
+      "name": "Diane Lane",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Diane Lane",
+        "url": "https://fr.wikipedia.org/wiki/Diane_Lane"
+      }
+    },
+    {
+      "id": "pau-cubarsi",
+      "name": "Pau Cubarsí",
+      "year": 2007,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Pau Cubarsí",
+        "url": "https://fr.wikipedia.org/wiki/Pau_Cubars%C3%AD"
+      }
+    },
+    {
+      "id": "vincent-aboubakar",
+      "name": "Vincent Aboubakar",
+      "year": 1992,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Joueur de football camerounais.",
+      "source": {
+        "label": "Wikipédia : Vincent Aboubakar",
+        "url": "https://fr.wikipedia.org/wiki/Vincent_Aboubakar"
+      }
+    },
+    {
+      "id": "bruno-kreisky",
+      "name": "Bruno Kreisky",
+      "year": 1911,
+      "country": "at",
+      "domain": "politique",
+      "summary": "Homme politique autrichien, chancelier fédéral de 1970 à 1983.",
+      "source": {
+        "label": "Wikipédia : Bruno Kreisky",
+        "url": "https://fr.wikipedia.org/wiki/Bruno_Kreisky"
+      }
+    },
+    {
+      "id": "piper-laurie",
+      "name": "Piper Laurie",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Piper Laurie",
+        "url": "https://fr.wikipedia.org/wiki/Piper_Laurie"
+      }
+    },
+    {
+      "id": "linda-blair",
+      "name": "Linda Blair",
+      "year": 1959,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Linda Blair",
+        "url": "https://fr.wikipedia.org/wiki/Linda_Blair"
+      }
+    },
+    {
+      "id": "christoph-schonborn",
+      "name": "Christoph Schönborn",
+      "year": 1945,
+      "country": "at",
+      "domain": "education",
+      "summary": "Cardinal autrichien, archevêque de Vienne depuis 1995.",
+      "source": {
+        "label": "Wikipédia : Christoph Schönborn",
+        "url": "https://fr.wikipedia.org/wiki/Christoph_Sch%C3%B6nborn"
+      }
+    },
+    {
+      "id": "marcel-schmelzer",
+      "name": "Marcel Schmelzer",
+      "year": 1988,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Marcel Schmelzer",
+        "url": "https://fr.wikipedia.org/wiki/Marcel_Schmelzer"
+      }
+    },
+    {
+      "id": "george-balanchine",
+      "name": "George Balanchine",
+      "year": 1904,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Danseur et chorégraphe russe d'origine géorgienne.",
+      "source": {
+        "label": "Wikipédia : George Balanchine",
+        "url": "https://fr.wikipedia.org/wiki/George_Balanchine"
+      }
+    },
+    {
+      "id": "frank-leb-uf",
+      "name": "Frank Lebœuf",
+      "year": 1968,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Frank Lebœuf",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Leb%C5%93uf"
+      }
+    },
+    {
+      "id": "mohamed-sissoko",
+      "name": "Mohamed Sissoko",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur franco-malien.",
+      "source": {
+        "label": "Wikipédia : Mohamed Sissoko",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Sissoko"
+      }
+    },
+    {
+      "id": "andrei-tchmil",
+      "name": "Andreï Tchmil",
+      "year": 1963,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste naturalisé belge d’origine russe.",
+      "source": {
+        "label": "Wikipédia : Andreï Tchmil",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Tchmil"
+      }
+    },
+    {
+      "id": "barbara-dex",
+      "name": "Barbara Dex",
+      "year": 1974,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Barbara Dex",
+        "url": "https://fr.wikipedia.org/wiki/Barbara_Dex"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-31",
+  "people": [
+    {
+      "id": "justin-timberlake",
+      "name": "Justin Timberlake",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur, compositeur et acteur américain.",
+      "source": {
+        "label": "Wikipédia : Justin Timberlake",
+        "url": "https://fr.wikipedia.org/wiki/Justin_Timberlake"
+      }
+    },
+    {
+      "id": "beatrix-des-pays-bas",
+      "name": "Béatrix des Pays-Bas",
+      "year": 1938,
+      "country": "nl",
+      "domain": "politique",
+      "summary": "Reine des Pays-Bas de 1980 à 2013.",
+      "source": {
+        "label": "Wikipédia : Beatrix (reine des Pays-Bas)",
+        "url": "https://fr.wikipedia.org/wiki/Beatrix_(reine_des_Pays-Bas)"
+      }
+    },
+    {
+      "id": "norman-mailer",
+      "name": "Norman Mailer",
+      "year": 1923,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Écrivain, journaliste et homme de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Norman Mailer",
+        "url": "https://fr.wikipedia.org/wiki/Norman_Mailer"
+      }
+    },
+    {
+      "id": "kerry-washington",
+      "name": "Kerry Washington",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kerry Washington",
+        "url": "https://fr.wikipedia.org/wiki/Kerry_Washington"
+      }
+    },
+    {
+      "id": "julian-alvarez",
+      "name": "Julián Álvarez",
+      "year": 2000,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Julián Alvarez",
+        "url": "https://fr.wikipedia.org/wiki/Juli%C3%A1n_Alvarez"
+      }
+    },
+    {
+      "id": "philip-glass",
+      "name": "Philip Glass",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien et compositeur américain.",
+      "source": {
+        "label": "Wikipédia : Philip Glass",
+        "url": "https://fr.wikipedia.org/wiki/Philip_Glass"
+      }
+    },
+    {
+      "id": "jean-simmons",
+      "name": "Jean Simmons",
+      "year": 1929,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Jean Simmons",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Simmons"
+      }
+    },
+    {
+      "id": "portia-de-rossi",
+      "name": "Portia de Rossi",
+      "year": 1973,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Portia de Rossi",
+        "url": "https://fr.wikipedia.org/wiki/Portia_de_Rossi"
+      }
+    },
+    {
+      "id": "fabio-quagliarella",
+      "name": "Fabio Quagliarella",
+      "year": 1983,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Fabio Quagliarella",
+        "url": "https://fr.wikipedia.org/wiki/Fabio_Quagliarella"
+      }
+    },
+    {
+      "id": "suzanne-pleshette",
+      "name": "Suzanne Pleshette",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Suzanne Pleshette",
+        "url": "https://fr.wikipedia.org/wiki/Suzanne_Pleshette"
+      }
+    },
+    {
+      "id": "guido-van-rossum",
+      "name": "Guido van Rossum",
+      "year": 1956,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Développeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Guido van Rossum",
+        "url": "https://fr.wikipedia.org/wiki/Guido_van_Rossum"
+      }
+    },
+    {
+      "id": "daniel-tammet",
+      "name": "Daniel Tammet",
+      "year": 1979,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Homme de lettres britannique.",
+      "source": {
+        "label": "Wikipédia : Daniel Tammet",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Tammet"
+      }
+    },
+    {
+      "id": "bouna-sarr",
+      "name": "Bouna Sarr",
+      "year": 1992,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur franco-guinéen.",
+      "source": {
+        "label": "Wikipédia : Bouna Sarr",
+        "url": "https://fr.wikipedia.org/wiki/Bouna_Sarr"
+      }
+    },
+    {
+      "id": "micheline-lannoy",
+      "name": "Micheline Lannoy",
+      "year": 1925,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Patineuse artistique belge.",
+      "source": {
+        "label": "Wikipédia : Micheline Lannoy",
+        "url": "https://fr.wikipedia.org/wiki/Micheline_Lannoy"
+      }
+    },
+    {
+      "id": "xandro-meurisse",
+      "name": "Xandro Meurisse",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Xandro Meurisse",
+        "url": "https://fr.wikipedia.org/wiki/Xandro_Meurisse"
+      }
+    }
+  ]
+}

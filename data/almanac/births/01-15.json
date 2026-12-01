@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "01-15",
+  "people": [
+    {
+      "id": "martin-luther-king",
+      "name": "Martin Luther King",
+      "year": 1929,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Pasteur baptiste et homme politique américain, prix Nobel de la paix en 1964.",
+      "source": {
+        "label": "Wikipédia : Martin Luther King",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Luther_King"
+      }
+    },
+    {
+      "id": "gamal-abdel-nasser",
+      "name": "Gamal Abdel Nasser",
+      "year": 1918,
+      "country": "eg",
+      "domain": "politique",
+      "summary": "Militaire égyptien devenu président de la République arabe unie.",
+      "source": {
+        "label": "Wikipédia : Gamal Abdel Nasser",
+        "url": "https://fr.wikipedia.org/wiki/Gamal_Abdel_Nasser"
+      }
+    },
+    {
+      "id": "edward-teller",
+      "name": "Edward Teller",
+      "year": 1908,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, inventeur de la bombe à hydrogène.",
+      "source": {
+        "label": "Wikipédia : Edward Teller",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Teller"
+      }
+    },
+    {
+      "id": "dove-cameron",
+      "name": "Dove Cameron",
+      "year": 1996,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Dove Cameron",
+        "url": "https://fr.wikipedia.org/wiki/Dove_Cameron"
+      }
+    },
+    {
+      "id": "sophie-wilmes",
+      "name": "Sophie Wilmès",
+      "year": 1975,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Ministre belge dont première ministre en 2019 et 2020.",
+      "source": {
+        "label": "Wikipédia : Sophie Wilmès",
+        "url": "https://fr.wikipedia.org/wiki/Sophie_Wilm%C3%A8s"
+      }
+    },
+    {
+      "id": "pitbull",
+      "name": "Pitbull",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeur américain.",
+      "source": {
+        "label": "Wikipédia : Pitbull (rappeur)",
+        "url": "https://fr.wikipedia.org/wiki/Pitbull_(rappeur)"
+      }
+    },
+    {
+      "id": "skrillex",
+      "name": "Skrillex",
+      "year": 1988,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et disc jockey américain.",
+      "source": {
+        "label": "Wikipédia : Skrillex",
+        "url": "https://fr.wikipedia.org/wiki/Skrillex"
+      }
+    },
+    {
+      "id": "lee-teng-hui",
+      "name": "Lee Teng-hui",
+      "year": 1923,
+      "country": "tw",
+      "domain": "politique",
+      "summary": "Président de la République de Chine libre (Taïwan), père de la démocratie taïwanaise moderne.",
+      "source": {
+        "label": "Wikipédia : Lee Teng-hui",
+        "url": "https://fr.wikipedia.org/wiki/Lee_Teng-hui"
+      }
+    },
+    {
+      "id": "marc-bartra",
+      "name": "Marc Bartra",
+      "year": 1991,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Marc Bartra",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Bartra"
+      }
+    },
+    {
+      "id": "mary-pierce",
+      "name": "Mary Pierce",
+      "year": 1975,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueuse championne de tennis française.",
+      "source": {
+        "label": "Wikipédia : Mary Pierce",
+        "url": "https://fr.wikipedia.org/wiki/Mary_Pierce"
+      }
+    },
+    {
+      "id": "michel-debre",
+      "name": "Michel Debré",
+      "year": 1912,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Haut fonctionnaire, constitutionnaliste, Premier ministre et académicien français.",
+      "source": {
+        "label": "Wikipédia : Michel Debré",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Debr%C3%A9"
+      }
+    },
+    {
+      "id": "maria-schell",
+      "name": "Maria Schell",
+      "year": 1926,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Actrice autrichienne.",
+      "source": {
+        "label": "Wikipédia : Maria Schell",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Schell"
+      }
+    },
+    {
+      "id": "marius-tresor",
+      "name": "Marius Trésor",
+      "year": 1950,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur international français.",
+      "source": {
+        "label": "Wikipédia : Marius Trésor",
+        "url": "https://fr.wikipedia.org/wiki/Marius_Tr%C3%A9sor"
+      }
+    },
+    {
+      "id": "sander-gille",
+      "name": "Sander Gillé",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Sander Gillé",
+        "url": "https://fr.wikipedia.org/wiki/Sander_Gill%C3%A9"
+      }
+    }
+  ]
+}

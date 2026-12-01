@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-19",
+  "people": [
+    {
+      "id": "dolly-parton",
+      "name": "Dolly Parton",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et compositrice de country music, actrice et scénariste américaine.",
+      "source": {
+        "label": "Wikipédia : Dolly Parton",
+        "url": "https://fr.wikipedia.org/wiki/Dolly_Parton"
+      }
+    },
+    {
+      "id": "janis-joplin",
+      "name": "Janis Joplin",
+      "year": 1943,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Janis Joplin",
+        "url": "https://fr.wikipedia.org/wiki/Janis_Joplin"
+      }
+    },
+    {
+      "id": "javier-perez-de-cuellar",
+      "name": "Javier Pérez de Cuéllar",
+      "year": 1920,
+      "country": "pe",
+      "domain": "politique",
+      "summary": "Diplomate péruvien 5e secrétaire général de l'ONU puis Premier ministre du Pérou.",
+      "source": {
+        "label": "Wikipédia : Javier Pérez de Cuéllar",
+        "url": "https://fr.wikipedia.org/wiki/Javier_P%C3%A9rez_de_Cu%C3%A9llar"
+      }
+    },
+    {
+      "id": "jenson-button",
+      "name": "Jenson Button",
+      "year": 1980,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Pilote de Formule 1 britannique.",
+      "source": {
+        "label": "Wikipédia : Jenson Button",
+        "url": "https://fr.wikipedia.org/wiki/Jenson_Button"
+      }
+    },
+    {
+      "id": "leonid-kantorovitch",
+      "name": "Leonid Kantorovitch",
+      "year": 1912,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Mathématicien et économiste russe.",
+      "source": {
+        "label": "Wikipédia : Leonid Kantorovitch",
+        "url": "https://fr.wikipedia.org/wiki/Leonid_Kantorovitch"
+      }
+    },
+    {
+      "id": "julian-barnes",
+      "name": "Julian Barnes",
+      "year": 1946,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Homme de lettres britannique.",
+      "source": {
+        "label": "Wikipédia : Julian Barnes",
+        "url": "https://fr.wikipedia.org/wiki/Julian_Barnes"
+      }
+    },
+    {
+      "id": "claudio-marchisio",
+      "name": "Claudio Marchisio",
+      "year": 1986,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Claudio Marchisio",
+        "url": "https://fr.wikipedia.org/wiki/Claudio_Marchisio"
+      }
+    },
+    {
+      "id": "logan-lerman",
+      "name": "Logan Lerman",
+      "year": 1992,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Logan Lerman",
+        "url": "https://fr.wikipedia.org/wiki/Logan_Lerman"
+      }
+    },
+    {
+      "id": "patricia-highsmith",
+      "name": "Patricia Highsmith",
+      "year": 1921,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancière américaine.",
+      "source": {
+        "label": "Wikipédia : Patricia Highsmith",
+        "url": "https://fr.wikipedia.org/wiki/Patricia_Highsmith"
+      }
+    },
+    {
+      "id": "stefan-edberg",
+      "name": "Stefan Edberg",
+      "year": 1966,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Joueur de tennis suédois.",
+      "source": {
+        "label": "Wikipédia : Stefan Edberg",
+        "url": "https://fr.wikipedia.org/wiki/Stefan_Edberg"
+      }
+    },
+    {
+      "id": "matthias-ginter",
+      "name": "Matthias Ginter",
+      "year": 1994,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Matthias Ginter",
+        "url": "https://fr.wikipedia.org/wiki/Matthias_Ginter"
+      }
+    },
+    {
+      "id": "tippi-hedren",
+      "name": "Tippi Hedren",
+      "year": 1930,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Actrice et militante animaliste américaine.",
+      "source": {
+        "label": "Wikipédia : Tippi Hedren",
+        "url": "https://fr.wikipedia.org/wiki/Tippi_Hedren"
+      }
+    },
+    {
+      "id": "joao-mario-eduardo",
+      "name": "João Mário Eduardo",
+      "year": 1993,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur angolo-portugais.",
+      "source": {
+        "label": "Wikipédia : João Mário",
+        "url": "https://fr.wikipedia.org/wiki/Jo%C3%A3o_M%C3%A1rio"
+      }
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "year": 1995,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Airis",
+        "url": "https://fr.wikipedia.org/wiki/Airis"
+      }
+    },
+    {
+      "id": "michel-de-wolf",
+      "name": "Michel De Wolf",
+      "year": 1958,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Michel De Wolf (football)",
+        "url": "https://fr.wikipedia.org/wiki/Michel_De_Wolf_(football)"
+      }
+    }
+  ]
+}

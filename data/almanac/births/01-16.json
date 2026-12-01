@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-16",
+  "people": [
+    {
+      "id": "susan-sontag",
+      "name": "Susan Sontag",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancière américaine.",
+      "source": {
+        "label": "Wikipédia : Susan Sontag",
+        "url": "https://fr.wikipedia.org/wiki/Susan_Sontag"
+      }
+    },
+    {
+      "id": "dian-fossey",
+      "name": "Dian Fossey",
+      "year": 1932,
+      "country": "us",
+      "domain": "science",
+      "summary": "Zoologiste américaine.",
+      "source": {
+        "label": "Wikipédia : Dian Fossey",
+        "url": "https://fr.wikipedia.org/wiki/Dian_Fossey"
+      }
+    },
+    {
+      "id": "aaliyah",
+      "name": "Aaliyah",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Aaliyah",
+        "url": "https://fr.wikipedia.org/wiki/Aaliyah"
+      }
+    },
+    {
+      "id": "johannes-rau",
+      "name": "Johannes Rau",
+      "year": 1931,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Journaliste et homme politique allemand, président fédéral d'Allemagne de 1999 à 2004.",
+      "source": {
+        "label": "Wikipédia : Johannes Rau",
+        "url": "https://fr.wikipedia.org/wiki/Johannes_Rau"
+      }
+    },
+    {
+      "id": "nicklas-bendtner",
+      "name": "Nicklas Bendtner",
+      "year": 1988,
+      "country": "dk",
+      "domain": "sport",
+      "summary": "Footballeur danois.",
+      "source": {
+        "label": "Wikipédia : Nicklas Bendtner",
+        "url": "https://fr.wikipedia.org/wiki/Nicklas_Bendtner"
+      }
+    },
+    {
+      "id": "john-carpenter",
+      "name": "John Carpenter",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur et compositeur américain.",
+      "source": {
+        "label": "Wikipédia : John Carpenter",
+        "url": "https://fr.wikipedia.org/wiki/John_Carpenter"
+      }
+    },
+    {
+      "id": "stephan-lichtsteiner",
+      "name": "Stephan Lichtsteiner",
+      "year": 1984,
+      "country": "ch",
+      "domain": "sport",
+      "summary": "Footballeur suisse.",
+      "source": {
+        "label": "Wikipédia : Stephan Lichtsteiner",
+        "url": "https://fr.wikipedia.org/wiki/Stephan_Lichtsteiner"
+      }
+    },
+    {
+      "id": "ethel-merman",
+      "name": "Ethel Merman",
+      "year": 1908,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Ethel Merman",
+        "url": "https://fr.wikipedia.org/wiki/Ethel_Merman"
+      }
+    },
+    {
+      "id": "seydou-keita",
+      "name": "Seydou Keita",
+      "year": 1980,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur malien.",
+      "source": {
+        "label": "Wikipédia : Seydou Keita (football)",
+        "url": "https://fr.wikipedia.org/wiki/Seydou_Keita_(football)"
+      }
+    },
+    {
+      "id": "katy-jurado",
+      "name": "Katy Jurado",
+      "year": 1924,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Actrice mexicaine.",
+      "source": {
+        "label": "Wikipédia : Katy Jurado",
+        "url": "https://fr.wikipedia.org/wiki/Katy_Jurado"
+      }
+    },
+    {
+      "id": "sergi-bruguera",
+      "name": "Sergi Bruguera",
+      "year": 1971,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Joueur de tennis espagnol.",
+      "source": {
+        "label": "Wikipédia : Sergi Bruguera",
+        "url": "https://fr.wikipedia.org/wiki/Sergi_Bruguera"
+      }
+    },
+    {
+      "id": "edith-frank",
+      "name": "Edith Frank",
+      "year": 1900,
+      "country": "nl",
+      "domain": "societe",
+      "summary": "Personnalité germano-néerlandaise, mère d'Anne Frank.",
+      "source": {
+        "label": "Wikipédia : Edith Frank",
+        "url": "https://fr.wikipedia.org/wiki/Edith_Frank"
+      }
+    },
+    {
+      "id": "jean-van-hamme",
+      "name": "Jean Van Hamme",
+      "year": 1939,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Scénariste de bande dessinée et romancier belge.",
+      "source": {
+        "label": "Wikipédia : Jean Van Hamme",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Van_Hamme"
+      }
+    },
+    {
+      "id": "dirk-de-wolf",
+      "name": "Dirk De Wolf",
+      "year": 1961,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Dirk De Wolf",
+        "url": "https://fr.wikipedia.org/wiki/Dirk_De_Wolf"
+      }
+    },
+    {
+      "id": "samuel-mbangula",
+      "name": "Samuel Mbangula",
+      "year": 2004,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Samuel Mbangula",
+        "url": "https://fr.wikipedia.org/wiki/Samuel_Mbangula"
+      }
+    }
+  ]
+}

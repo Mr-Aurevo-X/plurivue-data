@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-03",
+  "people": [
+    {
+      "id": "michael-schumacher",
+      "name": "Michael Schumacher",
+      "year": 1969,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Pilote de F1 allemand.",
+      "source": {
+        "label": "Wikipédia : Michael Schumacher",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Schumacher"
+      }
+    },
+    {
+      "id": "greta-thunberg",
+      "name": "Greta Thunberg",
+      "year": 2003,
+      "country": "se",
+      "domain": "societe",
+      "summary": "Militante écologiste ou climatique suédoise.",
+      "source": {
+        "label": "Wikipédia : Greta Thunberg",
+        "url": "https://fr.wikipedia.org/wiki/Greta_Thunberg"
+      }
+    },
+    {
+      "id": "mel-gibson",
+      "name": "Mel Gibson",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Mel Gibson",
+        "url": "https://fr.wikipedia.org/wiki/Mel_Gibson"
+      }
+    },
+    {
+      "id": "sergio-leone",
+      "name": "Sergio Leone",
+      "year": 1929,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Cinéaste et réalisateur italien.",
+      "source": {
+        "label": "Wikipédia : Sergio Leone",
+        "url": "https://fr.wikipedia.org/wiki/Sergio_Leone"
+      }
+    },
+    {
+      "id": "florence-pugh",
+      "name": "Florence Pugh",
+      "year": 1996,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Florence Pugh",
+        "url": "https://fr.wikipedia.org/wiki/Florence_Pugh"
+      }
+    },
+    {
+      "id": "laszlo-solyom",
+      "name": "László Sólyom",
+      "year": 1942,
+      "country": "hu",
+      "domain": "politique",
+      "summary": "Homme politique hongrois, ancien président de la Hongrie.",
+      "source": {
+        "label": "Wikipédia : László Sólyom",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A1szl%C3%B3_S%C3%B3lyom"
+      }
+    },
+    {
+      "id": "gordon-earle-moore",
+      "name": "Gordon Earle Moore",
+      "year": 1929,
+      "country": "us",
+      "domain": "science",
+      "summary": "Docteur en chimie et en physique et chef d'entreprise américain.",
+      "source": {
+        "label": "Wikipédia : Gordon Earle Moore",
+        "url": "https://fr.wikipedia.org/wiki/Gordon_Earle_Moore"
+      }
+    },
+    {
+      "id": "ray-milland",
+      "name": "Ray Milland",
+      "year": 1907,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Ray Milland",
+        "url": "https://fr.wikipedia.org/wiki/Ray_Milland"
+      }
+    },
+    {
+      "id": "john-paul-jones",
+      "name": "John Paul Jones",
+      "year": 1946,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique, bassiste du groupe Led Zeppelin.",
+      "source": {
+        "label": "Wikipédia : John Paul Jones (musicien)",
+        "url": "https://fr.wikipedia.org/wiki/John_Paul_Jones_(musicien)"
+      }
+    },
+    {
+      "id": "aleksei-stakhanov",
+      "name": "Alekseï Stakhanov",
+      "year": 1906,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Mineur soviétique instrument de la propagande stalinienne.",
+      "source": {
+        "label": "Wikipédia : Alekseï Stakhanov",
+        "url": "https://fr.wikipedia.org/wiki/Alekse%C3%AF_Stakhanov"
+      }
+    },
+    {
+      "id": "vesna-vulovic",
+      "name": "Vesna Vulović",
+      "year": 1950,
+      "country": "rs",
+      "domain": "societe",
+      "summary": "Hôtesse de l'air yougoslave, unique survivante après l'explosion du vol JAT 367.",
+      "source": {
+        "label": "Wikipédia : Vesna Vulović",
+        "url": "https://fr.wikipedia.org/wiki/Vesna_Vulovi%C4%87"
+      }
+    },
+    {
+      "id": "eric-voegelin",
+      "name": "Eric Voegelin",
+      "year": 1901,
+      "country": "us",
+      "domain": "education",
+      "summary": "Philosophe américain.",
+      "source": {
+        "label": "Wikipédia : Eric Voegelin",
+        "url": "https://fr.wikipedia.org/wiki/Eric_Voegelin"
+      }
+    },
+    {
+      "id": "bobby-hull",
+      "name": "Bobby Hull",
+      "year": 1939,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Hockeyeur sur glace canadien.",
+      "source": {
+        "label": "Wikipédia : Robert Hull",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Hull"
+      }
+    },
+    {
+      "id": "andre-franquin",
+      "name": "André Franquin",
+      "year": 1924,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Dessinateur de bande dessinée belge.",
+      "source": {
+        "label": "Wikipédia : André Franquin",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Franquin"
+      }
+    },
+    {
+      "id": "fiodor-iourtchikhine",
+      "name": "Fiodor Iourtchikhine",
+      "year": 1959,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Cosmonaute russe.",
+      "source": {
+        "label": "Wikipédia : Fiodor Iourtchikhine",
+        "url": "https://fr.wikipedia.org/wiki/Fiodor_Iourtchikhine"
+      }
+    }
+  ]
+}

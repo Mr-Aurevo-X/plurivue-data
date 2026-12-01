@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-12",
+  "people": [
+    {
+      "id": "haruki-murakami",
+      "name": "Haruki Murakami",
+      "year": 1949,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais.",
+      "source": {
+        "label": "Wikipédia : Haruki Murakami",
+        "url": "https://fr.wikipedia.org/wiki/Haruki_Murakami"
+      }
+    },
+    {
+      "id": "serguei-korolev",
+      "name": "Sergueï Korolev",
+      "year": 1907,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Ingénieur aéronautique soviétique.",
+      "source": {
+        "label": "Wikipédia : Sergueï Korolev",
+        "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Korolev"
+      }
+    },
+    {
+      "id": "zayn",
+      "name": "Zayn",
+      "year": 1993,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : Zayn Malik",
+        "url": "https://fr.wikipedia.org/wiki/Zayn_Malik"
+      }
+    },
+    {
+      "id": "joe-frazier",
+      "name": "Joe Frazier",
+      "year": 1944,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Boxeur américain.",
+      "source": {
+        "label": "Wikipédia : Joe Frazier",
+        "url": "https://fr.wikipedia.org/wiki/Joe_Frazier"
+      }
+    },
+    {
+      "id": "michel-mayor",
+      "name": "Michel Mayor",
+      "year": 1942,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Astrophysicien suisse.",
+      "source": {
+        "label": "Wikipédia : Michel Mayor",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Mayor"
+      }
+    },
+    {
+      "id": "luise-rainer",
+      "name": "Luise Rainer",
+      "year": 1910,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Actrice allemande.",
+      "source": {
+        "label": "Wikipédia : Luise Rainer",
+        "url": "https://fr.wikipedia.org/wiki/Luise_Rainer"
+      }
+    },
+    {
+      "id": "kirstie-alley",
+      "name": "Kirstie Alley",
+      "year": 1951,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kirstie Alley",
+        "url": "https://fr.wikipedia.org/wiki/Kirstie_Alley"
+      }
+    },
+    {
+      "id": "axel-witsel",
+      "name": "Axel Witsel",
+      "year": 1989,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Axel Witsel",
+        "url": "https://fr.wikipedia.org/wiki/Axel_Witsel"
+      }
+    },
+    {
+      "id": "emre-can",
+      "name": "Emre Can",
+      "year": 1994,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Emre Can",
+        "url": "https://fr.wikipedia.org/wiki/Emre_Can"
+      }
+    },
+    {
+      "id": "emmanuel-levinas",
+      "name": "Emmanuel Levinas",
+      "year": 1906,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Emmanuel Levinas",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuel_Levinas"
+      }
+    },
+    {
+      "id": "pieter-willem-botha",
+      "name": "Pieter Willem Botha",
+      "year": 1916,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Chef d'État sud-africain.",
+      "source": {
+        "label": "Wikipédia : Pieter Willem Botha",
+        "url": "https://fr.wikipedia.org/wiki/Pieter_Willem_Botha"
+      }
+    },
+    {
+      "id": "melanie-c",
+      "name": "Melanie C",
+      "year": 1974,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse britannique du groupe Spice Girls.",
+      "source": {
+        "label": "Wikipédia : Melanie C",
+        "url": "https://fr.wikipedia.org/wiki/Melanie_C"
+      }
+    },
+    {
+      "id": "naya-rivera",
+      "name": "Naya Rivera",
+      "year": 1987,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, mannequin américaine.",
+      "source": {
+        "label": "Wikipédia : Naya Rivera",
+        "url": "https://fr.wikipedia.org/wiki/Naya_Rivera"
+      }
+    },
+    {
+      "id": "olivier-gendebien",
+      "name": "Olivier Gendebien",
+      "year": 1924,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pilote automobile belge.",
+      "source": {
+        "label": "Wikipédia : Olivier Gendebien",
+        "url": "https://fr.wikipedia.org/wiki/Olivier_Gendebien"
+      }
+    },
+    {
+      "id": "brent-van-moer",
+      "name": "Brent Van Moer",
+      "year": 1998,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Brent Van Moer",
+        "url": "https://fr.wikipedia.org/wiki/Brent_Van_Moer"
+      }
+    }
+  ]
+}

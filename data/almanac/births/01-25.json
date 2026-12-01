@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-25",
+  "people": [
+    {
+      "id": "volodymyr-zelensky",
+      "name": "Volodymyr Zelensky",
+      "year": 1978,
+      "country": "ua",
+      "domain": "politique",
+      "summary": "Humoriste, acteur, scénariste, réalisateur, producteur, président ukrainien.",
+      "source": {
+        "label": "Wikipédia : Volodymyr Zelensky",
+        "url": "https://fr.wikipedia.org/wiki/Volodymyr_Zelensky"
+      }
+    },
+    {
+      "id": "vladimir-vyssotski",
+      "name": "Vladimir Vyssotski",
+      "year": 1938,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Chanteur russe.",
+      "source": {
+        "label": "Wikipédia : Vladimir Vyssotski",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Vyssotski"
+      }
+    },
+    {
+      "id": "corazon-aquino",
+      "name": "Corazon Aquino",
+      "year": 1933,
+      "country": "ph",
+      "domain": "politique",
+      "summary": "Femme politique présidente des Philippines de 1986 à 1992.",
+      "source": {
+        "label": "Wikipédia : Corazon Aquino",
+        "url": "https://fr.wikipedia.org/wiki/Corazon_Aquino"
+      }
+    },
+    {
+      "id": "noemi",
+      "name": "Noemi",
+      "year": 1982,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Chanteuse italienne.",
+      "source": {
+        "label": "Wikipédia : Noemi (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Noemi_(chanteuse)"
+      }
+    },
+    {
+      "id": "alicia-keys",
+      "name": "Alicia Keys",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et musicienne américaine.",
+      "source": {
+        "label": "Wikipédia : Alicia Keys",
+        "url": "https://fr.wikipedia.org/wiki/Alicia_Keys"
+      }
+    },
+    {
+      "id": "edouard-chevardnadze",
+      "name": "Edouard Chevardnadze",
+      "year": 1928,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Ministre des Affaires étrangères de l'URSS puis président de la Géorgie.",
+      "source": {
+        "label": "Wikipédia : Edouard Chevardnadze",
+        "url": "https://fr.wikipedia.org/wiki/Edouard_Chevardnadze"
+      }
+    },
+    {
+      "id": "xavi-hernandez",
+      "name": "Xavi Hernández",
+      "year": 1980,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Xavi",
+        "url": "https://fr.wikipedia.org/wiki/Xavi"
+      }
+    },
+    {
+      "id": "eusebio",
+      "name": "Eusébio",
+      "year": 1942,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Eusébio da Silva Ferreira dit Eusébio, footballeur portugais.",
+      "source": {
+        "label": "Wikipédia : Eusébio (football)",
+        "url": "https://fr.wikipedia.org/wiki/Eus%C3%A9bio_(football)"
+      }
+    },
+    {
+      "id": "robinho",
+      "name": "Robinho",
+      "year": 1984,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Robinho",
+        "url": "https://fr.wikipedia.org/wiki/Robinho"
+      }
+    },
+    {
+      "id": "ilya-prigogine",
+      "name": "Ilya Prigogine",
+      "year": 1917,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Physicien et chimiste belgo-russe.",
+      "source": {
+        "label": "Wikipédia : Ilya Prigogine",
+        "url": "https://fr.wikipedia.org/wiki/Ilya_Prigogine"
+      }
+    },
+    {
+      "id": "jean-marc-ayrault",
+      "name": "Jean-Marc Ayrault",
+      "year": 1950,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, maire de Nantes puis Premier ministre.",
+      "source": {
+        "label": "Wikipédia : Jean-Marc Ayrault",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Marc_Ayrault"
+      }
+    },
+    {
+      "id": "etta-james",
+      "name": "Etta James",
+      "year": 1938,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Etta James",
+        "url": "https://fr.wikipedia.org/wiki/Etta_James"
+      }
+    },
+    {
+      "id": "remco-evenepoel",
+      "name": "Remco Evenepoel",
+      "year": 2000,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Remco Evenepoel",
+        "url": "https://fr.wikipedia.org/wiki/Remco_Evenepoel"
+      }
+    },
+    {
+      "id": "georges-grun",
+      "name": "Georges Grün",
+      "year": 1962,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Georges Grün",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Gr%C3%BCn"
+      }
+    },
+    {
+      "id": "toma-nikiforov",
+      "name": "Toma Nikiforov",
+      "year": 1993,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Judoka belge.",
+      "source": {
+        "label": "Wikipédia : Toma Nikiforov",
+        "url": "https://fr.wikipedia.org/wiki/Toma_Nikiforov"
+      }
+    }
+  ]
+}

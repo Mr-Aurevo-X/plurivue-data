@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-08",
+  "people": [
+    {
+      "id": "elvis-presley",
+      "name": "Elvis Presley",
+      "year": 1935,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Elvis Presley",
+        "url": "https://fr.wikipedia.org/wiki/Elvis_Presley"
+      }
+    },
+    {
+      "id": "stephen-hawking",
+      "name": "Stephen Hawking",
+      "year": 1942,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Astrophysicien britannique.",
+      "source": {
+        "label": "Wikipédia : Stephen Hawking",
+        "url": "https://fr.wikipedia.org/wiki/Stephen_Hawking"
+      }
+    },
+    {
+      "id": "kim-jong-un",
+      "name": "Kim Jong-un",
+      "year": 1984,
+      "country": "kp",
+      "domain": "politique",
+      "summary": "Militaire et homme politique nord-coréen, chef d'État de la Corée du Nord depuis 2012.",
+      "source": {
+        "label": "Wikipédia : Kim Jong-un",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Jong-un"
+      }
+    },
+    {
+      "id": "david-bowie",
+      "name": "David Bowie",
+      "year": 1947,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur, musicien et comédien britannique.",
+      "source": {
+        "label": "Wikipédia : David Bowie",
+        "url": "https://fr.wikipedia.org/wiki/David_Bowie"
+      }
+    },
+    {
+      "id": "r-kelly",
+      "name": "R. Kelly",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : R. Kelly",
+        "url": "https://fr.wikipedia.org/wiki/R._Kelly"
+      }
+    },
+    {
+      "id": "junichiro-koizumi",
+      "name": "Junichirō Koizumi",
+      "year": 1942,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Jun'ichirō Koizumi (小泉 純一郎), homme politique japonais, Premier ministre du Japon de 2001 à 2006.",
+      "source": {
+        "label": "Wikipédia : Jun'ichirō Koizumi",
+        "url": "https://fr.wikipedia.org/wiki/Jun'ichir%C5%8D_Koizumi"
+      }
+    },
+    {
+      "id": "david-silva",
+      "name": "David Silva",
+      "year": 1986,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : David Silva",
+        "url": "https://fr.wikipedia.org/wiki/David_Silva"
+      }
+    },
+    {
+      "id": "koke",
+      "name": "Koke",
+      "year": 1992,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Koke Resurrección",
+        "url": "https://fr.wikipedia.org/wiki/Koke_Resurrecci%C3%B3n"
+      }
+    },
+    {
+      "id": "shirley-bassey",
+      "name": "Shirley Bassey",
+      "year": 1937,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse britannique.",
+      "source": {
+        "label": "Wikipédia : Shirley Bassey",
+        "url": "https://fr.wikipedia.org/wiki/Shirley_Bassey"
+      }
+    },
+    {
+      "id": "jacques-anquetil",
+      "name": "Jacques Anquetil",
+      "year": 1934,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Cycliste français.",
+      "source": {
+        "label": "Wikipédia : Jacques Anquetil",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Anquetil"
+      }
+    },
+    {
+      "id": "adrian-mutu",
+      "name": "Adrian Mutu",
+      "year": 1979,
+      "country": "ro",
+      "domain": "sport",
+      "summary": "Footballeur roumain.",
+      "source": {
+        "label": "Wikipédia : Adrian Mutu",
+        "url": "https://fr.wikipedia.org/wiki/Adrian_Mutu"
+      }
+    },
+    {
+      "id": "jose-ferrer",
+      "name": "José Ferrer",
+      "year": 1912,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et metteur en scène portoricain.",
+      "source": {
+        "label": "Wikipédia : José Ferrer (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Ferrer_(acteur)"
+      }
+    },
+    {
+      "id": "stipe-pletikosa",
+      "name": "Stipe Pletikosa",
+      "year": 1979,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Footballeur croate.",
+      "source": {
+        "label": "Wikipédia : Stipe Pletikosa",
+        "url": "https://fr.wikipedia.org/wiki/Stipe_Pletikosa"
+      }
+    },
+    {
+      "id": "dirk-verbeuren",
+      "name": "Dirk Verbeuren",
+      "year": 1975,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Batteur belge.",
+      "source": {
+        "label": "Wikipédia : Dirk Verbeuren",
+        "url": "https://fr.wikipedia.org/wiki/Dirk_Verbeuren"
+      }
+    },
+    {
+      "id": "yorbe-vertessen",
+      "name": "Yorbe Vertessen",
+      "year": 2001,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Yorbe Vertessen",
+        "url": "https://fr.wikipedia.org/wiki/Yorbe_Vertessen"
+      }
+    }
+  ]
+}

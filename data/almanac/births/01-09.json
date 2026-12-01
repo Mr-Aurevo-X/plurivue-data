@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-09",
+  "people": [
+    {
+      "id": "richard-nixon",
+      "name": "Richard Nixon",
+      "year": 1913,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique et juriste américain, président des États-Unis de 1969 à 1974.",
+      "source": {
+        "label": "Wikipédia : Richard Nixon",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Nixon"
+      }
+    },
+    {
+      "id": "simone-de-beauvoir",
+      "name": "Simone de Beauvoir",
+      "year": 1908,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Simone de Beauvoir",
+        "url": "https://fr.wikipedia.org/wiki/Simone_de_Beauvoir"
+      }
+    },
+    {
+      "id": "joan-baez",
+      "name": "Joan Baez",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Joan Baez",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Baez"
+      }
+    },
+    {
+      "id": "rigoberta-menchu",
+      "name": "Rigoberta Menchú",
+      "year": 1959,
+      "country": "gt",
+      "domain": "societe",
+      "summary": "Femmes politique et militante des droits de l'homme guatémaltèque, prix Nobel de la paix en 1992.",
+      "source": {
+        "label": "Wikipédia : Rigoberta Menchú",
+        "url": "https://fr.wikipedia.org/wiki/Rigoberta_Mench%C3%BA"
+      }
+    },
+    {
+      "id": "nina-dobrev",
+      "name": "Nina Dobrev",
+      "year": 1989,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice bulgaro-canadienne.",
+      "source": {
+        "label": "Wikipédia : Nina Dobrev",
+        "url": "https://fr.wikipedia.org/wiki/Nina_Dobrev"
+      }
+    },
+    {
+      "id": "har-gobind-khorana",
+      "name": "Har Gobind Khorana",
+      "year": 1922,
+      "country": "us",
+      "domain": "science",
+      "summary": "Biologiste américain d'origine indienne, prix Nobel de physiologie ou médecine en 1968.",
+      "source": {
+        "label": "Wikipédia : Har Gobind Khorana",
+        "url": "https://fr.wikipedia.org/wiki/Har_Gobind_Khorana"
+      }
+    },
+    {
+      "id": "ahmed-sekou-toure",
+      "name": "Ahmed Sékou Touré",
+      "year": 1922,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique guinéen, président de la république de Guinée de 1958 à 1984.",
+      "source": {
+        "label": "Wikipédia : Ahmed Sékou Touré",
+        "url": "https://fr.wikipedia.org/wiki/Ahmed_S%C3%A9kou_Tour%C3%A9"
+      }
+    },
+    {
+      "id": "gennaro-gattuso",
+      "name": "Gennaro Gattuso",
+      "year": 1978,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Gennaro Gattuso",
+        "url": "https://fr.wikipedia.org/wiki/Gennaro_Gattuso"
+      }
+    },
+    {
+      "id": "josemaria-escriva-de-balaguer",
+      "name": "Josemaría Escrivá de Balaguer",
+      "year": 1902,
+      "country": "es",
+      "domain": "societe",
+      "summary": "Prêtre espagnol, fondateur de l’Opus Dei.",
+      "source": {
+        "label": "Wikipédia : Josemaría Escrivá de Balaguer",
+        "url": "https://fr.wikipedia.org/wiki/Josemar%C3%ADa_Escriv%C3%A1_de_Balaguer"
+      }
+    },
+    {
+      "id": "lara-fabian",
+      "name": "Lara Fabian",
+      "year": 1970,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Lara Fabian",
+        "url": "https://fr.wikipedia.org/wiki/Lara_Fabian"
+      }
+    },
+    {
+      "id": "michel-barnier",
+      "name": "Michel Barnier",
+      "year": 1951,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, Premier ministre de la France en 2024.",
+      "source": {
+        "label": "Wikipédia : Michel Barnier",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Barnier"
+      }
+    },
+    {
+      "id": "imelda-staunton",
+      "name": "Imelda Staunton",
+      "year": 1956,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Imelda Staunton",
+        "url": "https://fr.wikipedia.org/wiki/Imelda_Staunton"
+      }
+    },
+    {
+      "id": "domenico-modugno",
+      "name": "Domenico Modugno",
+      "year": 1928,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Compositeur italien.",
+      "source": {
+        "label": "Wikipédia : Domenico Modugno",
+        "url": "https://fr.wikipedia.org/wiki/Domenico_Modugno"
+      }
+    },
+    {
+      "id": "mehmet-ali-agca",
+      "name": "Mehmet Ali Ağca",
+      "year": 1958,
+      "country": "tr",
+      "domain": "societe",
+      "summary": "Militant et assassin turc, auteur repenti de l'attentat manqué contre le pape Jean-Paul II.",
+      "source": {
+        "label": "Wikipédia : Mehmet Ali Ağca",
+        "url": "https://fr.wikipedia.org/wiki/Mehmet_Ali_A%C4%9Fca"
+      }
+    },
+    {
+      "id": "juan-francisco-torres-belen",
+      "name": "Juan Francisco Torres Belén",
+      "year": 1985,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Juanfran (Juan Francisco Torres Belén dit), footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Juanfran (football, 1985)",
+        "url": "https://fr.wikipedia.org/wiki/Juanfran_(football,_1985)"
+      }
+    }
+  ]
+}

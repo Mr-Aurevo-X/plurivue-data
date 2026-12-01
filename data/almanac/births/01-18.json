@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-18",
+  "people": [
+    {
+      "id": "kevin-costner",
+      "name": "Kevin Costner",
+      "year": 1955,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Kevin Costner",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Costner"
+      }
+    },
+    {
+      "id": "cary-grant",
+      "name": "Cary Grant",
+      "year": 1904,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Cary Grant",
+        "url": "https://fr.wikipedia.org/wiki/Cary_Grant"
+      }
+    },
+    {
+      "id": "alexander-van-der-bellen",
+      "name": "Alexander Van der Bellen",
+      "year": 1944,
+      "country": "at",
+      "domain": "politique",
+      "summary": "Économiste écologiste et homme d'État autrichien, président fédéral depuis 2017.",
+      "source": {
+        "label": "Wikipédia : Alexander Van der Bellen",
+        "url": "https://fr.wikipedia.org/wiki/Alexander_Van_der_Bellen"
+      }
+    },
+    {
+      "id": "gilles-deleuze",
+      "name": "Gilles Deleuze",
+      "year": 1925,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Gilles Deleuze",
+        "url": "https://fr.wikipedia.org/wiki/Gilles_Deleuze"
+      }
+    },
+    {
+      "id": "takeshi-kitano",
+      "name": "Takeshi Kitano",
+      "year": 1947,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Réalisateur japonais.",
+      "source": {
+        "label": "Wikipédia : Takeshi Kitano",
+        "url": "https://fr.wikipedia.org/wiki/Takeshi_Kitano"
+      }
+    },
+    {
+      "id": "angelique-kerber",
+      "name": "Angelique Kerber",
+      "year": 1988,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Joueuse de tennis allemande.",
+      "source": {
+        "label": "Wikipédia : Angelique Kerber",
+        "url": "https://fr.wikipedia.org/wiki/Angelique_Kerber"
+      }
+    },
+    {
+      "id": "nacho",
+      "name": "Nacho",
+      "year": 1990,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Nacho (football, 1990)",
+        "url": "https://fr.wikipedia.org/wiki/Nacho_(football,_1990)"
+      }
+    },
+    {
+      "id": "john-hume",
+      "name": "John Hume",
+      "year": 1937,
+      "country": "ie",
+      "domain": "politique",
+      "summary": "Homme politique nord-irlandais, co-prix Nobel de la Paix.",
+      "source": {
+        "label": "Wikipédia : John Hume (homme politique)",
+        "url": "https://fr.wikipedia.org/wiki/John_Hume_(homme_politique)"
+      }
+    },
+    {
+      "id": "danny-kaye",
+      "name": "Danny Kaye",
+      "year": 1911,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur, humoriste et acteur américain.",
+      "source": {
+        "label": "Wikipédia : Danny Kaye",
+        "url": "https://fr.wikipedia.org/wiki/Danny_Kaye"
+      }
+    },
+    {
+      "id": "jason-segel",
+      "name": "Jason Segel",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jason Segel",
+        "url": "https://fr.wikipedia.org/wiki/Jason_Segel"
+      }
+    },
+    {
+      "id": "riccardo-montolivo",
+      "name": "Riccardo Montolivo",
+      "year": 1985,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Riccardo Montolivo",
+        "url": "https://fr.wikipedia.org/wiki/Riccardo_Montolivo"
+      }
+    },
+    {
+      "id": "gilles-villeneuve",
+      "name": "Gilles Villeneuve",
+      "year": 1950,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Pilote de F1 canadien.",
+      "source": {
+        "label": "Wikipédia : Gilles Villeneuve",
+        "url": "https://fr.wikipedia.org/wiki/Gilles_Villeneuve"
+      }
+    },
+    {
+      "id": "olivier-rochus",
+      "name": "Olivier Rochus",
+      "year": 1981,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Olivier Rochus",
+        "url": "https://fr.wikipedia.org/wiki/Olivier_Rochus"
+      }
+    },
+    {
+      "id": "peter-van-petegem",
+      "name": "Peter Van Petegem",
+      "year": 1970,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Peter Van Petegem",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Van_Petegem"
+      }
+    },
+    {
+      "id": "joachim-lafosse",
+      "name": "Joachim Lafosse",
+      "year": 1975,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Réalisateur belge.",
+      "source": {
+        "label": "Wikipédia : Joachim Lafosse",
+        "url": "https://fr.wikipedia.org/wiki/Joachim_Lafosse"
+      }
+    }
+  ]
+}

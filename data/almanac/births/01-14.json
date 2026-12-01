@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-14",
+  "people": [
+    {
+      "id": "yukio-mishima",
+      "name": "Yukio Mishima",
+      "year": 1925,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais.",
+      "source": {
+        "label": "Wikipédia : Yukio Mishima",
+        "url": "https://fr.wikipedia.org/wiki/Yukio_Mishima"
+      }
+    },
+    {
+      "id": "jason-bateman",
+      "name": "Jason Bateman",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jason Bateman",
+        "url": "https://fr.wikipedia.org/wiki/Jason_Bateman"
+      }
+    },
+    {
+      "id": "giulio-andreotti",
+      "name": "Giulio Andreotti",
+      "year": 1919,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien plusieurs fois ministre et président du Conseil.",
+      "source": {
+        "label": "Wikipédia : Giulio Andreotti",
+        "url": "https://fr.wikipedia.org/wiki/Giulio_Andreotti"
+      }
+    },
+    {
+      "id": "steven-soderbergh",
+      "name": "Steven Soderbergh",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Steven Soderbergh",
+        "url": "https://fr.wikipedia.org/wiki/Steven_Soderbergh"
+      }
+    },
+    {
+      "id": "dave-grohl",
+      "name": "Dave Grohl",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain, batteur du groupe Nirvana.",
+      "source": {
+        "label": "Wikipédia : Dave Grohl",
+        "url": "https://fr.wikipedia.org/wiki/Dave_Grohl"
+      }
+    },
+    {
+      "id": "faye-dunaway",
+      "name": "Faye Dunaway",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Faye Dunaway",
+        "url": "https://fr.wikipedia.org/wiki/Faye_Dunaway"
+      }
+    },
+    {
+      "id": "victor-valdes",
+      "name": "Víctor Valdés",
+      "year": 1982,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Víctor Valdés",
+        "url": "https://fr.wikipedia.org/wiki/V%C3%ADctor_Vald%C3%A9s"
+      }
+    },
+    {
+      "id": "chamil-bassaiev",
+      "name": "Chamil Bassaïev",
+      "year": 1965,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Militant islamiste et dirigeant séparatiste tchétchène.",
+      "source": {
+        "label": "Wikipédia : Chamil Bassaïev",
+        "url": "https://fr.wikipedia.org/wiki/Chamil_Bassa%C3%AFev"
+      }
+    },
+    {
+      "id": "ralph-steinman",
+      "name": "Ralph Steinman",
+      "year": 1943,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Immunologiste et biologiste d'origine québécoise.",
+      "source": {
+        "label": "Wikipédia : Ralph Steinman",
+        "url": "https://fr.wikipedia.org/wiki/Ralph_Steinman"
+      }
+    },
+    {
+      "id": "giancarlo-fisichella",
+      "name": "Giancarlo Fisichella",
+      "year": 1973,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Pilote de F1 italien.",
+      "source": {
+        "label": "Wikipédia : Giancarlo Fisichella",
+        "url": "https://fr.wikipedia.org/wiki/Giancarlo_Fisichella"
+      }
+    },
+    {
+      "id": "alfred-tarski",
+      "name": "Alfred Tarski",
+      "year": 1901,
+      "country": "pl",
+      "domain": "science",
+      "summary": "Philosophe polonais.",
+      "source": {
+        "label": "Wikipédia : Alfred Tarski",
+        "url": "https://fr.wikipedia.org/wiki/Alfred_Tarski"
+      }
+    },
+    {
+      "id": "yohan-cabaye",
+      "name": "Yohan Cabaye",
+      "year": 1986,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Yohan Cabaye",
+        "url": "https://fr.wikipedia.org/wiki/Yohan_Cabaye"
+      }
+    },
+    {
+      "id": "maxime-monfort",
+      "name": "Maxime Monfort",
+      "year": 1983,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Maxime Monfort",
+        "url": "https://fr.wikipedia.org/wiki/Maxime_Monfort"
+      }
+    },
+    {
+      "id": "ruben-bemelmans",
+      "name": "Ruben Bemelmans",
+      "year": 1988,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Ruben Bemelmans",
+        "url": "https://fr.wikipedia.org/wiki/Ruben_Bemelmans"
+      }
+    },
+    {
+      "id": "wim-delvoye",
+      "name": "Wim Delvoye",
+      "year": 1965,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Artiste plasticien belge.",
+      "source": {
+        "label": "Wikipédia : Wim Delvoye",
+        "url": "https://fr.wikipedia.org/wiki/Wim_Delvoye"
+      }
+    }
+  ]
+}

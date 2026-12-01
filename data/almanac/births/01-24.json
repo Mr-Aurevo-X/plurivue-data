@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-24",
+  "people": [
+    {
+      "id": "luis-suarez",
+      "name": "Luis Suárez",
+      "year": 1987,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Luis Suárez (football, 1987)",
+        "url": "https://fr.wikipedia.org/wiki/Luis_Su%C3%A1rez_(football,_1987)"
+      }
+    },
+    {
+      "id": "moon-jae-in",
+      "name": "Moon Jae-in",
+      "year": 1953,
+      "country": "kr",
+      "domain": "politique",
+      "summary": "Avocat et homme politique sud-coréen élu président de la Corée du Sud en 2017.",
+      "source": {
+        "label": "Wikipédia : Moon Jae-in",
+        "url": "https://fr.wikipedia.org/wiki/Moon_Jae-in"
+      }
+    },
+    {
+      "id": "joachim-gauck",
+      "name": "Joachim Gauck",
+      "year": 1940,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Pasteur allemand président de la République fédérale d'Allemagne de 2012 à 2017.",
+      "source": {
+        "label": "Wikipédia : Joachim Gauck",
+        "url": "https://fr.wikipedia.org/wiki/Joachim_Gauck"
+      }
+    },
+    {
+      "id": "ernest-borgnine",
+      "name": "Ernest Borgnine",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Ernest Borgnine",
+        "url": "https://fr.wikipedia.org/wiki/Ernest_Borgnine"
+      }
+    },
+    {
+      "id": "sharon-tate",
+      "name": "Sharon Tate",
+      "year": 1943,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sharon Tate",
+        "url": "https://fr.wikipedia.org/wiki/Sharon_Tate"
+      }
+    },
+    {
+      "id": "nastassja-kinski",
+      "name": "Nastassja Kinski",
+      "year": 1961,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Actrice allemande.",
+      "source": {
+        "label": "Wikipédia : Nastassja Kinski",
+        "url": "https://fr.wikipedia.org/wiki/Nastassja_Kinski"
+      }
+    },
+    {
+      "id": "neil-diamond",
+      "name": "Neil Diamond",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteur-compositeur et interprète américain.",
+      "source": {
+        "label": "Wikipédia : Neil Diamond",
+        "url": "https://fr.wikipedia.org/wiki/Neil_Diamond"
+      }
+    },
+    {
+      "id": "john-belushi",
+      "name": "John Belushi",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, humoriste et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : John Belushi",
+        "url": "https://fr.wikipedia.org/wiki/John_Belushi"
+      }
+    },
+    {
+      "id": "desmond-morris",
+      "name": "Desmond Morris",
+      "year": 1928,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Zoologiste, écrivain et peintre anglais.",
+      "source": {
+        "label": "Wikipédia : Desmond Morris",
+        "url": "https://fr.wikipedia.org/wiki/Desmond_Morris"
+      }
+    },
+    {
+      "id": "patrik-schick",
+      "name": "Patrik Schick",
+      "year": 1996,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Footballeur tchèque.",
+      "source": {
+        "label": "Wikipédia : Patrik Schick",
+        "url": "https://fr.wikipedia.org/wiki/Patrik_Schick"
+      }
+    },
+    {
+      "id": "raymond-domenech",
+      "name": "Raymond Domenech",
+      "year": 1952,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur français.",
+      "source": {
+        "label": "Wikipédia : Raymond Domenech",
+        "url": "https://fr.wikipedia.org/wiki/Raymond_Domenech"
+      }
+    },
+    {
+      "id": "ki-sung-yueng",
+      "name": "Ki Sung-yueng",
+      "year": 1989,
+      "country": "kr",
+      "domain": "sport",
+      "summary": "Footballeur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Ki Sung-yueng",
+        "url": "https://fr.wikipedia.org/wiki/Ki_Sung-yueng"
+      }
+    },
+    {
+      "id": "michel-preud-homme",
+      "name": "Michel Preud'homme",
+      "year": 1959,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Michel Preud'homme",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Preud'homme"
+      }
+    },
+    {
+      "id": "veerle-baetens",
+      "name": "Veerle Baetens",
+      "year": 1978,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Veerle Baetens",
+        "url": "https://fr.wikipedia.org/wiki/Veerle_Baetens"
+      }
+    },
+    {
+      "id": "ulla-werbrouck",
+      "name": "Ulla Werbrouck",
+      "year": 1972,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Judokate belge championne olympique.",
+      "source": {
+        "label": "Wikipédia : Ulla Werbrouck",
+        "url": "https://fr.wikipedia.org/wiki/Ulla_Werbrouck"
+      }
+    }
+  ]
+}

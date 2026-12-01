@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "01-02",
+  "people": [
+    {
+      "id": "isaac-asimov",
+      "name": "Isaac Asimov",
+      "year": 1920,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain d’origine russe.",
+      "source": {
+        "label": "Wikipédia : Isaac Asimov",
+        "url": "https://fr.wikipedia.org/wiki/Isaac_Asimov"
+      }
+    },
+    {
+      "id": "cuba-gooding-jr",
+      "name": "Cuba Gooding Jr.",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Cuba Gooding Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Cuba_Gooding_Jr."
+      }
+    },
+    {
+      "id": "maxi-rodriguez",
+      "name": "Maxi Rodríguez",
+      "year": 1981,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Maxi Rodríguez",
+        "url": "https://fr.wikipedia.org/wiki/Maxi_Rodr%C3%ADguez"
+      }
+    },
+    {
+      "id": "kate-bosworth",
+      "name": "Kate Bosworth",
+      "year": 1983,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kate Bosworth",
+        "url": "https://fr.wikipedia.org/wiki/Kate_Bosworth"
+      }
+    },
+    {
+      "id": "paz-vega",
+      "name": "Paz Vega",
+      "year": 1976,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Actrice espagnole.",
+      "source": {
+        "label": "Wikipédia : Paz Vega",
+        "url": "https://fr.wikipedia.org/wiki/Paz_Vega"
+      }
+    },
+    {
+      "id": "tia-carrere",
+      "name": "Tia Carrere",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Tia Carrere",
+        "url": "https://fr.wikipedia.org/wiki/Tia_Carrere"
+      }
+    },
+    {
+      "id": "barry-goldwater",
+      "name": "Barry Goldwater",
+      "year": 1909,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Barry Goldwater",
+        "url": "https://fr.wikipedia.org/wiki/Barry_Goldwater"
+      }
+    },
+    {
+      "id": "basile-boli",
+      "name": "Basile Boli",
+      "year": 1967,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Basile Boli",
+        "url": "https://fr.wikipedia.org/wiki/Basile_Boli"
+      }
+    },
+    {
+      "id": "carlos-soler",
+      "name": "Carlos Soler",
+      "year": 1997,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Carlos Soler",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Soler"
+      }
+    },
+    {
+      "id": "loic-remy",
+      "name": "Loïc Rémy",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Loïc Rémy",
+        "url": "https://fr.wikipedia.org/wiki/Lo%C3%AFc_R%C3%A9my"
+      }
+    },
+    {
+      "id": "kane-tanaka",
+      "name": "Kane Tanaka",
+      "year": 1903,
+      "country": "jp",
+      "domain": "societe",
+      "summary": "Supercentenaire japonaise doyenne de l'humanité depuis le 1er mai 2021 ou dès le 22 juillet 2018.",
+      "source": {
+        "label": "Wikipédia : Kane Tanaka",
+        "url": "https://fr.wikipedia.org/wiki/Kane_Tanaka"
+      }
+    },
+    {
+      "id": "viktor-claesson",
+      "name": "Viktor Claesson",
+      "year": 1992,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Footballeur suédois.",
+      "source": {
+        "label": "Wikipédia : Viktor Claesson",
+        "url": "https://fr.wikipedia.org/wiki/Viktor_Claesson"
+      }
+    },
+    {
+      "id": "luis-pedro-cavanda",
+      "name": "Luis Pedro Cavanda",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Luis Pedro Cavanda",
+        "url": "https://fr.wikipedia.org/wiki/Luis_Pedro_Cavanda"
+      }
+    }
+  ]
+}

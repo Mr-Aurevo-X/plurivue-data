@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-13",
+  "people": [
+    {
+      "id": "orlando-bloom",
+      "name": "Orlando Bloom",
+      "year": 1977,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Orlando Bloom",
+        "url": "https://fr.wikipedia.org/wiki/Orlando_Bloom"
+      }
+    },
+    {
+      "id": "sydney-brenner",
+      "name": "Sydney Brenner",
+      "year": 1927,
+      "country": "za",
+      "domain": "sante",
+      "summary": "Médecin sud-africain, prix Nobel de médecine en 2002.",
+      "source": {
+        "label": "Wikipédia : Sydney Brenner",
+        "url": "https://fr.wikipedia.org/wiki/Sydney_Brenner"
+      }
+    },
+    {
+      "id": "liam-hemsworth",
+      "name": "Liam Hemsworth",
+      "year": 1990,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Liam Hemsworth",
+        "url": "https://fr.wikipedia.org/wiki/Liam_Hemsworth"
+      }
+    },
+    {
+      "id": "patrick-dempsey",
+      "name": "Patrick Dempsey",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Patrick Dempsey",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Dempsey"
+      }
+    },
+    {
+      "id": "julia-louis-dreyfus",
+      "name": "Julia Louis-Dreyfus",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Julia Louis-Dreyfus",
+        "url": "https://fr.wikipedia.org/wiki/Julia_Louis-Dreyfus"
+      }
+    },
+    {
+      "id": "paul-feyerabend",
+      "name": "Paul Feyerabend",
+      "year": 1924,
+      "country": "at",
+      "domain": "education",
+      "summary": "Philosophe des sciences américain, d'origine autrichienne.",
+      "source": {
+        "label": "Wikipédia : Paul Feyerabend",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Feyerabend"
+      }
+    },
+    {
+      "id": "marco-pantani",
+      "name": "Marco Pantani",
+      "year": 1970,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Cycliste italien.",
+      "source": {
+        "label": "Wikipédia : Marco Pantani",
+        "url": "https://fr.wikipedia.org/wiki/Marco_Pantani"
+      }
+    },
+    {
+      "id": "shonda-rhimes",
+      "name": "Shonda Rhimes",
+      "year": 1970,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisatrice et scénariste américaine.",
+      "source": {
+        "label": "Wikipédia : Shonda Rhimes",
+        "url": "https://fr.wikipedia.org/wiki/Shonda_Rhimes"
+      }
+    },
+    {
+      "id": "rakesh-sharma",
+      "name": "Rakesh Sharma",
+      "year": 1949,
+      "country": "in",
+      "domain": "societe",
+      "summary": "Spationaute indien.",
+      "source": {
+        "label": "Wikipédia : Rakesh Sharma",
+        "url": "https://fr.wikipedia.org/wiki/Rakesh_Sharma"
+      }
+    },
+    {
+      "id": "stephen-hendry",
+      "name": "Stephen Hendry",
+      "year": 1969,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Joueur de snooker écossais.",
+      "source": {
+        "label": "Wikipédia : Stephen Hendry",
+        "url": "https://fr.wikipedia.org/wiki/Stephen_Hendry"
+      }
+    },
+    {
+      "id": "zhou-youguang",
+      "name": "Zhou Youguang",
+      "year": 1906,
+      "country": "cn",
+      "domain": "macro",
+      "summary": "Linguiste, économiste et écrivain chinois, devenu supercentenaire.",
+      "source": {
+        "label": "Wikipédia : Zhou Youguang",
+        "url": "https://fr.wikipedia.org/wiki/Zhou_Youguang"
+      }
+    },
+    {
+      "id": "santiago-arias",
+      "name": "Santiago Arias",
+      "year": 1992,
+      "country": "co",
+      "domain": "sport",
+      "summary": "Footballeur colombien.",
+      "source": {
+        "label": "Wikipédia : Santiago Arias",
+        "url": "https://fr.wikipedia.org/wiki/Santiago_Arias"
+      }
+    },
+    {
+      "id": "marnick-vermijl",
+      "name": "Marnick Vermijl",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de football belge.",
+      "source": {
+        "label": "Wikipédia : Marnick Vermijl",
+        "url": "https://fr.wikipedia.org/wiki/Marnick_Vermijl"
+      }
+    },
+    {
+      "id": "jije",
+      "name": "Jijé",
+      "year": 1914,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Dessinateur de bandes dessinées belge.",
+      "source": {
+        "label": "Wikipédia : Jijé",
+        "url": "https://fr.wikipedia.org/wiki/Jij%C3%A9"
+      }
+    },
+    {
+      "id": "jean-marie-trappeniers",
+      "name": "Jean-Marie Trappeniers",
+      "year": 1942,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean-Marie Trappeniers",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Marie_Trappeniers"
+      }
+    }
+  ]
+}

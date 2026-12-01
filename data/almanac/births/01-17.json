@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-17",
+  "people": [
+    {
+      "id": "mohamed-ali",
+      "name": "Mohamed Ali",
+      "year": 1942,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Boxeur américain.",
+      "source": {
+        "label": "Wikipédia : Mohamed Ali",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Ali"
+      }
+    },
+    {
+      "id": "michelle-obama",
+      "name": "Michelle Obama",
+      "year": 1964,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Avocate américaine, première dame des États-Unis de 2009 à 2017.",
+      "source": {
+        "label": "Wikipédia : Michelle Obama",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Obama"
+      }
+    },
+    {
+      "id": "betty-white",
+      "name": "Betty White",
+      "year": 1922,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Betty White",
+        "url": "https://fr.wikipedia.org/wiki/Betty_White"
+      }
+    },
+    {
+      "id": "eartha-kitt",
+      "name": "Eartha Kitt",
+      "year": 1927,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Eartha Kitt",
+        "url": "https://fr.wikipedia.org/wiki/Eartha_Kitt"
+      }
+    },
+    {
+      "id": "zooey-deschanel",
+      "name": "Zooey Deschanel",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Zooey Deschanel",
+        "url": "https://fr.wikipedia.org/wiki/Zooey_Deschanel"
+      }
+    },
+    {
+      "id": "dalida",
+      "name": "Dalida",
+      "year": 1933,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice française.",
+      "source": {
+        "label": "Wikipédia : Dalida",
+        "url": "https://fr.wikipedia.org/wiki/Dalida"
+      }
+    },
+    {
+      "id": "katalin-kariko",
+      "name": "Katalin Karikó",
+      "year": 1955,
+      "country": "hu",
+      "domain": "science",
+      "summary": "Biochimiste hongroise spécialisée dans la technique ARN messager.",
+      "source": {
+        "label": "Wikipédia : Katalin Karikó",
+        "url": "https://fr.wikipedia.org/wiki/Katalin_Karik%C3%B3"
+      }
+    },
+    {
+      "id": "alvaro-arbeloa",
+      "name": "Álvaro Arbeloa",
+      "year": 1983,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur espagnol.",
+      "source": {
+        "label": "Wikipédia : Álvaro Arbeloa",
+        "url": "https://fr.wikipedia.org/wiki/%C3%81lvaro_Arbeloa"
+      }
+    },
+    {
+      "id": "calvin-harris",
+      "name": "Calvin Harris",
+      "year": 1984,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Disc-jockey, chanteur, compositeur et producteur britannique.",
+      "source": {
+        "label": "Wikipédia : Calvin Harris",
+        "url": "https://fr.wikipedia.org/wiki/Calvin_Harris"
+      }
+    },
+    {
+      "id": "pietro-parolin",
+      "name": "Pietro Parolin",
+      "year": 1955,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Cardinal italien, secrétaire d'État du Saint-Siège.",
+      "source": {
+        "label": "Wikipédia : Pietro Parolin",
+        "url": "https://fr.wikipedia.org/wiki/Pietro_Parolin"
+      }
+    },
+    {
+      "id": "enzo-jeremias-fernandez",
+      "name": "Enzo Jeremías Fernández",
+      "year": 2001,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Enzo Fernández",
+        "url": "https://fr.wikipedia.org/wiki/Enzo_Fern%C3%A1ndez"
+      }
+    },
+    {
+      "id": "rene-preval",
+      "name": "René Préval",
+      "year": 1943,
+      "country": "ht",
+      "domain": "politique",
+      "summary": "Chef d'État haïtien.",
+      "source": {
+        "label": "Wikipédia : René Préval",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Pr%C3%A9val"
+      }
+    },
+    {
+      "id": "theo-lefevre",
+      "name": "Théo Lefèvre",
+      "year": 1914,
+      "country": "be",
+      "domain": "education",
+      "summary": "Personnalité politique belge.",
+      "source": {
+        "label": "Wikipédia : Théo Lefèvre",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%A9o_Lef%C3%A8vre"
+      }
+    },
+    {
+      "id": "francois-damiens",
+      "name": "François Damiens",
+      "year": 1973,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Humoriste et acteur belge francophone.",
+      "source": {
+        "label": "Wikipédia : François Damiens",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Damiens"
+      }
+    },
+    {
+      "id": "patrick-vervoort",
+      "name": "Patrick Vervoort",
+      "year": 1965,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Patrick Vervoort",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Vervoort"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-20",
+  "people": [
+    {
+      "id": "federico-fellini",
+      "name": "Federico Fellini",
+      "year": 1920,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Homme de cinéma italien.",
+      "source": {
+        "label": "Wikipédia : Federico Fellini",
+        "url": "https://fr.wikipedia.org/wiki/Federico_Fellini"
+      }
+    },
+    {
+      "id": "david-lynch",
+      "name": "David Lynch",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : David Lynch",
+        "url": "https://fr.wikipedia.org/wiki/David_Lynch"
+      }
+    },
+    {
+      "id": "patricia-neal",
+      "name": "Patricia Neal",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Patricia Neal",
+        "url": "https://fr.wikipedia.org/wiki/Patricia_Neal"
+      }
+    },
+    {
+      "id": "goran-persson",
+      "name": "Göran Persson",
+      "year": 1949,
+      "country": "se",
+      "domain": "politique",
+      "summary": "Homme politique suédois, Premier ministre de Suède de 1996 à 2006.",
+      "source": {
+        "label": "Wikipédia : Göran Persson",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%B6ran_Persson"
+      }
+    },
+    {
+      "id": "omar-sy",
+      "name": "Omar Sy",
+      "year": 1978,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Humoriste et acteur français.",
+      "source": {
+        "label": "Wikipédia : Omar Sy",
+        "url": "https://fr.wikipedia.org/wiki/Omar_Sy"
+      }
+    },
+    {
+      "id": "owen-hargreaves",
+      "name": "Owen Hargreaves",
+      "year": 1981,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur international britannique.",
+      "source": {
+        "label": "Wikipédia : Owen Hargreaves",
+        "url": "https://fr.wikipedia.org/wiki/Owen_Hargreaves"
+      }
+    },
+    {
+      "id": "evan-peters",
+      "name": "Evan Peters",
+      "year": 1987,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Evan Peters",
+        "url": "https://fr.wikipedia.org/wiki/Evan_Peters"
+      }
+    },
+    {
+      "id": "mathilde-d-udekem-d-acoz",
+      "name": "Mathilde d'Udekem d'Acoz",
+      "year": 1973,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Reine consort des Belges.",
+      "source": {
+        "label": "Wikipédia : Mathilde d'Udekem d'Acoz",
+        "url": "https://fr.wikipedia.org/wiki/Mathilde_d'Udekem_d'Acoz"
+      }
+    },
+    {
+      "id": "marco-simoncelli",
+      "name": "Marco Simoncelli",
+      "year": 1987,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Pilote moto italien.",
+      "source": {
+        "label": "Wikipédia : Marco Simoncelli",
+        "url": "https://fr.wikipedia.org/wiki/Marco_Simoncelli"
+      }
+    },
+    {
+      "id": "ghulam-ishaq-khan",
+      "name": "Ghulam Ishaq Khan",
+      "year": 1915,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Homme politique et financier pakistanais, président du Pakistan.",
+      "source": {
+        "label": "Wikipédia : Ghulam Ishaq Khan",
+        "url": "https://fr.wikipedia.org/wiki/Ghulam_Ishaq_Khan"
+      }
+    },
+    {
+      "id": "paul-stanley",
+      "name": "Paul Stanley",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain, chanteur et guitariste du groupe Kiss.",
+      "source": {
+        "label": "Wikipédia : Paul Stanley (artiste)",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Stanley_(artiste)"
+      }
+    },
+    {
+      "id": "jeffren-suarez",
+      "name": "Jeffrén Suárez",
+      "year": 1988,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Jeffrén Suárez",
+        "url": "https://fr.wikipedia.org/wiki/Jeffr%C3%A9n_Su%C3%A1rez"
+      }
+    },
+    {
+      "id": "sergi-samper",
+      "name": "Sergi Samper",
+      "year": 1995,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Sergi Samper",
+        "url": "https://fr.wikipedia.org/wiki/Sergi_Samper"
+      }
+    },
+    {
+      "id": "piet-allegaert",
+      "name": "Piet Allegaert",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Piet Allegaert",
+        "url": "https://fr.wikipedia.org/wiki/Piet_Allegaert"
+      }
+    },
+    {
+      "id": "josane-sigart",
+      "name": "Josane Sigart",
+      "year": 1909,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Josane Sigart",
+        "url": "https://fr.wikipedia.org/wiki/Josane_Sigart"
+      }
+    }
+  ]
+}

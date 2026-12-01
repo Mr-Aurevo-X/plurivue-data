@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "01-29",
+  "people": [
+    {
+      "id": "oprah-winfrey",
+      "name": "Oprah Winfrey",
+      "year": 1954,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, productrice et animatrice de télévision américaine.",
+      "source": {
+        "label": "Wikipédia : Oprah Winfrey",
+        "url": "https://fr.wikipedia.org/wiki/Oprah_Winfrey"
+      }
+    },
+    {
+      "id": "ismael-haniyeh",
+      "name": "Ismaël Haniyeh",
+      "year": 1962,
+      "country": "ps",
+      "domain": "politique",
+      "summary": "Homme d'état palestinien.",
+      "source": {
+        "label": "Wikipédia : Ismaël Haniyeh",
+        "url": "https://fr.wikipedia.org/wiki/Isma%C3%ABl_Haniyeh"
+      }
+    },
+    {
+      "id": "abdus-salam",
+      "name": "Abdus Salam",
+      "year": 1926,
+      "country": "pk",
+      "domain": "science",
+      "summary": "Physicien pakistanais, prix Nobel de physique en 1979.",
+      "source": {
+        "label": "Wikipédia : Abdus Salam",
+        "url": "https://fr.wikipedia.org/wiki/Abdus_Salam"
+      }
+    },
+    {
+      "id": "germaine-greer",
+      "name": "Germaine Greer",
+      "year": 1939,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Écrivaine, critique et scénariste australienne.",
+      "source": {
+        "label": "Wikipédia : Germaine Greer",
+        "url": "https://fr.wikipedia.org/wiki/Germaine_Greer"
+      }
+    },
+    {
+      "id": "romario",
+      "name": "Romário",
+      "year": 1966,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Romário",
+        "url": "https://fr.wikipedia.org/wiki/Rom%C3%A1rio"
+      }
+    },
+    {
+      "id": "ibrahim-boubacar-keita",
+      "name": "Ibrahim Boubacar Keïta",
+      "year": 1945,
+      "country": "ml",
+      "domain": "politique",
+      "summary": "Homme politique et fonctionnaire, président de la république du Mali élu puis renversé.",
+      "source": {
+        "label": "Wikipédia : Ibrahim Boubacar Keïta",
+        "url": "https://fr.wikipedia.org/wiki/Ibrahim_Boubacar_Ke%C3%AFta"
+      }
+    },
+    {
+      "id": "adam-lambert",
+      "name": "Adam Lambert",
+      "year": 1982,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Adam Lambert",
+        "url": "https://fr.wikipedia.org/wiki/Adam_Lambert"
+      }
+    },
+    {
+      "id": "heather-graham",
+      "name": "Heather Graham",
+      "year": 1970,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Heather Graham",
+        "url": "https://fr.wikipedia.org/wiki/Heather_Graham"
+      }
+    },
+    {
+      "id": "jarell-quansah",
+      "name": "Jarell Quansah",
+      "year": 2003,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Jarell Quansah",
+        "url": "https://fr.wikipedia.org/wiki/Jarell_Quansah"
+      }
+    },
+    {
+      "id": "luigi-nono",
+      "name": "Luigi Nono",
+      "year": 1924,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Compositeur italien.",
+      "source": {
+        "label": "Wikipédia : Luigi Nono",
+        "url": "https://fr.wikipedia.org/wiki/Luigi_Nono"
+      }
+    },
+    {
+      "id": "belle-perez",
+      "name": "Belle Perez",
+      "year": 1976,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Autrice-compositrice-interprète belge.",
+      "source": {
+        "label": "Wikipédia : Belle Perez",
+        "url": "https://fr.wikipedia.org/wiki/Belle_Perez"
+      }
+    },
+    {
+      "id": "gaston-rebry",
+      "name": "Gaston Rebry",
+      "year": 1905,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge (1905-1953).",
+      "source": {
+        "label": "Wikipédia : Gaston Rebry (cyclisme)",
+        "url": "https://fr.wikipedia.org/wiki/Gaston_Rebry_(cyclisme)"
+      }
+    }
+  ]
+}

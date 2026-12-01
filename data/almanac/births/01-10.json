@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-10",
+  "people": [
+    {
+      "id": "donald-knuth",
+      "name": "Donald Knuth",
+      "year": 1938,
+      "country": "us",
+      "domain": "science",
+      "summary": "Mathématicien et informaticien américain.",
+      "source": {
+        "label": "Wikipédia : Donald Knuth",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Knuth"
+      }
+    },
+    {
+      "id": "leonid-kravtchouk",
+      "name": "Leonid Kravtchouk",
+      "year": 1934,
+      "country": "ua",
+      "domain": "politique",
+      "summary": "Président de l'Ukraine pendant puis après la chute de l'URSS.",
+      "source": {
+        "label": "Wikipédia : Leonid Kravtchouk",
+        "url": "https://fr.wikipedia.org/wiki/Leonid_Kravtchouk"
+      }
+    },
+    {
+      "id": "gustav-husak",
+      "name": "Gustáv Husák",
+      "year": 1913,
+      "country": "cz",
+      "domain": "politique",
+      "summary": "Homme politique président de la République socialiste tchécoslovaque de 1975 à 1989.",
+      "source": {
+        "label": "Wikipédia : Gustáv Husák",
+        "url": "https://fr.wikipedia.org/wiki/Gust%C3%A1v_Hus%C3%A1k"
+      }
+    },
+    {
+      "id": "george-foreman",
+      "name": "George Foreman",
+      "year": 1949,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Boxeur américain.",
+      "source": {
+        "label": "Wikipédia : George Foreman",
+        "url": "https://fr.wikipedia.org/wiki/George_Foreman"
+      }
+    },
+    {
+      "id": "mason-mount",
+      "name": "Mason Mount",
+      "year": 1999,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Mason Mount",
+        "url": "https://fr.wikipedia.org/wiki/Mason_Mount"
+      }
+    },
+    {
+      "id": "linda-lovelace",
+      "name": "Linda Lovelace",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice pornographique américaine.",
+      "source": {
+        "label": "Wikipédia : Linda Lovelace",
+        "url": "https://fr.wikipedia.org/wiki/Linda_Lovelace"
+      }
+    },
+    {
+      "id": "sime-vrsaljko",
+      "name": "Šime Vrsaljko",
+      "year": 1992,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Footballeur croate.",
+      "source": {
+        "label": "Wikipédia : Šime Vrsaljko",
+        "url": "https://fr.wikipedia.org/wiki/%C5%A0ime_Vrsaljko"
+      }
+    },
+    {
+      "id": "pat-benatar",
+      "name": "Pat Benatar",
+      "year": 1953,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Pat Benatar",
+        "url": "https://fr.wikipedia.org/wiki/Pat_Benatar"
+      }
+    },
+    {
+      "id": "kalki-koechlin",
+      "name": "Kalki Koechlin",
+      "year": 1984,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice indienne d'origine française.",
+      "source": {
+        "label": "Wikipédia : Kalki Koechlin",
+        "url": "https://fr.wikipedia.org/wiki/Kalki_Koechlin"
+      }
+    },
+    {
+      "id": "sarah-shahi",
+      "name": "Sarah Shahi",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine d'origine iranienne.",
+      "source": {
+        "label": "Wikipédia : Sarah Shahi",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Shahi"
+      }
+    },
+    {
+      "id": "christian-atsu",
+      "name": "Christian Atsu",
+      "year": 1992,
+      "country": "gh",
+      "domain": "sport",
+      "summary": "Footballeur ghanéen.",
+      "source": {
+        "label": "Wikipédia : Christian Atsu",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Atsu"
+      }
+    },
+    {
+      "id": "marouane-chamakh",
+      "name": "Marouane Chamakh",
+      "year": 1984,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur marocain.",
+      "source": {
+        "label": "Wikipédia : Marouane Chamakh",
+        "url": "https://fr.wikipedia.org/wiki/Marouane_Chamakh"
+      }
+    },
+    {
+      "id": "jocelyn-barbara-hepworth",
+      "name": "Jocelyn Barbara Hepworth",
+      "year": 1903,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Sculpteur britannique.",
+      "source": {
+        "label": "Wikipédia : Barbara Hepworth",
+        "url": "https://fr.wikipedia.org/wiki/Barbara_Hepworth"
+      }
+    },
+    {
+      "id": "yasmina-khadra",
+      "name": "Yasmina Khadra",
+      "year": 1955,
+      "country": "dz",
+      "domain": "culture",
+      "summary": "Pseudonyme de Mohammed Moulessehoul, écrivain algérien.",
+      "source": {
+        "label": "Wikipédia : Yasmina Khadra",
+        "url": "https://fr.wikipedia.org/wiki/Yasmina_Khadra"
+      }
+    },
+    {
+      "id": "kirsten-flipkens",
+      "name": "Kirsten Flipkens",
+      "year": 1986,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Kirsten Flipkens",
+        "url": "https://fr.wikipedia.org/wiki/Kirsten_Flipkens"
+      }
+    }
+  ]
+}

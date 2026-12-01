@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-05",
+  "people": [
+    {
+      "id": "umberto-eco",
+      "name": "Umberto Eco",
+      "year": 1932,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Universitaire et homme de lettres italien.",
+      "source": {
+        "label": "Wikipédia : Umberto Eco",
+        "url": "https://fr.wikipedia.org/wiki/Umberto_Eco"
+      }
+    },
+    {
+      "id": "bradley-cooper",
+      "name": "Bradley Cooper",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Bradley Cooper",
+        "url": "https://fr.wikipedia.org/wiki/Bradley_Cooper"
+      }
+    },
+    {
+      "id": "juan-carlos-ier-d-espagne",
+      "name": "Juan Carlos Ier d'Espagne",
+      "year": 1938,
+      "country": "es",
+      "domain": "societe",
+      "summary": "Roi d'Espagne de 1975 à 2014 auto-exilé en Arabie.",
+      "source": {
+        "label": "Wikipédia : Juan Carlos Ier",
+        "url": "https://fr.wikipedia.org/wiki/Juan_Carlos_Ier"
+      }
+    },
+    {
+      "id": "frank-walter-steinmeier",
+      "name": "Frank-Walter Steinmeier",
+      "year": 1956,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Homme politique allemand, élu président de la République d'Allemagne en 2017.",
+      "source": {
+        "label": "Wikipédia : Frank-Walter Steinmeier",
+        "url": "https://fr.wikipedia.org/wiki/Frank-Walter_Steinmeier"
+      }
+    },
+    {
+      "id": "hayao-miyazaki",
+      "name": "Hayao Miyazaki",
+      "year": 1941,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Réalisateur et mangaka japonais.",
+      "source": {
+        "label": "Wikipédia : Hayao Miyazaki",
+        "url": "https://fr.wikipedia.org/wiki/Hayao_Miyazaki"
+      }
+    },
+    {
+      "id": "diane-keaton",
+      "name": "Diane Keaton",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Diane Keaton",
+        "url": "https://fr.wikipedia.org/wiki/Diane_Keaton"
+      }
+    },
+    {
+      "id": "marilyn-manson",
+      "name": "Marilyn Manson",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur gothique américain.",
+      "source": {
+        "label": "Wikipédia : Marilyn Manson",
+        "url": "https://fr.wikipedia.org/wiki/Marilyn_Manson"
+      }
+    },
+    {
+      "id": "robert-duvall",
+      "name": "Robert Duvall",
+      "year": 1931,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Robert Duvall",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Duvall"
+      }
+    },
+    {
+      "id": "zulfikar-ali-bhutto",
+      "name": "Zulfikar Alî Bhutto",
+      "year": 1928,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Zulfikar Ali Bhutto (ذوالفقار علی بھٹو), homme politique pakistanais, Premier ministre du Pakistan de 1973 à 1977.",
+      "source": {
+        "label": "Wikipédia : Zulfikar Ali Bhutto",
+        "url": "https://fr.wikipedia.org/wiki/Zulfikar_Ali_Bhutto"
+      }
+    },
+    {
+      "id": "walter-mondale",
+      "name": "Walter Mondale",
+      "year": 1928,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Walter Mondale",
+        "url": "https://fr.wikipedia.org/wiki/Walter_Mondale"
+      }
+    },
+    {
+      "id": "mykhaylo-mudryk",
+      "name": "Mykhaylo Mudryk",
+      "year": 2001,
+      "country": "ua",
+      "domain": "sport",
+      "summary": "Footballeur ukrainien.",
+      "source": {
+        "label": "Wikipédia : Mykhaïlo Mudryk",
+        "url": "https://fr.wikipedia.org/wiki/Mykha%C3%AFlo_Mudryk"
+      }
+    },
+    {
+      "id": "jean-de-luxembourg",
+      "name": "Jean de Luxembourg",
+      "year": 1921,
+      "country": "lu",
+      "domain": "societe",
+      "summary": "Grand-duc de Luxembourg de 1964 à 2000.",
+      "source": {
+        "label": "Wikipédia : Jean (grand-duc de Luxembourg)",
+        "url": "https://fr.wikipedia.org/wiki/Jean_(grand-duc_de_Luxembourg)"
+      }
+    },
+    {
+      "id": "anne-marie-lizin",
+      "name": "Anne-Marie Lizin",
+      "year": 1949,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Femme politique belge.",
+      "source": {
+        "label": "Wikipédia : Anne-Marie Lizin",
+        "url": "https://fr.wikipedia.org/wiki/Anne-Marie_Lizin"
+      }
+    },
+    {
+      "id": "karel-geraerts",
+      "name": "Karel Geraerts",
+      "year": 1982,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Karel Geraerts",
+        "url": "https://fr.wikipedia.org/wiki/Karel_Geraerts"
+      }
+    },
+    {
+      "id": "noah-mbamba",
+      "name": "Noah Mbamba",
+      "year": 2005,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Noah Mbamba",
+        "url": "https://fr.wikipedia.org/wiki/Noah_Mbamba"
+      }
+    }
+  ]
+}

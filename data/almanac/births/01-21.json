@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-21",
+  "people": [
+    {
+      "id": "ishowspeed",
+      "name": "IShowSpeed",
+      "year": 2005,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Vidéaste web, chanteur et rappeur américain.",
+      "source": {
+        "label": "Wikipédia : IShowSpeed",
+        "url": "https://fr.wikipedia.org/wiki/IShowSpeed"
+      }
+    },
+    {
+      "id": "paul-allen",
+      "name": "Paul Allen",
+      "year": 1953,
+      "country": "us",
+      "domain": "science",
+      "summary": "Informaticien et homme d’affaires américain, cofondateur de Microsoft.",
+      "source": {
+        "label": "Wikipédia : Paul Allen",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Allen"
+      }
+    },
+    {
+      "id": "placido-domingo",
+      "name": "Plácido Domingo",
+      "year": 1941,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Artiste chanteur lyrique espagnol.",
+      "source": {
+        "label": "Wikipédia : Plácido Domingo",
+        "url": "https://fr.wikipedia.org/wiki/Pl%C3%A1cido_Domingo"
+      }
+    },
+    {
+      "id": "christian-dior",
+      "name": "Christian Dior",
+      "year": 1905,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Couturier et styliste français.",
+      "source": {
+        "label": "Wikipédia : Christian Dior",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Dior"
+      }
+    },
+    {
+      "id": "hakeem-olajuwon",
+      "name": "Hakeem Olajuwon",
+      "year": 1963,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain d'origine nigériane.",
+      "source": {
+        "label": "Wikipédia : Hakeem Olajuwon",
+        "url": "https://fr.wikipedia.org/wiki/Hakeem_Olajuwon"
+      }
+    },
+    {
+      "id": "marco-asensio",
+      "name": "Marco Asensio",
+      "year": 1996,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Marco Asensio",
+        "url": "https://fr.wikipedia.org/wiki/Marco_Asensio"
+      }
+    },
+    {
+      "id": "konrad-bloch",
+      "name": "Konrad Bloch",
+      "year": 1912,
+      "country": "de",
+      "domain": "science",
+      "summary": "Biochimiste allemand.",
+      "source": {
+        "label": "Wikipédia : Konrad Bloch",
+        "url": "https://fr.wikipedia.org/wiki/Konrad_Bloch"
+      }
+    },
+    {
+      "id": "emma-bunton",
+      "name": "Emma Bunton",
+      "year": 1976,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse et danseuse britannique du groupe des Spice Girls.",
+      "source": {
+        "label": "Wikipédia : Emma Bunton",
+        "url": "https://fr.wikipedia.org/wiki/Emma_Bunton"
+      }
+    },
+    {
+      "id": "paul-scofield",
+      "name": "Paul Scofield",
+      "year": 1922,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Paul Scofield",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Scofield"
+      }
+    },
+    {
+      "id": "jack-nicklaus",
+      "name": "Jack Nicklaus",
+      "year": 1940,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Golfeur américain.",
+      "source": {
+        "label": "Wikipédia : Jack Nicklaus",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Nicklaus"
+      }
+    },
+    {
+      "id": "ricardo-zamora",
+      "name": "Ricardo Zamora",
+      "year": 1901,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Ricardo Zamora",
+        "url": "https://fr.wikipedia.org/wiki/Ricardo_Zamora"
+      }
+    },
+    {
+      "id": "lola-flores",
+      "name": "Lola Flores",
+      "year": 1923,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Chanteuse, danseuse et actrice espagnole.",
+      "source": {
+        "label": "Wikipédia : Lola Flores",
+        "url": "https://fr.wikipedia.org/wiki/Lola_Flores"
+      }
+    },
+    {
+      "id": "eric-holder",
+      "name": "Eric Holder",
+      "year": 1951,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, procureur général de 2009 à 2015.",
+      "source": {
+        "label": "Wikipédia : Eric Holder",
+        "url": "https://fr.wikipedia.org/wiki/Eric_Holder"
+      }
+    },
+    {
+      "id": "pieter-timmers",
+      "name": "Pieter Timmers",
+      "year": 1988,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Nageur belge.",
+      "source": {
+        "label": "Wikipédia : Pieter Timmers",
+        "url": "https://fr.wikipedia.org/wiki/Pieter_Timmers"
+      }
+    },
+    {
+      "id": "alfons-peeters",
+      "name": "Alfons Peeters",
+      "year": 1943,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Alfons Peeters",
+        "url": "https://fr.wikipedia.org/wiki/Alfons_Peeters"
+      }
+    }
+  ]
+}

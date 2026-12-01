@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "01-26",
+  "people": [
+    {
+      "id": "nicolae-ceausescu",
+      "name": "Nicolae Ceaușescu",
+      "year": 1918,
+      "country": "ro",
+      "domain": "politique",
+      "summary": "Homme d'État roumain.",
+      "source": {
+        "label": "Wikipédia : Nicolae Ceaușescu",
+        "url": "https://fr.wikipedia.org/wiki/Nicolae_Ceau%C8%99escu"
+      }
+    },
+    {
+      "id": "jose-mourinho",
+      "name": "José Mourinho",
+      "year": 1963,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Entraîneur de football portugais.",
+      "source": {
+        "label": "Wikipédia : José Mourinho",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Mourinho"
+      }
+    },
+    {
+      "id": "paul-newman",
+      "name": "Paul Newman",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Paul Newman",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Newman"
+      }
+    },
+    {
+      "id": "ellen-degeneres",
+      "name": "Ellen DeGeneres",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, humoriste et animatrice de talk show américaine.",
+      "source": {
+        "label": "Wikipédia : Ellen DeGeneres",
+        "url": "https://fr.wikipedia.org/wiki/Ellen_DeGeneres"
+      }
+    },
+    {
+      "id": "angela-davis",
+      "name": "Angela Davis",
+      "year": 1944,
+      "country": "us",
+      "domain": "education",
+      "summary": "Militante et professeure américaine.",
+      "source": {
+        "label": "Wikipédia : Angela Davis",
+        "url": "https://fr.wikipedia.org/wiki/Angela_Davis"
+      }
+    },
+    {
+      "id": "wayne-gretzky",
+      "name": "Wayne Gretzky",
+      "year": 1961,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Hockeyeur sur glace puis entraîneur américano-canadien.",
+      "source": {
+        "label": "Wikipédia : Wayne Gretzky",
+        "url": "https://fr.wikipedia.org/wiki/Wayne_Gretzky"
+      }
+    },
+    {
+      "id": "polykarp-kusch",
+      "name": "Polykarp Kusch",
+      "year": 1911,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien germano-américain.",
+      "source": {
+        "label": "Wikipédia : Polykarp Kusch",
+        "url": "https://fr.wikipedia.org/wiki/Polykarp_Kusch"
+      }
+    },
+    {
+      "id": "jorg-haider",
+      "name": "Jörg Haider",
+      "year": 1950,
+      "country": "at",
+      "domain": "politique",
+      "summary": "Homme politique autrichien.",
+      "source": {
+        "label": "Wikipédia : Jörg Haider",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%B6rg_Haider"
+      }
+    },
+    {
+      "id": "eddie-van-halen",
+      "name": "Eddie Van Halen",
+      "year": 1955,
+      "country": "nl",
+      "domain": "culture",
+      "summary": "Musicien américano-néerlandais, guitariste du groupe Van Halen.",
+      "source": {
+        "label": "Wikipédia : Eddie Van Halen",
+        "url": "https://fr.wikipedia.org/wiki/Eddie_Van_Halen"
+      }
+    },
+    {
+      "id": "sergio-perez",
+      "name": "Sergio Pérez",
+      "year": 1990,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Pilote de F1 mexicain.",
+      "source": {
+        "label": "Wikipédia : Sergio Pérez",
+        "url": "https://fr.wikipedia.org/wiki/Sergio_P%C3%A9rez"
+      }
+    },
+    {
+      "id": "roger-vadim",
+      "name": "Roger Vadim",
+      "year": 1928,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Homme de cinéma et romancier français.",
+      "source": {
+        "label": "Wikipédia : Roger Vadim",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Vadim"
+      }
+    },
+    {
+      "id": "sean-macbride",
+      "name": "Seán MacBride",
+      "year": 1904,
+      "country": "ie",
+      "domain": "politique",
+      "summary": "Homme politique irlandais.",
+      "source": {
+        "label": "Wikipédia : Seán MacBride",
+        "url": "https://fr.wikipedia.org/wiki/Se%C3%A1n_MacBride"
+      }
+    },
+    {
+      "id": "zakaria-bakkali",
+      "name": "Zakaria Bakkali",
+      "year": 1996,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Zakaria Bakkali",
+        "url": "https://fr.wikipedia.org/wiki/Zakaria_Bakkali"
+      }
+    },
+    {
+      "id": "erwin-vandenbergh",
+      "name": "Erwin Vandenbergh",
+      "year": 1959,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Erwin Vandenbergh",
+        "url": "https://fr.wikipedia.org/wiki/Erwin_Vandenbergh"
+      }
+    },
+    {
+      "id": "victor-mees",
+      "name": "Victor Mees",
+      "year": 1927,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Victor Mees",
+        "url": "https://fr.wikipedia.org/wiki/Victor_Mees"
+      }
+    }
+  ]
+}
