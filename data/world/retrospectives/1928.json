@@ -1,0 +1,124 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1928,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1928",
+  "moments": [
+    {
+      "id": "fin-expedition-nord",
+      "date": "1928-06-08",
+      "title": "L'armée nationaliste entre dans Pékin",
+      "summary": "Les forces du Kuomintang occupent la capitale du nord. La prise de Pékin achève pour l'essentiel l'Expédition du Nord et permet au gouvernement de Nankin de se présenter comme le pouvoir central de la Chine.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_du_Nord"
+        }
+      ]
+    },
+    {
+      "id": "pacte-briand-kellogg",
+      "date": "1928-08-27",
+      "title": "Le pacte Briand-Kellogg met la guerre hors la loi",
+      "summary": "À Paris, une quinzaine d'États, dont les États-Unis, la France et l'Allemagne, signent un traité qui renonce à la guerre comme instrument de politique nationale. Le pacte, bientôt rejoint par de nombreux autres pays, reste sans mécanisme de contrainte.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_Briand-Kellogg"
+        }
+      ]
+    },
+    {
+      "id": "plan-quinquennal-urss",
+      "date": "1928-10-01",
+      "title": "L'URSS lance le premier plan quinquennal",
+      "summary": "Le plan 1928-1932 fixe des objectifs ambitieux d'industrialisation accélérée et prépare la collectivisation des campagnes. Il marque le tournant vers une économie soviétique entièrement planifiée.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Premier_plan_quinquennal"
+        }
+      ]
+    },
+    {
+      "id": "hoover-elu",
+      "date": "1928-11-06",
+      "title": "Herbert Hoover est élu président des États-Unis",
+      "summary": "Le républicain Herbert Hoover, ancien secrétaire au Commerce, l'emporte largement sur le démocrate Al Smith. Il entre en fonction en mars 1929, quelques mois avant le krach boursier.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1928"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "pacte-briand-kellogg-1928",
+      "title": "Pacte Briand-Kellogg",
+      "summary": "Signé à Paris, le traité condamne le recours à la guerre pour le règlement des différends internationaux et reste, malgré son inefficacité face aux agressions des années 1930, une référence du droit international.",
+      "adopted_on": "1928-08-27",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Pacte Briand-Kellogg",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_Briand-Kellogg"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1928",
+      "label": "Population mondiale",
+      "value": 2.033,
+      "unit": "milliards",
+      "previous": 2.015,
+      "change": 0.91,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "election-hoover-1928",
+      "date": "1928-11-06",
+      "kind": "election",
+      "title": "Herbert Hoover élu président des États-Unis",
+      "summary": "Le républicain remporte l'élection face à Al Smith, dans un climat encore marqué par la prospérité des « années folles ».",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1928",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1928"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "pacte-briand-kellogg",
+    "plan-quinquennal-urss",
+    "fin-expedition-nord"
+  ]
+}

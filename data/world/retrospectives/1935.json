@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1935,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1935",
+  "moments": [
+    {
+      "id": "plebiscite-sarre",
+      "date": "1935-01-13",
+      "title": "La Sarre vote son retour à l'Allemagne",
+      "summary": "Après quinze ans d'administration internationale prévue par le traité de Versailles, la population de la Sarre se prononce massivement pour le rattachement au Reich. Le territoire est rétrocédé le 1er mars.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Territoire_du_Bassin_de_la_Sarre"
+        }
+      ]
+    },
+    {
+      "id": "social-security-act",
+      "date": "1935-08-14",
+      "title": "Les États-Unis adoptent le Social Security Act",
+      "summary": "La loi crée un régime fédéral d'assurance-vieillesse et de chômage, pilier durable du New Deal. Elle pose les bases de l'État-providence américain, tout en laissant d'abord de côté une partie des travailleurs agricoles et domestiques.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Social_Security_Act"
+        }
+      ]
+    },
+    {
+      "id": "lois-de-nuremberg",
+      "date": "1935-09-15",
+      "title": "Les lois de Nuremberg privent les Juifs de citoyenneté",
+      "summary": "Le Reichstag, réuni à Nuremberg, adopte la loi sur la citoyenneté du Reich et la loi pour la protection du sang et de l'honneur allemands. Les Juifs allemands deviennent des sujets privés de droits politiques ; les mariages mixtes sont interdits.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Lois_de_Nuremberg"
+        }
+      ]
+    },
+    {
+      "id": "invasion-ethiopie",
+      "date": "1935-10-03",
+      "title": "L'Italie fasciste envahit l'Éthiopie",
+      "summary": "Sans déclaration de guerre formelle, les troupes de Mussolini attaquent l'Éthiopie depuis l'Érythrée et la Somalie. La Société des Nations décrète des sanctions incomplètes ; Addis-Abeba tombe en 1936 et l'empereur Haïlé Sélassié part en exil.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Seconde_guerre_italo-%C3%A9thiopienne"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "lois-nuremberg-1935",
+      "title": "Lois de Nuremberg",
+      "summary": "Ces lois raciales du 15 septembre 1935 définissent l'appartenance juive sur des critères généalogiques, retirent aux Juifs la citoyenneté allemande et interdisent les unions avec des « citoyens de sang allemand ».",
+      "adopted_on": "1935-09-15",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Lois de Nuremberg",
+          "url": "https://fr.wikipedia.org/wiki/Lois_de_Nuremberg"
+        }
+      ]
+    },
+    {
+      "id": "social-security-act-1935",
+      "title": "Social Security Act",
+      "summary": "La loi américaine du 14 août 1935 instaure une assurance-vieillesse financée par des cotisations et un dispositif d'indemnisation du chômage, au cœur du New Deal.",
+      "adopted_on": "1935-08-14",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Social Security Act",
+          "url": "https://fr.wikipedia.org/wiki/Social_Security_Act"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1935",
+      "label": "Population mondiale",
+      "value": 2.179,
+      "unit": "milliards",
+      "previous": 2.157,
+      "change": 1.03,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "lois-de-nuremberg",
+    "invasion-ethiopie",
+    "plebiscite-sarre"
+  ]
+}

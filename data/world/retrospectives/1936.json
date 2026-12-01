@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1936,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1936",
+  "moments": [
+    {
+      "id": "rhenanie-remilitarisee",
+      "date": "1936-03-07",
+      "title": "L'Allemagne remilitarise la Rhénanie",
+      "summary": "La Wehrmacht entre dans la zone démilitarisée prévue par Versailles et Locarno. La France et le Royaume-Uni protestent mais n'interviennent pas militairement, ce qui renforce Hitler.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Remilitarisation_de_la_Rh%C3%A9nanie"
+        }
+      ]
+    },
+    {
+      "id": "guerre-despagne",
+      "date": "1936-07-17",
+      "title": "Un soulèvement militaire déclenche la guerre d'Espagne",
+      "summary": "La tentative de coup d'État contre le Front populaire, lancée au Maroc puis en métropole, échoue à contrôler tout le pays et débouche sur une guerre civile de trois ans. L'Allemagne et l'Italie soutiennent les insurgés, l'URSS la République ; les démocraties proclament la non-intervention.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Espagne"
+        }
+      ]
+    },
+    {
+      "id": "jeux-berlin-1936",
+      "date": "1936-08-01",
+      "title": "Les Jeux olympiques s'ouvrent à Berlin",
+      "summary": "Le régime nazi fait des Jeux un instrument de propagande. Les performances de l'athlète afro-américain Jesse Owens, quadruple médaillé d'or, contredisent la rhétorique raciale du régime devant un public international.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d'%C3%A9t%C3%A9_de_1936"
+        }
+      ]
+    },
+    {
+      "id": "proces-de-moscou",
+      "date": "1936-08-19",
+      "title": "S'ouvre à Moscou le premier des grands procès publics",
+      "summary": "Le procès de Zinoviev, Kamenev et d'autres anciens dirigeants bolcheviques inaugure la Grande Terreur. Les accusés, contraints aux aveux, sont condamnés à mort ; d'autres procès publics suivront en 1937 et 1938.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Moscou"
+        }
+      ]
+    },
+    {
+      "id": "abdication-edouard-viii",
+      "date": "1936-12-11",
+      "title": "Édouard VIII abdique pour épouser Wallis Simpson",
+      "summary": "Après moins d'un an de règne, le roi du Royaume-Uni renonce à la couronne afin d'épouser une Américaine divorcée. Son frère lui succède sous le nom de George VI.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_d'abdication_d'%C3%89douard_VIII"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1936",
+      "label": "Population mondiale",
+      "value": 2.202,
+      "unit": "milliards",
+      "previous": 2.179,
+      "change": 1.04,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "abdication-edouard",
+      "date": "1936-12-11",
+      "kind": "government",
+      "title": "Édouard VIII abdique ; George VI devient roi",
+      "summary": "La crise de succession britannique s'achève par l'abdication du roi et l'avènement de son frère, Albert, duc d'York, devenu George VI.",
+      "sources": [
+        {
+          "label": "Wikipédia : Crise d'abdication d'Édouard VIII",
+          "url": "https://fr.wikipedia.org/wiki/Crise_d'abdication_d'%C3%89douard_VIII"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "guerre-despagne",
+    "rhenanie-remilitarisee",
+    "proces-de-moscou"
+  ]
+}

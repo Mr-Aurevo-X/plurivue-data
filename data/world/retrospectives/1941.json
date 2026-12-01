@@ -1,0 +1,96 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1941,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1941",
+  "moments": [
+    {
+      "id": "operation-barbarossa",
+      "date": "1941-06-22",
+      "title": "L'Allemagne envahit l'Union soviétique",
+      "summary": "L'opération Barbarossa, la plus vaste offensive terrestre de l'histoire, rompt le pacte germano-soviétique. Les armées allemandes et leurs alliés progressent vers Leningrad, Moscou et l'Ukraine ; la guerre à l'Est deviendra le théâtre le plus meurtrier du conflit.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Barbarossa"
+        }
+      ]
+    },
+    {
+      "id": "charte-atlantique",
+      "date": "1941-08-14",
+      "title": "Churchill et Roosevelt publient la charte de l'Atlantique",
+      "summary": "Réunis au large de Terre-Neuve, le Premier ministre britannique et le président américain énoncent des principes de paix : non-agrandissement territorial, droit des peuples à disposer d'eux-mêmes, libre-échange et désarmement des agresseurs. Le texte préfigure les Nations unies.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Charte_de_l'Atlantique"
+        }
+      ]
+    },
+    {
+      "id": "siege-de-leningrad",
+      "date": "1941-09-08",
+      "title": "Le siège de Leningrad commence",
+      "summary": "Les forces allemandes et finlandaises coupent les liaisons terrestres de la ville. Le siège, qui durera jusqu'en janvier 1944, provoque une famine terrible et fait plus d'un million de victimes civiles.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_L%C3%A9ningrad"
+        }
+      ]
+    },
+    {
+      "id": "pearl-harbor",
+      "date": "1941-12-07",
+      "title": "L'aviation japonaise attaque Pearl Harbor",
+      "summary": "Sans déclaration de guerre préalable, le Japon frappe la flotte américaine à Hawaï, faisant plus de 2 400 morts. Les États-Unis déclarent la guerre au Japon le 8 décembre ; l'Allemagne et l'Italie leur déclarent la guerre le 11, internationalisant définitivement le conflit.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1941",
+      "label": "Population mondiale",
+      "value": 2.312,
+      "unit": "milliards",
+      "previous": 2.292,
+      "change": 0.88,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "operation-barbarossa",
+    "pearl-harbor",
+    "charte-atlantique"
+  ]
+}

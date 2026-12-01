@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1938,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1938",
+  "moments": [
+    {
+      "id": "anschluss",
+      "date": "1938-03-12",
+      "title": "L'Allemagne annexe l'Autriche (Anschluss)",
+      "summary": "La Wehrmacht entre en Autriche le 12 mars ; l'Anschluss est proclamé le lendemain et confirmé par un plébiscite en avril. La communauté internationale, liée par la politique d'apaisement, n'intervient pas.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Anschluss"
+        }
+      ]
+    },
+    {
+      "id": "conference-evian",
+      "date": "1938-07-06",
+      "title": "La conférence d'Évian échoue à accueillir les réfugiés juifs",
+      "summary": "Réunis à l'initiative du président Roosevelt, trente-deux pays examinent le sort des réfugiés fuyant le Reich. Presque aucun n'accepte d'augmenter ses quotas d'immigration, ce qui laisse les persécutés sans refuge.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_d'%C3%89vian_(1938)"
+        }
+      ]
+    },
+    {
+      "id": "accords-de-munich",
+      "date": "1938-09-30",
+      "title": "Les accords de Munich livrent les Sudètes à Hitler",
+      "summary": "Dans la nuit du 29 au 30 septembre, la France, le Royaume-Uni, l'Italie et l'Allemagne conviennent du démembrement de la Tchécoslovaquie sans que Prague soit partie à la négociation. Chamberlain évoque « la paix pour notre temps » ; six mois plus tard, Hitler occupe le reste du pays.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Munich"
+        }
+      ]
+    },
+    {
+      "id": "nuit-de-cristal",
+      "date": "1938-11-09",
+      "title": "La nuit de Cristal déclenche un pogrom dans le Reich",
+      "summary": "Dans la nuit du 9 au 10 novembre, des milices nazies et une partie de la population attaquent synagogues, commerces et habitations juifs en Allemagne et en Autriche. Des dizaines de Juifs sont tués, des milliers internés à Dachau, Buchenwald et Sachsenhausen.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Nuit_de_Cristal"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accords-munich-1938",
+      "title": "Accords de Munich",
+      "summary": "Signés dans la nuit du 29 au 30 septembre 1938, ils imposent à la Tchécoslovaquie de céder le territoire des Sudètes à l'Allemagne, au nom de l'apaisement.",
+      "adopted_on": "1938-09-30",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accords de Munich",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Munich"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1938",
+      "label": "Population mondiale",
+      "value": 2.248,
+      "unit": "milliards",
+      "previous": 2.225,
+      "change": 1.05,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "accords-de-munich",
+    "anschluss",
+    "nuit-de-cristal"
+  ]
+}

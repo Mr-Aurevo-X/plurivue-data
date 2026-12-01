@@ -1,0 +1,129 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1942,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1942",
+  "moments": [
+    {
+      "id": "conference-wannsee",
+      "date": "1942-01-20",
+      "title": "La conférence de Wannsee coordonne la « solution finale »",
+      "summary": "Réunis dans une villa de Berlin, des hauts responsables nazis, sous la présidence de Reinhard Heydrich, formalisent l'organisation administrative et logistique de l'extermination des Juifs d'Europe, déjà entamée par les Einsatzgruppen et les premiers centres de mise à mort.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Wannsee"
+        }
+      ]
+    },
+    {
+      "id": "chute-de-singapour",
+      "date": "1942-02-15",
+      "title": "Singapour, bastion britannique d'Asie, capitule",
+      "summary": "Après une campagne éclair dans la péninsule malaise, l'armée japonaise s'empare de Singapour. La reddition de plus de 80 000 soldats alliés est l'une des plus graves défaites de l'histoire militaire britannique.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Singapour"
+        }
+      ]
+    },
+    {
+      "id": "bataille-de-midway",
+      "date": "1942-06-04",
+      "title": "La bataille de Midway brise l'élan japonais dans le Pacifique",
+      "summary": "Du 4 au 7 juin, l'aviation embarquée américaine coule quatre porte-avions japonais. La victoire, obtenue notamment grâce au déchiffrement des codes adverses, marque un tournant de la guerre du Pacifique.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Midway"
+        }
+      ]
+    },
+    {
+      "id": "stalingrad-debut",
+      "date": "1942-08-23",
+      "title": "La bataille de Stalingrad s'engage sur la Volga",
+      "summary": "Après de violents bombardements, la Wehrmacht attaque Stalingrad. Les combats urbains, puis l'encerclement de la 6e armée allemande en novembre, font de la bataille l'un des tournants de la guerre en Europe.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Stalingrad"
+        }
+      ]
+    },
+    {
+      "id": "el-alamein",
+      "date": "1942-10-23",
+      "title": "La seconde bataille d'El Alamein ouvre la reconquête en Afrique",
+      "summary": "L'offensive de la 8e armée britannique de Montgomery recule l'Afrikakorps de Rommel en Égypte. Churchill dira que cette victoire n'est « pas la fin », mais « la fin du commencement ».",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Seconde_bataille_d'El_Alamein"
+        }
+      ]
+    },
+    {
+      "id": "chicago-pile-1",
+      "date": "1942-12-02",
+      "title": "Fermi réalise la première réaction nucléaire en chaîne",
+      "summary": "Sous les gradins d'un stade de l'université de Chicago, l'équipe d'Enrico Fermi fait fonctionner Chicago Pile-1, le premier réacteur nucléaire. L'expérience, menée dans le cadre du projet Manhattan, prouve que l'énergie de fission peut être contrôlée.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Chicago_Pile-1"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1942",
+      "label": "Population mondiale",
+      "value": 2.331,
+      "unit": "milliards",
+      "previous": 2.312,
+      "change": 0.82,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "conference-wannsee",
+    "bataille-de-midway",
+    "stalingrad-debut",
+    "chicago-pile-1"
+  ]
+}

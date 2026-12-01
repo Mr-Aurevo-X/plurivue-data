@@ -1,0 +1,137 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1933,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1933",
+  "moments": [
+    {
+      "id": "hitler-chancelier",
+      "date": "1933-01-30",
+      "title": "Adolf Hitler est nommé chancelier du Reich",
+      "summary": "Le président Hindenburg nomme Hitler à la chancellerie, à la tête d'un cabinet de coalition. L'incendie du Reichstag, le décret du 28 février et la loi des pleins pouvoirs du 23 mars permettent aux nazis de détruire la République de Weimar en quelques mois.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cabinet_Hitler"
+        }
+      ]
+    },
+    {
+      "id": "investiture-roosevelt",
+      "date": "1933-03-04",
+      "title": "Roosevelt entre en fonction et lance le New Deal",
+      "summary": "Dans son discours d'investiture, Franklin D. Roosevelt affirme que « la seule chose dont nous devons avoir peur est la peur elle-même ». Les Cent Jours voient l'adoption d'un arsenal de lois pour soutenir les banques, l'agriculture et l'emploi.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/New_Deal"
+        }
+      ]
+    },
+    {
+      "id": "loi-pleins-pouvoirs",
+      "date": "1933-03-23",
+      "title": "Le Reichstag vote la loi des pleins pouvoirs",
+      "summary": "La loi donne au gouvernement Hitler le pouvoir de légiférer, y compris en dérogeant à la Constitution, pour quatre ans. Seuls les sociaux-démocrates votent contre ; les communistes sont déjà arrêtés ou interdits.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Loi_des_pleins_pouvoirs"
+        }
+      ]
+    },
+    {
+      "id": "japon-quitte-sdn",
+      "date": "1933-03-27",
+      "title": "Le Japon notifie son retrait de la Société des Nations",
+      "summary": "Après le rapport Lytton condamnant l'occupation de la Mandchourie, Tokyo annonce son départ de la SDN. L'Allemagne quittera à son tour l'organisation en octobre, signant l'échec du système de sécurité collective.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_Nations"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-pleins-pouvoirs-1933",
+      "title": "Loi des pleins pouvoirs allemande",
+      "summary": "Adoptée par le Reichstag le 23 mars, la loi permet au cabinet Hitler d'édicter des lois sans le Parlement et devient le fondement juridique de la dictature nazie.",
+      "adopted_on": "1933-03-23",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Loi des pleins pouvoirs",
+          "url": "https://fr.wikipedia.org/wiki/Loi_des_pleins_pouvoirs"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1933",
+      "label": "Population mondiale",
+      "value": 2.135,
+      "unit": "milliards",
+      "previous": 2.113,
+      "change": 1.03,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "hitler-nomme-chancelier",
+      "date": "1933-01-30",
+      "kind": "government",
+      "title": "Adolf Hitler nommé chancelier d'Allemagne",
+      "summary": "Le chef du NSDAP accède à la chancellerie dans le cadre d'une coalition ; en quelques mois, il instaure un régime de parti unique.",
+      "sources": [
+        {
+          "label": "Wikipédia : Cabinet Hitler",
+          "url": "https://fr.wikipedia.org/wiki/Cabinet_Hitler"
+        }
+      ]
+    },
+    {
+      "id": "roosevelt-investi",
+      "date": "1933-03-04",
+      "kind": "government",
+      "title": "Franklin D. Roosevelt investi président des États-Unis",
+      "summary": "32e président des États-Unis, il inaugure un mandat marqué par le New Deal et, plus tard, par la Seconde Guerre mondiale.",
+      "sources": [
+        {
+          "label": "Wikipédia : Franklin Delano Roosevelt",
+          "url": "https://fr.wikipedia.org/wiki/Franklin_Delano_Roosevelt"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "hitler-chancelier",
+    "loi-pleins-pouvoirs",
+    "investiture-roosevelt"
+  ]
+}

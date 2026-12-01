@@ -1,0 +1,112 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1961,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1961",
+  "moments": [
+    {
+      "id": "gagarine",
+      "date": "1961-04-12",
+      "title": "Youri Gagarine, premier être humain dans l'espace",
+      "summary": "Le cosmonaute soviétique effectue une orbite terrestre à bord de Vostok 1 et atterrit sain et sauf. Le vol, d'une durée de 108 minutes, constitue un triomphe pour Moscou dans la course à l'espace.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Youri_Gagarine"
+        }
+      ]
+    },
+    {
+      "id": "baie-des-cochons",
+      "date": "1961-04-17",
+      "title": "Un débarquement d'exilés cubains échoue à la baie des Cochons",
+      "summary": "Environ 1 400 opposants, formés et équipés par la CIA, débarquent à Cuba pour renverser Fidel Castro. L'opération, mal conçue et sans appui aérien américain suffisant, est écrasée en trois jours et affaiblit le président Kennedy.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_la_baie_des_Cochons"
+        }
+      ]
+    },
+    {
+      "id": "mur-de-berlin",
+      "date": "1961-08-13",
+      "title": "Les autorités est-allemandes ferment la frontière à Berlin",
+      "summary": "Dans la nuit du 12 au 13 août, des barbelés, bientôt remplacés par un mur, coupent Berlin-Est de Berlin-Ouest pour stopper l'exode vers l'Ouest. Le mur de Berlin devient le symbole le plus visible de la guerre froide jusqu'à son ouverture en 1989.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mur_de_Berlin"
+        }
+      ]
+    },
+    {
+      "id": "conference-non-alignes",
+      "date": "1961-09-01",
+      "title": "Le mouvement des non-alignés tient sa première conférence à Belgrade",
+      "summary": "Vingt-cinq pays, autour de Tito, Nasser, Nehru, Nkrumah et Soekarno, affirment une troisième voie entre les blocs américain et soviétique. Le mouvement deviendra un forum majeur du Sud global.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mouvement_des_non-align%C3%A9s"
+        }
+      ]
+    },
+    {
+      "id": "mort-hammarskjold",
+      "date": "1961-09-18",
+      "title": "Dag Hammarskjöld meurt dans un accident d'avion en Afrique",
+      "summary": "Le secrétaire général de l'ONU, en mission pour la crise du Congo, périt près de Ndola, en Rhodésie du Nord. Les circonstances de l'accident n'ont jamais été entièrement élucidées ; U Thant lui succède.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1961",
+      "label": "Population mondiale",
+      "value": 3.063,
+      "unit": "milliards",
+      "previous": 3.022,
+      "change": 1.37,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "mur-de-berlin",
+    "gagarine",
+    "baie-des-cochons"
+  ]
+}

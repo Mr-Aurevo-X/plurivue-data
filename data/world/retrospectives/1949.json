@@ -1,0 +1,180 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1949,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1949",
+  "moments": [
+    {
+      "id": "traite-otan",
+      "date": "1949-04-04",
+      "title": "Douze États signent à Washington le traité de l'Atlantique nord",
+      "summary": "Les États-Unis, le Canada et dix pays européens créent une alliance défensive fondée sur l'article 5 d'assistance mutuelle. L'Organisation du traité de l'Atlantique nord sera mise en place l'année suivante.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_du_trait%C3%A9_de_l'Atlantique_nord"
+        },
+        {
+          "outlet": "OTAN",
+          "language": "fr",
+          "url": "https://www.nato.int/cps/fr/natohq/official_texts_17120.htm"
+        }
+      ]
+    },
+    {
+      "id": "conventions-de-geneve",
+      "date": "1949-08-12",
+      "title": "Quatre conventions de Genève modernisent le droit humanitaire",
+      "summary": "Les États adoptent à Genève des conventions révisées sur les blessés, les naufragés, les prisonniers de guerre et, pour la première fois, une convention complète relative à la protection des civils en temps de guerre.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conventions_de_Gen%C3%A8ve"
+        },
+        {
+          "outlet": "CICR",
+          "language": "en",
+          "url": "https://www.icrc.org/en/document/geneva-conventions-1949-additional-protocols"
+        }
+      ]
+    },
+    {
+      "id": "bombe-atomique-sovietique",
+      "date": "1949-08-29",
+      "title": "L'URSS procède à son premier essai nucléaire",
+      "summary": "L'explosion RDS-1, dans le Kazakhstan soviétique, met fin au monopole atomique américain, quatre ans après Hiroshima. La nouvelle, confirmée par Washington en septembre, accélère la course aux armements.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/RDS-1"
+        }
+      ]
+    },
+    {
+      "id": "proclamation-rpc",
+      "date": "1949-10-01",
+      "title": "Mao Zedong proclame la République populaire de Chine",
+      "summary": "Sur la place Tian'anmen, à Pékin, Mao annonce la naissance de la République populaire, au terme de la guerre civile contre le Kuomintang. Tchiang Kaï-chek se replie à Taïwan ; le nouveau régime gouverne le pays le plus peuplé du monde.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_populaire_de_Chine"
+        }
+      ]
+    },
+    {
+      "id": "naissance-rda",
+      "date": "1949-10-07",
+      "title": "La République démocratique allemande est proclamée à Berlin-Est",
+      "summary": "Après la création de la République fédérale d'Allemagne en mai, les autorités soviétiques patronnent un État socialiste en Allemagne de l'Est. La division de l'Allemagne durera jusqu'en 1990.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_d%C3%A9mocratique_allemande"
+        }
+      ]
+    },
+    {
+      "id": "independance-indonesie-reconnue",
+      "date": "1949-12-27",
+      "title": "Les Pays-Bas reconnaissent l'indépendance de l'Indonésie",
+      "summary": "À l'issue de la table ronde de La Haye, la souveraineté est transférée à la République des États-Unis d'Indonésie. C'est l'aboutissement de quatre années de conflit après la proclamation de 1945.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_nationale_indon%C3%A9sienne"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-atlantique-nord-1949",
+      "title": "Traité de l'Atlantique nord",
+      "summary": "Signé le 4 avril 1949 à Washington par 12 États fondateurs, il crée une alliance défensive dont l'article 5 prévoit qu'une attaque contre un allié est considérée comme une attaque contre tous.",
+      "adopted_on": "1949-04-04",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité de l'Atlantique nord",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_l'Atlantique_nord"
+        }
+      ]
+    },
+    {
+      "id": "conventions-geneve-1949",
+      "title": "Conventions de Genève de 1949",
+      "summary": "Les quatre conventions du 12 août 1949 constituent le cœur du droit international humanitaire contemporain, notamment pour la protection des civils.",
+      "adopted_on": "1949-08-12",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Conventions de Genève",
+          "url": "https://fr.wikipedia.org/wiki/Conventions_de_Gen%C3%A8ve"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1949",
+      "label": "Population mondiale",
+      "value": 2.468,
+      "unit": "milliards",
+      "previous": 2.442,
+      "change": 1.07,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "rfa-fondee",
+      "date": "1949-05-23",
+      "kind": "government",
+      "title": "La Loi fondamentale entre en vigueur en Allemagne de l'Ouest",
+      "summary": "La République fédérale d'Allemagne est proclamée à Bonn. Konrad Adenauer est élu chancelier en septembre.",
+      "sources": [
+        {
+          "label": "Wikipédia : Loi fondamentale de la République fédérale d'Allemagne",
+          "url": "https://fr.wikipedia.org/wiki/Loi_fondamentale_de_la_R%C3%A9publique_f%C3%A9d%C3%A9rale_d'Allemagne"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "proclamation-rpc",
+    "traite-otan",
+    "conventions-de-geneve",
+    "bombe-atomique-sovietique"
+  ]
+}

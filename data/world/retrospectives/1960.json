@@ -1,0 +1,143 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1960,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1960",
+  "moments": [
+    {
+      "id": "annee-de-lafrique",
+      "date": "1960-01-01",
+      "title": "1960, « année de l'Afrique » : vague d'indépendances",
+      "summary": "Le Cameroun, le 1er janvier, ouvre une année au cours de laquelle dix-sept pays africains accèdent à la souveraineté, dont le Sénégal, le Mali, Madagascar, le Congo, le Nigeria et la Mauritanie. La carte politique du continent en est bouleversée.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9colonisation_de_l'Afrique"
+        }
+      ]
+    },
+    {
+      "id": "massacre-de-sharpeville",
+      "date": "1960-03-21",
+      "title": "La police sud-africaine tire sur une foule noire à Sharpeville",
+      "summary": "Lors d'une manifestation pacifique contre le pass, les forces de l'ordre font 69 morts et des dizaines de blessés. Le massacre, qui provoque une indignation internationale, entraîne l'état d'urgence et l'interdiction de l'ANC et du Congrès panafricain.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_Sharpeville"
+        }
+      ]
+    },
+    {
+      "id": "affaire-u2",
+      "date": "1960-05-01",
+      "title": "Un avion-espion américain U-2 est abattu au-dessus de l'URSS",
+      "summary": "Francis Gary Powers, pilote de la CIA, est capturé après la destruction de son appareil. Khrouchtchev révèle l'affaire et quitte le sommet de Paris : c'est un grave camouflet pour Eisenhower et un coup porté à la détente.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Incident_de_l'U-2"
+        }
+      ]
+    },
+    {
+      "id": "independance-congo",
+      "date": "1960-06-30",
+      "title": "Le Congo belge devient indépendant et bascule dans la crise",
+      "summary": "Patrice Lumumba, Premier ministre, et Joseph Kasa-Vubu proclament l'indépendance à Léopoldville. En quelques jours, l'armée se mutine, le Katanga fait sécession et une crise internationale, avec l'ONU et les grandes puissances, s'ouvre pour plusieurs années.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_congolaise"
+        }
+      ]
+    },
+    {
+      "id": "creation-opep",
+      "date": "1960-09-14",
+      "title": "Cinq pays pétroliers fondent l'OPEP à Bagdad",
+      "summary": "L'Iran, l'Irak, le Koweït, l'Arabie saoudite et le Venezuela créent l'Organisation des pays exportateurs de pétrole, afin de coordonner leurs politiques face aux compagnies occidentales. L'organisation deviendra un acteur majeur des marchés énergétiques.",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_des_pays_exportateurs_de_p%C3%A9trole"
+        }
+      ]
+    },
+    {
+      "id": "kennedy-elu",
+      "date": "1960-11-08",
+      "title": "John F. Kennedy est élu président des États-Unis",
+      "summary": "Le démocrate, sénateur du Massachusetts, l'emporte de justesse sur le vice-président Richard Nixon, au terme de la première campagne marquée par un débat télévisé. À 43 ans, il est le plus jeune président élu du pays.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1960"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1960",
+      "label": "Population mondiale",
+      "value": 3.015,
+      "unit": "milliards",
+      "previous": 2.966,
+      "change": 1.67,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "election-kennedy-1960",
+      "date": "1960-11-08",
+      "kind": "election",
+      "title": "John F. Kennedy élu président des États-Unis",
+      "summary": "Le sénateur démocrate remporte un scrutin très serré contre Richard Nixon et entre en fonction le 20 janvier 1961.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1960",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1960"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "annee-de-lafrique",
+    "independance-congo",
+    "massacre-de-sharpeville",
+    "creation-opep"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1945,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1945",
+  "moments": [
+    {
+      "id": "conference-de-yalta",
+      "date": "1945-02-04",
+      "title": "Les Alliés se réunissent à Yalta pour préparer l'après-guerre",
+      "summary": "Roosevelt, Churchill et Staline conviennent de l'occupation de l'Allemagne, de la convocation d'une conférence fondatrice des Nations unies et d'élections en Pologne, sur lesquelles les interprétations divergeront rapidement. L'URSS s'engage à entrer en guerre contre le Japon.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Yalta"
+        }
+      ]
+    },
+    {
+      "id": "capitulation-allemande",
+      "date": "1945-05-08",
+      "title": "L'Allemagne nazie capitule : fin de la guerre en Europe",
+      "summary": "Après le suicide d'Hitler le 30 avril et la chute de Berlin, la capitulation allemande est signée à Reims le 7 mai, puis renouvelée à Berlin le 8 mai. Le 8 mai devient le jour de la victoire en Europe (le 9 mai en URSS).",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Actes_de_capitulation_du_Troisi%C3%A8me_Reich"
+        }
+      ]
+    },
+    {
+      "id": "charte-des-nations-unies",
+      "date": "1945-06-26",
+      "title": "La Charte des Nations unies est signée à San Francisco",
+      "summary": "Cinquante et un pays signent la Charte, qui entre en vigueur le 24 octobre. Elle crée l'Organisation des Nations unies, dotée d'un Conseil de sécurité où cinq membres permanents disposent d'un droit de veto.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Charte_des_Nations_unies"
+        },
+        {
+          "outlet": "ONU",
+          "language": "fr",
+          "url": "https://www.un.org/fr/about-us/un-charter"
+        }
+      ]
+    },
+    {
+      "id": "hiroshima",
+      "date": "1945-08-06",
+      "title": "Les États-Unis lancent une bombe atomique sur Hiroshima",
+      "summary": "L'explosion tue sur le coup des dizaines de milliers de civils ; une seconde bombe frappe Nagasaki le 9 août, le jour où l'URSS entre en guerre contre le Japon. Tokyo accepte la capitulation le 15 août, signée le 2 septembre à bord du Missouri.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d'Hiroshima_et_de_Nagasaki"
+        }
+      ]
+    },
+    {
+      "id": "independance-indonesie",
+      "date": "1945-08-17",
+      "title": "Soekarno proclame l'indépendance de l'Indonésie",
+      "summary": "Deux jours après la capitulation japonaise, Soekarno et Mohammad Hatta proclament l'indépendance à Jakarta. Les Pays-Bas tentent de reprendre le contrôle de la colonie, ouvrant un conflit qui aboutit à la reconnaissance internationale de 1949.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Proclamation_de_l'ind%C3%A9pendance_de_l'Indon%C3%A9sie"
+        }
+      ]
+    },
+    {
+      "id": "capitulation-japon",
+      "date": "1945-09-02",
+      "title": "Le Japon signe sa capitulation : fin de la Seconde Guerre mondiale",
+      "summary": "À bord du cuirassé américain Missouri, en baie de Tokyo, les représentants japonais signent l'acte de capitulation. La Seconde Guerre mondiale, qui a fait plus de 60 millions de morts, prend officiellement fin.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Actes_de_capitulation_du_Japon"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "charte-onu-1945",
+      "title": "Charte des Nations unies",
+      "summary": "Signée le 26 juin 1945 à San Francisco, elle entre en vigueur le 24 octobre et fonde l'ONU, chargée de maintenir la paix et la sécurité internationales.",
+      "adopted_on": "1945-06-26",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Charte des Nations unies",
+          "url": "https://fr.wikipedia.org/wiki/Charte_des_Nations_unies"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1945",
+      "label": "Population mondiale",
+      "value": 2.385,
+      "unit": "milliards",
+      "previous": 2.367,
+      "change": 0.75,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "truman-president",
+      "date": "1945-04-12",
+      "kind": "government",
+      "title": "Harry S. Truman devient président des États-Unis",
+      "summary": "À la mort de Franklin D. Roosevelt, le vice-président Truman lui succède et devra décider, quelques mois plus tard, de l'emploi de l'arme atomique contre le Japon.",
+      "sources": [
+        {
+          "label": "Wikipédia : Harry S. Truman",
+          "url": "https://fr.wikipedia.org/wiki/Harry_S._Truman"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "capitulation-allemande",
+    "hiroshima",
+    "charte-des-nations-unies",
+    "capitulation-japon"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1963,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1963",
+  "moments": [
+    {
+      "id": "creation-oua",
+      "date": "1963-05-25",
+      "title": "Trente-deux États africains fondent l'Organisation de l'unité africaine",
+      "summary": "Réunis à Addis-Abeba à l'invitation d'Haïlé Sélassié, les chefs d'État signent la charte de l'OUA, qui pose les principes de souveraineté, de non-ingérence et d'intangibilité des frontières héritées de la colonisation. L'Union africaine lui succédera en 2002.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_de_l'unit%C3%A9_africaine"
+        }
+      ]
+    },
+    {
+      "id": "traite-moscou-1963",
+      "date": "1963-08-05",
+      "title": "Les États-Unis, l'URSS et le Royaume-Uni signent le traité d'interdiction des essais",
+      "summary": "Le traité de Moscou interdit les essais nucléaires dans l'atmosphère, l'espace extra-atmosphérique et sous l'eau, tout en laissant subsister les essais souterrains. C'est le premier accord majeur de maîtrise des armements de la guerre froide.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d'interdiction_partielle_des_essais_nucl%C3%A9aires"
+        }
+      ]
+    },
+    {
+      "id": "marche-sur-washington",
+      "date": "1963-08-28",
+      "title": "Martin Luther King prononce « I have a dream » à Washington",
+      "summary": "Plus de 200 000 personnes participent à la marche pour l'emploi et la liberté, aboutissement d'une campagne pour les droits civiques. Le discours de Martin Luther King sur les marches du Lincoln Memorial devient un texte de référence.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Marche_sur_Washington_pour_l'emploi_et_la_libert%C3%A9"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-kennedy",
+      "date": "1963-11-22",
+      "title": "John F. Kennedy est assassiné à Dallas",
+      "summary": "Le président américain est mortellement blessé par balle lors d'un déplacement au Texas. Lee Harvey Oswald est arrêté, puis assassiné deux jours plus tard par Jack Ruby. Lyndon B. Johnson prête serment dans l'avion présidentiel.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Assassinat_de_John_F._Kennedy"
+        }
+      ]
+    },
+    {
+      "id": "independance-kenya",
+      "date": "1963-12-12",
+      "title": "Le Kenya accède à l'indépendance",
+      "summary": "L'ancienne colonie britannique devient un État souverain, avec Jomo Kenyatta comme Premier ministre, puis président l'année suivante. Le pays quitte ainsi plus de soixante-huit ans de domination coloniale.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Monarchie_k%C3%A9nyane"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-interdiction-essais-1963",
+      "title": "Traité d'interdiction partielle des essais nucléaires",
+      "summary": "Signé le 5 août 1963 à Moscou, il interdit les explosions nucléaires expérimentales dans l'atmosphère, l'espace et le milieu sous-marin, et entre en vigueur le 10 octobre.",
+      "adopted_on": "1963-08-05",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité d'interdiction partielle des essais nucléaires",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d'interdiction_partielle_des_essais_nucl%C3%A9aires"
+        }
+      ]
+    },
+    {
+      "id": "charte-oua-1963",
+      "title": "Charte de l'Organisation de l'unité africaine",
+      "summary": "Adoptée le 25 mai 1963 à Addis-Abeba, elle fonde l'OUA, ancêtre de l'Union africaine, sur les principes d'indépendance et d'intégrité territoriale des États africains.",
+      "adopted_on": "1963-05-25",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Organisation de l'unité africaine",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_de_l'unit%C3%A9_africaine"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1963",
+      "label": "Croissance du PIB mondial",
+      "value": 5.0,
+      "unit": "%",
+      "previous": 5.3,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1963",
+      "label": "Population mondiale",
+      "value": 3.184,
+      "unit": "milliards",
+      "previous": 3.117,
+      "change": 2.14,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "johnson-president",
+      "date": "1963-11-22",
+      "kind": "government",
+      "title": "Lyndon B. Johnson devient président des États-Unis",
+      "summary": "Le vice-président prête serment à bord d'Air Force One, à Dallas, peu après la mort de Kennedy, et achève le mandat avant d'être élu en 1964.",
+      "sources": [
+        {
+          "label": "Wikipédia : Lyndon B. Johnson",
+          "url": "https://fr.wikipedia.org/wiki/Lyndon_B._Johnson"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "assassinat-kennedy",
+    "traite-moscou-1963",
+    "marche-sur-washington",
+    "creation-oua"
+  ]
+}

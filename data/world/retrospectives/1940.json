@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1940,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1940",
+  "moments": [
+    {
+      "id": "invasion-scandinavie",
+      "date": "1940-04-09",
+      "title": "L'Allemagne envahit le Danemark et la Norvège",
+      "summary": "L'opération Weserübung vise à sécuriser le minerai suédois et des bases atlantiques. Le Danemark capitule le jour même ; la Norvège résiste jusqu'en juin, avec l'appui de contingents alliés, avant l'occupation et l'exil du roi Haakon VII.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Campagne_de_Norv%C3%A8ge"
+        }
+      ]
+    },
+    {
+      "id": "bataille-de-france",
+      "date": "1940-05-10",
+      "title": "L'offensive allemande à l'ouest entraîne la débâcle",
+      "summary": "Le 10 mai, l'Allemagne attaque les Pays-Bas, la Belgique, le Luxembourg et la France. La percée dans les Ardennes contourne la ligne Maginot ; Dunkerque est évacuée, Paris est occupée le 14 juin et l'armistice est signé le 22 juin.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_France"
+        }
+      ]
+    },
+    {
+      "id": "appel-du-18-juin",
+      "date": "1940-06-18",
+      "title": "De Gaulle lance depuis Londres un appel à poursuivre le combat",
+      "summary": "Le général de Gaulle, sous-secrétaire d'État à la Guerre du cabinet Reynaud, s'adresse aux Français sur la BBC. L'appel du 18 juin devient l'acte fondateur de la France libre, alors que le régime de Vichy s'installe.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin"
+        }
+      ]
+    },
+    {
+      "id": "bataille-dangleterre",
+      "date": "1940-07-10",
+      "title": "S'ouvre la bataille d'Angleterre",
+      "summary": "La Luftwaffe tente d'obtenir la supériorité aérienne en vue d'une invasion du Royaume-Uni. La Royal Air Force résiste ; à partir de septembre, l'Allemagne se tourne vers le bombardement des villes (le Blitz), sans parvenir à faire plier le pays.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_d'Angleterre"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-trotski",
+      "date": "1940-08-21",
+      "title": "Léon Trotski est assassiné au Mexique",
+      "summary": "En exil à Coyoacán, le fondateur de l'Armée rouge est mortellement frappé d'un piolet par Ramón Mercader, agent du NKVD. Il meurt le lendemain. L'attentat achève l'élimination de l'opposition de gauche à Staline.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Trotski"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1940",
+      "label": "Population mondiale",
+      "value": 2.292,
+      "unit": "milliards",
+      "previous": 2.271,
+      "change": 0.94,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "petain-pouvoirs",
+      "date": "1940-07-10",
+      "kind": "government",
+      "title": "Le régime de Vichy s'installe en France",
+      "summary": "L'Assemblée nationale vote les pleins pouvoirs au maréchal Pétain, qui met fin à la Troisième République et instaure l'État français, collaborant avec l'Allemagne occupante.",
+      "sources": [
+        {
+          "label": "Wikipédia : Régime de Vichy",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_de_Vichy"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "bataille-de-france",
+    "bataille-dangleterre",
+    "appel-du-18-juin"
+  ]
+}

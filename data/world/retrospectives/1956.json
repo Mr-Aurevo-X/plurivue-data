@@ -1,0 +1,131 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1956,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1956",
+  "moments": [
+    {
+      "id": "discours-secret-khrouchtchev",
+      "date": "1956-02-25",
+      "title": "Khrouchtchev dénonce les crimes de Staline dans un « discours secret »",
+      "summary": "Devant le XXe congrès du PCUS, Nikita Khrouchtchev accable le culte de la personnalité et la terreur stalinienne. Le rapport, rapidement connu hors de l'URSS, provoque un choc dans le mouvement communiste mondial.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Sur_le_culte_de_la_personnalit%C3%A9_et_ses_cons%C3%A9quences"
+        }
+      ]
+    },
+    {
+      "id": "independances-maghreb",
+      "date": "1956-03-02",
+      "title": "Le Maroc, puis la Tunisie, accèdent à l'indépendance",
+      "summary": "La France reconnaît l'indépendance du Maroc le 2 mars et celle de la Tunisie le 20 mars. Les deux pays quittent le régime du protectorat, tandis que la guerre se poursuit en Algérie.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mohammed_V_(roi_du_Maroc)"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Tunisie_depuis_1956"
+        }
+      ]
+    },
+    {
+      "id": "nationalisation-suez",
+      "date": "1956-07-26",
+      "title": "Nasser nationalise le canal de Suez",
+      "summary": "Le président égyptien annonce à Alexandrie la nationalisation de la Compagnie universelle du canal, après le refus américain et britannique de financer le barrage d'Assouan. La décision déclenche une crise internationale.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_du_canal_de_Suez"
+        }
+      ]
+    },
+    {
+      "id": "insurrection-de-budapest",
+      "date": "1956-10-23",
+      "title": "Les Hongrois se soulèvent contre le régime stalinien",
+      "summary": "À Budapest, une manifestation de solidarité avec la Pologne tourne à l'insurrection. Imre Nagy forme un gouvernement, promet des réformes et annonce le retrait du pacte de Varsovie ; l'Armée rouge intervient massivement le 4 novembre et écrase le mouvement.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Insurrection_de_Budapest"
+        }
+      ]
+    },
+    {
+      "id": "expedition-de-suez",
+      "date": "1956-10-29",
+      "title": "Israël, la France et le Royaume-Uni attaquent l'Égypte",
+      "summary": "Israël lance l'opération dans le Sinaï ; Paris et Londres, officiellement pour séparer les belligérants, bombardent puis débarquent à Port-Saïd. La pression des États-Unis et de l'URSS impose un cessez-le-feu : c'est un tournant dans le recul des anciennes puissances coloniales.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_du_canal_de_Suez"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1956",
+      "label": "Population mondiale",
+      "value": 2.795,
+      "unit": "milliards",
+      "previous": 2.74,
+      "change": 2.01,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "independance-maroc",
+      "date": "1956-03-02",
+      "kind": "government",
+      "title": "Le Maroc recouvre son indépendance",
+      "summary": "Le traité conclu à Paris met fin au protectorat français ; l'Espagne suit en avril pour la zone nord. Mohammed V devient le souverain d'un État indépendant.",
+      "sources": [
+        {
+          "label": "Wikipédia : Mohammed V (roi du Maroc)",
+          "url": "https://fr.wikipedia.org/wiki/Mohammed_V_(roi_du_Maroc)"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "insurrection-de-budapest",
+    "expedition-de-suez",
+    "discours-secret-khrouchtchev"
+  ]
+}

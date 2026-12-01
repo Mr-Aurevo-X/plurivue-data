@@ -1,0 +1,142 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1926,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1926",
+  "moments": [
+    {
+      "id": "fusee-goddard",
+      "date": "1926-03-16",
+      "title": "Robert Goddard fait voler la première fusée à propergol liquide",
+      "summary": "À Auburn, dans le Massachusetts, le physicien américain Robert Goddard réussit le premier vol d'une fusée à essence et oxygène liquide. Le vol ne dure que quelques secondes, mais il ouvre la voie à l'astronautique moderne.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Robert_Goddard_(physicien)"
+        }
+      ]
+    },
+    {
+      "id": "greve-generale-britannique",
+      "date": "1926-05-04",
+      "title": "Une grève générale paralyse le Royaume-Uni",
+      "summary": "Appelée par le Trades Union Congress en soutien aux mineurs, la grève générale britannique commence le 4 mai et s'achève le 12 mai sans obtenir satisfaction. Elle reste l'un des plus grands mouvements sociaux de l'histoire du pays.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_g%C3%A9n%C3%A9rale_de_1926_au_Royaume-Uni"
+        }
+      ]
+    },
+    {
+      "id": "coup-portugal-28-mai",
+      "date": "1926-05-28",
+      "title": "Un coup d'État militaire renverse la Première République portugaise",
+      "summary": "L'armée se soulève à Braga le 28 mai et met fin à la Première République. La dictature militaire ouvre une période autoritaire qui débouche, dans les années 1930, sur l'Estado Novo d'António de Oliveira Salazar.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_du_28_mai_1926"
+        }
+      ]
+    },
+    {
+      "id": "expedition-du-nord",
+      "date": "1926-07-09",
+      "title": "Tchiang Kaï-chek lance l'Expédition du Nord en Chine",
+      "summary": "Le gouvernement du Kuomintang établi à Canton lance une campagne militaire pour réunifier la Chine en réduisant les seigneurs de la guerre. L'offensive redessine la carte politique chinoise jusqu'à la prise de Pékin en 1928.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_du_Nord"
+        }
+      ]
+    },
+    {
+      "id": "allemagne-sdn",
+      "date": "1926-09-08",
+      "title": "L'Allemagne entre à la Société des Nations",
+      "summary": "Après les accords de Locarno, l'Allemagne est admise à la Société des Nations et obtient un siège permanent au Conseil. C'est un moment de détente relative en Europe, sept ans après le traité de Versailles.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_Nations"
+        }
+      ]
+    },
+    {
+      "id": "debut-ere-showa",
+      "date": "1926-12-25",
+      "title": "Hirohito devient empereur du Japon",
+      "summary": "À la mort de l'empereur Taishō, son fils Hirohito lui succède et inaugure l'ère Shōwa. Son règne, le plus long de l'histoire japonaise, couvre l'expansion impériale, la Seconde Guerre mondiale et l'après-guerre.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Hirohito"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1926",
+      "label": "Population mondiale",
+      "value": 1.997,
+      "unit": "milliards",
+      "previous": 1.979,
+      "change": 0.9,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "hirohito-empereur",
+      "date": "1926-12-25",
+      "kind": "government",
+      "title": "Hirohito accède au trône du Japon",
+      "summary": "Le prince régent depuis 1921 devient empereur à la mort de son père. Il prendra le nom posthume d'empereur Shōwa.",
+      "sources": [
+        {
+          "label": "Wikipédia : Hirohito",
+          "url": "https://fr.wikipedia.org/wiki/Hirohito"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "expedition-du-nord",
+    "fusee-goddard",
+    "debut-ere-showa"
+  ]
+}

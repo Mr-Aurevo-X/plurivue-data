@@ -1,0 +1,152 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1962,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1962",
+  "moments": [
+    {
+      "id": "accords-evian",
+      "date": "1962-03-18",
+      "title": "Les accords d'Évian ouvrent la voie à l'indépendance algérienne",
+      "summary": "Le gouvernement français et le Gouvernement provisoire de la République algérienne conviennent d'un cessez-le-feu, effectif le 19 mars, et d'un référendum d'autodétermination. Les accords mettent fin à huit années de guerre, au prix d'un exode massif des pieds-noirs et de violences persistantes.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_d'%C3%89vian"
+        }
+      ]
+    },
+    {
+      "id": "independance-algerie",
+      "date": "1962-07-05",
+      "title": "L'Algérie proclame son indépendance",
+      "summary": "Après le référendum du 1er juillet, l'indépendance est officiellement proclamée le 5 juillet, jour anniversaire de la prise d'Alger de 1830. Ahmed Ben Bella s'impose bientôt à la tête du nouvel État.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ind%C3%A9pendance_de_l'Alg%C3%A9rie"
+        }
+      ]
+    },
+    {
+      "id": "vatican-ii",
+      "date": "1962-10-11",
+      "title": "Jean XXIII ouvre le concile Vatican II",
+      "summary": "Plus de deux mille évêques se réunissent à Rome pour le plus important concile catholique depuis un siècle. Les travaux, poursuivis jusqu'en 1965, réforment la liturgie, le rapport de l'Église au monde et le dialogue œcuménique.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Concile_Vatican_II"
+        }
+      ]
+    },
+    {
+      "id": "guerre-sino-indienne",
+      "date": "1962-10-20",
+      "title": "Une guerre-éclair oppose la Chine et l'Inde dans l'Himalaya",
+      "summary": "Des combats éclatent sur des frontières contestées, notamment en Aksai Chin et en Arunachal Pradesh. L'offensive chinoise l'emporte rapidement ; Pékin proclame un cessez-le-feu unilatéral le 21 novembre, en conservant le contrôle de l'Aksai Chin.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_sino-indienne"
+        }
+      ]
+    },
+    {
+      "id": "crise-missiles-cuba",
+      "date": "1962-10-22",
+      "title": "Kennedy révèle l'installation de missiles soviétiques à Cuba",
+      "summary": "Après la découverte, le 14 octobre, de rampes de lancement, le président américain impose un blocus naval et exige le retrait des fusées. Pendant treize jours, le monde est au bord d'une guerre nucléaire ; un compromis aboutit au retrait soviétique, contre l'engagement américain de ne pas envahir Cuba et le retrait, secret, de missiles en Turquie.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_des_missiles_de_Cuba"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accords-evian-1962",
+      "title": "Accords d'Évian",
+      "summary": "Signés le 18 mars 1962, ils organisent le cessez-le-feu en Algérie et le référendum d'autodétermination qui débouche sur l'indépendance du 5 juillet.",
+      "adopted_on": "1962-03-18",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accords d'Évian",
+          "url": "https://fr.wikipedia.org/wiki/Accords_d'%C3%89vian"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1962",
+      "label": "Croissance du PIB mondial",
+      "value": 5.3,
+      "unit": "%",
+      "previous": 3.9,
+      "change": 1.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1962",
+      "label": "Population mondiale",
+      "value": 3.117,
+      "unit": "milliards",
+      "previous": 3.063,
+      "change": 1.78,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "independance-algerie-gov",
+      "date": "1962-07-05",
+      "kind": "government",
+      "title": "L'Algérie devient un État indépendant",
+      "summary": "Le 5 juillet, au lendemain du référendum, l'indépendance est proclamée ; un Exécutif provisoire cède ensuite la place aux institutions de la République algérienne.",
+      "sources": [
+        {
+          "label": "Wikipédia : Indépendance de l'Algérie",
+          "url": "https://fr.wikipedia.org/wiki/Ind%C3%A9pendance_de_l'Alg%C3%A9rie"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "crise-missiles-cuba",
+    "independance-algerie",
+    "accords-evian"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1957,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1957",
+  "moments": [
+    {
+      "id": "independance-ghana",
+      "date": "1957-03-06",
+      "title": "Le Ghana devient le premier État d'Afrique subsaharienne indépendant",
+      "summary": "L'ancienne Côte-de-l'Or britannique accède à l'indépendance sous la direction de Kwame Nkrumah. Le précédent inspire le mouvement de décolonisation du continent, qui s'accélère autour de 1960.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Dominion_du_Ghana"
+        }
+      ]
+    },
+    {
+      "id": "traite-de-rome",
+      "date": "1957-03-25",
+      "title": "Six pays européens signent les traités de Rome",
+      "summary": "Les membres de la CECA instituent la Communauté économique européenne et la Communauté européenne de l'énergie atomique. Le marché commun, qui entre en vigueur le 1er janvier 1958, deviendra le noyau de l'Union européenne.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_instituant_la_Communaut%C3%A9_%C3%A9conomique_europ%C3%A9enne"
+        }
+      ]
+    },
+    {
+      "id": "independance-malaisie",
+      "date": "1957-08-31",
+      "title": "La Fédération de Malaisie proclame son indépendance",
+      "summary": "L'ancienne colonie britannique devient un État souverain au sein du Commonwealth, sous la direction de Tunku Abdul Rahman. Elle formera en 1963, avec Singapour, Sabah et Sarawak, la Malaisie.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_de_Malaisie"
+        }
+      ]
+    },
+    {
+      "id": "spoutnik-1",
+      "date": "1957-10-04",
+      "title": "L'URSS place en orbite Spoutnik 1, premier satellite artificiel",
+      "summary": "Le lancement, depuis le cosmodrome de Baïkonour, stupéfie le monde et ouvre l'ère spatiale. Aux États-Unis, le « choc Spoutnik » accélère les investissements scientifiques et aboutit à la création de la NASA.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Spoutnik_1"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traites-de-rome-1957",
+      "title": "Traités de Rome",
+      "summary": "Signés le 25 mars 1957, ils créent la CEE et l'Euratom. Ils entrent en vigueur le 1er janvier 1958 et fondent le marché commun européen.",
+      "adopted_on": "1957-03-25",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité instituant la Communauté économique européenne",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_instituant_la_Communaut%C3%A9_%C3%A9conomique_europ%C3%A9enne"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1957",
+      "label": "Population mondiale",
+      "value": 2.853,
+      "unit": "milliards",
+      "previous": 2.795,
+      "change": 2.05,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "spoutnik-1",
+    "traite-de-rome",
+    "independance-ghana"
+  ]
+}

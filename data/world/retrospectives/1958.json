@@ -1,0 +1,146 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1958,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1958",
+  "moments": [
+    {
+      "id": "explorer-1",
+      "date": "1958-01-31",
+      "title": "Les États-Unis placent en orbite leur premier satellite, Explorer 1",
+      "summary": "Lancé depuis Cap Canaveral, Explorer 1 découvre les ceintures de radiation de Van Allen. Le succès américain répond à Spoutnik, quatre mois après le premier satellite soviétique.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Explorer_1"
+        }
+      ]
+    },
+    {
+      "id": "revolution-irakienne",
+      "date": "1958-07-14",
+      "title": "Un coup d'État militaire renverse la monarchie irakienne",
+      "summary": "Le roi Fayçal II et le régent sont assassinés à Bagdad. Le général Abdel Karim Kassem proclame la République, quitte le pacte de Bagdad et se rapproche, un temps, de l'URSS et de l'Égypte nassérienne.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_irakienne"
+        }
+      ]
+    },
+    {
+      "id": "creation-nasa",
+      "date": "1958-07-29",
+      "title": "Le président Eisenhower promulgue la loi créant la NASA",
+      "summary": "La National Aeronautics and Space Act institue une agence civile chargée du programme spatial américain, en réponse aux succès soviétiques. La NASA succède au NACA et devient l'acteur central de la course à la Lune.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/National_Aeronautics_and_Space_Administration"
+        },
+        {
+          "outlet": "NASA",
+          "language": "en",
+          "url": "https://www.nasa.gov/history/"
+        }
+      ]
+    },
+    {
+      "id": "independance-guinee",
+      "date": "1958-10-02",
+      "title": "La Guinée choisit l'indépendance par référendum",
+      "summary": "Seul territoire d'Afrique occidentale française à rejeter la Communauté proposée par de Gaulle, la Guinée de Sékou Touré proclame son indépendance. Paris rompt immédiatement ses concours, faisant du pays un symbole du refus colonial.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_constitutionnel_fran%C3%A7ais_de_1958_en_Guin%C3%A9e_fran%C3%A7aise"
+        }
+      ]
+    },
+    {
+      "id": "cinquieme-republique",
+      "date": "1958-10-04",
+      "title": "La Constitution de la Ve République entre en vigueur en France",
+      "summary": "Adoptée par référendum le 28 septembre, la nouvelle Constitution, conçue pour Charles de Gaulle au plus fort de la crise algérienne, instaure un régime présidentiel renforcé. De Gaulle est élu président en décembre.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique_(France)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "constitution-ve-republique",
+      "title": "Constitution française du 4 octobre 1958",
+      "summary": "Approuvée par référendum le 28 septembre, elle fonde la Cinquième République, régime semi-présidentiel toujours en vigueur.",
+      "adopted_on": "1958-10-04",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Constitution française du 4 octobre 1958",
+          "url": "https://fr.wikipedia.org/wiki/Constitution_fran%C3%A7aise_du_4_octobre_1958"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1958",
+      "label": "Population mondiale",
+      "value": 2.911,
+      "unit": "milliards",
+      "previous": 2.853,
+      "change": 2.06,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "de-gaulle-revient",
+      "date": "1958-06-01",
+      "kind": "government",
+      "title": "Charles de Gaulle revient au pouvoir en France",
+      "summary": "Investi président du Conseil en pleine crise de mai, il fait adopter une nouvelle Constitution et sera élu président de la République le 21 décembre.",
+      "sources": [
+        {
+          "label": "Wikipédia : Cinquième République (France)",
+          "url": "https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_R%C3%A9publique_(France)"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "revolution-irakienne",
+    "creation-nasa",
+    "cinquieme-republique",
+    "explorer-1"
+  ]
+}

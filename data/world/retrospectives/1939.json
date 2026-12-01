@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1939,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1939",
+  "moments": [
+    {
+      "id": "fin-guerre-espagne",
+      "date": "1939-04-01",
+      "title": "Franco proclame la fin de la guerre d'Espagne",
+      "summary": "Après la chute de Madrid et de Valence, le général Franco annonce la victoire des nationalistes. La dictature qui s'installe durera jusqu'à sa mort en 1975 ; des dizaines de milliers de républicains s'exilent, notamment en France.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Espagne"
+        }
+      ]
+    },
+    {
+      "id": "pacte-germano-sovietique",
+      "date": "1939-08-23",
+      "title": "L'Allemagne et l'URSS signent un pacte de non-agression",
+      "summary": "Le pacte Molotov-Ribbentrop, conclu à Moscou, stupéfie les chancelleries. Un protocole secret partage l'Europe orientale en zones d'influence, préparant l'invasion de la Pologne et l'annexion des pays baltes, de la Bessarabie et de parts de la Finlande et de la Roumanie.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_germano-sovi%C3%A9tique"
+        }
+      ]
+    },
+    {
+      "id": "invasion-pologne",
+      "date": "1939-09-01",
+      "title": "L'Allemagne envahit la Pologne : la guerre éclate en Europe",
+      "summary": "Le 1er septembre, la Wehrmacht attaque la Pologne. Le Royaume-Uni et la France déclarent la guerre à l'Allemagne le 3 septembre. L'URSS envahit l'est du pays le 17 septembre, conformément au protocole secret du pacte germano-soviétique.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Campagne_de_Pologne_(1939)"
+        }
+      ]
+    },
+    {
+      "id": "guerre-dhiver",
+      "date": "1939-11-30",
+      "title": "L'URSS attaque la Finlande : début de la guerre d'Hiver",
+      "summary": "Après le refus d'Helsinki de céder des territoires, l'Armée rouge envahit la Finlande. Malgré une résistance inattendue, le traité de Moscou du 12 mars 1940 impose à la Finlande d'importantes cessions territoriales.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Hiver"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "pacte-germano-sovietique-1939",
+      "title": "Pacte germano-soviétique",
+      "summary": "Le traité de non-agression du 23 août 1939, assorti d'un protocole secret de partage de l'Europe orientale, précède de huit jours l'invasion de la Pologne.",
+      "adopted_on": "1939-08-23",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Pacte germano-soviétique",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_germano-sovi%C3%A9tique"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1939",
+      "label": "Population mondiale",
+      "value": 2.271,
+      "unit": "milliards",
+      "previous": 2.248,
+      "change": 1.0,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "invasion-pologne",
+    "pacte-germano-sovietique",
+    "guerre-dhiver"
+  ]
+}

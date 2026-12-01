@@ -1,0 +1,94 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1929,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1929",
+  "moments": [
+    {
+      "id": "accords-du-latran",
+      "date": "1929-02-11",
+      "title": "Les accords du Latran créent l'État de la Cité du Vatican",
+      "summary": "Le Saint-Siège et l'Italie mussolinienne signent un traité qui met fin à la « question romaine », reconnaît la Cité du Vatican comme État souverain et règle les relations entre l'Église et l'Italie par un concordat.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_du_Latran"
+        }
+      ]
+    },
+    {
+      "id": "krach-de-1929",
+      "date": "1929-10-24",
+      "title": "Le krach de Wall Street ouvre la Grande Dépression",
+      "summary": "Le « jeudi noir » du 24 octobre, puis le « mardi noir » du 29 octobre, voient s'effondrer les cours à la Bourse de New York. La crise financière américaine se transforme en dépression mondiale, avec un chômage de masse et une contraction du commerce.",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Krach_de_1929"
+        }
+      ]
+    },
+    {
+      "id": "collectivisation-sovietique",
+      "date": "1929-11-07",
+      "title": "Staline accélère la collectivisation des campagnes soviétiques",
+      "summary": "Dans la Pravda, Staline annonce le tournant de la « Grande Rupture » : la collectivisation forcée et la « liquidation des koulaks en tant que classe ». La politique provoque réquisitions, déportations et, au début des années 1930, une famine meurtrière, notamment en Ukraine.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Collectivisation_en_Union_sovi%C3%A9tique"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accords-latran-1929",
+      "title": "Accords du Latran",
+      "summary": "Le traité entre le Saint-Siège et l'Italie reconnaît la souveraineté de la Cité du Vatican. Les ratifications sont échangées le 7 juin 1929, date à laquelle l'État vatican entre formellement en vigueur.",
+      "adopted_on": "1929-02-11",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accords du Latran",
+          "url": "https://fr.wikipedia.org/wiki/Accords_du_Latran"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1929",
+      "label": "Population mondiale",
+      "value": 2.052,
+      "unit": "milliards",
+      "previous": 2.033,
+      "change": 0.93,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "krach-de-1929",
+    "collectivisation-sovietique",
+    "accords-du-latran"
+  ]
+}

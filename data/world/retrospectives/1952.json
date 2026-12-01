@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1952,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1952",
+  "moments": [
+    {
+      "id": "elizabeth-ii-reine",
+      "date": "1952-02-06",
+      "title": "Élisabeth II accède au trône britannique",
+      "summary": "À la mort de George VI, sa fille Élisabeth, alors en voyage au Kenya, devient reine du Royaume-Uni et des autres royaumes du Commonwealth. Son règne, le plus long de l'histoire britannique, durera jusqu'en 2022.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_II"
+        }
+      ]
+    },
+    {
+      "id": "revolution-egyptienne",
+      "date": "1952-07-23",
+      "title": "Les Officiers libres renversent la monarchie égyptienne",
+      "summary": "Un coup d'État militaire contraint le roi Farouk à abdiquer. Le mouvement, bientôt dominé par Gamal Abdel Nasser, abolit la monarchie en 1953 et devient une référence du nationalisme arabe et du tiers-monde.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_%C3%A9gyptienne_de_1952"
+        }
+      ]
+    },
+    {
+      "id": "etat-urgence-kenya",
+      "date": "1952-10-20",
+      "title": "Le Kenya britannique proclame l'état d'urgence face aux Mau Mau",
+      "summary": "Les autorités coloniales répondent à l'insurrection kikuyu par l'état d'urgence, des arrestations massives et des camps de détention. La répression, très brutale, précède l'indépendance du pays en 1963.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Mau_Mau"
+        }
+      ]
+    },
+    {
+      "id": "premier-essai-h-americain",
+      "date": "1952-11-01",
+      "title": "Les États-Unis font exploser leur première bombe à hydrogène",
+      "summary": "L'essai Ivy Mike, dans l'atoll d'Eniwetok, démontre la faisabilité d'une arme thermonucléaire, d'une puissance bien supérieure à celle d'Hiroshima. L'URSS suivra en 1953 ; la course aux armements entre dans une nouvelle phase.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ivy_Mike"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1952",
+      "label": "Population mondiale",
+      "value": 2.584,
+      "unit": "milliards",
+      "previous": 2.537,
+      "change": 1.86,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "elizabeth-ii-accede",
+      "date": "1952-02-06",
+      "kind": "government",
+      "title": "Élisabeth II devient reine du Royaume-Uni",
+      "summary": "La mort de George VI ouvre le règne d'Élisabeth II, qui sera couronnée le 2 juin 1953 à Westminster.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élisabeth II",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_II"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "premier-essai-h-americain",
+    "revolution-egyptienne",
+    "elizabeth-ii-reine"
+  ]
+}

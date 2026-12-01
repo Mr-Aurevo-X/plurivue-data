@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1951,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1951",
+  "moments": [
+    {
+      "id": "nationalisation-petrole-iran",
+      "date": "1951-03-15",
+      "title": "L'Iran nationalise l'industrie pétrolière",
+      "summary": "Sous l'impulsion de Mohammad Mossadegh, le Parlement iranien vote la nationalisation de l'Anglo-Iranian Oil Company. La crise avec le Royaume-Uni, puis les États-Unis, conduira au renversement de Mossadegh en 1953.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Nationalisation_de_l'industrie_p%C3%A9troli%C3%A8re_iranienne"
+        }
+      ]
+    },
+    {
+      "id": "traite-de-paris-ceca",
+      "date": "1951-04-18",
+      "title": "Six pays signent le traité instituant la CECA",
+      "summary": "La France, la RFA, l'Italie, la Belgique, les Pays-Bas et le Luxembourg créent la Communauté européenne du charbon et de l'acier, première organisation européenne supranationale. Le traité entre en vigueur en 1952.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Paris_(1951)"
+        }
+      ]
+    },
+    {
+      "id": "pacte-anzus",
+      "date": "1951-09-01",
+      "title": "L'Australie, la Nouvelle-Zélande et les États-Unis signent l'ANZUS",
+      "summary": "Le pacte de sécurité du Pacifique lie les trois pays dans une alliance défensive, alors que se négocie la paix avec le Japon. Il reste un pilier de la stratégie américaine dans le Pacifique.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/ANZUS"
+        }
+      ]
+    },
+    {
+      "id": "traite-san-francisco",
+      "date": "1951-09-08",
+      "title": "Le traité de San Francisco règle la paix avec le Japon",
+      "summary": "Quarante-huit pays signent avec le Japon un traité de paix qui met formellement fin à l'état de guerre, prévoit des réparations limitées et reconnaît la renonciation japonaise à ses anciennes possessions. L'URSS, la Chine et l'Inde n'en sont pas parties.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_San_Francisco"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-paris-ceca-1951",
+      "title": "Traité de Paris instituant la CECA",
+      "summary": "Signé le 18 avril 1951 par six États européens, il crée une haute autorité commune pour le charbon et l'acier et ouvre la voie aux traités de Rome.",
+      "adopted_on": "1951-04-18",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité de Paris (1951)",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Paris_(1951)"
+        }
+      ]
+    },
+    {
+      "id": "traite-san-francisco-1951",
+      "title": "Traité de San Francisco",
+      "summary": "Le traité de paix du 8 septembre 1951 met fin à l'état de guerre avec le Japon et entre en vigueur le 28 avril 1952.",
+      "adopted_on": "1951-09-08",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité de San Francisco",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_San_Francisco"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1951",
+      "label": "Population mondiale",
+      "value": 2.537,
+      "unit": "milliards",
+      "previous": 2.493,
+      "change": 1.76,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "traite-de-paris-ceca",
+    "traite-san-francisco",
+    "nationalisation-petrole-iran"
+  ]
+}

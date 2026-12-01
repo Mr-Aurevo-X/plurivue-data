@@ -1,0 +1,96 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1927,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1927",
+  "moments": [
+    {
+      "id": "purge-shanghai",
+      "date": "1927-04-12",
+      "title": "Tchiang Kaï-chek purge les communistes à Shanghai",
+      "summary": "Le 12 avril, des troupes du Kuomintang et des milices liées aux sociétés secrètes s'en prennent aux organisations communistes et syndicales de Shanghai. La rupture entre le Kuomintang et le Parti communiste chinois ouvre une longue guerre civile.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_Shanghai_(1927)"
+        }
+      ]
+    },
+    {
+      "id": "lindbergh-atlantique",
+      "date": "1927-05-21",
+      "title": "Charles Lindbergh relie New York à Paris en solitaire",
+      "summary": "Après 33 heures de vol, le pilote américain atterrit au Bourget à bord du Spirit of St. Louis, réussissant la première liaison aérienne transatlantique en solitaire et sans escale. L'exploit connaît un retentissement mondial.",
+      "category": "technologie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Charles_Lindbergh"
+        }
+      ]
+    },
+    {
+      "id": "premier-film-parlant",
+      "date": "1927-10-06",
+      "title": "Le Chanteur de jazz inaugure le cinéma parlant",
+      "summary": "La première new-yorkaise du film de Alan Crosland, avec Al Jolson, popularise le procédé Vitaphone. Le succès du « premier film parlant » accélère la fin du cinéma muet à Hollywood.",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Le_Chanteur_de_jazz"
+        }
+      ]
+    },
+    {
+      "id": "trotski-exclu",
+      "date": "1927-11-14",
+      "title": "Trotski est exclu du Parti communiste de l'Union soviétique",
+      "summary": "Après plusieurs années de lutte contre Staline, Léon Trotski et Grigori Zinoviev sont exclus du parti. Trotski sera exilé en 1929 ; l'opposition de gauche est définitivement vaincue.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Trotski"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1927",
+      "label": "Population mondiale",
+      "value": 2.015,
+      "unit": "milliards",
+      "previous": 1.997,
+      "change": 0.9,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "purge-shanghai",
+    "lindbergh-atlantique",
+    "premier-film-parlant"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1948,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1948",
+  "moments": [
+    {
+      "id": "assassinat-gandhi",
+      "date": "1948-01-30",
+      "title": "Mohandas Gandhi est assassiné à New Delhi",
+      "summary": "Le dirigeant de l'indépendance indienne, partisan de la non-violence, est abattu par un nationaliste hindou, Nathuram Godse, alors qu'il se rend à une prière publique. Sa mort émeut le monde entier.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Assassinat_de_Mohandas_Karamchand_Gandhi"
+        }
+      ]
+    },
+    {
+      "id": "coup-de-prague",
+      "date": "1948-02-25",
+      "title": "Les communistes prennent le pouvoir en Tchécoslovaquie",
+      "summary": "Après une crise ministérielle, le président Edvard Beneš accepte un gouvernement dirigé par Klement Gottwald. Le « coup de Prague » achève la soviétisation de l'Europe centrale et émeut profondément les démocraties occidentales.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Coup_de_Prague"
+        }
+      ]
+    },
+    {
+      "id": "independance-israel",
+      "date": "1948-05-14",
+      "title": "David Ben Gourion proclame l'État d'Israël",
+      "summary": "À l'expiration du mandat britannique, l'indépendance est proclamée à Tel Aviv. Les armées de plusieurs États arabes entrent en Palestine dès le lendemain ; la première guerre israélo-arabe s'achève en 1949 par des armistices et un nouvel exode palestinien.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_d'ind%C3%A9pendance_de_l'%C3%89tat_d'Isra%C3%ABl"
+        }
+      ]
+    },
+    {
+      "id": "apartheid-afrique-du-sud",
+      "date": "1948-05-26",
+      "title": "Le Parti national remporte les élections en Afrique du Sud",
+      "summary": "La victoire du Parti national, sur un programme de « développement séparé », inaugure la mise en place systématique de l'apartheid, régime de ségrégation raciale qui durera jusqu'au début des années 1990.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Apartheid"
+        }
+      ]
+    },
+    {
+      "id": "blocus-de-berlin",
+      "date": "1948-06-24",
+      "title": "L'URSS impose le blocus de Berlin-Ouest",
+      "summary": "Moscou coupe les accès terrestres et fluviaux aux secteurs occidentaux de Berlin. Les États-Unis, le Royaume-Uni et la France organisent un pont aérien massif qui ravitaille la ville jusqu'à la levée du blocus, en mai 1949.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Blocus_de_Berlin"
+        }
+      ]
+    },
+    {
+      "id": "declaration-droits-homme",
+      "date": "1948-12-10",
+      "title": "L'ONU adopte la Déclaration universelle des droits de l'homme",
+      "summary": "L'Assemblée générale, réunie à Paris, adopte la résolution 217 A (III). Le texte, non contraignant mais fondateur, énonce des droits civils, politiques, économiques et sociaux universels.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_universelle_des_droits_de_l'homme"
+        },
+        {
+          "outlet": "ONU",
+          "language": "fr",
+          "url": "https://www.un.org/fr/about-us/universal-declaration-of-human-rights"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "dudh-1948",
+      "title": "Déclaration universelle des droits de l'homme",
+      "summary": "Adoptée le 10 décembre 1948 à Paris, la déclaration pose les principes universels des droits de la personne et inspire ensuite les pactes de 1966 et de nombreuses constitutions.",
+      "adopted_on": "1948-12-10",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Déclaration universelle des droits de l'homme",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_universelle_des_droits_de_l'homme"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1948",
+      "label": "Population mondiale",
+      "value": 2.442,
+      "unit": "milliards",
+      "previous": 2.421,
+      "change": 0.85,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "declaration-droits-homme",
+    "independance-israel",
+    "blocus-de-berlin",
+    "assassinat-gandhi"
+  ]
+}

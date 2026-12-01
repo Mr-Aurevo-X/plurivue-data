@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1946,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1946",
+  "moments": [
+    {
+      "id": "premiere-assemblee-onu",
+      "date": "1946-01-10",
+      "title": "L'Assemblée générale de l'ONU tient sa première session",
+      "summary": "Les délégués se réunissent à Londres, au palais de Westminster, pour la première Assemblée générale. Le Conseil de sécurité tient également ses premières séances ; le siège de l'organisation sera ensuite établi à New York.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies"
+        }
+      ]
+    },
+    {
+      "id": "discours-rideau-de-fer",
+      "date": "1946-03-05",
+      "title": "Churchill dénonce un « rideau de fer » en Europe",
+      "summary": "Dans un discours à Fulton, dans le Missouri, l'ancien Premier ministre britannique affirme qu'un rideau de fer est descendu sur l'Europe, de Stettin à Trieste. La formule devient l'un des symboles de la guerre froide naissante.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Rideau_de_fer"
+        }
+      ]
+    },
+    {
+      "id": "independance-philippines",
+      "date": "1946-07-04",
+      "title": "Les Philippines accèdent à l'indépendance",
+      "summary": "Les États-Unis transférent la souveraineté à la République des Philippines, conformément à une loi de 1934. Manille devient l'un des premiers États d'Asie du Sud-Est à sortir de la tutelle coloniale au XXe siècle.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Manille"
+        }
+      ]
+    },
+    {
+      "id": "verdicts-nuremberg",
+      "date": "1946-10-01",
+      "title": "Le tribunal de Nuremberg rend ses verdicts",
+      "summary": "Le Tribunal militaire international condamne à mort douze des principaux responsables nazis, dont certains par contumace, et en acquitte trois. Le jugement fonde une jurisprudence sur les crimes contre la paix, les crimes de guerre et les crimes contre l'humanité.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Nuremberg"
+        }
+      ]
+    },
+    {
+      "id": "debut-guerre-indochine",
+      "date": "1946-12-19",
+      "title": "La guerre d'Indochine éclate à Hanoï",
+      "summary": "Après le bombardement de Haiphong en novembre, les forces du Việt Minh attaquent les garnisons françaises à Hanoï dans la nuit du 19 décembre. Le conflit durera jusqu'à la défaite de Diên Biên Phu et aux accords de Genève, en 1954.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Indochine"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1946",
+      "label": "Population mondiale",
+      "value": 2.402,
+      "unit": "milliards",
+      "previous": 2.385,
+      "change": 0.74,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "referendum-italie-1946",
+      "date": "1946-06-02",
+      "kind": "election",
+      "title": "L'Italie vote la République au référendum",
+      "summary": "Un référendum abolit la monarchie ; Umberto II part en exil. Une Assemblée constituante est élue le même jour, ouvrant la voie à la Constitution de 1948.",
+      "sources": [
+        {
+          "label": "Wikipédia : Naissance de la République italienne",
+          "url": "https://fr.wikipedia.org/wiki/Naissance_de_la_R%C3%A9publique_italienne"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "verdicts-nuremberg",
+    "discours-rideau-de-fer",
+    "debut-guerre-indochine"
+  ]
+}

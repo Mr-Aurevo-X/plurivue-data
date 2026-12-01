@@ -1,0 +1,166 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1964,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1964",
+  "moments": [
+    {
+      "id": "coup-bresil-1964",
+      "date": "1964-03-31",
+      "title": "Un coup d'État militaire renverse le gouvernement brésilien",
+      "summary": "L'armée destitue le président João Goulart, accusé de dérive à gauche. La dictature militaire qui s'installe durera jusqu'en 1985 et servira de modèle à d'autres régimes autoritaires en Amérique du Sud.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1964_au_Br%C3%A9sil"
+        }
+      ]
+    },
+    {
+      "id": "civil-rights-act",
+      "date": "1964-07-02",
+      "title": "Les États-Unis adoptent le Civil Rights Act",
+      "summary": "Le président Johnson promulgue une loi qui interdit la ségrégation dans les lieux publics et les discriminations à l'emploi fondées sur la race, la couleur, la religion, le sexe ou l'origine nationale. C'est une victoire majeure du mouvement des droits civiques.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Civil_Rights_Act_de_1964"
+        }
+      ]
+    },
+    {
+      "id": "resolution-tonkin",
+      "date": "1964-08-07",
+      "title": "Le Congrès américain vote la résolution du golfe du Tonkin",
+      "summary": "Après des incidents navals contestés au large du Nord-Viêt Nam, le Congrès autorise le président à employer la force. La résolution sert de base juridique à l'escalade américaine dans la guerre du Viêt Nam.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9solution_du_golfe_du_Tonkin"
+        }
+      ]
+    },
+    {
+      "id": "chute-khrouchtchev",
+      "date": "1964-10-14",
+      "title": "Khrouchtchev est écarté du pouvoir à Moscou",
+      "summary": "Le comité central destitue Nikita Khrouchtchev, critiqué pour son style et ses échecs, notamment agricoles et cubains. Léonid Brejnev prend la tête du parti, Alexis Kossyguine celle du gouvernement : s'ouvre une longue période de stabilisation conservatrice.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Nikita_Khrouchtchev"
+        }
+      ]
+    },
+    {
+      "id": "bombe-chinoise",
+      "date": "1964-10-16",
+      "title": "La Chine procède à son premier essai nucléaire",
+      "summary": "L'explosion de Lop Nor fait de la République populaire la cinquième puissance nucléaire, après les États-Unis, l'URSS, le Royaume-Uni et la France. Pékin se pose en puissance stratégique autonome, y compris vis-à-vis de Moscou.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/596_(test_nucl%C3%A9aire)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "civil-rights-act-1964",
+      "title": "Civil Rights Act de 1964",
+      "summary": "La loi américaine du 2 juillet 1964 interdit les discriminations raciales dans les lieux publics, l'emploi et les programmes fédéraux, et porte un coup décisif à la ségrégation légale.",
+      "adopted_on": "1964-07-02",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Civil Rights Act de 1964",
+          "url": "https://fr.wikipedia.org/wiki/Civil_Rights_Act_de_1964"
+        }
+      ]
+    },
+    {
+      "id": "resolution-tonkin-1964",
+      "title": "Résolution du golfe du Tonkin",
+      "summary": "Adoptée le 7 août 1964 par le Congrès des États-Unis, elle autorise le président à prendre toutes mesures nécessaires face aux incidents dans le golfe du Tonkin, et légitime l'escalade au Viêt Nam.",
+      "adopted_on": "1964-08-07",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Résolution du golfe du Tonkin",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9solution_du_golfe_du_Tonkin"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1964",
+      "label": "Croissance du PIB mondial",
+      "value": 6.6,
+      "unit": "%",
+      "previous": 5.0,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1964",
+      "label": "Population mondiale",
+      "value": 3.251,
+      "unit": "milliards",
+      "previous": 3.184,
+      "change": 2.11,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "brejnev-au-pouvoir",
+      "date": "1964-10-14",
+      "kind": "government",
+      "title": "Léonid Brejnev succède à Khrouchtchev à la tête de l'URSS",
+      "summary": "Le comité central écarte Khrouchtchev ; Brejnev devient premier secrétaire du PCUS, ouvrant une ère de plus de dix-huit ans à la tête de l'Union soviétique.",
+      "sources": [
+        {
+          "label": "Wikipédia : Léonid Brejnev",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%A9onid_Brejnev"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "civil-rights-act",
+    "resolution-tonkin",
+    "bombe-chinoise",
+    "chute-khrouchtchev"
+  ]
+}

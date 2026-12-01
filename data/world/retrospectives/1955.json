@@ -1,0 +1,139 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1955,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1955",
+  "moments": [
+    {
+      "id": "conference-de-bandung",
+      "date": "1955-04-18",
+      "title": "Vingt-neuf pays d'Asie et d'Afrique se réunissent à Bandung",
+      "summary": "La conférence, coprésidée notamment par Nehru, Soekarno, Nasser et Zhou Enlai, affirme le non-alignement, la décolonisation et la coexistence pacifique. Elle devient une référence du tiers-monde et préfigure le mouvement des non-alignés.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Bandung"
+        }
+      ]
+    },
+    {
+      "id": "rfa-rejoint-otan",
+      "date": "1955-05-09",
+      "title": "La République fédérale d'Allemagne entre dans l'OTAN",
+      "summary": "Quelques jours après l'entrée en vigueur des accords de Paris, qui mettent fin au régime d'occupation, la RFA devient membre de l'Alliance atlantique. L'URSS réagit en créant le pacte de Varsovie.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Paris_(1954)"
+        }
+      ]
+    },
+    {
+      "id": "pacte-de-varsovie",
+      "date": "1955-05-14",
+      "title": "Huit États de l'Est créent le pacte de Varsovie",
+      "summary": "L'URSS et ses alliés européens signent un traité d'amitié, de coopération et d'assistance mutuelle, pendant oriental de l'OTAN. L'alliance servira notamment à justifier les interventions à Budapest en 1956 et à Prague en 1968.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_de_Varsovie"
+        }
+      ]
+    },
+    {
+      "id": "traite-autrichien",
+      "date": "1955-05-15",
+      "title": "Le traité d'État rend à l'Autriche sa pleine souveraineté",
+      "summary": "Les quatre Alliés et l'Autriche signent à Vienne un traité qui met fin à l'occupation. L'Autriche s'engage à la neutralité permanente, proclamée en octobre ; les troupes étrangères quittent le pays.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d'%C3%89tat_autrichien"
+        }
+      ]
+    },
+    {
+      "id": "boycott-montgomery",
+      "date": "1955-12-05",
+      "title": "Le boycott des bus de Montgomery débute après l'arrestation de Rosa Parks",
+      "summary": "Quatre jours après le refus de Rosa Parks de céder son siège, la communauté noire de Montgomery, en Alabama, boycotte les bus ségrégués. Le mouvement, relayé par un jeune pasteur, Martin Luther King, aboutit en 1956 à l'interdiction de la ségrégation dans les bus de la ville.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Boycott_des_bus_de_Montgomery"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "pacte-varsovie-1955",
+      "title": "Pacte de Varsovie",
+      "summary": "Le traité du 14 mai 1955 instaure une alliance militaire entre l'URSS et ses démocraties populaires européennes, en réponse à l'entrée de la RFA dans l'OTAN.",
+      "adopted_on": "1955-05-14",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Pacte de Varsovie",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_de_Varsovie"
+        }
+      ]
+    },
+    {
+      "id": "traite-etat-autrichien-1955",
+      "title": "Traité d'État autrichien",
+      "summary": "Signé le 15 mai 1955, il rétablit un État autrichien indépendant et souverain, moyennant un engagement de neutralité.",
+      "adopted_on": "1955-05-15",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité d'État autrichien",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d'%C3%89tat_autrichien"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1955",
+      "label": "Population mondiale",
+      "value": 2.74,
+      "unit": "milliards",
+      "previous": 2.686,
+      "change": 2.02,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "conference-de-bandung",
+    "pacte-de-varsovie",
+    "boycott-montgomery"
+  ]
+}

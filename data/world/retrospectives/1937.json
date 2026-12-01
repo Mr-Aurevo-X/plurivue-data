@@ -1,0 +1,96 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1937,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1937",
+  "moments": [
+    {
+      "id": "guernica",
+      "date": "1937-04-26",
+      "title": "L'aviation allemande et italienne bombarde Guernica",
+      "summary": "La ville basque de Guernica est dévastée par un bombardement de la Légion Condor et de l'aviation italienne, en soutien aux insurgés franquistes. Le massacre, immortalisé par Picasso, devient le symbole de la terreur aérienne contre les civils.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Guernica"
+        }
+      ]
+    },
+    {
+      "id": "catastrophe-hindenburg",
+      "date": "1937-05-06",
+      "title": "Le dirigeable Hindenburg s'enflamme à Lakehurst",
+      "summary": "À l'atterrissage au New Jersey, le zeppelin allemand LZ 129 Hindenburg est détruit par un incendie qui fait 36 morts. La catastrophe, filmée et commentée en direct, met fin à l'ère des grands dirigeables transatlantiques de passagers.",
+      "category": "catastrophes",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/LZ_129_Hindenburg"
+        }
+      ]
+    },
+    {
+      "id": "pont-marco-polo",
+      "date": "1937-07-07",
+      "title": "L'incident du pont Marco Polo ouvre la guerre sino-japonaise",
+      "summary": "Un accrochage près de Pékin entre troupes japonaises et chinoises dégénère en conflit généralisé. La deuxième guerre sino-japonaise, qui durera jusqu'en 1945, fait des millions de morts et s'intègre ensuite à la Seconde Guerre mondiale.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Incident_du_pont_Marco_Polo"
+        }
+      ]
+    },
+    {
+      "id": "massacre-de-nankin",
+      "date": "1937-12-13",
+      "title": "L'armée japonaise s'empare de Nankin et massacre la population",
+      "summary": "Après la chute de la capitale nationaliste, des troupes japonaises se livrent pendant plusieurs semaines à des massacres, viols et pillages. Le nombre de victimes civiles et de prisonniers tués se compte par dizaines, voire centaines de milliers.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Massacre_de_Nankin"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1937",
+      "label": "Population mondiale",
+      "value": 2.225,
+      "unit": "milliards",
+      "previous": 2.202,
+      "change": 1.04,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "pont-marco-polo",
+    "massacre-de-nankin",
+    "guernica"
+  ]
+}

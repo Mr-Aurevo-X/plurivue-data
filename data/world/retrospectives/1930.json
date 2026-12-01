@@ -1,0 +1,156 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1930,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1930",
+  "moments": [
+    {
+      "id": "decouverte-pluton",
+      "date": "1930-02-18",
+      "title": "Clyde Tombaugh découvre Pluton à l'observatoire Lowell",
+      "summary": "L'astronome américain identifie une nouvelle planète sur des plaques photographiques prises en janvier. Pluton, neuvième planète du système solaire selon les critères de l'époque, sera reclassée comme planète naine en 2006.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pluton_(plan%C3%A8te_naine)"
+        }
+      ]
+    },
+    {
+      "id": "marche-du-sel",
+      "date": "1930-03-12",
+      "title": "Gandhi lance la marche du sel contre le monopole britannique",
+      "summary": "Le 12 mars, Mohandas Gandhi quitte son ashram de Sabarmati pour une marche de plus de 300 kilomètres jusqu'à Dandi, où il ramasse du sel le 6 avril en violation du monopole colonial. La campagne de désobéissance civile mobilise l'Inde entière.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Marche_du_sel"
+        }
+      ]
+    },
+    {
+      "id": "traite-naval-londres",
+      "date": "1930-04-22",
+      "title": "Le traité naval de Londres limite les flottes de guerre",
+      "summary": "Le Royaume-Uni, les États-Unis, le Japon, la France et l'Italie signent un accord qui prolonge le régime de limitation navale ouvert à Washington en 1922, notamment pour les croiseurs, destroyers et sous-marins.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_naval_de_Londres"
+        }
+      ]
+    },
+    {
+      "id": "coupe-monde-1930",
+      "date": "1930-07-13",
+      "title": "L'Uruguay accueille la première Coupe du monde de football",
+      "summary": "Organisée par la FIFA à Montevideo, la première Coupe du monde réunit treize équipes. L'Uruguay, déjà double champion olympique, remporte la finale contre l'Argentine le 30 juillet.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1930"
+        }
+      ]
+    },
+    {
+      "id": "revolution-bresil-1930",
+      "date": "1930-10-24",
+      "title": "Getúlio Vargas prend le pouvoir au Brésil",
+      "summary": "Un mouvement armé renverse le président Washington Luís et empêche l'investiture du président élu. Getúlio Vargas s'installe à la tête du gouvernement provisoire et dominera la vie politique brésilienne pendant quinze ans.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_de_1930"
+        }
+      ]
+    },
+    {
+      "id": "couronnement-haile-selassie",
+      "date": "1930-11-02",
+      "title": "Haïlé Sélassié est couronné empereur d'Éthiopie",
+      "summary": "Ras Tafari Makonnen, régent depuis 1916, est couronné à Addis-Abeba sous le nom de Haïlé Sélassié Ier. Il entreprend de moderniser l'État éthiopien, seul pays africain alors membre de la Société des Nations avec le Liberia.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ha%C3%AFl%C3%A9_S%C3%A9lassi%C3%A9_Ier"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-naval-londres-1930",
+      "title": "Traité naval de Londres",
+      "summary": "L'accord complète le traité de Washington de 1922 en étendant les plafonds de tonnage à d'autres catégories de navires de guerre. Il entre en vigueur en 1931.",
+      "adopted_on": "1930-04-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité naval de Londres",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_naval_de_Londres"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1930",
+      "label": "Population mondiale",
+      "value": 2.072,
+      "unit": "milliards",
+      "previous": 2.052,
+      "change": 0.96,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "vargas-pouvoir",
+      "date": "1930-10-24",
+      "kind": "government",
+      "title": "Getúlio Vargas arrive au pouvoir au Brésil",
+      "summary": "Après la révolution d'octobre, Vargas devient chef du gouvernement provisoire et inaugure une ère qui mènera à l'Estado Novo en 1937.",
+      "sources": [
+        {
+          "label": "Wikipédia : Getúlio Vargas",
+          "url": "https://fr.wikipedia.org/wiki/Get%C3%BAlio_Vargas"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "marche-du-sel",
+    "coupe-monde-1930",
+    "revolution-bresil-1930"
+  ]
+}

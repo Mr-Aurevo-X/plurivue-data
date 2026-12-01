@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1934,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1934",
+  "moments": [
+    {
+      "id": "nuit-longs-couteaux",
+      "date": "1934-06-30",
+      "title": "Hitler élimine la SA lors de la nuit des Longs Couteaux",
+      "summary": "Du 30 juin au 2 juillet, le régime nazi fait assassiner Ernst Röhm et d'autres dirigeants de la SA, ainsi que des opposants conservateurs. L'opération consolide l'alliance avec l'armée et la SS.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Nuit_des_Longs_Couteaux"
+        }
+      ]
+    },
+    {
+      "id": "hitler-fuhrership",
+      "date": "1934-08-02",
+      "title": "À la mort de Hindenburg, Hitler devient chef de l'État",
+      "summary": "Le président Hindenburg meurt le 2 août. Hitler fusionne la présidence et la chancellerie, prend le titre de Führer und Reichskanzler, et fait prêter à l'armée un serment de fidélité personnelle.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Adolf_Hitler"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-alexandre-ier",
+      "date": "1934-10-09",
+      "title": "Le roi Alexandre Ier de Yougoslavie est assassiné à Marseille",
+      "summary": "Alexandre Ier et le ministre français Louis Barthou sont tués par un militant nationaliste macédonien lié aux oustachis croates. L'attentat ébranle la Petite Entente et la sécurité collective en Europe.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Alexandre_Ier_(roi_de_Yougoslavie)"
+        }
+      ]
+    },
+    {
+      "id": "longue-marche",
+      "date": "1934-10-16",
+      "title": "Les communistes chinois entament la Longue Marche",
+      "summary": "Encerclés par les troupes du Kuomintang dans le Jiangxi, les communistes évacuent leur base et commencent une retraite de plus d'un an vers le Shaanxi. La Longue Marche assure la survie du parti et la prééminence de Mao Zedong.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Longue_Marche"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1934",
+      "label": "Population mondiale",
+      "value": 2.157,
+      "unit": "milliards",
+      "previous": 2.135,
+      "change": 1.03,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "hitler-chef-etat",
+      "date": "1934-08-02",
+      "kind": "government",
+      "title": "Hitler concentre tous les pouvoirs en Allemagne",
+      "summary": "Après la mort de Hindenburg, Hitler réunit les fonctions de président et de chancelier et devient le Führer du Reich.",
+      "sources": [
+        {
+          "label": "Wikipédia : Adolf Hitler",
+          "url": "https://fr.wikipedia.org/wiki/Adolf_Hitler"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "nuit-longs-couteaux",
+    "longue-marche",
+    "hitler-fuhrership"
+  ]
+}

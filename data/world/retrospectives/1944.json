@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1944,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1944",
+  "moments": [
+    {
+      "id": "debarquement-normandie",
+      "date": "1944-06-06",
+      "title": "Le débarquement de Normandie ouvre le second front à l'ouest",
+      "summary": "Le jour J, des troupes américaines, britanniques, canadiennes et d'autres alliés prennent pied en Normandie. L'opération Overlord, la plus grande opération amphibie de l'histoire, amorce la libération de l'Europe de l'Ouest.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie"
+        }
+      ]
+    },
+    {
+      "id": "bretton-woods",
+      "date": "1944-07-22",
+      "title": "Les accords de Bretton Woods fondent le système monétaire d'après-guerre",
+      "summary": "Quarante-quatre pays alliés adoptent, au terme de trois semaines de négociations dans le New Hampshire, un régime de changes stables adossé au dollar et créent le Fonds monétaire international et la Banque internationale pour la reconstruction et le développement.",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Bretton_Woods"
+        }
+      ]
+    },
+    {
+      "id": "insurrection-de-varsovie",
+      "date": "1944-08-01",
+      "title": "Varsovie se soulève contre l'occupation allemande",
+      "summary": "L'Armia Krajowa lance une insurrection pour libérer la capitale avant l'arrivée de l'Armée rouge, restée sur la rive droite de la Vistule. Après 63 jours de combats, le soulèvement est écrasé et la ville presque entièrement détruite.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Insurrection_de_Varsovie"
+        }
+      ]
+    },
+    {
+      "id": "liberation-de-paris",
+      "date": "1944-08-25",
+      "title": "Paris est libérée",
+      "summary": "Après un soulèvement des résistants parisiens, la 2e division blindée du général Leclerc et la 4e division d'infanterie américaine entrent dans la capitale. Le général von Choltitz capitule ; de Gaulle prononce le soir même un discours à l'Hôtel de Ville.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris"
+        }
+      ]
+    },
+    {
+      "id": "bataille-des-ardennes",
+      "date": "1944-12-16",
+      "title": "L'Allemagne lance une dernière offensive dans les Ardennes",
+      "summary": "Surprise, l'armée américaine recule d'abord face à la contre-attaque allemande. La bataille, la plus meurtrière pour les États-Unis sur le front occidental, s'achève en janvier 1945 par un échec allemand et l'épuisement de ses réserves.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_des_Ardennes"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accords-bretton-woods-1944",
+      "title": "Accords de Bretton Woods",
+      "summary": "Signés le 22 juillet 1944, ils instituent un système de parités fixes, le FMI et la Banque mondiale, qui encadreront l'économie internationale jusqu'au début des années 1970.",
+      "adopted_on": "1944-07-22",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accords de Bretton Woods",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Bretton_Woods"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1944",
+      "label": "Population mondiale",
+      "value": 2.367,
+      "unit": "milliards",
+      "previous": 2.349,
+      "change": 0.76,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "debarquement-normandie",
+    "bretton-woods",
+    "insurrection-de-varsovie"
+  ]
+}

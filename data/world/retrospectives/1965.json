@@ -1,0 +1,155 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1965,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1965",
+  "moments": [
+    {
+      "id": "troupes-us-vietnam",
+      "date": "1965-03-08",
+      "title": "Les premiers contingents de combat américains débarquent au Viêt Nam",
+      "summary": "Des Marines prennent pied à Đà Nẵng, alors que l'opération Rolling Thunder a déjà commencé à bombarder le Nord. L'engagement terrestre américain s'accroît rapidement et internationalise davantage la guerre.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Vi%C3%AAt_Nam"
+        }
+      ]
+    },
+    {
+      "id": "guerre-indo-pakistanaise",
+      "date": "1965-08-05",
+      "title": "Une deuxième guerre oppose l'Inde et le Pakistan",
+      "summary": "Des infiltrations dans le Cachemire dégénèrent en conflit ouvert, avec des combats de chars dans le Pendjab. Un cessez-le-feu intervient en septembre, sous l'égide de l'ONU, est suivi de l'accord de Tachkent en 1966.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_guerre_indo-pakistanaise"
+        }
+      ]
+    },
+    {
+      "id": "voting-rights-act",
+      "date": "1965-08-06",
+      "title": "Le Voting Rights Act garantit le droit de vote des Noirs américains",
+      "summary": "Promulguée par Lyndon Johnson après les marches de Selma, la loi fédérale interdit les discriminations électorales, notamment les tests d'alphabétisation, et place certains États sous surveillance fédérale.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Voting_Rights_Act_de_1965"
+        }
+      ]
+    },
+    {
+      "id": "independance-singapour",
+      "date": "1965-08-09",
+      "title": "Singapour est séparé de la Malaisie et devient indépendant",
+      "summary": "Après deux années au sein de la fédération, Singapour en est exclu et proclame la République. Sous la direction de Lee Kuan Yew, la cité-État s'engage dans une trajectoire de développement accéléré.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ind%C3%A9pendance_de_Singapour"
+        }
+      ]
+    },
+    {
+      "id": "mouvement-30-septembre",
+      "date": "1965-09-30",
+      "title": "Un coup manqué en Indonésie débouche sur des massacres de masse",
+      "summary": "Après une tentative de putsch attribuée à un mouvement du 30 septembre, le général Soeharto prend le dessus. Des tueries anti-communistes font, dans les mois qui suivent, des centaines de milliers de morts et ouvrent la voie au « Nouvel Ordre ».",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mouvement_du_30_septembre_1965_en_Indon%C3%A9sie"
+        }
+      ]
+    },
+    {
+      "id": "udi-rhodesie",
+      "date": "1965-11-11",
+      "title": "La Rhodésie du Sud proclame unilatéralement son indépendance",
+      "summary": "Le gouvernement blanc d'Ian Smith rompt avec Londres pour préserver la domination de la minorité européenne. L'ONU décrète des sanctions ; le régime reste isolé jusqu'aux accords qui mèneront, en 1980, à l'indépendance du Zimbabwe.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_unilat%C3%A9rale_d'ind%C3%A9pendance_de_la_Rhod%C3%A9sie"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "voting-rights-act-1965",
+      "title": "Voting Rights Act de 1965",
+      "summary": "La loi américaine du 6 août 1965 vise à faire appliquer le 15e amendement en interdisant les dispositifs qui privaient de facto les Afro-Américains du droit de vote.",
+      "adopted_on": "1965-08-06",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Voting Rights Act de 1965",
+          "url": "https://fr.wikipedia.org/wiki/Voting_Rights_Act_de_1965"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1965",
+      "label": "Croissance du PIB mondial",
+      "value": 5.6,
+      "unit": "%",
+      "previous": 6.6,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1965",
+      "label": "Population mondiale",
+      "value": 3.319,
+      "unit": "milliards",
+      "previous": 3.251,
+      "change": 2.08,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "troupes-us-vietnam",
+    "mouvement-30-septembre",
+    "voting-rights-act",
+    "udi-rhodesie"
+  ]
+}

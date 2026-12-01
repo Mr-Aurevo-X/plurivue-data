@@ -1,0 +1,148 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1953,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1953",
+  "moments": [
+    {
+      "id": "mort-de-staline",
+      "date": "1953-03-05",
+      "title": "Joseph Staline meurt à Moscou",
+      "summary": "Le dirigeant soviétique, au pouvoir depuis les années 1920, meurt après une attaque cérébrale. Sa disparition ouvre une lutte de succession dont Nikita Khrouchtchev sortira vainqueur, et permet une première détente intérieure après la terreur stalinienne.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Joseph_Staline"
+        }
+      ]
+    },
+    {
+      "id": "structure-adn",
+      "date": "1953-04-25",
+      "title": "Watson et Crick publient la structure en double hélice de l'ADN",
+      "summary": "Dans la revue Nature, James Watson et Francis Crick proposent le modèle de la double hélice, en s'appuyant notamment sur les clichés de diffraction des rayons X de Rosalind Franklin et Maurice Wilkins. La découverte révolutionne la biologie.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/ADN"
+        },
+        {
+          "outlet": "Nature",
+          "language": "en",
+          "url": "https://www.nature.com/articles/171737a0"
+        }
+      ]
+    },
+    {
+      "id": "everest-vaincu",
+      "date": "1953-05-29",
+      "title": "Hillary et Tensing atteignent le sommet de l'Everest",
+      "summary": "L'alpiniste néo-zélandais Edmund Hillary et le sherpa népalais Tensing Norgay sont les premiers à avoir atteint, de façon attestée, le toit du monde. L'annonce parvient à Londres le jour du couronnement d'Élisabeth II.",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_britannique_%C3%A0_l'Everest_de_1953"
+        }
+      ]
+    },
+    {
+      "id": "soulevement-rda",
+      "date": "1953-06-17",
+      "title": "Un soulèvement ouvrier éclate en Allemagne de l'Est",
+      "summary": "Parti de manifestations contre l'augmentation des normes de production, le mouvement s'étend à de nombreuses villes. Il est écrasé par les tanks soviétiques ; le 17 juin devient, à l'Ouest, une journée commémorative.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Insurrection_de_juin_1953_en_Allemagne_de_l'Est"
+        }
+      ]
+    },
+    {
+      "id": "armistice-coree",
+      "date": "1953-07-27",
+      "title": "Un armistice met fin aux combats en Corée",
+      "summary": "Signé à Panmunjom, l'accord cesse les hostilités et fixe une zone démilitarisée près du 38e parallèle. Aucun traité de paix n'a été conclu depuis ; la péninsule reste divisée.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Armistice_de_Panmunjeom"
+        }
+      ]
+    },
+    {
+      "id": "operation-ajax",
+      "date": "1953-08-19",
+      "title": "Un coup d'État renverse Mossadegh en Iran",
+      "summary": "Avec l'appui des services britanniques et de la CIA, des militaires et des milices destituent le Premier ministre Mohammad Mossadegh. Le shah Mohammad Reza Pahlavi consolide son pouvoir ; la crise pétrolière de 1951 s'achève au profit d'un consortium occidental.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Ajax"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1953",
+      "label": "Population mondiale",
+      "value": 2.634,
+      "unit": "milliards",
+      "previous": 2.584,
+      "change": 1.94,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "successeurs-staline",
+      "date": "1953-03-05",
+      "kind": "government",
+      "title": "La mort de Staline ouvre la succession soviétique",
+      "summary": "Georgi Malenkov, Lavrenti Beria puis Nikita Khrouchtchev se disputent le pouvoir ; Beria est arrêté en juin et exécuté, Khrouchtchev s'impose progressivement à la tête du parti.",
+      "sources": [
+        {
+          "label": "Wikipédia : Joseph Staline",
+          "url": "https://fr.wikipedia.org/wiki/Joseph_Staline"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "mort-de-staline",
+    "armistice-coree",
+    "structure-adn",
+    "operation-ajax"
+  ]
+}

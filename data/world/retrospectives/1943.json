@@ -1,0 +1,112 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1943,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1943",
+  "moments": [
+    {
+      "id": "capitulation-stalingrad",
+      "date": "1943-02-02",
+      "title": "La 6e armée allemande capitule à Stalingrad",
+      "summary": "Après des mois d'encerclement, le feld-maréchal Paulus se rend. La défaite allemande, qui fait des centaines de milliers de morts et de prisonniers, marque le tournant de la guerre à l'Est.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Stalingrad"
+        }
+      ]
+    },
+    {
+      "id": "soulevement-ghetto-varsovie",
+      "date": "1943-04-19",
+      "title": "Le ghetto de Varsovie se soulève contre la déportation",
+      "summary": "Alors que les SS entreprennent de vider le ghetto, des organisations juives armées, mal équipées, résistent pendant plusieurs semaines. Le soulèvement est écrasé en mai ; les survivants sont déportés, principalement vers Treblinka et Majdanek.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Soul%C3%A8vement_du_ghetto_de_Varsovie"
+        }
+      ]
+    },
+    {
+      "id": "debarquement-sicile",
+      "date": "1943-07-10",
+      "title": "Les Alliés débarquent en Sicile",
+      "summary": "L'opération Husky ouvre un front en Europe du Sud. Mussolini est destitué le 25 juillet ; l'Italie signe un armistice le 3 septembre, rendu public le 8, avant que l'Allemagne n'occupe le nord et le centre du pays.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Sicile"
+        }
+      ]
+    },
+    {
+      "id": "armistice-italien",
+      "date": "1943-09-08",
+      "title": "L'armistice italien est annoncé, l'Allemagne occupe la péninsule",
+      "summary": "L'annonce de la capitulation italienne déclenche l'opération Achse : la Wehrmacht désarme l'armée italienne, libère Mussolini et installe la République sociale italienne. Le roi et le gouvernement Badoglio se réfugient dans le sud, aux côtés des Alliés.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Armistice_de_Cassibile"
+        }
+      ]
+    },
+    {
+      "id": "conference-de-teheran",
+      "date": "1943-11-28",
+      "title": "Roosevelt, Churchill et Staline se réunissent à Téhéran",
+      "summary": "La première conférence des « Trois Grands » fixe notamment le principe d'un débarquement en France pour 1944 et discute de l'après-guerre, y compris des frontières de la Pologne et de l'entrée en guerre soviétique contre le Japon.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_T%C3%A9h%C3%A9ran"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1943",
+      "label": "Population mondiale",
+      "value": 2.349,
+      "unit": "milliards",
+      "previous": 2.331,
+      "change": 0.77,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "capitulation-stalingrad",
+    "soulevement-ghetto-varsovie",
+    "armistice-italien"
+  ]
+}

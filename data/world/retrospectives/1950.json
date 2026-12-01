@@ -1,0 +1,96 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1950,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1950",
+  "moments": [
+    {
+      "id": "declaration-schuman",
+      "date": "1950-05-09",
+      "title": "Robert Schuman propose une communauté du charbon et de l'acier",
+      "summary": "Le ministre français des Affaires étrangères invite l'Allemagne et les autres pays européens à placer sous une haute autorité commune leurs productions de charbon et d'acier. La déclaration, inspirée par Jean Monnet, est considérée comme l'acte de naissance de la construction européenne.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_Schuman"
+        }
+      ]
+    },
+    {
+      "id": "debut-guerre-coree",
+      "date": "1950-06-25",
+      "title": "La Corée du Nord envahit la Corée du Sud",
+      "summary": "Les troupes de Kim Il-sung franchissent le 38e parallèle. Le Conseil de sécurité de l'ONU, en l'absence de l'URSS, autorise une intervention sous commandement américain. La Chine populaire entre en guerre à l'automne ; le conflit durera jusqu'à l'armistice de 1953.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cor%C3%A9e"
+        }
+      ]
+    },
+    {
+      "id": "invasion-du-tibet",
+      "date": "1950-10-07",
+      "title": "L'armée chinoise entre au Tibet",
+      "summary": "L'Armée populaire de libération franchit le haut Yangtsé et attaque Chamdo. L'accord en dix-sept points de 1951 place le Tibet sous la souveraineté de Pékin, tout en promettant une autonomie qui sera ensuite remise en cause.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Intervention_militaire_chinoise_au_Tibet_(1950-1951)"
+        }
+      ]
+    },
+    {
+      "id": "entree-chine-coree",
+      "date": "1950-10-19",
+      "title": "La Chine populaire envoie des « volontaires » en Corée",
+      "summary": "Après que les forces de l'ONU ont franchi le 38e parallèle et approché le Yalu, des unités chinoises passent la frontière. Leur intervention sauve le régime nord-coréen et refoule les troupes onusiennes vers le sud.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cor%C3%A9e"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1950",
+      "label": "Population mondiale",
+      "value": 2.493,
+      "unit": "milliards",
+      "previous": 2.468,
+      "change": 1.02,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "debut-guerre-coree",
+    "declaration-schuman",
+    "entree-chine-coree"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1931,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1931",
+  "moments": [
+    {
+      "id": "seconde-republique-espagne",
+      "date": "1931-04-14",
+      "title": "La Seconde République est proclamée en Espagne",
+      "summary": "Après la victoire des républicains aux élections municipales, le roi Alphonse XIII quitte le pays et la République est proclamée à Madrid. La nouvelle Constitution de décembre instaure un régime parlementaire, laïc et réformateur.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Seconde_R%C3%A9publique_(Espagne)"
+        }
+      ]
+    },
+    {
+      "id": "empire-state-building",
+      "date": "1931-05-01",
+      "title": "L'Empire State Building est inauguré à New York",
+      "summary": "Le gratte-ciel de 102 étages, alors le plus haut du monde, est inauguré en pleine dépression. Il devient un symbole de Manhattan, même si une partie de ses bureaux reste longtemps vacante.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Empire_State_Building"
+        }
+      ]
+    },
+    {
+      "id": "incident-de-mukden",
+      "date": "1931-09-18",
+      "title": "L'incident de Mukden ouvre l'invasion de la Mandchourie",
+      "summary": "Un attentat ferroviaire, organisé par des officiers japonais près de Mukden (Shenyang), sert de prétexte à l'armée du Kwantung pour occuper la Mandchourie. Le Japon y installe ensuite l'État satellite du Mandchoukouo, malgré les condamnations de la Société des Nations.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Incident_de_Mukden"
+        }
+      ]
+    },
+    {
+      "id": "livre-quitte-or",
+      "date": "1931-09-21",
+      "title": "Le Royaume-Uni abandonne l'étalon-or",
+      "summary": "Sous la pression d'une crise de change et budgétaire, le gouvernement britannique suspend la convertibilité-or de la livre sterling. La décision accélère l'éclatement du système monétaire international hérité du XIXe siècle.",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89talon-or"
+        }
+      ]
+    },
+    {
+      "id": "statut-westminster",
+      "date": "1931-12-11",
+      "title": "Le Statut de Westminster confirme l'autonomie des dominions",
+      "summary": "Le Parlement britannique adopte une loi qui reconnaît la souveraineté législative des dominions (Canada, Australie, Nouvelle-Zélande, Afrique du Sud, État libre d'Irlande et Terre-Neuve) et fonde la Commonwealth sur l'égalité des statuts.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Statut_de_Westminster_de_1931"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "statut-westminster-1931",
+      "title": "Statut de Westminster de 1931",
+      "summary": "La loi britannique établit que le Parlement de Londres ne légifère plus pour un dominion sans son consentement et que les dominions peuvent abroger les lois impériales qui leur sont applicables.",
+      "adopted_on": "1931-12-11",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Statut de Westminster de 1931",
+          "url": "https://fr.wikipedia.org/wiki/Statut_de_Westminster_de_1931"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1931",
+      "label": "Population mondiale",
+      "value": 2.092,
+      "unit": "milliards",
+      "previous": 2.072,
+      "change": 0.98,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "incident-de-mukden",
+    "statut-westminster",
+    "seconde-republique-espagne"
+  ]
+}

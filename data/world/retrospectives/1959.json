@@ -1,0 +1,124 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1959,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1959",
+  "moments": [
+    {
+      "id": "victoire-revolution-cubaine",
+      "date": "1959-01-01",
+      "title": "La révolution cubaine chasse le dictateur Batista",
+      "summary": "Fulgencio Batista fuit l'île dans la nuit du 31 décembre au 1er janvier. Les troupes de Fidel Castro entrent dans La Havane le 8 janvier. Le nouveau régime, d'abord nationaliste, se rapproche ensuite de l'URSS et devient un acteur central de la guerre froide dans les Amériques.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_cubaine"
+        }
+      ]
+    },
+    {
+      "id": "soulevement-tibet-1959",
+      "date": "1959-03-10",
+      "title": "Un soulèvement éclate à Lhassa ; le dalaï-lama s'exile",
+      "summary": "La révolte contre la présence chinoise est écrasée. Le 14e dalaï-lama gagne l'Inde, où il installe un gouvernement tibétain en exil. Pékin durcit le contrôle sur le Tibet.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Soul%C3%A8vement_tib%C3%A9tain_de_1959"
+        }
+      ]
+    },
+    {
+      "id": "luna-2",
+      "date": "1959-09-13",
+      "title": "La sonde soviétique Luna 2 atteint la Lune",
+      "summary": "Premier objet humain à toucher un autre corps céleste, Luna 2 s'écrase sur la surface lunaire. En octobre, Luna 3 transmet les premières photographies de la face cachée de la Lune.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Luna_2"
+        }
+      ]
+    },
+    {
+      "id": "traite-antarctique",
+      "date": "1959-12-01",
+      "title": "Douze pays signent le traité sur l'Antarctique",
+      "summary": "Négocié après l'Année géophysique internationale, le traité gèle les revendications territoriales, interdit les activités militaires et réserve le continent à la recherche scientifique. Il entre en vigueur en 1961 et reste le cadre de la gouvernance antarctique.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l'Antarctique"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-antarctique-1959",
+      "title": "Traité sur l'Antarctique",
+      "summary": "Signé le 1er décembre 1959 à Washington par les douze pays actifs sur le continent, il démilitarise l'Antarctique et en fait une zone de coopération scientifique. Il entre en vigueur le 23 juin 1961.",
+      "adopted_on": "1959-12-01",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité sur l'Antarctique",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l'Antarctique"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1959",
+      "label": "Population mondiale",
+      "value": 2.966,
+      "unit": "milliards",
+      "previous": 2.911,
+      "change": 1.88,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "castro-havane",
+      "date": "1959-01-08",
+      "kind": "government",
+      "title": "Fidel Castro entre dans La Havane",
+      "summary": "Le chef de la révolution cubaine est accueilli en libérateur ; il devient Premier ministre en février et dominera la vie politique de l'île pendant près d'un demi-siècle.",
+      "sources": [
+        {
+          "label": "Wikipédia : Fidel Castro",
+          "url": "https://fr.wikipedia.org/wiki/Fidel_Castro"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "victoire-revolution-cubaine",
+    "traite-antarctique",
+    "luna-2"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1932,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1932",
+  "moments": [
+    {
+      "id": "decouverte-neutron",
+      "date": "1932-02-27",
+      "title": "James Chadwick annonce la découverte du neutron",
+      "summary": "Le physicien britannique publie dans Nature les résultats qui établissent l'existence du neutron, particule électriquement neutre du noyau atomique. La découverte ouvre la voie à la physique nucléaire et, plus tard, à la fission.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/James_Chadwick"
+        }
+      ]
+    },
+    {
+      "id": "guerre-du-chaco",
+      "date": "1932-06-15",
+      "title": "La guerre du Chaco éclate entre la Bolivie et le Paraguay",
+      "summary": "Un conflit de frontière dans le Gran Chaco, longtemps latent, dégénère en guerre ouverte. Le conflit, l'un des plus meurtriers d'Amérique du Sud au XXe siècle, ne s'achève qu'en 1935 par un cessez-le-feu, puis un traité en 1938.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Chaco"
+        }
+      ]
+    },
+    {
+      "id": "proclamation-arabie-saoudite",
+      "date": "1932-09-23",
+      "title": "Ibn Saoud proclame le royaume d'Arabie saoudite",
+      "summary": "Abdelaziz Ibn Saoud unifie le Najd et le Hedjaz en un seul royaume qui prend le nom d'Arabie saoudite. L'État contrôle les villes saintes de l'islam et, dans les décennies suivantes, d'immenses ressources pétrolières.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Unification_de_l'Arabie_saoudite"
+        }
+      ]
+    },
+    {
+      "id": "roosevelt-elu",
+      "date": "1932-11-08",
+      "title": "Franklin D. Roosevelt est élu président des États-Unis",
+      "summary": "En pleine Grande Dépression, le démocrate Franklin Delano Roosevelt l'emporte largement sur le président sortant Herbert Hoover. Il promet un « New Deal » pour redresser l'économie américaine.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1932"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population-mondiale-1932",
+      "label": "Population mondiale",
+      "value": 2.113,
+      "unit": "milliards",
+      "previous": 2.092,
+      "change": 1.01,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [
+    {
+      "id": "election-fdr-1932",
+      "date": "1932-11-08",
+      "kind": "election",
+      "title": "Franklin D. Roosevelt élu président des États-Unis",
+      "summary": "Le gouverneur de New York remporte une victoire écrasante et s'apprête à lancer, dès 1933, les premières mesures du New Deal.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1932",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1932"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "roosevelt-elu",
+    "proclamation-arabie-saoudite",
+    "decouverte-neutron"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1954,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1954",
+  "moments": [
+    {
+      "id": "dien-bien-phu",
+      "date": "1954-05-07",
+      "title": "Le camp retranché français de Diên Biên Phu tombe",
+      "summary": "Après 56 jours de siège, les troupes du Việt Minh du général Giáp s'emparent de la base française dans les hautes terres du Tonkin. La défaite précipite la fin de la présence coloniale française en Indochine.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_de_Di%C3%AAn_Bi%C3%AAn_Phu"
+        }
+      ]
+    },
+    {
+      "id": "brown-v-board",
+      "date": "1954-05-17",
+      "title": "La Cour suprême des États-Unis juge la ségrégation scolaire inconstitutionnelle",
+      "summary": "Dans l'arrêt Brown v. Board of Education, les juges déclarent à l'unanimité que la ségrégation dans les écoles publiques viole le 14e amendement. La décision porte un coup décisif à la doctrine « séparés mais égaux » et relance le mouvement des droits civiques.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Brown_v._Board_of_Education"
+        }
+      ]
+    },
+    {
+      "id": "accords-de-geneve-1954",
+      "date": "1954-07-21",
+      "title": "Les accords de Genève mettent fin à la guerre d'Indochine",
+      "summary": "La France, le Việt Minh et les autres parties conviennent du cessez-le-feu, du retrait français et du partage provisoire du Viêt Nam au 17e parallèle, en attendant des élections. Celles-ci n'auront pas lieu ; deux États rivaux se figent de part et d'autre de la ligne.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Gen%C3%A8ve"
+        }
+      ]
+    },
+    {
+      "id": "toussaint-rouge",
+      "date": "1954-11-01",
+      "title": "Une série d'attentats ouvre la guerre d'Algérie",
+      "summary": "Dans la nuit de la Toussaint, le Front de libération nationale commet des attentats en plusieurs points d'Algérie. Le conflit, d'une extrême violence, s'achèvera en 1962 par les accords d'Évian et l'indépendance algérienne.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Toussaint_rouge"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "accords-geneve-1954",
+      "title": "Accords de Genève sur l'Indochine",
+      "summary": "Conclusions de la conférence du 21 juillet 1954, ils prévoient le cessez-le-feu, le retrait des forces françaises et le regroupement provisoire des troupes de part et d'autre du 17e parallèle.",
+      "adopted_on": "1954-07-21",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accords de Genève",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Gen%C3%A8ve"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1954",
+      "label": "Population mondiale",
+      "value": 2.686,
+      "unit": "milliards",
+      "previous": 2.634,
+      "change": 1.97,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "dien-bien-phu",
+    "accords-de-geneve-1954",
+    "toussaint-rouge",
+    "brown-v-board"
+  ]
+}

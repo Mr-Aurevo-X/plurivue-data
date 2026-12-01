@@ -1,0 +1,140 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1947,
+  "generated_at": "2026-12-01T12:22:34+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1947",
+  "moments": [
+    {
+      "id": "doctrine-truman",
+      "date": "1947-03-12",
+      "title": "Truman promet d'aider les pays menacés par le communisme",
+      "summary": "Devant le Congrès, le président américain demande une aide à la Grèce et à la Turquie et formule une doctrine de containment : les États-Unis s'engagent à soutenir les peuples qui résistent à des « tentatives d'asservissement ».",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Doctrine_Truman"
+        }
+      ]
+    },
+    {
+      "id": "plan-marshall",
+      "date": "1947-06-05",
+      "title": "Le secrétaire d'État Marshall propose un plan d'aide à l'Europe",
+      "summary": "Dans un discours à Harvard, George C. Marshall appelle à une aide américaine pour la reconstruction européenne. Le plan, accepté par l'Europe de l'Ouest et refusé par Moscou pour l'Est, sera lancé en 1948 via l'OECE.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Plan_Marshall"
+        }
+      ]
+    },
+    {
+      "id": "independance-inde-pakistan",
+      "date": "1947-08-15",
+      "title": "L'Inde et le Pakistan accèdent à l'indépendance",
+      "summary": "Le 14 août à Karachi et le 15 août à Delhi, le Raj britannique prend fin. La Partition, accompagnée de violences massives et de l'exode de millions de personnes, donne naissance à deux États ; le Cachemire devient aussitôt un sujet de conflit.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes"
+        }
+      ]
+    },
+    {
+      "id": "accord-gatt",
+      "date": "1947-10-30",
+      "title": "Vingt-trois pays signent l'accord général sur les tarifs (GATT)",
+      "summary": "Négocié à Genève, le GATT vise à réduire les droits de douane et les barrières commerciales. Il restera, jusqu'à la création de l'OMC en 1995, le cadre principal du commerce mondial.",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accord_g%C3%A9n%C3%A9ral_sur_les_tarifs_douaniers_et_le_commerce"
+        }
+      ]
+    },
+    {
+      "id": "plan-partage-palestine",
+      "date": "1947-11-29",
+      "title": "L'ONU vote le plan de partage de la Palestine",
+      "summary": "L'Assemblée générale adopte la résolution 181, qui prévoit un État juif, un État arabe et un régime international pour Jérusalem. Les dirigeants sionistes acceptent le plan ; les États arabes et le haut comité arabe le rejettent.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Plan_de_partage_de_la_Palestine"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "gatt-1947",
+      "title": "Accord général sur les tarifs douaniers et le commerce (GATT)",
+      "summary": "Signé le 30 octobre 1947 par 23 pays, l'accord provisoire devient le pilier des négociations commerciales multilatérales jusqu'à la création de l'Organisation mondiale du commerce.",
+      "adopted_on": "1947-10-30",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Accord général sur les tarifs douaniers et le commerce",
+          "url": "https://fr.wikipedia.org/wiki/Accord_g%C3%A9n%C3%A9ral_sur_les_tarifs_douaniers_et_le_commerce"
+        }
+      ]
+    },
+    {
+      "id": "resolution-181",
+      "title": "Résolution 181 de l'Assemblée générale des Nations unies",
+      "summary": "Adoptée le 29 novembre 1947, elle recommande le partage de la Palestine mandataire en deux États, avec Jérusalem sous administration internationale.",
+      "adopted_on": "1947-11-29",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Plan de partage de la Palestine",
+          "url": "https://fr.wikipedia.org/wiki/Plan_de_partage_de_la_Palestine"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population-mondiale-1947",
+      "label": "Population mondiale",
+      "value": 2.421,
+      "unit": "milliards",
+      "previous": 2.402,
+      "change": 0.79,
+      "change_kind": "percent",
+      "source": "Our World in Data, Population (HYDE 2023, Gapminder 2022 et ONU, World Population Prospects 2024)",
+      "source_url": "https://ourworldindata.org/grapher/population"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "independance-inde-pakistan",
+    "plan-partage-palestine",
+    "doctrine-truman",
+    "plan-marshall"
+  ]
+}
