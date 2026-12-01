@@ -403,6 +403,36 @@
       "outlet": "Eurostat",
       "language": "fr",
       "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+      "id": "vvsg",
+      "outlet": "VVSG",
+      "language": "nl",
+      "url": "https://www.vvsg.be/"
+    },
+    {
+      "id": "sudinfo",
+      "outlet": "Sudinfo",
+      "language": "fr",
+      "url": "https://www.sudinfo.be/"
+    },
+    {
+      "id": "antwerpen",
+      "outlet": "Ville d'Anvers (communiqué)",
+      "language": "nl",
+      "url": "https://pers.antwerpen.be/"
+    },
+    {
+      "id": "medienrat",
+      "outlet": "Medienrat de la Communauté germanophone",
+      "language": "de",
+      "url": "https://www.medienrat.be/"
+    },
+    {
+      "id": "lecho",
+      "outlet": "L'Echo",
+      "language": "fr",
+      "url": "https://www.lecho.be/"
     }
   ],
   "stories": [
@@ -629,7 +659,7 @@
       "region": "germanophone",
       "importance": "standard",
       "title": "Communauté germanophone : Vivant réclame un plafond contraignant pour la dette",
-      "summary": "Le groupe Vivant au Parlement de la Communauté germanophone demande un plafond d'endettement contraignant. Il s'appuie sur une projection de la Cour des comptes selon laquelle la dette atteindrait 1,772 milliard d'euros en 2030, et les charges d'intérêts annuelles passeraient de 38,9 à 58,9 millions d'euros sur la même période.",
+      "summary": "Le groupe Vivant au Parlement de la Communauté germanophone demande un plafond d'endettement contraignant. Il s'appuie sur une projection de la Cour des comptes selon laquelle la dette atteindrait 1,772 milliard d'euros en 2030, et les charges d'intérêts annuelles passeraient de 38,9 à 58,9 millions d'euros sur la même période. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Un parti d'opposition de la Communauté germanophone veut limiter la dette par une règle. Il cite des prévisions de la Cour des comptes.",
       "why": "La dette de la Communauté germanophone pèse sur ses budgets d'enseignement et de soins.",
       "tags": [
@@ -1065,7 +1095,7 @@
       "region": "communaute-francaise",
       "importance": "standard",
       "title": "Fédération Wallonie-Bruxelles : environ 1.200 élèves en école privée, un chiffre en hausse",
-      "summary": "En 2025-2026, un peu plus de 3.600 élèves étaient inscrits dans l'enseignement à domicile en Fédération Wallonie-Bruxelles : plus de 2.400 suivaient « l'école à la maison » et environ 1.200 une école privée, dont le coût peut atteindre 51.000 euros par an. La Belgique francophone compte 867.000 élèves.",
+      "summary": "En 2025-2026, un peu plus de 3.600 élèves étaient inscrits dans l'enseignement à domicile en Fédération Wallonie-Bruxelles : plus de 2.400 suivaient « l'école à la maison » et environ 1.200 une école privée, dont le coût peut atteindre 51.000 euros par an. La Belgique francophone compte 867.000 élèves. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Peu d'élèves francophones vont dans une école privée, mais leur nombre augmente. Certaines écoles coûtent très cher.",
       "tags": [
         {
@@ -1172,6 +1202,12 @@
           "outlet": "VRT NWS (français)",
           "language": "fr",
           "url": "https://www.vrt.be/vrtnws/fr/2026/11/26/la-ministre-zuhal-demir-reconnait-une-erreur-et-annule-une-econo/"
+        },
+        {
+          "outlet_id": "vvsg",
+          "outlet": "VVSG",
+          "language": "nl",
+          "url": "https://www.vvsg.be/nieuwsoverzicht/minister-demir-kondigt-oplossing-aan-voor-rsz-korting-voor-onthaalouders"
         }
       ],
       "image": null
@@ -1238,6 +1274,12 @@
           "outlet": "Ministre V. Lescrenier (Wallonie/FWB)",
           "language": "fr",
           "url": "https://lescrenier.wallonie.be/home/communiques-de-presse/presses/petite-enfance-creer-de-nouvelles-places-sauver-celles-qui-existent-et-soutenir-le-secteur-le-plan-d-action-de-la-ministre-lescrenier-s-accelere.html"
+        },
+        {
+          "outlet_id": "sudinfo",
+          "outlet": "Sudinfo",
+          "language": "fr",
+          "url": "https://www.sudinfo.be/id1228513/article/2026-11-19/bonne-nouvelle-pour-les-parents-des-centaines-de-nouvelles-places-daccueil-pour"
         }
       ],
       "image": null
@@ -1386,6 +1428,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/la-chambre-adopte-la-reforme-des-pensions-un-des-chantiers-phares-de-la-coalition-arizona-11731605"
+        },
+        {
+          "outlet_id": "sfp",
+          "outlet": "Service fédéral des Pensions — réforme 2025-2029",
+          "language": "fr",
+          "url": "https://www.sfpd.fgov.be/fr/changements/reforme-des-pensions"
         }
       ],
       "image": {
@@ -1851,6 +1899,12 @@
           "outlet": "Parlement flamand — rapport de la Cour des comptes",
           "language": "nl",
           "url": "https://www.vlaamsparlement.be/sites/default/files/2026-11/3.744.040_Initi%C3%ABle%20begroting%202027_Verslag.pdf"
+        },
+        {
+          "outlet_id": "vlaanderen",
+          "outlet": "Vlaamse Regering (via KennisWest)",
+          "language": "nl",
+          "url": "https://www.kenniswest.be/publicatie/ontwerpdecreten-middelen-en-uitgavenbegroting-vlaamse-gemeenschap-2027/305323"
         }
       ],
       "image": null
@@ -1929,6 +1983,12 @@
           "outlet": "BRF",
           "language": "de",
           "url": "https://brf.be/regional/2130064/"
+        },
+        {
+          "outlet_id": "sudinfo",
+          "outlet": "Sudinfo",
+          "language": "fr",
+          "url": "https://www.sudinfo.be/id1232120/article/2026-11-27/cest-confirme-verviers-entamera-2027-sans-budget-lopposition-sinquiete-mais"
         }
       ],
       "image": null
@@ -1962,6 +2022,12 @@
           "outlet": "BNB — baromètre de conjoncture (novembre 2026)",
           "language": "fr",
           "url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/barometre-de-conjoncture-2026m11"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/24/la-confiance-des-entrepreneurs-seffondre-RYWZOLIKRBEPHLULOSZBCTTYX4/"
         }
       ],
       "image": null
@@ -1994,6 +2060,12 @@
           "outlet": "BNB — confiance des consommateurs (novembre 2026)",
           "language": "fr",
           "url": "https://www.nbb.be/fr/statistiques/derniers-chiffres/indicateur-de-confiance-des-consommateurs-2026m11"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/20/la-confiance-des-consommateurs-se-stabilise-en-novembre-apres-trois-mois-de-baisse-O5SHFAFKEVEWBBCYSM6TU5GIAA/"
         }
       ],
       "image": null
@@ -2020,6 +2092,12 @@
           "outlet": "RTBF",
           "language": "fr",
           "url": "https://www.rtbf.be/article/negociations-entre-le-secteur-agroalimentaire-et-la-distribution-augmentation-des-prix-en-vue-pour-le-consommateur-11823403"
+        },
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/voedingssector-onder-druk-onderhandelingen-winkelkar/"
         }
       ],
       "image": null
@@ -2068,7 +2146,7 @@
       "region": "federal",
       "importance": "standard",
       "title": "Journée mondiale de lutte contre le sida : plusieurs idées reçues sur le VIH restent tenaces",
-      "summary": "À l'occasion de la Journée mondiale du 1er décembre, VRT NWS rappelle que le VIH ne touche pas que les hommes homosexuels : en 2025, 53 % des personnes vivant avec le VIH dans le monde étaient des femmes ou des filles. Aucun vaccin préventif n'est approuvé, notamment parce que le virus change constamment. Le sida a causé plus de 40 millions de décès en plus de 40 ans.",
+      "summary": "À l'occasion de la Journée mondiale du 1er décembre, VRT NWS rappelle que le VIH ne touche pas que les hommes homosexuels : en 2025, 53 % des personnes vivant avec le VIH dans le monde étaient des femmes ou des filles. Aucun vaccin préventif n'est approuvé, notamment parce que le virus change constamment. Le sida a causé plus de 40 millions de décès en plus de 40 ans. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Le VIH peut toucher tout le monde. Il n'existe pas encore de vaccin. Le 1er décembre est la journée mondiale contre le sida.",
       "tags": [
         {
@@ -2272,6 +2350,12 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/regions/tournai-ath-mouscron/beloeil-peruwelz-leuze/2026/12/01/beloeil-une-nouvelle-taxe-pour-lutter-contre-les-friches-industrielles-des-2027-CCNPCIUZNJDVJJYCJBTHMCHCIU/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/wallonie-picarde/beloeil/2026/11/30/une-taxe-visant-les-chancres-industriels-entrera-bientot-en-vigueur-a-beloeil-JG7XT63KYJFFXLABNOQSI7RHHI/"
         }
       ],
       "image": null
@@ -2336,6 +2420,12 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/afvalophaling-stad-antwerpen-ai-artificiele-intelligentie-ua/"
+        },
+        {
+          "outlet_id": "antwerpen",
+          "outlet": "Ville d'Anvers (communiqué)",
+          "language": "nl",
+          "url": "https://pers.antwerpen.be/stad-antwerpen-en-universiteit-antwerpen-onderzoeken-slimme-routeplanning-voor-afvalophaling"
         }
       ],
       "image": null
@@ -2723,6 +2813,12 @@
           "outlet": "La DH",
           "language": "fr",
           "url": "https://www.dhnet.be/regions/luxembourg/2026/12/01/une-vingtaine-de-femmes-reunies-a-vielsalm-pour-dire-stop-aux-violences-faites-aux-femmes-IP3OM4FYXVCYXP6XDX3NA4Q544/"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/luxembourg/2026/11/30/une-vingtaine-de-femmes-reunies-a-vielsalm-pour-dire-stop-aux-violences-faites-aux-femmes-JMZPBO4CCVACNO2OAMCEEEY7DY/"
         }
       ],
       "image": null
@@ -2965,6 +3061,12 @@
           "outlet": "BRF",
           "language": "de",
           "url": "https://brf.be/regional/2130013/"
+        },
+        {
+          "outlet_id": "medienrat",
+          "outlet": "Medienrat de la Communauté germanophone",
+          "language": "de",
+          "url": "https://www.medienrat.be/content-creator/"
         }
       ],
       "image": null
@@ -3219,6 +3321,12 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/economie/2026/11/30/la-bourse-de-bruxelle-repasse-un-cap-symbolique-GX4TD36IMBCTLEG7VOSCI4CCIE/"
+        },
+        {
+          "outlet_id": "lecho",
+          "outlet": "L'Echo",
+          "language": "fr",
+          "url": "https://www.lecho.be/les-marches/actu/general/ucb-grimpe-a-un-record-a-bruxelles-et-tire-le-bel-20-vers-le-haut/10707499.html"
         }
       ],
       "image": null
@@ -3300,7 +3408,7 @@
       "region": "federal",
       "importance": "standard",
       "title": "Bitcoin : retour au-dessus de 60.000 dollars après une brève inquiétude sur la cryptographie",
-      "summary": "Le bitcoin gagnait 0,7 % à 60.496,5 dollars mardi à 6 h 34, selon Investing.com. Il était passé sous 60.000 dollars après qu'Anthropic a averti que des avancées en cryptographie assistées par l'IA, combinées à l'informatique quantique, pourraient exposer des failles ; l'entreprise a ensuite précisé que ces travaux ne menaçaient pas les normes de sécurité actuelles. Information, pas un conseil financier.",
+      "summary": "Le bitcoin gagnait 0,7 % à 60.496,5 dollars mardi à 6 h 34, selon Investing.com. Il était passé sous 60.000 dollars après qu'Anthropic a averti que des avancées en cryptographie assistées par l'IA, combinées à l'informatique quantique, pourraient exposer des failles ; l'entreprise a ensuite précisé que ces travaux ne menaçaient pas les normes de sécurité actuelles. Information, pas un conseil financier. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Le bitcoin est remonté au-dessus de 60.000 dollars. Il avait baissé après une annonce sur la sécurité informatique.",
       "tags": [
         {
@@ -3326,7 +3434,7 @@
       "region": "federal",
       "importance": "standard",
       "title": "Crypto : le bitcoin passe sous 59.000 dollars le jour de la sortie de Strategy des indices MSCI",
-      "summary": "Le bitcoin s'échangeait à 58.873 dollars lundi à 16 h 49 selon CoinGecko, en baisse de 1,8 % sur 24 heures et de 7,4 % sur sept jours. Strategy, premier détenteur coté de bitcoins, sort des indices MSCI à la clôture du 30 novembre. L'ether cédait 1,5 % à 1.635 dollars.",
+      "summary": "Le bitcoin s'échangeait à 58.873 dollars lundi à 16 h 49 selon CoinGecko, en baisse de 1,8 % sur 24 heures et de 7,4 % sur sept jours. Strategy, premier détenteur coté de bitcoins, sort des indices MSCI à la clôture du 30 novembre. L'ether cédait 1,5 % à 1.635 dollars. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Le bitcoin vaut moins de 59.000 dollars. Il a perdu environ un quart de sa valeur en novembre. Une grande entreprise qui en possède beaucoup quitte des indices boursiers.",
       "summary_detailed": "Selon CryptoTicker, la clôture du 1er novembre était de 77.521 dollars, soit un recul d'environ 24 % sur le mois. Strategy a déclaré à la SEC l'achat de 1.195 bitcoins entre le 23 et le 29 novembre, pour un portefeuille de 852.500 BTC. MSCI l'exclut en vertu d'une nouvelle règle sur les sociétés « non opérationnelles ». L'indice Fear & Greed était à 19, zone de « peur extrême ». Information, pas un conseil financier.",
       "why": "La baisse touche les épargnants exposés aux cryptoactifs et aux fonds liés au bitcoin.",
@@ -3528,7 +3636,7 @@
       "region": "federal",
       "importance": "standard",
       "title": "Les Bourses européennes et asiatiques entament la semaine en hausse après un mois de novembre agité",
-      "summary": "Les Bourses européennes ont ouvert la semaine en hausse lundi, après un mois de novembre marqué par des craintes de bulle autour de l'intelligence artificielle. Dans les premiers échanges, Paris gagnait 0,49 %, Francfort 0,40 % et Londres 0,30 %, tandis qu'à Bruxelles le BEL 20 repassait au-dessus de 6.000 points. Les places asiatiques progressaient aussi, portées par les valeurs des semi-conducteurs.",
+      "summary": "Les Bourses européennes ont ouvert la semaine en hausse lundi, après un mois de novembre marqué par des craintes de bulle autour de l'intelligence artificielle. Dans les premiers échanges, Paris gagnait 0,49 %, Francfort 0,40 % et Londres 0,30 %, tandis qu'à Bruxelles le BEL 20 repassait au-dessus de 6.000 points. Les places asiatiques progressaient aussi, portées par les valeurs des semi-conducteurs. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Les marchés boursiers ont repris des couleurs lundi en Europe et en Asie, après un mois de novembre difficile.",
       "summary_detailed": "À Tokyo, le Nikkei gagnait 1,28 % et à Séoul le Kospi 3,50 %. Les investisseurs surveillent cette semaine les chiffres de l'emploi américain, qui peuvent peser sur les prochaines décisions de la Réserve fédérale, ainsi que l'audition du patron de Nvidia, Jensen Huang, devant une commission du Congrès américain.",
       "tags": [
@@ -3561,7 +3669,7 @@
       "region": "federal",
       "importance": "standard",
       "title": "Pétrole : pour l'analyste Michael Liebreich, le pic de consommation mondiale « n'est pas loin »",
-      "summary": "Dans une interview à La Libre, l'analyste de la transition énergétique Michael Liebreich estime que le pic de consommation mondiale de pétrole « n'est pas loin », grâce à l'essor de la mobilité électrique. Il rappelle que les ventes mondiales de véhicules thermiques ont culminé en 2017 et ont chuté d'un tiers depuis, et juge que le pic de consommation de gaz est plus proche qu'on ne le pense.",
+      "summary": "Dans une interview à La Libre, l'analyste de la transition énergétique Michael Liebreich estime que le pic de consommation mondiale de pétrole « n'est pas loin », grâce à l'essor de la mobilité électrique. Il rappelle que les ventes mondiales de véhicules thermiques ont culminé en 2017 et ont chuté d'un tiers depuis, et juge que le pic de consommation de gaz est plus proche qu'on ne le pense. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Un spécialiste de l'énergie pense que le monde consommera bientôt moins de pétrole, grâce aux voitures électriques. C'est son avis.",
       "tags": [
         {
@@ -3615,6 +3723,12 @@
           "outlet": "VRT NWS",
           "language": "nl",
           "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/uz-gent-houdt-donorhart-kloppend-tot-transplantatie/"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/actu/sante/2026/12/01/une-premiere-belge-a-gand-ouvre-la-voie-a-davantage-de-greffes-cardiaques-P5UKUHFW5ZELRILAOF4ED3MNV4/"
         }
       ],
       "image": null
@@ -3626,7 +3740,7 @@
       "importance": "important",
       "image": null,
       "title": "Inflation harmonisée : 5,1 % en Belgique et 3,7 % dans la zone euro en novembre, selon l'estimation rapide d'Eurostat",
-      "summary": "Eurostat a publié le 1er décembre son estimation rapide de l'inflation de novembre 2026. Mesurée par l'indice harmonisé (IPCH), l'inflation belge serait de 5,1 %, après 5,2 % en octobre ; celle de la zone euro reculerait à 3,7 %, après 4,0 %. L'énergie reste la composante la plus forte dans la zone euro (18,1 % sur un an). L'indice harmonisé d'Eurostat suit une autre méthode que l'indice des prix à la consommation de Statbel (5,09 % en novembre). La BCE tiendra sa prochaine réunion de politique monétaire les 16 et 17 décembre.",
+      "summary": "Eurostat a publié le 1er décembre son estimation rapide de l'inflation de novembre 2026. Mesurée par l'indice harmonisé (IPCH), l'inflation belge serait de 5,1 %, après 5,2 % en octobre ; celle de la zone euro reculerait à 3,7 %, après 4,0 %. L'énergie reste la composante la plus forte dans la zone euro (18,1 % sur un an). L'indice harmonisé d'Eurostat suit une autre méthode que l'indice des prix à la consommation de Statbel (5,09 % en novembre). La BCE tiendra sa prochaine réunion de politique monétaire les 16 et 17 décembre. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Selon une première estimation européenne, les prix ont augmenté d'environ 5 % en un an en Belgique en novembre, et de 3,7 % en moyenne dans la zone euro.",
       "tags": [
         {

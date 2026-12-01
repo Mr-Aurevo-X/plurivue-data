@@ -221,6 +221,30 @@
       "outlet": "Eurostat — estimation rapide de novembre 2026",
       "language": "fr",
       "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+      "id": "oireachtas",
+      "outlet": "Houses of the Oireachtas",
+      "language": "en",
+      "url": "https://www.oireachtas.ie/"
+    },
+    {
+      "id": "un-news",
+      "outlet": "UN News",
+      "language": "en",
+      "url": "https://news.un.org/"
+    },
+    {
+      "id": "vanpeteghem",
+      "outlet": "Vincent Van Peteghem",
+      "language": "fr",
+      "url": "https://vanpeteghem.belgium.be/"
+    },
+    {
+      "id": "europescope",
+      "outlet": "EuropeScope",
+      "language": "en",
+      "url": "https://www.europescope.eu/"
     }
   ],
   "stories": [
@@ -252,6 +276,12 @@
           "outlet": "Parlement européen — salle de presse",
           "language": "en",
           "url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/"
+        },
+        {
+          "outlet_id": "oireachtas",
+          "outlet": "Houses of the Oireachtas",
+          "language": "en",
+          "url": "https://www.oireachtas.ie/en/press-centre/news-and-features/20261130-european-update-the-oireachtas-national-parliament-office-for-the-european-union/"
         }
       ],
       "image": null
@@ -560,7 +590,7 @@
       "category": "economie-bce",
       "importance": "standard",
       "title": "Inflation : 4,0 % dans la zone euro en octobre, 5,2 % en Belgique",
-      "summary": "Selon Eurostat, l'inflation annuelle de la zone euro a atteint 4,0 % en octobre 2026, contre 3,8 % en septembre et 2,1 % un an plus tôt. L'énergie a été la première contribution (+1,89 point), avec des prix en hausse de 21,0 % sur un an. En Belgique, l'inflation harmonisée est passée de 4,5 % à 5,2 %. L'estimation rapide de novembre est attendue le 1er décembre.",
+      "summary": "Selon Eurostat, l'inflation annuelle de la zone euro a atteint 4,0 % en octobre 2026, contre 3,8 % en septembre et 2,1 % un an plus tôt. L'énergie a été la première contribution (+1,89 point), avec des prix en hausse de 21,0 % sur un an. En Belgique, l'inflation harmonisée est passée de 4,5 % à 5,2 %. L'estimation rapide de novembre est attendue le 1er décembre. (Information non recoupée : une seule source disponible.)",
       "why": "Le niveau de l'inflation guide les décisions de taux de la BCE et pèse sur le pouvoir d'achat.",
       "tags": [
         {
@@ -793,6 +823,12 @@
           "outlet": "Peter Liese, rapporteur ETS au Parlement européen",
           "language": "en",
           "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/"
+        },
+        {
+          "outlet_id": "agenceeurope",
+          "outlet": "Agence Europe",
+          "language": "fr",
+          "url": "https://agenceurope.eu/fr/bulletin/article/13991/22/reseau-rte-e-redevances-de-reseau-systeme-ets-les-etats-membres-de-lue-sapprochent-dun-accord"
         }
       ],
       "image": null
@@ -819,6 +855,12 @@
           "outlet": "Eunews",
           "language": "en",
           "url": "https://www.eunews.it/en/2026/11/30/lng-eu-approves-e330-million-in-italian-state-aid-for-regasification-terminals-in-piombino-and-ravenna/"
+        },
+        {
+          "outlet_id": "2eu",
+          "outlet": "2eu.brussels",
+          "language": "en",
+          "url": "https://2eu.brussels/en/news/commission-approves-330-million-in-italian-state-aid-for-piombino-and-ravenna-lng-terminals"
         }
       ],
       "image": null
@@ -900,6 +942,12 @@
           "outlet": "Parlement européen — Service de recherche (EPRS)",
           "language": "en",
           "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        },
+        {
+          "outlet_id": "un-news",
+          "outlet": "UN News",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2026/11/1168855"
         }
       ],
       "image": null,
@@ -1041,6 +1089,12 @@
           "outlet": "Conseil de l'UE / Conseil européen",
           "language": "fr",
           "url": "https://www.consilium.europa.eu/en/meetings/jha/2026/12/03/"
+        },
+        {
+          "outlet_id": "europescope",
+          "outlet": "EuropeScope",
+          "language": "en",
+          "url": "https://www.europescope.eu/council/meetings/2026-12-03-jha"
         }
       ],
       "image": null
@@ -1099,6 +1153,12 @@
           "outlet": "Commission Meijers",
           "language": "en",
           "url": "https://www.commissie-meijers.nl/migration-quarterly-update-november-2026/"
+        },
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://home-affairs.ec.europa.eu/news/commission-proposes-stronger-frontex-more-resources-greater-role-returns-and-effective-crisis-2026-10-27_en"
         }
       ],
       "image": null
@@ -1214,6 +1274,12 @@
           "outlet": "La Libre",
           "language": "fr",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/11/20/la-derniere-tranche-du-grand-plan-de-relance-post-covid-presque-entierement-validee-ZUVUY52X7VC4TL3IHBCT2GYRQY/"
+        },
+        {
+          "outlet_id": "vanpeteghem",
+          "outlet": "Vincent Van Peteghem",
+          "language": "fr",
+          "url": "https://vanpeteghem.belgium.be/fr/actualites/approbation-de-la-commission-europeenne-de-la-sixieme-et-derniere-demande-de-paiement"
         }
       ],
       "image": null
@@ -1309,7 +1375,7 @@
       "importance": "important",
       "image": null,
       "title": "Inflation de la zone euro estimée à 3,7 % en novembre, contre 4,0 % en octobre",
-      "summary": "Selon l'estimation rapide publiée par Eurostat le 1er décembre, l'inflation annuelle de la zone euro reculerait à 3,7 % en novembre 2026, après 4,0 % en octobre. L'énergie reste la composante la plus élevée (18,1 %, contre 21,0 % en octobre), devant les services (3,1 %, contre 3,3 %), l'alimentation, l'alcool et le tabac (1,7 %, contre 1,5 %) et les biens industriels hors énergie (1,1 %, contre 1,2 %). Hors énergie, alimentation, alcool et tabac, la hausse des prix serait de 2,4 % (2,6 % en octobre). En Belgique, l'estimation est de 5,1 % (5,2 % en octobre). Les chiffres complets de novembre sont attendus le 17 décembre.",
+      "summary": "Selon l'estimation rapide publiée par Eurostat le 1er décembre, l'inflation annuelle de la zone euro reculerait à 3,7 % en novembre 2026, après 4,0 % en octobre. L'énergie reste la composante la plus élevée (18,1 %, contre 21,0 % en octobre), devant les services (3,1 %, contre 3,3 %), l'alimentation, l'alcool et le tabac (1,7 %, contre 1,5 %) et les biens industriels hors énergie (1,1 %, contre 1,2 %). Hors énergie, alimentation, alcool et tabac, la hausse des prix serait de 2,4 % (2,6 % en octobre). En Belgique, l'estimation est de 5,1 % (5,2 % en octobre). Les chiffres complets de novembre sont attendus le 17 décembre. (Information non recoupée : une seule source disponible.)",
       "summary_simple": "Les prix dans la zone euro ont augmenté de 3,7 % en un an, un peu moins vite qu'en octobre (4,0 %). L'énergie reste beaucoup plus chère qu'il y a un an. Ce chiffre est une première estimation.",
       "tags": [
         {
