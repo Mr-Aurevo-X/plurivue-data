@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-28",
+  "people": [
+    {
+      "id": "linus-pauling",
+      "name": "Linus Pauling",
+      "year": 1901,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste et physicien américain Prix Nobel de chimie en 1954, Prix Nobel de la paix en 1962.",
+      "source": {
+        "label": "Wikipédia : Linus Pauling",
+        "url": "https://fr.wikipedia.org/wiki/Linus_Pauling"
+      }
+    },
+    {
+      "id": "leon-neil-cooper",
+      "name": "Leon Neil Cooper",
+      "year": 1930,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique.",
+      "source": {
+        "label": "Wikipédia : Leon Neil Cooper",
+        "url": "https://fr.wikipedia.org/wiki/Leon_Neil_Cooper"
+      }
+    },
+    {
+      "id": "dino-zoff",
+      "name": "Dino Zoff",
+      "year": 1942,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Dino Zoff",
+        "url": "https://fr.wikipedia.org/wiki/Dino_Zoff"
+      }
+    },
+    {
+      "id": "peter-medawar",
+      "name": "Peter Medawar",
+      "year": 1915,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Biologiste britannique d'origine libanaise, co-prix Nobel de physiologie ou médecine en 1960.",
+      "source": {
+        "label": "Wikipédia : Peter Medawar",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Medawar"
+      }
+    },
+    {
+      "id": "jelena-jankovic",
+      "name": "Jelena Janković",
+      "year": 1985,
+      "country": "rs",
+      "domain": "sport",
+      "summary": "Joueuse de tennis professionnelle serbe.",
+      "source": {
+        "label": "Wikipédia : Jelena Janković",
+        "url": "https://fr.wikipedia.org/wiki/Jelena_Jankovi%C4%87"
+      }
+    },
+    {
+      "id": "mario-andretti",
+      "name": "Mario Andretti",
+      "year": 1940,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Coureur automobile américain, d'origine italienne.",
+      "source": {
+        "label": "Wikipédia : Mario Andretti",
+        "url": "https://fr.wikipedia.org/wiki/Mario_Andretti"
+      }
+    },
+    {
+      "id": "luka-doncic",
+      "name": "Luka Dončić",
+      "year": 1999,
+      "country": "si",
+      "domain": "sport",
+      "summary": "Basketteur slovène.",
+      "source": {
+        "label": "Wikipédia : Luka Dončić",
+        "url": "https://fr.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87"
+      }
+    },
+    {
+      "id": "john-turturro",
+      "name": "John Turturro",
+      "year": 1957,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : John Turturro",
+        "url": "https://fr.wikipedia.org/wiki/John_Turturro"
+      }
+    },
+    {
+      "id": "natalia-vodianova",
+      "name": "Natalia Vodianova",
+      "year": 1982,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Top model russe.",
+      "source": {
+        "label": "Wikipédia : Natalia Vodianova",
+        "url": "https://fr.wikipedia.org/wiki/Natalia_Vodianova"
+      }
+    },
+    {
+      "id": "brian-jones",
+      "name": "Brian Jones",
+      "year": 1942,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique, fondateur et guitariste des Rolling Stones.",
+      "source": {
+        "label": "Wikipédia : Brian Jones (musicien)",
+        "url": "https://fr.wikipedia.org/wiki/Brian_Jones_(musicien)"
+      }
+    },
+    {
+      "id": "robert-sean-leonard",
+      "name": "Robert Sean Leonard",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Comédien américain.",
+      "source": {
+        "label": "Wikipédia : Robert Sean Leonard",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Sean_Leonard"
+      }
+    },
+    {
+      "id": "clara-petacci",
+      "name": "Clara Petacci",
+      "year": 1912,
+      "country": "it",
+      "domain": "societe",
+      "summary": "Maîtresse de Benito Mussolini.",
+      "source": {
+        "label": "Wikipédia : Clara Petacci",
+        "url": "https://fr.wikipedia.org/wiki/Clara_Petacci"
+      }
+    },
+    {
+      "id": "jan-ceulemans",
+      "name": "Jan Ceulemans",
+      "year": 1957,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Jan Ceulemans",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Ceulemans"
+      }
+    },
+    {
+      "id": "jean-bourgain",
+      "name": "Jean Bourgain",
+      "year": 1954,
+      "country": "be",
+      "domain": "science",
+      "summary": "Mathématicien belge.",
+      "source": {
+        "label": "Wikipédia : Jean Bourgain",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Bourgain"
+      }
+    },
+    {
+      "id": "eric-van-meir",
+      "name": "Éric Van Meir",
+      "year": 1968,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Éric Van Meir",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Van_Meir"
+      }
+    }
+  ]
+}

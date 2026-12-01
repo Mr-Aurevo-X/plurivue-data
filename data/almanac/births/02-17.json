@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-17",
+  "people": [
+    {
+      "id": "michael-jordan",
+      "name": "Michael Jordan",
+      "year": 1963,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Jordan",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Jordan"
+      }
+    },
+    {
+      "id": "paris-hilton",
+      "name": "Paris Hilton",
+      "year": 1981,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Personnalité américaine.",
+      "source": {
+        "label": "Wikipédia : Paris Hilton",
+        "url": "https://fr.wikipedia.org/wiki/Paris_Hilton"
+      }
+    },
+    {
+      "id": "ed-sheeran",
+      "name": "Ed Sheeran",
+      "year": 1991,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète anglais.",
+      "source": {
+        "label": "Wikipédia : Ed Sheeran",
+        "url": "https://fr.wikipedia.org/wiki/Ed_Sheeran"
+      }
+    },
+    {
+      "id": "hal-holbrook",
+      "name": "Hal Holbrook",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Hal Holbrook",
+        "url": "https://fr.wikipedia.org/wiki/Hal_Holbrook"
+      }
+    },
+    {
+      "id": "billie-joe-armstrong",
+      "name": "Billie Joe Armstrong",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et guitariste américain du groupe Green Day.",
+      "source": {
+        "label": "Wikipédia : Billie Joe Armstrong",
+        "url": "https://fr.wikipedia.org/wiki/Billie_Joe_Armstrong"
+      }
+    },
+    {
+      "id": "joseph-gordon-levitt",
+      "name": "Joseph Gordon-Levitt",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Joseph Gordon-Levitt",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Gordon-Levitt"
+      }
+    },
+    {
+      "id": "bonnie-wright",
+      "name": "Bonnie Wright",
+      "year": 1991,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice anglaise.",
+      "source": {
+        "label": "Wikipédia : Bonnie Wright",
+        "url": "https://fr.wikipedia.org/wiki/Bonnie_Wright"
+      }
+    },
+    {
+      "id": "alejandro-jodorowsky",
+      "name": "Alejandro Jodorowsky",
+      "year": 1929,
+      "country": "cl",
+      "domain": "culture",
+      "summary": "Alejandro Jodorowsky Prullansky dit Jodo, écrivain, bédéaste, occultiste, mime, scénariste et réalisateur franco-chilien.",
+      "source": {
+        "label": "Wikipédia : Alejandro Jodorowsky",
+        "url": "https://fr.wikipedia.org/wiki/Alejandro_Jodorowsky"
+      }
+    },
+    {
+      "id": "adriano",
+      "name": "Adriano",
+      "year": 1982,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Adriano (football, février 1982)",
+        "url": "https://fr.wikipedia.org/wiki/Adriano_(football,_f%C3%A9vrier_1982)"
+      }
+    },
+    {
+      "id": "marc-marquez",
+      "name": "Marc Márquez",
+      "year": 1993,
+      "country": "es",
+      "domain": "societe",
+      "summary": "Pilote vitesse moto espagnol.",
+      "source": {
+        "label": "Wikipédia : Marc Márquez",
+        "url": "https://fr.wikipedia.org/wiki/Marc_M%C3%A1rquez"
+      }
+    },
+    {
+      "id": "andrei-korotaiev",
+      "name": "Andreï Korotaïev",
+      "year": 1961,
+      "country": "ru",
+      "domain": "macro",
+      "summary": "Orientaliste russe, anthropologue, sociologue, historien et économiste.",
+      "source": {
+        "label": "Wikipédia : Andreï Korotaïev",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Korota%C3%AFev"
+      }
+    },
+    {
+      "id": "marcin-gortat",
+      "name": "Marcin Gortat",
+      "year": 1984,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Basketteur polonais.",
+      "source": {
+        "label": "Wikipédia : Marcin Gortat",
+        "url": "https://fr.wikipedia.org/wiki/Marcin_Gortat"
+      }
+    },
+    {
+      "id": "peter-piot",
+      "name": "Peter Piot",
+      "year": 1949,
+      "country": "be",
+      "domain": "science",
+      "summary": "Médecin et microbiologiste belge.",
+      "source": {
+        "label": "Wikipédia : Peter Piot",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Piot"
+      }
+    },
+    {
+      "id": "theodore-nouwens",
+      "name": "Théodore Nouwens",
+      "year": 1908,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Theodoor Nouwens",
+        "url": "https://fr.wikipedia.org/wiki/Theodoor_Nouwens"
+      }
+    },
+    {
+      "id": "pieter-gerkens",
+      "name": "Pieter Gerkens",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Pieter Gerkens",
+        "url": "https://fr.wikipedia.org/wiki/Pieter_Gerkens"
+      }
+    }
+  ]
+}

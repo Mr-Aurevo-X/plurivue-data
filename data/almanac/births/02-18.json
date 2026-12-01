@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-18",
+  "people": [
+    {
+      "id": "toni-morrison",
+      "name": "Toni Morrison",
+      "year": 1931,
+      "country": "us",
+      "domain": "education",
+      "summary": "Professeure de lettres et écrivaine américaine lauréate des prix Pulitzer et Nobel de littérature.",
+      "source": {
+        "label": "Wikipédia : Toni Morrison",
+        "url": "https://fr.wikipedia.org/wiki/Toni_Morrison"
+      }
+    },
+    {
+      "id": "john-travolta",
+      "name": "John Travolta",
+      "year": 1954,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et danseur américain.",
+      "source": {
+        "label": "Wikipédia : John Travolta",
+        "url": "https://fr.wikipedia.org/wiki/John_Travolta"
+      }
+    },
+    {
+      "id": "yoko-ono",
+      "name": "Yoko Ono",
+      "year": 1933,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Artiste japonaise, seconde épouse de John Lennon.",
+      "source": {
+        "label": "Wikipédia : Yoko Ono",
+        "url": "https://fr.wikipedia.org/wiki/Yoko_Ono"
+      }
+    },
+    {
+      "id": "dr-dre",
+      "name": "Dr. Dre",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeur américain.",
+      "source": {
+        "label": "Wikipédia : Dr. Dre",
+        "url": "https://fr.wikipedia.org/wiki/Dr._Dre"
+      }
+    },
+    {
+      "id": "roberto-baggio",
+      "name": "Roberto Baggio",
+      "year": 1967,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Roberto Baggio",
+        "url": "https://fr.wikipedia.org/wiki/Roberto_Baggio"
+      }
+    },
+    {
+      "id": "milos-forman",
+      "name": "Miloš Forman",
+      "year": 1932,
+      "country": "cz",
+      "domain": "culture",
+      "summary": "Réalisateur tchèque.",
+      "source": {
+        "label": "Wikipédia : Miloš Forman",
+        "url": "https://fr.wikipedia.org/wiki/Milo%C5%A1_Forman"
+      }
+    },
+    {
+      "id": "gary-neville",
+      "name": "Gary Neville",
+      "year": 1975,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Gary Neville",
+        "url": "https://fr.wikipedia.org/wiki/Gary_Neville"
+      }
+    },
+    {
+      "id": "matt-dillon",
+      "name": "Matt Dillon",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Matt Dillon",
+        "url": "https://fr.wikipedia.org/wiki/Matt_Dillon"
+      }
+    },
+    {
+      "id": "audre-lorde",
+      "name": "Audre Lorde",
+      "year": 1934,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Essayiste et poétesse américaine militante.",
+      "source": {
+        "label": "Wikipédia : Audre Lorde",
+        "url": "https://fr.wikipedia.org/wiki/Audre_Lorde"
+      }
+    },
+    {
+      "id": "ievgueni-kafelnikov",
+      "name": "Ievgueni Kafelnikov",
+      "year": 1974,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Ievgueni Kafelnikov",
+        "url": "https://fr.wikipedia.org/wiki/Ievgueni_Kafelnikov"
+      }
+    },
+    {
+      "id": "nikolai-podgorny",
+      "name": "Nikolaï Podgorny",
+      "year": 1903,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Homme politique soviétique, chef de l'état de 1965 à 1977.",
+      "source": {
+        "label": "Wikipédia : Nikolaï Podgorny",
+        "url": "https://fr.wikipedia.org/wiki/Nikola%C3%AF_Podgorny"
+      }
+    },
+    {
+      "id": "roberta-vinci",
+      "name": "Roberta Vinci",
+      "year": 1983,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Joueuse de tennis italienne.",
+      "source": {
+        "label": "Wikipédia : Roberta Vinci",
+        "url": "https://fr.wikipedia.org/wiki/Roberta_Vinci"
+      }
+    },
+    {
+      "id": "wilfried-puis",
+      "name": "Wilfried Puis",
+      "year": 1943,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Wilfried Puis",
+        "url": "https://fr.wikipedia.org/wiki/Wilfried_Puis"
+      }
+    },
+    {
+      "id": "rita-gorr",
+      "name": "Rita Gorr",
+      "year": 1926,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Mezzo-soprano belge.",
+      "source": {
+        "label": "Wikipédia : Rita Gorr",
+        "url": "https://fr.wikipedia.org/wiki/Rita_Gorr"
+      }
+    },
+    {
+      "id": "harry-van-barneveld",
+      "name": "Harry Van Barneveld",
+      "year": 1967,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Judoka belge.",
+      "source": {
+        "label": "Wikipédia : Harry Van Barneveld",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Van_Barneveld"
+      }
+    }
+  ]
+}

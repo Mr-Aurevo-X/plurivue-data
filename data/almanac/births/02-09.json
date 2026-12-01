@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-09",
+  "people": [
+    {
+      "id": "j-m-coetzee",
+      "name": "J. M. Coetzee",
+      "year": 1940,
+      "country": "za",
+      "domain": "culture",
+      "summary": "Écrivain sud-africain, prix Nobel.",
+      "source": {
+        "label": "Wikipédia : J. M. Coetzee",
+        "url": "https://fr.wikipedia.org/wiki/J._M._Coetzee"
+      }
+    },
+    {
+      "id": "alice-walker",
+      "name": "Alice Walker",
+      "year": 1944,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivaine américaine.",
+      "source": {
+        "label": "Wikipédia : Alice Walker",
+        "url": "https://fr.wikipedia.org/wiki/Alice_Walker"
+      }
+    },
+    {
+      "id": "tom-hiddleston",
+      "name": "Tom Hiddleston",
+      "year": 1981,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Tom Hiddleston",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Hiddleston"
+      }
+    },
+    {
+      "id": "jacques-monod",
+      "name": "Jacques Monod",
+      "year": 1910,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Biochimiste français.",
+      "source": {
+        "label": "Wikipédia : Jacques Monod",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Monod"
+      }
+    },
+    {
+      "id": "mia-farrow",
+      "name": "Mia Farrow",
+      "year": 1945,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Comédienne américaine.",
+      "source": {
+        "label": "Wikipédia : Mia Farrow",
+        "url": "https://fr.wikipedia.org/wiki/Mia_Farrow"
+      }
+    },
+    {
+      "id": "joe-pesci",
+      "name": "Joe Pesci",
+      "year": 1943,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Joe Pesci",
+        "url": "https://fr.wikipedia.org/wiki/Joe_Pesci"
+      }
+    },
+    {
+      "id": "peggy-whitson",
+      "name": "Peggy Whitson",
+      "year": 1960,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américaine.",
+      "source": {
+        "label": "Wikipédia : Peggy Whitson",
+        "url": "https://fr.wikipedia.org/wiki/Peggy_Whitson"
+      }
+    },
+    {
+      "id": "carla-del-ponte",
+      "name": "Carla Del Ponte",
+      "year": 1947,
+      "country": "ch",
+      "domain": "societe",
+      "summary": "Magistrate internationale suisse.",
+      "source": {
+        "label": "Wikipédia : Carla Del Ponte",
+        "url": "https://fr.wikipedia.org/wiki/Carla_Del_Ponte"
+      }
+    },
+    {
+      "id": "dean-rusk",
+      "name": "Dean Rusk",
+      "year": 1909,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Dean Rusk",
+        "url": "https://fr.wikipedia.org/wiki/Dean_Rusk"
+      }
+    },
+    {
+      "id": "leon-mba",
+      "name": "Léon Mba",
+      "year": 1902,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Président du Gabon.",
+      "source": {
+        "label": "Wikipédia : Léon Mba",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Mba"
+      }
+    },
+    {
+      "id": "jordi-cruijff",
+      "name": "Jordi Cruijff",
+      "year": 1974,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Jordi Cruyff",
+        "url": "https://fr.wikipedia.org/wiki/Jordi_Cruyff"
+      }
+    },
+    {
+      "id": "garret-fitzgerald",
+      "name": "Garret FitzGerald",
+      "year": 1926,
+      "country": "ie",
+      "domain": "politique",
+      "summary": "Homme politique irlandais.",
+      "source": {
+        "label": "Wikipédia : Garret FitzGerald",
+        "url": "https://fr.wikipedia.org/wiki/Garret_FitzGerald"
+      }
+    },
+    {
+      "id": "jaco-van-dormael",
+      "name": "Jaco Van Dormael",
+      "year": 1957,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Cinéaste belge.",
+      "source": {
+        "label": "Wikipédia : Jaco Van Dormael",
+        "url": "https://fr.wikipedia.org/wiki/Jaco_Van_Dormael"
+      }
+    },
+    {
+      "id": "branko-strupar",
+      "name": "Branko Strupar",
+      "year": 1970,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Branko Strupar",
+        "url": "https://fr.wikipedia.org/wiki/Branko_Strupar"
+      }
+    },
+    {
+      "id": "leon-jeck",
+      "name": "Léon Jeck",
+      "year": 1947,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Léon Jeck",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Jeck"
+      }
+    }
+  ]
+}

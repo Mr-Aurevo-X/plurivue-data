@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-04",
+  "people": [
+    {
+      "id": "rosa-parks",
+      "name": "Rosa Parks",
+      "year": 1913,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Mère du mouvement contre la ségrégation raciale aux États-Unis.",
+      "source": {
+        "label": "Wikipédia : Rosa Parks",
+        "url": "https://fr.wikipedia.org/wiki/Rosa_Parks"
+      }
+    },
+    {
+      "id": "dan-quayle",
+      "name": "Dan Quayle",
+      "year": 1947,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Dan Quayle",
+        "url": "https://fr.wikipedia.org/wiki/Dan_Quayle"
+      }
+    },
+    {
+      "id": "charles-lindbergh",
+      "name": "Charles Lindbergh",
+      "year": 1902,
+      "country": "us",
+      "domain": "science",
+      "summary": "Aviateur américain, premier pilote à relier New York à Paris.",
+      "source": {
+        "label": "Wikipédia : Charles Lindbergh",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Lindbergh"
+      }
+    },
+    {
+      "id": "alice-cooper",
+      "name": "Alice Cooper",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Alice Cooper",
+        "url": "https://fr.wikipedia.org/wiki/Alice_Cooper"
+      }
+    },
+    {
+      "id": "conrad-bain",
+      "name": "Conrad Bain",
+      "year": 1923,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Conrad Bain",
+        "url": "https://fr.wikipedia.org/wiki/Conrad_Bain"
+      }
+    },
+    {
+      "id": "jacques-prevert",
+      "name": "Jacques Prévert",
+      "year": 1900,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Poète, scénariste et dialoguiste français.",
+      "source": {
+        "label": "Wikipédia : Jacques Prévert",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Pr%C3%A9vert"
+      }
+    },
+    {
+      "id": "dietrich-bonhoeffer",
+      "name": "Dietrich Bonhoeffer",
+      "year": 1906,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Pasteur luthérien évangélique, théologien, écrivain et résistant au nazisme.",
+      "source": {
+        "label": "Wikipédia : Dietrich Bonhoeffer",
+        "url": "https://fr.wikipedia.org/wiki/Dietrich_Bonhoeffer"
+      }
+    },
+    {
+      "id": "betty-friedan",
+      "name": "Betty Friedan",
+      "year": 1921,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivaine et féministe américaine.",
+      "source": {
+        "label": "Wikipédia : Betty Friedan",
+        "url": "https://fr.wikipedia.org/wiki/Betty_Friedan"
+      }
+    },
+    {
+      "id": "natalie-imbruglia",
+      "name": "Natalie Imbruglia",
+      "year": 1975,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Mannequin, chanteuse et actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Natalie Imbruglia",
+        "url": "https://fr.wikipedia.org/wiki/Natalie_Imbruglia"
+      }
+    },
+    {
+      "id": "muhammad-yahya-khan",
+      "name": "Muhammad Yahya Khan",
+      "year": 1917,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Homme politique pakistanais, président de la république islamique du Pakistan.",
+      "source": {
+        "label": "Wikipédia : Muhammad Yahya Khan",
+        "url": "https://fr.wikipedia.org/wiki/Muhammad_Yahya_Khan"
+      }
+    },
+    {
+      "id": "lucie-safarova",
+      "name": "Lucie Šafářová",
+      "year": 1987,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Joueuse de tennis tchèque.",
+      "source": {
+        "label": "Wikipédia : Lucie Šafářová",
+        "url": "https://fr.wikipedia.org/wiki/Lucie_%C5%A0af%C3%A1%C5%99ov%C3%A1"
+      }
+    },
+    {
+      "id": "mikulas-dzurinda",
+      "name": "Mikuláš Dzurinda",
+      "year": 1955,
+      "country": "sk",
+      "domain": "politique",
+      "summary": "Homme politique slovaque.",
+      "source": {
+        "label": "Wikipédia : Mikuláš Dzurinda",
+        "url": "https://fr.wikipedia.org/wiki/Mikul%C3%A1%C5%A1_Dzurinda"
+      }
+    },
+    {
+      "id": "johan-vansummeren",
+      "name": "Johan Vansummeren",
+      "year": 1981,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Johan Vansummeren",
+        "url": "https://fr.wikipedia.org/wiki/Johan_Vansummeren"
+      }
+    },
+    {
+      "id": "marc-van-der-linden",
+      "name": "Marc Van Der Linden",
+      "year": 1964,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Marc Van Der Linden",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Van_Der_Linden"
+      }
+    },
+    {
+      "id": "eddy-voordeckers",
+      "name": "Eddy Voordeckers",
+      "year": 1960,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Eddy Voordeckers",
+        "url": "https://fr.wikipedia.org/wiki/Eddy_Voordeckers"
+      }
+    }
+  ]
+}

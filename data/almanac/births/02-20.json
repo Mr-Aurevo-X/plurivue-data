@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "02-20",
+  "people": [
+    {
+      "id": "rihanna",
+      "name": "Rihanna",
+      "year": 1988,
+      "country": "bb",
+      "domain": "culture",
+      "summary": "Chanteuse barbadienne.",
+      "source": {
+        "label": "Wikipédia : Rihanna",
+        "url": "https://fr.wikipedia.org/wiki/Rihanna"
+      }
+    },
+    {
+      "id": "kurt-cobain",
+      "name": "Kurt Cobain",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et leader du groupe Nirvana.",
+      "source": {
+        "label": "Wikipédia : Kurt Cobain",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_Cobain"
+      }
+    },
+    {
+      "id": "gordon-brown",
+      "name": "Gordon Brown",
+      "year": 1951,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique britannique, Premier ministre du Royaume-Uni de 2007 à 2010.",
+      "source": {
+        "label": "Wikipédia : Gordon Brown",
+        "url": "https://fr.wikipedia.org/wiki/Gordon_Brown"
+      }
+    },
+    {
+      "id": "sidney-poitier",
+      "name": "Sidney Poitier",
+      "year": 1927,
+      "country": "bs",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américano-bahaméen.",
+      "source": {
+        "label": "Wikipédia : Sidney Poitier",
+        "url": "https://fr.wikipedia.org/wiki/Sidney_Poitier"
+      }
+    },
+    {
+      "id": "olivia-rodrigo",
+      "name": "Olivia Rodrigo",
+      "year": 2003,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteure-compositrice-interprète et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Olivia Rodrigo",
+        "url": "https://fr.wikipedia.org/wiki/Olivia_Rodrigo"
+      }
+    },
+    {
+      "id": "cindy-crawford",
+      "name": "Cindy Crawford",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Mannequin et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Cindy Crawford",
+        "url": "https://fr.wikipedia.org/wiki/Cindy_Crawford"
+      }
+    },
+    {
+      "id": "mitch-mcconnell",
+      "name": "Mitch McConnell",
+      "year": 1942,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Sénateur républicain américain.",
+      "source": {
+        "label": "Wikipédia : Mitch McConnell",
+        "url": "https://fr.wikipedia.org/wiki/Mitch_McConnell"
+      }
+    },
+    {
+      "id": "robert-altman",
+      "name": "Robert Altman",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur, producteur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Robert Altman",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Altman"
+      }
+    },
+    {
+      "id": "ivana-trump",
+      "name": "Ivana Trump",
+      "year": 1949,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Athlète olympique tchèque, top model, première épouse de Donald Trump.",
+      "source": {
+        "label": "Wikipédia : Ivana Trump",
+        "url": "https://fr.wikipedia.org/wiki/Ivana_Trump"
+      }
+    },
+    {
+      "id": "mohammed-naguib",
+      "name": "Mohammed Naguib",
+      "year": 1901,
+      "country": "eg",
+      "domain": "politique",
+      "summary": "Militaire et homme politique égyptien.",
+      "source": {
+        "label": "Wikipédia : Mohammed Naguib",
+        "url": "https://fr.wikipedia.org/wiki/Mohammed_Naguib"
+      }
+    },
+    {
+      "id": "artur-boruc",
+      "name": "Artur Boruc",
+      "year": 1980,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Footballeur polonais.",
+      "source": {
+        "label": "Wikipédia : Artur Boruc",
+        "url": "https://fr.wikipedia.org/wiki/Artur_Boruc"
+      }
+    },
+    {
+      "id": "jimmy-greaves",
+      "name": "Jimmy Greaves",
+      "year": 1940,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Jimmy Greaves",
+        "url": "https://fr.wikipedia.org/wiki/Jimmy_Greaves"
+      }
+    },
+    {
+      "id": "rudi-garcia",
+      "name": "Rudi Garcia",
+      "year": 1964,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Entraîneur de football français.",
+      "source": {
+        "label": "Wikipédia : Rudi Garcia",
+        "url": "https://fr.wikipedia.org/wiki/Rudi_Garcia"
+      }
+    },
+    {
+      "id": "andre-saeys",
+      "name": "André Saeys",
+      "year": 1911,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : André Saeys",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Saeys"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-21",
+  "people": [
+    {
+      "id": "corbin-bleu",
+      "name": "Corbin Bleu",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Corbin Bleu",
+        "url": "https://fr.wikipedia.org/wiki/Corbin_Bleu"
+      }
+    },
+    {
+      "id": "robert-mugabe",
+      "name": "Robert Mugabe",
+      "year": 1924,
+      "country": "zw",
+      "domain": "politique",
+      "summary": "Président du Zimbabwe de 1987 à 2017.",
+      "source": {
+        "label": "Wikipédia : Robert Mugabe",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Mugabe"
+      }
+    },
+    {
+      "id": "harald-v",
+      "name": "Harald V",
+      "year": 1937,
+      "country": "no",
+      "domain": "politique",
+      "summary": "Roi de Norvège.",
+      "source": {
+        "label": "Wikipédia : Harald V",
+        "url": "https://fr.wikipedia.org/wiki/Harald_V"
+      }
+    },
+    {
+      "id": "alan-rickman",
+      "name": "Alan Rickman",
+      "year": 1946,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Alan Rickman",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Rickman"
+      }
+    },
+    {
+      "id": "anais-nin",
+      "name": "Anaïs Nin",
+      "year": 1903,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivaine franco-américaine.",
+      "source": {
+        "label": "Wikipédia : Anaïs Nin",
+        "url": "https://fr.wikipedia.org/wiki/Ana%C3%AFs_Nin"
+      }
+    },
+    {
+      "id": "nina-simone",
+      "name": "Nina Simone",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Pianiste et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Nina Simone",
+        "url": "https://fr.wikipedia.org/wiki/Nina_Simone"
+      }
+    },
+    {
+      "id": "john-rawls",
+      "name": "John Rawls",
+      "year": 1921,
+      "country": "us",
+      "domain": "education",
+      "summary": "Philosophe américain.",
+      "source": {
+        "label": "Wikipédia : John Rawls (philosophe)",
+        "url": "https://fr.wikipedia.org/wiki/John_Rawls_(philosophe)"
+      }
+    },
+    {
+      "id": "elliot-page",
+      "name": "Elliot Page",
+      "year": 1987,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Elliot Page",
+        "url": "https://fr.wikipedia.org/wiki/Elliot_Page"
+      }
+    },
+    {
+      "id": "sophie-turner",
+      "name": "Sophie Turner",
+      "year": 1996,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Sophie Turner",
+        "url": "https://fr.wikipedia.org/wiki/Sophie_Turner"
+      }
+    },
+    {
+      "id": "phil-jones",
+      "name": "Phil Jones",
+      "year": 1992,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur britannique.",
+      "source": {
+        "label": "Wikipédia : Phil Jones",
+        "url": "https://fr.wikipedia.org/wiki/Phil_Jones"
+      }
+    },
+    {
+      "id": "alexis-kossyguine",
+      "name": "Alexis Kossyguine",
+      "year": 1904,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Homme politique soviétique, chef du gouvernement de 1964 à octobre 1980.",
+      "source": {
+        "label": "Wikipédia : Alexis Kossyguine",
+        "url": "https://fr.wikipedia.org/wiki/Alexis_Kossyguine"
+      }
+    },
+    {
+      "id": "david-odonkor",
+      "name": "David Odonkor",
+      "year": 1984,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand ayant des origines ghanéennes.",
+      "source": {
+        "label": "Wikipédia : David Odonkor",
+        "url": "https://fr.wikipedia.org/wiki/David_Odonkor"
+      }
+    },
+    {
+      "id": "ivo-van-damme",
+      "name": "Ivo van Damme",
+      "year": 1954,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète belge.",
+      "source": {
+        "label": "Wikipédia : Ivo Van Damme",
+        "url": "https://fr.wikipedia.org/wiki/Ivo_Van_Damme"
+      }
+    },
+    {
+      "id": "amedeo-de-belgique",
+      "name": "Amedeo de Belgique",
+      "year": 1986,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Prince et banquier belge.",
+      "source": {
+        "label": "Wikipédia : Amedeo de Belgique",
+        "url": "https://fr.wikipedia.org/wiki/Amedeo_de_Belgique"
+      }
+    },
+    {
+      "id": "vadis-odjidja-ofoe",
+      "name": "Vadis Odjidja Ofoe",
+      "year": 1989,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Vadis Odjidja Ofoe",
+        "url": "https://fr.wikipedia.org/wiki/Vadis_Odjidja_Ofoe"
+      }
+    }
+  ]
+}

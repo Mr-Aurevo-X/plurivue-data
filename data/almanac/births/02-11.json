@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-11",
+  "people": [
+    {
+      "id": "jennifer-aniston",
+      "name": "Jennifer Aniston",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Aniston",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Aniston"
+      }
+    },
+    {
+      "id": "taylor-lautner",
+      "name": "Taylor Lautner",
+      "year": 1992,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Taylor Lautner",
+        "url": "https://fr.wikipedia.org/wiki/Taylor_Lautner"
+      }
+    },
+    {
+      "id": "sarah-palin",
+      "name": "Sarah Palin",
+      "year": 1964,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Femme politique américaine.",
+      "source": {
+        "label": "Wikipédia : Sarah Palin",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Palin"
+      }
+    },
+    {
+      "id": "rose",
+      "name": "Rosé",
+      "year": 1997,
+      "country": "nz",
+      "domain": "culture",
+      "summary": "Chanteuse néo-zélandaise-sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Rosé (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Ros%C3%A9_(chanteuse)"
+      }
+    },
+    {
+      "id": "yukio-hatoyama",
+      "name": "Yukio Hatoyama",
+      "year": 1947,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Homme politique japonais.",
+      "source": {
+        "label": "Wikipédia : Yukio Hatoyama",
+        "url": "https://fr.wikipedia.org/wiki/Yukio_Hatoyama"
+      }
+    },
+    {
+      "id": "hans-georg-gadamer",
+      "name": "Hans-Georg Gadamer",
+      "year": 1900,
+      "country": "de",
+      "domain": "education",
+      "summary": "Philosophe allemand.",
+      "source": {
+        "label": "Wikipédia : Hans-Georg Gadamer",
+        "url": "https://fr.wikipedia.org/wiki/Hans-Georg_Gadamer"
+      }
+    },
+    {
+      "id": "leslie-nielsen",
+      "name": "Leslie Nielsen",
+      "year": 1926,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Leslie Nielsen",
+        "url": "https://fr.wikipedia.org/wiki/Leslie_Nielsen"
+      }
+    },
+    {
+      "id": "burt-reynolds",
+      "name": "Burt Reynolds",
+      "year": 1936,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Burt Reynolds",
+        "url": "https://fr.wikipedia.org/wiki/Burt_Reynolds"
+      }
+    },
+    {
+      "id": "mike-shinoda",
+      "name": "Mike Shinoda",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain du groupe Linkin Park.",
+      "source": {
+        "label": "Wikipédia : Mike Shinoda",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Shinoda"
+      }
+    },
+    {
+      "id": "rafael-van-der-vaart",
+      "name": "Rafael van der Vaart",
+      "year": 1983,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Rafael van der Vaart",
+        "url": "https://fr.wikipedia.org/wiki/Rafael_van_der_Vaart"
+      }
+    },
+    {
+      "id": "john-surtees",
+      "name": "John Surtees",
+      "year": 1934,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Pilote moto britannique.",
+      "source": {
+        "label": "Wikipédia : John Surtees",
+        "url": "https://fr.wikipedia.org/wiki/John_Surtees"
+      }
+    },
+    {
+      "id": "lucile-randon",
+      "name": "Lucile Randon",
+      "year": 1904,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Ou Sœur André(e), religieuse supercentenaire et doyenne officielle des Français (voire dauphine officieuse de Tava Colo), des Européens et de l'humanité, 4e personne connue comme la plus âgée de tous les temps.",
+      "source": {
+        "label": "Wikipédia : Lucile Randon",
+        "url": "https://fr.wikipedia.org/wiki/Lucile_Randon"
+      }
+    },
+    {
+      "id": "mary-quant",
+      "name": "Mary Quant",
+      "year": 1934,
+      "country": "gb",
+      "domain": "societe",
+      "summary": "Créatrice de mode britannique.",
+      "source": {
+        "label": "Wikipédia : Mary Quant",
+        "url": "https://fr.wikipedia.org/wiki/Mary_Quant"
+      }
+    },
+    {
+      "id": "eric-vanderaerden",
+      "name": "Eric Vanderaerden",
+      "year": 1962,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge, professionnel de 1983 à 1996.",
+      "source": {
+        "label": "Wikipédia : Eric Vanderaerden",
+        "url": "https://fr.wikipedia.org/wiki/Eric_Vanderaerden"
+      }
+    },
+    {
+      "id": "robert-braet",
+      "name": "Robert Braet",
+      "year": 1912,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Robert Braet",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Braet"
+      }
+    }
+  ]
+}

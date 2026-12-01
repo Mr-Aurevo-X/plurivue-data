@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "02-08",
+  "people": [
+    {
+      "id": "james-dean",
+      "name": "James Dean",
+      "year": 1931,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : James Dean",
+        "url": "https://fr.wikipedia.org/wiki/James_Dean"
+      }
+    },
+    {
+      "id": "jack-lemmon",
+      "name": "Jack Lemmon",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jack Lemmon",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Lemmon"
+      }
+    },
+    {
+      "id": "john-williams",
+      "name": "John Williams",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Compositeur et chef d'orchestre américain de musiques de films à grand spectacle.",
+      "source": {
+        "label": "Wikipédia : John Williams (compositeur)",
+        "url": "https://fr.wikipedia.org/wiki/John_Williams_(compositeur)"
+      }
+    },
+    {
+      "id": "john-grisham",
+      "name": "John Grisham",
+      "year": 1955,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancier américain.",
+      "source": {
+        "label": "Wikipédia : John Grisham",
+        "url": "https://fr.wikipedia.org/wiki/John_Grisham"
+      }
+    },
+    {
+      "id": "joshua-kimmich",
+      "name": "Joshua Kimmich",
+      "year": 1995,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Joshua Kimmich",
+        "url": "https://fr.wikipedia.org/wiki/Joshua_Kimmich"
+      }
+    },
+    {
+      "id": "hristo-stoitchkov",
+      "name": "Hristo Stoitchkov",
+      "year": 1966,
+      "country": "bg",
+      "domain": "sport",
+      "summary": "Footballeur bulgare.",
+      "source": {
+        "label": "Wikipédia : Hristo Stoitchkov",
+        "url": "https://fr.wikipedia.org/wiki/Hristo_Stoitchkov"
+      }
+    },
+    {
+      "id": "gary-coleman",
+      "name": "Gary Coleman",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, scénariste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Gary Coleman",
+        "url": "https://fr.wikipedia.org/wiki/Gary_Coleman"
+      }
+    },
+    {
+      "id": "hakan-calhanoglu",
+      "name": "Hakan Çalhanoğlu",
+      "year": 1994,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Hakan Çalhanoğlu",
+        "url": "https://fr.wikipedia.org/wiki/Hakan_%C3%87alhano%C4%9Flu"
+      }
+    },
+    {
+      "id": "wahbi-khazri",
+      "name": "Wahbi Khazri",
+      "year": 1991,
+      "country": "tn",
+      "domain": "sport",
+      "summary": "Footballeur tunisien.",
+      "source": {
+        "label": "Wikipédia : Wahbi Khazri",
+        "url": "https://fr.wikipedia.org/wiki/Wahbi_Khazri"
+      }
+    },
+    {
+      "id": "bruno-martins-indi",
+      "name": "Bruno Martins Indi",
+      "year": 1992,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Bruno Martins Indi",
+        "url": "https://fr.wikipedia.org/wiki/Bruno_Martins_Indi"
+      }
+    },
+    {
+      "id": "carolina-kostner",
+      "name": "Carolina Kostner",
+      "year": 1987,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Patineuse artistique italienne.",
+      "source": {
+        "label": "Wikipédia : Carolina Kostner",
+        "url": "https://fr.wikipedia.org/wiki/Carolina_Kostner"
+      }
+    },
+    {
+      "id": "robert-cailliau",
+      "name": "Robert Cailliau",
+      "year": 1947,
+      "country": "be",
+      "domain": "science",
+      "summary": "Ingénieur et informaticien belge co-inventeur du World Wide Web.",
+      "source": {
+        "label": "Wikipédia : Robert Cailliau",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Cailliau"
+      }
+    }
+  ]
+}

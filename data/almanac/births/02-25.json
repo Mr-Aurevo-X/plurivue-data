@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-25",
+  "people": [
+    {
+      "id": "george-harrison",
+      "name": "George Harrison",
+      "year": 1943,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur, compositeur et guitariste britannique issu du quatuor The Beatles.",
+      "source": {
+        "label": "Wikipédia : George Harrison",
+        "url": "https://fr.wikipedia.org/wiki/George_Harrison"
+      }
+    },
+    {
+      "id": "nestor-kirchner",
+      "name": "Néstor Kirchner",
+      "year": 1950,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Président argentin.",
+      "source": {
+        "label": "Wikipédia : Néstor Kirchner",
+        "url": "https://fr.wikipedia.org/wiki/N%C3%A9stor_Kirchner"
+      }
+    },
+    {
+      "id": "ana-mena",
+      "name": "Ana Mena",
+      "year": 1997,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Chanteuse, actrice et mannequin espagnole.",
+      "source": {
+        "label": "Wikipédia : Ana Mena",
+        "url": "https://fr.wikipedia.org/wiki/Ana_Mena"
+      }
+    },
+    {
+      "id": "anthony-burgess",
+      "name": "Anthony Burgess",
+      "year": 1917,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Anthony Burgess",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Burgess"
+      }
+    },
+    {
+      "id": "jose-maria-aznar",
+      "name": "José María Aznar",
+      "year": 1953,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Homme d'État espagnol, président du gouvernement de 1996 à 2004.",
+      "source": {
+        "label": "Wikipédia : José María Aznar",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Aznar"
+      }
+    },
+    {
+      "id": "amin-maalouf",
+      "name": "Amin Maalouf",
+      "year": 1949,
+      "country": "lb",
+      "domain": "culture",
+      "summary": "Écrivain français d'origine libanaise.",
+      "source": {
+        "label": "Wikipédia : Amin Maalouf",
+        "url": "https://fr.wikipedia.org/wiki/Amin_Maalouf"
+      }
+    },
+    {
+      "id": "park-ji-sung",
+      "name": "Park Ji-sung",
+      "year": 1981,
+      "country": "kr",
+      "domain": "sport",
+      "summary": "Joueur de football sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Park Ji-sung",
+        "url": "https://fr.wikipedia.org/wiki/Park_Ji-sung"
+      }
+    },
+    {
+      "id": "gianluigi-donnarumma",
+      "name": "Gianluigi Donnarumma",
+      "year": 1999,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Gianluigi Donnarumma",
+        "url": "https://fr.wikipedia.org/wiki/Gianluigi_Donnarumma"
+      }
+    },
+    {
+      "id": "arda-guler",
+      "name": "Arda Güler",
+      "year": 2005,
+      "country": "tr",
+      "domain": "sport",
+      "summary": "Footballeur turc.",
+      "source": {
+        "label": "Wikipédia : Arda Güler",
+        "url": "https://fr.wikipedia.org/wiki/Arda_G%C3%BCler"
+      }
+    },
+    {
+      "id": "sean-astin",
+      "name": "Sean Astin",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Sean Astin",
+        "url": "https://fr.wikipedia.org/wiki/Sean_Astin"
+      }
+    },
+    {
+      "id": "rashida-jones",
+      "name": "Rashida Jones",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Rashida Jones",
+        "url": "https://fr.wikipedia.org/wiki/Rashida_Jones"
+      }
+    },
+    {
+      "id": "shehu-shagari",
+      "name": "Shehu Shagari",
+      "year": 1925,
+      "country": "ng",
+      "domain": "politique",
+      "summary": "Homme d'État nigérian, président de la République fédérale du Nigeria.",
+      "source": {
+        "label": "Wikipédia : Shehu Shagari",
+        "url": "https://fr.wikipedia.org/wiki/Shehu_Shagari"
+      }
+    },
+    {
+      "id": "nabil-dirar",
+      "name": "Nabil Dirar",
+      "year": 1986,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur maroco-belge.",
+      "source": {
+        "label": "Wikipédia : Nabil Dirar",
+        "url": "https://fr.wikipedia.org/wiki/Nabil_Dirar"
+      }
+    },
+    {
+      "id": "marc-emmers",
+      "name": "Marc Emmers",
+      "year": 1966,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Marc Emmers",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Emmers"
+      }
+    },
+    {
+      "id": "leopold-gernaey",
+      "name": "Léopold Gernaey",
+      "year": 1927,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Léopold Gernaey",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_Gernaey"
+      }
+    }
+  ]
+}

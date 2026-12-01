@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-16",
+  "people": [
+    {
+      "id": "kim-jong-il",
+      "name": "Kim Jong-il",
+      "year": 1941,
+      "country": "kp",
+      "domain": "politique",
+      "summary": "Homme politique nord-coréen, chef du gouvernement nord-coréen de 1994 à 2011.",
+      "source": {
+        "label": "Wikipédia : Kim Jong-il",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Jong-il"
+      }
+    },
+    {
+      "id": "elizabeth-olsen",
+      "name": "Elizabeth Olsen",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Olsen",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Olsen"
+      }
+    },
+    {
+      "id": "diego-godin",
+      "name": "Diego Godín",
+      "year": 1986,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Diego Godín",
+        "url": "https://fr.wikipedia.org/wiki/Diego_God%C3%ADn"
+      }
+    },
+    {
+      "id": "john-mcenroe",
+      "name": "John McEnroe",
+      "year": 1959,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de tennis américain.",
+      "source": {
+        "label": "Wikipédia : John McEnroe",
+        "url": "https://fr.wikipedia.org/wiki/John_McEnroe"
+      }
+    },
+    {
+      "id": "the-weeknd",
+      "name": "The Weeknd",
+      "year": 1990,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteur de RnB canadien.",
+      "source": {
+        "label": "Wikipédia : The Weeknd",
+        "url": "https://fr.wikipedia.org/wiki/The_Weeknd"
+      }
+    },
+    {
+      "id": "valentino-rossi",
+      "name": "Valentino Rossi",
+      "year": 1979,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Pilote de moto italien.",
+      "source": {
+        "label": "Wikipédia : Valentino Rossi",
+        "url": "https://fr.wikipedia.org/wiki/Valentino_Rossi"
+      }
+    },
+    {
+      "id": "mahershalalhashbaz-ali",
+      "name": "Mahershalalhashbaz Ali",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Mahershala Ali (Mahershalalhashbaz Gilmore dit), acteur américain.",
+      "source": {
+        "label": "Wikipédia : Mahershala Ali",
+        "url": "https://fr.wikipedia.org/wiki/Mahershala_Ali"
+      }
+    },
+    {
+      "id": "iain-banks",
+      "name": "Iain Banks",
+      "year": 1954,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Auteur britannique.",
+      "source": {
+        "label": "Wikipédia : Iain Banks",
+        "url": "https://fr.wikipedia.org/wiki/Iain_Banks"
+      }
+    },
+    {
+      "id": "ice-t",
+      "name": "Ice-T",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteur, acteur, rappeur et chanteur américain du groupe Body Count.",
+      "source": {
+        "label": "Wikipédia : Ice-T",
+        "url": "https://fr.wikipedia.org/wiki/Ice-T"
+      }
+    },
+    {
+      "id": "william-katt",
+      "name": "William Katt",
+      "year": 1951,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : William Katt",
+        "url": "https://fr.wikipedia.org/wiki/William_Katt"
+      }
+    },
+    {
+      "id": "valerie-trierweiler",
+      "name": "Valérie Trierweiler",
+      "year": 1965,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Valérie Trierweiler née Massonneau, journaliste française.",
+      "source": {
+        "label": "Wikipédia : Valérie Trierweiler",
+        "url": "https://fr.wikipedia.org/wiki/Val%C3%A9rie_Trierweiler"
+      }
+    },
+    {
+      "id": "lois-openda",
+      "name": "Loïs Openda",
+      "year": 2000,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Loïs Openda",
+        "url": "https://fr.wikipedia.org/wiki/Lo%C3%AFs_Openda"
+      }
+    },
+    {
+      "id": "margot-frank",
+      "name": "Margot Frank",
+      "year": 1926,
+      "country": "nl",
+      "domain": "societe",
+      "summary": "Sœur d'Anne Frank victimes des camps nazis.",
+      "source": {
+        "label": "Wikipédia : Margot Frank",
+        "url": "https://fr.wikipedia.org/wiki/Margot_Frank"
+      }
+    },
+    {
+      "id": "tia-hellebaut",
+      "name": "Tia Hellebaut",
+      "year": 1978,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète belge.",
+      "source": {
+        "label": "Wikipédia : Tia Hellebaut",
+        "url": "https://fr.wikipedia.org/wiki/Tia_Hellebaut"
+      }
+    },
+    {
+      "id": "jef-mermans",
+      "name": "Jef Mermans",
+      "year": 1922,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jef Mermans",
+        "url": "https://fr.wikipedia.org/wiki/Jef_Mermans"
+      }
+    }
+  ]
+}

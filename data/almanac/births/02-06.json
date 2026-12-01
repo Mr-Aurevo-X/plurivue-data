@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-06",
+  "people": [
+    {
+      "id": "ronald-reagan",
+      "name": "Ronald Reagan",
+      "year": 1911,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Acteur et homme politique américain, 40e président des États-Unis de 1981 à 1989.",
+      "source": {
+        "label": "Wikipédia : Ronald Reagan",
+        "url": "https://fr.wikipedia.org/wiki/Ronald_Reagan"
+      }
+    },
+    {
+      "id": "bob-marley",
+      "name": "Bob Marley",
+      "year": 1945,
+      "country": "jm",
+      "domain": "culture",
+      "summary": "Chanteur de reggae jamaïcain.",
+      "source": {
+        "label": "Wikipédia : Bob Marley",
+        "url": "https://fr.wikipedia.org/wiki/Bob_Marley"
+      }
+    },
+    {
+      "id": "francois-truffaut",
+      "name": "François Truffaut",
+      "year": 1932,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cinéaste français.",
+      "source": {
+        "label": "Wikipédia : François Truffaut",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Truffaut"
+      }
+    },
+    {
+      "id": "eva-braun",
+      "name": "Eva Braun",
+      "year": 1912,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Maîtresse d'Adolf Hitler, qui l'épousa avant leur suicide commun.",
+      "source": {
+        "label": "Wikipédia : Eva Braun",
+        "url": "https://fr.wikipedia.org/wiki/Eva_Braun"
+      }
+    },
+    {
+      "id": "axl-rose",
+      "name": "Axl Rose",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et compositeur du groupe de hard rock américain Guns N' Roses.",
+      "source": {
+        "label": "Wikipédia : Axl Rose",
+        "url": "https://fr.wikipedia.org/wiki/Axl_Rose"
+      }
+    },
+    {
+      "id": "natalie-cole",
+      "name": "Natalie Cole",
+      "year": 1950,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine, fille de Nat King Cole.",
+      "source": {
+        "label": "Wikipédia : Natalie Cole",
+        "url": "https://fr.wikipedia.org/wiki/Natalie_Cole"
+      }
+    },
+    {
+      "id": "leon-goretzka",
+      "name": "Leon Goretzka",
+      "year": 1995,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Leon Goretzka",
+        "url": "https://fr.wikipedia.org/wiki/Leon_Goretzka"
+      }
+    },
+    {
+      "id": "amintore-fanfani",
+      "name": "Amintore Fanfani",
+      "year": 1908,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien (20 novembre 1999).",
+      "source": {
+        "label": "Wikipédia : Amintore Fanfani",
+        "url": "https://fr.wikipedia.org/wiki/Amintore_Fanfani"
+      }
+    },
+    {
+      "id": "w-adys-aw-gomu-ka",
+      "name": "Władysław Gomułka",
+      "year": 1905,
+      "country": "pl",
+      "domain": "politique",
+      "summary": "Homme politique chef d'État de la République populaire de Pologne de 1956 à 1970.",
+      "source": {
+        "label": "Wikipédia : Władysław Gomułka",
+        "url": "https://fr.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Gomu%C5%82ka"
+      }
+    },
+    {
+      "id": "camilo-cienfuegos",
+      "name": "Camilo Cienfuegos",
+      "year": 1932,
+      "country": "cu",
+      "domain": "societe",
+      "summary": "Révolutionnaire cubain.",
+      "source": {
+        "label": "Wikipédia : Camilo Cienfuegos",
+        "url": "https://fr.wikipedia.org/wiki/Camilo_Cienfuegos"
+      }
+    },
+    {
+      "id": "alice-eve",
+      "name": "Alice Eve",
+      "year": 1982,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice anglaise.",
+      "source": {
+        "label": "Wikipédia : Alice Eve",
+        "url": "https://fr.wikipedia.org/wiki/Alice_Eve"
+      }
+    },
+    {
+      "id": "darren-bent",
+      "name": "Darren Bent",
+      "year": 1984,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Darren Bent",
+        "url": "https://fr.wikipedia.org/wiki/Darren_Bent"
+      }
+    },
+    {
+      "id": "davy-roef",
+      "name": "Davy Roef",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Davy Roef",
+        "url": "https://fr.wikipedia.org/wiki/Davy_Roef"
+      }
+    },
+    {
+      "id": "bryan-heynen",
+      "name": "Bryan Heynen",
+      "year": 1997,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Bryan Heynen",
+        "url": "https://fr.wikipedia.org/wiki/Bryan_Heynen"
+      }
+    },
+    {
+      "id": "louise-de-saxe-cobourg",
+      "name": "Louise de Saxe-Cobourg",
+      "year": 2004,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Princesse belge.",
+      "source": {
+        "label": "Wikipédia : Louise de Belgique (2004)",
+        "url": "https://fr.wikipedia.org/wiki/Louise_de_Belgique_(2004)"
+      }
+    }
+  ]
+}

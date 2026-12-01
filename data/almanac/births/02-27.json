@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-27",
+  "people": [
+    {
+      "id": "john-steinbeck",
+      "name": "John Steinbeck",
+      "year": 1902,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain et scénariste américain, prix Nobel de littérature en 1962.",
+      "source": {
+        "label": "Wikipédia : John Steinbeck",
+        "url": "https://fr.wikipedia.org/wiki/John_Steinbeck"
+      }
+    },
+    {
+      "id": "elizabeth-taylor",
+      "name": "Elizabeth Taylor",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Taylor",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Taylor"
+      }
+    },
+    {
+      "id": "joanne-woodward",
+      "name": "Joanne Woodward",
+      "year": 1930,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisatrice, actrice et productrice américaine, Madame veuve Paul Newman.",
+      "source": {
+        "label": "Wikipédia : Joanne Woodward",
+        "url": "https://fr.wikipedia.org/wiki/Joanne_Woodward"
+      }
+    },
+    {
+      "id": "kate-mara",
+      "name": "Kate Mara",
+      "year": 1983,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kate Mara",
+        "url": "https://fr.wikipedia.org/wiki/Kate_Mara"
+      }
+    },
+    {
+      "id": "chelsea-clinton",
+      "name": "Chelsea Clinton",
+      "year": 1980,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Consultante et journaliste américaine, fille de Bill Clinton.",
+      "source": {
+        "label": "Wikipédia : Chelsea Clinton",
+        "url": "https://fr.wikipedia.org/wiki/Chelsea_Clinton"
+      }
+    },
+    {
+      "id": "paul-ric-ur",
+      "name": "Paul Ricœur",
+      "year": 1913,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Paul Ricœur",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Ric%C5%93ur"
+      }
+    },
+    {
+      "id": "lawrence-durrell",
+      "name": "Lawrence Durrell",
+      "year": 1912,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Lawrence Durrell",
+        "url": "https://fr.wikipedia.org/wiki/Lawrence_Durrell"
+      }
+    },
+    {
+      "id": "hou-yifan",
+      "name": "Hou Yifan",
+      "year": 1994,
+      "country": "cn",
+      "domain": "societe",
+      "summary": "Joueuse d'échecs chinoise.",
+      "source": {
+        "label": "Wikipédia : Hou Yifan",
+        "url": "https://fr.wikipedia.org/wiki/Hou_Yifan"
+      }
+    },
+    {
+      "id": "djalma-santos",
+      "name": "Djalma Santos",
+      "year": 1929,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Djalma Santos",
+        "url": "https://fr.wikipedia.org/wiki/Djalma_Santos"
+      }
+    },
+    {
+      "id": "alphonse-areola",
+      "name": "Alphonse Areola",
+      "year": 1993,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Alphonse Areola",
+        "url": "https://fr.wikipedia.org/wiki/Alphonse_Areola"
+      }
+    },
+    {
+      "id": "sergej-milinkovic-savic",
+      "name": "Sergej Milinković-Savić",
+      "year": 1995,
+      "country": "rs",
+      "domain": "sport",
+      "summary": "Footballeur serbe.",
+      "source": {
+        "label": "Wikipédia : Sergej Milinković-Savić",
+        "url": "https://fr.wikipedia.org/wiki/Sergej_Milinkovi%C4%87-Savi%C4%87"
+      }
+    },
+    {
+      "id": "thiago-neves",
+      "name": "Thiago Neves",
+      "year": 1985,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Thiago Neves",
+        "url": "https://fr.wikipedia.org/wiki/Thiago_Neves"
+      }
+    },
+    {
+      "id": "yolande-moreau",
+      "name": "Yolande Moreau",
+      "year": 1953,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Actrice et réalisatrice belge.",
+      "source": {
+        "label": "Wikipédia : Yolande Moreau",
+        "url": "https://fr.wikipedia.org/wiki/Yolande_Moreau"
+      }
+    },
+    {
+      "id": "elodie-ouedraogo",
+      "name": "Élodie Ouédraogo",
+      "year": 1981,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète  de sprint belge.",
+      "source": {
+        "label": "Wikipédia : Élodie Ouédraogo",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lodie_Ou%C3%A9draogo"
+      }
+    },
+    {
+      "id": "largie-ramazani",
+      "name": "Largie Ramazani",
+      "year": 2001,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Largie Ramazani",
+        "url": "https://fr.wikipedia.org/wiki/Largie_Ramazani"
+      }
+    }
+  ]
+}

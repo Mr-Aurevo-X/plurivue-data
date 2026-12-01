@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-02",
+  "people": [
+    {
+      "id": "shakira",
+      "name": "Shakira",
+      "year": 1977,
+      "country": "co",
+      "domain": "culture",
+      "summary": "Chanteuse colombienne.",
+      "source": {
+        "label": "Wikipédia : Shakira",
+        "url": "https://fr.wikipedia.org/wiki/Shakira"
+      }
+    },
+    {
+      "id": "ayn-rand",
+      "name": "Ayn Rand",
+      "year": 1905,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Philosophe, scénariste et romancière américaine.",
+      "source": {
+        "label": "Wikipédia : Ayn Rand",
+        "url": "https://fr.wikipedia.org/wiki/Ayn_Rand"
+      }
+    },
+    {
+      "id": "valery-giscard-d-estaing",
+      "name": "Valéry Giscard d'Estaing",
+      "year": 1926,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français président de la République.",
+      "source": {
+        "label": "Wikipédia : Valéry Giscard d'Estaing",
+        "url": "https://fr.wikipedia.org/wiki/Val%C3%A9ry_Giscard_d'Estaing"
+      }
+    },
+    {
+      "id": "gerard-pique",
+      "name": "Gerard Piqué",
+      "year": 1987,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol et catalan.",
+      "source": {
+        "label": "Wikipédia : Gerard Piqué",
+        "url": "https://fr.wikipedia.org/wiki/Gerard_Piqu%C3%A9"
+      }
+    },
+    {
+      "id": "farrah-fawcett",
+      "name": "Farrah Fawcett",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Farrah Fawcett",
+        "url": "https://fr.wikipedia.org/wiki/Farrah_Fawcett"
+      }
+    },
+    {
+      "id": "dana-international",
+      "name": "Dana International",
+      "year": 1972,
+      "country": "il",
+      "domain": "culture",
+      "summary": "Auteure-compositrice-interprète israélienne.",
+      "source": {
+        "label": "Wikipédia : Dana International",
+        "url": "https://fr.wikipedia.org/wiki/Dana_International"
+      }
+    },
+    {
+      "id": "gemma-arterton",
+      "name": "Gemma Arterton",
+      "year": 1986,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice anglaise.",
+      "source": {
+        "label": "Wikipédia : Gemma Arterton",
+        "url": "https://fr.wikipedia.org/wiki/Gemma_Arterton"
+      }
+    },
+    {
+      "id": "stan-getz",
+      "name": "Stan Getz",
+      "year": 1927,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : Stan Getz",
+        "url": "https://fr.wikipedia.org/wiki/Stan_Getz"
+      }
+    },
+    {
+      "id": "dale-mortensen",
+      "name": "Dale Mortensen",
+      "year": 1939,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain, Prix Nobel d'économie en 2010.",
+      "source": {
+        "label": "Wikipédia : Dale Mortensen",
+        "url": "https://fr.wikipedia.org/wiki/Dale_Mortensen"
+      }
+    },
+    {
+      "id": "alpha-oumar-konare",
+      "name": "Alpha Oumar Konaré",
+      "year": 1946,
+      "country": "ml",
+      "domain": "politique",
+      "summary": "Homme politique malien, président du Mali de 1992 à 2002.",
+      "source": {
+        "label": "Wikipédia : Alpha Oumar Konaré",
+        "url": "https://fr.wikipedia.org/wiki/Alpha_Oumar_Konar%C3%A9"
+      }
+    },
+    {
+      "id": "abba-eban",
+      "name": "Abba Eban",
+      "year": 1915,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Diplomate et homme politique israélien.",
+      "source": {
+        "label": "Wikipédia : Abba Eban",
+        "url": "https://fr.wikipedia.org/wiki/Abba_Eban"
+      }
+    },
+    {
+      "id": "carolina-kluft",
+      "name": "Carolina Klüft",
+      "year": 1983,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Athlète suédoise.",
+      "source": {
+        "label": "Wikipédia : Carolina Klüft",
+        "url": "https://fr.wikipedia.org/wiki/Carolina_Kl%C3%BCft"
+      }
+    },
+    {
+      "id": "christiane-taubira",
+      "name": "Christiane Taubira",
+      "year": 1952,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française.",
+      "source": {
+        "label": "Wikipédia : Christiane Taubira",
+        "url": "https://fr.wikipedia.org/wiki/Christiane_Taubira"
+      }
+    },
+    {
+      "id": "lucas-bergvall",
+      "name": "Lucas Bergvall",
+      "year": 2006,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Footballeur suédois.",
+      "source": {
+        "label": "Wikipédia : Lucas Bergvall",
+        "url": "https://fr.wikipedia.org/wiki/Lucas_Bergvall"
+      }
+    },
+    {
+      "id": "gregory-mertens",
+      "name": "Gregory Mertens",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge (1991-2015).",
+      "source": {
+        "label": "Wikipédia : Gregory Mertens",
+        "url": "https://fr.wikipedia.org/wiki/Gregory_Mertens"
+      }
+    }
+  ]
+}

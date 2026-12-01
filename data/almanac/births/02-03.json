@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-03",
+  "people": [
+    {
+      "id": "simone-weil",
+      "name": "Simone Weil",
+      "year": 1909,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Philosophe française.",
+      "source": {
+        "label": "Wikipédia : Simone Weil",
+        "url": "https://fr.wikipedia.org/wiki/Simone_Weil"
+      }
+    },
+    {
+      "id": "paul-auster",
+      "name": "Paul Auster",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteur américain.",
+      "source": {
+        "label": "Wikipédia : Paul Auster",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Auster"
+      }
+    },
+    {
+      "id": "blaise-compaore",
+      "name": "Blaise Compaoré",
+      "year": 1951,
+      "country": "ci",
+      "domain": "politique",
+      "summary": "Homme politique burkinabé, ancien président du Burkina Faso.",
+      "source": {
+        "label": "Wikipédia : Blaise Compaoré",
+        "url": "https://fr.wikipedia.org/wiki/Blaise_Compaor%C3%A9"
+      }
+    },
+    {
+      "id": "carlos-filipe-ximenes-belo",
+      "name": "Carlos Filipe Ximenes Belo",
+      "year": 1948,
+      "country": "tl",
+      "domain": "societe",
+      "summary": "Homme d'Église est-timorais, co-lauréat du prix Nobel de la paix de 1996.",
+      "source": {
+        "label": "Wikipédia : Carlos Filipe Ximenes Belo",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Filipe_Ximenes_Belo"
+      }
+    },
+    {
+      "id": "henning-mankell",
+      "name": "Henning Mankell",
+      "year": 1948,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Écrivain suédois.",
+      "source": {
+        "label": "Wikipédia : Henning Mankell",
+        "url": "https://fr.wikipedia.org/wiki/Henning_Mankell"
+      }
+    },
+    {
+      "id": "isla-fisher",
+      "name": "Isla Fisher",
+      "year": 1976,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice et romancière australienne.",
+      "source": {
+        "label": "Wikipédia : Isla Fisher",
+        "url": "https://fr.wikipedia.org/wiki/Isla_Fisher"
+      }
+    },
+    {
+      "id": "joan-capdevila",
+      "name": "Joan Capdevila",
+      "year": 1978,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol, champion du monde 2010.",
+      "source": {
+        "label": "Wikipédia : Joan Capdevila",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Capdevila"
+      }
+    },
+    {
+      "id": "kamil-glik",
+      "name": "Kamil Glik",
+      "year": 1988,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Footballeur polonais.",
+      "source": {
+        "label": "Wikipédia : Kamil Glik",
+        "url": "https://fr.wikipedia.org/wiki/Kamil_Glik"
+      }
+    },
+    {
+      "id": "gregory-van-der-wiel",
+      "name": "Gregory van der Wiel",
+      "year": 1988,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Gregory van der Wiel",
+        "url": "https://fr.wikipedia.org/wiki/Gregory_van_der_Wiel"
+      }
+    },
+    {
+      "id": "michael-cimino",
+      "name": "Michael Cimino",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Cimino",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Cimino"
+      }
+    },
+    {
+      "id": "warwick-davis",
+      "name": "Warwick Davis",
+      "year": 1970,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Warwick Davis",
+        "url": "https://fr.wikipedia.org/wiki/Warwick_Davis"
+      }
+    },
+    {
+      "id": "sean-kingston",
+      "name": "Sean Kingston",
+      "year": 1990,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Sean Kingston",
+        "url": "https://fr.wikipedia.org/wiki/Sean_Kingston"
+      }
+    },
+    {
+      "id": "matias-fernandez-pardo",
+      "name": "Matias Fernandez Pardo",
+      "year": 2005,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de football belge.",
+      "source": {
+        "label": "Wikipédia : Matías Fernández-Pardo",
+        "url": "https://fr.wikipedia.org/wiki/Mat%C3%ADas_Fern%C3%A1ndez-Pardo"
+      }
+    },
+    {
+      "id": "stan-ockers",
+      "name": "Stan Ockers",
+      "year": 1920,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Stan Ockers",
+        "url": "https://fr.wikipedia.org/wiki/Stan_Ockers"
+      }
+    },
+    {
+      "id": "gilbert-desmet",
+      "name": "Gilbert Desmet",
+      "year": 1931,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Gilbert Desmet",
+        "url": "https://fr.wikipedia.org/wiki/Gilbert_Desmet"
+      }
+    }
+  ]
+}

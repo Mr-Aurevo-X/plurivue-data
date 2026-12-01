@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "02-24",
+  "people": [
+    {
+      "id": "steve-jobs",
+      "name": "Steve Jobs",
+      "year": 1955,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Entrepreneur américain, cofondateur américain de la société Apple.",
+      "source": {
+        "label": "Wikipédia : Steve Jobs",
+        "url": "https://fr.wikipedia.org/wiki/Steve_Jobs"
+      }
+    },
+    {
+      "id": "judith-butler",
+      "name": "Judith Butler",
+      "year": 1956,
+      "country": "us",
+      "domain": "education",
+      "summary": "Professeur, philosophe et féministe américaine.",
+      "source": {
+        "label": "Wikipédia : Judith Butler",
+        "url": "https://fr.wikipedia.org/wiki/Judith_Butler"
+      }
+    },
+    {
+      "id": "erna-solberg",
+      "name": "Erna Solberg",
+      "year": 1961,
+      "country": "no",
+      "domain": "politique",
+      "summary": "Première ministre norvégienne.",
+      "source": {
+        "label": "Wikipédia : Erna Solberg",
+        "url": "https://fr.wikipedia.org/wiki/Erna_Solberg"
+      }
+    },
+    {
+      "id": "david-wineland",
+      "name": "David Wineland",
+      "year": 1944,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique 2012.",
+      "source": {
+        "label": "Wikipédia : David Wineland",
+        "url": "https://fr.wikipedia.org/wiki/David_Wineland"
+      }
+    },
+    {
+      "id": "alain-prost",
+      "name": "Alain Prost",
+      "year": 1955,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Coureur automobile français.",
+      "source": {
+        "label": "Wikipédia : Alain Prost",
+        "url": "https://fr.wikipedia.org/wiki/Alain_Prost"
+      }
+    },
+    {
+      "id": "floyd-mayweather-jr",
+      "name": "Floyd Mayweather Jr.",
+      "year": 1977,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Jr., boxeur américain.",
+      "source": {
+        "label": "Wikipédia : Floyd Mayweather, Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Floyd_Mayweather,_Jr."
+      }
+    },
+    {
+      "id": "bettino-craxi",
+      "name": "Bettino Craxi",
+      "year": 1934,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien.",
+      "source": {
+        "label": "Wikipédia : Bettino Craxi",
+        "url": "https://fr.wikipedia.org/wiki/Bettino_Craxi"
+      }
+    },
+    {
+      "id": "billy-zane",
+      "name": "Billy Zane",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, producteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Billy Zane",
+        "url": "https://fr.wikipedia.org/wiki/Billy_Zane"
+      }
+    },
+    {
+      "id": "denis-law",
+      "name": "Denis Law",
+      "year": 1940,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur écossais.",
+      "source": {
+        "label": "Wikipédia : Denis Law",
+        "url": "https://fr.wikipedia.org/wiki/Denis_Law"
+      }
+    },
+    {
+      "id": "michel-legrand",
+      "name": "Michel Legrand",
+      "year": 1932,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Michel Legrand",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Legrand"
+      }
+    },
+    {
+      "id": "lleyton-hewitt",
+      "name": "Lleyton Hewitt",
+      "year": 1981,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueur de tennis professionnel australien.",
+      "source": {
+        "label": "Wikipédia : Lleyton Hewitt",
+        "url": "https://fr.wikipedia.org/wiki/Lleyton_Hewitt"
+      }
+    },
+    {
+      "id": "jayalalithaa-jayaram",
+      "name": "Jayalalithaa Jayaram",
+      "year": 1948,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Actrice tamoule et femme politique indienne.",
+      "source": {
+        "label": "Wikipédia : Jayalalithaa",
+        "url": "https://fr.wikipedia.org/wiki/Jayalalithaa"
+      }
+    },
+    {
+      "id": "christian-kabasele",
+      "name": "Christian Kabasele",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Christian Kabasele",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Kabasele"
+      }
+    },
+    {
+      "id": "gaston-reiff",
+      "name": "Gaston Reiff",
+      "year": 1921,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur de fond belge.",
+      "source": {
+        "label": "Wikipédia : Gaston Reiff",
+        "url": "https://fr.wikipedia.org/wiki/Gaston_Reiff"
+      }
+    },
+    {
+      "id": "plastic-bertrand",
+      "name": "Plastic Bertrand",
+      "year": 1954,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur belge.",
+      "source": {
+        "label": "Wikipédia : Plastic Bertrand",
+        "url": "https://fr.wikipedia.org/wiki/Plastic_Bertrand"
+      }
+    }
+  ]
+}
