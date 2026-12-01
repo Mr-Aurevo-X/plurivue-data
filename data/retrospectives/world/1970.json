@@ -1,0 +1,168 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1970,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1970",
+  "moments": [
+    {
+      "id": "fin-guerre-biafra",
+      "date": "1970-01-15",
+      "title": "Fin de la guerre du Biafra",
+      "summary": "Les forces biafraises capitulent ; la guerre et la famine provoquée par le blocus ont fait de 500 000 à deux millions de morts selon les estimations.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Biafra"
+        }
+      ]
+    },
+    {
+      "id": "tnp-entree-vigueur",
+      "date": "1970-03-05",
+      "title": "Le traité sur la non-prolifération nucléaire entre en vigueur",
+      "summary": "Ratifié par les États-Unis, l'URSS et le Royaume-Uni ainsi que par plus de quarante autres États, le TNP devient applicable.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_la_non-prolif%C3%A9ration_des_armes_nucl%C3%A9aires"
+        }
+      ]
+    },
+    {
+      "id": "apollo-13",
+      "date": "1970-04-17",
+      "title": "Retour de l'équipage d'Apollo 13 après une explosion à bord",
+      "summary": "L'explosion d'un réservoir d'oxygène contraint la NASA à annuler l'alunissage ; les trois astronautes regagnent la Terre sains et saufs.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Apollo_13"
+        }
+      ]
+    },
+    {
+      "id": "premier-jour-de-la-terre",
+      "date": "1970-04-22",
+      "title": "Premier Jour de la Terre",
+      "summary": "Environ 20 millions d'Américains participent à des manifestations en faveur de l'environnement, qui contribuent à la création de l'agence fédérale de protection de l'environnement (EPA).",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Jour_de_la_Terre"
+        }
+      ]
+    },
+    {
+      "id": "septembre-noir-jordanie",
+      "date": "1970-09-16",
+      "title": "« Septembre noir » : affrontements entre l'armée jordanienne et les fedayins palestiniens",
+      "summary": "Le roi Hussein lance l'armée contre les organisations palestiniennes armées ; les combats font des milliers de morts et les fedayins se replient au Liban.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Septembre_noir_(1970-1971)"
+        }
+      ]
+    },
+    {
+      "id": "cyclone-bhola",
+      "date": "1970-11-12",
+      "title": "Le cyclone de Bhola ravage le Pakistan oriental",
+      "summary": "Le cyclone et la surcote qui l'accompagne font plusieurs centaines de milliers de morts dans l'actuel Bangladesh, l'une des pires catastrophes naturelles du XXe siècle.",
+      "category": "catastrophes",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cyclone_de_Bhola"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-moscou-1970",
+      "title": "Traité de Moscou entre la RFA et l'URSS",
+      "summary": "Signé dans le cadre de l'Ostpolitik de Willy Brandt, il consacre le renoncement à la force et l'inviolabilité des frontières en Europe.",
+      "adopted_on": "1970-08-12",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité de Moscou (1970)",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Moscou_(1970)"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1970",
+      "label": "Croissance du PIB mondial",
+      "value": 3.8,
+      "unit": "%",
+      "previous": 6.0,
+      "change": -2.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1970",
+      "label": "Population mondiale",
+      "value": 3.68,
+      "unit": "milliards",
+      "previous": 3.605,
+      "change": 2.1,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "allende-elu",
+      "date": "1970-09-04",
+      "kind": "election",
+      "title": "Salvador Allende arrive en tête de la présidentielle chilienne",
+      "summary": "Le candidat socialiste de l'Unité populaire obtient la majorité relative ; il est confirmé par le Congrès en octobre.",
+      "sources": [
+        {
+          "label": "Wikipédia : Salvador Allende",
+          "url": "https://fr.wikipedia.org/wiki/Salvador_Allende"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "cyclone-bhola",
+    "fin-guerre-biafra",
+    "tnp-entree-vigueur"
+  ]
+}

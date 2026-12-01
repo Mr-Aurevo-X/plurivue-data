@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1971,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1971",
+  "moments": [
+    {
+      "id": "guerre-liberation-bangladesh",
+      "date": "1971-03-26",
+      "title": "Début de la guerre de libération du Bangladesh",
+      "summary": "La répression menée par l'armée pakistanaise au Pakistan oriental entraîne une guerre ; après l'intervention de l'Inde en décembre, le Bangladesh devient indépendant le 16 décembre. Des millions de personnes ont fui vers l'Inde.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_de_lib%C3%A9ration_du_Bangladesh"
+        }
+      ]
+    },
+    {
+      "id": "choc-nixon",
+      "date": "1971-08-15",
+      "title": "Richard Nixon suspend la convertibilité du dollar en or",
+      "summary": "La décision américaine met fin de fait au système monétaire de Bretton Woods et ouvre la voie aux changes flottants.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Nixon_shock"
+        }
+      ]
+    },
+    {
+      "id": "chine-onu",
+      "date": "1971-10-25",
+      "title": "La République populaire de Chine obtient le siège de la Chine à l'ONU",
+      "summary": "La résolution 2758 de l'Assemblée générale reconnaît les représentants de Pékin comme seuls représentants légitimes de la Chine, aux dépens de Taïwan.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9solution_2758_de_l'Assembl%C3%A9e_g%C3%A9n%C3%A9rale_des_Nations_unies"
+        }
+      ]
+    },
+    {
+      "id": "intel-4004",
+      "date": "1971-11-15",
+      "title": "Intel commercialise le premier microprocesseur",
+      "summary": "Le 4004 réunit sur une seule puce les fonctions d'une unité centrale de calcul, ouvrant l'ère de la micro-informatique.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Intel_4004"
+        }
+      ]
+    },
+    {
+      "id": "fondation-msf",
+      "date": "1971-12-22",
+      "title": "Création de Médecins sans frontières",
+      "summary": "Des médecins et journalistes français fondent l'organisation humanitaire, marqués notamment par la guerre du Biafra.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/M%C3%A9decins_sans_fronti%C3%A8res"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-ramsar",
+      "title": "Convention de Ramsar sur les zones humides",
+      "summary": "Signée en Iran, elle est l'un des premiers traités mondiaux de protection de la nature, consacré aux zones humides d'importance internationale.",
+      "adopted_on": "1971-02-02",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention de Ramsar",
+          "url": "https://fr.wikipedia.org/wiki/Convention_de_Ramsar"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1971",
+      "label": "Croissance du PIB mondial",
+      "value": 4.1,
+      "unit": "%",
+      "previous": 3.8,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1971",
+      "label": "Population mondiale",
+      "value": 3.759,
+      "unit": "milliards",
+      "previous": 3.68,
+      "change": 2.12,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "guerre-liberation-bangladesh",
+    "choc-nixon",
+    "chine-onu"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1977,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1977",
+  "moments": [
+    {
+      "id": "catastrophe-tenerife",
+      "date": "1977-03-27",
+      "title": "Collision de deux Boeing 747 à Tenerife",
+      "summary": "L'accident, sur une piste noyée dans le brouillard, fait 583 morts, le plus meurtrier de l'histoire de l'aviation civile.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Catastrophe_de_Tenerife"
+        }
+      ]
+    },
+    {
+      "id": "lancement-voyager",
+      "date": "1977-09-05",
+      "title": "Lancement de la sonde Voyager 1",
+      "summary": "Après Voyager 2 en août, la sonde de la NASA part explorer Jupiter et Saturne ; elle deviendra le premier objet humain à atteindre l'espace interstellaire.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Voyager_1"
+        }
+      ]
+    },
+    {
+      "id": "mort-steve-biko",
+      "date": "1977-09-12",
+      "title": "Mort en détention de Steve Biko",
+      "summary": "Le militant anti-apartheid meurt des suites de mauvais traitements policiers ; le Conseil de sécurité impose ensuite un embargo obligatoire sur les armes à l'Afrique du Sud.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Steve_Biko"
+        }
+      ]
+    },
+    {
+      "id": "dernier-cas-variole",
+      "date": "1977-10-26",
+      "title": "Dernier cas de variole naturelle recensé, en Somalie",
+      "summary": "Le cuisinier Ali Maow Maalin est le dernier malade connu de variole contractée naturellement, étape décisive vers l'éradication.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Variole"
+        }
+      ]
+    },
+    {
+      "id": "sadate-jerusalem",
+      "date": "1977-11-19",
+      "title": "Anouar el-Sadate se rend à Jérusalem",
+      "summary": "Premier dirigeant arabe à visiter officiellement Israël, le président égyptien s'adresse à la Knesset.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Anouar_el-Sadate"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "protocoles-additionnels-geneve",
+      "title": "Protocoles additionnels aux conventions de Genève",
+      "summary": "Ils renforcent la protection des victimes des conflits armés internationaux et non internationaux.",
+      "adopted_on": "1977-06-08",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Conventions de Genève",
+          "url": "https://fr.wikipedia.org/wiki/Conventions_de_Gen%C3%A8ve"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1977",
+      "label": "Croissance du PIB mondial",
+      "value": 3.9,
+      "unit": "%",
+      "previous": 5.2,
+      "change": -1.3,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1977",
+      "label": "Population mondiale",
+      "value": 4.209,
+      "unit": "milliards",
+      "previous": 4.136,
+      "change": 1.77,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "begin-premier-ministre",
+      "date": "1977-06-20",
+      "kind": "government",
+      "title": "Menahem Begin devient Premier ministre d'Israël",
+      "summary": "La victoire du Likoud met fin à près de trente ans de domination travailliste.",
+      "sources": [
+        {
+          "label": "Wikipédia : Menahem Begin",
+          "url": "https://fr.wikipedia.org/wiki/Menahem_Begin"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "dernier-cas-variole",
+    "sadate-jerusalem",
+    "lancement-voyager"
+  ]
+}

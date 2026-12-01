@@ -1,0 +1,154 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1978,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1978",
+  "moments": [
+    {
+      "id": "maree-noire-amoco-cadiz",
+      "date": "1978-03-16",
+      "title": "Marée noire de l'Amoco Cadiz en Bretagne",
+      "summary": "Le naufrage du pétrolier libère plus de 200 000 tonnes de brut sur les côtes bretonnes.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Amoco_Cadiz"
+        }
+      ]
+    },
+    {
+      "id": "premier-bebe-fiv",
+      "date": "1978-07-25",
+      "title": "Naissance de Louise Brown, premier bébé conçu par fécondation in vitro",
+      "summary": "La naissance au Royaume-Uni consacre les travaux de Robert Edwards et Patrick Steptoe ; Edwards recevra le Nobel de médecine 2010.",
+      "category": "science",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Louise_Brown"
+        }
+      ]
+    },
+    {
+      "id": "accords-camp-david",
+      "date": "1978-09-17",
+      "title": "Accords de Camp David entre l'Égypte et Israël",
+      "summary": "Sous l'égide de Jimmy Carter, Anouar el-Sadate et Menahem Begin signent un cadre de paix ; ils reçoivent le Nobel de la paix.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Camp_David"
+        }
+      ]
+    },
+    {
+      "id": "jean-paul-ii",
+      "date": "1978-10-16",
+      "title": "Karol Wojtyła élu pape sous le nom de Jean-Paul II",
+      "summary": "Premier pape non italien depuis plus de quatre siècles, l'archevêque de Cracovie jouera un rôle dans la contestation du régime communiste en Pologne.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Jean-Paul_II"
+        }
+      ]
+    },
+    {
+      "id": "reformes-deng",
+      "date": "1978-12-18",
+      "title": "La Chine engage la politique de « réforme et d'ouverture »",
+      "summary": "Le troisième plénum du XIe Comité central consacre la ligne de Deng Xiaoping, qui transforme l'économie chinoise.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_%C3%A9conomique_chinoise"
+        }
+      ]
+    },
+    {
+      "id": "invasion-cambodge",
+      "date": "1978-12-25",
+      "title": "Le Viêt Nam envahit le Cambodge",
+      "summary": "L'offensive vietnamienne chasse les Khmers rouges de Phnom Penh le 7 janvier 1979.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_entre_le_Cambodge_et_le_Vietnam"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "declaration-alma-ata",
+      "title": "Déclaration d'Alma-Ata sur les soins de santé primaires",
+      "summary": "Adoptée lors d'une conférence de l'OMS et de l'UNICEF, elle fait des soins de santé primaires la clé de « la santé pour tous ».",
+      "adopted_on": "1978-09-12",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Déclaration d'Alma-Ata",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_d'Alma-Ata"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1978",
+      "label": "Croissance du PIB mondial",
+      "value": 4.1,
+      "unit": "%",
+      "previous": 3.9,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1978",
+      "label": "Population mondiale",
+      "value": 4.283,
+      "unit": "milliards",
+      "previous": 4.209,
+      "change": 1.77,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "reformes-deng",
+    "accords-camp-david",
+    "premier-bebe-fiv"
+  ]
+}

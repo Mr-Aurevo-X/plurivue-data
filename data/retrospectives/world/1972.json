@@ -1,0 +1,194 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1972,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1972",
+  "moments": [
+    {
+      "id": "bloody-sunday",
+      "date": "1972-01-30",
+      "title": "« Bloody Sunday » à Derry en Irlande du Nord",
+      "summary": "Des parachutistes britanniques tirent sur une manifestation pour les droits civiques et tuent treize personnes ; une enquête publique conclura en 2010 que les victimes n'étaient pas armées.",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bloody_Sunday_(1972)"
+        }
+      ]
+    },
+    {
+      "id": "nixon-en-chine",
+      "date": "1972-02-21",
+      "title": "Richard Nixon se rend en Chine",
+      "summary": "Première visite d'un président américain en République populaire de Chine ; le communiqué de Shanghai ouvre la normalisation des relations.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Visite_de_Richard_Nixon_en_Chine_en_1972"
+        }
+      ]
+    },
+    {
+      "id": "limites-croissance",
+      "date": "1972-03-02",
+      "title": "Publication du rapport « Les Limites à la croissance »",
+      "summary": "Commandé par le Club de Rome à des chercheurs du MIT, le rapport modélise les risques d'une croissance exponentielle dans un monde aux ressources finies.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Les_Limites_%C3%A0_la_croissance"
+        }
+      ]
+    },
+    {
+      "id": "conference-stockholm",
+      "date": "1972-06-05",
+      "title": "La conférence de Stockholm met l'environnement à l'agenda mondial",
+      "summary": "Première grande conférence de l'ONU sur l'environnement humain ; elle aboutit à la création du Programme des Nations unies pour l'environnement (PNUE).",
+      "category": "climat",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_des_Nations_unies_sur_l'environnement"
+        }
+      ]
+    },
+    {
+      "id": "watergate-cambriolage",
+      "date": "1972-06-17",
+      "title": "Cambriolage du Watergate à Washington",
+      "summary": "L'arrestation de cambrioleurs au siège du Parti démocrate déclenche un scandale qui conduira à la démission de Richard Nixon en 1974.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Scandale_du_Watergate"
+        }
+      ]
+    },
+    {
+      "id": "prise-otages-munich",
+      "date": "1972-09-05",
+      "title": "Prise d'otages aux Jeux olympiques de Munich",
+      "summary": "Un commando palestinien de Septembre noir attaque la délégation israélienne ; onze athlètes et entraîneurs israéliens et un policier allemand sont tués.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Prise_d'otages_des_Jeux_olympiques_de_Munich"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "convention-armes-biologiques",
+      "title": "Convention sur l'interdiction des armes biologiques",
+      "summary": "Ouverte à la signature à Londres, Moscou et Washington, elle est le premier traité interdisant une catégorie entière d'armes de destruction massive.",
+      "adopted_on": "1972-04-10",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention sur l'interdiction des armes biologiques",
+          "url": "https://fr.wikipedia.org/wiki/Convention_sur_l'interdiction_des_armes_biologiques"
+        }
+      ]
+    },
+    {
+      "id": "salt-abm",
+      "title": "Accords SALT I et traité ABM",
+      "summary": "Signés à Moscou par Richard Nixon et Léonid Brejnev, ils limitent les lanceurs stratégiques et les systèmes de défense antimissile.",
+      "adopted_on": "1972-05-26",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité ABM",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_ABM"
+        }
+      ]
+    },
+    {
+      "id": "convention-patrimoine-mondial",
+      "title": "Convention du patrimoine mondial de l'UNESCO",
+      "summary": "Adoptée par la Conférence générale de l'UNESCO, elle protège les sites culturels et naturels de valeur universelle exceptionnelle.",
+      "adopted_on": "1972-11-16",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention du patrimoine mondial",
+          "url": "https://fr.wikipedia.org/wiki/Convention_du_patrimoine_mondial"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1972",
+      "label": "Croissance du PIB mondial",
+      "value": 5.5,
+      "unit": "%",
+      "previous": 4.1,
+      "change": 1.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1972",
+      "label": "Population mondiale",
+      "value": 3.834,
+      "unit": "milliards",
+      "previous": 3.759,
+      "change": 2.02,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "nixon-reelu",
+      "date": "1972-11-07",
+      "kind": "election",
+      "title": "Richard Nixon réélu président des États-Unis",
+      "summary": "Il bat largement le démocrate George McGovern.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1972",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1972"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "nixon-en-chine",
+    "conference-stockholm",
+    "prise-otages-munich"
+  ]
+}

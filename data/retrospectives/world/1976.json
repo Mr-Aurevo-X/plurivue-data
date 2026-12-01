@@ -1,0 +1,167 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1976,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1976",
+  "moments": [
+    {
+      "id": "pactes-entree-vigueur",
+      "date": "1976-03-23",
+      "title": "Les Pactes internationaux relatifs aux droits de l'homme entrent en vigueur",
+      "summary": "Après le Pacte sur les droits économiques, sociaux et culturels en janvier, le Pacte sur les droits civils et politiques devient applicable.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_international_relatif_aux_droits_civils_et_politiques"
+        }
+      ]
+    },
+    {
+      "id": "soulevement-soweto",
+      "date": "1976-06-16",
+      "title": "Soulèvement de Soweto en Afrique du Sud",
+      "summary": "La police tire sur des écoliers qui protestent contre l'imposition de l'afrikaans ; la répression des émeutes fait des centaines de morts.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89meutes_de_Soweto"
+        }
+      ]
+    },
+    {
+      "id": "catastrophe-seveso",
+      "date": "1976-07-10",
+      "title": "Catastrophe de Seveso en Italie",
+      "summary": "Un nuage de dioxine s'échappe d'une usine chimique ; l'accident inspirera la réglementation européenne sur les risques industriels.",
+      "category": "climat",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Catastrophe_de_Seveso"
+        }
+      ]
+    },
+    {
+      "id": "seisme-tangshan",
+      "date": "1976-07-28",
+      "title": "Séisme de Tangshan en Chine",
+      "summary": "Le tremblement de terre détruit la ville ; le bilan officiel est d'environ 240 000 morts.",
+      "category": "catastrophes",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1976_%C3%A0_Tangshan"
+        }
+      ]
+    },
+    {
+      "id": "premiere-epidemie-ebola",
+      "date": "1976-08-26",
+      "title": "Premières épidémies de fièvre Ebola identifiées",
+      "summary": "Des épidémies au Zaïre et au Soudan conduisent à l'identification d'un nouveau virus, nommé d'après la rivière Ebola.",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Maladie_%C3%A0_virus_Ebola"
+        }
+      ]
+    },
+    {
+      "id": "mort-mao",
+      "date": "1976-09-09",
+      "title": "Mort de Mao Zedong",
+      "summary": "La mort du fondateur de la République populaire est suivie de l'arrestation de la « bande des Quatre » et de la fin de la Révolution culturelle.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mao_Zedong"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1976",
+      "label": "Croissance du PIB mondial",
+      "value": 5.2,
+      "unit": "%",
+      "previous": 0.8,
+      "change": 4.4,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1976",
+      "label": "Population mondiale",
+      "value": 4.136,
+      "unit": "milliards",
+      "previous": 4.062,
+      "change": 1.81,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "coup-argentine",
+      "date": "1976-03-24",
+      "kind": "government",
+      "title": "Coup d'État militaire en Argentine",
+      "summary": "La junte renverse Isabel Perón ; la dictature, responsable de milliers de disparitions, dure jusqu'en 1983.",
+      "sources": [
+        {
+          "label": "Wikipédia : Coup d'État de 1976 en Argentine",
+          "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_de_1976_en_Argentine"
+        }
+      ]
+    },
+    {
+      "id": "carter-elu",
+      "date": "1976-11-02",
+      "kind": "election",
+      "title": "Jimmy Carter élu président des États-Unis",
+      "summary": "Le démocrate bat le président sortant Gerald Ford.",
+      "sources": [
+        {
+          "label": "Wikipédia : Élection présidentielle américaine de 1976",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1976"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "mort-mao",
+    "seisme-tangshan",
+    "soulevement-soweto"
+  ]
+}

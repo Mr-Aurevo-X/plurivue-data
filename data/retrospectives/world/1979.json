@@ -1,0 +1,170 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1979,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1979",
+  "moments": [
+    {
+      "id": "revolution-iranienne",
+      "date": "1979-02-01",
+      "title": "Révolution iranienne : retour de l'ayatollah Khomeini",
+      "summary": "Après le départ du chah, Rouhollah Khomeini rentre d'exil ; la République islamique est proclamée le 1er avril. En novembre, des étudiants prennent en otage le personnel de l'ambassade américaine.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_iranienne"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Crise_iranienne_des_otages"
+        }
+      ]
+    },
+    {
+      "id": "three-mile-island",
+      "date": "1979-03-28",
+      "title": "Accident nucléaire de Three Mile Island",
+      "summary": "La fusion partielle d'un réacteur en Pennsylvanie est le plus grave accident nucléaire civil aux États-Unis.",
+      "category": "technologie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accident_nucl%C3%A9aire_de_Three_Mile_Island"
+        }
+      ]
+    },
+    {
+      "id": "revolution-sandiniste",
+      "date": "1979-07-19",
+      "title": "Victoire de la révolution sandiniste au Nicaragua",
+      "summary": "Le Front sandiniste de libération nationale renverse la dictature d'Anastasio Somoza.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_sandiniste"
+        }
+      ]
+    },
+    {
+      "id": "eradication-variole-certifiee",
+      "date": "1979-12-09",
+      "title": "Une commission mondiale certifie l'éradication de la variole",
+      "summary": "Les experts réunis par l'OMS concluent que la maladie a disparu ; l'Assemblée mondiale de la santé l'entérine en mai 1980.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Variole"
+        }
+      ]
+    },
+    {
+      "id": "invasion-afghanistan",
+      "date": "1979-12-27",
+      "title": "L'URSS intervient militairement en Afghanistan",
+      "summary": "Les troupes soviétiques entrent dans le pays et installent Babrak Karmal au pouvoir ; la guerre durera près de dix ans.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_d'Afghanistan_(1979-1989)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "traite-paix-egypte-israel",
+      "title": "Traité de paix israélo-égyptien",
+      "summary": "Signé à Washington, il prévoit la restitution du Sinaï à l'Égypte et l'établissement de relations diplomatiques.",
+      "adopted_on": "1979-03-26",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Traité de paix israélo-égyptien",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_paix_isra%C3%A9lo-%C3%A9gyptien"
+        }
+      ]
+    },
+    {
+      "id": "cedaw",
+      "title": "Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes",
+      "summary": "Adoptée par l'Assemblée générale des Nations unies, elle est souvent présentée comme une déclaration internationale des droits des femmes.",
+      "adopted_on": "1979-12-18",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes",
+          "url": "https://fr.wikipedia.org/wiki/Convention_sur_l'%C3%A9limination_de_toutes_les_formes_de_discrimination_%C3%A0_l'%C3%A9gard_des_femmes"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1979",
+      "label": "Croissance du PIB mondial",
+      "value": 4.1,
+      "unit": "%",
+      "previous": 4.1,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1979",
+      "label": "Population mondiale",
+      "value": 4.36,
+      "unit": "milliards",
+      "previous": 4.283,
+      "change": 1.79,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "thatcher",
+      "date": "1979-05-04",
+      "kind": "government",
+      "title": "Margaret Thatcher devient Première ministre du Royaume-Uni",
+      "summary": "Première femme à diriger le gouvernement britannique, elle engage des réformes libérales.",
+      "sources": [
+        {
+          "label": "Wikipédia : Margaret Thatcher",
+          "url": "https://fr.wikipedia.org/wiki/Margaret_Thatcher"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "revolution-iranienne",
+    "invasion-afghanistan",
+    "eradication-variole-certifiee"
+  ]
+}

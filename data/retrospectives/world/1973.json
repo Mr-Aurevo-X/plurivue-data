@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1973,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1973",
+  "moments": [
+    {
+      "id": "elargissement-cee-1973",
+      "date": "1973-01-01",
+      "title": "Le Royaume-Uni, l'Irlande et le Danemark rejoignent la CEE",
+      "summary": "Premier élargissement de la Communauté économique européenne, qui passe de six à neuf membres.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89largissement_de_l'Union_europ%C3%A9enne"
+        }
+      ]
+    },
+    {
+      "id": "accords-paris-vietnam",
+      "date": "1973-01-27",
+      "title": "Signature des accords de paix de Paris sur le Viêt Nam",
+      "summary": "Les accords prévoient un cessez-le-feu et le retrait des troupes américaines ; la guerre se poursuit toutefois entre Vietnamiens jusqu'en 1975.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_paix_de_Paris"
+        }
+      ]
+    },
+    {
+      "id": "coup-etat-chili",
+      "date": "1973-09-11",
+      "title": "Coup d'État militaire au Chili",
+      "summary": "L'armée, dirigée par le général Augusto Pinochet, renverse le président Salvador Allende, qui meurt au palais de la Moneda ; la dictature durera jusqu'en 1990.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Coup_d'%C3%89tat_du_11_septembre_1973_au_Chili"
+        }
+      ]
+    },
+    {
+      "id": "guerre-kippour",
+      "date": "1973-10-06",
+      "title": "Guerre du Kippour",
+      "summary": "L'Égypte et la Syrie attaquent Israël le jour du Yom Kippour ; après des revers initiaux, Israël reprend l'avantage avant un cessez-le-feu fin octobre.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Guerre_du_Kippour"
+        }
+      ]
+    },
+    {
+      "id": "premier-choc-petrolier",
+      "date": "1973-10-17",
+      "title": "Premier choc pétrolier",
+      "summary": "Les pays arabes producteurs décrètent un embargo contre les soutiens d'Israël et réduisent leur production ; le prix du baril quadruple en quelques mois.",
+      "category": "economie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Premier_choc_p%C3%A9trolier"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "cites",
+      "title": "Convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction (CITES)",
+      "summary": "Signée à Washington, elle encadre le commerce international des espèces menacées par un système de permis.",
+      "adopted_on": "1973-03-03",
+      "level": "international",
+      "sources": [
+        {
+          "label": "Wikipédia : Convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction",
+          "url": "https://fr.wikipedia.org/wiki/Convention_sur_le_commerce_international_des_esp%C3%A8ces_de_faune_et_de_flore_sauvages_menac%C3%A9es_d'extinction"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1973",
+      "label": "Croissance du PIB mondial",
+      "value": 6.5,
+      "unit": "%",
+      "previous": 5.5,
+      "change": 1.0,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1973",
+      "label": "Population mondiale",
+      "value": 3.911,
+      "unit": "milliards",
+      "previous": 3.834,
+      "change": 2.0,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "premier-choc-petrolier",
+    "guerre-kippour",
+    "coup-etat-chili"
+  ]
+}

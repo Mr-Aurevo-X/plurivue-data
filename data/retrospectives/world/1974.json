@@ -1,0 +1,135 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "world",
+  "year": 1974,
+  "generated_at": "2026-12-01T00:47:52+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Monde — rétrospective 1974",
+  "moments": [
+    {
+      "id": "revolution-oeillets",
+      "date": "1974-04-25",
+      "title": "Révolution des Œillets au Portugal",
+      "summary": "Un coup d'État militaire quasi pacifique met fin à la dictature de l'Estado Novo et ouvre la voie à la décolonisation des colonies portugaises d'Afrique.",
+      "category": "geopolitique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_des_%C5%92illets"
+        }
+      ]
+    },
+    {
+      "id": "premier-essai-nucleaire-inde",
+      "date": "1974-05-18",
+      "title": "L'Inde procède à son premier essai nucléaire",
+      "summary": "L'essai « Smiling Buddha », présenté comme pacifique, fait de l'Inde le premier pays hors des cinq membres permanents du Conseil de sécurité à tester une arme nucléaire.",
+      "category": "geopolitique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Smiling_Buddha"
+        }
+      ]
+    },
+    {
+      "id": "invasion-chypre",
+      "date": "1974-07-20",
+      "title": "La Turquie intervient militairement à Chypre",
+      "summary": "Après un coup d'État soutenu par la junte grecque, l'armée turque débarque dans le nord de l'île, divisée depuis lors ; la junte d'Athènes s'effondre quelques jours plus tard.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Invasion_turque_de_Chypre"
+        }
+      ]
+    },
+    {
+      "id": "decouverte-lucy",
+      "date": "1974-11-24",
+      "title": "Découverte de Lucy en Éthiopie",
+      "summary": "Une équipe internationale met au jour le squelette partiel d'une australopithèque vieille d'environ 3,2 millions d'années.",
+      "category": "science",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Lucy_(australopith%C3%A8que)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "croissance-mondiale-1974",
+      "label": "Croissance du PIB mondial",
+      "value": 2.0,
+      "unit": "%",
+      "previous": 6.5,
+      "change": -4.5,
+      "change_kind": "absolute",
+      "change_unit": "points",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (NY.GDP.MKTP.KD.ZG)",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+    },
+    {
+      "id": "population-mondiale-1974",
+      "label": "Population mondiale",
+      "value": 3.987,
+      "unit": "milliards",
+      "previous": 3.911,
+      "change": 1.95,
+      "change_kind": "percent",
+      "source": "Banque mondiale, Indicateurs du développement dans le monde (SP.POP.TOTL)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=1W"
+    }
+  ],
+  "government": [
+    {
+      "id": "demission-nixon",
+      "date": "1974-08-09",
+      "kind": "government",
+      "title": "Richard Nixon démissionne",
+      "summary": "Menacé de destitution dans le scandale du Watergate, il est le premier président américain à démissionner ; Gerald Ford lui succède.",
+      "sources": [
+        {
+          "label": "Wikipédia : Scandale du Watergate",
+          "url": "https://fr.wikipedia.org/wiki/Scandale_du_Watergate"
+        }
+      ]
+    },
+    {
+      "id": "chute-haile-selassie",
+      "date": "1974-09-12",
+      "kind": "government",
+      "title": "L'empereur d'Éthiopie Haïlé Sélassié est déposé",
+      "summary": "Un comité militaire, le Derg, prend le pouvoir et instaure un régime marxiste-léniniste.",
+      "sources": [
+        {
+          "label": "Wikipédia : Haïlé Sélassié Ier",
+          "url": "https://fr.wikipedia.org/wiki/Ha%C3%AFl%C3%A9_S%C3%A9lassi%C3%A9_Ier"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "revolution-oeillets",
+    "invasion-chypre",
+    "premier-essai-nucleaire-inde"
+  ]
+}
