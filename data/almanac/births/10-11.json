@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-11",
+  "people": [
+    {
+      "id": "amitabh-bachchan",
+      "name": "Amitabh Bachchan",
+      "year": 1942,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Acteur indien .",
+      "source": {
+        "label": "Wikipédia : Amitabh Bachchan",
+        "url": "https://fr.wikipedia.org/wiki/Amitabh_Bachchan"
+      }
+    },
+    {
+      "id": "cardi-b",
+      "name": "Cardi B",
+      "year": 1992,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeuse américaine.",
+      "source": {
+        "label": "Wikipédia : Cardi B",
+        "url": "https://fr.wikipedia.org/wiki/Cardi_B"
+      }
+    },
+    {
+      "id": "thich-nhat-hanh",
+      "name": "Thích Nhất Hạnh",
+      "year": 1926,
+      "country": "vn",
+      "domain": "societe",
+      "summary": "Moine bouddhiste vietnamien et militant pour la paix.",
+      "source": {
+        "label": "Wikipédia : Thích Nhất Hạnh",
+        "url": "https://fr.wikipedia.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+      }
+    },
+    {
+      "id": "michelle-trachtenberg",
+      "name": "Michelle Trachtenberg",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Michelle Trachtenberg",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Trachtenberg"
+      }
+    },
+    {
+      "id": "joan-cusack",
+      "name": "Joan Cusack",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et scénariste américaine.",
+      "source": {
+        "label": "Wikipédia : Joan Cusack",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Cusack"
+      }
+    },
+    {
+      "id": "loukas-papadimos",
+      "name": "Loukás Papadímos",
+      "year": 1947,
+      "country": "gr",
+      "domain": "politique",
+      "summary": "Économiste et homme politique grec, Premier ministre de 2011 à 2012.",
+      "source": {
+        "label": "Wikipédia : Loukás Papadímos",
+        "url": "https://fr.wikipedia.org/wiki/Louk%C3%A1s_Papad%C3%ADmos"
+      }
+    },
+    {
+      "id": "luke-perry",
+      "name": "Luke Perry",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Luke Perry",
+        "url": "https://fr.wikipedia.org/wiki/Luke_Perry"
+      }
+    },
+    {
+      "id": "ruslan-ponomariov",
+      "name": "Ruslan Ponomariov",
+      "year": 1983,
+      "country": "ua",
+      "domain": "societe",
+      "summary": "Grand maître international du jeu d'échecs ukrainien.",
+      "source": {
+        "label": "Wikipédia : Ruslan Ponomariov",
+        "url": "https://fr.wikipedia.org/wiki/Ruslan_Ponomariov"
+      }
+    },
+    {
+      "id": "emily-deschanel",
+      "name": "Emily Deschanel",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine .",
+      "source": {
+        "label": "Wikipédia : Emily Deschanel",
+        "url": "https://fr.wikipedia.org/wiki/Emily_Deschanel"
+      }
+    },
+    {
+      "id": "maria-bueno",
+      "name": "Maria Bueno",
+      "year": 1939,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Joueuse de tennis brésilienne.",
+      "source": {
+        "label": "Wikipédia : Maria Bueno",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Bueno"
+      }
+    },
+    {
+      "id": "sebastian-rode",
+      "name": "Sebastian Rode",
+      "year": 1990,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand .",
+      "source": {
+        "label": "Wikipédia : Sebastian Rode",
+        "url": "https://fr.wikipedia.org/wiki/Sebastian_Rode"
+      }
+    },
+    {
+      "id": "josephine-charlotte-de-belgique",
+      "name": "Joséphine-Charlotte de Belgique",
+      "year": 1927,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Grande-duchesse de Luxembourg, épouse du grand-duc Jean de Luxembourg.",
+      "source": {
+        "label": "Wikipédia : Joséphine-Charlotte de Belgique",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine-Charlotte_de_Belgique"
+      }
+    },
+    {
+      "id": "gerald-darmanin",
+      "name": "Gérald Darmanin",
+      "year": 1982,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français .",
+      "source": {
+        "label": "Wikipédia : Gérald Darmanin",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rald_Darmanin"
+      }
+    },
+    {
+      "id": "constant-huysmans",
+      "name": "Constant Huysmans",
+      "year": 1928,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Constant Huysmans",
+        "url": "https://fr.wikipedia.org/wiki/Constant_Huysmans"
+      }
+    },
+    {
+      "id": "nicky-degrendele",
+      "name": "Nicky Degrendele",
+      "year": 1996,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Nicky Degrendele",
+        "url": "https://fr.wikipedia.org/wiki/Nicky_Degrendele"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-14",
+  "people": [
+    {
+      "id": "roger-moore",
+      "name": "Roger Moore",
+      "year": 1927,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Roger Moore",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Moore"
+      }
+    },
+    {
+      "id": "mobutu-sese-seko",
+      "name": "Mobutu Sese Seko",
+      "year": 1930,
+      "country": "cd",
+      "domain": "politique",
+      "summary": "Homme politique et militaire zaïrois, président-dictateur de la république démocratique du Congo/Zaïre de 1965 à 1997.",
+      "source": {
+        "label": "Wikipédia : Mobutu Sese Seko",
+        "url": "https://fr.wikipedia.org/wiki/Mobutu_Sese_Seko"
+      }
+    },
+    {
+      "id": "usher",
+      "name": "Usher",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Usher",
+        "url": "https://fr.wikipedia.org/wiki/Usher"
+      }
+    },
+    {
+      "id": "farah-pahlavi",
+      "name": "Farah Pahlavi",
+      "year": 1938,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Ancienne impératrice d'Iran de 1967 à 1979, veuve exilée du chah déchu Mohammad Reza Pahlavi.",
+      "source": {
+        "label": "Wikipédia : Farah Pahlavi",
+        "url": "https://fr.wikipedia.org/wiki/Farah_Pahlavi"
+      }
+    },
+    {
+      "id": "raymond-davis-jr",
+      "name": "Raymond Davis Jr.",
+      "year": 1914,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste et physicien américain, prix Nobel de physique 2002.",
+      "source": {
+        "label": "Wikipédia : Raymond Davis Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Raymond_Davis_Jr."
+      }
+    },
+    {
+      "id": "le-uc-tho",
+      "name": "Lê Đức Thọ",
+      "year": 1911,
+      "country": "vn",
+      "domain": "politique",
+      "summary": "Homme politique et diplomate vietnamien.",
+      "source": {
+        "label": "Wikipédia : Lê Đức Thọ",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%AA_%C4%90%E1%BB%A9c_Th%E1%BB%8D"
+      }
+    },
+    {
+      "id": "george-floyd",
+      "name": "George Floyd",
+      "year": 1973,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Homme afro-américain.",
+      "source": {
+        "label": "Wikipédia : George Floyd",
+        "url": "https://fr.wikipedia.org/wiki/George_Floyd"
+      }
+    },
+    {
+      "id": "mia-wasikowska",
+      "name": "Mia Wasikowska",
+      "year": 1989,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice australienne.",
+      "source": {
+        "label": "Wikipédia : Mia Wasikowska",
+        "url": "https://fr.wikipedia.org/wiki/Mia_Wasikowska"
+      }
+    },
+    {
+      "id": "cliff-richard",
+      "name": "Cliff Richard",
+      "year": 1940,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : Cliff Richard",
+        "url": "https://fr.wikipedia.org/wiki/Cliff_Richard"
+      }
+    },
+    {
+      "id": "lin-dan",
+      "name": "Lin Dan",
+      "year": 1983,
+      "country": "cn",
+      "domain": "sport",
+      "summary": "Joueur de badminton chinois.",
+      "source": {
+        "label": "Wikipédia : Lin Dan",
+        "url": "https://fr.wikipedia.org/wiki/Lin_Dan"
+      }
+    },
+    {
+      "id": "francois-bozize",
+      "name": "François Bozizé",
+      "year": 1946,
+      "country": "cf",
+      "domain": "politique",
+      "summary": "Homme politique centrafricain, président de la République centrafricaine de 2003 à 2013.",
+      "source": {
+        "label": "Wikipédia : François Bozizé",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Boziz%C3%A9"
+      }
+    },
+    {
+      "id": "udo-kier",
+      "name": "Udo Kier",
+      "year": 1944,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Acteur allemand.",
+      "source": {
+        "label": "Wikipédia : Udo Kier",
+        "url": "https://fr.wikipedia.org/wiki/Udo_Kier"
+      }
+    },
+    {
+      "id": "antonios-nikopolidis",
+      "name": "Antónios Nikopolídis",
+      "year": 1971,
+      "country": "gr",
+      "domain": "sport",
+      "summary": "Footballeur grec.",
+      "source": {
+        "label": "Wikipédia : Antónios Nikopolídis",
+        "url": "https://fr.wikipedia.org/wiki/Ant%C3%B3nios_Nikopol%C3%ADdis"
+      }
+    },
+    {
+      "id": "ludo-dierckxsens",
+      "name": "Ludo Dierckxsens",
+      "year": 1964,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Ludo Dierckxsens",
+        "url": "https://fr.wikipedia.org/wiki/Ludo_Dierckxsens"
+      }
+    },
+    {
+      "id": "svetlana-bolshakova",
+      "name": "Svetlana Bolshakova",
+      "year": 1984,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Triple sauteuse belge d'origine russe.",
+      "source": {
+        "label": "Wikipédia : Svetlana Bolshakova",
+        "url": "https://fr.wikipedia.org/wiki/Svetlana_Bolshakova"
+      }
+    }
+  ]
+}

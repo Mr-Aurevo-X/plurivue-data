@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-02",
+  "people": [
+    {
+      "id": "graham-greene",
+      "name": "Graham Greene",
+      "year": 1904,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Graham Greene",
+        "url": "https://fr.wikipedia.org/wiki/Graham_Greene"
+      }
+    },
+    {
+      "id": "sting",
+      "name": "Sting",
+      "year": 1951,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur et musicien anglais issu du groupe pop Police.",
+      "source": {
+        "label": "Wikipédia : Sting",
+        "url": "https://fr.wikipedia.org/wiki/Sting"
+      }
+    },
+    {
+      "id": "christian-de-duve",
+      "name": "Christian de Duve",
+      "year": 1917,
+      "country": "be",
+      "domain": "science",
+      "summary": "Médecin et biochimiste belge, prix Nobel de physiologie ou médecine 1974.",
+      "source": {
+        "label": "Wikipédia : Christian de Duve",
+        "url": "https://fr.wikipedia.org/wiki/Christian_de_Duve"
+      }
+    },
+    {
+      "id": "marion-bartoli",
+      "name": "Marion Bartoli",
+      "year": 1984,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueuse de tennis française.",
+      "source": {
+        "label": "Wikipédia : Marion Bartoli",
+        "url": "https://fr.wikipedia.org/wiki/Marion_Bartoli"
+      }
+    },
+    {
+      "id": "ayumi-hamasaki",
+      "name": "Ayumi Hamasaki",
+      "year": 1978,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Chanteuse japonaise de J-pop.",
+      "source": {
+        "label": "Wikipédia : Ayumi Hamasaki",
+        "url": "https://fr.wikipedia.org/wiki/Ayumi_Hamasaki"
+      }
+    },
+    {
+      "id": "alexander-robert-todd",
+      "name": "Alexander Robert Todd",
+      "year": 1907,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste britannique, prix Nobel de chimie en 1957.",
+      "source": {
+        "label": "Wikipédia : Alexander Robert Todd",
+        "url": "https://fr.wikipedia.org/wiki/Alexander_Robert_Todd"
+      }
+    },
+    {
+      "id": "jana-novotna",
+      "name": "Jana Novotná",
+      "year": 1968,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Joueuse de tennis tchèque.",
+      "source": {
+        "label": "Wikipédia : Jana Novotná",
+        "url": "https://fr.wikipedia.org/wiki/Jana_Novotn%C3%A1"
+      }
+    },
+    {
+      "id": "michy-batshuayi",
+      "name": "Michy Batshuayi",
+      "year": 1993,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Michy Batshuayi",
+        "url": "https://fr.wikipedia.org/wiki/Michy_Batshuayi"
+      }
+    },
+    {
+      "id": "annie-leibovitz",
+      "name": "Annie Leibovitz",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Photographe américaine.",
+      "source": {
+        "label": "Wikipédia : Annie Leibovitz",
+        "url": "https://fr.wikipedia.org/wiki/Annie_Leibovitz"
+      }
+    },
+    {
+      "id": "lorraine-bracco",
+      "name": "Lorraine Bracco",
+      "year": 1954,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et réalisatrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lorraine Bracco",
+        "url": "https://fr.wikipedia.org/wiki/Lorraine_Bracco"
+      }
+    },
+    {
+      "id": "andriy-danylko",
+      "name": "Andriy Danylko",
+      "year": 1973,
+      "country": "ua",
+      "domain": "culture",
+      "summary": "Chanteur ukrainien.",
+      "source": {
+        "label": "Wikipédia : Verka Serduchka",
+        "url": "https://fr.wikipedia.org/wiki/Verka_Serduchka"
+      }
+    },
+    {
+      "id": "thomas-muster",
+      "name": "Thomas Muster",
+      "year": 1967,
+      "country": "at",
+      "domain": "sport",
+      "summary": "Tennisman autrichien.",
+      "source": {
+        "label": "Wikipédia : Thomas Muster",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Muster"
+      }
+    },
+    {
+      "id": "luis-fernandez",
+      "name": "Luis Fernandez",
+      "year": 1959,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Joueur puis entraîneur de football franco-espagnol.",
+      "source": {
+        "label": "Wikipédia : Luis Fernandez (football)",
+        "url": "https://fr.wikipedia.org/wiki/Luis_Fernandez_(football)"
+      }
+    },
+    {
+      "id": "victor-paz-estenssoro",
+      "name": "Víctor Paz Estenssoro",
+      "year": 1907,
+      "country": "bo",
+      "domain": "politique",
+      "summary": "Homme politique bolivien.",
+      "source": {
+        "label": "Wikipédia : Víctor Paz Estenssoro",
+        "url": "https://fr.wikipedia.org/wiki/V%C3%ADctor_Paz_Estenssoro"
+      }
+    },
+    {
+      "id": "paul-van-himst",
+      "name": "Paul Van Himst",
+      "year": 1943,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Paul Van Himst",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Van_Himst"
+      }
+    }
+  ]
+}

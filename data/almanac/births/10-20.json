@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-20",
+  "people": [
+    {
+      "id": "kamala-harris",
+      "name": "Kamala Harris",
+      "year": 1964,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Vice-présidente des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Kamala Harris",
+        "url": "https://fr.wikipedia.org/wiki/Kamala_Harris"
+      }
+    },
+    {
+      "id": "elfriede-jelinek",
+      "name": "Elfriede Jelinek",
+      "year": 1946,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Romancière autrichienne, prix Nobel de littérature en 2004.",
+      "source": {
+        "label": "Wikipédia : Elfriede Jelinek",
+        "url": "https://fr.wikipedia.org/wiki/Elfriede_Jelinek"
+      }
+    },
+    {
+      "id": "snoop-dogg",
+      "name": "Snoop Dogg",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Snoop Dogg",
+        "url": "https://fr.wikipedia.org/wiki/Snoop_Dogg"
+      }
+    },
+    {
+      "id": "viggo-mortensen",
+      "name": "Viggo Mortensen",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et poète américain.",
+      "source": {
+        "label": "Wikipédia : Viggo Mortensen",
+        "url": "https://fr.wikipedia.org/wiki/Viggo_Mortensen"
+      }
+    },
+    {
+      "id": "christiane-nusslein-volhard",
+      "name": "Christiane Nüsslein-Volhard",
+      "year": 1942,
+      "country": "de",
+      "domain": "sante",
+      "summary": "Généticienne allemande, prix Nobel de physiologie ou médecine en 1995.",
+      "source": {
+        "label": "Wikipédia : Christiane Nüsslein-Volhard",
+        "url": "https://fr.wikipedia.org/wiki/Christiane_N%C3%BCsslein-Volhard"
+      }
+    },
+    {
+      "id": "claudio-ranieri",
+      "name": "Claudio Ranieri",
+      "year": 1951,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Joueur puis entraîneur de football italien.",
+      "source": {
+        "label": "Wikipédia : Claudio Ranieri",
+        "url": "https://fr.wikipedia.org/wiki/Claudio_Ranieri"
+      }
+    },
+    {
+      "id": "candice-swanepoel",
+      "name": "Candice Swanepoel",
+      "year": 1988,
+      "country": "za",
+      "domain": "culture",
+      "summary": "Mannequine sud-africaine.",
+      "source": {
+        "label": "Wikipédia : Candice Swanepoel",
+        "url": "https://fr.wikipedia.org/wiki/Candice_Swanepoel"
+      }
+    },
+    {
+      "id": "julie-payette",
+      "name": "Julie Payette",
+      "year": 1963,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Astronaute canadienne.",
+      "source": {
+        "label": "Wikipédia : Julie Payette",
+        "url": "https://fr.wikipedia.org/wiki/Julie_Payette"
+      }
+    },
+    {
+      "id": "stephane-hessel",
+      "name": "Stéphane Hessel",
+      "year": 1917,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Diplomate et résistant français.",
+      "source": {
+        "label": "Wikipédia : Stéphane Hessel",
+        "url": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Hessel"
+      }
+    },
+    {
+      "id": "jean-pierre-melville",
+      "name": "Jean-Pierre Melville",
+      "year": 1917,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cinéaste français.",
+      "source": {
+        "label": "Wikipédia : Jean-Pierre Melville",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Melville"
+      }
+    },
+    {
+      "id": "jess-glynne",
+      "name": "Jess Glynne",
+      "year": 1989,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse et auteure-compositrice anglaise.",
+      "source": {
+        "label": "Wikipédia : Jess Glynne",
+        "url": "https://fr.wikipedia.org/wiki/Jess_Glynne"
+      }
+    },
+    {
+      "id": "janet-jagan",
+      "name": "Janet Jagan",
+      "year": 1920,
+      "country": "gy",
+      "domain": "sante",
+      "summary": "Femme d'État guyanienne.",
+      "source": {
+        "label": "Wikipédia : Janet Jagan",
+        "url": "https://fr.wikipedia.org/wiki/Janet_Jagan"
+      }
+    },
+    {
+      "id": "yanina-wickmayer",
+      "name": "Yanina Wickmayer",
+      "year": 1989,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Yanina Wickmayer",
+        "url": "https://fr.wikipedia.org/wiki/Yanina_Wickmayer"
+      }
+    },
+    {
+      "id": "lucien-van-impe",
+      "name": "Lucien Van Impe",
+      "year": 1946,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Cycliste sur route belge.",
+      "source": {
+        "label": "Wikipédia : Lucien Van Impe",
+        "url": "https://fr.wikipedia.org/wiki/Lucien_Van_Impe"
+      }
+    },
+    {
+      "id": "raoul-lambert",
+      "name": "Raoul Lambert",
+      "year": 1944,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Raoul Lambert (football)",
+        "url": "https://fr.wikipedia.org/wiki/Raoul_Lambert_(football)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-23",
+  "people": [
+    {
+      "id": "pele",
+      "name": "Pelé",
+      "year": 1940,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Footballeur puis homme politique brésilien, icône mondiale du ballon rond, seul joueur triple vainqueur de la Coupe du monde — 1958, 1962, 1970.",
+      "source": {
+        "label": "Wikipédia : Pelé",
+        "url": "https://fr.wikipedia.org/wiki/Pel%C3%A9"
+      }
+    },
+    {
+      "id": "emilia-clarke",
+      "name": "Emilia Clarke",
+      "year": 1986,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Emilia Clarke",
+        "url": "https://fr.wikipedia.org/wiki/Emilia_Clarke"
+      }
+    },
+    {
+      "id": "paul-kagame",
+      "name": "Paul Kagame",
+      "year": 1957,
+      "country": "rw",
+      "domain": "politique",
+      "summary": "Homme politique rwandais, président de la République rwandaise depuis 2000.",
+      "source": {
+        "label": "Wikipédia : Paul Kagame",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Kagame"
+      }
+    },
+    {
+      "id": "ryan-reynolds",
+      "name": "Ryan Reynolds",
+      "year": 1976,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Ryan Reynolds",
+        "url": "https://fr.wikipedia.org/wiki/Ryan_Reynolds"
+      }
+    },
+    {
+      "id": "ang-lee",
+      "name": "Ang Lee",
+      "year": 1954,
+      "country": "tw",
+      "domain": "culture",
+      "summary": "Réalisateur, producteur et scénariste taïwanais.",
+      "source": {
+        "label": "Wikipédia : Ang Lee",
+        "url": "https://fr.wikipedia.org/wiki/Ang_Lee"
+      }
+    },
+    {
+      "id": "michael-crichton",
+      "name": "Michael Crichton",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain, scénariste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael Crichton",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Crichton"
+      }
+    },
+    {
+      "id": "felix-bloch",
+      "name": "Felix Bloch",
+      "year": 1905,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique en 1952.",
+      "source": {
+        "label": "Wikipédia : Félix Bloch",
+        "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Bloch"
+      }
+    },
+    {
+      "id": "alvaro-morata",
+      "name": "Álvaro Morata",
+      "year": 1992,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Álvaro Morata",
+        "url": "https://fr.wikipedia.org/wiki/%C3%81lvaro_Morata"
+      }
+    },
+    {
+      "id": "gianni-rodari",
+      "name": "Gianni Rodari",
+      "year": 1920,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Poète italien.",
+      "source": {
+        "label": "Wikipédia : Gianni Rodari",
+        "url": "https://fr.wikipedia.org/wiki/Gianni_Rodari"
+      }
+    },
+    {
+      "id": "fabio-henrique-tavares",
+      "name": "Fábio Henrique Tavares",
+      "year": 1993,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Fabinho (Fábio Henrique Tavares dit), footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Fabinho (football, 1993)",
+        "url": "https://fr.wikipedia.org/wiki/Fabinho_(football,_1993)"
+      }
+    },
+    {
+      "id": "johnny-carson",
+      "name": "Johnny Carson",
+      "year": 1925,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Humoriste et animateur de télévision américain.",
+      "source": {
+        "label": "Wikipédia : Johnny Carson",
+        "url": "https://fr.wikipedia.org/wiki/Johnny_Carson"
+      }
+    },
+    {
+      "id": "leszek-ko-akowski",
+      "name": "Leszek Kołakowski",
+      "year": 1927,
+      "country": "pl",
+      "domain": "education",
+      "summary": "Philosophe polonais.",
+      "source": {
+        "label": "Wikipédia : Leszek Kołakowski",
+        "url": "https://fr.wikipedia.org/wiki/Leszek_Ko%C5%82akowski"
+      }
+    },
+    {
+      "id": "andriy-yarmolenko",
+      "name": "Andriy Yarmolenko",
+      "year": 1989,
+      "country": "ua",
+      "domain": "sport",
+      "summary": "Footballeur ukrainien.",
+      "source": {
+        "label": "Wikipédia : Andriy Yarmolenko",
+        "url": "https://fr.wikipedia.org/wiki/Andriy_Yarmolenko"
+      }
+    },
+    {
+      "id": "fatmir-sejdiu",
+      "name": "Fatmir Sejdiu",
+      "year": 1951,
+      "country": "xk",
+      "domain": "politique",
+      "summary": "Homme politique kosovar, président du Kosovo de 2006 à 2010.",
+      "source": {
+        "label": "Wikipédia : Fatmir Sejdiu",
+        "url": "https://fr.wikipedia.org/wiki/Fatmir_Sejdiu"
+      }
+    },
+    {
+      "id": "thomas-kaminski",
+      "name": "Thomas Kaminski",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Thomas Kaminski",
+        "url": "https://fr.wikipedia.org/wiki/Thomas_Kaminski"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-01",
+  "people": [
+    {
+      "id": "theresa-may",
+      "name": "Theresa May",
+      "year": 1956,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Femme politique britannique, Premier ministre du Royaume-Uni de 2016 à 2019.",
+      "source": {
+        "label": "Wikipédia : Theresa May",
+        "url": "https://fr.wikipedia.org/wiki/Theresa_May"
+      }
+    },
+    {
+      "id": "julie-andrews",
+      "name": "Julie Andrews",
+      "year": 1935,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Julie Andrews",
+        "url": "https://fr.wikipedia.org/wiki/Julie_Andrews"
+      }
+    },
+    {
+      "id": "george-weah",
+      "name": "George Weah",
+      "year": 1966,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Footballeur puis homme politique libérien, Président élu du Liberia depuis 2018.",
+      "source": {
+        "label": "Wikipédia : George Weah",
+        "url": "https://fr.wikipedia.org/wiki/George_Weah"
+      }
+    },
+    {
+      "id": "brie-larson",
+      "name": "Brie Larson",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse et réalisatrice américaine.",
+      "source": {
+        "label": "Wikipédia : Brie Larson",
+        "url": "https://fr.wikipedia.org/wiki/Brie_Larson"
+      }
+    },
+    {
+      "id": "chen-ning-yang",
+      "name": "Chen Ning Yang",
+      "year": 1922,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique en 1957.",
+      "source": {
+        "label": "Wikipédia : Chen Ning Yang",
+        "url": "https://fr.wikipedia.org/wiki/Chen_Ning_Yang"
+      }
+    },
+    {
+      "id": "richard-harris",
+      "name": "Richard Harris",
+      "year": 1930,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur irlandais.",
+      "source": {
+        "label": "Wikipédia : Richard Harris (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Harris_(acteur)"
+      }
+    },
+    {
+      "id": "walter-matthau",
+      "name": "Walter Matthau",
+      "year": 1920,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Walter Matthau",
+        "url": "https://fr.wikipedia.org/wiki/Walter_Matthau"
+      }
+    },
+    {
+      "id": "mia-mottley",
+      "name": "Mia Mottley",
+      "year": 1965,
+      "country": "bb",
+      "domain": "politique",
+      "summary": "Avocate et femme d'État barbadienne, première ministre de la Barbade depuis mai 2018.",
+      "source": {
+        "label": "Wikipédia : Mia Mottley",
+        "url": "https://fr.wikipedia.org/wiki/Mia_Mottley"
+      }
+    },
+    {
+      "id": "andrus-ansip",
+      "name": "Andrus Ansip",
+      "year": 1956,
+      "country": "ee",
+      "domain": "politique",
+      "summary": "Homme politique estonien.",
+      "source": {
+        "label": "Wikipédia : Andrus Ansip",
+        "url": "https://fr.wikipedia.org/wiki/Andrus_Ansip"
+      }
+    },
+    {
+      "id": "jean-jacques-annaud",
+      "name": "Jean-Jacques Annaud",
+      "year": 1943,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Jean-Jacques Annaud",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Annaud"
+      }
+    },
+    {
+      "id": "philippe-noiret",
+      "name": "Philippe Noiret",
+      "year": 1930,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Philippe Noiret",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Noiret"
+      }
+    },
+    {
+      "id": "youssou-n-dour",
+      "name": "Youssou N'Dour",
+      "year": 1959,
+      "country": "sn",
+      "domain": "politique",
+      "summary": "Auteur-compositeur-interprète vocal, chanteur, musicien et homme politique sénégalais.",
+      "source": {
+        "label": "Wikipédia : Youssou N'Dour",
+        "url": "https://fr.wikipedia.org/wiki/Youssou_N'Dour"
+      }
+    },
+    {
+      "id": "willy-mairesse",
+      "name": "Willy Mairesse",
+      "year": 1928,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pilote automobile belge.",
+      "source": {
+        "label": "Wikipédia : Willy Mairesse",
+        "url": "https://fr.wikipedia.org/wiki/Willy_Mairesse"
+      }
+    },
+    {
+      "id": "gaby-mudingayi",
+      "name": "Gaby Mudingayi",
+      "year": 1981,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Gaby Mudingayi",
+        "url": "https://fr.wikipedia.org/wiki/Gaby_Mudingayi"
+      }
+    },
+    {
+      "id": "nico-claesen",
+      "name": "Nico Claesen",
+      "year": 1962,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Nico Claesen",
+        "url": "https://fr.wikipedia.org/wiki/Nico_Claesen"
+      }
+    }
+  ]
+}

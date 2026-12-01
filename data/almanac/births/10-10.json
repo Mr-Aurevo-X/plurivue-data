@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-10",
+  "people": [
+    {
+      "id": "harold-pinter",
+      "name": "Harold Pinter",
+      "year": 1930,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Homme de théâtre britannique, prix Nobel de littérature en 2005.",
+      "source": {
+        "label": "Wikipédia : Harold Pinter",
+        "url": "https://fr.wikipedia.org/wiki/Harold_Pinter"
+      }
+    },
+    {
+      "id": "claude-simon",
+      "name": "Claude Simon",
+      "year": 1913,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancier français, prix Nobel de littérature en 1985.",
+      "source": {
+        "label": "Wikipédia : Claude Simon",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Simon"
+      }
+    },
+    {
+      "id": "helen-hayes",
+      "name": "Helen Hayes",
+      "year": 1900,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Helen Hayes",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Hayes"
+      }
+    },
+    {
+      "id": "xherdan-shaqiri",
+      "name": "Xherdan Shaqiri",
+      "year": 1991,
+      "country": "ch",
+      "domain": "sport",
+      "summary": "Footballeur albano-suisse.",
+      "source": {
+        "label": "Wikipédia : Xherdan Shaqiri",
+        "url": "https://fr.wikipedia.org/wiki/Xherdan_Shaqiri"
+      }
+    },
+    {
+      "id": "thelonious-monk",
+      "name": "Thelonious Monk",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : Thelonious Monk",
+        "url": "https://fr.wikipedia.org/wiki/Thelonious_Monk"
+      }
+    },
+    {
+      "id": "alberto-giacometti",
+      "name": "Alberto Giacometti",
+      "year": 1901,
+      "country": "ch",
+      "domain": "culture",
+      "summary": "Peintre et sculpteur suisse.",
+      "source": {
+        "label": "Wikipédia : Alberto Giacometti",
+        "url": "https://fr.wikipedia.org/wiki/Alberto_Giacometti"
+      }
+    },
+    {
+      "id": "yves-chauvin",
+      "name": "Yves Chauvin",
+      "year": 1930,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Chimiste français, prix Nobel de chimie en 2005.",
+      "source": {
+        "label": "Wikipédia : Yves Chauvin",
+        "url": "https://fr.wikipedia.org/wiki/Yves_Chauvin"
+      }
+    },
+    {
+      "id": "gavin-newsom",
+      "name": "Gavin Newsom",
+      "year": 1967,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Gouverneur du Californie.",
+      "source": {
+        "label": "Wikipédia : Gavin Newsom",
+        "url": "https://fr.wikipedia.org/wiki/Gavin_Newsom"
+      }
+    },
+    {
+      "id": "fernando-santos",
+      "name": "Fernando Santos",
+      "year": 1954,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur portugais.",
+      "source": {
+        "label": "Wikipédia : Fernando Santos",
+        "url": "https://fr.wikipedia.org/wiki/Fernando_Santos"
+      }
+    },
+    {
+      "id": "yigal-allon",
+      "name": "Yigal Allon",
+      "year": 1918,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Homme politique israélien, premier ministre intérimaire d'Israël, en 1969.",
+      "source": {
+        "label": "Wikipédia : Yigal Allon",
+        "url": "https://fr.wikipedia.org/wiki/Yigal_Allon"
+      }
+    },
+    {
+      "id": "daria-bilodid",
+      "name": "Daria Bilodid",
+      "year": 2000,
+      "country": "ua",
+      "domain": "sport",
+      "summary": "Judokate ukrainienne.",
+      "source": {
+        "label": "Wikipédia : Darya Bilodid",
+        "url": "https://fr.wikipedia.org/wiki/Darya_Bilodid"
+      }
+    },
+    {
+      "id": "vikash-dhorasoo",
+      "name": "Vikash Dhorasoo",
+      "year": 1973,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Vikash Dhorasoo",
+        "url": "https://fr.wikipedia.org/wiki/Vikash_Dhorasoo"
+      }
+    },
+    {
+      "id": "charles-de-belgique",
+      "name": "Charles de Belgique",
+      "year": 1903,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Second fils du roi Albert Ier de Belgique et de la reine Élisabeth en Bavière.",
+      "source": {
+        "label": "Wikipédia : Charles de Belgique",
+        "url": "https://fr.wikipedia.org/wiki/Charles_de_Belgique"
+      }
+    },
+    {
+      "id": "bernard-heuvelmans",
+      "name": "Bernard Heuvelmans",
+      "year": 1916,
+      "country": "be",
+      "domain": "science",
+      "summary": "Zoologiste belge.",
+      "source": {
+        "label": "Wikipédia : Bernard Heuvelmans",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Heuvelmans"
+      }
+    },
+    {
+      "id": "mohammed-mourhit",
+      "name": "Mohammed Mourhit",
+      "year": 1970,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète de fond belge.",
+      "source": {
+        "label": "Wikipédia : Mohammed Mourhit",
+        "url": "https://fr.wikipedia.org/wiki/Mohammed_Mourhit"
+      }
+    }
+  ]
+}

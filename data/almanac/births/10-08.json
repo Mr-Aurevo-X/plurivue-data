@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "10-08",
+  "people": [
+    {
+      "id": "sigourney-weaver",
+      "name": "Sigourney Weaver",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sigourney Weaver",
+        "url": "https://fr.wikipedia.org/wiki/Sigourney_Weaver"
+      }
+    },
+    {
+      "id": "bruno-mars",
+      "name": "Bruno Mars",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Bruno Mars",
+        "url": "https://fr.wikipedia.org/wiki/Bruno_Mars"
+      }
+    },
+    {
+      "id": "sadiq-khan",
+      "name": "Sadiq Khan",
+      "year": 1970,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique britannique, maire de Londres depuis 2016.",
+      "source": {
+        "label": "Wikipédia : Sadiq Khan",
+        "url": "https://fr.wikipedia.org/wiki/Sadiq_Khan"
+      }
+    },
+    {
+      "id": "bella-thorne",
+      "name": "Bella Thorne",
+      "year": 1997,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Bella Thorne",
+        "url": "https://fr.wikipedia.org/wiki/Bella_Thorne"
+      }
+    },
+    {
+      "id": "jesse-jackson",
+      "name": "Jesse Jackson",
+      "year": 1941,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Pasteur, homme politique et militant des droits civiques américain.",
+      "source": {
+        "label": "Wikipédia : Jesse Jackson",
+        "url": "https://fr.wikipedia.org/wiki/Jesse_Jackson"
+      }
+    },
+    {
+      "id": "garbine-muguruza",
+      "name": "Garbiñe Muguruza",
+      "year": 1993,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Joueuse de tennis espagnole.",
+      "source": {
+        "label": "Wikipédia : Garbiñe Muguruza",
+        "url": "https://fr.wikipedia.org/wiki/Garbi%C3%B1e_Muguruza"
+      }
+    },
+    {
+      "id": "claude-jade",
+      "name": "Claude Jade",
+      "year": 1948,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Claude Jade",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Jade"
+      }
+    },
+    {
+      "id": "kristanna-loken",
+      "name": "Kristanna Loken",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kristanna Loken",
+        "url": "https://fr.wikipedia.org/wiki/Kristanna_Loken"
+      }
+    },
+    {
+      "id": "antonio-cabrini",
+      "name": "Antonio Cabrini",
+      "year": 1957,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Antonio Cabrini",
+        "url": "https://fr.wikipedia.org/wiki/Antonio_Cabrini"
+      }
+    },
+    {
+      "id": "emiel-puttemans",
+      "name": "Emiel Puttemans",
+      "year": 1947,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète belge, spécialiste des courses de fond.",
+      "source": {
+        "label": "Wikipédia : Emiel Puttemans",
+        "url": "https://fr.wikipedia.org/wiki/Emiel_Puttemans"
+      }
+    },
+    {
+      "id": "hanne-gaby-odiele",
+      "name": "Hanne Gaby Odiele",
+      "year": 1988,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Mannequin belge.",
+      "source": {
+        "label": "Wikipédia : Hanne Gaby Odiele",
+        "url": "https://fr.wikipedia.org/wiki/Hanne_Gaby_Odiele"
+      }
+    },
+    {
+      "id": "nathan-de-medina",
+      "name": "Nathan de Medina",
+      "year": 1997,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Nathan de Medina",
+        "url": "https://fr.wikipedia.org/wiki/Nathan_de_Medina"
+      }
+    }
+  ]
+}

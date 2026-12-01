@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "10-26",
+  "people": [
+    {
+      "id": "hillary-clinton",
+      "name": "Hillary Clinton",
+      "year": 1947,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Femme politique américaine, sénatrice, Première dame des États-Unis, secrétaire d’État, candidate à l'élection présidentielle de 2016.",
+      "source": {
+        "label": "Wikipédia : Hillary Clinton",
+        "url": "https://fr.wikipedia.org/wiki/Hillary_Clinton"
+      }
+    },
+    {
+      "id": "francois-mitterrand",
+      "name": "François Mitterrand",
+      "year": 1916,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique, avocat et éditeur français, président de la République française de 1981 à 1995.",
+      "source": {
+        "label": "Wikipédia : François Mitterrand",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand"
+      }
+    },
+    {
+      "id": "evo-morales",
+      "name": "Evo Morales",
+      "year": 1959,
+      "country": "bo",
+      "domain": "politique",
+      "summary": "Dirigeant syndical et homme d'État bolivien d'origine amérindienne, président de la république de Bolivie de 2006 à 2019.",
+      "source": {
+        "label": "Wikipédia : Evo Morales",
+        "url": "https://fr.wikipedia.org/wiki/Evo_Morales"
+      }
+    },
+    {
+      "id": "mohammad-reza-pahlavi",
+      "name": "Mohammad Reza Pahlavi",
+      "year": 1919,
+      "country": "ir",
+      "domain": "politique",
+      "summary": "Chef d'État iranien, chah d'Iran de 1941 à 1979.",
+      "source": {
+        "label": "Wikipédia : Mohammad Reza Pahlavi",
+        "url": "https://fr.wikipedia.org/wiki/Mohammad_Reza_Pahlavi"
+      }
+    },
+    {
+      "id": "mahalia-jackson",
+      "name": "Mahalia Jackson",
+      "year": 1911,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine de negro spiritual et de gospel.",
+      "source": {
+        "label": "Wikipédia : Mahalia Jackson",
+        "url": "https://fr.wikipedia.org/wiki/Mahalia_Jackson"
+      }
+    },
+    {
+      "id": "cm-punk",
+      "name": "CM Punk",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Catcheur américain.",
+      "source": {
+        "label": "Wikipédia : CM Punk",
+        "url": "https://fr.wikipedia.org/wiki/CM_Punk"
+      }
+    },
+    {
+      "id": "adriano",
+      "name": "Adriano",
+      "year": 1984,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Adriano (football, 1984)",
+        "url": "https://fr.wikipedia.org/wiki/Adriano_(football,_1984)"
+      }
+    },
+    {
+      "id": "rita-wilson",
+      "name": "Rita Wilson",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, productrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Rita Wilson",
+        "url": "https://fr.wikipedia.org/wiki/Rita_Wilson"
+      }
+    },
+    {
+      "id": "cary-elwes",
+      "name": "Cary Elwes",
+      "year": 1962,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Cary Elwes",
+        "url": "https://fr.wikipedia.org/wiki/Cary_Elwes"
+      }
+    },
+    {
+      "id": "dylan-mcdermott",
+      "name": "Dylan McDermott",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Dylan McDermott",
+        "url": "https://fr.wikipedia.org/wiki/Dylan_McDermott"
+      }
+    },
+    {
+      "id": "jean-capelle",
+      "name": "Jean Capelle",
+      "year": 1913,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean Capelle (football)",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Capelle_(football)"
+      }
+    },
+    {
+      "id": "pierre-braine",
+      "name": "Pierre Braine",
+      "year": 1900,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Pierre Braine",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Braine"
+      }
+    },
+    {
+      "id": "hanne-desmet",
+      "name": "Hanne Desmet",
+      "year": 1996,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Patineur ou patineuse de vitesse sur piste courte.",
+      "source": {
+        "label": "Wikipédia : Hanne Desmet",
+        "url": "https://fr.wikipedia.org/wiki/Hanne_Desmet"
+      }
+    }
+  ]
+}

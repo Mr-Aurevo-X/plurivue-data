@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-03",
+  "people": [
+    {
+      "id": "zlatan-ibrahimovic",
+      "name": "Zlatan Ibrahimović",
+      "year": 1981,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Footballeur suédois.",
+      "source": {
+        "label": "Wikipédia : Zlatan Ibrahimović",
+        "url": "https://fr.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
+      }
+    },
+    {
+      "id": "gwen-stefani",
+      "name": "Gwen Stefani",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine du groupe No Doubt.",
+      "source": {
+        "label": "Wikipédia : Gwen Stefani",
+        "url": "https://fr.wikipedia.org/wiki/Gwen_Stefani"
+      }
+    },
+    {
+      "id": "alicia-vikander",
+      "name": "Alicia Vikander",
+      "year": 1988,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Actrice suédoise.",
+      "source": {
+        "label": "Wikipédia : Alicia Vikander",
+        "url": "https://fr.wikipedia.org/wiki/Alicia_Vikander"
+      }
+    },
+    {
+      "id": "lena-headey",
+      "name": "Lena Headey",
+      "year": 1973,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Lena Headey",
+        "url": "https://fr.wikipedia.org/wiki/Lena_Headey"
+      }
+    },
+    {
+      "id": "denis-villeneuve",
+      "name": "Denis Villeneuve",
+      "year": 1967,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Cinéaste canadien.",
+      "source": {
+        "label": "Wikipédia : Denis Villeneuve",
+        "url": "https://fr.wikipedia.org/wiki/Denis_Villeneuve"
+      }
+    },
+    {
+      "id": "frederico-chaves-guedes",
+      "name": "Frederico Chaves Guedes",
+      "year": 1983,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Fred (football, 1983)",
+        "url": "https://fr.wikipedia.org/wiki/Fred_(football,_1983)"
+      }
+    },
+    {
+      "id": "neve-campbell",
+      "name": "Neve Campbell",
+      "year": 1973,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Actrice canadienne.",
+      "source": {
+        "label": "Wikipédia : Neve Campbell",
+        "url": "https://fr.wikipedia.org/wiki/Neve_Campbell"
+      }
+    },
+    {
+      "id": "stevie-ray-vaughan",
+      "name": "Stevie Ray Vaughan",
+      "year": 1954,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : Stevie Ray Vaughan",
+        "url": "https://fr.wikipedia.org/wiki/Stevie_Ray_Vaughan"
+      }
+    },
+    {
+      "id": "claudio-pizarro",
+      "name": "Claudio Pizarro",
+      "year": 1978,
+      "country": "pe",
+      "domain": "sport",
+      "summary": "Footballeur péruvien.",
+      "source": {
+        "label": "Wikipédia : Claudio Pizarro",
+        "url": "https://fr.wikipedia.org/wiki/Claudio_Pizarro"
+      }
+    },
+    {
+      "id": "andreas-isaksson",
+      "name": "Andreas Isaksson",
+      "year": 1981,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Footballeur suédois.",
+      "source": {
+        "label": "Wikipédia : Andreas Isaksson",
+        "url": "https://fr.wikipedia.org/wiki/Andreas_Isaksson"
+      }
+    },
+    {
+      "id": "charles-duke",
+      "name": "Charles Duke",
+      "year": 1935,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : Charles Duke",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Duke"
+      }
+    },
+    {
+      "id": "leila-slimani",
+      "name": "Leïla Slimani",
+      "year": 1981,
+      "country": "ma",
+      "domain": "societe",
+      "summary": "Journaliste et écrivaine franco-marocaine.",
+      "source": {
+        "label": "Wikipédia : Leïla Slimani",
+        "url": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Slimani"
+      }
+    },
+    {
+      "id": "pierre-deligne",
+      "name": "Pierre Deligne",
+      "year": 1944,
+      "country": "be",
+      "domain": "science",
+      "summary": "Mathématicien belge.",
+      "source": {
+        "label": "Wikipédia : Pierre Deligne",
+        "url": "https://fr.wikipedia.org/wiki/Pierre_Deligne"
+      }
+    },
+    {
+      "id": "jean-marc-bosman",
+      "name": "Jean-Marc Bosman",
+      "year": 1964,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean-Marc Bosman",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Marc_Bosman"
+      }
+    },
+    {
+      "id": "arthur-decabooter",
+      "name": "Arthur Decabooter",
+      "year": 1936,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Arthur Decabooter",
+        "url": "https://fr.wikipedia.org/wiki/Arthur_Decabooter"
+      }
+    }
+  ]
+}

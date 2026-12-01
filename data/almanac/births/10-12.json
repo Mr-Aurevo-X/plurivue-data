@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "month_day": "10-12",
+  "people": [
+    {
+      "id": "luciano-pavarotti",
+      "name": "Luciano Pavarotti",
+      "year": 1935,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Artiste lyrique italien.",
+      "source": {
+        "label": "Wikipédia : Luciano Pavarotti",
+        "url": "https://fr.wikipedia.org/wiki/Luciano_Pavarotti"
+      }
+    },
+    {
+      "id": "hugh-jackman",
+      "name": "Hugh Jackman",
+      "year": 1968,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien.",
+      "source": {
+        "label": "Wikipédia : Hugh Jackman",
+        "url": "https://fr.wikipedia.org/wiki/Hugh_Jackman"
+      }
+    },
+    {
+      "id": "richard-meier",
+      "name": "Richard Meier",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Architecte américain.",
+      "source": {
+        "label": "Wikipédia : Richard Meier",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Meier"
+      }
+    },
+    {
+      "id": "marion-jones",
+      "name": "Marion Jones",
+      "year": 1975,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américaine.",
+      "source": {
+        "label": "Wikipédia : Marion Jones (athlétisme)",
+        "url": "https://fr.wikipedia.org/wiki/Marion_Jones_(athl%C3%A9tisme)"
+      }
+    },
+    {
+      "id": "ilich-ramirez-sanchez",
+      "name": "Ilich Ramírez Sánchez",
+      "year": 1949,
+      "country": "ve",
+      "domain": "societe",
+      "summary": "Terroriste vénézuélien incarcéré en France.",
+      "source": {
+        "label": "Wikipédia : Ilich Ramírez Sánchez",
+        "url": "https://fr.wikipedia.org/wiki/Ilich_Ram%C3%ADrez_S%C3%A1nchez"
+      }
+    },
+    {
+      "id": "roque-maspoli",
+      "name": "Roque Máspoli",
+      "year": 1917,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Roque Máspoli",
+        "url": "https://fr.wikipedia.org/wiki/Roque_M%C3%A1spoli"
+      }
+    },
+    {
+      "id": "marvin-ogunjimi",
+      "name": "Marvin Ogunjimi",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Marvin Ogunjimi",
+        "url": "https://fr.wikipedia.org/wiki/Marvin_Ogunjimi"
+      }
+    },
+    {
+      "id": "ann-wauters",
+      "name": "Ann Wauters",
+      "year": 1980,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Basketteuse belge.",
+      "source": {
+        "label": "Wikipédia : Ann Wauters",
+        "url": "https://fr.wikipedia.org/wiki/Ann_Wauters"
+      }
+    },
+    {
+      "id": "nathan-van-hooydonck",
+      "name": "Nathan Van Hooydonck",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Nathan Van Hooydonck",
+        "url": "https://fr.wikipedia.org/wiki/Nathan_Van_Hooydonck"
+      }
+    }
+  ]
+}

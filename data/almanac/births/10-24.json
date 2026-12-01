@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-24",
+  "people": [
+    {
+      "id": "wayne-rooney",
+      "name": "Wayne Rooney",
+      "year": 1985,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Wayne Rooney",
+        "url": "https://fr.wikipedia.org/wiki/Wayne_Rooney"
+      }
+    },
+    {
+      "id": "drake",
+      "name": "Drake",
+      "year": 1986,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Rappeur, acteur et chanteur canadien.",
+      "source": {
+        "label": "Wikipédia : Drake (rappeur)",
+        "url": "https://fr.wikipedia.org/wiki/Drake_(rappeur)"
+      }
+    },
+    {
+      "id": "pewdiepie",
+      "name": "PewDiePie",
+      "year": 1989,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Vidéaste suédois.",
+      "source": {
+        "label": "Wikipédia : PewDiePie",
+        "url": "https://fr.wikipedia.org/wiki/PewDiePie"
+      }
+    },
+    {
+      "id": "pierre-gilles-de-gennes",
+      "name": "Pierre-Gilles de Gennes",
+      "year": 1932,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français, prix Nobel de physique en 1991.",
+      "source": {
+        "label": "Wikipédia : Pierre-Gilles de Gennes",
+        "url": "https://fr.wikipedia.org/wiki/Pierre-Gilles_de_Gennes"
+      }
+    },
+    {
+      "id": "kevin-kline",
+      "name": "Kevin Kline",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Kevin Kline",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Kline"
+      }
+    },
+    {
+      "id": "f-murray-abraham",
+      "name": "F. Murray Abraham",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : F. Murray Abraham",
+        "url": "https://fr.wikipedia.org/wiki/F._Murray_Abraham"
+      }
+    },
+    {
+      "id": "roman-abramovitch",
+      "name": "Roman Abramovitch",
+      "year": 1966,
+      "country": "ru",
+      "domain": "macro",
+      "summary": "Entrepreneur russe.",
+      "source": {
+        "label": "Wikipédia : Roman Abramovitch",
+        "url": "https://fr.wikipedia.org/wiki/Roman_Abramovitch"
+      }
+    },
+    {
+      "id": "stephen-covey",
+      "name": "Stephen Covey",
+      "year": 1932,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Auteur, homme d'affaires et conférencier américain.",
+      "source": {
+        "label": "Wikipédia : Stephen Covey",
+        "url": "https://fr.wikipedia.org/wiki/Stephen_Covey"
+      }
+    },
+    {
+      "id": "robert-mundell",
+      "name": "Robert Mundell",
+      "year": 1932,
+      "country": "ca",
+      "domain": "macro",
+      "summary": "Économiste canadien, prix de la Banque de Suède en sciences économiques en mémoire d'Alfred Nobel en 1999.",
+      "source": {
+        "label": "Wikipédia : Robert Mundell",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Mundell"
+      }
+    },
+    {
+      "id": "sofia-goubaidoulina",
+      "name": "Sofia Goubaïdoulina",
+      "year": 1931,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Compositrice russe.",
+      "source": {
+        "label": "Wikipédia : Sofia Goubaïdoulina",
+        "url": "https://fr.wikipedia.org/wiki/Sofia_Gouba%C3%AFdoulina"
+      }
+    },
+    {
+      "id": "vincent-candela",
+      "name": "Vincent Candela",
+      "year": 1973,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Vincent Candela",
+        "url": "https://fr.wikipedia.org/wiki/Vincent_Candela"
+      }
+    },
+    {
+      "id": "johan-galtung",
+      "name": "Johan Galtung",
+      "year": 1930,
+      "country": "no",
+      "domain": "science",
+      "summary": "Politologue et fondateur de l'irénologie norvégien.",
+      "source": {
+        "label": "Wikipédia : Johan Galtung",
+        "url": "https://fr.wikipedia.org/wiki/Johan_Galtung"
+      }
+    },
+    {
+      "id": "anthony-vanden-borre",
+      "name": "Anthony Vanden Borre",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge d'origine congolaise.",
+      "source": {
+        "label": "Wikipédia : Anthony Vanden Borre",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Vanden_Borre"
+      }
+    },
+    {
+      "id": "zeno-debast",
+      "name": "Zeno Debast",
+      "year": 2003,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Zeno Debast",
+        "url": "https://fr.wikipedia.org/wiki/Zeno_Debast"
+      }
+    },
+    {
+      "id": "tamino",
+      "name": "Tamino",
+      "year": 1996,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète et musicien belge.",
+      "source": {
+        "label": "Wikipédia : Tamino (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Tamino_(chanteur)"
+      }
+    }
+  ]
+}

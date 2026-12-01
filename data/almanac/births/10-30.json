@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-30",
+  "people": [
+    {
+      "id": "diego-maradona",
+      "name": "Diego Maradona",
+      "year": 1960,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Joueur de football argentin.",
+      "source": {
+        "label": "Wikipédia : Diego Maradona",
+        "url": "https://fr.wikipedia.org/wiki/Diego_Maradona"
+      }
+    },
+    {
+      "id": "theodor-w-hansch",
+      "name": "Theodor W. Hänsch",
+      "year": 1941,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien allemand, colauréat du prix Nobel de physique en 2005.",
+      "source": {
+        "label": "Wikipédia : Theodor W. Hänsch",
+        "url": "https://fr.wikipedia.org/wiki/Theodor_W._H%C3%A4nsch"
+      }
+    },
+    {
+      "id": "giuseppe-farina",
+      "name": "Giuseppe Farina",
+      "year": 1906,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Pilote automobile italien, premier champion du monde de Formule 1.",
+      "source": {
+        "label": "Wikipédia : Giuseppe Farina",
+        "url": "https://fr.wikipedia.org/wiki/Giuseppe_Farina"
+      }
+    },
+    {
+      "id": "claude-lelouch",
+      "name": "Claude Lelouch",
+      "year": 1937,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cinéaste français.",
+      "source": {
+        "label": "Wikipédia : Claude Lelouch",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Lelouch"
+      }
+    },
+    {
+      "id": "louis-malle",
+      "name": "Louis Malle",
+      "year": 1932,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Cinéaste français.",
+      "source": {
+        "label": "Wikipédia : Louis Malle",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Malle"
+      }
+    },
+    {
+      "id": "daniel-nathans",
+      "name": "Daniel Nathans",
+      "year": 1928,
+      "country": "us",
+      "domain": "science",
+      "summary": "Microbiologiste américain, prix Nobel de physiologie et de médecine en 1975.",
+      "source": {
+        "label": "Wikipédia : Daniel Nathans",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Nathans"
+      }
+    },
+    {
+      "id": "agota-kristof",
+      "name": "Agota Kristof",
+      "year": 1935,
+      "country": "hu",
+      "domain": "culture",
+      "summary": "Romancière, poète et dramaturge d'origine hongroise.",
+      "source": {
+        "label": "Wikipédia : Agota Kristof",
+        "url": "https://fr.wikipedia.org/wiki/Agota_Kristof"
+      }
+    },
+    {
+      "id": "homi-jehangir-bhabha",
+      "name": "Homi Jehangir Bhabha",
+      "year": 1909,
+      "country": "in",
+      "domain": "science",
+      "summary": "Physicien indien.",
+      "source": {
+        "label": "Wikipédia : Homi Jehangir Bhabha",
+        "url": "https://fr.wikipedia.org/wiki/Homi_Jehangir_Bhabha"
+      }
+    },
+    {
+      "id": "leland-h-hartwell",
+      "name": "Leland H. Hartwell",
+      "year": 1939,
+      "country": "us",
+      "domain": "science",
+      "summary": "Scientifique américain, prix Nobel de médecine en 2001.",
+      "source": {
+        "label": "Wikipédia : Leland H. Hartwell",
+        "url": "https://fr.wikipedia.org/wiki/Leland_H._Hartwell"
+      }
+    },
+    {
+      "id": "edge",
+      "name": "Edge",
+      "year": 1973,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Mieux connu sous le nom d’« Edge », catcheur professionnel canadien.",
+      "source": {
+        "label": "Wikipédia : Adam Copeland",
+        "url": "https://fr.wikipedia.org/wiki/Adam_Copeland"
+      }
+    },
+    {
+      "id": "grace-slick",
+      "name": "Grace Slick",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine des groupes Jefferson Airplane et Jefferson Starship.",
+      "source": {
+        "label": "Wikipédia : Grace Slick",
+        "url": "https://fr.wikipedia.org/wiki/Grace_Slick"
+      }
+    },
+    {
+      "id": "sandra-magnus",
+      "name": "Sandra Magnus",
+      "year": 1964,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américaine.",
+      "source": {
+        "label": "Wikipédia : Sandra Magnus",
+        "url": "https://fr.wikipedia.org/wiki/Sandra_Magnus"
+      }
+    },
+    {
+      "id": "tim-merlier",
+      "name": "Tim Merlier",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Tim Merlier",
+        "url": "https://fr.wikipedia.org/wiki/Tim_Merlier"
+      }
+    },
+    {
+      "id": "rene-jacobs",
+      "name": "René Jacobs",
+      "year": 1946,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Contre-ténor et chef d'orchestre belge.",
+      "source": {
+        "label": "Wikipédia : René Jacobs",
+        "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Jacobs"
+      }
+    },
+    {
+      "id": "jacques-swaters",
+      "name": "Jacques Swaters",
+      "year": 1926,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Archiviste, pilote de course automobile, pilote de Formule 1.",
+      "source": {
+        "label": "Wikipédia : Jacques Swaters",
+        "url": "https://fr.wikipedia.org/wiki/Jacques_Swaters"
+      }
+    }
+  ]
+}

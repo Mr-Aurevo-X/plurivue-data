@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-15",
+  "people": [
+    {
+      "id": "michel-foucault",
+      "name": "Michel Foucault",
+      "year": 1926,
+      "country": "fr",
+      "domain": "societe",
+      "summary": "Philosophe français.",
+      "source": {
+        "label": "Wikipédia : Michel Foucault",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Foucault"
+      }
+    },
+    {
+      "id": "mesut-ozil",
+      "name": "Mesut Özil",
+      "year": 1988,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Mesut Özil",
+        "url": "https://fr.wikipedia.org/wiki/Mesut_%C3%96zil"
+      }
+    },
+    {
+      "id": "avul-pakir-jainulabdeen-abdul-kalam",
+      "name": "Avul Pakir Jainulabdeen Abdul Kalam",
+      "year": 1931,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme d'État indien.",
+      "source": {
+        "label": "Wikipédia : Avul Pakir Jainulabdeen Abdul Kalam",
+        "url": "https://fr.wikipedia.org/wiki/Avul_Pakir_Jainulabdeen_Abdul_Kalam"
+      }
+    },
+    {
+      "id": "italo-calvino",
+      "name": "Italo Calvino",
+      "year": 1923,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Écrivain italien.",
+      "source": {
+        "label": "Wikipédia : Italo Calvino",
+        "url": "https://fr.wikipedia.org/wiki/Italo_Calvino"
+      }
+    },
+    {
+      "id": "mario-puzo",
+      "name": "Mario Puzo",
+      "year": 1920,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Écrivain italien.",
+      "source": {
+        "label": "Wikipédia : Mario Puzo",
+        "url": "https://fr.wikipedia.org/wiki/Mario_Puzo"
+      }
+    },
+    {
+      "id": "didier-deschamps",
+      "name": "Didier Deschamps",
+      "year": 1968,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français champion du monde 1998 et d'Europe en 2000, puis sélectionneur & entraîneur champion du monde 2018 puis de la 2e Ligue des nations en 2021.",
+      "source": {
+        "label": "Wikipédia : Didier Deschamps",
+        "url": "https://fr.wikipedia.org/wiki/Didier_Deschamps"
+      }
+    },
+    {
+      "id": "john-kenneth-galbraith",
+      "name": "John Kenneth Galbraith",
+      "year": 1908,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Économiste, diplomate et écrivain américain.",
+      "source": {
+        "label": "Wikipédia : John Kenneth Galbraith",
+        "url": "https://fr.wikipedia.org/wiki/John_Kenneth_Galbraith"
+      }
+    },
+    {
+      "id": "yitzhak-shamir",
+      "name": "Yitzhak Shamir",
+      "year": 1915,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Homme politique israélien, Premier ministre de 1983 à 1984 puis de 1986 à 1992.",
+      "source": {
+        "label": "Wikipédia : Yitzhak Shamir",
+        "url": "https://fr.wikipedia.org/wiki/Yitzhak_Shamir"
+      }
+    },
+    {
+      "id": "david-trezeguet",
+      "name": "David Trezeguet",
+      "year": 1977,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : David Trezeguet",
+        "url": "https://fr.wikipedia.org/wiki/David_Trezeguet"
+      }
+    },
+    {
+      "id": "penny-marshall",
+      "name": "Penny Marshall",
+      "year": 1943,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, réalisatrice et productrice américaine.",
+      "source": {
+        "label": "Wikipédia : Penny Marshall (réalisatrice)",
+        "url": "https://fr.wikipedia.org/wiki/Penny_Marshall_(r%C3%A9alisatrice)"
+      }
+    },
+    {
+      "id": "david-trimble",
+      "name": "David Trimble",
+      "year": 1944,
+      "country": "ie",
+      "domain": "politique",
+      "summary": "Homme politique nord-irlandais, Premier ministre, \"co-négociateur\" de l'Accord du Vendredi saint, Prix Nobel de la Paix.",
+      "source": {
+        "label": "Wikipédia : David Trimble",
+        "url": "https://fr.wikipedia.org/wiki/David_Trimble"
+      }
+    },
+    {
+      "id": "sarah-ferguson",
+      "name": "Sarah Ferguson",
+      "year": 1959,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Princesse britannique.",
+      "source": {
+        "label": "Wikipédia : Sarah Ferguson",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Ferguson"
+      }
+    },
+    {
+      "id": "sandra-kim",
+      "name": "Sandra Kim",
+      "year": 1972,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Sandra Kim",
+        "url": "https://fr.wikipedia.org/wiki/Sandra_Kim"
+      }
+    },
+    {
+      "id": "tom-boonen",
+      "name": "Tom Boonen",
+      "year": 1980,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Tom Boonen",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Boonen"
+      }
+    },
+    {
+      "id": "charly-musonda-jr",
+      "name": "Charly Musonda jr.",
+      "year": 1996,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Charly Musonda Jr.",
+        "url": "https://fr.wikipedia.org/wiki/Charly_Musonda_Jr."
+      }
+    }
+  ]
+}

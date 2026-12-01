@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-28",
+  "people": [
+    {
+      "id": "mahmoud-ahmadinejad",
+      "name": "Mahmoud Ahmadinejad",
+      "year": 1956,
+      "country": "ir",
+      "domain": "politique",
+      "summary": "Ingénieur et homme politique iranien, président de la république islamique d’Iran de 2005 à 2013.",
+      "source": {
+        "label": "Wikipédia : Mahmoud Ahmadinejad",
+        "url": "https://fr.wikipedia.org/wiki/Mahmoud_Ahmadinejad"
+      }
+    },
+    {
+      "id": "julia-roberts",
+      "name": "Julia Roberts",
+      "year": 1967,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Julia Roberts",
+        "url": "https://fr.wikipedia.org/wiki/Julia_Roberts"
+      }
+    },
+    {
+      "id": "joaquin-phoenix",
+      "name": "Joaquin Phoenix",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Joaquin Phoenix",
+        "url": "https://fr.wikipedia.org/wiki/Joaquin_Phoenix"
+      }
+    },
+    {
+      "id": "jonas-salk",
+      "name": "Jonas Salk",
+      "year": 1914,
+      "country": "us",
+      "domain": "science",
+      "summary": "Biologiste américain, inventeur du vaccin contre la poliomyélite.",
+      "source": {
+        "label": "Wikipédia : Jonas Salk",
+        "url": "https://fr.wikipedia.org/wiki/Jonas_Salk"
+      }
+    },
+    {
+      "id": "garrincha",
+      "name": "Garrincha",
+      "year": 1933,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Garrincha",
+        "url": "https://fr.wikipedia.org/wiki/Garrincha"
+      }
+    },
+    {
+      "id": "eros-ramazzotti",
+      "name": "Eros Ramazzotti",
+      "year": 1963,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Chanteur italien.",
+      "source": {
+        "label": "Wikipédia : Eros Ramazzotti",
+        "url": "https://fr.wikipedia.org/wiki/Eros_Ramazzotti"
+      }
+    },
+    {
+      "id": "evelyn-waugh",
+      "name": "Evelyn Waugh",
+      "year": 1903,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Evelyn Waugh",
+        "url": "https://fr.wikipedia.org/wiki/Evelyn_Waugh"
+      }
+    },
+    {
+      "id": "francis-bacon",
+      "name": "Francis Bacon",
+      "year": 1909,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Peintre britannique.",
+      "source": {
+        "label": "Wikipédia : Francis Bacon (peintre)",
+        "url": "https://fr.wikipedia.org/wiki/Francis_Bacon_(peintre)"
+      }
+    },
+    {
+      "id": "matt-smith",
+      "name": "Matt Smith",
+      "year": 1982,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Matt Smith (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/Matt_Smith_(acteur)"
+      }
+    },
+    {
+      "id": "caitlyn-jenner",
+      "name": "Caitlyn Jenner",
+      "year": 1949,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américain.",
+      "source": {
+        "label": "Wikipédia : Caitlyn Jenner",
+        "url": "https://fr.wikipedia.org/wiki/Caitlyn_Jenner"
+      }
+    },
+    {
+      "id": "milan-baros",
+      "name": "Milan Baroš",
+      "year": 1981,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Joueur de football tchèque.",
+      "source": {
+        "label": "Wikipédia : Milan Baroš",
+        "url": "https://fr.wikipedia.org/wiki/Milan_Baro%C5%A1"
+      }
+    },
+    {
+      "id": "richard-laurence-millington-synge",
+      "name": "Richard Laurence Millington Synge",
+      "year": 1914,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste anglais, prix Nobel de chimie de 1952.",
+      "source": {
+        "label": "Wikipédia : Richard Laurence Millington Synge",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Laurence_Millington_Synge"
+      }
+    },
+    {
+      "id": "franky-vercauteren",
+      "name": "Franky Vercauteren",
+      "year": 1956,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Franky Vercauteren",
+        "url": "https://fr.wikipedia.org/wiki/Franky_Vercauteren"
+      }
+    },
+    {
+      "id": "victor-campenaerts",
+      "name": "Victor Campenaerts",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Victor Campenaerts",
+        "url": "https://fr.wikipedia.org/wiki/Victor_Campenaerts"
+      }
+    },
+    {
+      "id": "robert-baetens",
+      "name": "Robert Baetens",
+      "year": 1930,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Rameur belge.",
+      "source": {
+        "label": "Wikipédia : Robert Baetens",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Baetens"
+      }
+    }
+  ]
+}

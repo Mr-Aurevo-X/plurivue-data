@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "10-04",
+  "people": [
+    {
+      "id": "susan-sarandon",
+      "name": "Susan Sarandon",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Susan Sarandon",
+        "url": "https://fr.wikipedia.org/wiki/Susan_Sarandon"
+      }
+    },
+    {
+      "id": "charlton-heston",
+      "name": "Charlton Heston",
+      "year": 1923,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Charlton Heston",
+        "url": "https://fr.wikipedia.org/wiki/Charlton_Heston"
+      }
+    },
+    {
+      "id": "dakota-johnson",
+      "name": "Dakota Johnson",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Dakota Johnson",
+        "url": "https://fr.wikipedia.org/wiki/Dakota_Johnson"
+      }
+    },
+    {
+      "id": "christoph-waltz",
+      "name": "Christoph Waltz",
+      "year": 1956,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Acteur autrichien.",
+      "source": {
+        "label": "Wikipédia : Christoph Waltz",
+        "url": "https://fr.wikipedia.org/wiki/Christoph_Waltz"
+      }
+    },
+    {
+      "id": "anne-rice",
+      "name": "Anne Rice",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Romancière américaine.",
+      "source": {
+        "label": "Wikipédia : Anne Rice",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Rice"
+      }
+    },
+    {
+      "id": "alicia-silverstone",
+      "name": "Alicia Silverstone",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Alicia Silverstone",
+        "url": "https://fr.wikipedia.org/wiki/Alicia_Silverstone"
+      }
+    },
+    {
+      "id": "ernst-kaltenbrunner",
+      "name": "Ernst Kaltenbrunner",
+      "year": 1903,
+      "country": "at",
+      "domain": "societe",
+      "summary": "Criminel nazi.",
+      "source": {
+        "label": "Wikipédia : Ernst Kaltenbrunner",
+        "url": "https://fr.wikipedia.org/wiki/Ernst_Kaltenbrunner"
+      }
+    },
+    {
+      "id": "kurt-wuthrich",
+      "name": "Kurt Wüthrich",
+      "year": 1938,
+      "country": "ch",
+      "domain": "science",
+      "summary": "Chimiste suisse, prix Nobel de chimie en 2002.",
+      "source": {
+        "label": "Wikipédia : Kurt Wüthrich",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_W%C3%BCthrich"
+      }
+    },
+    {
+      "id": "najat-vallaud-belkacem",
+      "name": "Najat Vallaud-Belkacem",
+      "year": 1977,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Femme politique française, plusieurs fois ministre.",
+      "source": {
+        "label": "Wikipédia : Najat Vallaud-Belkacem",
+        "url": "https://fr.wikipedia.org/wiki/Najat_Vallaud-Belkacem"
+      }
+    },
+    {
+      "id": "aster-vranckx",
+      "name": "Aster Vranckx",
+      "year": 2002,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Aster Vranckx",
+        "url": "https://fr.wikipedia.org/wiki/Aster_Vranckx"
+      }
+    },
+    {
+      "id": "emmanuel-de-belgique",
+      "name": "Emmanuel de Belgique",
+      "year": 2005,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Aristocrate belge.",
+      "source": {
+        "label": "Wikipédia : Emmanuel de Belgique",
+        "url": "https://fr.wikipedia.org/wiki/Emmanuel_de_Belgique"
+      }
+    },
+    {
+      "id": "etienne-davignon",
+      "name": "Étienne Davignon",
+      "year": 1932,
+      "country": "be",
+      "domain": "macro",
+      "summary": "Homme d'État et homme d'affaires belge.",
+      "source": {
+        "label": "Wikipédia : Étienne Davignon",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_Davignon"
+      }
+    }
+  ]
+}

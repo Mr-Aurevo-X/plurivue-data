@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "10-05",
+  "people": [
+    {
+      "id": "vaclav-havel",
+      "name": "Václav Havel",
+      "year": 1936,
+      "country": "cz",
+      "domain": "politique",
+      "summary": "Dramaturge et homme politique tchèque, dissident puis ancien Président démocratiquement élu de la République tchèque.",
+      "source": {
+        "label": "Wikipédia : Václav Havel",
+        "url": "https://fr.wikipedia.org/wiki/V%C3%A1clav_Havel"
+      }
+    },
+    {
+      "id": "kate-winslet",
+      "name": "Kate Winslet",
+      "year": 1975,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Kate Winslet",
+        "url": "https://fr.wikipedia.org/wiki/Kate_Winslet"
+      }
+    },
+    {
+      "id": "donald-pleasence",
+      "name": "Donald Pleasence",
+      "year": 1919,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Donald Pleasence",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Pleasence"
+      }
+    },
+    {
+      "id": "jesse-eisenberg",
+      "name": "Jesse Eisenberg",
+      "year": 1983,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jesse Eisenberg",
+        "url": "https://fr.wikipedia.org/wiki/Jesse_Eisenberg"
+      }
+    },
+    {
+      "id": "guy-pearce",
+      "name": "Guy Pearce",
+      "year": 1967,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Acteur australien d’origine anglaise.",
+      "source": {
+        "label": "Wikipédia : Guy Pearce",
+        "url": "https://fr.wikipedia.org/wiki/Guy_Pearce"
+      }
+    },
+    {
+      "id": "bernie-mac",
+      "name": "Bernie Mac",
+      "year": 1957,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et humoriste américain.",
+      "source": {
+        "label": "Wikipédia : Bernie Mac",
+        "url": "https://fr.wikipedia.org/wiki/Bernie_Mac"
+      }
+    },
+    {
+      "id": "glynis-johns",
+      "name": "Glynis Johns",
+      "year": 1923,
+      "country": "za",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse, danseuse et pianiste britannique sud-africaine (la mère suffragette des deux bambins du film Mary Poppins).",
+      "source": {
+        "label": "Wikipédia : Glynis Johns",
+        "url": "https://fr.wikipedia.org/wiki/Glynis_Johns"
+      }
+    },
+    {
+      "id": "ray-kroc",
+      "name": "Ray Kroc",
+      "year": 1902,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Entrepreneur américain, propriétaire de McDonald's de 1961 à 1984.",
+      "source": {
+        "label": "Wikipédia : Ray Kroc",
+        "url": "https://fr.wikipedia.org/wiki/Ray_Kroc"
+      }
+    },
+    {
+      "id": "mario-lemieux",
+      "name": "Mario Lemieux",
+      "year": 1965,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Hockeyeur canadien.",
+      "source": {
+        "label": "Wikipédia : Mario Lemieux",
+        "url": "https://fr.wikipedia.org/wiki/Mario_Lemieux"
+      }
+    },
+    {
+      "id": "eduardo-duhalde",
+      "name": "Eduardo Duhalde",
+      "year": 1941,
+      "country": "ar",
+      "domain": "politique",
+      "summary": "Homme politique et avocat argentin, président de l’Argentine de 2002 à 2003.",
+      "source": {
+        "label": "Wikipédia : Eduardo Duhalde",
+        "url": "https://fr.wikipedia.org/wiki/Eduardo_Duhalde"
+      }
+    },
+    {
+      "id": "kevin-mirallas",
+      "name": "Kevin Mirallas",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Kevin Mirallas",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Mirallas"
+      }
+    },
+    {
+      "id": "pavel-popovitch",
+      "name": "Pavel Popovitch",
+      "year": 1930,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Cosmonaute soviétique.",
+      "source": {
+        "label": "Wikipédia : Pavel Popovitch",
+        "url": "https://fr.wikipedia.org/wiki/Pavel_Popovitch"
+      }
+    },
+    {
+      "id": "cedric-villani",
+      "name": "Cédric Villani",
+      "year": 1973,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Mathématicien français, lauréat de la médaille Fields 2010, homme politique, député LREM, candidat à la Mairie de Paris en 2020.",
+      "source": {
+        "label": "Wikipédia : Cédric Villani",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Villani"
+      }
+    },
+    {
+      "id": "bertrand-crasson",
+      "name": "Bertrand Crasson",
+      "year": 1971,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Bertrand Crasson",
+        "url": "https://fr.wikipedia.org/wiki/Bertrand_Crasson"
+      }
+    },
+    {
+      "id": "joseph-bruyere",
+      "name": "Joseph Bruyère",
+      "year": 1948,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Joseph Bruyère",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Bruy%C3%A8re"
+      }
+    }
+  ]
+}

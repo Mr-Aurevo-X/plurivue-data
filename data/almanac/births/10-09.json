@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "10-09",
+  "people": [
+    {
+      "id": "john-lennon",
+      "name": "John Lennon",
+      "year": 1940,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur et musicien britannique.",
+      "source": {
+        "label": "Wikipédia : John Lennon",
+        "url": "https://fr.wikipedia.org/wiki/John_Lennon"
+      }
+    },
+    {
+      "id": "david-cameron",
+      "name": "David Cameron",
+      "year": 1966,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique britannique, Premier ministre de 2010 à 2016.",
+      "source": {
+        "label": "Wikipédia : David Cameron",
+        "url": "https://fr.wikipedia.org/wiki/David_Cameron"
+      }
+    },
+    {
+      "id": "leopold-sedar-senghor",
+      "name": "Léopold Sédar Senghor",
+      "year": 1906,
+      "country": "sn",
+      "domain": "politique",
+      "summary": "Homme d'État et homme de lettres sénégalais, président de la fédération du Mali en 1960 et président de la république du Sénégal de 1960 à 1980.",
+      "source": {
+        "label": "Wikipédia : Léopold Sédar Senghor",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_S%C3%A9dar_Senghor"
+      }
+    },
+    {
+      "id": "guillermo-del-toro",
+      "name": "Guillermo del Toro",
+      "year": 1964,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste, romancier et producteur de cinéma mexicain.",
+      "source": {
+        "label": "Wikipédia : Guillermo del Toro",
+        "url": "https://fr.wikipedia.org/wiki/Guillermo_del_Toro"
+      }
+    },
+    {
+      "id": "bella-hadid",
+      "name": "Bella Hadid",
+      "year": 1996,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Mannequin américaine.",
+      "source": {
+        "label": "Wikipédia : Bella Hadid",
+        "url": "https://fr.wikipedia.org/wiki/Bella_Hadid"
+      }
+    },
+    {
+      "id": "france-gall",
+      "name": "France Gall",
+      "year": 1947,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Chanteuse française.",
+      "source": {
+        "label": "Wikipédia : France Gall",
+        "url": "https://fr.wikipedia.org/wiki/France_Gall"
+      }
+    },
+    {
+      "id": "jorge-burruchaga",
+      "name": "Jorge Burruchaga",
+      "year": 1962,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur argentin.",
+      "source": {
+        "label": "Wikipédia : Jorge Burruchaga",
+        "url": "https://fr.wikipedia.org/wiki/Jorge_Burruchaga"
+      }
+    },
+    {
+      "id": "annika-sorenstam",
+      "name": "Annika Sörenstam",
+      "year": 1970,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Golfeuse professionnelle suédoise.",
+      "source": {
+        "label": "Wikipédia : Annika Sörenstam",
+        "url": "https://fr.wikipedia.org/wiki/Annika_S%C3%B6renstam"
+      }
+    },
+    {
+      "id": "edward-de-kent",
+      "name": "Edward de Kent",
+      "year": 1935,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Prince britannique.",
+      "source": {
+        "label": "Wikipédia : Edward de Kent",
+        "url": "https://fr.wikipedia.org/wiki/Edward_de_Kent"
+      }
+    },
+    {
+      "id": "asisat-oshoala",
+      "name": "Asisat Oshoala",
+      "year": 1994,
+      "country": "ng",
+      "domain": "sport",
+      "summary": "Footballeuse nigériane.",
+      "source": {
+        "label": "Wikipédia : Asisat Oshoala",
+        "url": "https://fr.wikipedia.org/wiki/Asisat_Oshoala"
+      }
+    },
+    {
+      "id": "gael-givet",
+      "name": "Gaël Givet",
+      "year": 1981,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Gaël Givet",
+        "url": "https://fr.wikipedia.org/wiki/Ga%C3%ABl_Givet"
+      }
+    },
+    {
+      "id": "marc-millecamps",
+      "name": "Marc Millecamps",
+      "year": 1950,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Marc Millecamps",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Millecamps"
+      }
+    },
+    {
+      "id": "herman-brusselmans",
+      "name": "Herman Brusselmans",
+      "year": 1957,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Écrivain belge.",
+      "source": {
+        "label": "Wikipédia : Herman Brusselmans",
+        "url": "https://fr.wikipedia.org/wiki/Herman_Brusselmans"
+      }
+    },
+    {
+      "id": "michael-r-roskam",
+      "name": "Michaël R. Roskam",
+      "year": 1972,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Réalisateur belge.",
+      "source": {
+        "label": "Wikipédia : Michaël R. Roskam",
+        "url": "https://fr.wikipedia.org/wiki/Micha%C3%ABl_R._Roskam"
+      }
+    }
+  ]
+}
