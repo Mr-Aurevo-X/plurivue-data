@@ -1,0 +1,60 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1955,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1955",
+  "moments": [
+    {
+      "id": "guerre-scolaire-1955",
+      "date": "1955-03-26",
+      "title": "Guerre scolaire : manifestation contre la loi Collard",
+      "summary": "Le 26 mars 1955, une grande manifestation a lieu à Bruxelles pour défendre l'enseignement libre contre les projets du ministre Léo Collard, qui réduisent ses subsides. La loi Collard est adoptée le 13 juin 1955. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_guerre_scolaire"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "baudouin-congo",
+      "date": "1955-05-15",
+      "title": "Premier voyage du roi Baudouin au Congo",
+      "summary": "En 1955, le roi Baudouin effectue une tournée dans toutes les régions du Congo belge, où il est accueilli chaleureusement. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Baudouin_(roi_des_Belges)"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_Belgique"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "guerre-scolaire-1955"
+  ]
+}

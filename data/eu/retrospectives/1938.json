@@ -1,0 +1,52 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1938,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1938",
+  "moments": [
+    {
+      "id": "anschluss",
+      "date": "1938-03-12",
+      "title": "L'Allemagne annexe l'Autriche",
+      "summary": "Le 12 mars 1938, les troupes allemandes entrent en Autriche, que l'Allemagne nazie annexe : c'est l'Anschluss. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Anschluss"
+        }
+      ]
+    },
+    {
+      "id": "accords-munich",
+      "date": "1938-09-30",
+      "title": "Accords de Munich",
+      "summary": "Le 30 septembre 1938, Hitler, Mussolini, Daladier et Chamberlain signent les accords de Munich, qui permettent à l'Allemagne d'annexer la région des Sudètes en Tchécoslovaquie. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Munich"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "accords-munich",
+    "anschluss"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

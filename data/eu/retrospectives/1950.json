@@ -1,0 +1,104 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1950,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1950",
+  "moments": [
+    {
+      "id": "declaration-schuman",
+      "date": "1950-05-09",
+      "title": "Déclaration Schuman",
+      "summary": "Le 9 mai 1950, le ministre français des Affaires étrangères Robert Schuman propose de placer la production franco-allemande de charbon et d'acier sous une Haute Autorité commune, ouverte aux autres pays d'Europe.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_du_9_mai_1950"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 1945-1959",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_fr"
+        },
+        {
+          "outlet": "Union européenne",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_fr"
+        }
+      ]
+    },
+    {
+      "id": "union-europeenne-paiements",
+      "date": "1950-07-01",
+      "title": "Union européenne des paiements",
+      "summary": "En septembre 1950, avec effet rétroactif au 1er juillet, les membres de l'OECE créent l'Union européenne des paiements pour faciliter les règlements entre leurs pays ; elle prend fin en 1958. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Union_europ%C3%A9enne_des_paiements"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/European_Payments_Union"
+        }
+      ]
+    },
+    {
+      "id": "plan-pleven",
+      "date": "1950-10-24",
+      "title": "Plan Pleven pour une armée européenne",
+      "summary": "Le 24 octobre 1950, le ministre français René Pleven présente un projet d'armée européenne, qui débouchera sur le traité de Communauté européenne de défense. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Plan_Pleven"
+        }
+      ]
+    },
+    {
+      "id": "signature-cedh",
+      "date": "1950-11-04",
+      "title": "Signature de la Convention européenne des droits de l'homme",
+      "summary": "Le 4 novembre 1950, les États membres du Conseil de l'Europe signent à Rome la Convention européenne des droits de l'homme, entrée en vigueur le 3 septembre 1953.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Convention_europ%C3%A9enne_des_droits_de_l%27homme"
+        },
+        {
+          "outlet": "Cour européenne des droits de l'homme",
+          "language": "fr",
+          "url": "https://www.echr.coe.int/fr/european-convention-on-human-rights"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "declaration-schuman",
+    "signature-cedh"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

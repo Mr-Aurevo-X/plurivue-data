@@ -1,0 +1,52 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1932,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1932",
+  "moments": [
+    {
+      "id": "conference-lausanne",
+      "date": "1932-06-16",
+      "title": "Conférence de Lausanne sur les réparations",
+      "summary": "Du 16 juin au 9 juillet 1932, la France, le Royaume-Uni, l'Italie et l'Allemagne se réunissent à Lausanne pour régler la question des réparations de guerre dues par l'Allemagne. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Lausanne_(1932)"
+        }
+      ]
+    },
+    {
+      "id": "convention-ouchy",
+      "date": "1932-07-18",
+      "title": "Convention d'Ouchy entre la Belgique, le Luxembourg et les Pays-Bas",
+      "summary": "Le 18 juillet 1932, la Belgique, le Luxembourg et les Pays-Bas signent à Genève la convention d'Ouchy, qui prévoit une réduction des droits de douane entre eux. Elle n'entre pas en application. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Convention_d%27Ouchy"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "convention-ouchy",
+    "conference-lausanne"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

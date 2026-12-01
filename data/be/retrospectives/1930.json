@@ -1,0 +1,120 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1930,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1930",
+  "moments": [
+    {
+      "id": "universite-gand",
+      "date": "1930-04-05",
+      "title": "L'université de Gand devient néerlandophone",
+      "summary": "Le 5 avril 1930, l'université de l'État à Gand devient entièrement néerlandophone, une étape marquante de l'émancipation flamande. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Gand"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "expositions-1930",
+      "date": "1930-05-03",
+      "title": "Centenaire de l'indépendance : expositions internationales à Liège et Anvers",
+      "summary": "Pour le centenaire de la Belgique, Anvers accueille une exposition internationale du 26 avril au 4 novembre 1930 et Liège du 3 mai au 3 novembre. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Exposition_internationale_de_1930_(Anvers)"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "creation-inr",
+      "date": "1930-06-18",
+      "title": "Création de l'Institut national de radiodiffusion",
+      "summary": "La loi du 18 juin 1930 crée l'Institut national de radiodiffusion (INR-NIR), service public de radio. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Institut_national_de_radiodiffusion"
+        }
+      ]
+    },
+    {
+      "id": "naissance-baudouin",
+      "date": "1930-09-07",
+      "title": "Naissance du prince Baudouin",
+      "summary": "Le 7 septembre 1930 naît au château du Stuyvenberg le prince Baudouin, fils du prince Léopold et de la princesse Astrid.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-baudouin"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Baudouin_(roi_des_Belges)"
+        }
+      ]
+    },
+    {
+      "id": "brouillard-meuse",
+      "date": "1930-12-01",
+      "title": "Brouillard toxique dans la vallée de la Meuse",
+      "summary": "Du 1er au 5 décembre 1930, un brouillard chargé de polluants industriels stagne dans la vallée de la Meuse, de Seraing à Huy. On relève une soixantaine de décès.",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Brouillards_toxiques_dans_la_vall%C3%A9e_de_la_Meuse"
+        },
+        {
+          "outlet": "Persée (Revue de géographie de Lyon, 1932)",
+          "language": "fr",
+          "url": "https://www.persee.fr/doc/geoca_1164-6268_1932_num_8_3_3903"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "expositions-1930",
+    "universite-gand",
+    "brouillard-meuse"
+  ]
+}

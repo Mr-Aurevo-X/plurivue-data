@@ -1,0 +1,75 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1938,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1938",
+  "moments": [
+    {
+      "id": "spirou",
+      "date": "1938-04-21",
+      "title": "Premier numéro du journal de Spirou",
+      "summary": "Le 21 avril 1938, l'éditeur Jean Dupuis lance l'hebdomadaire de bande dessinée Le Journal de Spirou. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Spirou"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "spaak-i",
+      "date": "1938-05-15",
+      "title": "Paul-Henri Spaak Premier ministre",
+      "summary": "Le 15 mai 1938, le socialiste Paul-Henri Spaak, jusque-là ministre des Affaires étrangères, forme un gouvernement d'union nationale.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/spaaki"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Paul-Henri_Spaak"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "spaak-i",
+      "date": "1938-05-15",
+      "kind": "government",
+      "title": "Gouvernement Spaak I",
+      "summary": "En fonction du 15 mai 1938 au 22 février 1939. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/spaaki"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "spaak-i",
+    "spirou"
+  ]
+}

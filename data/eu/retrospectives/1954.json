@@ -1,0 +1,72 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1954,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1954",
+  "moments": [
+    {
+      "id": "rejet-ced",
+      "date": "1954-08-30",
+      "title": "L'Assemblée nationale française rejette la CED",
+      "summary": "Le 30 août 1954, l'Assemblée nationale française rejette le traité de Communauté européenne de défense par 319 voix contre 264, ce qui met fin au projet. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Communaut%C3%A9_europ%C3%A9enne_de_d%C3%A9fense"
+        }
+      ]
+    },
+    {
+      "id": "cern",
+      "date": "1954-09-29",
+      "title": "Création officielle du CERN",
+      "summary": "Le 29 septembre 1954, la convention du CERN est ratifiée par douze États européens : l'Organisation européenne pour la recherche nucléaire est officiellement créée. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_europ%C3%A9enne_pour_la_recherche_nucl%C3%A9aire"
+        }
+      ]
+    },
+    {
+      "id": "accords-paris-1954",
+      "date": "1954-10-23",
+      "title": "Accords de Paris et Union de l'Europe occidentale",
+      "summary": "Le 23 octobre 1954, les accords de Paris révisent le traité de Bruxelles, qui devient l'Union de l'Europe occidentale, et ouvrent l'OTAN à l'Allemagne de l'Ouest. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accords_de_Paris_(1954)"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Bruxelles_(1948)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "rejet-ced",
+    "accords-paris-1954"
+  ]
+}

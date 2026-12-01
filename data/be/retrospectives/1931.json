@@ -1,0 +1,70 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1931,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1931",
+  "moments": [
+    {
+      "id": "renkin-i",
+      "date": "1931-06-06",
+      "title": "Jules Renkin Premier ministre",
+      "summary": "Le 6 juin 1931, le catholique Jules Renkin forme un gouvernement catholique et libéral.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/renkini"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Jules_Renkin"
+        }
+      ]
+    },
+    {
+      "id": "verdinaso",
+      "date": "1931-10-06",
+      "title": "Fondation du Verdinaso",
+      "summary": "Le 6 octobre 1931, Joris Van Severen fonde le Verdinaso, mouvement nationaliste thiois d'inspiration autoritaire. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Verdinaso"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "renkin-i",
+      "date": "1931-06-06",
+      "kind": "government",
+      "title": "Gouvernement Renkin I",
+      "summary": "En fonction du 6 juin 1931 au 23 mai 1932. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/renkini"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "renkin-i",
+    "verdinaso"
+  ]
+}

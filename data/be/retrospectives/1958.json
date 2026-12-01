@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1958,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1958",
+  "moments": [
+    {
+      "id": "expo-58",
+      "date": "1958-04-17",
+      "title": "Ouverture de l'Exposition universelle de Bruxelles",
+      "summary": "Le 17 avril 1958, le roi Baudouin inaugure l'Exposition universelle de Bruxelles, sur le plateau du Heysel, autour de l'Atomium. Elle attire près de 42 millions de visiteurs jusqu'au 19 octobre.",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Exposition_universelle_de_Bruxelles_de_1958"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/info/societe/detail_avec-son-zoo-humain-l-expo-58-n-a-pas-laisse-que-de-bons-souvenirs?id=9894679"
+        }
+      ]
+    },
+    {
+      "id": "elections-1958",
+      "date": "1958-06-01",
+      "title": "Élections législatives du 1er juin 1958",
+      "summary": "Le 1er juin 1958, le PSC-CVP remporte 104 sièges sur 212 et les socialistes 80, selon les résultats officiels.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157066"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1958_Belgian_general_election"
+        }
+      ]
+    },
+    {
+      "id": "pacte-scolaire",
+      "date": "1958-11-20",
+      "title": "Signature du pacte scolaire",
+      "summary": "Le 20 novembre 1958, le PSC, le PSB et le Parti libéral signent officiellement le pacte scolaire, qui met fin aux litiges entre réseaux d'enseignement catholique et officiel. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_scolaire"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1958_en_Belgique"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1958",
+      "date": "1958-06-01",
+      "kind": "election",
+      "title": "Élections législatives du 1er juin 1958",
+      "summary": "Résultats officiels (SPF Intérieur) : PSC-CVP 104 sièges, socialistes 80, libéraux 20. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157066"
+        }
+      ]
+    },
+    {
+      "id": "eyskens-ii",
+      "date": "1958-06-26",
+      "kind": "government",
+      "title": "Gouvernement Gaston Eyskens II",
+      "summary": "Gouvernement social-chrétien en fonction du 26 juin au 6 novembre 1958. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/eyskensgastonii"
+        }
+      ]
+    },
+    {
+      "id": "eyskens-iii",
+      "date": "1958-11-06",
+      "kind": "government",
+      "title": "Gouvernement Gaston Eyskens III",
+      "summary": "Social-chrétien et libéral, en fonction du 6 novembre 1958 au 25 avril 1961. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/eyskensgastoniii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "expo-58",
+    "pacte-scolaire",
+    "elections-1958"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1929,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1929",
+  "moments": [
+    {
+      "id": "tintin-soviets",
+      "date": "1929-01-10",
+      "title": "Première aventure de Tintin dans Le Petit Vingtième",
+      "summary": "Le 10 janvier 1929, le supplément jeunesse Le Petit Vingtième publie les premières planches de « Tintin au pays des Soviets », d'Hergé. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Tintin_au_pays_des_Soviets"
+        }
+      ]
+    },
+    {
+      "id": "elections-1929",
+      "date": "1929-05-26",
+      "title": "Élections législatives du 26 mai 1929",
+      "summary": "Le 26 mai 1929, les catholiques et les socialistes restent les deux premières forces. Les nationalistes flamands du Frontpartij obtiennent 11 sièges, selon les résultats officiels.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/163142"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1929_Belgian_general_election"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1929",
+      "date": "1929-05-26",
+      "kind": "election",
+      "title": "Élections législatives du 26 mai 1929",
+      "summary": "Résultats officiels (SPF Intérieur) : catholiques 71 sièges, socialistes 70, libéraux 28, nationalistes flamands 11, communistes 1. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/163142"
+        }
+      ]
+    },
+    {
+      "id": "jaspar-iii",
+      "date": "1929-12-04",
+      "kind": "government",
+      "title": "Gouvernement Jaspar III",
+      "summary": "En fonction du 4 décembre 1929 au 6 juin 1931. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/jaspariii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1929",
+    "tintin-soviets"
+  ]
+}

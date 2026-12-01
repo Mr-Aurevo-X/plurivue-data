@@ -1,0 +1,48 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1947,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1947",
+  "moments": [
+    {
+      "id": "spaak-iii",
+      "date": "1947-03-20",
+      "title": "Coalition sociale-chrétienne et socialiste sous Spaak",
+      "summary": "Le 20 mars 1947, Paul-Henri Spaak forme un gouvernement de sociaux-chrétiens et de socialistes, sans les communistes. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/spaakiii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "spaak-iii",
+      "date": "1947-03-20",
+      "kind": "government",
+      "title": "Gouvernement Spaak III",
+      "summary": "En fonction du 20 mars 1947 au 27 novembre 1948. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/spaakiii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "spaak-iii"
+  ]
+}

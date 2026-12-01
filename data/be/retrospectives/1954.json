@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1954,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1954",
+  "moments": [
+    {
+      "id": "elections-1954",
+      "date": "1954-04-11",
+      "title": "Le PSC-CVP perd sa majorité absolue",
+      "summary": "Le 11 avril 1954, le PSC-CVP recule à 95 sièges sur 212 ; socialistes (82 sièges) et libéraux (24) disposent ensemble d'une majorité, selon les résultats officiels.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157226"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1954_Belgian_general_election"
+        }
+      ]
+    },
+    {
+      "id": "van-acker-iv",
+      "date": "1954-04-23",
+      "title": "Gouvernement socialiste-libéral Van Acker IV",
+      "summary": "Le 23 avril 1954, Achille Van Acker forme un gouvernement socialiste et libéral, qui engage une politique scolaire favorable à l'enseignement officiel. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanackeriv"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1954",
+      "date": "1954-04-11",
+      "kind": "election",
+      "title": "Élections législatives du 11 avril 1954",
+      "summary": "Résultats officiels (SPF Intérieur) : PSC-CVP 95 sièges, socialistes 82, libéraux 24. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157226"
+        }
+      ]
+    },
+    {
+      "id": "van-acker-iv",
+      "date": "1954-04-23",
+      "kind": "government",
+      "title": "Gouvernement Van Acker IV",
+      "summary": "En fonction du 23 avril 1954 au 26 juin 1958. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanackeriv"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1954",
+    "van-acker-iv"
+  ]
+}

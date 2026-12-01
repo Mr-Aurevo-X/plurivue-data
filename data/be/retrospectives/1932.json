@@ -1,0 +1,142 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1932,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1932",
+  "moments": [
+    {
+      "id": "loi-langues-1932",
+      "date": "1932-06-28",
+      "title": "Loi sur l'emploi des langues en matière administrative",
+      "summary": "La loi du 28 juin 1932 sur l'emploi des langues en matière administrative remplace la loi de 1921 et lie l'usage des langues dans l'administration à la région linguistique. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Lois_sur_l%27emploi_des_langues_en_mati%C3%A8re_administrative"
+        }
+      ]
+    },
+    {
+      "id": "greve-1932",
+      "date": "1932-07-04",
+      "title": "Grève générale de 1932",
+      "summary": "En juillet 1932, en pleine Grande Dépression, plus de 100 000 travailleurs du Borinage, du Centre, de Charleroi et de Liège se mettent en grève, après des manifestations le 4 juillet contre la limitation des indemnités de chômage. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_g%C3%A9n%C3%A9rale_de_1932_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "elections-1932",
+      "date": "1932-11-27",
+      "title": "Élections législatives du 27 novembre 1932",
+      "summary": "Le 27 novembre 1932, les catholiques redeviennent le premier parti à la Chambre (79 sièges) devant les socialistes (73), selon les résultats officiels.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/163953"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1932_Belgian_general_election"
+        }
+      ]
+    },
+    {
+      "id": "de-broqueville-iv",
+      "date": "1932-12-17",
+      "title": "Charles de Broqueville revient au pouvoir",
+      "summary": "Le 17 décembre 1932, Charles de Broqueville forme un gouvernement catholique et libéral qui obtient des pouvoirs spéciaux pour faire face à la crise. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/debroquevilleiv"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "renkin-ii",
+      "date": "1932-05-23",
+      "kind": "government",
+      "title": "Gouvernement Renkin II",
+      "summary": "En fonction du 23 mai au 22 octobre 1932. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/renkinii"
+        }
+      ]
+    },
+    {
+      "id": "de-broqueville-iii",
+      "date": "1932-10-22",
+      "kind": "government",
+      "title": "Gouvernement de Broqueville III",
+      "summary": "En fonction du 22 octobre au 17 décembre 1932. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/debroquevilleiii"
+        }
+      ]
+    },
+    {
+      "id": "elections-1932",
+      "date": "1932-11-27",
+      "kind": "election",
+      "title": "Élections législatives du 27 novembre 1932",
+      "summary": "Résultats officiels (SPF Intérieur) : catholiques 79 sièges, socialistes 73, libéraux 24, nationalistes flamands 8, communistes 3. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/163953"
+        }
+      ]
+    },
+    {
+      "id": "de-broqueville-iv",
+      "date": "1932-12-17",
+      "kind": "government",
+      "title": "Gouvernement de Broqueville IV",
+      "summary": "En fonction du 17 décembre 1932 au 12 juin 1934. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/debroquevilleiv"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "loi-langues-1932",
+    "greve-1932",
+    "elections-1932"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1939,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1939",
+  "moments": [
+    {
+      "id": "guerre-1939",
+      "date": "1939-09-01",
+      "title": "L'Allemagne envahit la Pologne : début de la guerre en Europe",
+      "summary": "Le 1er septembre 1939, l'Allemagne envahit la Pologne. Le Royaume-Uni et la France lui déclarent la guerre le 3 septembre. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Campagne_de_Pologne_(1939)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "guerre-1939"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

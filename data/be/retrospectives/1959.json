@@ -1,0 +1,69 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1959,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1959",
+  "moments": [
+    {
+      "id": "emeutes-leopoldville",
+      "date": "1959-01-04",
+      "title": "Émeutes à Léopoldville",
+      "summary": "Le 4 janvier 1959, après l'interdiction d'une manifestation de l'ABAKO, des émeutes éclatent à Léopoldville. La répression fait au moins 49 morts selon les estimations disponibles.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89meutes_de_janvier_1959_%C3%A0_L%C3%A9opoldville"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/info/monde/detail_il-y-a-60-ans-au-congo-belge-le-soulevement-de-leopoldville?id=10110666"
+        }
+      ]
+    },
+    {
+      "id": "loi-pacte-scolaire",
+      "date": "1959-05-29",
+      "title": "Loi du pacte scolaire",
+      "summary": "La loi du 29 mai 1959 traduit le pacte scolaire dans la législation sur l'enseignement. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_scolaire"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-29-mai-1959",
+      "title": "Loi du 29 mai 1959 modifiant certaines dispositions de la législation de l'enseignement",
+      "summary": "Traduit dans la loi le pacte scolaire conclu en 1958. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1959-05-29",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_scolaire"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "emeutes-leopoldville"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1933,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1933",
+  "moments": [
+    {
+      "id": "fondation-vnv",
+      "date": "1933-10-08",
+      "title": "Fondation du Vlaamsch Nationaal Verbond",
+      "summary": "Le 8 octobre 1933, Staf De Clercq fonde le Vlaamsch Nationaal Verbond (VNV), qui fédère plusieurs partis nationalistes flamands d'extrême droite.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ligue_nationale_flamande"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/vlaams-nationaal-verbond-vnv.html"
+        }
+      ]
+    },
+    {
+      "id": "plan-du-travail",
+      "date": "1933-12-25",
+      "title": "Le Parti ouvrier belge adopte le « plan du travail »",
+      "summary": "Le 25 décembre 1933, le Parti ouvrier belge approuve le « plan du travail » d'Henri De Man, politique économique conçue pour lutter contre la crise née de la Grande Dépression. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Plan_de_Man"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1933_en_Belgique"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "plan-du-travail",
+    "fondation-vnv"
+  ]
+}

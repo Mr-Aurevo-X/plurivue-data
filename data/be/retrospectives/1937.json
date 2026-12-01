@@ -1,0 +1,81 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1937,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1937",
+  "moments": [
+    {
+      "id": "partielle-1937",
+      "date": "1937-04-11",
+      "title": "Élection partielle à Bruxelles : Degrelle battu par van Zeeland",
+      "summary": "Le 11 avril 1937, lors d'une élection législative partielle à Bruxelles, le Premier ministre Paul van Zeeland, soutenu par les autres partis, l'emporte largement sur Léon Degrelle. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lection_l%C3%A9gislative_partielle_bruxelloise_de_1937"
+        }
+      ]
+    },
+    {
+      "id": "declaration-franco-britannique",
+      "date": "1937-04-24",
+      "title": "Paris et Londres prennent acte de la neutralité belge",
+      "summary": "Le 24 avril 1937, la France et le Royaume-Uni délient la Belgique de ses obligations du pacte de Locarno tout en maintenant leur garantie. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/politique-d-independance-de-la-au-retour-a-la-neutralite-1936-1939.html"
+        }
+      ]
+    },
+    {
+      "id": "janson",
+      "date": "1937-11-24",
+      "title": "Paul-Émile Janson Premier ministre",
+      "summary": "Le 24 novembre 1937, après la démission de Paul van Zeeland, le libéral Paul-Émile Janson forme un gouvernement d'union nationale. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/janson"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "janson",
+      "date": "1937-11-24",
+      "kind": "government",
+      "title": "Gouvernement Janson",
+      "summary": "En fonction du 24 novembre 1937 au 15 mai 1938. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/janson"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "partielle-1937",
+    "janson"
+  ]
+}

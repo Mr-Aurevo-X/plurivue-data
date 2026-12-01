@@ -1,0 +1,117 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1961,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1961",
+  "moments": [
+    {
+      "id": "sabena-548",
+      "date": "1961-02-15",
+      "title": "Accident du vol Sabena 548",
+      "summary": "Le 15 février 1961, un Boeing 707 de la Sabena s'écrase à Berg, près de Zaventem. Les 72 occupants, dont l'équipe américaine de patinage artistique, et un agriculteur au sol sont tués.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Vol_Sabena_548"
+        },
+        {
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/cnt/dmf20210215_01555087/inauguration-d-un-monument-en-commemoration-du-plus-grave-accident-aerien-en-belgique"
+        }
+      ]
+    },
+    {
+      "id": "elections-1961",
+      "date": "1961-03-26",
+      "title": "Élections législatives du 26 mars 1961",
+      "summary": "Le 26 mars 1961, le PSC-CVP remporte 96 sièges sur 212 et les socialistes 84, selon les résultats officiels.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157384"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1961_Belgian_general_election"
+        }
+      ]
+    },
+    {
+      "id": "lefevre",
+      "date": "1961-04-25",
+      "title": "Théo Lefèvre forme une coalition sociale-chrétienne et socialiste",
+      "summary": "Le 25 avril 1961, Théo Lefèvre forme un gouvernement PSC-CVP et socialiste, avec Paul-Henri Spaak aux Affaires étrangères. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/lefevre"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1962",
+      "value": 9189741,
+      "unit": "habitants",
+      "previous": 9178154,
+      "change": 11587,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-1961",
+      "date": "1961-03-26",
+      "kind": "election",
+      "title": "Élections législatives du 26 mars 1961",
+      "summary": "Résultats officiels (SPF Intérieur) : PSC-CVP 96 sièges, socialistes 84, libéraux 20, Volksunie 5, communistes 5. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157384"
+        }
+      ]
+    },
+    {
+      "id": "lefevre",
+      "date": "1961-04-25",
+      "kind": "government",
+      "title": "Gouvernement Lefèvre",
+      "summary": "En fonction du 25 avril 1961 au 28 juillet 1965. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/lefevre"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "sabena-548",
+    "elections-1961"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1941,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1941",
+  "moments": [
+    {
+      "id": "greve-100000",
+      "date": "1941-05-10",
+      "title": "Grève des 100 000 en Belgique occupée",
+      "summary": "À partir du 10 mai 1941, une grève partie de Seraing s'étend aux bassins industriels wallons et réunit jusqu'à environ 100 000 travailleurs, contre les bas salaires et le manque de ravitaillement.",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/greve-des-100-000.html"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_des_100_000"
+        }
+      ]
+    },
+    {
+      "id": "mariage-baels",
+      "date": "1941-09-11",
+      "title": "Remariage de Léopold III avec Lilian Baels",
+      "summary": "Le 11 septembre 1941, le roi Léopold III, prisonnier à Laeken, épouse religieusement et en secret Lilian Baels. Le mariage est rendu public en décembre 1941.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1941_en_Belgique"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Lilian_Baels"
+        },
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-leopold-iii"
+        }
+      ]
+    },
+    {
+      "id": "fermeture-ulb",
+      "date": "1941-11-25",
+      "title": "L'Université libre de Bruxelles ferme ses portes",
+      "summary": "Le 25 novembre 1941, l'ULB suspend ses cours plutôt que d'accepter des professeurs imposés par l'occupant. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/25-novembre-1941-fermeture-de-l-universite-libre-de-bruxelles.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "greve-100000",
+    "mariage-baels"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1953,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1953",
+  "moments": [
+    {
+      "id": "raz-de-maree-1953",
+      "date": "1953-02-01",
+      "title": "Raz-de-marée sur la côte belge",
+      "summary": "Dans la nuit du 31 janvier au 1er février 1953, une violente tempête provoque une montée exceptionnelle de la mer du Nord. La catastrophe fait plus de 2 500 morts, dont 1 836 aux Pays-Bas et 28 en Belgique, où des digues cèdent sur la côte. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Raz-de-mar%C3%A9e_de_1953_en_mer_du_Nord"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "television-1953",
+      "date": "1953-10-31",
+      "title": "Débuts de la télévision nationale",
+      "summary": "Le 31 octobre 1953, l'INR diffuse ses premières émissions de télévision depuis Bruxelles. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_t%C3%A9l%C3%A9vision_en_Belgique"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "raz-de-maree-1953",
+    "television-1953"
+  ]
+}

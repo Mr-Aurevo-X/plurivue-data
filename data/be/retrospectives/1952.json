@@ -1,0 +1,70 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1952,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1952",
+  "moments": [
+    {
+      "id": "van-houtte",
+      "date": "1952-01-15",
+      "title": "Jean Van Houtte Premier ministre",
+      "summary": "Le 15 janvier 1952, Jean Van Houtte forme un gouvernement social-chrétien homogène. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanhoutte"
+        }
+      ]
+    },
+    {
+      "id": "jonction-nord-midi",
+      "date": "1952-10-04",
+      "title": "Inauguration de la jonction Nord-Midi",
+      "summary": "En octobre 1952, la jonction ferroviaire Nord-Midi, qui traverse le centre de Bruxelles en tunnel et en viaduc, est mise en service après des décennies de travaux.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Ligne_0_Bruxelles-Midi_-_Bruxelles-Nord"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/info/societe/detail_d-ou-vient-la-jonction-nord-midi-et-pourquoi-est-elle-si-cruciale-pour-le-reseau-sncb?id=10220178"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "van-houtte",
+      "date": "1952-01-15",
+      "kind": "government",
+      "title": "Gouvernement Van Houtte",
+      "summary": "En fonction du 15 janvier 1952 au 23 avril 1954. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanhoutte"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "jonction-nord-midi",
+    "van-houtte"
+  ]
+}

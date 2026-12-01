@@ -1,0 +1,117 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1946,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1946",
+  "moments": [
+    {
+      "id": "elections-1946",
+      "date": "1946-02-17",
+      "title": "Premières élections législatives d'après-guerre",
+      "summary": "Le 17 février 1946, le PSC-CVP arrive en tête (92 sièges sur 202) devant les socialistes (66) ; les communistes obtiennent 23 sièges, selon les résultats officiels.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/159548"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/elections-legislatives-les-du-17-fevrier-1946.html"
+        }
+      ]
+    },
+    {
+      "id": "protocole-belgo-italien",
+      "date": "1946-06-23",
+      "title": "Accord avec l'Italie sur l'envoi de mineurs",
+      "summary": "Signé à Rome le 23 juin 1946, le protocole belgo-italien organise la venue de travailleurs italiens dans les mines belges. Pour chacun d'eux, la Belgique s'engage à livrer à l'Italie 200 kilos de charbon par jour. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Protocole_belgo-italien_du_23_juin_1946"
+        }
+      ]
+    },
+    {
+      "id": "huysmans",
+      "date": "1946-08-03",
+      "title": "Camille Huysmans Premier ministre",
+      "summary": "Le 3 août 1946, le socialiste Camille Huysmans forme un gouvernement de socialistes, libéraux et communistes.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/huysmans"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Camille_Huysmans"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1946",
+      "date": "1946-02-17",
+      "kind": "election",
+      "title": "Élections législatives du 17 février 1946",
+      "summary": "Résultats officiels (SPF Intérieur) : PSC-CVP 92 sièges, socialistes 66, communistes 23, libéraux 16. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/159548"
+        }
+      ]
+    },
+    {
+      "id": "spaak-ii",
+      "date": "1946-03-13",
+      "kind": "government",
+      "title": "Gouvernement Spaak II",
+      "summary": "En fonction du 13 au 31 mars 1946. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/spaakii"
+        }
+      ]
+    },
+    {
+      "id": "van-acker-iii",
+      "date": "1946-03-31",
+      "kind": "government",
+      "title": "Gouvernement Van Acker III",
+      "summary": "En fonction du 31 mars au 3 août 1946. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanackeriii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1946",
+    "protocole-belgo-italien"
+  ]
+}

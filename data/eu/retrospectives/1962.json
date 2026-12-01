@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1962,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1962",
+  "moments": [
+    {
+      "id": "pac-en-vigueur",
+      "date": "1962-07-30",
+      "title": "Entrée en vigueur de la politique agricole commune",
+      "summary": "Le 30 juillet 1962, la politique agricole commune (PAC) entre en vigueur.",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Politique_agricole_commune"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "pac-en-vigueur"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1965,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1965",
+  "moments": [
+    {
+      "id": "elections-1965",
+      "date": "1965-05-23",
+      "title": "Élections de 1965 : forte progression libérale",
+      "summary": "Le 23 mai 1965, le PSC-CVP (77 sièges) et les socialistes (64) reculent ; les libéraux du PVV-PLP passent à 48 sièges, selon les résultats officiels.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157536"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1965_Belgian_general_election"
+        }
+      ]
+    },
+    {
+      "id": "harmel",
+      "date": "1965-07-28",
+      "title": "Gouvernement Harmel et première femme ministre",
+      "summary": "Fin juillet 1965, Pierre Harmel forme un gouvernement social-chrétien et socialiste. Marguerite De Riemaecker-Legot y devient la première femme ministre en Belgique.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/harmel"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Marguerite_De_Riemaecker-Legot"
+        }
+      ]
+    },
+    {
+      "id": "mort-reine-elisabeth",
+      "date": "1965-11-23",
+      "title": "Mort de la reine Élisabeth",
+      "summary": "Le 23 novembre 1965 meurt la reine Élisabeth, veuve d'Albert Ier, à l'âge de 89 ans. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_en_Bavi%C3%A8re_(1876-1965)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1966",
+      "value": 9499234,
+      "unit": "habitants",
+      "previous": 9428100,
+      "change": 71134,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "elections-1965",
+      "date": "1965-05-23",
+      "kind": "election",
+      "title": "Élections législatives du 23 mai 1965",
+      "summary": "Résultats officiels (SPF Intérieur) : PSC-CVP 77 sièges, socialistes 64, libéraux 48, Volksunie 12, communistes 6. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/157536"
+        }
+      ]
+    },
+    {
+      "id": "harmel",
+      "date": "1965-07-28",
+      "kind": "government",
+      "title": "Gouvernement Harmel",
+      "summary": "En fonction du 28 juillet 1965 au 19 mars 1966. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/harmel"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1965",
+    "harmel"
+  ]
+}

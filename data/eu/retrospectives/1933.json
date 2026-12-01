@@ -1,0 +1,35 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1933,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1933",
+  "moments": [
+    {
+      "id": "pacte-a-quatre",
+      "date": "1933-07-15",
+      "title": "Signature du pacte à quatre",
+      "summary": "Le 15 juillet 1933, la France, le Royaume-Uni, l'Italie et l'Allemagne signent à Rome le pacte à quatre, proposé par Mussolini. La France ne le ratifie pas et il n'entre jamais en vigueur. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_%C3%A0_quatre"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "pacte-a-quatre"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

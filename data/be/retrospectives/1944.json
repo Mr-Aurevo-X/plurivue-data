@@ -1,0 +1,166 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1944,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1944",
+  "moments": [
+    {
+      "id": "deportation-roi",
+      "date": "1944-06-07",
+      "title": "Léopold III déporté en Allemagne",
+      "summary": "Le 7 juin 1944, au lendemain du débarquement allié en Normandie, le roi Léopold III et sa famille sont déportés en Allemagne, puis en Autriche.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-leopold-iii"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_III_(roi_des_Belges)"
+        }
+      ]
+    },
+    {
+      "id": "liberation-bruxelles",
+      "date": "1944-09-03",
+      "title": "Libération de Bruxelles",
+      "summary": "Le 3 septembre 1944, les troupes britanniques et la brigade belge Piron entrent dans Bruxelles. Anvers est libérée le lendemain. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/1944-09-03-liberation-de-bruxelles.html"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/1944-09-04-liberation-d-anvers.html"
+        }
+      ]
+    },
+    {
+      "id": "regence-charles",
+      "date": "1944-09-20",
+      "title": "Le prince Charles devient régent",
+      "summary": "Le 20 septembre 1944, le roi étant absent, les Chambres réunies désignent le prince Charles, frère de Léopold III, comme régent du royaume.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/prince-regent-charles"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/regence-la-un-interregne-oublie.html"
+        }
+      ]
+    },
+    {
+      "id": "bataille-ardennes",
+      "date": "1944-12-16",
+      "title": "Offensive allemande dans les Ardennes",
+      "summary": "Le 16 décembre 1944, l'armée allemande lance une contre-offensive dans les Ardennes belges et luxembourgeoises. Les combats et les massacres de civils font de nombreuses victimes jusqu'en janvier 1945.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/bataille-des-ardennes.html"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Bataille_des_Ardennes"
+        }
+      ]
+    },
+    {
+      "id": "pacte-social",
+      "date": "1944-12-28",
+      "title": "Pacte social et sécurité sociale",
+      "summary": "L'arrêté-loi du 28 décembre 1944, issu d'un accord entre syndicats et patrons, organise la sécurité sociale des travailleurs salariés.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/pacte-social-adoption-du-28-decembre-1944.html"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_social_de_d%C3%A9cembre_1944"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "arrete-loi-securite-sociale",
+      "title": "Arrêté-loi du 28 décembre 1944 concernant la sécurité sociale des travailleurs",
+      "summary": "Organise la sécurité sociale des travailleurs salariés à partir des principes du projet d'accord de solidarité sociale. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1944-12-28",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Pacte_social_de_d%C3%A9cembre_1944"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "pierlot-vi",
+      "date": "1944-09-26",
+      "kind": "government",
+      "title": "Gouvernement Pierlot VI",
+      "summary": "En fonction du 26 septembre au 16 novembre 1944. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierlotvi"
+        }
+      ]
+    },
+    {
+      "id": "pierlot-vii",
+      "date": "1944-11-16",
+      "kind": "government",
+      "title": "Gouvernement Pierlot VII",
+      "summary": "En fonction du 16 novembre 1944 au 12 février 1945. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierlotvii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "liberation-bruxelles",
+    "bataille-ardennes",
+    "pacte-social"
+  ]
+}

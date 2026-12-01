@@ -1,0 +1,129 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1939,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1939",
+  "moments": [
+    {
+      "id": "elections-1939",
+      "date": "1939-04-02",
+      "title": "Élections législatives anticipées d'avril 1939",
+      "summary": "Lors des élections anticipées du 2 avril 1939, les catholiques redeviennent le premier parti et Rex recule fortement.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1939_Belgian_general_election"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/elections-legislatives-1939.html"
+        }
+      ]
+    },
+    {
+      "id": "pierlot-ii",
+      "date": "1939-04-16",
+      "title": "Hubert Pierlot forme un gouvernement catholique et libéral",
+      "summary": "Le 16 avril 1939, Hubert Pierlot forme son deuxième gouvernement, catholique et libéral. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierlotii"
+        }
+      ]
+    },
+    {
+      "id": "pierlot-iii",
+      "date": "1939-09-03",
+      "title": "Gouvernement d'union nationale au début de la guerre",
+      "summary": "Le 3 septembre 1939, alors que la guerre éclate en Europe et que la Belgique proclame sa neutralité, Hubert Pierlot élargit son gouvernement aux socialistes. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierlotiii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "pierlot-i",
+      "date": "1939-02-22",
+      "kind": "government",
+      "title": "Gouvernement Pierlot I",
+      "summary": "En fonction du 22 février au 16 avril 1939. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierloti"
+        }
+      ]
+    },
+    {
+      "id": "elections-1939",
+      "date": "1939-04-02",
+      "kind": "election",
+      "title": "Élections législatives du 2 avril 1939",
+      "summary": "Résultats officiels (SPF Intérieur) : catholiques 67 sièges, socialistes 64, libéraux 33, nationalistes flamands 17, communistes 9, Rex 4.",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/163939"
+        },
+        {
+          "label": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/1939_Belgian_general_election"
+        }
+      ]
+    },
+    {
+      "id": "pierlot-ii",
+      "date": "1939-04-16",
+      "kind": "government",
+      "title": "Gouvernement Pierlot II",
+      "summary": "En fonction du 16 avril au 3 septembre 1939. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierlotii"
+        }
+      ]
+    },
+    {
+      "id": "pierlot-iii",
+      "date": "1939-09-03",
+      "kind": "government",
+      "title": "Gouvernement Pierlot III",
+      "summary": "En fonction du 3 septembre 1939 au 5 janvier 1940. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierlotiii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "pierlot-iii",
+    "elections-1939"
+  ]
+}

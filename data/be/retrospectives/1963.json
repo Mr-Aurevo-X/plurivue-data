@@ -1,0 +1,52 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1963,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1963",
+  "moments": [
+    {
+      "id": "lois-linguistiques-1963",
+      "date": "1963-08-02",
+      "title": "Lois linguistiques de 1963",
+      "summary": "Les lois du 30 juillet 1963 sur l'enseignement et du 2 août 1963 sur l'administration modifient la législation de 1932 et reconnaissent quatre régions linguistiques. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Loi_du_30_juillet_1963_relative_%C3%A0_l%27emploi_des_langues_dans_l%27enseignement"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Lois_sur_l%27emploi_des_langues_en_mati%C3%A8re_administrative"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1964",
+      "value": 9328126,
+      "unit": "habitants",
+      "previous": 9251414,
+      "change": 76712,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "lois-linguistiques-1963"
+  ]
+}

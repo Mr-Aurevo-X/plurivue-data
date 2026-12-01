@@ -1,0 +1,77 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1952,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1952",
+  "moments": [
+    {
+      "id": "traite-ced",
+      "date": "1952-05-27",
+      "title": "Signature du traité de Communauté européenne de défense",
+      "summary": "Le 27 mai 1952, les six pays de la CECA signent à Paris le traité instituant une Communauté européenne de défense (CED). (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Communaut%C3%A9_europ%C3%A9enne_de_d%C3%A9fense"
+        }
+      ]
+    },
+    {
+      "id": "ceca-en-vigueur",
+      "date": "1952-07-23",
+      "title": "Entrée en vigueur du traité CECA",
+      "summary": "Le 23 juillet 1952, le traité instituant la Communauté européenne du charbon et de l'acier entre en vigueur.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_instituant_la_Communaut%C3%A9_europ%C3%A9enne_du_charbon_et_de_l%27acier"
+        },
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "haute-autorite-monnet",
+      "date": "1952-08-10",
+      "title": "Première réunion de la Haute Autorité présidée par Jean Monnet",
+      "summary": "Le 10 août 1952, la Haute Autorité de la CECA, présidée par Jean Monnet, tient sa première réunion à Luxembourg. L'Assemblée commune commence ses travaux la même année. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Autorit%C3%A9_Monnet"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_commune"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "ceca-en-vigueur",
+    "traite-ced"
+  ]
+}

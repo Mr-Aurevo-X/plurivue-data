@@ -1,0 +1,113 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1940,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1940",
+  "moments": [
+    {
+      "id": "invasion-1940",
+      "date": "1940-05-10",
+      "title": "L'Allemagne envahit la Belgique",
+      "summary": "Le 10 mai 1940, à l'aube, l'armée allemande attaque la Belgique, les Pays-Bas et le Luxembourg. C'est le début de la campagne des 18 jours.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/1940-05-10-les-allemands-attaquent-a-l-aube.html"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Campagne_des_18_jours"
+        }
+      ]
+    },
+    {
+      "id": "capitulation-1940",
+      "date": "1940-05-28",
+      "title": "Capitulation de l'armée belge",
+      "summary": "Le 28 mai 1940, l'armée belge capitule. Le roi Léopold III reste en Belgique comme prisonnier, tandis que le gouvernement poursuit la guerre depuis la France puis Londres.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Campagne_des_18_jours"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/campagne-des-18-jours-la-une-guerre-de-retard.html"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-londres",
+      "date": "1940-10-22",
+      "title": "Le gouvernement Pierlot s'installe à Londres",
+      "summary": "Le 22 octobre 1940, Hubert Pierlot, Paul-Henri Spaak, Camille Gutt et August De Vleeschauwer sont réunis à Londres, où le gouvernement belge en exil tient son premier conseil le 31 octobre. Il y siège jusqu'à la libération du pays en septembre 1944.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierlotv"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/gouvernement-belge-de-londres-le.html"
+        }
+      ]
+    },
+    {
+      "id": "berchtesgaden",
+      "date": "1940-11-19",
+      "title": "Rencontre entre Léopold III et Hitler à Berchtesgaden",
+      "summary": "Le 19 novembre 1940, le roi Léopold III rencontre Adolf Hitler à Berchtesgaden. L'entrevue sera au cœur de la Question royale après la guerre. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/rencontre-de-berchtesgaden.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "pierlot-iv",
+      "date": "1940-01-05",
+      "kind": "government",
+      "title": "Gouvernement Pierlot IV",
+      "summary": "En fonction du 5 janvier au 31 octobre 1940. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pierlotiv"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "invasion-1940",
+    "capitulation-1940",
+    "gouvernement-londres"
+  ]
+}

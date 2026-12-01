@@ -1,0 +1,34 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1957,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1957",
+  "moments": [
+    {
+      "id": "service-militaire-1957",
+      "date": "1957-06-14",
+      "title": "Durée du service militaire fixée à 15 mois",
+      "summary": "Le 14 juin 1957, la durée du service militaire est fixée à 15 mois. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1957_en_Belgique"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "service-militaire-1957"
+  ]
+}

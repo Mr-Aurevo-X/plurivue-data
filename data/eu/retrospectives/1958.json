@@ -1,0 +1,72 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1958,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1958",
+  "moments": [
+    {
+      "id": "cee-en-vigueur",
+      "date": "1958-01-01",
+      "title": "Entrée en vigueur de la CEE et d'Euratom",
+      "summary": "Le 1er janvier 1958, les traités de Rome entrent en vigueur. Walter Hallstein devient le premier président de la Commission de la CEE.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Commission_Hallstein"
+        }
+      ]
+    },
+    {
+      "id": "assemblee-parlementaire",
+      "date": "1958-03-19",
+      "title": "Première session de l'Assemblée parlementaire européenne",
+      "summary": "Le 19 mars 1958, l'Assemblée parlementaire européenne, commune aux trois Communautés, se réunit pour la première fois et élit Robert Schuman à sa présidence. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/European_Parliament"
+        }
+      ]
+    },
+    {
+      "id": "conference-stresa-1958",
+      "date": "1958-07-03",
+      "title": "Conférence de Stresa sur la politique agricole commune",
+      "summary": "Du 3 au 12 juillet 1958, la conférence de Stresa définit les grandes lignes de la politique agricole commune prévue par le traité de Rome. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Politique_agricole_commune"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "cee-en-vigueur",
+    "assemblee-parlementaire"
+  ]
+}

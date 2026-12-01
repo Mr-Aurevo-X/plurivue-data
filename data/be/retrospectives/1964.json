@@ -1,0 +1,74 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1964,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1964",
+  "moments": [
+    {
+      "id": "convention-maroc",
+      "date": "1964-02-17",
+      "title": "Convention de main-d'œuvre avec le Maroc",
+      "summary": "Le 17 février 1964, la Belgique et le Maroc signent une convention relative à l'occupation de travailleurs marocains en Belgique.",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Accord_bilat%C3%A9ral_d%27%C3%A9change_de_main-d%27%C5%93uvre_entre_la_Belgique_et_le_Maroc"
+        },
+        {
+          "outlet": "CRISP",
+          "language": "fr",
+          "url": "https://www.crisp.be/librairie/catalogue/1470-convention-belgo-marocaine-17-fevrier-1964-relative-a-loccupation-travailleurs-marocains-belgique.html"
+        }
+      ]
+    },
+    {
+      "id": "dragon-rouge",
+      "date": "1964-11-24",
+      "title": "Opération Dragon rouge à Stanleyville",
+      "summary": "Le 24 novembre 1964, 545 para-commandos belges largués par des avions de l'armée de l'air américaine sautent sur Stanleyville, au Congo, pour délivrer des centaines d'otages retenus par des rebelles. 24 otages sont tués.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Dragon_rouge"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/tv/actualite/detail_revoir-ce-jour-la-le-24-novembre-1964-les-paras-sautent-sur-stanleyville-video?id=6613933&emissionId=3966"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1965",
+      "value": 9428100,
+      "unit": "habitants",
+      "previous": 9328126,
+      "change": 99974,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "convention-maroc",
+    "dragon-rouge"
+  ]
+}

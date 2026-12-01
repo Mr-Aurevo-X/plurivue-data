@@ -1,0 +1,40 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1945,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1945",
+  "moments": [
+    {
+      "id": "fin-guerre-europe",
+      "date": "1945-05-08",
+      "title": "Capitulation de l'Allemagne : fin de la guerre en Europe",
+      "summary": "La capitulation allemande signée à Reims le 7 mai 1945 entre en vigueur le 8 mai ; une seconde est signée à Berlin le 8 mai au soir. La Seconde Guerre mondiale s'achève en Europe.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Actes_de_capitulation_du_Troisi%C3%A8me_Reich"
+        },
+        {
+          "outlet": "Union européenne, histoire de l'UE 1945-1959",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_fr"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "fin-guerre-europe"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

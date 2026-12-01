@@ -1,0 +1,35 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1947,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1947",
+  "moments": [
+    {
+      "id": "plan-marshall",
+      "date": "1947-06-05",
+      "title": "Annonce du plan Marshall",
+      "summary": "Le 5 juin 1947, à l'université Harvard, le secrétaire d'État américain George Marshall propose une aide des États-Unis au rétablissement de l'Europe, à condition que les Européens coordonnent leurs efforts. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Plan_Marshall"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "plan-marshall"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

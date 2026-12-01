@@ -1,0 +1,94 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1963,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1963",
+  "moments": [
+    {
+      "id": "veto-de-gaulle",
+      "date": "1963-01-14",
+      "title": "Veto du général de Gaulle à l'adhésion britannique",
+      "summary": "Le 14 janvier 1963, lors d'une conférence de presse, le général de Gaulle annonce que la France s'oppose à l'entrée du Royaume-Uni dans les Communautés européennes. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, chronologie de la construction européenne",
+          "language": "fr",
+          "url": "https://europa.eu/abc/12lessons/key_dates_fr.htm"
+        }
+      ]
+    },
+    {
+      "id": "traite-elysee",
+      "date": "1963-01-22",
+      "title": "Traité de l'Élysée",
+      "summary": "Le 22 janvier 1963, Konrad Adenauer et Charles de Gaulle signent le traité de l'Élysée, cadre de la coopération franco-allemande.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_l%27%C3%89lys%C3%A9e"
+        },
+        {
+          "outlet": "Élysée, présidence de la République française",
+          "language": "fr",
+          "url": "https://www.elysee.fr/charles-de-gaulle/1963/01/22/signature-du-traite-de-lelysee-22-janvier-1963"
+        }
+      ]
+    },
+    {
+      "id": "van-gend-en-loos",
+      "date": "1963-02-05",
+      "title": "Arrêt Van Gend en Loos",
+      "summary": "Le 5 février 1963, la Cour de justice des Communautés européennes reconnaît l'effet direct du droit communautaire : des particuliers peuvent l'invoquer devant les juridictions nationales. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Arr%C3%AAt_van_Gend_en_Loos"
+        }
+      ]
+    },
+    {
+      "id": "convention-yaounde",
+      "date": "1963-07-20",
+      "title": "Convention de Yaoundé",
+      "summary": "En 1963, les six pays de la CEE signent la convention de Yaoundé pour promouvoir la coopération et le commerce avec 18 anciennes colonies d'Afrique.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Union européenne, histoire de l'UE 1960-1969",
+          "language": "fr",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1960-69_fr"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/20_juillet_1963"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "veto-de-gaulle",
+    "van-gend-en-loos",
+    "traite-elysee"
+  ]
+}

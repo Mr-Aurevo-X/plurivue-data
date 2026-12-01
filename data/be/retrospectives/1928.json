@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1928,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1928",
+  "moments": [
+    {
+      "id": "election-borms",
+      "date": "1928-12-09",
+      "title": "August Borms élu à Anvers depuis sa prison",
+      "summary": "Le 9 décembre 1928, lors d'une élection partielle à Anvers, le nationaliste flamand August Borms, condamné pour activisme pendant la Première Guerre mondiale et toujours détenu, est élu avec quelque 80 000 voix de préférence. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Auguste_Borms"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "nl",
+          "url": "https://nl.wikipedia.org/wiki/August_Borms"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "election-borms"
+  ]
+}

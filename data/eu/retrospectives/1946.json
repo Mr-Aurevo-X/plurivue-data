@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1946,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1946",
+  "moments": [
+    {
+      "id": "discours-zurich",
+      "date": "1946-09-19",
+      "title": "Churchill appelle à des « États-Unis d'Europe »",
+      "summary": "Le 19 septembre 1946, à l'université de Zurich, Winston Churchill appelle à construire une sorte d'« États-Unis d'Europe », fondée sur un partenariat entre la France et l'Allemagne. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89tats-Unis_d%27Europe"
+        }
+      ]
+    },
+    {
+      "id": "uef",
+      "date": "1946-12-15",
+      "title": "Création de l'Union européenne des fédéralistes",
+      "summary": "Les 15 et 16 décembre 1946, des mouvements fédéralistes issus notamment de la Résistance fondent formellement l'Union européenne des fédéralistes, qui milite pour une fédération européenne. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Union_des_f%C3%A9d%C3%A9ralistes_europ%C3%A9ens"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "discours-zurich"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

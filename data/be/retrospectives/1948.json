@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1948,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1948",
+  "moments": [
+    {
+      "id": "vote-des-femmes",
+      "date": "1948-03-27",
+      "title": "Droit de vote des femmes aux élections législatives",
+      "summary": "La loi du 27 mars 1948 accorde aux femmes le droit de vote aux élections législatives et provinciales.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Sénat de Belgique",
+          "language": "fr",
+          "url": "https://www.senate.be/home/sections/geschiedenis_en_erfgoed/AES-SU/art-5-6_fr.html"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Suffrage_f%C3%A9minin_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "spaak-iv",
+      "date": "1948-11-27",
+      "title": "Quatrième gouvernement Spaak",
+      "summary": "Le 27 novembre 1948, Paul-Henri Spaak forme un nouveau gouvernement de sociaux-chrétiens et de socialistes. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/spaakiv"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-vote-femmes",
+      "title": "Loi du 27 mars 1948 sur le suffrage des femmes",
+      "summary": "Accorde le droit de vote aux femmes pour les élections législatives et provinciales. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1948-03-27",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Sénat de Belgique",
+          "url": "https://www.senate.be/home/sections/geschiedenis_en_erfgoed/AES-SU/art-5-6_fr.html"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "spaak-iv",
+      "date": "1948-11-27",
+      "kind": "government",
+      "title": "Gouvernement Spaak IV",
+      "summary": "En fonction du 27 novembre 1948 au 11 août 1949. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/spaakiv"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "vote-des-femmes"
+  ]
+}

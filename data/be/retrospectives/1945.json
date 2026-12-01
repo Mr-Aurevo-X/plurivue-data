@@ -1,0 +1,104 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1945,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1945",
+  "moments": [
+    {
+      "id": "van-acker-i",
+      "date": "1945-02-12",
+      "title": "Achille Van Acker Premier ministre",
+      "summary": "Le 12 février 1945, le socialiste Achille Van Acker forme un gouvernement d'union nationale.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanackeri"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Achille_van_Acker"
+        }
+      ]
+    },
+    {
+      "id": "liberation-roi",
+      "date": "1945-05-07",
+      "title": "Léopold III libéré en Autriche",
+      "summary": "Le 7 mai 1945, l'armée américaine libère le roi Léopold III et sa famille à Strobl, en Autriche. Le roi ne rentre pas en Belgique : la Question royale commence.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-leopold-iii"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/question-royale-la.html"
+        }
+      ]
+    },
+    {
+      "id": "van-acker-ii",
+      "date": "1945-08-02",
+      "title": "Second gouvernement Van Acker sans les catholiques",
+      "summary": "Le 2 août 1945, Achille Van Acker forme un gouvernement de socialistes, libéraux et communistes, les sociaux-chrétiens passant dans l'opposition sur la Question royale. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanackerii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "van-acker-i",
+      "date": "1945-02-12",
+      "kind": "government",
+      "title": "Gouvernement Van Acker I",
+      "summary": "En fonction du 12 février au 2 août 1945. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanackeri"
+        }
+      ]
+    },
+    {
+      "id": "van-acker-ii",
+      "date": "1945-08-02",
+      "kind": "government",
+      "title": "Gouvernement Van Acker II",
+      "summary": "En fonction du 2 août 1945 au 13 mars 1946. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanackerii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "liberation-roi",
+    "van-acker-i"
+  ]
+}

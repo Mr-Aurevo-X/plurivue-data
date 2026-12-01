@@ -1,0 +1,148 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1950,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1950",
+  "moments": [
+    {
+      "id": "consultation-populaire",
+      "date": "1950-03-12",
+      "title": "Consultation populaire sur le retour de Léopold III",
+      "summary": "Le 12 mars 1950, 57,68 % des votants se prononcent pour le retour du roi. Le oui l'emporte en Flandre, le non est majoritaire en Wallonie et à Bruxelles.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Question_royale"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/question-royale-la.html"
+        }
+      ]
+    },
+    {
+      "id": "elections-1950",
+      "date": "1950-06-04",
+      "title": "Élections du 4 juin 1950 : majorité absolue pour le PSC-CVP",
+      "summary": "Le 4 juin 1950, le PSC-CVP obtient la majorité absolue à la Chambre (108 sièges sur 212), selon les résultats officiels.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/155898"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/1950_Belgian_general_election"
+        }
+      ]
+    },
+    {
+      "id": "retour-roi",
+      "date": "1950-07-22",
+      "title": "Retour de Léopold III et crise",
+      "summary": "Le 22 juillet 1950, Léopold III rentre en Belgique. Grèves et manifestations, surtout en Wallonie, aboutissent le 1er août à l'annonce de son effacement au profit de son fils.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-baudouin"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Question_royale"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-lahaut",
+      "date": "1950-08-18",
+      "title": "Assassinat de Julien Lahaut",
+      "summary": "Le 18 août 1950, Julien Lahaut, président du Parti communiste de Belgique, est assassiné devant son domicile à Seraing.",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Julien_Lahaut"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/info/belgique/detail_julien-lahaut-assassine-par-un-reseau-soutenu-par-l-establishment-belge?id=8979083"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1950",
+      "date": "1950-06-04",
+      "kind": "election",
+      "title": "Élections législatives du 4 juin 1950",
+      "summary": "Résultats officiels (SPF Intérieur) : PSC-CVP 108 sièges, socialistes 73, libéraux 20, communistes 7.",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/155898"
+        },
+        {
+          "label": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/1950_Belgian_general_election"
+        }
+      ]
+    },
+    {
+      "id": "duvieusart",
+      "date": "1950-06-08",
+      "kind": "government",
+      "title": "Gouvernement Duvieusart",
+      "summary": "En fonction du 8 juin au 16 août 1950. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/duvieusart"
+        }
+      ]
+    },
+    {
+      "id": "pholien",
+      "date": "1950-08-16",
+      "kind": "government",
+      "title": "Gouvernement Pholien",
+      "summary": "En fonction du 16 août 1950 au 15 janvier 1952. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/pholien"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "consultation-populaire",
+    "retour-roi",
+    "assassinat-lahaut"
+  ]
+}

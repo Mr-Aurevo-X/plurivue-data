@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1961,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Communautés européennes — rétrospective 1961",
+  "moments": [
+    {
+      "id": "association-grece",
+      "date": "1961-07-09",
+      "title": "Accord d'association entre la Grèce et la CEE",
+      "summary": "Le 9 juillet 1961, la Grèce signe à Athènes un accord d'association avec la CEE, entré en vigueur en novembre 1962. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Proc%C3%A9dure_d%27adh%C3%A9sion_de_la_Gr%C3%A8ce_aux_Communaut%C3%A9s_europ%C3%A9ennes"
+        }
+      ]
+    },
+    {
+      "id": "plan-fouchet",
+      "date": "1961-11-02",
+      "title": "Premier plan Fouchet",
+      "summary": "Le 2 novembre 1961, une commission des Six présidée par le Français Christian Fouchet présente un projet d'union politique. Il n'aboutira pas. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Plan_Fouchet"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "plan-fouchet",
+    "association-grece"
+  ]
+}

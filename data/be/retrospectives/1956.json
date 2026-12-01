@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1956,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1956",
+  "moments": [
+    {
+      "id": "bois-du-cazier",
+      "date": "1956-08-08",
+      "title": "Catastrophe du Bois du Cazier à Marcinelle",
+      "summary": "Le 8 août 1956, un incendie au charbonnage du Bois du Cazier, à Marcinelle, tue 262 mineurs, dont de nombreux immigrés italiens.",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Catastrophe_du_Bois_du_Cazier"
+        },
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/bois-du-cazier-ladn-a-livre-des-reponses-pour-les-victimes-non-identifiees-de-la-catastrophe-de-1956-11178369"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "bois-du-cazier"
+  ]
+}

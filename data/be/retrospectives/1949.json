@@ -1,0 +1,82 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1949,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1949",
+  "moments": [
+    {
+      "id": "elections-1949",
+      "date": "1949-06-26",
+      "title": "Premières législatives avec le vote des femmes",
+      "summary": "Le 26 juin 1949, les femmes votent pour la première fois aux élections législatives. Le PSC-CVP obtient 105 sièges sur 212, selon les résultats officiels.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/159639"
+        },
+        {
+          "outlet": "Sénat de Belgique",
+          "language": "fr",
+          "url": "https://www.senate.be/home/sections/geschiedenis_en_erfgoed/AES-SU/art-5-6_fr.html"
+        }
+      ]
+    },
+    {
+      "id": "eyskens-i",
+      "date": "1949-08-11",
+      "title": "Gaston Eyskens forme son premier gouvernement",
+      "summary": "Le 11 août 1949, Gaston Eyskens forme un gouvernement social-chrétien et libéral. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/eyskensgastoni"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1949",
+      "date": "1949-06-26",
+      "kind": "election",
+      "title": "Élections législatives du 26 juin 1949",
+      "summary": "Résultats officiels (SPF Intérieur) : PSC-CVP 105 sièges, socialistes 66, libéraux 29, communistes 12. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/159639"
+        }
+      ]
+    },
+    {
+      "id": "eyskens-i",
+      "date": "1949-08-11",
+      "kind": "government",
+      "title": "Gouvernement Gaston Eyskens I",
+      "summary": "En fonction du 11 août 1949 au 8 juin 1950. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/eyskensgastoni"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1949"
+  ]
+}

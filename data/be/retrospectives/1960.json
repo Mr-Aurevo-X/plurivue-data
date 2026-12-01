@@ -1,0 +1,95 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1960,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1960",
+  "moments": [
+    {
+      "id": "independance-congo",
+      "date": "1960-06-30",
+      "title": "Indépendance du Congo",
+      "summary": "Le 30 juin 1960, le Congo belge devient indépendant, après la victoire du Mouvement national congolais de Patrice Lumumba aux élections. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_r%C3%A9publique_d%C3%A9mocratique_du_Congo"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1960_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "mariage-baudouin-fabiola",
+      "date": "1960-12-15",
+      "title": "Mariage du roi Baudouin et de Fabiola de Mora y Aragón",
+      "summary": "Le 15 décembre 1960, le roi Baudouin épouse à Bruxelles l'Espagnole Fabiola de Mora y Aragón.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Fabiola_de_Mora_y_Arag%C3%B3n"
+        },
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-baudouin"
+        }
+      ]
+    },
+    {
+      "id": "greve-loi-unique",
+      "date": "1960-12-20",
+      "title": "Grève générale contre la « loi unique »",
+      "summary": "Le 20 décembre 1960 commence une grève générale contre la « loi unique », programme d'austérité du gouvernement Eyskens. Elle dure environ six semaines et paralyse surtout la Wallonie. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ve_g%C3%A9n%C3%A9rale_de_l%27hiver_1960-1961"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1960_en_Belgique"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1961",
+      "value": 9178154,
+      "unit": "habitants",
+      "previous": 9128824,
+      "change": 49330,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, données Statbel)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "independance-congo",
+    "greve-loi-unique"
+  ]
+}

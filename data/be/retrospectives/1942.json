@@ -1,0 +1,72 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1942,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1942",
+  "moments": [
+    {
+      "id": "premier-convoi-malines",
+      "date": "1942-08-04",
+      "title": "Premier convoi de déportation depuis la caserne Dossin",
+      "summary": "Le 4 août 1942, le premier convoi de Juifs quitte la caserne Dossin, à Malines, pour Auschwitz-Birkenau. Jusqu'en 1944, plus de 25 000 personnes, dont 354 Tsiganes, sont déportées depuis ce camp vers Auschwitz-Birkenau ; 1 251 survivent.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Shoah_en_Belgique"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/caserne-dossin-camp-de-rassemblement-pour-juifs-et-tsiganes.html"
+        }
+      ]
+    },
+    {
+      "id": "rafle-bruxelles",
+      "date": "1942-09-03",
+      "title": "Rafle des Juifs de Bruxelles",
+      "summary": "Le 3 septembre 1942, les forces de l'ordre allemandes arrêtent 718 Juifs dans le quartier des Marolles et aux alentours, à Bruxelles, et les emmènent à la caserne Dossin. Seuls 18 survivront. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/3-septembre-1942-la-rafle-des-juifs-de-bruxelles.html"
+        }
+      ]
+    },
+    {
+      "id": "travail-obligatoire",
+      "date": "1942-10-06",
+      "title": "Travail obligatoire en Allemagne",
+      "summary": "Le 6 octobre 1942, une ordonnance de l'occupant instaure le travail obligatoire en Allemagne pour des travailleurs de Belgique. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/6-octobre-1942-travail-obligatoire-deuxieme-phase.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "premier-convoi-malines",
+    "rafle-bruxelles"
+  ]
+}

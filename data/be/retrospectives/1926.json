@@ -1,0 +1,122 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1926,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1926",
+  "moments": [
+    {
+      "id": "jaspar-i",
+      "date": "1926-05-20",
+      "title": "Henri Jaspar forme un gouvernement d'union nationale",
+      "summary": "Le 20 mai 1926, en pleine crise du franc, le catholique Henri Jaspar forme un gouvernement réunissant catholiques, libéraux et socialistes.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/jaspari"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_Belgique"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Henri_Jaspar"
+        }
+      ]
+    },
+    {
+      "id": "creation-sncb",
+      "date": "1926-07-23",
+      "title": "Création de la Société nationale des chemins de fer belges",
+      "summary": "La loi du 23 juillet 1926 crée la SNCB, société chargée d'exploiter le réseau ferroviaire de l'État. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_nationale_des_chemins_de_fer_belges"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "stabilisation-belga",
+      "date": "1926-10-25",
+      "title": "Stabilisation du franc et création du belga",
+      "summary": "Le 25 octobre 1926, le gouvernement stabilise le franc belge. Une nouvelle unité de compte pour les échanges internationaux, le belga, vaut cinq francs.",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Belga_(monnaie)"
+        },
+        {
+          "outlet": "Banque nationale de Belgique",
+          "language": "fr",
+          "url": "https://www.nbb.be/fr/pieces-et-billets/monnaie-belge/historique-du-franc-belge/1914-1944-guerres-et-soubresauts"
+        }
+      ]
+    },
+    {
+      "id": "mariage-leopold-astrid",
+      "date": "1926-11-04",
+      "title": "Le prince Léopold épouse la princesse Astrid de Suède",
+      "summary": "Le prince héritier Léopold épouse la princesse Astrid de Suède, civilement à Stockholm le 4 novembre 1926, puis religieusement à Bruxelles le 10 novembre.",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Astrid_de_Su%C3%A8de"
+        },
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-leopold-iii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "jaspar-i",
+      "date": "1926-05-20",
+      "kind": "government",
+      "title": "Gouvernement Jaspar I",
+      "summary": "En fonction du 20 mai 1926 au 22 novembre 1927. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/jaspari"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "stabilisation-belga",
+    "jaspar-i"
+  ]
+}

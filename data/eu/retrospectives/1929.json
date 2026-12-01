@@ -1,0 +1,40 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1929,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1929",
+  "moments": [
+    {
+      "id": "discours-briand",
+      "date": "1929-09-05",
+      "title": "Aristide Briand propose un lien fédéral européen",
+      "summary": "Le 5 septembre 1929, devant l'Assemblée de la Société des Nations à Genève, le ministre français Aristide Briand propose d'établir entre les peuples d'Europe une forme de lien fédéral. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/M%C3%A9morandum_sur_l%27organisation_d%27un_r%C3%A9gime_d%27union_f%C3%A9d%C3%A9rale_europ%C3%A9enne"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Richard_Coudenhove-Kalergi"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "discours-briand"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1934,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1934",
+  "moments": [
+    {
+      "id": "mort-albert-ier",
+      "date": "1934-02-17",
+      "title": "Mort du roi Albert Ier à Marche-les-Dames",
+      "summary": "Le 17 février 1934, le roi Albert Ier meurt d'une chute lors d'une escalade dans les rochers de Marche-les-Dames, près de Namur.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-albert-i"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Albert_Ier_(roi_des_Belges)"
+        }
+      ]
+    },
+    {
+      "id": "leopold-iii-roi",
+      "date": "1934-02-23",
+      "title": "Léopold III devient roi des Belges",
+      "summary": "Le 23 février 1934, Léopold III prête le serment constitutionnel et devient le quatrième roi des Belges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-leopold-iii"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_III_(roi_des_Belges)"
+        }
+      ]
+    },
+    {
+      "id": "theunis-iv",
+      "date": "1934-11-20",
+      "title": "Georges Theunis forme un gouvernement face à la crise",
+      "summary": "Le 20 novembre 1934, après la démission de Charles de Broqueville, Georges Theunis forme un gouvernement catholique et libéral. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/theunisiv"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "de-broqueville-v",
+      "date": "1934-06-12",
+      "kind": "government",
+      "title": "Gouvernement de Broqueville V",
+      "summary": "En fonction du 12 juin au 20 novembre 1934. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/debroquevillev"
+        }
+      ]
+    },
+    {
+      "id": "theunis-iv",
+      "date": "1934-11-20",
+      "kind": "government",
+      "title": "Gouvernement Theunis IV",
+      "summary": "En fonction du 20 novembre 1934 au 25 mars 1935. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/theunisiv"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "mort-albert-ier",
+    "leopold-iii-roi"
+  ]
+}

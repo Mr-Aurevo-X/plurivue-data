@@ -1,0 +1,72 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1943,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1943",
+  "moments": [
+    {
+      "id": "bombardement-mortsel",
+      "date": "1943-04-05",
+      "title": "Bombardement de Mortsel",
+      "summary": "Le 5 avril 1943, des bombardiers américains visant l'usine Erla à Mortsel, près d'Anvers, touchent des quartiers d'habitation : 936 personnes sont tuées.",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/info/belgique/detail_il-y-a-75-ans-des-bombes-americaines-s-abattaient-par-erreur-sur-mortsel-anvers-faisant-936-morts?id=9884896"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Mortsel"
+        }
+      ]
+    },
+    {
+      "id": "vingtieme-convoi",
+      "date": "1943-04-19",
+      "title": "Attaque du vingtième convoi",
+      "summary": "Le 19 avril 1943, trois résistants arrêtent le vingtième convoi de déportation parti de Malines vers Auschwitz. Robert Maistriau ouvre un wagon d'où s'échappent 17 personnes ; d'autres déportés sautent du train en marche. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/19-avril-1943-le-vingtieme-convoi.html"
+        }
+      ]
+    },
+    {
+      "id": "bombardement-bruxelles-1943",
+      "date": "1943-09-07",
+      "title": "Bombardement meurtrier de Bruxelles",
+      "summary": "Le 7 septembre 1943, un bombardement allié visant notamment les ateliers de la SABCA à Evere touche aussi des quartiers d'habitation de Bruxelles : 282 civils sont tués sur place. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/7-septembre-1943-tragique-bombardement-de-bruxelles.html"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "bombardement-mortsel",
+    "vingtieme-convoi"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1926,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1926",
+  "moments": [
+    {
+      "id": "entente-acier",
+      "date": "1926-09-30",
+      "title": "Création de l'Entente internationale de l'acier",
+      "summary": "Le 30 septembre 1926, des producteurs d'acier d'Allemagne, de France, de Belgique, du Luxembourg et de la Sarre créent l'Entente internationale de l'acier, un cartel qui fixe des quotas de production. Son texte fondateur parle d'« Union économique européenne ». (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Entente_internationale_de_l%27acier"
+        }
+      ]
+    },
+    {
+      "id": "congres-paneuropeen",
+      "date": "1926-10-03",
+      "title": "Premier congrès paneuropéen à Vienne",
+      "summary": "Du 3 au 6 octobre 1926, l'Union paneuropéenne de Richard Coudenhove-Kalergi tient à Vienne son premier congrès, qui plaide pour une union des États européens. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Richard_Coudenhove-Kalergi"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Union_paneurop%C3%A9enne_internationale"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "congres-paneuropeen",
+    "entente-acier"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}

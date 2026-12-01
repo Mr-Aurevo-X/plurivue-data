@@ -1,0 +1,81 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1927,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1927",
+  "moments": [
+    {
+      "id": "porte-de-menin",
+      "date": "1927-07-24",
+      "title": "Inauguration de la porte de Menin à Ypres",
+      "summary": "Le 24 juillet 1927, le mémorial britannique de la porte de Menin est inauguré à Ypres. Il porte les noms de soldats du Commonwealth tombés dans le saillant d'Ypres et sans sépulture connue. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Porte_de_Menin"
+        }
+      ]
+    },
+    {
+      "id": "solvay-1927",
+      "date": "1927-10-24",
+      "title": "Cinquième conseil Solvay de physique à Bruxelles",
+      "summary": "Du 24 au 29 octobre 1927, le cinquième conseil Solvay, consacré aux électrons et aux photons, réunit à Bruxelles les principaux physiciens de la mécanique quantique. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Congr%C3%A8s_Solvay"
+        }
+      ]
+    },
+    {
+      "id": "jaspar-ii",
+      "date": "1927-11-22",
+      "title": "Gouvernement Jaspar II, catholique et libéral",
+      "summary": "Le 22 novembre 1927, après le départ des socialistes, Henri Jaspar forme un gouvernement catholique et libéral. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/jasparii"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "jaspar-ii",
+      "date": "1927-11-22",
+      "kind": "government",
+      "title": "Gouvernement Jaspar II",
+      "summary": "En fonction du 22 novembre 1927 au 4 décembre 1929. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/jasparii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "jaspar-ii",
+    "porte-de-menin"
+  ]
+}

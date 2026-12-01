@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1936,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1936",
+  "moments": [
+    {
+      "id": "elections-1936",
+      "date": "1936-05-24",
+      "title": "Élections de 1936 : percée de Rex",
+      "summary": "Le 24 mai 1936, le Parti ouvrier belge reste premier (70 sièges sur 202). Le mouvement Rex de Léon Degrelle entre à la Chambre avec 21 sièges et les nationalistes flamands en obtiennent 16.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "SPF Intérieur, résultats officiels",
+          "language": "fr",
+          "url": "https://resultatselection.belgium.be/fr/election-results/164071"
+        },
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/tournant-des-elections-de-1936.html"
+        }
+      ]
+    },
+    {
+      "id": "greve-1936",
+      "date": "1936-06-02",
+      "title": "Grève générale de juin 1936",
+      "summary": "Le 2 juin 1936, une grève éclate dans le port d'Anvers. Elle s'étend au bassin liégeois puis à tout le pays et compte plus de 500 000 grévistes. Elle débouche notamment sur l'instauration de congés payés. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_Belgique"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Cong%C3%A9s_pay%C3%A9s"
+        }
+      ]
+    },
+    {
+      "id": "van-zeeland-ii",
+      "date": "1936-06-13",
+      "title": "Second gouvernement van Zeeland",
+      "summary": "Le 13 juin 1936, Paul van Zeeland forme un nouveau gouvernement d'union nationale. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanzeelandii"
+        }
+      ]
+    },
+    {
+      "id": "politique-independance",
+      "date": "1936-07-20",
+      "title": "La Belgique adopte une « politique d'indépendance »",
+      "summary": "Le 20 juillet 1936, le ministre des Affaires étrangères Paul-Henri Spaak défend une politique extérieure « exclusivement et fondamentalement belge ». Soutenue par le roi et le gouvernement, elle éloigne la Belgique de son accord militaire avec la France.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belgium WWII (CegeSoma, Archives de l'État)",
+          "language": "fr",
+          "url": "https://www.belgiumwwii.be/belgique-en-guerre/articles/politique-d-independance-de-la-au-retour-a-la-neutralite-1936-1939.html"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_III_(roi_des_Belges)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "elections-1936",
+      "date": "1936-05-24",
+      "kind": "election",
+      "title": "Élections législatives du 24 mai 1936",
+      "summary": "Résultats officiels (SPF Intérieur) : socialistes 70 sièges, catholiques 61, libéraux 23, Rex 21, nationalistes flamands 16, communistes 9. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "SPF Intérieur, résultats officiels",
+          "url": "https://resultatselection.belgium.be/fr/election-results/164071"
+        }
+      ]
+    },
+    {
+      "id": "van-zeeland-ii",
+      "date": "1936-06-13",
+      "kind": "government",
+      "title": "Gouvernement van Zeeland II",
+      "summary": "En fonction du 13 juin 1936 au 24 novembre 1937. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanzeelandii"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "elections-1936",
+    "greve-1936",
+    "politique-independance"
+  ]
+}

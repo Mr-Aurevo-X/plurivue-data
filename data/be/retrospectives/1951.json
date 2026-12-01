@@ -1,0 +1,61 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1951,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1951",
+  "moments": [
+    {
+      "id": "abdication-leopold",
+      "date": "1951-07-16",
+      "title": "Abdication de Léopold III",
+      "summary": "Le 16 juillet 1951, Léopold III abdique en faveur de son fils Baudouin.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/L%C3%A9opold_III_(roi_des_Belges)"
+        },
+        {
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2021/07/13/70-jaar-koningskwestie/"
+        }
+      ]
+    },
+    {
+      "id": "baudouin-roi",
+      "date": "1951-07-17",
+      "title": "Baudouin prête serment",
+      "summary": "Le 17 juillet 1951, Baudouin, 20 ans, prête le serment constitutionnel et devient le cinquième roi des Belges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-baudouin"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Baudouin_(roi_des_Belges)"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "abdication-leopold",
+    "baudouin-roi"
+  ]
+}

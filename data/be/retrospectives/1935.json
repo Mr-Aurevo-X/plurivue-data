@@ -1,0 +1,113 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "be",
+  "year": 1935,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Belgique — rétrospective 1935",
+  "moments": [
+    {
+      "id": "van-zeeland-i",
+      "date": "1935-03-25",
+      "title": "Paul van Zeeland forme un gouvernement d'union nationale",
+      "summary": "Le 25 mars 1935, Paul van Zeeland, vice-gouverneur de la Banque nationale, forme un gouvernement réunissant catholiques, libéraux et socialistes.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Belelite, Commission royale d'histoire",
+          "language": "fr",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanzeelandi"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Paul_Van_Zeeland"
+        }
+      ]
+    },
+    {
+      "id": "devaluation-1935",
+      "date": "1935-03-31",
+      "title": "Dévaluation du franc belge",
+      "summary": "Le 31 mars 1935, le gouvernement van Zeeland fixe un taux de change 28 % plus bas : c'est la troisième dévaluation du franc depuis la Première Guerre mondiale.",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Banque nationale de Belgique",
+          "language": "fr",
+          "url": "https://www.nbb.be/fr/pieces-et-billets/monnaie-belge/historique-du-franc-belge/1914-1944-guerres-et-soubresauts"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1935_en_Belgique"
+        }
+      ]
+    },
+    {
+      "id": "expo-1935",
+      "date": "1935-04-27",
+      "title": "Exposition universelle de Bruxelles",
+      "summary": "Du 27 avril au 25 novembre 1935, l'Exposition universelle se tient sur le plateau du Heysel, à Bruxelles. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Exposition_universelle_internationale_de_Bruxelles_de_1935"
+        }
+      ]
+    },
+    {
+      "id": "mort-astrid",
+      "date": "1935-08-29",
+      "title": "La reine Astrid meurt dans un accident de voiture",
+      "summary": "Le 29 août 1935, la reine Astrid meurt dans un accident de voiture à Küssnacht, en Suisse ; le roi Léopold III, qui conduisait, est blessé.",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "La Monarchie belge",
+          "language": "fr",
+          "url": "https://www.monarchie.be/fr/famille-royale/histoire-de-la-monarchie/le-roi-baudouin"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/Astrid_de_Su%C3%A8de"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "van-zeeland-i",
+      "date": "1935-03-25",
+      "kind": "government",
+      "title": "Gouvernement van Zeeland I",
+      "summary": "En fonction du 25 mars 1935 au 13 juin 1936. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Belelite, Commission royale d'histoire",
+          "url": "https://www.commissionroyalehistoire.be/belelite/fr/gov/govid/fed/vanzeelandi"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "mort-astrid",
+    "devaluation-1935",
+    "van-zeeland-i"
+  ]
+}

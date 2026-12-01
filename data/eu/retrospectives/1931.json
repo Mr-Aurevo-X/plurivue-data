@@ -1,0 +1,35 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "eu",
+  "year": 1931,
+  "generated_at": "2026-12-01T03:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Europe — rétrospective 1931",
+  "moments": [
+    {
+      "id": "union-douaniere-austro-allemande",
+      "date": "1931-03-31",
+      "title": "Projet d'union douanière austro-allemande",
+      "summary": "Le 31 mars 1931, l'Allemagne et l'Autriche rendent public un projet d'union douanière. Présenté comme un pas vers la reprise économique européenne, il suscite l'opposition de la France et n'aboutit pas. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "en",
+          "url": "https://en.wikipedia.org/wiki/Austro-German_Customs_Union"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "union-douaniere-austro-allemande"
+  ],
+  "sources_note": "Avant la création des Communautés européennes (1952), cette rétrospective couvre la coopération et l'intégration européennes ainsi que des événements d'ampleur européenne ; les faits propres à un seul pays relèvent de l'édition de ce pays."
+}
