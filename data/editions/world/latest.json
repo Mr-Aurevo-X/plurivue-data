@@ -8,7 +8,7 @@
   },
   "country": "world",
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:40:57+01:00",
+  "generated_at": "2026-12-01T11:07:30+01:00",
   "sample": false,
   "language": "fr",
   "title": "Monde — édition du mardi 1er décembre 2026 (semaine 49)",
@@ -289,6 +289,42 @@
       "outlet": "Yahoo Finance",
       "language": "en",
       "url": "https://finance.yahoo.com/"
+    },
+    {
+      "id": "g1",
+      "outlet": "G1 (Globo)",
+      "language": "pt",
+      "url": "https://g1.globo.com/"
+    },
+    {
+      "id": "mongabay",
+      "outlet": "Mongabay",
+      "language": "en",
+      "url": "https://news.mongabay.com/"
+    },
+    {
+      "id": "sciencealert",
+      "outlet": "ScienceAlert",
+      "language": "en",
+      "url": "https://www.sciencealert.com/"
+    },
+    {
+      "id": "dongascience",
+      "outlet": "DongA Science",
+      "language": "en",
+      "url": "https://www.dongascience.com/en/"
+    },
+    {
+      "id": "natgeo",
+      "outlet": "National Geographic",
+      "language": "en",
+      "url": "https://www.nationalgeographic.com/"
+    },
+    {
+      "id": "sciencenews",
+      "outlet": "Science News",
+      "language": "en",
+      "url": "https://www.sciencenews.org/"
     }
   ],
   "stories": [
@@ -1128,6 +1164,16 @@
           "kind": "fact",
           "text": "Températures attendues de -10 °C à -15 °C dans des parties des Balkans et de la Turquie, 10 à 15 °C sous les normales.",
           "source_id": "guardian"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Une sécheresse sévère touchait 95 % de l'État de Roraima en octobre, contre 47 % en septembre, selon l'agence fédérale brésilienne de l'eau (ANA) citée par Mongabay.",
+          "source_id": "mongabay"
+        },
+        {
+          "kind": "fact",
+          "text": "Le gouvernement de Roraima a décrété l'état d'urgence pour 180 jours face à la sécheresse, selon G1.",
+          "source_id": "g1"
         }
       ],
       "covering_sources": [
@@ -1136,6 +1182,18 @@
           "outlet": "The Guardian",
           "language": "en",
           "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap"
+        },
+        {
+          "outlet_id": "g1",
+          "outlet": "G1 (Globo)",
+          "language": "pt",
+          "url": "https://g1.globo.com/rr/roraima/noticia/2026/11/30/principal-rio-vira-tapete-de-areia-falta-dagua-peixes-mortos-e-fogo-como-el-nino-afeta-roraima.ghtml"
+        },
+        {
+          "outlet_id": "mongabay",
+          "outlet": "Mongabay",
+          "language": "en",
+          "url": "https://news.mongabay.com/short-article/2026/11/severe-drought-dries-up-rivers-cuts-off-communities-in-brazils-amazon/"
         }
       ],
       "image": null
@@ -1313,6 +1371,16 @@
           "kind": "fact",
           "text": "Un variant du gène FBN1 est associé à une hausse de 11 cm de la taille.",
           "source_id": "nature"
+        },
+        {
+          "kind": "fact",
+          "text": "Ces effets sont des moyennes : tous les porteurs du variant d'ACAN ne mesurent pas 17 cm de moins, souligne ScienceAlert.",
+          "source_id": "sciencealert"
+        },
+        {
+          "kind": "fact",
+          "text": "L'étude, menée par le Regeneron Genetics Center, porte sur environ 1,45 million d'exomes, selon DongA Science.",
+          "source_id": "dongascience"
         }
       ],
       "covering_sources": [
@@ -1321,6 +1389,18 @@
           "outlet": "Nature",
           "language": "en",
           "url": "https://www.nature.com/articles/d41586-026-03872-9"
+        },
+        {
+          "outlet_id": "sciencealert",
+          "outlet": "ScienceAlert",
+          "language": "en",
+          "url": "https://www.sciencealert.com/rare-genetic-variants-linked-to-human-height-differences-of-almost-7-inches-study-finds"
+        },
+        {
+          "outlet_id": "dongascience",
+          "outlet": "DongA Science",
+          "language": "en",
+          "url": "https://www.dongascience.com/en/news/81114"
         }
       ],
       "image": null
@@ -1339,6 +1419,11 @@
           "kind": "fact",
           "text": "L'étude est signée Silva et al., Science 394 (2026), selon la présentation de Nature.",
           "source_id": "nature"
+        },
+        {
+          "kind": "fact",
+          "text": "Les neurones de la partie postérieure gauche du gyrus temporal supérieur s'activent environ un quart de seconde avant que le patient prononce un mot, selon National Geographic.",
+          "source_id": "natgeo"
         }
       ],
       "covering_sources": [
@@ -1347,6 +1432,12 @@
           "outlet": "Nature",
           "language": "en",
           "url": "https://www.nature.com/articles/d41586-026-03800-x"
+        },
+        {
+          "outlet_id": "natgeo",
+          "outlet": "National Geographic",
+          "language": "en",
+          "url": "https://www.nationalgeographic.com/science/article/brain-wernicke-speech-listening-neurons"
         }
       ],
       "image": null
@@ -1370,6 +1461,11 @@
           "kind": "fact",
           "text": "L'étude est publiée dans Frontiers in Earth Science (Stern et al., 2026).",
           "source_id": "nature"
+        },
+        {
+          "kind": "fact",
+          "text": "Il s'agit des dépôts pyroclastiques les plus profonds trouvés sur Terre, selon l'étude publiée le 23 novembre et citée par Science News.",
+          "source_id": "sciencenews"
         }
       ],
       "covering_sources": [
@@ -1378,6 +1474,12 @@
           "outlet": "Nature",
           "language": "en",
           "url": "https://www.nature.com/articles/d41586-026-03802-9"
+        },
+        {
+          "outlet_id": "sciencenews",
+          "outlet": "Science News",
+          "language": "en",
+          "url": "https://www.sciencenews.org/article/ocean-deepest-spot-explained-challenger"
         }
       ],
       "image": null
