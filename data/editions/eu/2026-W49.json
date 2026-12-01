@@ -1,0 +1,1833 @@
+{
+  "schema_version": "2",
+  "scope": "eu",
+  "cadence": "weekly",
+  "period": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "country": "eu",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T12:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "Union européenne — semaine du 30 novembre au 6 décembre 2026 (état au 1er décembre)",
+  "title_i18n": {
+    "nl": "Europese Unie — week van 30 november tot 6 december 2026 (stand op 1 december)",
+    "en": "European Union — week of 30 November to 6 December 2026 (as of 1 December)"
+  },
+  "sources_note": "Édition hebdomadaire en cours (semaine du 30 novembre au 6 décembre 2026), état au mardi 1er décembre à midi. Les dossiers encore ouverts de la semaine précédente (budget 2028-2034, prêt à l'Ukraine, succession à la BCE, méthane, Quantum Act, procédure de déficit excessif) sont repris tels quels. Le site du Conseil de l'UE (consilium.europa.eu) refuse les requêtes automatisées : ses liens ont été vérifiés via l'index de recherche, pas par une requête directe.",
+  "sources": [
+    {
+      "id": "consilium",
+      "outlet": "Conseil de l'UE / Conseil européen",
+      "language": "fr",
+      "url": "https://www.consilium.europa.eu/fr/"
+    },
+    {
+      "id": "presidence-ie",
+      "outlet": "Présidence irlandaise du Conseil de l'UE",
+      "language": "en",
+      "url": "https://irish-presidency.consilium.europa.eu/en/"
+    },
+    {
+      "id": "commission",
+      "outlet": "Commission européenne",
+      "language": "en",
+      "url": "https://commission.europa.eu/"
+    },
+    {
+      "id": "eurlex",
+      "outlet": "EUR-Lex",
+      "language": "en",
+      "url": "https://eur-lex.europa.eu/"
+    },
+    {
+      "id": "eprs",
+      "outlet": "Parlement européen — Service de recherche (EPRS)",
+      "language": "en",
+      "url": "https://research.europarl.europa.eu/"
+    },
+    {
+      "id": "epvotes",
+      "outlet": "EP Votes (résultats des votes du Parlement)",
+      "language": "en",
+      "url": "https://epvotes.com/"
+    },
+    {
+      "id": "eurostat",
+      "outlet": "Eurostat",
+      "language": "en",
+      "url": "https://ec.europa.eu/eurostat"
+    },
+    {
+      "id": "euronews",
+      "outlet": "Euronews",
+      "language": "fr",
+      "url": "https://fr.euronews.com/"
+    },
+    {
+      "id": "lesechos",
+      "outlet": "Les Echos",
+      "language": "fr",
+      "url": "https://www.lesechos.fr/"
+    },
+    {
+      "id": "rtbf",
+      "outlet": "RTBF",
+      "language": "fr",
+      "url": "https://www.rtbf.be/"
+    },
+    {
+      "id": "nv",
+      "outlet": "The New Voice of Ukraine",
+      "language": "en",
+      "url": "https://english.nv.ua/"
+    },
+    {
+      "id": "eunews",
+      "outlet": "Eunews",
+      "language": "en",
+      "url": "https://www.eunews.it/en/"
+    },
+    {
+      "id": "brusselstimes",
+      "outlet": "The Brussels Times",
+      "language": "en",
+      "url": "https://www.brusselstimes.com/"
+    },
+    {
+      "id": "2eu",
+      "outlet": "2eu.brussels",
+      "language": "en",
+      "url": "https://2eu.brussels/"
+    },
+    {
+      "id": "eulawlive",
+      "outlet": "EU Law Live",
+      "language": "en",
+      "url": "https://eulawlive.com/"
+    },
+    {
+      "id": "agenceeurope",
+      "outlet": "Agence Europe",
+      "language": "fr",
+      "url": "https://agenceurope.eu/"
+    },
+    {
+      "id": "rep-be",
+      "outlet": "Représentation de la Commission en Belgique",
+      "language": "fr",
+      "url": "https://belgium.representation.ec.europa.eu/"
+    },
+    {
+      "id": "ec-digital",
+      "outlet": "Commission — Stratégie numérique",
+      "language": "en",
+      "url": "https://digital-strategy.ec.europa.eu/"
+    },
+    {
+      "id": "politico",
+      "outlet": "Politico Europe",
+      "language": "en",
+      "url": "https://www.politico.eu/"
+    },
+    {
+      "id": "ep",
+      "outlet": "Parlement européen — salle de presse",
+      "language": "en",
+      "url": "https://www.europarl.europa.eu/news/en/press-room"
+    },
+    {
+      "id": "lapresse",
+      "outlet": "LaPresse",
+      "language": "fr",
+      "url": "https://fr.lapresse.it/"
+    },
+    {
+      "id": "dw",
+      "outlet": "Deutsche Welle",
+      "language": "de",
+      "url": "https://www.dw.com/de/"
+    },
+    {
+      "id": "meijers",
+      "outlet": "Commission Meijers",
+      "language": "en",
+      "url": "https://www.commissie-meijers.nl/"
+    },
+    {
+      "id": "liese",
+      "outlet": "Peter Liese, rapporteur ETS au Parlement européen",
+      "language": "en",
+      "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/"
+    },
+    {
+      "id": "lalibre",
+      "outlet": "La Libre",
+      "language": "fr",
+      "url": "https://www.lalibre.be/"
+    }
+  ],
+  "stories": [
+    {
+      "id": "pe-vilnius-presidence-lituanienne",
+      "category": "institutions",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Les dirigeants du Parlement européen à Vilnius pour préparer la présidence lituanienne du Conseil",
+      "summary": "La présidente du Parlement européen Roberta Metsola et les présidents des groupes politiques sont en Lituanie les 30 novembre et 1er décembre, avant la présidence lituanienne du Conseil de l'UE qui commence le 1er janvier 2027. Les discussions portent sur la sécurité, la défense, les menaces hybrides, l'élargissement, le soutien à l'Ukraine, le prochain budget pluriannuel et la compétitivité.",
+      "summary_simple": "La Lituanie présidera le Conseil de l'UE à partir de janvier. Les chefs du Parlement européen sont allés à Vilnius pour en parler.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Présidence lituanienne du Conseil de l'UE à partir du 1er janvier 2027.",
+          "source_id": "ep",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Visite de la Conférence des présidents à Vilnius les 30 novembre et 1er décembre 2026.",
+          "source_id": "ep",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ep",
+          "outlet": "Parlement européen — salle de presse",
+          "language": "en",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "cfp-2028-2034-pas-d-accord",
+      "category": "institutions",
+      "importance": "important",
+      "title": "Budget européen 2028-2034 : pas d'accord au Conseil européen, rendez-vous en décembre",
+      "summary": "Réunis à Bruxelles les 26 et 27 novembre, les dirigeants des Vingt-Sept ont discuté du prochain cadre financier pluriannuel sur la base d'une proposition d'António Costa, sans parvenir à un accord. Les échanges ont porté sur le volume total, la répartition entre priorités et un panier de nouvelles ressources propres. Les dirigeants y reviendront lors d'un prochain Conseil européen.",
+      "summary_simple": "Les chefs d'État et de gouvernement n'ont pas encore trouvé d'accord sur le budget de l'UE pour 2028 à 2034. Ils ont discuté du montant total et de nouvelles taxes européennes. Ils en reparleront en décembre.",
+      "summary_detailed": "La proposition présentée le 21 novembre par le président du Conseil européen, António Costa, ramènerait le budget 2028-2034 à 1 780 milliards d'euros en prix courants, contre près de 2 000 milliards dans la proposition de la Commission, soit une baisse d'environ 10 %, selon Euronews. Elle prévoit notamment une taxe de 3 % sur certains services numériques, l'affectation progressive de 30 % des recettes du marché du carbone (ETS) au budget de l'UE et 100 % des recettes du mécanisme d'ajustement carbone aux frontières (CBAM). Au sommet, selon António Costa, certains États ont demandé des coupes supplémentaires, la plupart s'y sont opposés et une large majorité a demandé de ne pas comprimer l'agriculture et la cohésion. La présidence irlandaise indique que les dirigeants reviendront sur le sujet lors d'un prochain Conseil européen.",
+      "why": "Ce cadre fixe pour sept ans les plafonds des dépenses européennes, dont la politique agricole, la cohésion régionale et la défense.",
+      "context": [
+        {
+          "date": "2025-07-16",
+          "title": "Proposition de la Commission",
+          "summary": "La Commission propose un cadre de près de 2 000 milliards d'euros pour 2028-2034."
+        },
+        {
+          "date": "2026-11-21",
+          "title": "Nouvelle « boîte de négociation » d'António Costa",
+          "summary": "Le président du Conseil européen propose 1 780 milliards d'euros en prix courants et une taxe numérique de 3 %."
+        }
+      ],
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les dirigeants ont discuté du CFP 2028-2034 les 26 et 27 novembre sans conclure ; ils y reviendront lors d'un prochain Conseil européen.",
+          "source_id": "presidence-ie",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "La proposition Costa porterait le budget à 1 780 milliards d'euros en prix courants, soit 204 milliards de moins (−10 %) que la proposition de la Commission.",
+          "source_id": "euronews",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "António Costa : « Nous avons besoin d'un accord final d'ici la fin de l'année » pour un nouveau budget au 1er janvier 2028 (propos rapportés par The New Voice of Ukraine).",
+          "source_id": "nv",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Une source de l'Élysée, citée par Euronews : « En l'état, cette proposition du président du Conseil européen ne constitue pas une base pour un accord. »",
+          "source_id": "euronews",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "presidence-ie",
+          "outlet": "Présidence irlandaise du Conseil de l'UE",
+          "language": "en",
+          "url": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-special-european-council-26-27-november-2026/"
+        },
+        {
+          "outlet_id": "euronews",
+          "outlet": "Euronews",
+          "language": "fr",
+          "url": "https://fr.euronews.com/2026/11/21/budget-de-lue-antonio-costa-propose-200-milliards-de-coupes-et-une-taxe-numerique"
+        },
+        {
+          "outlet_id": "nv",
+          "outlet": "The New Voice of Ukraine",
+          "language": "en",
+          "url": "https://english.nv.ua/business/twenty-four-eu-nations-back-european-commission-plan-for-45-billion-ukraine-loan-in-2027-50663135.html"
+        },
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE / Conseil européen",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "budget-ue-2027-adopte",
+      "category": "institutions",
+      "importance": "important",
+      "title": "Le Parlement européen adopte le budget 2027 de l'UE : 199,7 milliards d'euros d'engagements",
+      "summary": "Le Parlement européen a approuvé le 25 novembre, par 406 voix contre 184 et 69 abstentions, le budget de l'UE pour 2027 négocié avec le Conseil. Il prévoit 199,7 milliards d'euros de crédits d'engagement et 211,5 milliards de crédits de paiement. Signé par la présidente Roberta Metsola, il s'applique au 1er janvier 2027.",
+      "summary_simple": "Le budget de l'Union européenne pour l'année 2027 est adopté. Il s'applique dès le 1er janvier. C'est le dernier budget annuel du cadre 2021-2027.",
+      "summary_detailed": "L'accord avait été trouvé en conciliation le 11 novembre et approuvé par le Conseil le 23 novembre. Selon 2eu.brussels, la rubrique « cohésion, résilience et valeurs » est la plus importante (près de 75,8 milliards d'euros d'engagements), suivie des ressources naturelles et de l'environnement, qui comprennent l'agriculture (57,1 milliards). Le budget comprend aussi 650 millions d'euros pour le service de la dette liée au prêt de soutien à l'Ukraine, et un surcoût estimé à 4,9 milliards pour le financement de NextGenerationEU sera couvert par un mécanisme déjà convenu.",
+      "why": "Le budget annuel finance les programmes européens (recherche, Erasmus+, agriculture, régions) dont bénéficient aussi des acteurs belges.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Vote final : 406 pour, 184 contre, 69 abstentions.",
+          "source_id": "epvotes",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Crédits d'engagement : 199,7 milliards d'euros ; crédits de paiement : 211,5 milliards d'euros.",
+          "source_id": "eprs",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le budget entre en vigueur le 1er janvier 2027 après sa signature par la présidente du Parlement.",
+          "source_id": "eprs",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eprs",
+          "outlet": "Parlement européen — Service de recherche (EPRS)",
+          "language": "en",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        },
+        {
+          "outlet_id": "epvotes",
+          "outlet": "EP Votes (résultats des votes du Parlement)",
+          "language": "en",
+          "url": "https://epvotes.com/week/2026-W48"
+        },
+        {
+          "outlet_id": "2eu",
+          "outlet": "2eu.brussels",
+          "language": "en",
+          "url": "https://2eu.brussels/en/news/european-parliament-adopts-2027-eu-budget-with-199-7-billion-in-commitments-and-211-5-billion-in-payments"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "frr-paiements-finaux-30-novembre",
+      "category": "economie-bce",
+      "region": "europe",
+      "importance": "important",
+      "title": "Plan de relance : la Commission valide les dernières demandes de paiement de l'Italie, de l'Espagne, de la Roumanie et de la Slovaquie",
+      "summary": "Le 30 novembre, la Commission a donné son feu vert à la dernière demande de paiement de l'Italie au titre de la facilité pour la reprise et la résilience (28,4 milliards d'euros), et un feu vert partiel à celles de l'Espagne (25,9 milliards), de la Roumanie (6 milliards) et de la Slovaquie (647 millions). Pour l'Espagne, 93 des 97 jalons et 48 des 51 cibles ont été jugés atteints.",
+      "summary_simple": "L'UE va verser les dernières tranches de son grand plan de relance à quatre pays. Certains n'ont pas tout réalisé et recevront un peu moins.",
+      "why": "Ce sont les derniers versements de NextGenerationEU, le plan de relance post-covid financé par l'emprunt commun.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Italie : 28,4 milliards d'euros (dixième et dernière demande).",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Espagne : 25,9 milliards (feu vert partiel ; 93 jalons sur 97, 48 cibles sur 51).",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Roumanie : 6 milliards ; Slovaquie : 647 millions (feux verts partiels).",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2619"
+        },
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2622"
+        },
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2621"
+        },
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2620"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "lagarde-derniere-audition-pe",
+      "category": "economie-bce",
+      "region": "europe",
+      "importance": "standard",
+      "title": "BCE : Christine Lagarde défend son bilan lors de sa dernière audition au Parlement européen",
+      "summary": "Christine Lagarde a défendu lundi son bilan de présidente de la BCE devant les eurodéputés, lors de sa dernière audition avant son départ le 7 février 2027. Elle a dit vouloir transmettre « une institution forte et résiliente ». Le Conseil européen a proposé Pablo Hernández de Cos pour lui succéder.",
+      "summary_simple": "La présidente de la Banque centrale européenne a répondu une dernière fois aux députés européens. Elle part en février.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Christine Lagarde : « I do hope that I'll be passing on an institution that is strong and resilient ».",
+          "source_id": "politico",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Départ de Christine Lagarde le 7 février 2027.",
+          "source_id": "politico",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "politico",
+          "outlet": "Politico Europe",
+          "language": "en",
+          "url": "https://www.politico.eu/article/theres-never-a-good-time-to-leave-ecb-christine-lagarde-tells-meps/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "bce-hernandez-de-cos-propose",
+      "category": "economie-bce",
+      "importance": "important",
+      "title": "BCE : le Conseil européen propose Pablo Hernández de Cos pour succéder à Christine Lagarde",
+      "summary": "Le Conseil européen a proposé le 26 novembre l'Espagnol Pablo Hernández de Cos comme prochain président de la Banque centrale européenne, ainsi que Laurence Boone et Markus Brunnermeier comme membres du directoire. Le Parlement européen et le conseil des gouverneurs de la BCE seront consultés avant une décision formelle, attendue au sommet de décembre.",
+      "summary_simple": "Les dirigeants européens ont choisi Pablo Hernández de Cos pour diriger la Banque centrale européenne. Il remplacerait Christine Lagarde en février 2027. La nomination doit encore être confirmée.",
+      "summary_detailed": "Selon la recommandation du Conseil publiée au Journal officiel, le mandat de Pablo Hernández de Cos, d'une durée de huit ans non renouvelable, prendrait effet le 8 février 2027. Christine Lagarde quitte ses fonctions le 7 février 2027. Laurence Boone et Markus Brunnermeier remplaceraient Isabel Schnabel, qui a annoncé son départ au 3 janvier 2027, et Philip Lane, dont le mandat se termine le 31 mai 2027. Selon Les Echos, les Pays-Bas ont renoncé à maintenir la candidature de Klaas Knot.",
+      "why": "Le président de la BCE conduit la politique monétaire de la zone euro, dont les taux qui pèsent sur les crédits en Belgique.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le Conseil européen a proposé Pablo Hernández de Cos, Laurence Boone et Markus Brunnermeier ; il consultera le Parlement européen et la BCE avant de décider.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "La recommandation du Conseil du 26 novembre 2026 prévoit un mandat de huit ans à compter du 8 février 2027.",
+          "source_id": "eurlex",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Selon Les Echos, les Pays-Bas ont renoncé à soutenir la candidature de Klaas Knot.",
+          "source_id": "lesechos",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE / Conseil européen",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+        },
+        {
+          "outlet_id": "eurlex",
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026H06310"
+        },
+        {
+          "outlet_id": "lesechos",
+          "outlet": "Les Echos",
+          "language": "fr",
+          "url": "https://www.lesechos.fr/finance-marches/marches-financiers/accord-definitif-a-bruxelles-pour-la-reconfiguration-de-la-bce-2264823"
+        },
+        {
+          "outlet_id": "presidence-ie",
+          "outlet": "Présidence irlandaise du Conseil de l'UE",
+          "language": "en",
+          "url": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-special-european-council-26-27-november-2026/"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "inflation-zone-euro-4-pour-cent",
+      "category": "economie-bce",
+      "importance": "standard",
+      "title": "Inflation : 4,0 % dans la zone euro en octobre, 5,2 % en Belgique",
+      "summary": "Selon Eurostat, l'inflation annuelle de la zone euro a atteint 4,0 % en octobre 2026, contre 3,8 % en septembre et 2,1 % un an plus tôt. L'énergie a été la première contribution (+1,89 point), avec des prix en hausse de 21,0 % sur un an. En Belgique, l'inflation harmonisée est passée de 4,5 % à 5,2 %. L'estimation rapide de novembre est attendue le 1er décembre.",
+      "why": "Le niveau de l'inflation guide les décisions de taux de la BCE et pèse sur le pouvoir d'achat.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Zone euro : 4,0 % en octobre 2026, après 3,8 % en septembre.",
+          "source_id": "eurostat",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Énergie : +21,0 % sur un an dans la zone euro en octobre 2026.",
+          "source_id": "eurostat",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Belgique (IPCH) : 5,2 % en octobre 2026, après 4,5 % en septembre.",
+          "source_id": "eurostat",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eurostat",
+          "outlet": "Eurostat",
+          "language": "en",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "conseil-commerce-30-novembre",
+      "category": "relations-exterieures",
+      "region": "europe",
+      "importance": "important",
+      "title": "Conseil Commerce : l'UE juge que la relation avec les États-Unis se stabilise, mais 22 milliards d'exportations restent surtaxés",
+      "summary": "À l'issue du Conseil Affaires étrangères (Commerce) du 30 novembre, le commissaire Maroš Šefčovič a indiqué que 76 % des produits dérivés de l'acier et de l'aluminium sont revenus sous le plafond de droits de douane de 15 % fixé avec Washington, mais qu'environ 22 milliards d'euros d'exportations européennes restent soumis à des droits plus élevés. Il a exprimé de « sérieuses préoccupations » sur le MATCH Act américain relatif aux contrôles à l'exportation.",
+      "summary_simple": "Les ministres du Commerce de l'UE ont fait le point sur les relations avec les États-Unis. Une partie des exportations européennes paie encore des droits de douane élevés.",
+      "summary_detailed": "Selon le commissaire, les échanges de biens et services entre l'UE et les États-Unis atteignent 1.800 milliards d'euros par an ; les exportations de l'UE vers les États-Unis ont progressé de 3,5 % en 2025, à 555 milliards d'euros. Il rejette l'idée, avancée dans l'enquête américaine « Section 301 », que l'Europe serait une source de surcapacités, et plaide pour des contrôles à l'exportation « convenus, pas imposés » entre alliés.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Maroš Šefčovič : 76 % des dérivés de l'acier et de l'aluminium sont de nouveau sous le plafond de 15 %.",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Environ 22 milliards d'euros d'exportations de l'UE restent soumis à des droits plus élevés.",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "« Controls between allies must be agreed, not imposed. »",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ukraine-pret-45-milliards-2027",
+      "category": "relations-exterieures",
+      "importance": "important",
+      "title": "Ukraine : 24 États soutiennent un prêt supplémentaire de 45 milliards d'euros pour 2027",
+      "summary": "Au Conseil européen extraordinaire, 24 États membres ont soutenu la proposition de la Commission d'un instrument de soutien coordonné de 45 milliards d'euros pour l'Ukraine en 2027, selon António Costa. La Bulgarie ne participera qu'au volet non militaire. La Hongrie, la Slovaquie et la Tchéquie n'ont pas soutenu le texte ; la question reviendra en décembre.",
+      "summary_simple": "La plupart des pays de l'UE veulent prêter 45 milliards d'euros de plus à l'Ukraine en 2027. Trois pays ne sont pas d'accord. La décision finale est attendue en décembre.",
+      "why": "Ce prêt doit couvrir une partie des besoins budgétaires et militaires de l'Ukraine pour 2027.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "António Costa : « 24 États membres ont soutenu la proposition. L'un d'eux, la Bulgarie, ne participera qu'au volet non militaire. »",
+          "source_id": "presidence-ie",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La Hongrie, la Slovaquie et la République tchèque n'ont pas soutenu le prêt supplémentaire de 45 milliards d'euros.",
+          "source_id": "nv",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Ursula von der Leyen : l'instrument de soutien coordonné à l'Ukraine « fournira 45 milliards d'euros en 2027 ».",
+          "source_id": "nv",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "presidence-ie",
+          "outlet": "Présidence irlandaise du Conseil de l'UE",
+          "language": "en",
+          "url": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-special-european-council-26-27-november-2026/"
+        },
+        {
+          "outlet_id": "nv",
+          "outlet": "The New Voice of Ukraine",
+          "language": "en",
+          "url": "https://english.nv.ua/business/twenty-four-eu-nations-back-european-commission-plan-for-45-billion-ukraine-loan-in-2027-50663135.html"
+        },
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE / Conseil européen",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "russie-15-entites-exportations",
+      "category": "relations-exterieures",
+      "importance": "standard",
+      "title": "Russie : l'UE restreint les exportations vers 15 entités liées à son complexe militaro-industriel",
+      "summary": "Le Conseil de l'UE a ajouté le 25 novembre 15 entités russes à la liste de celles soumises à des restrictions renforcées sur l'exportation de biens à double usage et de technologies avancées. Selon le Conseil, elles font partie du complexe militaro-industriel russe ou le soutiennent. Une entité a été retirée de la liste après avoir donné des assurances jugées crédibles.",
+      "why": "Ces mesures visent à limiter l'accès de l'industrie de défense russe à des composants produits dans l'UE.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le Conseil a ajouté 15 entités et en a retiré une de la liste des restrictions à l'exportation.",
+          "source_id": "eulawlive",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eulawlive",
+          "outlet": "EU Law Live",
+          "language": "en",
+          "url": "https://eulawlive.com/council-adds-15-entities-linked-to-russias-military-and-industrial-complex-to-export-restrictions-list/"
+        },
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE / Conseil européen",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/russia-s-war-of-aggression-against-ukraine-eu-restricts-trade-with-15-entities-linked-to-russia-s-military-and-industrial-complex/"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "droits-douane-etats-unis-surcapacites",
+      "category": "relations-exterieures",
+      "importance": "important",
+      "title": "Droits de douane : l'UE rejette l'accusation américaine de surcapacités industrielles",
+      "summary": "La Commission européenne a réagi le 25 novembre aux conclusions préliminaires d'une enquête américaine « section 301 » sur les surcapacités industrielles, qui ouvre la voie à des droits de 20 à 40 % sur la Chine, l'UE et douze autres pays, selon Eunews. Bruxelles rejette l'idée que l'Europe soit une source de surcapacités et demande que toute mesure respecte le plafond de 15 % fixé par la déclaration commune UE-États-Unis.",
+      "why": "Des droits de douane supplémentaires toucheraient les exportations européennes, y compris belges, vers les États-Unis.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "La Commission : « Nous rejetons fermement l'hypothèse selon laquelle l'Europe serait une source de surcapacités structurelles. »",
+          "source_id": "eunews",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La Commission rappelle que la déclaration commune prévoit un taux maximal de 15 %, tous droits compris, pour les produits de l'UE.",
+          "source_id": "eunews",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eunews",
+          "outlet": "Eunews",
+          "language": "en",
+          "url": "https://www.eunews.it/en/2026/11/25/threats-of-new-tariffs-from-the-us-the-commission-responds-overcapacity-is-affecting-us-we-are-not-the-cause/"
+        },
+        {
+          "outlet_id": "agenceeurope",
+          "outlet": "Agence Europe",
+          "language": "fr",
+          "url": "https://agenceurope.eu/fr/bulletin/sommaire/13990"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "ets-reforme-conseil-11-decembre",
+      "category": "climat-energie",
+      "region": "europe",
+      "importance": "important",
+      "title": "Marché du carbone : les Vingt-Sept visent un accord politique sur la réforme du SEQE le 11 décembre",
+      "summary": "La révision du système d'échange de quotas d'émission (SEQE), proposée par la Commission le 17 juillet, doit faire l'objet d'un accord politique au Conseil Environnement du 11 décembre, tandis que le Parlement européen prévoit son vote en séance plénière en décembre. Le rapporteur Peter Liese (PPE) juge le calendrier « extrêmement ambitieux, mais réalisable » et estime que les positions restent « très éloignées ».",
+      "summary_simple": "L'UE veut réformer son marché du carbone, qui fait payer les émissions de CO2. Les ministres en discutent le 11 décembre. Les positions sont encore éloignées.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Proposition de la Commission du 17 juillet 2026 ; Conseil Environnement le 11 décembre.",
+          "source_id": "liese",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Peter Liese : « The timetable is extremely ambitious, but achievable ».",
+          "source_id": "liese",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "liese",
+          "outlet": "Peter Liese, rapporteur ETS au Parlement européen",
+          "language": "en",
+          "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "aide-etat-gnl-italie",
+      "category": "climat-energie",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Gaz naturel liquéfié : la Commission autorise 330 millions d'euros d'aides italiennes pour les terminaux de Piombino et Ravenne",
+      "summary": "La Commission a approuvé un régime d'aides d'État italien de 330 millions d'euros pour l'acquisition et l'exploitation de deux unités flottantes de stockage et de regazéification de GNL à Piombino et à Ravenne, avec des subventions annuelles pouvant atteindre 30 millions d'euros chacune. Elle juge l'aide « nécessaire, appropriée et proportionnée ».",
+      "summary_simple": "L'Italie peut aider deux terminaux qui reçoivent du gaz par bateau. L'UE a donné son accord.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Aide de 330 millions d'euros ; jusqu'à 30 millions par an et par unité.",
+          "source_id": "eunews",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eunews",
+          "outlet": "Eunews",
+          "language": "en",
+          "url": "https://www.eunews.it/en/2026/11/30/lng-eu-approves-e330-million-in-italian-state-aid-for-regasification-terminals-in-piombino-and-ravenna/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "methane-report-deux-ans",
+      "category": "climat-energie",
+      "importance": "standard",
+      "title": "Méthane : les eurodéputés reportent de deux ans des obligations des importateurs d'énergie",
+      "summary": "Le Parlement européen a approuvé le 26 novembre, par 341 voix contre 224 et 31 abstentions, un accord avec le Conseil qui reporte de deux ans certaines obligations du règlement sur le méthane pour les importateurs de pétrole, de gaz et de charbon. La Commission avait proposé ce report après des alertes sur l'approvisionnement, dans un marché tendu par le conflit au Moyen-Orient. Le Conseil doit encore l'approuver.",
+      "why": "Le texte touche la surveillance des fuites de méthane, un puissant gaz à effet de serre, et l'approvisionnement énergétique de l'UE.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Vote du 26 novembre : 341 pour, 224 contre, 31 abstentions.",
+          "source_id": "epvotes",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Les importateurs auront jusqu'en mai 2030 pour montrer que leurs contrats couvrent uniquement des combustibles soumis à des mesures équivalentes aux règles de l'UE.",
+          "source_id": "brusselstimes",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "brusselstimes",
+          "outlet": "The Brussels Times",
+          "language": "en",
+          "url": "https://www.brusselstimes.com/eu-affairs/2424881/meps-back-2-year-delay-of-methane-monitoring-for-eus-energy-importers"
+        },
+        {
+          "outlet_id": "epvotes",
+          "outlet": "EP Votes (résultats des votes du Parlement)",
+          "language": "en",
+          "url": "https://epvotes.com/week/2026-W48"
+        },
+        {
+          "outlet_id": "eprs",
+          "outlet": "Parlement européen — Service de recherche (EPRS)",
+          "language": "en",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "cop31-sans-accord-debat",
+      "category": "climat-energie",
+      "importance": "standard",
+      "title": "Climat : la COP31 d'Antalya s'est conclue sans décision finale, l'UE a rejeté le texte",
+      "summary": "La COP31, organisée à Antalya (Turquie), s'est terminée le 22 novembre sans décision politique globale, une première depuis 2009, selon le service de recherche du Parlement européen. Une coalition de plus de 130 parties, dont l'UE, a refusé un texte qui ne mentionnait pas la transition hors des énergies fossiles. Le Parlement européen en a débattu le 26 novembre avec le commissaire Wopke Hoekstra.",
+      "why": "Les négociations climatiques de l'ONU encadrent les objectifs de réduction des émissions que l'UE s'est fixés.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Selon l'EPRS, une coalition de pays de l'OPEP menée par l'Arabie saoudite, et comprenant la Russie, a bloqué toute mention des énergies fossiles.",
+          "source_id": "eprs",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Des décisions techniques ont été adoptées, dont des étapes vers un mécanisme de transition juste.",
+          "source_id": "eprs",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eprs",
+          "outlet": "Parlement européen — Service de recherche (EPRS)",
+          "language": "en",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797056"
+        },
+        {
+          "outlet_id": "eprs",
+          "outlet": "Parlement européen — Service de recherche (EPRS)",
+          "language": "en",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "meta-dsa-engagements",
+      "category": "numerique",
+      "region": "europe",
+      "importance": "important",
+      "title": "Règlement sur les services numériques : la Commission accepte les engagements de Meta sur le signalement des contenus illicites",
+      "summary": "La Commission a obtenu de Meta des engagements pour que les utilisateurs européens de Facebook et d'Instagram disposent de mécanismes simples pour signaler des contenus illicites et contester les décisions de modération, comme l'exige le règlement sur les services numériques (DSA). Ces engagements répondent aux conclusions préliminaires d'octobre 2025, qui relevaient des étapes inutiles dans les outils de signalement.",
+      "summary_simple": "Facebook et Instagram vont simplifier le signalement des contenus illégaux en Europe. La Commission européenne l'a obtenu de Meta.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Engagements acceptés le 30 novembre 2026, à la suite des conclusions préliminaires d'octobre 2025.",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2616"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ia-industrielle-plan-snabe",
+      "category": "numerique",
+      "region": "europe",
+      "importance": "standard",
+      "title": "IA industrielle : Ursula von der Leyen reçoit le plan de l'envoyé spécial Jim Hagemann Snabe",
+      "summary": "La présidente de la Commission a reçu le 30 novembre un plan de Jim Hagemann Snabe, envoyé spécial pour l'IA industrielle, avancé de mars à cette date en raison du rythme des progrès de l'IA. Il repose sur trois principes, dont la préservation de l'action humaine, et identifie six secteurs prioritaires : la santé, les transports, l'agroalimentaire, la défense et l'espace, la fabrication avancée et la robotique.",
+      "summary_simple": "Un expert a remis à la Commission un plan pour utiliser l'intelligence artificielle dans l'industrie européenne.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Ursula von der Leyen : l'innovation européenne doit atteindre « nos hôpitaux, nos usines et nos fermes en quelques mois ».",
+          "source_id": "commission",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2617"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "quantum-act-propose",
+      "category": "numerique",
+      "importance": "standard",
+      "title": "Numérique : la Commission propose un « Quantum Act » et un fonds souverain pour les technologies",
+      "summary": "La Commission européenne a proposé le 25 novembre le Quantum Act, un cadre pour transformer la recherche européenne en technologies quantiques en produits et services, sécuriser les chaînes d'approvisionnement et préparer les systèmes numériques à la cryptographie post-quantique. La proposition prépare aussi un Fonds souverain d'investissement dans les technologies (STEF).",
+      "why": "Le texte doit encore être négocié par le Parlement européen et le Conseil avant de s'appliquer.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le Quantum Act repose sur trois piliers : l'excellence de la recherche, la mise en usage des technologies et la sécurité des systèmes et des approvisionnements.",
+          "source_id": "ec-digital",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Henna Virkkunen, vice-présidente exécutive : « L'Europe doit accélérer maintenant. »",
+          "source_id": "ec-digital",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ec-digital",
+          "outlet": "Commission — Stratégie numérique",
+          "language": "en",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
+        },
+        {
+          "outlet_id": "agenceeurope",
+          "outlet": "Agence Europe",
+          "language": "fr",
+          "url": "https://agenceurope.eu/fr/bulletin/sommaire/13990"
+        }
+      ],
+      "image": null,
+      "region": "europe"
+    },
+    {
+      "id": "conseil-jai-3-decembre-migration",
+      "category": "migration",
+      "region": "europe",
+      "importance": "important",
+      "title": "Migration : le Conseil Affaires intérieures du 3 décembre fait le point sur le pacte et la réserve de solidarité 2027",
+      "summary": "Selon l'ordre du jour provisoire du Conseil de l'UE, les ministres de l'Intérieur se réunissent le 3 décembre pour faire le point sur la mise en œuvre du pacte sur la migration et l'asile, en application depuis le 12 juin 2026, et chercher un accord politique sur la réserve annuelle de solidarité pour 2027. Ils échangeront aussi sur la réadmission avec le Bangladesh, la politique des visas envers la Russie et l'état de l'espace Schengen.",
+      "summary_simple": "Les ministres européens de l'Intérieur se réunissent jeudi sur la migration. Ils discutent de la répartition de l'aide entre pays en 2027.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Conseil Justice et affaires intérieures (volet Intérieur) le 3 décembre 2026.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Accord politique recherché sur la décision d'exécution établissant la réserve annuelle de solidarité pour 2027.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE / Conseil européen",
+          "language": "fr",
+          "url": "https://data.consilium.europa.eu/doc/document/CM-4999-2026-INIT/en/pdf"
+        },
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE / Conseil européen",
+          "language": "fr",
+          "url": "https://www.consilium.europa.eu/en/meetings/jha/2026/12/03/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "meloni-albanie-attente-cjue",
+      "category": "migration",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Centres italiens en Albanie : Giorgia Meloni dit attendre l'arrêt de la Cour de justice de l'UE",
+      "summary": "Les centres pour migrants ouverts par l'Italie en Albanie « ne fonctionnent pas à pleine capacité depuis quelques mois », a déclaré le 30 novembre la présidente du Conseil italien Giorgia Meloni, après une rencontre avec le chancelier allemand Friedrich Merz. Elle attend l'arrêt de la Cour de justice de l'UE pour fixer leur fonctionnement, en invoquant les nouvelles règles européennes qui permettent des centres de retour dans des pays tiers.",
+      "summary_simple": "L'Italie attend une décision de la justice européenne pour utiliser pleinement ses centres pour migrants en Albanie.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Giorgia Meloni : les centres « ne fonctionnent pas à pleine capacité depuis quelques mois ».",
+          "source_id": "lapresse",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lapresse",
+          "outlet": "LaPresse",
+          "language": "fr",
+          "url": "https://fr.lapresse.it/politique-fr/2026/11/30/migrants-meloni-concernant-les-centres-en-albanie-nous-attendons-la-decision-de-la-cour-europeenne/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "frontex-reforme-proposition",
+      "category": "migration",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Frontières extérieures : la proposition de réforme de Frontex en discussion",
+      "summary": "Le 27 octobre 2026, la Commission a présenté une proposition de règlement modifiant le règlement relatif au corps européen de garde-frontières et de garde-côtes (Frontex), pour renforcer le contrôle aux frontières extérieures. Elle invoque des pressions migratoires persistantes et l'« instrumentalisation » des migrants. Le texte doit être négocié par le Parlement et le Conseil.",
+      "summary_simple": "La Commission veut donner plus de moyens à Frontex, l'agence qui surveille les frontières de l'UE. Le texte est en discussion.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Proposition de règlement présentée le 27 octobre 2026 (2026/0342).",
+          "source_id": "meijers",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "meijers",
+          "outlet": "Commission Meijers",
+          "language": "en",
+          "url": "https://www.commissie-meijers.nl/migration-quarterly-update-november-2026/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "ruanda-centre-retour-cinq-etats",
+      "category": "migration",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Retours : cinq États membres préparent un centre au Rwanda pour des demandeurs d'asile déboutés",
+      "summary": "L'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas veulent conclure un accord avec le Rwanda pour y transférer, à partir de 2027, des personnes déboutées de l'asile qui doivent quitter l'UE et que leur pays d'origine ne reprend pas. Annoncé le 16 novembre à Vienne, le projet pilote porterait d'abord sur 100 personnes, selon la Deutsche Welle. Il suscite des critiques, y compris au sein de la coalition allemande.",
+      "summary_simple": "Cinq pays européens veulent envoyer au Rwanda des migrants qui doivent quitter l'UE. Un essai est prévu en 2027 pour 100 personnes.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Projet annoncé le 16 novembre 2026 en marge d'une conférence sur les migrations à Vienne.",
+          "source_id": "dw",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Projet pilote pour 100 personnes, possible à partir de l'été 2027.",
+          "source_id": "dw",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dw",
+          "outlet": "Deutsche Welle",
+          "language": "de",
+          "url": "https://www.dw.com/de/abgelehnte-asylbewerber-sollen-nach-ruanda-abgeschoben-werden/a-79962582"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "belgique-banque-defense-dsrb",
+      "category": "belgique",
+      "region": "belgique",
+      "importance": "important",
+      "title": "Défense : la Belgique membre fondateur d'une nouvelle banque d'investissement avec le Canada, 250 millions d'euros engagés",
+      "summary": "La Belgique, le Canada, l'Ukraine, la Turquie, l'Albanie, la Grèce, la Lettonie, le Luxembourg et la Roumanie ont formalisé le 30 novembre à Luxembourg la création de la Defence Security and Resilience Bank (DSRB), qui doit prêter à faible coût aux entreprises de défense et de sécurité. La Belgique s'engage pour 250 millions d'euros via le fonds défense de la SFPIM.",
+      "summary_simple": "La Belgique participe à une nouvelle banque qui prêtera de l'argent aux entreprises de défense. Elle y met 250 millions d'euros.",
+      "summary_detailed": "À terme, la banque doit disposer d'un capital de 100 milliards d'euros, dont 20 milliards libérés ; elle démarrera avec un peu plus de 4 milliards de capital libéré. Elle deviendra opérationnelle après ratification par cinq pays, ce qui pourrait prendre six à neuf mois selon la négociatrice canadienne Isabelle Hudon. Les grands pays européens ne l'ont pas rejointe pour l'instant. Le ministre des Finances Jan Jambon dit avoir voulu être « à la table des décisions dès le départ ».",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Contribution belge : 250 millions d'euros via le fonds défense de la SFPIM.",
+          "source_id": "eunews",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Jan Jambon : « Nous avons délibérément choisi d'être à la table des décisions dès le départ. »",
+          "source_id": "eunews",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eunews",
+          "outlet": "Eunews",
+          "language": "en",
+          "url": "https://www.eunews.it/en/2026/11/30/canada-and-eight-european-countries-launch-the-new-international-defence-investment-bank/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "belgique-frr-derniere-tranche",
+      "category": "belgique",
+      "region": "belgique",
+      "importance": "standard",
+      "title": "Plan de relance belge : feu vert quasi complet à la dernière tranche, 90.000 euros retenus",
+      "summary": "La Commission a donné le 20 novembre un feu vert quasi complet à la sixième et dernière demande de paiement de la Belgique au titre de la facilité pour la reprise et la résilience. Une seule mesure, liée à des retards de livraison de véhicules frigorifiques pour un projet wallon de circuits courts agricoles, n'a pas été validée, ce qui entraîne une retenue de 90.000 euros sur un plan de plus de 5,2 milliards d'euros.",
+      "summary_simple": "La Belgique va recevoir presque tout l'argent prévu par le plan de relance européen. Il manque 90.000 euros pour un projet wallon en retard.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Retenue de 90.000 euros sur plus de 5,2 milliards d'euros.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Vincent Van Peteghem : « un excellent résultat pour notre pays ».",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/20/la-derniere-tranche-du-grand-plan-de-relance-post-covid-presque-entierement-validee-ZUVUY52X7VC4TL3IHBCT2GYRQY/"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "belgique-quotas-hybrides-chinoises",
+      "category": "belgique",
+      "region": "belgique",
+      "importance": "standard",
+      "title": "Voitures hybrides chinoises : des quotas d'importation provisoires s'appliquent dans l'UE depuis le 1er décembre",
+      "summary": "Un plafond provisoire d'importation s'applique depuis le 1er décembre dans l'UE, Belgique comprise, aux voitures hybrides et hybrides rechargeables en provenance de Chine. Du 1er décembre au 18 juin, un peu plus de 191.000 véhicules pourront être importés, dans le cadre de l'accord conclu en octobre avec Pékin, qui limite ces importations à 350.000 véhicules par an. Une enquête commerciale est en cours.",
+      "summary_simple": "L'UE limite le nombre de voitures hybrides chinoises qui peuvent entrer jusqu'en juin. Cela concerne aussi la Belgique.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Un peu plus de 191.000 véhicules importables du 1er décembre au 18 juin.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Commission : les restrictions sont « nécessaires pour protéger l'industrie européenne ».",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "belgique-deficit-excessif-en-suspens",
+      "category": "belgique",
+      "region": "belgique",
+      "importance": "important",
+      "title": "Déficit excessif : la Commission maintient en suspens la procédure visant la Belgique",
+      "summary": "La Commission européenne a décidé le 24 novembre de maintenir en suspens la procédure pour déficit excessif visant la Belgique, sans la durcir. Faute de plan budgétaire complet, elle s'est fondée sur la croissance des dépenses nettes : 2,2 % en 2026, sous le plafond de 2,5 %, et 3,1 % en 2027, couverte par la marge accordée aux dépenses militaires. Elle réexaminera la situation au printemps 2027.",
+      "summary_simple": "L'Europe ne sanctionne pas la Belgique pour son déficit pour le moment. Elle attend le budget fédéral. Elle refera le point au printemps 2027.",
+      "summary_detailed": "Selon les prévisions d'automne de la Commission relayées par sa représentation en Belgique, le déficit belge atteindrait 5,2 % du PIB en 2026 et 5,5 % en 2027, et la dette passerait de 111,2 % à 113,4 % du PIB. La RTBF rapporte que la Commission prévoit pour 2028 le déficit le plus élevé de la zone euro (5,7 %, à égalité avec la France) à politique inchangée. Selon les experts de la Commission cités par la RTBF, les 10 milliards d'euros recherchés par le gouvernement fédéral correspondent au minimum requis pour respecter la trajectoire des dépenses nettes jusqu'en 2029, sans garantie que cela suffise à faire baisser dette et déficit.",
+      "why": "La décision intervient pendant la crise budgétaire fédérale et conditionne la marge de manœuvre du gouvernement.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La Commission évaluera le budget belge dès qu'il lui sera présenté et réexaminera la situation au printemps 2027.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Prévisions de la Commission pour la Belgique : déficit de 5,2 % du PIB en 2026 et 5,5 % en 2027 ; dette de 111,2 % puis 113,4 % du PIB.",
+          "source_id": "rep-be",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "À la Commission, selon la RTBF : « être conforme ne veut pas dire que tout va bien ».",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-01T01:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/la-commission-europeenne-maintient-en-suspens-la-procedure-pour-deficit-excessif-visant-la-belgique-11820481"
+        },
+        {
+          "outlet_id": "rep-be",
+          "outlet": "Représentation de la Commission en Belgique",
+          "language": "fr",
+          "url": "https://belgium.representation.ec.europa.eu/actualites-et-evenements/actualites/semestre-europeen-le-bilan-economique-de-la-belgique-2026-11-24_fr"
+        }
+      ],
+      "image": null
+    }
+  ],
+  "regulations": [
+    {
+      "id": "budget-ue-2027",
+      "title": "Budget général de l'Union européenne pour l'exercice 2027",
+      "issuer": "Parlement européen et Conseil de l'Union européenne",
+      "issuer_kind": "eu",
+      "summary": "Dernier budget annuel du cadre 2021-2027 : 199,7 milliards d'euros de crédits d'engagement et 211,5 milliards de crédits de paiement. Approuvé par le Conseil le 23 novembre et par le Parlement le 25 novembre 2026.",
+      "adopted_on": "2026-11-25",
+      "entry_into_force": [
+        {
+          "date": "2027-01-01",
+          "label": "Application du budget 2027"
+        }
+      ],
+      "status": "adopted",
+      "sources": [
+        {
+          "label": "EPRS — session plénière de novembre II",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        },
+        {
+          "label": "2eu.brussels — détail par rubrique",
+          "url": "https://2eu.brussels/en/news/european-parliament-adopts-2027-eu-budget-with-199-7-billion-in-commitments-and-211-5-billion-in-payments"
+        }
+      ],
+      "belgium_impact": "Aucun montant propre à la Belgique dans les sources lues : l'accès aux fonds dépend des programmes et de leurs appels."
+    },
+    {
+      "id": "medicaments-critiques",
+      "title": "Règlement sur les médicaments critiques (Critical Medicines Act)",
+      "issuer": "Parlement européen (en attente du Conseil)",
+      "issuer_kind": "eu",
+      "summary": "Texte de compromis adopté par le Parlement le 25 novembre 2026 (592 voix pour). Il prévoit des projets stratégiques de production dans l'UE et des achats conjoints à la demande d'au moins cinq États. Le Conseil doit encore l'approuver.",
+      "adopted_on": "2026-11-25",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "EPRS — session plénière de novembre II",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        },
+        {
+          "label": "EP Votes — semaine 48",
+          "url": "https://epvotes.com/week/2026-W48"
+        }
+      ],
+      "belgium_impact": "Les hôpitaux et pharmacies belges sont concernés par les règles de prévention des pénuries."
+    },
+    {
+      "id": "methane-report-obligations",
+      "title": "Règlement méthane : report de certaines obligations des importateurs",
+      "issuer": "Parlement européen (en attente du Conseil)",
+      "issuer_kind": "eu",
+      "summary": "Accord du 19 novembre approuvé par le Parlement le 26 novembre 2026 (341 voix pour, 224 contre). Il reporte de deux ans des obligations de surveillance et de déclaration pour les importateurs de pétrole, de gaz et de charbon. Le Conseil doit encore l'approuver.",
+      "adopted_on": "2026-11-26",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/eu-affairs/2424881/meps-back-2-year-delay-of-methane-monitoring-for-eus-energy-importers"
+        },
+        {
+          "label": "EP Votes — semaine 48",
+          "url": "https://epvotes.com/week/2026-W48"
+        }
+      ],
+      "belgium_impact": "Les importateurs d'énergie actifs en Belgique disposent de deux ans supplémentaires pour se conformer."
+    },
+    {
+      "id": "metsaf-prolongation",
+      "title": "Encadrement temporaire des aides d'État lié à la crise au Moyen-Orient (METSAF) — prolongation",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "Prolongation de six mois décidée le 25 novembre 2026. Les États peuvent couvrir jusqu'à 70 % des surcoûts de carburant et d'engrais dans l'agriculture, la pêche et certains transports.",
+      "adopted_on": "2026-11-25",
+      "entry_into_force": [
+        {
+          "date": "2027-06-30",
+          "label": "Fin de validité après prolongation"
+        }
+      ],
+      "status": "in_force",
+      "sources": [
+        {
+          "label": "Commission — page METSAF",
+          "url": "https://competition-policy.ec.europa.eu/state-aid/legislation/metsaf_en"
+        }
+      ],
+      "belgium_impact": "La Belgique peut continuer d'utiliser ce cadre pour aider les secteurs touchés jusqu'au 30 juin 2027."
+    },
+    {
+      "id": "russie-annexe-iv-15-entites",
+      "title": "Russie : 15 entités ajoutées à la liste des restrictions à l'exportation (annexe IV)",
+      "issuer": "Conseil de l'Union européenne",
+      "issuer_kind": "eu",
+      "summary": "Décision du 25 novembre 2026 : restrictions renforcées à l'exportation de biens à double usage et de technologies avancées vers 15 entités liées au complexe militaro-industriel russe ; une entité retirée de la liste.",
+      "adopted_on": "2026-11-25",
+      "entry_into_force": [],
+      "status": "adopted",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — communiqué",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/russia-s-war-of-aggression-against-ukraine-eu-restricts-trade-with-15-entities-linked-to-russia-s-military-and-industrial-complex/"
+        },
+        {
+          "label": "EU Law Live",
+          "url": "https://eulawlive.com/council-adds-15-entities-linked-to-russias-military-and-industrial-complex-to-export-restrictions-list/"
+        }
+      ],
+      "belgium_impact": "Les exportateurs établis en Belgique ne peuvent plus fournir ces biens aux entités listées."
+    },
+    {
+      "id": "quantum-act",
+      "title": "Proposition de règlement « Quantum Act »",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "Proposition du 25 novembre 2026 pour développer l'industrie quantique, sécuriser les chaînes d'approvisionnement et préparer la cryptographie post-quantique. Elle doit être négociée par le Parlement et le Conseil.",
+      "adopted_on": "2026-11-25",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "Commission — Stratégie numérique",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "accords-ue-suisse",
+      "title": "Paquet d'accords entre l'UE et la Suisse",
+      "issuer": "Parlement européen (approbation)",
+      "issuer_kind": "eu",
+      "summary": "Le Parlement a approuvé le 25 novembre 2026 (584 voix pour) la conclusion du paquet de 18 accords, protocoles et déclarations signé en mars 2026 : commerce, sécurité alimentaire, santé, électricité, programmes de l'UE.",
+      "adopted_on": "2026-11-25",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "EPRS — session plénière de novembre II",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        },
+        {
+          "label": "EP Votes — semaine 48",
+          "url": "https://epvotes.com/week/2026-W48"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "ai-act-omnibus",
+      "title": "Règlement sur l'intelligence artificielle modifié par l'« AI Omnibus »",
+      "issuer": "Parlement européen et Conseil de l'Union européenne",
+      "issuer_kind": "eu",
+      "summary": "L'AI Omnibus, en vigueur depuis le 27 juillet 2026, reporte les règles applicables aux systèmes d'IA à haut risque et interdit les applications de « dénudage » générant des contenus sexuels non consentis.",
+      "adopted_on": "2026-06-29",
+      "entry_into_force": [
+        {
+          "date": "2026-07-27",
+          "label": "Entrée en vigueur de l'AI Omnibus"
+        },
+        {
+          "date": "2027-12-02",
+          "label": "Règles pour l'IA à haut risque de l'annexe III"
+        },
+        {
+          "date": "2028-08-02",
+          "label": "Règles pour l'IA à haut risque intégrée à des produits (annexe I)"
+        }
+      ],
+      "status": "in_force",
+      "sources": [
+        {
+          "label": "Commission — AI Omnibus",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+        },
+        {
+          "label": "Conseil de l'UE — feu vert final",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+        }
+      ],
+      "belgium_impact": "Les obligations pour l'IA à haut risque ne s'appliquent pas aux entreprises belges avant le 2 décembre 2027."
+    },
+    {
+      "id": "pacte-migration-asile",
+      "title": "Pacte sur la migration et l'asile",
+      "issuer": "Parlement européen et Conseil de l'Union européenne",
+      "issuer_kind": "eu",
+      "summary": "Ensemble de textes adopté en mai 2024 et appliqué depuis le 12 juin 2026 : filtrage aux frontières, procédures d'asile et de retour plus rapides, normes d'accueil communes et mécanisme permanent de solidarité.",
+      "adopted_on": "2024-05-14",
+      "entry_into_force": [
+        {
+          "date": "2026-06-12",
+          "label": "Application dans tous les États membres"
+        }
+      ],
+      "status": "in_force",
+      "sources": [
+        {
+          "label": "Représentation de la Commission en France",
+          "url": "https://france.representation.ec.europa.eu/informations-et-evenements/informations/le-pacte-asile-et-migration-entre-en-vigueur-le-12-juin-2026-06-11_fr"
+        }
+      ],
+      "belgium_impact": "La Belgique applique depuis le 12 juin 2026 les nouvelles procédures et participe au mécanisme de solidarité."
+    },
+    {
+      "id": "quotas-hybrides-chine",
+      "title": "Contingents provisoires d'importation de voitures hybrides et hybrides rechargeables en provenance de Chine",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "Plafond provisoire d'un peu plus de 191.000 véhicules du 1er décembre 2026 au 18 juin 2027, dans l'attente d'une enquête commerciale ; il découle de l'accord d'octobre avec Pékin limitant ces importations à 350.000 véhicules par an.",
+      "entry_into_force": [
+        {
+          "date": "2026-12-01",
+          "label": "Début des contingents"
+        },
+        {
+          "date": "2027-06-18",
+          "label": "Fin de la période provisoire"
+        }
+      ],
+      "status": "in_force",
+      "sources": [
+        {
+          "label": "RTBF",
+          "url": "https://www.rtbf.be/article/comptes-titres-cryptomonnaies-depistage-en-prison-voitures-hybrides-chinoises-voici-ce-qui-change-des-ce-1er-decembre-11821959"
+        }
+      ],
+      "belgium_impact": "S'applique aux importations en Belgique comme dans les autres États membres."
+    },
+    {
+      "id": "seqe-revision-2026",
+      "title": "Révision du système d'échange de quotas d'émission (SEQE)",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "Proposition de révision du SEQE présentée le 17 juillet 2026 ; accord politique visé au Conseil Environnement du 11 décembre, vote du Parlement prévu en décembre, finalisation visée d'ici Pâques 2027 selon le rapporteur.",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "Peter Liese (rapporteur)",
+          "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/"
+        }
+      ],
+      "belgium_impact": null
+    },
+    {
+      "id": "frontex-recast-2026",
+      "title": "Proposition de règlement modifiant le règlement sur le corps européen de garde-frontières et de garde-côtes",
+      "issuer": "Commission européenne",
+      "issuer_kind": "eu",
+      "summary": "Proposition du 27 octobre 2026 (2026/0342) visant à renforcer le contrôle aux frontières extérieures de l'Union.",
+      "entry_into_force": [],
+      "status": "proposed",
+      "sources": [
+        {
+          "label": "Commission Meijers",
+          "url": "https://www.commissie-meijers.nl/migration-quarterly-update-november-2026/"
+        }
+      ],
+      "belgium_impact": null
+    }
+  ],
+  "agenda": [
+    {
+      "id": "agenda-eurostat-flash-novembre",
+      "date": "2026-12-01",
+      "kind": "statistic",
+      "title": "Eurostat : estimation rapide de l'inflation de novembre",
+      "summary": "Publication de l'estimation rapide de l'inflation de la zone euro pour novembre 2026.",
+      "related_id": "inflation-zone-euro-4-pour-cent",
+      "sources": [
+        {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/euro-indicators"
+        }
+      ]
+    },
+    {
+      "id": "agenda-jai-interieur",
+      "date": "2026-12-03",
+      "kind": "meeting",
+      "title": "Conseil Affaires intérieures : pacte migratoire et réserve de solidarité 2027",
+      "summary": "Mise en œuvre du pacte sur la migration et l'asile, réserve de solidarité 2027, réadmission avec le Bangladesh.",
+      "related_id": "conseil-jai-3-decembre-migration",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — ordre du jour provisoire",
+          "url": "https://data.consilium.europa.eu/doc/document/CM-4999-2026-INIT/en/pdf"
+        }
+      ]
+    },
+    {
+      "id": "agenda-jai-justice",
+      "date": "2026-12-04",
+      "kind": "meeting",
+      "title": "Conseil Justice",
+      "summary": "Orientation générale visée sur la directive relative au trafic d'armes à feu, accord politique visé sur la reconnaissance transfrontière de la parentalité, échange sur l'avenir du Parquet européen.",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — ordre du jour provisoire",
+          "url": "https://data.consilium.europa.eu/doc/document/CM-4999-2026-INIT/en/pdf"
+        }
+      ]
+    },
+    {
+      "id": "agenda-conseil-energie",
+      "date": "2026-12-10",
+      "kind": "meeting",
+      "title": "Conseil Énergie : tarifs de réseau et sécurité énergétique",
+      "summary": "Orientation générale visée sur le règlement relatif aux tarifs de réseau et débat sur le renforcement de la sécurité énergétique.",
+      "sources": [
+        {
+          "label": "Conseil de l'UE — ordre du jour provisoire",
+          "url": "https://data.consilium.europa.eu/doc/document/CM-5129-2026-INIT/en/pdf"
+        }
+      ]
+    },
+    {
+      "id": "agenda-conseil-environnement",
+      "date": "2026-12-11",
+      "kind": "meeting",
+      "title": "Conseil Environnement : accord politique visé sur la réforme du SEQE",
+      "summary": "Les ministres de l'Environnement visent un accord politique sur la révision du marché du carbone.",
+      "related_id": "ets-reforme-conseil-11-decembre",
+      "sources": [
+        {
+          "label": "Peter Liese (rapporteur)",
+          "url": "https://www.peter-liese.de/press-releases-en/negotiations-on-emissions-trading-reform-enter-crucial-phase/"
+        },
+        {
+          "label": "Conseil de l'UE — prévisions",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-ecofin-decembre",
+      "date": "2026-12-11",
+      "kind": "meeting",
+      "title": "Conseil ECOFIN",
+      "summary": "Réunion des ministres de l'Économie et des Finances de l'UE.",
+      "sources": [
+        {
+          "label": "Conseil de l'UE",
+          "url": "https://www.consilium.europa.eu/en/meetings/ecofin/2026/12/11/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-bce-decembre",
+      "date": "2026-12-17",
+      "kind": "bce",
+      "title": "BCE : décision de politique monétaire",
+      "summary": "Réunion du conseil des gouverneurs les 16 et 17 décembre ; le taux de dépôt est à 2,50 % depuis la décision du 29 octobre.",
+      "related_id": "bce-hernandez-de-cos-propose",
+      "sources": [
+        {
+          "label": "BCE — calendrier",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        },
+        {
+          "label": "BCE — décision du 29 octobre",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+        }
+      ]
+    },
+    {
+      "id": "agenda-conseil-europeen-decembre",
+      "date": "2026-12-17",
+      "kind": "budget",
+      "title": "Conseil européen des 17 et 18 décembre : CFP, Ukraine et BCE",
+      "summary": "Les dirigeants doivent revenir sur le budget 2028-2034 et le prêt de 45 milliards à l'Ukraine, et décider formellement de la présidence de la BCE.",
+      "related_id": "cfp-2028-2034-pas-d-accord",
+      "sources": [
+        {
+          "label": "Conseil européen — réunion de décembre",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/"
+        },
+        {
+          "label": "Conseil européen — conférence de presse de Costa",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/remarks-by-president-antonio-costa-at-the-press-conference-following-the-special-european-council-meeting-of-26-november-2026/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-presidentielle-serbie",
+      "date": "2026-12-27",
+      "kind": "election",
+      "title": "Élection présidentielle en Serbie, pays candidat",
+      "summary": "Selon Vreme, le président par intérim a annoncé une élection présidentielle le 27 décembre.",
+      "related_id": "sommet-ue-balkans-sans-serbie",
+      "sources": [
+        {
+          "label": "Vreme",
+          "url": "https://vreme.com/en/vesti/kosta-razumemo-zasto-srbija-nije-bila-na-samitu-eu-zapadni-balkan/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-budget-2027",
+      "date": "2027-01-01",
+      "kind": "entry_into_force",
+      "title": "Application du budget 2027 de l'UE",
+      "summary": "Le budget 2027 (199,7 milliards d'euros d'engagements) s'applique au 1er janvier.",
+      "related_id": "budget-ue-2027-adopte",
+      "sources": [
+        {
+          "label": "EPRS",
+          "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)797062"
+        }
+      ]
+    },
+    {
+      "id": "agenda-presidence-lituanienne",
+      "date": "2027-01-01",
+      "kind": "summit",
+      "title": "Début de la présidence lituanienne du Conseil de l'UE",
+      "summary": "La Lituanie préside le Conseil de l'UE pour six mois.",
+      "related_id": "pe-vilnius-presidence-lituanienne",
+      "sources": [
+        {
+          "label": "Parlement européen",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-bce-nouveau-president",
+      "date": "2027-02-08",
+      "kind": "bce",
+      "title": "Début prévu du mandat du nouveau président de la BCE",
+      "summary": "La recommandation du Conseil prévoit un mandat de Pablo Hernández de Cos à partir du 8 février 2027, sous réserve de la décision formelle.",
+      "related_id": "bce-hernandez-de-cos-propose",
+      "sources": [
+        {
+          "label": "EUR-Lex — recommandation du Conseil",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026H06310"
+        }
+      ]
+    },
+    {
+      "id": "agenda-ai-act-haut-risque",
+      "date": "2027-12-02",
+      "kind": "entry_into_force",
+      "title": "IA : règles pour les systèmes à haut risque de l'annexe III",
+      "summary": "Application des obligations du règlement sur l'IA pour les systèmes à haut risque autonomes, reportée par l'AI Omnibus.",
+      "related_id": "ai-act-omnibus",
+      "sources": [
+        {
+          "label": "Commission — AI Omnibus",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force"
+        }
+      ]
+    }
+  ],
+  "indicators": [
+    {
+      "id": "ipch-zone-euro",
+      "label": "Inflation zone euro (IPCH)",
+      "value": 4.0,
+      "unit": "%",
+      "previous": 3.8,
+      "change": 0.2,
+      "released_on": "2026-11-18",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+    },
+    {
+      "id": "ipch-ue",
+      "label": "Inflation UE (IPCH)",
+      "value": 4.0,
+      "unit": "%",
+      "previous": 3.8,
+      "change": 0.2,
+      "released_on": "2026-11-18",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+    },
+    {
+      "id": "ipch-belgique",
+      "label": "Inflation Belgique (IPCH)",
+      "value": 5.2,
+      "unit": "%",
+      "previous": 4.5,
+      "change": 0.7,
+      "released_on": "2026-11-18",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+    },
+    {
+      "id": "ipch-energie-zone-euro",
+      "label": "Prix de l'énergie, zone euro",
+      "value": 21.0,
+      "unit": "% sur un an",
+      "previous": 19.0,
+      "change": 2.0,
+      "released_on": "2026-11-18",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+    },
+    {
+      "id": "chomage-zone-euro",
+      "label": "Chômage zone euro (septembre)",
+      "value": 6.5,
+      "unit": "%",
+      "previous": 6.5,
+      "change": 0.0,
+      "released_on": "2026-10-30",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-30102026-bp"
+    },
+    {
+      "id": "chomage-ue",
+      "label": "Chômage UE (septembre)",
+      "value": 6.2,
+      "unit": "%",
+      "previous": 6.2,
+      "change": 0.0,
+      "released_on": "2026-10-30",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-30102026-bp"
+    },
+    {
+      "id": "chomage-belgique",
+      "label": "Chômage Belgique (septembre)",
+      "value": 6.0,
+      "unit": "%",
+      "previous": 5.9,
+      "change": 0.1,
+      "released_on": "2026-10-30",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-30102026-bp"
+    },
+    {
+      "id": "bce-taux-depot",
+      "label": "BCE — taux de la facilité de dépôt",
+      "value": 2.5,
+      "unit": "%",
+      "previous": 2.5,
+      "change": 0.0,
+      "released_on": "2026-10-29",
+      "source": "Banque centrale européenne",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+    }
+  ],
+  "key_figures": [
+    {
+      "id": "ipch-zone-euro-mensuel",
+      "title": "Inflation annuelle de la zone euro (IPCH)",
+      "unit": "%",
+      "source": "Eurostat, communiqué du 18 novembre 2026",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap",
+      "series": [
+        {
+          "period": "2025-10",
+          "value": 2.1
+        },
+        {
+          "period": "2026-05",
+          "value": 3.2
+        },
+        {
+          "period": "2026-06",
+          "value": 2.8
+        },
+        {
+          "period": "2026-07",
+          "value": 2.9
+        },
+        {
+          "period": "2026-08",
+          "value": 3.2
+        },
+        {
+          "period": "2026-09",
+          "value": 3.8
+        },
+        {
+          "period": "2026-10",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": "ipch-belgique-mensuel",
+      "title": "Inflation annuelle en Belgique (IPCH)",
+      "unit": "%",
+      "source": "Eurostat, communiqué du 18 novembre 2026",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap",
+      "region": "belgique",
+      "series": [
+        {
+          "period": "2025-10",
+          "value": 2.5
+        },
+        {
+          "period": "2026-05",
+          "value": 4.0
+        },
+        {
+          "period": "2026-06",
+          "value": 3.3
+        },
+        {
+          "period": "2026-07",
+          "value": 3.6
+        },
+        {
+          "period": "2026-08",
+          "value": 4.2
+        },
+        {
+          "period": "2026-09",
+          "value": 4.5
+        },
+        {
+          "period": "2026-10",
+          "value": 5.2
+        }
+      ]
+    },
+    {
+      "id": "chomage-zone-euro-mensuel",
+      "title": "Taux de chômage de la zone euro (corrigé des variations saisonnières)",
+      "unit": "%",
+      "source": "Eurostat, communiqué du 30 octobre 2026",
+      "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-30102026-bp",
+      "series": [
+        {
+          "period": "2025-09",
+          "value": 6.3
+        },
+        {
+          "period": "2026-06",
+          "value": 6.4
+        },
+        {
+          "period": "2026-07",
+          "value": 6.5
+        },
+        {
+          "period": "2026-08",
+          "value": 6.5
+        },
+        {
+          "period": "2026-09",
+          "value": 6.5
+        }
+      ]
+    }
+  ],
+  "funfact": {
+    "title": "Six mois chacun",
+    "text": "La présidence du Conseil de l'UE tourne tous les six mois entre les États membres. Le 1er janvier 2027, la Lituanie prendra le relais pour le premier semestre.",
+    "source": "Parlement européen",
+    "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/"
+  }
+}
