@@ -1,0 +1,136 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1956,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1956",
+  "moments": [
+    {
+      "id": "legislatives-1956",
+      "date": "1956-01-02",
+      "title": "Victoire du Front républicain aux législatives",
+      "summary": "Les élections législatives anticipées du 2 janvier 1956 sont remportées par le Front républicain (SFIO, radicaux).",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1956_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives-1956.htm"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-mollet",
+      "date": "1956-02-01",
+      "title": "Investiture du gouvernement Guy Mollet",
+      "summary": "Le 1er février 1956, le gouvernement Mollet est investi par 420 voix contre 71 et 83 abstentions. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1956_en_France"
+        }
+      ]
+    },
+    {
+      "id": "troisieme-semaine-conges",
+      "date": "1956-02-28",
+      "title": "Troisième semaine de congés payés",
+      "summary": "Le 28 février 1956, le Parlement vote la loi sur la troisième semaine de congés payés. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1956_en_France"
+        }
+      ]
+    },
+    {
+      "id": "maternite-heureuse",
+      "date": "1956-03-08",
+      "title": "Fondation de l'association Maternité heureuse",
+      "summary": "Le 8 mars 1956, Marie-Andrée Lagroua Weill-Hallé fonde l'association Maternité heureuse. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1956_en_France"
+        }
+      ]
+    },
+    {
+      "id": "fonds-national-solidarite",
+      "date": "1956-05-05",
+      "title": "Création du Fonds national de solidarité",
+      "summary": "Le 5 mai 1956, la loi créant le Fonds national de solidarité, minimum vieillesse alimenté par la vignette automobile, est votée. (Information non recoupée : une seule source disponible.)",
+      "category": "pensions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1956_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "legislatives-1956",
+      "date": "1956-01-02",
+      "kind": "election",
+      "title": "Élections législatives anticipées du 2 janvier 1956",
+      "summary": "Victoire du Front républicain (SFIO, radicaux).",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1956_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-1956.htm"
+        }
+      ]
+    },
+    {
+      "id": "mollet-1956",
+      "date": "1956-02-01",
+      "kind": "government",
+      "title": "Gouvernement Guy Mollet",
+      "summary": "Investi le 1er février 1956 par 420 voix contre 71. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1956_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "legislatives-1956",
+    "troisieme-semaine-conges",
+    "fonds-national-solidarite"
+  ]
+}

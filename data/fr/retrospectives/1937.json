@@ -1,0 +1,118 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1937,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1937",
+  "moments": [
+    {
+      "id": "dissolution-ena-1937",
+      "date": "1937-01-26",
+      "title": "Dissolution de l'Étoile nord-africaine",
+      "summary": "Le 26 janvier 1937, l'Étoile nord-africaine de Messali Hadj, qui milite pour l'indépendance de l'Algérie, est dissoute. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1937_en_France"
+        }
+      ]
+    },
+    {
+      "id": "fusillade-clichy",
+      "date": "1937-03-16",
+      "title": "Fusillade de Clichy",
+      "summary": "Le 16 mars 1937, à Clichy, une réunion du Parti social français est perturbée par des militants CGT et communistes ; l'intervention de la police fait cinq morts et 200 blessés parmi les contre-manifestants. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1937_en_France"
+        }
+      ]
+    },
+    {
+      "id": "exposition-1937",
+      "date": "1937-05-24",
+      "title": "Inauguration de l'Exposition internationale de Paris",
+      "summary": "Le 24 mai 1937, le président Albert Lebrun inaugure l'Exposition internationale « Arts et Techniques appliqués à la Vie moderne », dont l'ouverture, prévue le 1er mai, avait été reportée en raison des grèves. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1937_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-sncf",
+      "date": "1937-08-31",
+      "title": "Décret-loi créant la SNCF",
+      "summary": "Le 31 août 1937, un décret-loi approuve la convention constituant la SNCF, société d'économie mixte qui reprend les compagnies de chemin de fer. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1937_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentats-cagoule",
+      "date": "1937-09-11",
+      "title": "Attentats de la Cagoule à Paris",
+      "summary": "Le 11 septembre 1937, un double attentat à la bombe de la Cagoule vise à Paris les locaux de la Confédération générale du patronat français et de l'Union des industries et métiers de la métallurgie ; deux policiers sont tués. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1937_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "chautemps-1937",
+      "date": "1937-06-22",
+      "kind": "government",
+      "title": "Gouvernement Camille Chautemps",
+      "summary": "Le radical Camille Chautemps forme le 22 juin 1937 un gouvernement avec la SFIO.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1937_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "creation-sncf",
+    "exposition-1937",
+    "fusillade-clichy"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2021,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2021",
+  "moments": [
+    {
+      "id": "condamnation-sarkozy-2021",
+      "date": "2021-03-01",
+      "title": "Nicolas Sarkozy condamné pour corruption",
+      "summary": "Le 1er mars 2021, l'ancien président Nicolas Sarkozy est condamné à trois ans de prison pour corruption. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2021_en_France"
+        }
+      ]
+    },
+    {
+      "id": "troisieme-confinement",
+      "date": "2021-04-03",
+      "title": "Le confinement étendu à toute la métropole",
+      "summary": "Le 3 avril 2021, le confinement est étendu à tout le territoire métropolitain. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2021_en_France"
+        }
+      ]
+    },
+    {
+      "id": "regionales-departementales-2021",
+      "date": "2021-06-20",
+      "title": "Abstention record aux régionales et départementales",
+      "summary": "Les élections départementales et régionales des 20 et 27 juin 2021 sont marquées par une abstention supérieure à 65 % aux deux tours. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2021_en_France"
+        }
+      ]
+    },
+    {
+      "id": "proces-13-novembre",
+      "date": "2021-09-08",
+      "title": "Ouverture du procès des attentats du 13 novembre 2015",
+      "summary": "Le 8 septembre 2021 s'ouvre le procès des attentats du 13 novembre 2015. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2021_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-nouvelle-caledonie-2021",
+      "date": "2021-12-12",
+      "title": "Troisième référendum en Nouvelle-Calédonie",
+      "summary": "Le 12 décembre 2021, lors du référendum sur l'indépendance de la Nouvelle-Calédonie, l'indépendance est rejetée. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2021_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2022",
+      "value": 68091703,
+      "unit": "habitants",
+      "previous": 67728568,
+      "change": 363135,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 0.5,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.9,
+      "unit": "%",
+      "previous": 8.1,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 6.9,
+      "unit": "%",
+      "previous": -7.4,
+      "change": 14.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 112.8,
+      "unit": "% du PIB",
+      "previous": 114.9,
+      "change": -2.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -6.6,
+      "unit": "% du PIB",
+      "previous": -8.9,
+      "change": 2.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "proces-13-novembre",
+    "condamnation-sarkozy-2021",
+    "referendum-nouvelle-caledonie-2021"
+  ]
+}

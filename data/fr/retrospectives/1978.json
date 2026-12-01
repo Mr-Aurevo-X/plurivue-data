@@ -1,0 +1,131 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1978,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1978",
+  "moments": [
+    {
+      "id": "loi-informatique-libertes",
+      "date": "1978-01-06",
+      "title": "Loi informatique et libertés et création de la CNIL",
+      "summary": "Le 6 janvier 1978, la loi informatique et libertés est adoptée ; elle institue la CNIL. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1978_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1978",
+      "date": "1978-03-12",
+      "title": "Victoire de la droite aux législatives",
+      "summary": "Aux élections législatives des 12 et 19 mars 1978, la droite l'emporte avec 290 sièges contre 201 à la gauche ; le PS dépasse le PCF.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1978_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "amoco-cadiz",
+      "date": "1978-03-16",
+      "title": "Marée noire de l'Amoco Cadiz en Bretagne",
+      "summary": "Les 16 et 17 mars 1978, le pétrolier Amoco Cadiz fait naufrage au large de Portsall et provoque une marée noire en Bretagne. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1978_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-informatique-libertes",
+      "title": "Loi informatique et libertés du 6 janvier 1978",
+      "summary": "Institue la Commission nationale de l'informatique et des libertés (CNIL). (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1978-01-06",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1978_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.9,
+      "unit": "%",
+      "previous": 3.6,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "legislatives-1978",
+      "date": "1978-03-12",
+      "kind": "election",
+      "title": "Élections législatives des 12 et 19 mars 1978",
+      "summary": "La droite obtient 290 sièges contre 201 à la gauche.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1978_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "barre-1978",
+      "date": "1978-04-03",
+      "kind": "government",
+      "title": "Troisième gouvernement Raymond Barre",
+      "summary": "Raymond Barre forme son troisième gouvernement le 3 avril 1978. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "legislatives-1978",
+    "amoco-cadiz",
+    "loi-informatique-libertes"
+  ]
+}

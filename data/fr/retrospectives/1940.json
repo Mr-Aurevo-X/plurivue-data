@@ -1,0 +1,163 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1940,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1940",
+  "moments": [
+    {
+      "id": "armistice-rethondes",
+      "date": "1940-06-22",
+      "title": "Signature de l'armistice à Rethondes",
+      "summary": "Le 22 juin 1940, la convention d'armistice est signée dans le wagon de Rethondes, en forêt de Compiègne ; elle entre en vigueur le 25 juin et divise la France en une zone occupée et une zone non occupée. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        }
+      ]
+    },
+    {
+      "id": "pleins-pouvoirs-petain",
+      "date": "1940-07-10",
+      "title": "Vote des pleins pouvoirs au maréchal Pétain",
+      "summary": "Le 10 juillet 1940, l'Assemblée nationale réunie à Vichy vote les pleins pouvoirs constituants au maréchal Pétain par 569 voix pour, 80 contre et 20 abstentions. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        }
+      ]
+    },
+    {
+      "id": "tchad-france-libre",
+      "date": "1940-08-26",
+      "title": "Le Tchad se rallie à la France libre",
+      "summary": "Le 26 août 1940, le gouverneur du Tchad, Félix Éboué, se rallie à la France libre ; il est suivi par les autres territoires de l'Afrique équatoriale française. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        }
+      ]
+    },
+    {
+      "id": "statut-des-juifs-1940",
+      "date": "1940-10-03",
+      "title": "Vichy promulgue le premier statut des Juifs",
+      "summary": "Le 3 octobre 1940, le gouvernement de Vichy promulgue une loi portant statut des Juifs, qui leur interdit notamment l'accès à la fonction publique, à l'armée, à la magistrature et à des postes de responsabilité dans les médias. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        }
+      ]
+    },
+    {
+      "id": "abrogation-cremieux",
+      "date": "1940-10-07",
+      "title": "Abrogation du décret Crémieux",
+      "summary": "Le 7 octobre 1940, une loi de Vichy abroge le décret Crémieux de 1870 qui accordait la citoyenneté française aux Juifs d'Algérie. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        }
+      ]
+    },
+    {
+      "id": "entrevue-montoire",
+      "date": "1940-10-24",
+      "title": "Entrevue de Montoire entre Pétain et Hitler",
+      "summary": "Le 24 octobre 1940, Philippe Pétain et Adolf Hitler se rencontrent à Montoire ; il y est question de « collaboration ». (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        }
+      ]
+    },
+    {
+      "id": "manifestation-11-novembre-1940",
+      "date": "1940-11-11",
+      "title": "Manifestation d'étudiants et de lycéens à l'Arc de triomphe",
+      "summary": "Le 11 novembre 1940, des étudiants et des lycéens manifestent à l'Arc de triomphe pour célébrer l'armistice de 1918 ; les autorités procèdent officiellement à 123 arrestations. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "reynaud-1940",
+      "date": "1940-03-21",
+      "kind": "government",
+      "title": "Gouvernement Paul Reynaud",
+      "summary": "Paul Reynaud forme le 21 mars 1940 un gouvernement dans lequel Édouard Daladier occupe le ministère de la Guerre.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "petain-1940",
+      "date": "1940-07-13",
+      "kind": "government",
+      "title": "Gouvernement du maréchal Pétain à Vichy",
+      "summary": "Le 13 juillet 1940, le maréchal Pétain forme un gouvernement avec Pierre Laval comme vice-président du Conseil. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1940_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "armistice-rethondes",
+    "pleins-pouvoirs-petain",
+    "statut-des-juifs-1940"
+  ]
+}

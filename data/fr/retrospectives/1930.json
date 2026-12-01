@@ -1,0 +1,151 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1930,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1930",
+  "moments": [
+    {
+      "id": "credits-ligne-maginot",
+      "date": "1930-01-14",
+      "title": "Trois milliards de francs pour la ligne Maginot",
+      "summary": "La loi du 14 janvier 1930 affecte trois milliards de francs de crédits à la construction de la ligne Maginot. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_France"
+        }
+      ]
+    },
+    {
+      "id": "inondations-sud-ouest-1930",
+      "date": "1930-03-01",
+      "title": "Inondations meurtrières dans le Sud-Ouest et le Languedoc",
+      "summary": "Du 1er au 4 mars 1930, des inondations frappent le Languedoc et le Sud-Ouest : 210 morts, dont 120 à Moissac, et douze départements sinistrés. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_France"
+        }
+      ]
+    },
+    {
+      "id": "gratuite-secondaire-1930",
+      "date": "1930-03-12",
+      "title": "Gratuité de l'enseignement secondaire en sixième",
+      "summary": "La loi du 12 mars 1930 instaure la gratuité de l'enseignement secondaire dans les classes de sixième. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_France"
+        }
+      ]
+    },
+    {
+      "id": "assurance-vieillesse-1930",
+      "date": "1930-04-30",
+      "title": "Création d'une assurance vieillesse obligatoire",
+      "summary": "Le 30 avril 1930, un régime d'assurance vieillesse obligatoire est créé pour les salariés modestes. (Information non recoupée : une seule source disponible.)",
+      "category": "pensions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_France"
+        }
+      ]
+    },
+    {
+      "id": "catastrophe-fourviere",
+      "date": "1930-11-12",
+      "title": "Catastrophe de Fourvière à Lyon",
+      "summary": "Dans la nuit du 12 au 13 novembre 1930, un glissement de terrain sur la colline de Fourvière, à Lyon, fait trente-neuf morts. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "chautemps-1930",
+      "date": "1930-02-21",
+      "kind": "government",
+      "title": "Gouvernement Camille Chautemps",
+      "summary": "Le radical Camille Chautemps devient président du Conseil le 21 février 1930 ; son ministère tombe le 25 février.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "tardieu-1930",
+      "date": "1930-03-02",
+      "kind": "government",
+      "title": "Second gouvernement André Tardieu",
+      "summary": "André Tardieu forme le 2 mars 1930 un gouvernement de centre droit avec participation des radicaux ; il tombe le 4 décembre.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "steeg-1930",
+      "date": "1930-12-13",
+      "kind": "government",
+      "title": "Gouvernement Théodore Steeg",
+      "summary": "Théodore Steeg devient président du Conseil le 13 décembre 1930.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1930_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "inondations-sud-ouest-1930",
+    "credits-ligne-maginot"
+  ]
+}

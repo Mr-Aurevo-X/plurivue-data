@@ -1,0 +1,128 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2003,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2003",
+  "moments": [
+    {
+      "id": "revision-decentralisation-2003",
+      "date": "2003-03-28",
+      "title": "Révision constitutionnelle sur la décentralisation",
+      "summary": "Le 28 mars 2003, Jacques Chirac promulgue les révisions constitutionnelles portant sur la décentralisation et le mandat d'arrêt européen. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2003_en_France"
+        }
+      ]
+    },
+    {
+      "id": "derniers-vols-concorde",
+      "date": "2003-05-31",
+      "title": "Fin des vols commerciaux du Concorde d'Air France",
+      "summary": "Le 31 mai 2003 ont lieu les derniers vols commerciaux du Concorde aux couleurs d'Air France. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2003_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-fillon-retraites",
+      "date": "2003-07-24",
+      "title": "Adoption de la loi Fillon sur les retraites",
+      "summary": "Le 24 juillet 2003, le Parlement adopte définitivement la loi Fillon sur les retraites, qui aligne la durée de cotisation des fonctionnaires sur celle du privé. (Information non recoupée : une seule source disponible.)",
+      "category": "pensions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2003_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2004",
+      "value": 62292241,
+      "unit": "habitants",
+      "previous": 61864088,
+      "change": 428153,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.2,
+      "unit": "%",
+      "previous": 1.9,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.0,
+      "unit": "%",
+      "previous": 1.1,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 65.4,
+      "unit": "% du PIB",
+      "previous": 61.3,
+      "change": 4.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.1,
+      "unit": "% du PIB",
+      "previous": -3.2,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "loi-fillon-retraites",
+    "revision-decentralisation-2003"
+  ]
+}

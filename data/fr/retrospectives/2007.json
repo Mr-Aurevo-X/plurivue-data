@@ -1,0 +1,232 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2007,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2007",
+  "moments": [
+    {
+      "id": "presidentielle-2007-t1",
+      "date": "2007-04-22",
+      "title": "Premier tour de l'élection présidentielle",
+      "summary": "Le 22 avril 2007, Nicolas Sarkozy et Ségolène Royal sont qualifiés pour le second tour de l'élection présidentielle.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2007_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-presidentielles.htm"
+        }
+      ]
+    },
+    {
+      "id": "election-sarkozy",
+      "date": "2007-05-06",
+      "title": "Nicolas Sarkozy élu président de la République",
+      "summary": "Le 6 mai 2007, Nicolas Sarkozy est élu président de la République avec 53,06 % des voix exprimées contre Ségolène Royal.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2007_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "tgv-est",
+      "date": "2007-06-10",
+      "title": "Ouverture du TGV Est",
+      "summary": "Le 10 juin 2007, le premier tronçon du TGV Est entre en service commercial. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2007_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2007",
+      "date": "2007-06-17",
+      "title": "Majorité pour l'UMP aux législatives",
+      "summary": "Au second tour des élections législatives, le 17 juin 2007, l'UMP et apparentés obtiennent 323 sièges et le PS et apparentés 205.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2007_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2008",
+      "value": 64007193,
+      "unit": "habitants",
+      "previous": 63645065,
+      "change": 362128,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 1.9,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.0,
+      "unit": "%",
+      "previous": 8.9,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.5,
+      "unit": "%",
+      "previous": 2.7,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 65.5,
+      "unit": "% du PIB",
+      "previous": 65.4,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.0,
+      "unit": "% du PIB",
+      "previous": -2.7,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-2007",
+      "date": "2007-05-06",
+      "kind": "election",
+      "title": "Élection présidentielle des 22 avril et 6 mai 2007",
+      "summary": "Nicolas Sarkozy est élu avec 53,06 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2007_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-presidentielles.htm"
+        }
+      ]
+    },
+    {
+      "id": "fillon-2007",
+      "date": "2007-05-17",
+      "kind": "government",
+      "title": "Gouvernement François Fillon",
+      "summary": "Le 17 mai 2007, Nicolas Sarkozy nomme François Fillon Premier ministre. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2007_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2007",
+      "date": "2007-06-10",
+      "kind": "election",
+      "title": "Élections législatives des 10 et 17 juin 2007",
+      "summary": "L'UMP et apparentés obtiennent 323 sièges.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2007_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "fillon-2007-ii",
+      "date": "2007-06-19",
+      "kind": "government",
+      "title": "Deuxième gouvernement François Fillon",
+      "summary": "Formé le 19 juin 2007 après les législatives. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "election-sarkozy",
+    "legislatives-2007"
+  ]
+}

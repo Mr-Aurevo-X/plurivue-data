@@ -1,0 +1,142 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1965,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1965",
+  "moments": [
+    {
+      "id": "loi-regimes-matrimoniaux",
+      "date": "1965-07-13",
+      "title": "Réforme des régimes matrimoniaux",
+      "summary": "La loi du 13 juillet 1965 fait de la communauté réduite aux acquêts le régime légal et améliore l'égalité entre l'homme et la femme au sein du couple. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1965_en_France"
+        }
+      ]
+    },
+    {
+      "id": "tunnel-mont-blanc",
+      "date": "1965-07-16",
+      "title": "Inauguration du tunnel du Mont-Blanc",
+      "summary": "Le 16 juillet 1965, le tunnel du Mont-Blanc est inauguré par le président italien Giuseppe Saragat et le général de Gaulle. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1965_en_France"
+        }
+      ]
+    },
+    {
+      "id": "enlevement-ben-barka",
+      "date": "1965-10-29",
+      "title": "Enlèvement de Mehdi Ben Barka à Paris",
+      "summary": "Le 29 octobre 1965, l'opposant marocain Mehdi Ben Barka est enlevé à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1965_en_France"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-1965-t1",
+      "date": "1965-12-05",
+      "title": "Premier tour de la première présidentielle au suffrage universel",
+      "summary": "Le 5 décembre 1965, avec 85 % de participation, le général de Gaulle est mis en ballottage (43,71 %) par François Mitterrand (32,23 %).",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1965_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/election-presidentielle-1965.htm"
+        }
+      ]
+    },
+    {
+      "id": "reelection-de-gaulle",
+      "date": "1965-12-19",
+      "title": "Charles de Gaulle réélu président de la République",
+      "summary": "Le 19 décembre 1965, Charles de Gaulle est réélu avec 54,5 % des voix contre 45,5 % à François Mitterrand.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1965_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-regimes-matrimoniaux",
+      "title": "Loi du 13 juillet 1965 sur les régimes matrimoniaux",
+      "summary": "Communauté réduite aux acquêts comme régime légal. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1965-07-13",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1965_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "presidentielle-1965",
+      "date": "1965-12-19",
+      "kind": "election",
+      "title": "Élection présidentielle des 5 et 19 décembre 1965",
+      "summary": "Charles de Gaulle est réélu au second tour avec 54,5 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1965_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/election-presidentielle-1965.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "reelection-de-gaulle",
+    "presidentielle-1965-t1",
+    "loi-regimes-matrimoniaux"
+  ]
+}

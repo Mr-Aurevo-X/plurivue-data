@@ -1,0 +1,212 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2020,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2020",
+  "moments": [
+    {
+      "id": "premier-confinement",
+      "date": "2020-03-17",
+      "title": "Début du premier confinement",
+      "summary": "Le 17 mars 2020 à midi commence le confinement de la population face à l'épidémie de Covid-19 ; il prend fin progressivement à partir du 11 mai. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        }
+      ]
+    },
+    {
+      "id": "etat-urgence-sanitaire",
+      "date": "2020-03-22",
+      "title": "Loi instaurant l'état d'urgence sanitaire",
+      "summary": "Le 22 mars 2020, le Parlement adopte la loi instaurant un « état d'urgence sanitaire ». (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        }
+      ]
+    },
+    {
+      "id": "municipales-2020",
+      "date": "2020-06-28",
+      "title": "Poussée écologiste au second tour des municipales",
+      "summary": "Le 28 juin 2020, le second tour des élections municipales, reporté par la crise sanitaire, est marqué par une forte progression des écologistes dans les grandes villes. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        }
+      ]
+    },
+    {
+      "id": "tempete-alex",
+      "date": "2020-10-02",
+      "title": "La tempête Alex dévaste les vallées des Alpes-Maritimes",
+      "summary": "Le 2 octobre 2020, la tempête Alex provoque des crues historiques dans les vallées de la Vésubie, de la Roya et de la Tinée. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-samuel-paty",
+      "date": "2020-10-16",
+      "title": "Assassinat de Samuel Paty",
+      "summary": "Le 16 octobre 2020, le professeur d'histoire-géographie Samuel Paty est assassiné à Conflans-Sainte-Honorine. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        }
+      ]
+    },
+    {
+      "id": "deuxieme-confinement",
+      "date": "2020-10-30",
+      "title": "Deuxième confinement national",
+      "summary": "Annoncé le 28 octobre 2020 par le président de la République, un confinement national commence le 30 octobre pour un mois. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2021",
+      "value": 67728568,
+      "unit": "habitants",
+      "previous": 67473651,
+      "change": 254917,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.5,
+      "unit": "%",
+      "previous": 1.3,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.1,
+      "unit": "%",
+      "previous": 8.5,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": -7.4,
+      "unit": "%",
+      "previous": 2.0,
+      "change": -9.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 114.9,
+      "unit": "% du PIB",
+      "previous": 98.2,
+      "change": 16.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -8.9,
+      "unit": "% du PIB",
+      "previous": -2.4,
+      "change": -6.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "castex-2020",
+      "date": "2020-07-03",
+      "kind": "government",
+      "title": "Gouvernement Jean Castex",
+      "summary": "Le 3 juillet 2020, Édouard Philippe démissionne et Jean Castex le remplace ; le gouvernement Castex est formé le 5 juillet. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2020_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "premier-confinement",
+    "assassinat-samuel-paty",
+    "tempete-alex"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1939,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1939",
+  "moments": [
+    {
+      "id": "camp-rieucros",
+      "date": "1939-01-21",
+      "title": "Ouverture du camp de Rieucros en Lozère",
+      "summary": "Le 21 janvier 1939, la France ouvre en Lozère le camp de Rieucros, premier camp d'internement pour les « étrangers indésirables ». (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1939_en_France"
+        }
+      ]
+    },
+    {
+      "id": "retirada",
+      "date": "1939-01-27",
+      "title": "Ouverture de la frontière aux réfugiés espagnols",
+      "summary": "Le 27 janvier 1939, la frontière avec l'Espagne est ouverte ; selon le Quai d'Orsay, 450 000 réfugiés espagnols arrivent en France avant le 1er mars et sont internés dans des camps. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1939_en_France"
+        }
+      ]
+    },
+    {
+      "id": "reelection-lebrun",
+      "date": "1939-04-05",
+      "title": "Albert Lebrun réélu président de la République",
+      "summary": "Le 5 avril 1939, Albert Lebrun est réélu président de la République. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1939_en_France"
+        }
+      ]
+    },
+    {
+      "id": "code-de-la-famille",
+      "date": "1939-07-29",
+      "title": "Décret-loi instaurant le Code de la famille",
+      "summary": "Le décret-loi du 29 juillet 1939 relatif à la famille et à la natalité, dit « Code de la famille », institue notamment une prime à la naissance du premier enfant. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1939_en_France"
+        }
+      ]
+    },
+    {
+      "id": "france-declare-guerre",
+      "date": "1939-09-03",
+      "title": "La France déclare la guerre à l'Allemagne",
+      "summary": "Le 3 septembre 1939, la France et le Royaume-Uni déclarent la guerre à l'Allemagne ; commence la « drôle de guerre ». (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1939_en_France"
+        }
+      ]
+    },
+    {
+      "id": "interdiction-pcf",
+      "date": "1939-09-26",
+      "title": "Le Parti communiste français est interdit",
+      "summary": "Le 26 septembre 1939, le Parti communiste français est interdit ; ses députés sont arrêtés. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1939_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "presidentielle-1939",
+      "date": "1939-04-05",
+      "kind": "election",
+      "title": "Réélection d'Albert Lebrun",
+      "summary": "Albert Lebrun est réélu président de la République le 5 avril 1939. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1939_en_France"
+        }
+      ]
+    },
+    {
+      "id": "daladier-1939",
+      "date": "1939-05-11",
+      "kind": "government",
+      "title": "Quatrième gouvernement Daladier",
+      "summary": "Le quatrième gouvernement d'Édouard Daladier est en fonction du 11 mai au 14 septembre 1939.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1939_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "france-declare-guerre",
+    "retirada",
+    "interdiction-pcf"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1929,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1929",
+  "moments": [
+    {
+      "id": "vague-froid-1929",
+      "date": "1929-01-24",
+      "title": "Vague de froid sur la France",
+      "summary": "Du 24 janvier au 21 février 1929, une vague de froid touche la France ; on relève jusqu'à -30 °C dans la plaine de la Limagne, -19 °C à Rennes et -13 °C à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1929_en_France"
+        }
+      ]
+    },
+    {
+      "id": "demission-poincare",
+      "date": "1929-07-27",
+      "title": "Raymond Poincaré démissionne pour raisons de santé",
+      "summary": "Le 27 juillet 1929, le président du Conseil Raymond Poincaré démissionne pour des raisons de santé. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1929_en_France"
+        }
+      ]
+    },
+    {
+      "id": "usine-ile-seguin",
+      "date": "1929-11-28",
+      "title": "Inauguration de l'usine Renault de l'île Seguin",
+      "summary": "Le 28 novembre 1929, l'usine Renault de l'île Seguin, à Boulogne-Billancourt, est inaugurée. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1929_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "briand-1929",
+      "date": "1929-07-29",
+      "kind": "government",
+      "title": "Gouvernement Aristide Briand",
+      "summary": "Aristide Briand devient président du Conseil le 29 juillet 1929 ; son gouvernement est mis en minorité le 22 octobre.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1929_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "tardieu-1929",
+      "date": "1929-11-03",
+      "kind": "government",
+      "title": "Gouvernement André Tardieu",
+      "summary": "André Tardieu devient président du Conseil le 3 novembre 1929.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1929_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "demission-poincare",
+    "usine-ile-seguin"
+  ]
+}

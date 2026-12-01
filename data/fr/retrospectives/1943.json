@@ -1,0 +1,132 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1943,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1943",
+  "moments": [
+    {
+      "id": "rafle-marseille",
+      "date": "1943-01-22",
+      "title": "Rafle de Marseille et évacuation du Vieux-Port",
+      "summary": "À partir du 22 janvier 1943, sur ordre des Allemands, la police fait évacuer le quartier du Vieux-Port de Marseille, que les Allemands détruisent le 1er février. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1943_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-milice",
+      "date": "1943-01-30",
+      "title": "Création de la Milice",
+      "summary": "Le 30 janvier 1943, la Milice est créée sous la direction de son secrétaire général Joseph Darnand. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1943_en_France"
+        }
+      ]
+    },
+    {
+      "id": "sto",
+      "date": "1943-02-16",
+      "title": "Instauration du Service du travail obligatoire",
+      "summary": "Le 16 février 1943, le Service du travail obligatoire est instauré : les hommes nés en 1920, 1921 et 1922 doivent aller travailler en Allemagne. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1943_en_France"
+        }
+      ]
+    },
+    {
+      "id": "premiere-reunion-cnr",
+      "date": "1943-05-27",
+      "title": "Première réunion du Conseil national de la Résistance",
+      "summary": "Le 27 mai 1943, le Conseil national de la Résistance tient à Paris sa première réunion sous la présidence de Jean Moulin. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1943_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-cfln",
+      "date": "1943-06-03",
+      "title": "Formation du Comité français de libération nationale à Alger",
+      "summary": "Le 3 juin 1943, le Comité français de libération nationale est formé à Alger, sous la double présidence de Giraud et de Gaulle. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1943_en_France"
+        }
+      ]
+    },
+    {
+      "id": "arrestation-caluire",
+      "date": "1943-06-21",
+      "title": "Arrestation de Jean Moulin à Caluire",
+      "summary": "Le 21 juin 1943, plusieurs résistants réunis à Caluire, près de Lyon, dont Jean Moulin et Raymond Aubrac, sont arrêtés par la Gestapo. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1943_en_France"
+        }
+      ]
+    },
+    {
+      "id": "liberation-corse",
+      "date": "1943-10-04",
+      "title": "Libération de la Corse",
+      "summary": "Le 4 octobre 1943, Bastia est libérée, ce qui achève la libération de la Corse après l'insurrection déclenchée le 8 septembre. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1943_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "premiere-reunion-cnr",
+    "sto",
+    "arrestation-caluire"
+  ]
+}

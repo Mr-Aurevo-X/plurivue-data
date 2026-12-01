@@ -1,0 +1,196 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1928,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1928",
+  "moments": [
+    {
+      "id": "loi-painleve-service",
+      "date": "1928-03-31",
+      "title": "La loi Painlevé fixe le service militaire à un an",
+      "summary": "Le 31 mars 1928, la loi Painlevé fixe à un an la durée du service militaire. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        }
+      ]
+    },
+    {
+      "id": "assurances-sociales-1928",
+      "date": "1928-04-05",
+      "title": "Loi sur les assurances sociales obligatoires",
+      "summary": "La loi du 5 avril 1928 institue des assurances sociales obligatoires pour les salariés de l'industrie et du commerce ; elle sera modifiée en 1930. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1928",
+      "date": "1928-04-22",
+      "title": "Élections législatives : victoire de l'Union nationale",
+      "summary": "Les élections législatives des 22 et 29 avril 1928 donnent la victoire à la droite et au centre (Union nationale) conduits par Raymond Poincaré.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives-1928.htm"
+        }
+      ]
+    },
+    {
+      "id": "franc-poincare",
+      "date": "1928-06-24",
+      "title": "Loi monétaire : naissance du « franc Poincaré »",
+      "summary": "Le 24 juin 1928, une loi monétaire stabilise légalement le franc, qui ne pèse plus en or que le cinquième de son poids de 1914 (100 francs = 6,55 grammes d'or). (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-loucheur",
+      "date": "1928-07-13",
+      "title": "Loi Loucheur sur les habitations à bon marché",
+      "summary": "La loi Loucheur du 13 juillet 1928 sur les « habitations à bon marché » organise l'intervention de l'État dans le logement, avec un programme de 260 000 logements. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-alsthom",
+      "date": "1928-09-12",
+      "title": "Création d'Alsthom",
+      "summary": "Le 12 septembre 1928, Alsthom naît de la fusion d'une partie de la Société alsacienne de constructions mécaniques et de la Compagnie française pour l'exploitation des procédés Thomson-Houston. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-assurances-sociales",
+      "title": "Loi du 5 avril 1928 sur les assurances sociales",
+      "summary": "Institue des assurances sociales obligatoires dans l'industrie et le commerce. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1928-04-05",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-monetaire-1928",
+      "title": "Loi monétaire du 24 juin 1928",
+      "summary": "Stabilise légalement le franc : 100 francs valent 6,55 grammes d'or. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1928-06-24",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-loucheur",
+      "title": "Loi Loucheur du 13 juillet 1928",
+      "summary": "Programme de 260 000 logements dans le cadre des habitations à bon marché. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1928-07-13",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "legislatives-1928",
+      "date": "1928-04-22",
+      "kind": "election",
+      "title": "Élections législatives des 22 et 29 avril 1928",
+      "summary": "Victoire de la droite et du centre (Union nationale) dirigés par Raymond Poincaré.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-1928.htm"
+        }
+      ]
+    },
+    {
+      "id": "poincare-v",
+      "date": "1928-11-11",
+      "kind": "government",
+      "title": "Cinquième gouvernement Raymond Poincaré",
+      "summary": "Après la chute de son gouvernement le 6 novembre, Raymond Poincaré forme le 11 novembre 1928 son cinquième gouvernement.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1928_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "franc-poincare",
+    "legislatives-1928",
+    "assurances-sociales-1928"
+  ]
+}

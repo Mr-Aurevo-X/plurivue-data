@@ -1,0 +1,145 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2011,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2011",
+  "moments": [
+    {
+      "id": "loppsi-2",
+      "date": "2011-03-14",
+      "title": "Promulgation de la loi LOPPSI 2",
+      "summary": "Le 14 mars 2011 est promulguée la loi LOPPSI 2, qui renforce l'arsenal juridique de la police contre la délinquance et alourdit les sanctions pénales. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2011_en_France"
+        }
+      ]
+    },
+    {
+      "id": "arrestation-dsk",
+      "date": "2011-05-14",
+      "title": "Arrestation de Dominique Strauss-Kahn à New York",
+      "summary": "Le 14 mai 2011, Dominique Strauss-Kahn, directeur général du FMI, est arrêté à New York, accusé d'agression sexuelle par Nafissatou Diallo. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2011_en_France"
+        }
+      ]
+    },
+    {
+      "id": "plan-rigueur-2011",
+      "date": "2011-08-24",
+      "title": "Premier plan de rigueur",
+      "summary": "Le 24 août 2011, le gouvernement Fillon présente un plan de rigueur de 11 milliards d'euros ; un second plan de 8 milliards est annoncé le 6 novembre. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2011_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2011_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2012",
+      "value": 65276983,
+      "unit": "habitants",
+      "previous": 64978721,
+      "change": 298262,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 1.7,
+      "change": 0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.2,
+      "unit": "%",
+      "previous": 9.3,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.4,
+      "unit": "%",
+      "previous": 2.0,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 88.7,
+      "unit": "% du PIB",
+      "previous": 86.3,
+      "change": 2.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -5.3,
+      "unit": "% du PIB",
+      "previous": -7.2,
+      "change": 1.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "arrestation-dsk",
+    "plan-rigueur-2011"
+  ]
+}

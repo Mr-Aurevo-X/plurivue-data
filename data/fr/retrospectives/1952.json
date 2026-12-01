@@ -1,0 +1,143 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1952,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1952",
+  "moments": [
+    {
+      "id": "massacre-moule-1952",
+      "date": "1952-02-14",
+      "title": "Fusillade du Moule en Guadeloupe",
+      "summary": "Le 14 février 1952, au Moule, en Guadeloupe, les CRS tirent sur des grévistes : 4 morts et 14 blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1952_en_France"
+        }
+      ]
+    },
+    {
+      "id": "emprunt-pinay",
+      "date": "1952-05-26",
+      "title": "Lancement de l'emprunt Pinay",
+      "summary": "À partir du 26 mai 1952, l'emprunt Pinay est lancé avec une garantie sur le cours de l'or ; ses intérêts de 3,5 % par an sont défiscalisés. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1952_en_France"
+        }
+      ]
+    },
+    {
+      "id": "echelle-mobile-salaires",
+      "date": "1952-07-08",
+      "title": "Loi instaurant l'échelle mobile des salaires",
+      "summary": "La loi instaurant l'échelle mobile des salaires, qui indexe les salaires sur l'inflation, est promulguée le 8 juillet 1952. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1952_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-ofpra",
+      "date": "1952-07-25",
+      "title": "Création de l'OFPRA",
+      "summary": "La loi du 25 juillet 1952 crée l'Office français de protection des réfugiés et apatrides (OFPRA). (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1952_en_France"
+        }
+      ]
+    },
+    {
+      "id": "affaire-dominici",
+      "date": "1952-08-05",
+      "title": "Assassinat de la famille Drummond : début de l'affaire Dominici",
+      "summary": "Le 5 août 1952, les époux Drummond et leur fille sont assassinés près de la ferme de la Grand'Terre, à Lurs : c'est le début de l'affaire Dominici. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1952_en_France"
+        }
+      ]
+    },
+    {
+      "id": "cite-radieuse",
+      "date": "1952-10-14",
+      "title": "Inauguration de la Cité radieuse de Le Corbusier à Marseille",
+      "summary": "Le 14 octobre 1952, la cité radieuse de l'architecte Le Corbusier est inaugurée à Marseille. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1952_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "faure-1952",
+      "date": "1952-01-20",
+      "kind": "government",
+      "title": "Premier gouvernement Edgar Faure",
+      "summary": "Le premier gouvernement Faure est investi le 20 janvier 1952 par 401 voix contre 101. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1952_en_France"
+        }
+      ]
+    },
+    {
+      "id": "pinay-1952",
+      "date": "1952-03-06",
+      "kind": "government",
+      "title": "Gouvernement Antoine Pinay",
+      "summary": "Investi le 6 mars 1952 avec une majorité de centre droit de 324 voix contre 206. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1952_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "emprunt-pinay",
+    "massacre-moule-1952",
+    "echelle-mobile-salaires"
+  ]
+}

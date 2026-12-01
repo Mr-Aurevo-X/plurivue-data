@@ -1,0 +1,111 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1977,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1977",
+  "moments": [
+    {
+      "id": "centre-pompidou",
+      "date": "1977-01-31",
+      "title": "Inauguration du Centre Georges-Pompidou",
+      "summary": "Le 31 janvier 1977, le Centre national d'art et de culture Georges-Pompidou est inauguré à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1977_en_France"
+        }
+      ]
+    },
+    {
+      "id": "municipales-1977",
+      "date": "1977-03-13",
+      "title": "La gauche majoritaire aux municipales",
+      "summary": "À l'issue des élections municipales des 13 et 20 mars 1977, la gauche devient majoritaire. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1977_en_France"
+        }
+      ]
+    },
+    {
+      "id": "chirac-maire-paris",
+      "date": "1977-03-25",
+      "title": "Jacques Chirac élu maire de Paris",
+      "summary": "Le 25 mars 1977, Jacques Chirac est élu maire de Paris, premier titulaire de la fonction depuis la Commune. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1977_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creys-malville",
+      "date": "1977-07-30",
+      "title": "Manifestation antinucléaire à Creys-Malville",
+      "summary": "Les 30 et 31 juillet 1977, une manifestation contre la construction du réacteur Superphénix à Creys-Malville fait un mort, Vital Michalon. (Information non recoupée : une seule source disponible.)",
+      "category": "energie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1977_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.6,
+      "unit": "%",
+      "previous": 4.3,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "barre-1977",
+      "date": "1977-03-29",
+      "kind": "government",
+      "title": "Deuxième gouvernement Raymond Barre",
+      "summary": "Raymond Barre forme son deuxième gouvernement le 29 mars 1977. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "centre-pompidou",
+    "municipales-1977",
+    "chirac-maire-paris"
+  ]
+}

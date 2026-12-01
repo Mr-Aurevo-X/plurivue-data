@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1942,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1942",
+  "moments": [
+    {
+      "id": "proces-riom",
+      "date": "1942-02-19",
+      "title": "Ouverture du procès de Riom",
+      "summary": "Le 19 février 1942 s'ouvre le procès de Riom : Léon Blum, Édouard Daladier, Paul Reynaud et le général Gamelin sont accusés d'être responsables de la défaite ; le procès est suspendu le 14 avril. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1942_en_France"
+        }
+      ]
+    },
+    {
+      "id": "etoile-jaune",
+      "date": "1942-05-29",
+      "title": "Ordonnance imposant l'étoile jaune en zone occupée",
+      "summary": "Par une ordonnance du 29 mai 1942, les autorités allemandes imposent aux Juifs de plus de six ans en zone occupée le port d'une étoile jaune, à partir du 7 juin. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1942_en_France"
+        }
+      ]
+    },
+    {
+      "id": "rafle-vel-d-hiv",
+      "date": "1942-07-16",
+      "title": "Rafle du Vél' d'Hiv à Paris",
+      "summary": "Les 16 et 17 juillet 1942, la police française arrête à Paris 12 884 Juifs, rassemblés au Vélodrome d'Hiver. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1942_en_France"
+        }
+      ]
+    },
+    {
+      "id": "invasion-zone-libre",
+      "date": "1942-11-11",
+      "title": "Les Allemands envahissent la zone libre",
+      "summary": "Le 11 novembre 1942, en réponse au débarquement anglo-américain en Afrique du Nord, les Allemands envahissent la « zone libre » et les Italiens débarquent en Corse. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1942_en_France"
+        }
+      ]
+    },
+    {
+      "id": "sabordage-toulon",
+      "date": "1942-11-27",
+      "title": "Sabordage de la flotte à Toulon",
+      "summary": "Le 27 novembre 1942, la flotte française se saborde en rade de Toulon devant l'avancée des troupes allemandes. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1942_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "laval-1942",
+      "date": "1942-04-18",
+      "kind": "government",
+      "title": "Pierre Laval chef du gouvernement de Vichy",
+      "summary": "Le 18 avril 1942, Pierre Laval remplace Darlan et prend le titre de chef du gouvernement, responsable devant le chef de l'État. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1942_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "rafle-vel-d-hiv",
+    "invasion-zone-libre",
+    "sabordage-toulon"
+  ]
+}

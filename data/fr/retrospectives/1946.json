@@ -1,0 +1,250 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1946,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1946",
+  "moments": [
+    {
+      "id": "demission-de-gaulle-1946",
+      "date": "1946-01-20",
+      "title": "Démission du général de Gaulle",
+      "summary": "Le 20 janvier 1946, le général de Gaulle démissionne de la présidence du Gouvernement provisoire en raison de son opposition au « régime des partis ». (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "departementalisation",
+      "date": "1946-03-19",
+      "title": "Loi de départementalisation des « vieilles colonies »",
+      "summary": "La loi du 19 mars 1946 donne à la Guadeloupe, à la Martinique, à la Guyane et à La Réunion le statut de département d'outre-mer. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-edf-gdf",
+      "date": "1946-04-08",
+      "title": "Nationalisation du gaz et de l'électricité : naissance d'EDF et GDF",
+      "summary": "Le 8 avril 1946, le gaz et l'électricité sont nationalisés ; deux établissements publics, Électricité de France et Gaz de France, sont créés. (Information non recoupée : une seule source disponible.)",
+      "category": "energie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-marthe-richard",
+      "date": "1946-04-13",
+      "title": "Loi Marthe Richard sur la fermeture des maisons de tolérance",
+      "summary": "La loi Marthe Richard du 13 avril 1946 ordonne la fermeture des maisons de tolérance et renforce la lutte contre le proxénétisme. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-mai-1946",
+      "date": "1946-05-05",
+      "title": "Rejet du premier projet de Constitution",
+      "summary": "Le 5 mai 1946, le premier projet de Constitution est rejeté par référendum par 53 % des électeurs. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "premier-festival-cannes",
+      "date": "1946-09-20",
+      "title": "Première édition du Festival de Cannes",
+      "summary": "La première édition du Festival international du film de Cannes se tient du 20 septembre au 5 octobre 1946. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-octobre-1946",
+      "date": "1946-10-13",
+      "title": "Adoption de la Constitution de la IVe République",
+      "summary": "Le 13 octobre 1946, la nouvelle Constitution est adoptée par référendum avec 53 % de oui et 31 % d'abstentions. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-departementalisation",
+      "title": "Loi du 19 mars 1946 de départementalisation",
+      "summary": "La Guadeloupe, la Martinique, la Guyane et La Réunion deviennent départements d'outre-mer. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1946-03-19",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-nationalisation-electricite-gaz",
+      "title": "Loi du 8 avril 1946 sur la nationalisation de l'électricité et du gaz",
+      "summary": "Crée Électricité de France et Gaz de France. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1946-04-08",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-marthe-richard",
+      "title": "Loi Marthe Richard du 13 avril 1946",
+      "summary": "Fermeture des maisons de tolérance et renforcement de la lutte contre le proxénétisme. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1946-04-13",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "gouin-1946",
+      "date": "1946-01-26",
+      "kind": "government",
+      "title": "Gouvernement Félix Gouin",
+      "summary": "Le 26 janvier 1946 commence le gouvernement tripartite de Félix Gouin, président du Gouvernement provisoire, jusqu'au 12 juin. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "constituante-juin-1946",
+      "date": "1946-06-02",
+      "kind": "election",
+      "title": "Élection de la seconde Assemblée constituante",
+      "summary": "Le MRP (169 députés) arrive en tête devant les communistes (153) et les socialistes (127).",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-1946.htm"
+        }
+      ]
+    },
+    {
+      "id": "bidault-1946",
+      "date": "1946-06-19",
+      "kind": "government",
+      "title": "Georges Bidault président du Gouvernement provisoire",
+      "summary": "La deuxième Assemblée constituante élit Georges Bidault le 19 juin 1946. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-novembre-1946",
+      "date": "1946-11-10",
+      "kind": "election",
+      "title": "Élections législatives du 10 novembre 1946",
+      "summary": "Le Parti communiste arrive en tête avec 28,8 % et 182 députés.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-novembre-1946.htm"
+        }
+      ]
+    },
+    {
+      "id": "blum-1946",
+      "date": "1946-12-16",
+      "kind": "government",
+      "title": "Troisième gouvernement Léon Blum",
+      "summary": "Léon Blum dirige à partir du 16 décembre 1946 un gouvernement socialiste, jusqu'au 16 janvier 1947.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1946_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1945-1958.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "referendum-octobre-1946",
+    "departementalisation",
+    "creation-edf-gdf"
+  ]
+}

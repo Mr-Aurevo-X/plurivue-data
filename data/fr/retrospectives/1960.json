@@ -1,0 +1,67 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1960,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1960",
+  "moments": [
+    {
+      "id": "nouveau-franc",
+      "date": "1960-01-01",
+      "title": "Entrée en vigueur du nouveau franc",
+      "summary": "Le 1er janvier 1960, le nouveau franc, égal à 100 anciens francs, entre en vigueur. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1960_en_France"
+        }
+      ]
+    },
+    {
+      "id": "manifestation-amiens-1960",
+      "date": "1960-02-11",
+      "title": "Manifestation d'agriculteurs à Amiens",
+      "summary": "Le 11 février 1960, une manifestation d'agriculteurs contre la politique agricole du gouvernement fait à Amiens un mort et 152 blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1960_en_France"
+        }
+      ]
+    },
+    {
+      "id": "gerboise-bleue",
+      "date": "1960-02-13",
+      "title": "Premier essai nucléaire français",
+      "summary": "Le 13 février 1960, la France fait exploser sa première bombe atomique, « Gerboise bleue », près de Reggane, dans le Sahara algérien. (Information non recoupée : une seule source disponible.)",
+      "category": "energie",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1960_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "nouveau-franc",
+    "gerboise-bleue"
+  ]
+}

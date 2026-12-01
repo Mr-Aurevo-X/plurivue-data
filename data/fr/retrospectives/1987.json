@@ -1,0 +1,80 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1987,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1987",
+  "moments": [
+    {
+      "id": "arrestation-action-directe",
+      "date": "1987-02-21",
+      "title": "Arrestation des dirigeants d'Action directe",
+      "summary": "Le 21 février 1987, les responsables d'Action directe sont arrêtés. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1987_en_France"
+        }
+      ]
+    },
+    {
+      "id": "condamnation-barbie",
+      "date": "1987-07-04",
+      "title": "Klaus Barbie condamné à la réclusion criminelle à perpétuité",
+      "summary": "Le 4 juillet 1987, Klaus Barbie, ancien chef de la Gestapo de Lyon, est condamné à la réclusion criminelle à perpétuité ; son procès s'était ouvert le 11 mai. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1987_en_France"
+        }
+      ]
+    },
+    {
+      "id": "crue-grand-bornand",
+      "date": "1987-07-14",
+      "title": "Crue meurtrière au Grand-Bornand",
+      "summary": "Le 14 juillet 1987, la crue du Borne au Grand-Bornand (Haute-Savoie) fait 21 morts et 2 disparus dans un camping. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1987_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.6,
+      "unit": "%",
+      "previous": 2.4,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "condamnation-barbie",
+    "crue-grand-bornand"
+  ]
+}

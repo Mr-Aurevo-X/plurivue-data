@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1988,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1988",
+  "moments": [
+    {
+      "id": "assaut-ouvea",
+      "date": "1988-05-05",
+      "title": "Assaut de la grotte d'Ouvéa",
+      "summary": "Le 5 mai 1988, des militaires et le GIGN donnent l'assaut à la grotte de Gossanah pour libérer les otages retenus par le FLNKS sur l'île d'Ouvéa, en Nouvelle-Calédonie. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        }
+      ]
+    },
+    {
+      "id": "reelection-mitterrand",
+      "date": "1988-05-08",
+      "title": "François Mitterrand réélu président",
+      "summary": "Le 8 mai 1988, François Mitterrand est réélu président de la République avec 54 % des voix contre 46 % à Jacques Chirac.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "accords-matignon-caledonie",
+      "date": "1988-06-26",
+      "title": "Accords de Matignon sur la Nouvelle-Calédonie",
+      "summary": "Le 26 juin 1988 sont conclus les accords de Matignon entre une délégation indépendantiste menée par Jean-Marie Tjibaou et une délégation anti-indépendantiste. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        }
+      ]
+    },
+    {
+      "id": "accident-gare-de-lyon",
+      "date": "1988-06-27",
+      "title": "Accident ferroviaire de la gare de Lyon",
+      "summary": "Le 27 juin 1988, un accident ferroviaire en gare de Lyon, à Paris, fait 56 morts et 55 blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-rmi",
+      "date": "1988-12-01",
+      "title": "Mise en place du revenu minimum d'insertion",
+      "summary": "Le 1er décembre 1988, le revenu minimum d'insertion est mis en place ; adopté définitivement le 30 novembre, il concerne 570 000 foyers. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 4.8,
+      "unit": "%",
+      "previous": 2.6,
+      "change": 2.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-1988",
+      "date": "1988-05-08",
+      "kind": "election",
+      "title": "Élection présidentielle de 1988",
+      "summary": "François Mitterrand est réélu avec 54 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "rocard-1988",
+      "date": "1988-05-10",
+      "kind": "government",
+      "title": "Premier gouvernement Michel Rocard",
+      "summary": "Michel Rocard est nommé Premier ministre le 10 mai 1988.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1988",
+      "date": "1988-06-05",
+      "kind": "election",
+      "title": "Élections législatives des 5 et 12 juin 1988",
+      "summary": "Le PS manque de quelques sièges la majorité absolue.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1988_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "reelection-mitterrand",
+    "accords-matignon-caledonie",
+    "creation-rmi"
+  ]
+}

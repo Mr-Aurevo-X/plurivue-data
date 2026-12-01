@@ -1,0 +1,141 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2008,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2008",
+  "moments": [
+    {
+      "id": "interdiction-fumer-lieux-publics",
+      "date": "2008-01-01",
+      "title": "Interdiction de fumer dans tous les lieux publics",
+      "summary": "Le 1er janvier 2008, l'interdiction de fumer entre en vigueur dans tous les lieux publics en France. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2008_en_France"
+        }
+      ]
+    },
+    {
+      "id": "municipales-2008",
+      "date": "2008-03-09",
+      "title": "Élections municipales : la majorité sanctionnée",
+      "summary": "Aux élections municipales des 9 et 16 mars 2008, l'UMP au pouvoir est sanctionnée et de nombreuses grandes villes passent à gauche. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2008_en_France"
+        }
+      ]
+    },
+    {
+      "id": "revision-constitutionnelle-2008",
+      "date": "2008-07-23",
+      "title": "Révision constitutionnelle de modernisation des institutions",
+      "summary": "La révision constitutionnelle du 23 juillet 2008 relative à la modernisation des institutions modifie de nombreux articles et instaure la question prioritaire de constitutionnalité (article 61-1). (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2008_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2009",
+      "value": 64350226,
+      "unit": "habitants",
+      "previous": 64007193,
+      "change": 343033,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 3.2,
+      "unit": "%",
+      "previous": 1.6,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.4,
+      "unit": "%",
+      "previous": 8.0,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.4,
+      "unit": "%",
+      "previous": 2.5,
+      "change": -2.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 69.8,
+      "unit": "% du PIB",
+      "previous": 65.5,
+      "change": 4.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.5,
+      "unit": "% du PIB",
+      "previous": -3.0,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "revision-constitutionnelle-2008",
+    "municipales-2008",
+    "interdiction-fumer-lieux-publics"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1995,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1995",
+  "moments": [
+    {
+      "id": "election-chirac",
+      "date": "1995-05-07",
+      "title": "Jacques Chirac élu président de la République",
+      "summary": "Le 7 mai 1995, Jacques Chirac est élu président de la République avec 52,8 % des voix contre Lionel Jospin.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1995_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "attentat-saint-michel",
+      "date": "1995-07-25",
+      "title": "Attentat à la station RER Saint-Michel",
+      "summary": "Le 25 juillet 1995, un attentat à la station RER Saint-Michel, à Paris, fait 8 morts et 92 blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1995_en_France"
+        }
+      ]
+    },
+    {
+      "id": "reprise-essais-nucleaires",
+      "date": "1995-09-05",
+      "title": "Reprise des essais nucléaires à Moruroa",
+      "summary": "Le 5 septembre 1995, la France reprend ses essais nucléaires à Moruroa ; six tirs sont effectués jusqu'au 27 janvier 1996. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1995_en_France"
+        }
+      ]
+    },
+    {
+      "id": "plan-juppe",
+      "date": "1995-11-15",
+      "title": "Annonce du plan Juppé sur la Sécurité sociale",
+      "summary": "Le 15 novembre 1995, Alain Juppé annonce un plan de réforme de la Sécurité sociale ; un mouvement social de grande ampleur commence dans les jours suivants. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1995_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1996",
+      "value": 59522297,
+      "unit": "habitants",
+      "previous": 59315139,
+      "change": 207158,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 2.4,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-1995",
+      "date": "1995-05-07",
+      "kind": "election",
+      "title": "Élection présidentielle de 1995",
+      "summary": "Jacques Chirac est élu avec 52,8 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1995_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-presidentielles.htm"
+        }
+      ]
+    },
+    {
+      "id": "juppe-1995",
+      "date": "1995-05-17",
+      "kind": "government",
+      "title": "Gouvernement Alain Juppé",
+      "summary": "Alain Juppé est nommé Premier ministre le 17 mai 1995. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1995_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "election-chirac",
+    "plan-juppe",
+    "attentat-saint-michel"
+  ]
+}

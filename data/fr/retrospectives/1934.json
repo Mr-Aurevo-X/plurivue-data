@@ -1,0 +1,140 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1934,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1934",
+  "moments": [
+    {
+      "id": "greve-taxis-1934",
+      "date": "1934-02-02",
+      "title": "Grève des taxis parisiens",
+      "summary": "À partir du 2 février 1934, les chauffeurs de taxi parisiens font grève pendant 32 jours ; les 25 000 chauffeurs obtiennent gain de cause. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1934_en_France"
+        }
+      ]
+    },
+    {
+      "id": "crise-6-fevrier-1934",
+      "date": "1934-02-06",
+      "title": "Crise du 6 février 1934",
+      "summary": "Le 6 février 1934, des manifestations organisées par les ligues d'extrême droite à Paris dégénèrent en émeutes. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1934_en_France"
+        }
+      ]
+    },
+    {
+      "id": "doumergue-1934",
+      "date": "1934-02-09",
+      "title": "Gaston Doumergue appelé à la présidence du Conseil",
+      "summary": "Le 9 février 1934, le président Albert Lebrun nomme l'ancien président de la République Gaston Doumergue président du Conseil ; il forme un gouvernement d'union nationale.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1934_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "greve-generale-1934",
+      "date": "1934-02-12",
+      "title": "Grève générale et manifestations antifascistes",
+      "summary": "Le 12 février 1934, à l'appel des syndicats et des partis de gauche, une grève générale et des manifestations unitaires contre le fascisme ont lieu. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1934_en_France"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-1934",
+      "date": "1934-07-29",
+      "title": "Antonin Magne remporte le Tour de France",
+      "summary": "Le 29 juillet 1934, Antonin Magne remporte le Tour de France. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1934_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "daladier-1934",
+      "date": "1934-01-30",
+      "kind": "government",
+      "title": "Deuxième gouvernement Édouard Daladier",
+      "summary": "Édouard Daladier redevient président du Conseil le 30 janvier 1934.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1934_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "doumergue-1934",
+      "date": "1934-02-09",
+      "kind": "government",
+      "title": "Gouvernement Gaston Doumergue",
+      "summary": "Gouvernement d'union nationale rassemblant les radicaux et la droite.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1934_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "crise-6-fevrier-1934",
+    "doumergue-1934",
+    "greve-generale-1934"
+  ]
+}

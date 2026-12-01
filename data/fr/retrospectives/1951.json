@@ -1,0 +1,132 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1951,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1951",
+  "moments": [
+    {
+      "id": "loi-deixonne",
+      "date": "1951-01-11",
+      "title": "Loi Deixonne sur l'enseignement des langues régionales",
+      "summary": "La loi Deixonne du 11 janvier 1951 porte sur l'enseignement des langues et dialectes locaux. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1951_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-apparentements",
+      "date": "1951-05-07",
+      "title": "Loi sur les apparentements",
+      "summary": "La loi du 7 mai 1951 sur les apparentements réforme le scrutin pour les élections législatives. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1951_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1951",
+      "date": "1951-06-17",
+      "title": "Élections législatives marquées par les apparentements",
+      "summary": "Aux élections législatives du 17 juin 1951, le Parti communiste arrive en tête (25,9 %), suivi du RPF (20,4 %).",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1951_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives-1951.htm"
+        }
+      ]
+    },
+    {
+      "id": "loi-marie-barange",
+      "date": "1951-09-21",
+      "title": "Loi Marie-Barangé",
+      "summary": "Les lois Marie et Barangé de septembre 1951 admettent les élèves des établissements privés au bénéfice des bourses de l'État et créent une allocation pour chaque enfant scolarisé en primaire, public ou privé. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1951_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "queuille-1951",
+      "date": "1951-03-13",
+      "kind": "government",
+      "title": "Troisième gouvernement Henri Queuille",
+      "summary": "Investi le 13 mars 1951, il tombe le 11 juillet. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1951_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1951",
+      "date": "1951-06-17",
+      "kind": "election",
+      "title": "Élections législatives du 17 juin 1951",
+      "summary": "Le PCF arrive en tête (25,9 %) devant le RPF (20,4 %).",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1951_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-1951.htm"
+        }
+      ]
+    },
+    {
+      "id": "pleven-1951",
+      "date": "1951-08-11",
+      "kind": "government",
+      "title": "Deuxième gouvernement René Pleven",
+      "summary": "Le deuxième gouvernement Pleven commence le 11 août 1951, jusqu'au 7 janvier 1952. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1951_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "legislatives-1951",
+    "loi-marie-barange"
+  ]
+}

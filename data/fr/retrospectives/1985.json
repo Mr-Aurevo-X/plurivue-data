@@ -1,0 +1,80 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1985,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1985",
+  "moments": [
+    {
+      "id": "rainbow-warrior",
+      "date": "1985-07-10",
+      "title": "Les services secrets français coulent le Rainbow Warrior",
+      "summary": "Le 10 juillet 1985, l'explosion du Rainbow Warrior dans le port d'Auckland, en Nouvelle-Zélande, par l'action des services secrets français tue le photographe Fernando Pereira. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1985_en_France"
+        }
+      ]
+    },
+    {
+      "id": "demission-hernu",
+      "date": "1985-09-20",
+      "title": "Démission de Charles Hernu",
+      "summary": "Le 20 septembre 1985, le ministre de la Défense Charles Hernu démissionne et l'amiral Pierre Lacoste est limogé dans l'affaire du Rainbow Warrior. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1985_en_France"
+        }
+      ]
+    },
+    {
+      "id": "restos-du-coeur",
+      "date": "1985-12-21",
+      "title": "Ouverture du premier Resto du Cœur",
+      "summary": "Le 21 décembre 1985, le premier « Resto du Cœur » est inauguré par Coluche. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1985_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 1.6,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "rainbow-warrior",
+    "restos-du-coeur"
+  ]
+}

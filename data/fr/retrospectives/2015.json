@@ -1,0 +1,205 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2015,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2015",
+  "moments": [
+    {
+      "id": "hyper-cacher",
+      "date": "2015-01-09",
+      "title": "Prise d'otages de l'Hyper Cacher de la porte de Vincennes",
+      "summary": "Le 9 janvier 2015, une prise d'otages au magasin Hyper Cacher de la porte de Vincennes, à Paris, fait quatre morts ; les frères Kouachi sont tués le même jour à Dammartin-en-Goële. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_en_France"
+        }
+      ]
+    },
+    {
+      "id": "crash-alpes-a320",
+      "date": "2015-03-24",
+      "title": "Crash d'un Airbus A320 dans les Alpes-de-Haute-Provence",
+      "summary": "Le 24 mars 2015, un Airbus A320 s'écrase entre Barcelonnette et Digne-les-Bains. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-renseignement",
+      "date": "2015-06-24",
+      "title": "Adoption de la loi sur le renseignement",
+      "summary": "Le 24 juin 2015, l'Assemblée nationale adopte définitivement le projet de loi relatif au renseignement. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-macron",
+      "date": "2015-07-11",
+      "title": "Adoption de la loi Macron par l'article 49-3",
+      "summary": "Le 11 juillet 2015, la loi pour la croissance, l'activité et l'égalité des chances économiques, dite loi Macron, est adoptée définitivement au moyen de l'article 49-3. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_en_France"
+        }
+      ]
+    },
+    {
+      "id": "accident-puisseguin",
+      "date": "2015-10-23",
+      "title": "Accident de la route de Puisseguin",
+      "summary": "Le 23 octobre 2015, un accident de la route à Puisseguin, en Gironde, fait 43 morts. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_en_France"
+        }
+      ]
+    },
+    {
+      "id": "prolongation-etat-urgence-2015",
+      "date": "2015-11-20",
+      "title": "Prolongation de l'état d'urgence pour trois mois",
+      "summary": "Le 20 novembre 2015, le Parlement vote la prolongation de l'état d'urgence pour trois mois. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_en_France"
+        }
+      ]
+    },
+    {
+      "id": "regionales-2015",
+      "date": "2015-12-06",
+      "title": "Élections régionales dans les nouvelles régions",
+      "summary": "Les élections régionales des 6 et 13 décembre 2015 ont lieu dans le cadre des nouvelles régions. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2015_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2016",
+      "value": 66638391,
+      "unit": "habitants",
+      "previous": 66458153,
+      "change": 180238,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.1,
+      "unit": "%",
+      "previous": 0.6,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 10.4,
+      "unit": "%",
+      "previous": 10.3,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.1,
+      "unit": "%",
+      "previous": 1.0,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 97.0,
+      "unit": "% du PIB",
+      "previous": 96.2,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.9,
+      "unit": "% du PIB",
+      "previous": -4.6,
+      "change": 0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "hyper-cacher",
+    "prolongation-etat-urgence-2015",
+    "accident-puisseguin"
+  ]
+}

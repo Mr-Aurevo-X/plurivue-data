@@ -1,0 +1,190 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1926,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1926",
+  "moments": [
+    {
+      "id": "etoile-nord-africaine",
+      "date": "1926-03-02",
+      "title": "Création de l'Étoile nord-africaine à Paris",
+      "summary": "Le 2 mars 1926, l'Étoile nord-africaine, association de travailleurs immigrés algériens, est créée à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-afnor",
+      "date": "1926-06-22",
+      "title": "Création de l'Association française de normalisation (AFNOR)",
+      "summary": "Le 22 juin 1926, l'Association française de normalisation (AFNOR) est créée. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        }
+      ]
+    },
+    {
+      "id": "grande-mosquee-paris",
+      "date": "1926-07-15",
+      "title": "Inauguration de la Grande Mosquée de Paris",
+      "summary": "La Grande Mosquée de Paris est inaugurée le 15 juillet 1926. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        }
+      ]
+    },
+    {
+      "id": "retour-poincare",
+      "date": "1926-07-23",
+      "title": "Raymond Poincaré rappelé à la présidence du Conseil",
+      "summary": "Le 23 juillet 1926, en pleine crise financière, Raymond Poincaré est rappelé à la présidence du Conseil et prend lui-même le portefeuille des Finances.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "caisse-amortissement",
+      "date": "1926-08-07",
+      "title": "Loi créant la Caisse autonome d'amortissement de la dette publique",
+      "summary": "La loi du 7 août 1926 crée la « Caisse autonome de gestion des bons de la défense nationale et d'amortissement de la dette publique », à laquelle sont affectés les bénéfices du monopole des tabacs et des allumettes. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        }
+      ]
+    },
+    {
+      "id": "condamnation-action-francaise",
+      "date": "1926-12-20",
+      "title": "Le pape Pie XI condamne la doctrine de l'Action française",
+      "summary": "Le 20 décembre 1926, dans une allocution consistoriale, le pape Pie XI condamne la doctrine de l'Action française. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-caisse-amortissement",
+      "title": "Loi créant la Caisse autonome d'amortissement",
+      "summary": "Crée la Caisse autonome de gestion des bons de la défense nationale et d'amortissement de la dette publique, financée notamment par le monopole des tabacs et des allumettes. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1926-08-07",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "briand-1926-mars",
+      "date": "1926-03-09",
+      "kind": "government",
+      "title": "Nouveau gouvernement Aristide Briand",
+      "summary": "Aristide Briand forme le 9 mars 1926 un gouvernement plus au centre, le ministère des Finances revenant au radical Raoul Péret.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "herriot-1926",
+      "date": "1926-07-19",
+      "kind": "government",
+      "title": "Gouvernement Édouard Herriot",
+      "summary": "Édouard Herriot devient président du Conseil le 19 juillet 1926 ; il est renversé dès le 21 juillet.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "poincare-1926",
+      "date": "1926-07-23",
+      "kind": "government",
+      "title": "Gouvernement Raymond Poincaré",
+      "summary": "Raymond Poincaré forme le 23 juillet 1926 un gouvernement dans lequel il détient aussi les Finances.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1926_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "retour-poincare",
+    "caisse-amortissement"
+  ]
+}

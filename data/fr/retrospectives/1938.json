@@ -1,0 +1,161 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1938,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1938",
+  "moments": [
+    {
+      "id": "sncf-naissance",
+      "date": "1938-01-01",
+      "title": "Naissance de la SNCF",
+      "summary": "Le 1er janvier 1938, la SNCF naît du regroupement des six grandes compagnies ferroviaires françaises. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        }
+      ]
+    },
+    {
+      "id": "capacite-femme-mariee",
+      "date": "1938-02-18",
+      "title": "Loi sur la capacité juridique de la femme mariée",
+      "summary": "La loi du 18 février 1938 permet aux femmes mariées d'ester en justice, de passer un contrat, d'avoir une carte d'identité ou un passeport, d'ouvrir un compte bancaire et de s'inscrire à l'université sans l'autorisation de leur mari. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        }
+      ]
+    },
+    {
+      "id": "musee-de-l-homme",
+      "date": "1938-06-20",
+      "title": "Inauguration du Musée de l'Homme",
+      "summary": "Le 20 juin 1938, le Musée de l'Homme est inauguré au palais de Chaillot, à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        }
+      ]
+    },
+    {
+      "id": "decrets-lois-reynaud-1938",
+      "date": "1938-11-12",
+      "title": "Décrets-lois aménageant la semaine de 40 heures",
+      "summary": "Le 12 novembre 1938, trois décrets-lois aménagent la loi sur la semaine de 40 heures et assouplissent le régime des heures supplémentaires. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        }
+      ]
+    },
+    {
+      "id": "greve-30-novembre-1938",
+      "date": "1938-11-30",
+      "title": "Échec de la grève générale du 30 novembre",
+      "summary": "Le 30 novembre 1938, la CGT appelle à la grève générale contre l'assouplissement de la législation sociale ; le gouvernement met la tentative en échec. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-femme-mariee",
+      "title": "Loi du 18 février 1938 sur la capacité de la femme mariée",
+      "summary": "Permet notamment aux femmes mariées d'ester en justice, de passer un contrat et d'ouvrir un compte bancaire sans l'autorisation de leur mari. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1938-02-18",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "chautemps-1938",
+      "date": "1938-01-18",
+      "kind": "government",
+      "title": "Gouvernement Camille Chautemps sans la SFIO",
+      "summary": "Camille Chautemps forme le 18 janvier 1938 un gouvernement sans la SFIO.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "blum-1938",
+      "date": "1938-03-13",
+      "kind": "government",
+      "title": "Second gouvernement Léon Blum",
+      "summary": "Léon Blum forme le 13 mars 1938 un nouveau gouvernement de Front populaire, jusqu'au 8 avril. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        }
+      ]
+    },
+    {
+      "id": "daladier-1938",
+      "date": "1938-04-10",
+      "kind": "government",
+      "title": "Gouvernement Édouard Daladier",
+      "summary": "Édouard Daladier forme le 10 avril 1938 un gouvernement sans la SFIO.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1938_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "capacite-femme-mariee",
+    "sncf-naissance"
+  ]
+}

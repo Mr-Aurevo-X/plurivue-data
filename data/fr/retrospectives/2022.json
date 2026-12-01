@@ -1,0 +1,212 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2022,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2022",
+  "moments": [
+    {
+      "id": "presidentielle-2022-t1",
+      "date": "2022-04-10",
+      "title": "Emmanuel Macron et Marine Le Pen à nouveau qualifiés",
+      "summary": "Le 10 avril 2022, au premier tour de l'élection présidentielle, Emmanuel Macron et Marine Le Pen arrivent en tête et sont qualifiés pour le second tour. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2022_en_France"
+        }
+      ]
+    },
+    {
+      "id": "reelection-macron",
+      "date": "2022-04-24",
+      "title": "Emmanuel Macron réélu président de la République",
+      "summary": "Le 24 avril 2022, Emmanuel Macron est réélu président de la République. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2022",
+      "date": "2022-06-19",
+      "title": "Majorité relative pour la coalition présidentielle",
+      "summary": "Au second tour des élections législatives, le 19 juin 2022, la coalition présidentielle n'obtient qu'une majorité relative ; le Rassemblement national obtient 89 députés.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2022_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "incendie-vaulx-en-velin",
+      "date": "2022-12-16",
+      "title": "Incendie meurtrier à Vaulx-en-Velin",
+      "summary": "Le 16 décembre 2022, un incendie à Vaulx-en-Velin, dans la métropole de Lyon, fait dix morts. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2022_en_France"
+        }
+      ]
+    },
+    {
+      "id": "fusillade-rue-enghien",
+      "date": "2022-12-23",
+      "title": "Fusillade dans le quartier kurde de Paris",
+      "summary": "Le 23 décembre 2022, une fusillade dans le quartier kurde de Paris fait trois morts. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2022_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2023",
+      "value": 68436003,
+      "unit": "habitants",
+      "previous": 68091703,
+      "change": 344300,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 5.9,
+      "unit": "%",
+      "previous": 2.1,
+      "change": 3.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.3,
+      "unit": "%",
+      "previous": 7.9,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 6.9,
+      "change": -4.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 111.4,
+      "unit": "% du PIB",
+      "previous": 112.8,
+      "change": -1.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.7,
+      "unit": "% du PIB",
+      "previous": -6.6,
+      "change": 1.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "borne-2022",
+      "date": "2022-05-16",
+      "kind": "government",
+      "title": "Gouvernement Élisabeth Borne",
+      "summary": "Le 16 mai 2022, Élisabeth Borne est nommée Première ministre après la démission du gouvernement Castex ; son gouvernement est formé le 20 mai. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2022_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2022_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2022",
+      "date": "2022-06-12",
+      "kind": "election",
+      "title": "Élections législatives des 12 et 19 juin 2022",
+      "summary": "Majorité relative pour la coalition présidentielle ; 89 députés RN.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2022_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "reelection-macron",
+    "legislatives-2022"
+  ]
+}

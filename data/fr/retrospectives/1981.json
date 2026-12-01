@@ -1,0 +1,204 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1981,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1981",
+  "moments": [
+    {
+      "id": "election-mitterrand",
+      "date": "1981-05-10",
+      "title": "François Mitterrand élu président de la République",
+      "summary": "Le 10 mai 1981, François Mitterrand est élu président de la République avec 52,20 % des voix ; c'est la première alternance de la Ve République.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1981",
+      "date": "1981-06-14",
+      "title": "« Vague rose » aux législatives",
+      "summary": "Aux élections législatives des 14 et 21 juin 1981, la gauche obtient 334 députés ; le PS dispose seul de la majorité absolue avec 285 députés.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "ministres-communistes-1981",
+      "date": "1981-06-23",
+      "title": "Quatre ministres communistes entrent au gouvernement",
+      "summary": "Le 23 juin 1981, le gouvernement Mauroy compte quatre ministres issus du PCF. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        }
+      ]
+    },
+    {
+      "id": "abolition-peine-de-mort",
+      "date": "1981-09-18",
+      "title": "L'Assemblée vote l'abolition de la peine de mort",
+      "summary": "Le 18 septembre 1981, l'Assemblée nationale vote l'abolition de la peine de mort par 369 voix contre 113, sur un projet défendu par Robert Badinter. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        }
+      ]
+    },
+    {
+      "id": "inauguration-tgv",
+      "date": "1981-09-22",
+      "title": "Inauguration du TGV Paris-Lyon",
+      "summary": "Le 22 septembre 1981, François Mitterrand inaugure le TGV Paris-Lyon. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-radios-libres",
+      "date": "1981-11-09",
+      "title": "Loi autorisant les radios locales privées",
+      "summary": "La loi Fillioud du 9 novembre 1981 autorise les radios locales privées à émettre. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.2,
+      "unit": "%",
+      "previous": 1.7,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-1981",
+      "date": "1981-05-10",
+      "kind": "election",
+      "title": "Élection présidentielle de 1981",
+      "summary": "François Mitterrand est élu avec 52,20 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "mauroy-1981",
+      "date": "1981-05-21",
+      "kind": "government",
+      "title": "Premier gouvernement Pierre Mauroy",
+      "summary": "Pierre Mauroy est nommé Premier ministre le 21 mai 1981. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1981",
+      "date": "1981-06-14",
+      "kind": "election",
+      "title": "Élections législatives des 14 et 21 juin 1981",
+      "summary": "La gauche obtient 334 députés, dont 285 pour le PS.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "mauroy-1981-ii",
+      "date": "1981-06-22",
+      "kind": "government",
+      "title": "Deuxième gouvernement Pierre Mauroy",
+      "summary": "Le deuxième gouvernement Mauroy comprend quatre ministres communistes.",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1981_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "election-mitterrand",
+    "abolition-peine-de-mort",
+    "legislatives-1981"
+  ]
+}

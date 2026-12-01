@@ -1,0 +1,168 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2013,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2013",
+  "moments": [
+    {
+      "id": "aveux-cahuzac",
+      "date": "2013-04-02",
+      "title": "Jérôme Cahuzac reconnaît son compte en Suisse",
+      "summary": "Le 2 avril 2013, l'ancien ministre du Budget Jérôme Cahuzac reconnaît devant les juges posséder un compte bancaire non déclaré en Suisse, ouvrant une crise politique. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2013_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-alsace",
+      "date": "2013-04-07",
+      "title": "Échec du référendum sur la collectivité d'Alsace",
+      "summary": "Le 7 avril 2013, le projet de collectivité territoriale d'Alsace échoue au référendum : les deux départements alsaciens ne fusionnent pas. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2013_en_France"
+        }
+      ]
+    },
+    {
+      "id": "mariage-pour-tous",
+      "date": "2013-04-23",
+      "title": "Adoption du mariage pour les couples de même sexe",
+      "summary": "Le 23 avril 2013, l'Assemblée nationale adopte définitivement la loi ouvrant le mariage aux couples homosexuels par 331 voix contre 225 ; le premier mariage est célébré à Montpellier le 29 mai. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2013_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2013_en_France"
+        }
+      ]
+    },
+    {
+      "id": "accident-bretigny",
+      "date": "2013-07-12",
+      "title": "Accident ferroviaire de Brétigny-sur-Orge",
+      "summary": "Le 12 juillet 2013, un accident ferroviaire à Brétigny-sur-Orge fait six morts. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2013_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-mariage-pour-tous",
+      "title": "Loi ouvrant le mariage aux couples de même sexe",
+      "summary": "Adoptée définitivement par l'Assemblée nationale le 23 avril 2013 par 331 voix contre 225 ; validée par le Conseil constitutionnel le 17 mai. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "2013-04-23",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2013_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2013_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.0,
+      "unit": "%",
+      "previous": 2.2,
+      "change": -1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 10.3,
+      "unit": "%",
+      "previous": 9.8,
+      "change": 0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.8,
+      "unit": "%",
+      "previous": 0.2,
+      "change": 0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 94.6,
+      "unit": "% du PIB",
+      "previous": 91.7,
+      "change": 2.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.9,
+      "unit": "% du PIB",
+      "previous": -5.2,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "mariage-pour-tous",
+    "aveux-cahuzac",
+    "accident-bretigny"
+  ]
+}

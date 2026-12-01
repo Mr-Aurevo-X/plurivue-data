@@ -1,0 +1,80 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1980,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1980",
+  "moments": [
+    {
+      "id": "visite-jean-paul-ii-1980",
+      "date": "1980-05-30",
+      "title": "Visite du pape Jean-Paul II à Paris et Lisieux",
+      "summary": "Du 30 mai au 2 juin 1980, le pape Jean-Paul II visite Paris et Lisieux. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1980_en_France"
+        }
+      ]
+    },
+    {
+      "id": "securite-et-liberte",
+      "date": "1980-06-21",
+      "title": "Adoption du projet de loi « Sécurité et liberté » à l'Assemblée",
+      "summary": "Le 21 juin 1980, le projet de loi « Sécurité et liberté » d'Alain Peyrefitte est adopté à l'Assemblée par 265 voix contre 205. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1980_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-copernic",
+      "date": "1980-10-03",
+      "title": "Attentat contre la synagogue de la rue Copernic",
+      "summary": "Le 3 octobre 1980, un attentat antisémite contre la synagogue de la rue Copernic à Paris fait quatre morts et quarante-six blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1980_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.7,
+      "unit": "%",
+      "previous": 3.7,
+      "change": -2.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "attentat-copernic",
+    "securite-et-liberte"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1933,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1933",
+  "moments": [
+    {
+      "id": "creation-cnr",
+      "date": "1933-05-27",
+      "title": "Création de la Compagnie nationale du Rhône",
+      "summary": "Le 27 mai 1933, la Compagnie nationale du Rhône est créée ; elle obtiendra le 14 juin 1934 la concession de l'aménagement du fleuve. (Information non recoupée : une seule source disponible.)",
+      "category": "energie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1933_en_France"
+        }
+      ]
+    },
+    {
+      "id": "inauguration-air-france",
+      "date": "1933-10-07",
+      "title": "Inauguration de la compagnie Air France",
+      "summary": "Le 7 octobre 1933, la nouvelle compagnie Air France est inaugurée à l'aéroport du Bourget. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1933_en_France"
+        }
+      ]
+    },
+    {
+      "id": "catastrophe-lagny",
+      "date": "1933-12-23",
+      "title": "Catastrophe ferroviaire de Lagny-Pomponne",
+      "summary": "Le 23 décembre 1933, à Lagny-Pomponne (Seine-et-Marne), le train Paris-Strasbourg percute par l'arrière le Paris-Nancy : 214 morts et 300 blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1933_en_France"
+        }
+      ]
+    },
+    {
+      "id": "affaire-stavisky",
+      "date": "1933-12-29",
+      "title": "Révélation de l'affaire Stavisky",
+      "summary": "Le 29 décembre 1933, l'affaire Stavisky est révélée. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1933_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "daladier-1933",
+      "date": "1933-01-31",
+      "kind": "government",
+      "title": "Premier gouvernement Édouard Daladier",
+      "summary": "Édouard Daladier devient président du Conseil le 31 janvier 1933, jusqu'au 24 octobre.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1933_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "sarraut-1933",
+      "date": "1933-10-26",
+      "kind": "government",
+      "title": "Gouvernement Albert Sarraut",
+      "summary": "Albert Sarraut devient président du Conseil le 26 octobre 1933 ; il tombe le 23 novembre.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1933_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "chautemps-1933",
+      "date": "1933-11-26",
+      "kind": "government",
+      "title": "Deuxième gouvernement Camille Chautemps",
+      "summary": "Camille Chautemps forme le 26 novembre 1933 son deuxième gouvernement. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1933_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "catastrophe-lagny",
+    "affaire-stavisky",
+    "inauguration-air-france"
+  ]
+}

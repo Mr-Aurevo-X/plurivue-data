@@ -1,0 +1,251 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2017,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2017",
+  "moments": [
+    {
+      "id": "presidentielle-2017-t1",
+      "date": "2017-04-23",
+      "title": "Emmanuel Macron et Marine Le Pen qualifiés pour le second tour",
+      "summary": "Le 23 avril 2017, au premier tour de l'élection présidentielle, Emmanuel Macron et Marine Le Pen arrivent en tête. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        }
+      ]
+    },
+    {
+      "id": "election-macron",
+      "date": "2017-05-07",
+      "title": "Emmanuel Macron élu président de la République",
+      "summary": "Le 7 mai 2017, Emmanuel Macron est élu président de la République au second tour face à Marine Le Pen.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2017",
+      "date": "2017-06-18",
+      "title": "La République en marche remporte les législatives",
+      "summary": "Les élections législatives des 11 et 18 juin 2017 sont remportées par La République en marche et ses alliés.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "lgv-bretagne-sea",
+      "date": "2017-07-02",
+      "title": "Mise en service des LGV Bretagne-Pays de la Loire et Sud Europe Atlantique",
+      "summary": "Le 2 juillet 2017, les lignes à grande vitesse Bretagne-Pays de la Loire et Sud Europe Atlantique sont mises en service. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        }
+      ]
+    },
+    {
+      "id": "ordonnances-travail",
+      "date": "2017-08-02",
+      "title": "Le Parlement autorise la réforme du code du travail par ordonnances",
+      "summary": "Le 2 août 2017, le Parlement adopte le projet de loi autorisant le gouvernement à réformer le code du travail par ordonnances. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-securite-interieure-2017",
+      "date": "2017-10-30",
+      "title": "Promulgation de la loi sur la sécurité intérieure et la lutte contre le terrorisme",
+      "summary": "Le 30 octobre 2017 est promulguée la loi renforçant la sécurité intérieure et la lutte contre le terrorisme. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2018",
+      "value": 67026224,
+      "unit": "habitants",
+      "previous": 66809816,
+      "change": 216408,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.2,
+      "unit": "%",
+      "previous": 0.3,
+      "change": 0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.4,
+      "unit": "%",
+      "previous": 10.1,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 0.9,
+      "change": 1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 98.8,
+      "unit": "% du PIB",
+      "previous": 98.1,
+      "change": 0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.4,
+      "unit": "% du PIB",
+      "previous": -3.8,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-2017",
+      "date": "2017-05-07",
+      "kind": "election",
+      "title": "Élection présidentielle des 23 avril et 7 mai 2017",
+      "summary": "Emmanuel Macron est élu face à Marine Le Pen.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "philippe-2017",
+      "date": "2017-05-15",
+      "kind": "government",
+      "title": "Gouvernement Édouard Philippe",
+      "summary": "Le 15 mai 2017, Édouard Philippe est nommé Premier ministre ; son premier gouvernement est formé le 17 mai. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2017",
+      "date": "2017-06-11",
+      "kind": "election",
+      "title": "Élections législatives des 11 et 18 juin 2017",
+      "summary": "Victoire de La République en marche et de ses alliés.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2017_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "election-macron",
+    "legislatives-2017",
+    "ordonnances-travail"
+  ]
+}

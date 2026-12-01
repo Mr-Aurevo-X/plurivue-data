@@ -1,0 +1,113 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1950,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1950",
+  "moments": [
+    {
+      "id": "creation-smig",
+      "date": "1950-02-11",
+      "title": "Création du SMIG",
+      "summary": "Le 11 février 1950, le salaire minimum interprofessionnel garanti (SMIG) est créé. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1950_en_France"
+        }
+      ]
+    },
+    {
+      "id": "club-med",
+      "date": "1950-04-27",
+      "title": "Création du Club Méditerranée",
+      "summary": "Le 27 avril 1950, le Club Méditerranée est créé sous l'impulsion de Gérard Blitz. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1950_en_France"
+        }
+      ]
+    },
+    {
+      "id": "fete-des-meres",
+      "date": "1950-05-24",
+      "title": "Une loi fixe la fête des Mères",
+      "summary": "Une loi du 24 mai 1950 fixe la fête des Mères au dernier dimanche de mai. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1950_en_France"
+        }
+      ]
+    },
+    {
+      "id": "arret-dehaene",
+      "date": "1950-07-07",
+      "title": "Arrêt Dehaene du Conseil d'État sur la grève des fonctionnaires",
+      "summary": "Le 7 juillet 1950, par l'arrêt Dehaene, le Conseil d'État se prononce sur le droit de grève exercé par des fonctionnaires. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1950_en_France"
+        }
+      ]
+    },
+    {
+      "id": "service-18-mois",
+      "date": "1950-11-30",
+      "title": "Le service militaire porté à 18 mois",
+      "summary": "La loi du 30 novembre 1950 fixe à 18 mois la durée du service militaire. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1950_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "pleven-1950",
+      "date": "1950-07-13",
+      "kind": "government",
+      "title": "Premier gouvernement René Pleven",
+      "summary": "Le premier gouvernement Pleven est investi le 13 juillet 1950 par 329 voix contre 224. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1950_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "creation-smig",
+    "service-18-mois"
+  ]
+}

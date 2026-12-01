@@ -1,0 +1,154 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1996,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1996",
+  "moments": [
+    {
+      "id": "mort-mitterrand",
+      "date": "1996-01-08",
+      "title": "Mort de François Mitterrand",
+      "summary": "Le 8 janvier 1996, l'ancien président de la République François Mitterrand meurt. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1996_en_France"
+        }
+      ]
+    },
+    {
+      "id": "dernier-essai-nucleaire",
+      "date": "1996-01-27",
+      "title": "Dernier essai nucléaire français à Fangataufa",
+      "summary": "Le 27 janvier 1996 a lieu le dernier essai nucléaire souterrain français, sur l'atoll de Fangataufa ; Jacques Chirac annonce le 29 janvier l'arrêt des essais. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1996_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1996_en_France"
+        }
+      ]
+    },
+    {
+      "id": "fin-service-militaire-annonce",
+      "date": "1996-02-22",
+      "title": "Annonce de la suspension du service militaire",
+      "summary": "Le 22 février 1996, Jacques Chirac annonce la suspension du service militaire dans un délai de six ans. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1996_en_France"
+        }
+      ]
+    },
+    {
+      "id": "evacuation-saint-bernard",
+      "date": "1996-08-23",
+      "title": "Évacuation de l'église Saint-Bernard",
+      "summary": "Le 23 août 1996, la police évacue l'église Saint-Bernard, à Paris, occupée par des étrangers africains en situation irrégulière. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1996_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-port-royal",
+      "date": "1996-12-03",
+      "title": "Attentat à la station RER Port-Royal",
+      "summary": "Le 3 décembre 1996, un attentat à la station RER Port-Royal, à Paris, fait quatre morts et 170 blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1996_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1997",
+      "value": 59726386,
+      "unit": "habitants",
+      "previous": 59522297,
+      "change": 204089,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.4,
+      "unit": "%",
+      "previous": 2.3,
+      "change": -0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 60.6,
+      "unit": "% du PIB",
+      "previous": 57.8,
+      "change": 2.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.9,
+      "unit": "% du PIB",
+      "previous": -5.1,
+      "change": 1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "mort-mitterrand",
+    "fin-service-militaire-annonce",
+    "attentat-port-royal"
+  ]
+}

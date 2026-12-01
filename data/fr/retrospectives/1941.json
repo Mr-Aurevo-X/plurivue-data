@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1941,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1941",
+  "moments": [
+    {
+      "id": "rafle-billet-vert",
+      "date": "1941-05-14",
+      "title": "Première rafle de Juifs étrangers à Paris",
+      "summary": "Le 14 mai 1941, la préfecture de police organise à Paris la première rafle de Juifs étrangers. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1941_en_France"
+        }
+      ]
+    },
+    {
+      "id": "second-statut-juifs",
+      "date": "1941-06-02",
+      "title": "Second statut des Juifs",
+      "summary": "Le 2 juin 1941, un nouveau « statut spécial pour les Juifs » leur interdit de nouvelles professions et limite leur accès à l'université et aux professions libérales. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1941_en_France"
+        }
+      ]
+    },
+    {
+      "id": "rafle-11e-arrondissement",
+      "date": "1941-08-20",
+      "title": "Rafle du 11e arrondissement de Paris",
+      "summary": "Le 20 août 1941, une rafle a lieu dans le 11e arrondissement de Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1941_en_France"
+        }
+      ]
+    },
+    {
+      "id": "charte-du-travail",
+      "date": "1941-10-04",
+      "title": "Promulgation de la Charte du travail",
+      "summary": "Le 4 octobre 1941, la Charte du travail introduit une organisation corporatiste : la grève et le lock-out sont interdits et des syndicats uniques et obligatoires sont institués. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1941_en_France"
+        }
+      ]
+    },
+    {
+      "id": "otages-chateaubriant",
+      "date": "1941-10-22",
+      "title": "Exécution des otages de Châteaubriant",
+      "summary": "Le 22 octobre 1941, des otages sont exécutés à Châteaubriant. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1941_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "darlan-1941",
+      "date": "1941-02-10",
+      "kind": "government",
+      "title": "Gouvernement Darlan",
+      "summary": "Le 10 février 1941, l'amiral François Darlan devient vice-président du Conseil et détient les Affaires étrangères, l'Intérieur, la Marine et l'Information, jusqu'au 18 avril 1942. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1941_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "rafle-billet-vert",
+    "otages-chateaubriant",
+    "charte-du-travail"
+  ]
+}

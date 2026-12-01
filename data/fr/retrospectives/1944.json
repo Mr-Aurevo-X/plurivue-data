@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1944,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1944",
+  "moments": [
+    {
+      "id": "programme-cnr",
+      "date": "1944-03-15",
+      "title": "Adoption du programme du Conseil national de la Résistance",
+      "summary": "Le 15 mars 1944, le Conseil national de la Résistance adopte son programme. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    },
+    {
+      "id": "droit-de-vote-femmes",
+      "date": "1944-04-21",
+      "title": "Le droit de vote est accordé aux femmes",
+      "summary": "Le 21 avril 1944, l'ordonnance du Comité français de la Libération nationale sur l'organisation des pouvoirs publics à la Libération accorde le droit de vote aux femmes. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    },
+    {
+      "id": "gprf",
+      "date": "1944-06-03",
+      "title": "Proclamation du Gouvernement provisoire de la République française",
+      "summary": "Le 3 juin 1944, à Alger, le Comité français de la Libération nationale se proclame Gouvernement provisoire de la République française, dirigé par Charles de Gaulle. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    },
+    {
+      "id": "massacre-tulle",
+      "date": "1944-06-09",
+      "title": "Massacre de Tulle",
+      "summary": "Le 9 juin 1944, 99 hommes sont pendus à Tulle par des unités de la 2e division SS Das Reich. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    },
+    {
+      "id": "massacre-oradour",
+      "date": "1944-06-10",
+      "title": "Massacre d'Oradour-sur-Glane",
+      "summary": "Le 10 juin 1944, des soldats de la 2e division SS Das Reich massacrent 642 habitants d'Oradour-sur-Glane, enfermés dans des granges et dans l'église. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    },
+    {
+      "id": "debarquement-provence",
+      "date": "1944-08-15",
+      "title": "Débarquement en Provence",
+      "summary": "Le 15 août 1944, les forces franco-américaines débarquent en Provence. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    },
+    {
+      "id": "liberation-strasbourg",
+      "date": "1944-11-23",
+      "title": "Leclerc libère Strasbourg",
+      "summary": "Le 23 novembre 1944, le général Leclerc et la 2e division blindée libèrent Strasbourg. (Information non recoupée : une seule source disponible.)",
+      "category": "conflits",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    },
+    {
+      "id": "premier-numero-le-monde",
+      "date": "1944-12-18",
+      "title": "Premier numéro du journal Le Monde",
+      "summary": "Le 18 décembre 1944 paraît le premier numéro, post-daté, du journal Le Monde. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "de-gaulle-1944",
+      "date": "1944-09-09",
+      "kind": "government",
+      "title": "Premier gouvernement Charles de Gaulle",
+      "summary": "Le 9 septembre 1944, Charles de Gaulle forme le premier gouvernement de la Libération. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1944_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "droit-de-vote-femmes",
+    "massacre-oradour",
+    "programme-cnr"
+  ]
+}

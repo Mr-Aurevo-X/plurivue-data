@@ -1,0 +1,85 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1972,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1972",
+  "moments": [
+    {
+      "id": "referendum-1972",
+      "date": "1972-04-23",
+      "title": "Référendum sur l'élargissement des Communautés européennes",
+      "summary": "Le 23 avril 1972, les électeurs approuvent par référendum l'élargissement des Communautés européennes au Royaume-Uni, à l'Irlande, au Danemark et à la Norvège, avec 67,7 % de oui et 40 % d'abstentions. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1972_en_France"
+        }
+      ]
+    },
+    {
+      "id": "programme-commun",
+      "date": "1972-06-27",
+      "title": "Signature du programme commun de gouvernement",
+      "summary": "Le 27 juin 1972, le PS, le PCF et le MRG signent un programme commun de gouvernement. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1972_en_France"
+        }
+      ]
+    },
+    {
+      "id": "fondation-front-national",
+      "date": "1972-10-05",
+      "title": "Fondation du Front national",
+      "summary": "Le 5 octobre 1972, Jean-Marie Le Pen fonde le Front national, issu de formations d'extrême droite. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1972_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "messmer-1972",
+      "date": "1972-07-05",
+      "kind": "government",
+      "title": "Gouvernement Pierre Messmer",
+      "summary": "Le 5 juillet 1972, Jacques Chaban-Delmas démissionne et est remplacé par Pierre Messmer.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1972_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "programme-commun",
+    "referendum-1972"
+  ]
+}

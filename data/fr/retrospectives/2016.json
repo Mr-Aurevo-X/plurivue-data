@@ -1,0 +1,180 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2016,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2016",
+  "moments": [
+    {
+      "id": "manifestations-loi-travail",
+      "date": "2016-03-09",
+      "title": "Début des manifestations contre la loi Travail",
+      "summary": "Le 9 mars 2016 débutent les manifestations contre la loi Travail ; celle-ci est définitivement adoptée le 21 juillet au moyen de l'article 49-3. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2016_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2016_en_France"
+        }
+      ]
+    },
+    {
+      "id": "consultation-notre-dame-des-landes",
+      "date": "2016-06-26",
+      "title": "Consultation sur l'aéroport de Notre-Dame-des-Landes",
+      "summary": "Le 26 juin 2016, en Loire-Atlantique, le projet de transfert de l'aéroport de Nantes-Atlantique à Notre-Dame-des-Landes est approuvé par 55 % des voix lors d'une consultation. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2016_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-nice",
+      "date": "2016-07-14",
+      "title": "Attentat de la promenade des Anglais à Nice",
+      "summary": "Le 14 juillet 2016, un attentat sur la promenade des Anglais, à Nice, fait 86 morts. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2016_en_France"
+        }
+      ]
+    },
+    {
+      "id": "hollande-renonce",
+      "date": "2016-12-01",
+      "title": "François Hollande renonce à se représenter",
+      "summary": "Le 1er décembre 2016, François Hollande annonce qu'il ne sera pas candidat à un second mandat. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2016_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2017",
+      "value": 66809816,
+      "unit": "habitants",
+      "previous": 66638391,
+      "change": 171425,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.3,
+      "unit": "%",
+      "previous": 0.1,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 10.1,
+      "unit": "%",
+      "previous": 10.4,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.9,
+      "unit": "%",
+      "previous": 1.1,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 98.1,
+      "unit": "% du PIB",
+      "previous": 97.0,
+      "change": 1.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.8,
+      "unit": "% du PIB",
+      "previous": -3.9,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "cazeneuve-2016",
+      "date": "2016-12-06",
+      "kind": "government",
+      "title": "Gouvernement Bernard Cazeneuve",
+      "summary": "Le 6 décembre 2016, Bernard Cazeneuve est nommé Premier ministre après la démission de Manuel Valls.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2016_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "attentat-nice",
+    "hollande-renonce",
+    "manifestations-loi-travail"
+  ]
+}

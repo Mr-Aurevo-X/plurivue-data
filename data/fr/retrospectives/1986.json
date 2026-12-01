@@ -1,0 +1,147 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1986,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1986",
+  "moments": [
+    {
+      "id": "legislatives-1986",
+      "date": "1986-03-16",
+      "title": "Législatives à la proportionnelle et retour de la droite",
+      "summary": "Le 16 mars 1986 ont lieu les premières élections législatives au scrutin proportionnel à un tour ; Jacques Chirac est nommé Premier ministre le 18 mars.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1986_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1986_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "attentat-point-show",
+      "date": "1986-03-20",
+      "title": "Attentat à la galerie Point Show des Champs-Élysées",
+      "summary": "Le 20 mars 1986, une bombe explose dans la galerie Point Show, sur les Champs-Élysées. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1986_en_France"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-georges-besse",
+      "date": "1986-11-17",
+      "title": "Assassinat de Georges Besse par Action directe",
+      "summary": "Le 17 novembre 1986, le PDG de Renault, Georges Besse, est assassiné par des membres du groupe Action directe. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1986_en_France"
+        }
+      ]
+    },
+    {
+      "id": "mort-malik-oussekine",
+      "date": "1986-12-06",
+      "title": "Mort de Malik Oussekine lors des manifestations contre la loi Devaquet",
+      "summary": "Dans la nuit du 5 au 6 décembre 1986, lors des manifestations contre le projet Devaquet, l'étudiant Malik Oussekine meurt après l'intervention de la police ; 400 000 personnes manifestent le 10 décembre. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1986_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1986_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.4,
+      "unit": "%",
+      "previous": 1.6,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "legislatives-1986",
+      "date": "1986-03-16",
+      "kind": "election",
+      "title": "Élections législatives du 16 mars 1986",
+      "summary": "Premières législatives au scrutin proportionnel à un tour.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1986_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "chirac-1986",
+      "date": "1986-03-20",
+      "kind": "government",
+      "title": "Gouvernement Jacques Chirac (première cohabitation)",
+      "summary": "Nommé le 18 mars 1986, Jacques Chirac forme le 20 mars un gouvernement RPR-UDF.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1986_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "legislatives-1986",
+    "mort-malik-oussekine",
+    "assassinat-georges-besse"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1974,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1974",
+  "moments": [
+    {
+      "id": "mort-pompidou",
+      "date": "1974-04-02",
+      "title": "Mort du président Georges Pompidou",
+      "summary": "Le 2 avril 1974, le président Georges Pompidou meurt ; le président du Sénat Alain Poher assure l'intérim. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1974_en_France"
+        }
+      ]
+    },
+    {
+      "id": "election-giscard",
+      "date": "1974-05-19",
+      "title": "Valéry Giscard d'Estaing élu président de la République",
+      "summary": "Le 19 mai 1974, Valéry Giscard d'Estaing est élu président de la République avec 50,8 % des suffrages exprimés face à François Mitterrand.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1974_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "majorite-18-ans",
+      "date": "1974-07-05",
+      "title": "La majorité passe à 18 ans",
+      "summary": "Le 5 juillet 1974, l'âge de la majorité passe de 21 à 18 ans. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1974_en_France"
+        }
+      ]
+    },
+    {
+      "id": "eclatement-ortf",
+      "date": "1974-08-07",
+      "title": "Démantèlement de l'ORTF",
+      "summary": "Le 7 août 1974, l'ORTF est démantelé en sept sociétés autonomes. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1974_en_France"
+        }
+      ]
+    },
+    {
+      "id": "greve-postiers-1974",
+      "date": "1974-11-19",
+      "title": "Grève nationale en solidarité avec les postiers",
+      "summary": "Le 19 novembre 1974, une grève nationale a lieu en solidarité avec la grève des postiers. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1974_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "presidentielle-1974",
+      "date": "1974-05-19",
+      "kind": "election",
+      "title": "Élection présidentielle de 1974",
+      "summary": "Valéry Giscard d'Estaing est élu avec 50,8 % des suffrages exprimés.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1974_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "chirac-1974",
+      "date": "1974-05-27",
+      "kind": "government",
+      "title": "Gouvernement Jacques Chirac",
+      "summary": "Jacques Chirac est nommé Premier ministre le 27 mai 1974 ; Simone Veil devient ministre de la Santé.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1974_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "election-giscard",
+    "majorite-18-ans",
+    "mort-pompidou"
+  ]
+}

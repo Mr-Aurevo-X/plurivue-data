@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1957,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1957",
+  "moments": [
+    {
+      "id": "creation-sud-aviation",
+      "date": "1957-01-12",
+      "title": "Création de Sud-Aviation",
+      "summary": "Le 12 janvier 1957, un décret crée Sud-Aviation par fusion de sociétés nationales de constructions aéronautiques. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1957_en_France"
+        }
+      ]
+    },
+    {
+      "id": "crues-alpes-1957",
+      "date": "1957-06-13",
+      "title": "Crues catastrophiques dans les Alpes",
+      "summary": "Les 13 et 14 juin 1957, des crues catastrophiques affectent les cours d'eau des Alpes. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1957_en_France"
+        }
+      ]
+    },
+    {
+      "id": "anquetil-tour-1957",
+      "date": "1957-07-20",
+      "title": "Première victoire de Jacques Anquetil dans le Tour de France",
+      "summary": "Le 20 juillet 1957, Jacques Anquetil remporte son premier Tour de France. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1957_en_France"
+        }
+      ]
+    },
+    {
+      "id": "operation-20-pour-cent",
+      "date": "1957-08-10",
+      "title": "« Opération 20 % » sur le franc",
+      "summary": "Le 10 août 1957, l'« opération 20 % » constitue une dévaluation déguisée du franc. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1957_en_France"
+        }
+      ]
+    },
+    {
+      "id": "accident-rampes-saint-paul",
+      "date": "1957-11-10",
+      "title": "Accident des rampes de Saint-Paul à La Réunion",
+      "summary": "Le 10 novembre 1957, un accident survient sur les rampes de Saint-Paul, à La Réunion. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1957_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "bourges-maunoury-1957",
+      "date": "1957-06-12",
+      "kind": "government",
+      "title": "Gouvernement Maurice Bourgès-Maunoury",
+      "summary": "En fonction du 12 juin au 30 septembre 1957, après la chute du gouvernement Mollet le 21 mai. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1957_en_France"
+        }
+      ]
+    },
+    {
+      "id": "gaillard-1957",
+      "date": "1957-11-06",
+      "kind": "government",
+      "title": "Gouvernement Félix Gaillard",
+      "summary": "Le gouvernement Gaillard commence le 6 novembre 1957, jusqu'au 15 avril 1958. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1957_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "operation-20-pour-cent",
+    "anquetil-tour-1957"
+  ]
+}

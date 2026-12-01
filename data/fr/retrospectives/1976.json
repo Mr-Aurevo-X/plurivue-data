@@ -1,0 +1,94 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1976,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1976",
+  "moments": [
+    {
+      "id": "referendum-mayotte-1976",
+      "date": "1976-02-08",
+      "title": "Mayotte choisit de rester dans la République française",
+      "summary": "Le 8 février 1976, Mayotte se prononce par référendum pour son maintien au sein de la République française. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1976_en_France"
+        }
+      ]
+    },
+    {
+      "id": "secheresse-1976",
+      "date": "1976-06-17",
+      "title": "Plan d'urgence pour les agriculteurs touchés par la sécheresse",
+      "summary": "Le 17 juin 1976, un plan d'urgence d'aide aux agriculteurs victimes de la sécheresse est décidé. (Information non recoupée : une seule source disponible.)",
+      "category": "matieres",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1976_en_France"
+        }
+      ]
+    },
+    {
+      "id": "plan-barre",
+      "date": "1976-09-22",
+      "title": "Premier plan Barre contre l'inflation",
+      "summary": "Le 22 septembre 1976, Raymond Barre lance son premier plan de lutte contre l'inflation, qui limite l'augmentation de la masse monétaire à 13 % par an. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1976_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 4.3,
+      "unit": "%",
+      "previous": -0.9,
+      "change": 5.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "barre-1976",
+      "date": "1976-08-25",
+      "kind": "government",
+      "title": "Gouvernement Raymond Barre",
+      "summary": "Raymond Barre succède le 25 août 1976 à Jacques Chirac comme Premier ministre. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "referendum-mayotte-1976",
+    "plan-barre"
+  ]
+}

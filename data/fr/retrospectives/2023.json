@@ -1,0 +1,193 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2023,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2023",
+  "moments": [
+    {
+      "id": "greve-retraites-2023",
+      "date": "2023-01-19",
+      "title": "Première journée de mobilisation contre la réforme des retraites",
+      "summary": "Le 19 janvier 2023, une journée de grève et de manifestations contre le projet de réforme des retraites mobilise entre 1,12 million et 2 millions de personnes selon les sources. (Information non recoupée : une seule source disponible.)",
+      "category": "pensions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2023_en_France"
+        }
+      ]
+    },
+    {
+      "id": "retraites-49-3",
+      "date": "2023-03-20",
+      "title": "La réforme des retraites adoptée par le 49-3",
+      "summary": "Le 20 mars 2023, le projet de réforme des retraites est adopté au moyen de l'article 49-3, les deux motions de censure étant rejetées ; le Conseil constitutionnel en valide l'essentiel le 14 avril. (Information non recoupée : une seule source disponible.)",
+      "category": "pensions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2023_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2023_en_France"
+        }
+      ]
+    },
+    {
+      "id": "sainte-soline",
+      "date": "2023-03-25",
+      "title": "Affrontements à Sainte-Soline",
+      "summary": "Le 25 mars 2023, une manifestation contre la mégabassine de Sainte-Soline, dans les Deux-Sèvres, donne lieu à de violents affrontements. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2023_en_France"
+        }
+      ]
+    },
+    {
+      "id": "effondrement-tivoli",
+      "date": "2023-04-08",
+      "title": "Effondrement d'un immeuble rue de Tivoli à Marseille",
+      "summary": "Le 8 avril 2023, à Marseille, l'effondrement d'un immeuble rue de Tivoli fait huit morts. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2023_en_France"
+        }
+      ]
+    },
+    {
+      "id": "mort-nahel",
+      "date": "2023-06-27",
+      "title": "Mort de Nahel Merzouk et émeutes",
+      "summary": "Le 27 juin 2023, la mort de Nahel Merzouk à Nanterre est suivie d'émeutes. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2023_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-bir-hakeim",
+      "date": "2023-12-02",
+      "title": "Attentat du pont de Bir-Hakeim",
+      "summary": "Le 2 décembre 2023, un attentat est commis près du pont de Bir-Hakeim, à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2023_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2024",
+      "value": 68669303,
+      "unit": "habitants",
+      "previous": 68436003,
+      "change": 233300,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 5.7,
+      "unit": "%",
+      "previous": 5.9,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.4,
+      "unit": "%",
+      "previous": 7.3,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 2.7,
+      "change": -1.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 109.5,
+      "unit": "% du PIB",
+      "previous": 111.4,
+      "change": -1.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -5.4,
+      "unit": "% du PIB",
+      "previous": -4.7,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "retraites-49-3",
+    "mort-nahel"
+  ]
+}

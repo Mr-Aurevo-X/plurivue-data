@@ -1,0 +1,220 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2025,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2025",
+  "moments": [
+    {
+      "id": "accord-bougival",
+      "date": "2025-07-12",
+      "title": "Signature de l'accord de Bougival sur la Nouvelle-Calédonie",
+      "summary": "Le 12 juillet 2025, l'accord de Bougival sur la Nouvelle-Calédonie est signé. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        }
+      ]
+    },
+    {
+      "id": "confiance-refusee-bayrou",
+      "date": "2025-09-08",
+      "title": "La confiance refusée au gouvernement Bayrou",
+      "summary": "Le 8 septembre 2025, François Bayrou engage la responsabilité de son gouvernement sur un vote de confiance, qui est refusé à une nette majorité ; il démissionne le lendemain. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        }
+      ]
+    },
+    {
+      "id": "condamnation-sarkozy-libye",
+      "date": "2025-09-25",
+      "title": "Nicolas Sarkozy condamné dans l'affaire du financement libyen",
+      "summary": "Le 25 septembre 2025, Nicolas Sarkozy est condamné à cinq ans de prison pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne de 2007 ; il est incarcéré à la Santé le 21 octobre, puis remis en liberté sous contrôle judiciaire le 10 novembre. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        }
+      ]
+    },
+    {
+      "id": "demission-lecornu",
+      "date": "2025-10-06",
+      "title": "Démission éclair du gouvernement Lecornu I",
+      "summary": "Le 6 octobre 2025, Sébastien Lecornu remet sa démission quelques heures après la publication de la composition de son gouvernement ; il est reconduit le 10 octobre. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        }
+      ]
+    },
+    {
+      "id": "cambriolage-louvre",
+      "date": "2025-10-19",
+      "title": "Cambriolage du musée du Louvre",
+      "summary": "Le 19 octobre 2025, le musée du Louvre, à Paris, est cambriolé. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-speciale-budget-2026",
+      "date": "2025-12-23",
+      "title": "Loi spéciale faute de budget pour 2026",
+      "summary": "Faute d'accord en commission mixte paritaire le 19 décembre, le budget de l'État pour 2026 n'est pas adopté ; le 23 décembre 2025, le Parlement adopte une loi spéciale. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.9,
+      "unit": "%",
+      "previous": 2.3,
+      "change": -1.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.7,
+      "unit": "%",
+      "previous": 7.4,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.8,
+      "unit": "%",
+      "previous": 1.5,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 115.7,
+      "unit": "% du PIB",
+      "previous": 112.6,
+      "change": 3.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -5.1,
+      "unit": "% du PIB",
+      "previous": -5.8,
+      "change": 0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "lecornu-2025-ii",
+      "date": "2025-10-12",
+      "kind": "government",
+      "title": "Deuxième gouvernement Sébastien Lecornu",
+      "summary": "Reconduit le 10 octobre 2025, Sébastien Lecornu forme son deuxième gouvernement le 12 octobre. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2025_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "confiance-refusee-bayrou",
+    "condamnation-sarkozy-libye",
+    "demission-lecornu"
+  ]
+}

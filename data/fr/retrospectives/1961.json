@@ -1,0 +1,68 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1961,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1961",
+  "moments": [
+    {
+      "id": "referendum-autodetermination",
+      "date": "1961-01-08",
+      "title": "Référendum sur l'autodétermination de l'Algérie",
+      "summary": "Le 8 janvier 1961, la politique algérienne du général de Gaulle est approuvée par référendum par 75,25 % des suffrages exprimés en métropole. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1961_en_France"
+        }
+      ]
+    },
+    {
+      "id": "putsch-des-generaux",
+      "date": "1961-04-21",
+      "title": "Tentative de putsch des généraux à Alger",
+      "summary": "Du 21 au 26 avril 1961, les généraux Challe, Jouhaud et Zeller, rejoints par Salan, tentent un putsch à Alger. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1961_en_France"
+        }
+      ]
+    },
+    {
+      "id": "17-octobre-1961",
+      "date": "1961-10-17",
+      "title": "Répression de la manifestation d'Algériens à Paris",
+      "summary": "Le 17 octobre 1961, la police réprime à Paris une manifestation pacifique d'Algériens contre le couvre-feu ; la police tire sur la foule. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1961_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "17-octobre-1961",
+    "putsch-des-generaux",
+    "referendum-autodetermination"
+  ]
+}

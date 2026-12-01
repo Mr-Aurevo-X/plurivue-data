@@ -1,0 +1,139 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1953,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1953",
+  "moments": [
+    {
+      "id": "proces-oradour",
+      "date": "1953-01-12",
+      "title": "Procès des meurtriers d'Oradour à Bordeaux",
+      "summary": "Du 12 janvier au 13 février 1953, le procès des meurtriers d'Oradour-sur-Glane se tient devant le tribunal militaire de Bordeaux. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_France"
+        }
+      ]
+    },
+    {
+      "id": "amnistie-malgre-nous",
+      "date": "1953-02-20",
+      "title": "Amnistie des Alsaciens enrôlés de force",
+      "summary": "La loi du 20 février 1953 porte amnistie en faveur des soldats alsaciens enrôlés de force dans l'armée allemande. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_France"
+        }
+      ]
+    },
+    {
+      "id": "bobet-tour-1953",
+      "date": "1953-07-26",
+      "title": "Première victoire de Louison Bobet dans le Tour de France",
+      "summary": "Le 26 juillet 1953, Louison Bobet remporte son premier Tour de France. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_France"
+        }
+      ]
+    },
+    {
+      "id": "greve-aout-1953",
+      "date": "1953-08-05",
+      "title": "Grève générale dans les services publics",
+      "summary": "Le 5 août 1953, les employés des services publics et parapublics se mettent en grève générale après l'annonce par le gouvernement Laniel d'un plan d'économies. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_France"
+        }
+      ]
+    },
+    {
+      "id": "election-coty",
+      "date": "1953-12-23",
+      "title": "René Coty élu président de la République au 13e tour",
+      "summary": "Le 23 décembre 1953, René Coty est élu président de la République au 13e tour de scrutin par 477 voix contre 329 à Marcel-Edmond Naegelen. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "mayer-1953",
+      "date": "1953-01-08",
+      "kind": "government",
+      "title": "Gouvernement René Mayer",
+      "summary": "Le gouvernement Mayer est en fonction du 8 janvier au 21 mai 1953. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_France"
+        }
+      ]
+    },
+    {
+      "id": "laniel-1953",
+      "date": "1953-06-26",
+      "kind": "government",
+      "title": "Gouvernement Joseph Laniel",
+      "summary": "Joseph Laniel devient président du Conseil le 26 juin 1953. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_France"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-1953",
+      "date": "1953-12-23",
+      "kind": "election",
+      "title": "Élection de René Coty",
+      "summary": "René Coty est élu au 13e tour par 477 voix contre 329. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1953_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "election-coty",
+    "greve-aout-1953"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1971,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1971",
+  "moments": [
+    {
+      "id": "municipales-1971",
+      "date": "1971-03-14",
+      "title": "Élections municipales",
+      "summary": "Les élections municipales se tiennent les 14 et 21 mars 1971 ; les Groupes d'action municipale gagnent de l'influence à Valence, Grenoble ou Chambéry. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1971_en_France"
+        }
+      ]
+    },
+    {
+      "id": "manifeste-343",
+      "date": "1971-04-05",
+      "title": "Publication du manifeste des 343",
+      "summary": "Le 5 avril 1971, Le Nouvel Observateur publie le manifeste des 343 femmes en faveur de l'avortement, rédigé par Simone de Beauvoir. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1971_en_France"
+        }
+      ]
+    },
+    {
+      "id": "congres-epinay",
+      "date": "1971-06-11",
+      "title": "Congrès d'Épinay du Parti socialiste",
+      "summary": "Du 11 au 13 juin 1971, au congrès d'Épinay, François Mitterrand prend le contrôle du nouveau Parti socialiste. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1971_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-formation-permanente",
+      "date": "1971-07-16",
+      "title": "Loi sur la formation professionnelle continue",
+      "summary": "Le 16 juillet 1971, une loi organise la formation permanente. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1971_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "congres-epinay",
+    "manifeste-343"
+  ]
+}

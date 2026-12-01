@@ -1,0 +1,240 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2012,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2012",
+  "moments": [
+    {
+      "id": "merah-tue",
+      "date": "2012-03-22",
+      "title": "Fin des attentats de Toulouse et Montauban",
+      "summary": "Après les attentats des 11, 15 et 19 mars 2012 à Toulouse et Montauban, contre des militaires et une école juive (8 morts), Mohammed Merah est tué le 22 mars lors de son interpellation par le RAID. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        }
+      ]
+    },
+    {
+      "id": "election-hollande",
+      "date": "2012-05-06",
+      "title": "François Hollande élu président de la République",
+      "summary": "Le 6 mai 2012, François Hollande (PS) est élu président de la République avec 51,6 % des voix.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2012",
+      "date": "2012-06-17",
+      "title": "Majorité absolue pour la gauche",
+      "summary": "Aux élections législatives des 10 et 17 juin 2012, le Parti socialiste et ses alliés obtiennent 295 députés sur 577, soit la majorité absolue.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "affaire-cahuzac-debut",
+      "date": "2012-12-04",
+      "title": "Mediapart révèle le compte suisse de Jérôme Cahuzac",
+      "summary": "Le 4 décembre 2012, Mediapart révèle que le ministre du Budget Jérôme Cahuzac détient un compte bancaire non déclaré en Suisse. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        }
+      ]
+    },
+    {
+      "id": "taxe-75-censuree",
+      "date": "2012-12-30",
+      "title": "Le Conseil constitutionnel censure la taxe à 75 %",
+      "summary": "Le 30 décembre 2012, le Conseil constitutionnel censure la taxe à 75 %, mesure phare du programme de François Hollande. (Information non recoupée : une seule source disponible.)",
+      "category": "fiscalite",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2013",
+      "value": 65600350,
+      "unit": "habitants",
+      "previous": 65276983,
+      "change": 323367,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.2,
+      "unit": "%",
+      "previous": 2.3,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.8,
+      "unit": "%",
+      "previous": 9.2,
+      "change": 0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 0.2,
+      "unit": "%",
+      "previous": 2.4,
+      "change": -2.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 91.7,
+      "unit": "% du PIB",
+      "previous": 88.7,
+      "change": 3.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -5.2,
+      "unit": "% du PIB",
+      "previous": -5.3,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-2012",
+      "date": "2012-05-06",
+      "kind": "election",
+      "title": "Élection présidentielle des 22 avril et 6 mai 2012",
+      "summary": "François Hollande est élu avec 51,6 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "ayrault-2012",
+      "date": "2012-05-15",
+      "kind": "government",
+      "title": "Gouvernement Jean-Marc Ayrault",
+      "summary": "Le 15 mai 2012, François Hollande est investi et nomme Jean-Marc Ayrault Premier ministre.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2012",
+      "date": "2012-06-10",
+      "kind": "election",
+      "title": "Élections législatives des 10 et 17 juin 2012",
+      "summary": "Le PS et ses alliés obtiennent 295 sièges sur 577.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2012_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "election-hollande",
+    "legislatives-2012",
+    "merah-tue"
+  ]
+}

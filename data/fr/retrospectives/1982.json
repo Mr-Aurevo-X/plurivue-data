@@ -1,0 +1,127 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1982,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1982",
+  "moments": [
+    {
+      "id": "ordonnance-39-heures",
+      "date": "1982-01-16",
+      "title": "Semaine de 39 heures et cinquième semaine de congés payés",
+      "summary": "Le 16 janvier 1982 est publiée l'ordonnance instituant la semaine de 39 heures et la cinquième semaine de congés payés ; le même jour, le Conseil constitutionnel censure la loi de nationalisation. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1982_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-defferre",
+      "date": "1982-03-02",
+      "title": "Loi Defferre de décentralisation",
+      "summary": "Le 2 mars 1982, la loi de décentralisation, dite loi Defferre, est promulguée. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1982_en_France"
+        }
+      ]
+    },
+    {
+      "id": "retraite-60-ans",
+      "date": "1982-03-26",
+      "title": "Ordonnance sur la retraite à 60 ans",
+      "summary": "Le 26 mars 1982, des ordonnances instituent notamment la retraite à 60 ans. (Information non recoupée : une seule source disponible.)",
+      "category": "pensions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1982_en_France"
+        }
+      ]
+    },
+    {
+      "id": "accident-beaune",
+      "date": "1982-07-31",
+      "title": "Accident d'autocars près de Beaune",
+      "summary": "Le 31 juillet 1982, un accident de la route dans la région de Beaune fait cinquante-trois morts, dont quarante-six enfants. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1982_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-rue-des-rosiers",
+      "date": "1982-08-09",
+      "title": "Attentat de la rue des Rosiers",
+      "summary": "Le 9 août 1982, un attentat antisémite contre le restaurant Goldenberg, rue des Rosiers à Paris, fait six morts et 22 blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1982_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-defferre",
+      "title": "Loi du 2 mars 1982 relative aux droits et libertés des communes, des départements et des régions",
+      "summary": "Première loi de décentralisation (loi Defferre). (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1982-03-02",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1982_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.4,
+      "unit": "%",
+      "previous": 1.2,
+      "change": 1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "loi-defferre",
+    "retraite-60-ans",
+    "attentat-rue-des-rosiers"
+  ]
+}

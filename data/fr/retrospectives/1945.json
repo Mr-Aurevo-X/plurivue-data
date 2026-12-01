@@ -1,0 +1,211 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1945,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1945",
+  "moments": [
+    {
+      "id": "nationalisation-renault",
+      "date": "1945-01-16",
+      "title": "Nationalisation des usines Renault",
+      "summary": "Le 16 janvier 1945, une ordonnance nationalise les usines Renault pour faits de collaboration et crée la Régie Renault. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    },
+    {
+      "id": "municipales-1945",
+      "date": "1945-04-29",
+      "title": "Premières élections avec le vote des femmes",
+      "summary": "Aux élections municipales du 29 avril au 13 mai 1945, les femmes votent pour la première fois. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    },
+    {
+      "id": "condamnation-petain",
+      "date": "1945-08-15",
+      "title": "Le maréchal Pétain condamné à mort",
+      "summary": "Le 15 août 1945, au terme de son procès ouvert le 23 juillet, le maréchal Pétain est condamné à mort ; de Gaulle commue sa peine en détention perpétuelle. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    },
+    {
+      "id": "securite-sociale",
+      "date": "1945-10-04",
+      "title": "Ordonnances créant la Sécurité sociale",
+      "summary": "Les ordonnances des 4 et 19 octobre 1945 organisent la Sécurité sociale, étendue à tous les salariés. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-ena",
+      "date": "1945-10-09",
+      "title": "Création de l'École nationale d'administration",
+      "summary": "L'ordonnance du 9 octobre 1945 sur la formation et le recrutement des fonctionnaires crée notamment l'École nationale d'administration. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    },
+    {
+      "id": "execution-laval",
+      "date": "1945-10-15",
+      "title": "Exécution de Pierre Laval",
+      "summary": "Le 15 octobre 1945, Pierre Laval, condamné à mort à l'issue de son procès du 5 au 10 octobre, est exécuté à la prison de Fresnes. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    },
+    {
+      "id": "elections-constituantes-1945",
+      "date": "1945-10-21",
+      "title": "Élection de l'Assemblée constituante et référendum",
+      "summary": "Le 21 octobre 1945, des élections constituantes couplées à un référendum ont lieu ; les communistes (160 députés) devancent le MRP (152) et les socialistes (142).",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives-1945.htm"
+        }
+      ]
+    },
+    {
+      "id": "nationalisation-banques",
+      "date": "1945-12-02",
+      "title": "Nationalisation de la Banque de France et des grandes banques",
+      "summary": "Le 2 décembre 1945, la Banque de France et les grandes banques de dépôt (Crédit lyonnais, Société générale, BNCI, CNEP) sont nationalisées et un Conseil national du crédit est créé. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "ordonnance-securite-sociale",
+      "title": "Ordonnances des 4 et 19 octobre 1945 sur la Sécurité sociale",
+      "summary": "Organisent la Sécurité sociale, étendue à tous les salariés. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1945-10-04",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-nationalisation-credit",
+      "title": "Loi du 2 décembre 1945 sur la nationalisation du crédit",
+      "summary": "Nationalise la Banque de France et les grandes banques de dépôt et crée le Conseil national du crédit. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1945-12-02",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "constituante-1945",
+      "date": "1945-10-21",
+      "kind": "election",
+      "title": "Élection de la première Assemblée constituante",
+      "summary": "Les communistes arrivent en tête (160 députés) devant le MRP (152) et les socialistes (142).",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-1945.htm"
+        }
+      ]
+    },
+    {
+      "id": "de-gaulle-1945",
+      "date": "1945-11-13",
+      "kind": "government",
+      "title": "De Gaulle réélu président du Gouvernement provisoire",
+      "summary": "Le 13 novembre 1945, de Gaulle est réélu à l'unanimité président du Gouvernement provisoire de la République française. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1945_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "securite-sociale",
+    "condamnation-petain",
+    "elections-constituantes-1945"
+  ]
+}

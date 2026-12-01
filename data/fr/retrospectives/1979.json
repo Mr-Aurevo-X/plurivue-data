@@ -1,0 +1,80 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1979,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1979",
+  "moments": [
+    {
+      "id": "loi-assurance-chomage-1979",
+      "date": "1979-01-16",
+      "title": "La gestion de l'indemnisation du chômage confiée aux partenaires sociaux",
+      "summary": "La loi du 16 janvier 1979 confie la gestion complète de l'indemnisation du chômage aux partenaires sociaux. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1979_en_France"
+        }
+      ]
+    },
+    {
+      "id": "longwy-1979",
+      "date": "1979-01-24",
+      "title": "Manifestation à Longwy contre la restructuration de la sidérurgie",
+      "summary": "Le 24 janvier 1979, la manifestation des « flammes de l'espoir » rassemble 25 000 personnes à Longwy contre le plan de restructuration de la sidérurgie. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1979_en_France"
+        }
+      ]
+    },
+    {
+      "id": "mort-robert-boulin",
+      "date": "1979-10-30",
+      "title": "Le ministre Robert Boulin retrouvé mort",
+      "summary": "Le 30 octobre 1979, le ministre du Travail Robert Boulin est retrouvé mort dans la forêt de Rambouillet. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1979_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.7,
+      "unit": "%",
+      "previous": 3.9,
+      "change": -0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "longwy-1979",
+    "mort-robert-boulin"
+  ]
+}

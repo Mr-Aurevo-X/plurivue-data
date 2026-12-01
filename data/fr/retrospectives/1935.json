@@ -1,0 +1,131 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1935,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1935",
+  "moments": [
+    {
+      "id": "service-deux-ans",
+      "date": "1935-03-15",
+      "title": "Le service militaire porté à deux ans",
+      "summary": "La loi du 15 mars 1935 fixe à deux ans la durée du service militaire, à titre exceptionnel jusqu'en 1939. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1935_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-brachard",
+      "date": "1935-03-29",
+      "title": "Loi Brachard sur le statut de journaliste professionnel",
+      "summary": "La loi Brachard du 29 mars 1935 crée le statut de journaliste professionnel. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1935_en_France"
+        }
+      ]
+    },
+    {
+      "id": "municipales-1935",
+      "date": "1935-05-05",
+      "title": "Élections municipales favorables à la gauche",
+      "summary": "Les élections municipales des 5 et 12 mai 1935 sont favorables à la gauche ; le Parti communiste obtient 90 villes. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1935_en_France"
+        }
+      ]
+    },
+    {
+      "id": "decrets-lois-laval",
+      "date": "1935-07-16",
+      "title": "Décrets-lois déflationnistes du gouvernement Laval",
+      "summary": "À partir du 16 juillet 1935, les décrets-lois de Pierre Laval réduisent de 10 % toutes les dépenses publiques. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1935_en_France"
+        }
+      ]
+    },
+    {
+      "id": "dissolution-milices",
+      "date": "1935-12-06",
+      "title": "Dissolution des milices armées des ligues",
+      "summary": "Le 6 décembre 1935, la dissolution des milices armées des ligues est décidée. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1935_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-brachard",
+      "title": "Loi Brachard du 29 mars 1935",
+      "summary": "Crée le statut de journaliste professionnel. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1935-03-29",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1935_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "laval-1935",
+      "date": "1935-06-07",
+      "kind": "government",
+      "title": "Gouvernement Pierre Laval",
+      "summary": "Pierre Laval forme le 7 juin 1935 un cabinet qui reçoit le 8 juin les pleins pouvoirs financiers.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1935_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "decrets-lois-laval",
+    "loi-brachard"
+  ]
+}

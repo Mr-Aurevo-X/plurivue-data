@@ -1,0 +1,140 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1962,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1962",
+  "moments": [
+    {
+      "id": "charonne",
+      "date": "1962-02-08",
+      "title": "Morts au métro Charonne",
+      "summary": "Le 8 février 1962, une manifestation contre l'OAS, interdite par le gouvernement, est violemment réprimée près de la station de métro Charonne ; l'enterrement des victimes réunit 500 000 personnes le 13 février. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1962_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1962_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-evian",
+      "date": "1962-04-08",
+      "title": "Référendum approuvant les accords d'Évian",
+      "summary": "Le 8 avril 1962, les accords d'Évian sont approuvés par référendum en métropole avec 90 % de oui. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1962_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-petit-clamart",
+      "date": "1962-08-22",
+      "title": "Attentat manqué du Petit-Clamart",
+      "summary": "Le 22 août 1962, l'OAS tente sans succès d'assassiner le général de Gaulle au rond-point du Petit-Clamart. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1962_en_France"
+        }
+      ]
+    },
+    {
+      "id": "censure-pompidou-1962",
+      "date": "1962-10-05",
+      "title": "Motion de censure contre le gouvernement Pompidou",
+      "summary": "Les 4 et 5 octobre 1962, l'Assemblée nationale vote une motion de censure contre le gouvernement Pompidou pour s'opposer à la réforme du mode d'élection du président. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1962_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-suffrage-universel",
+      "date": "1962-10-28",
+      "title": "Référendum sur l'élection du président au suffrage universel",
+      "summary": "Le 28 octobre 1962, l'élection du président de la République au suffrage universel est approuvée par référendum avec 62 % de oui. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1962_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "pompidou-1962",
+      "date": "1962-04-14",
+      "kind": "government",
+      "title": "Premier gouvernement Georges Pompidou",
+      "summary": "Michel Debré démissionne le 14 avril 1962 ; Georges Pompidou forme le nouveau gouvernement.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1962_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1962",
+      "date": "1962-11-18",
+      "kind": "election",
+      "title": "Élections législatives des 18 et 25 novembre 1962",
+      "summary": "Large victoire gaulliste : l'UNR et l'UDT remportent 233 sièges sur 482.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1962_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "referendum-suffrage-universel",
+    "referendum-evian",
+    "charonne"
+  ]
+}

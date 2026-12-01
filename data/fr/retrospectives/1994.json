@@ -1,0 +1,97 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1994,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1994",
+  "moments": [
+    {
+      "id": "manifestations-cip",
+      "date": "1994-02-24",
+      "title": "Manifestations contre le contrat d'insertion professionnelle",
+      "summary": "Du 24 février au 1er avril 1994, des manifestations ont lieu contre le contrat d'insertion professionnelle (CIP), qui prévoyait de rémunérer des jeunes de moins de 25 ans à 80 % du SMIC. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1994_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1994_en_France"
+        }
+      ]
+    },
+    {
+      "id": "crash-a330-toulouse",
+      "date": "1994-06-30",
+      "title": "Crash d'un Airbus A330 en vol d'essai à Toulouse",
+      "summary": "Le 30 juin 1994, un Airbus A330 s'écrase au décollage lors d'un vol d'essai à Toulouse-Blagnac ; les sept personnes à bord sont tuées. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1994_en_France"
+        }
+      ]
+    },
+    {
+      "id": "mise-en-service-eurostar",
+      "date": "1994-11-14",
+      "title": "Mise en service de l'Eurostar",
+      "summary": "Le 14 novembre 1994, l'Eurostar entre Paris et Londres est mis en service. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1994_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1995",
+      "value": 59315139,
+      "unit": "habitants",
+      "previous": 59104320,
+      "change": 210819,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.4,
+      "unit": "%",
+      "previous": -0.4,
+      "change": 2.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "manifestations-cip",
+    "mise-en-service-eurostar"
+  ]
+}

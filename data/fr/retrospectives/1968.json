@@ -1,0 +1,154 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1968,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1968",
+  "moments": [
+    {
+      "id": "jo-grenoble",
+      "date": "1968-02-06",
+      "title": "Ouverture des Jeux olympiques d'hiver de Grenoble",
+      "summary": "Le 6 février 1968 s'ouvrent les Xes Jeux olympiques d'hiver à Grenoble ; Jean-Claude Killy y remporte trois médailles d'or en ski alpin. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1968_en_France"
+        }
+      ]
+    },
+    {
+      "id": "accords-grenelle",
+      "date": "1968-05-27",
+      "title": "Signature des accords de Grenelle",
+      "summary": "Le 27 mai 1968, le gouvernement et les syndicats signent le protocole des accords de Grenelle : relèvement du SMIG et augmentation des salaires. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1968_en_France"
+        }
+      ]
+    },
+    {
+      "id": "dissolution-1968",
+      "date": "1968-05-30",
+      "title": "De Gaulle annonce la dissolution de l'Assemblée",
+      "summary": "Le 30 mai 1968, dans une allocution radiotélévisée, le général de Gaulle annonce la dissolution de l'Assemblée nationale ; une manifestation gaulliste a lieu sur les Champs-Élysées. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1968_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1968",
+      "date": "1968-06-23",
+      "title": "Large victoire gaulliste aux législatives",
+      "summary": "Aux élections législatives des 23 et 30 juin 1968, les gaullistes de l'UDR et leurs alliés obtiennent la majorité absolue des sièges.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1968_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "loi-faure",
+      "date": "1968-11-12",
+      "title": "Loi Faure d'orientation de l'enseignement supérieur",
+      "summary": "La loi d'orientation de l'enseignement supérieur du 12 novembre 1968, présentée par Edgar Faure, remplace les facultés par des universités autonomes. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1968_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-faure",
+      "title": "Loi d'orientation de l'enseignement supérieur du 12 novembre 1968",
+      "summary": "Crée des universités autonomes. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1968-11-12",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1968_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "legislatives-1968",
+      "date": "1968-06-23",
+      "kind": "election",
+      "title": "Élections législatives des 23 et 30 juin 1968",
+      "summary": "Majorité absolue pour l'UDR et ses alliés.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1968_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "couve-de-murville-1968",
+      "date": "1968-07-10",
+      "kind": "government",
+      "title": "Gouvernement Maurice Couve de Murville",
+      "summary": "Maurice Couve de Murville remplace Georges Pompidou le 10 juillet 1968.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1968_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "accords-grenelle",
+    "dissolution-1968",
+    "jo-grenoble"
+  ]
+}

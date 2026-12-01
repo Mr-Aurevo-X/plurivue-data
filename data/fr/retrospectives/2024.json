@@ -1,0 +1,289 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2024,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2024",
+  "moments": [
+    {
+      "id": "ivg-constitution",
+      "date": "2024-03-04",
+      "title": "La liberté de recourir à l'IVG inscrite dans la Constitution",
+      "summary": "Le 4 mars 2024, le Parlement réuni en Congrès adopte l'inscription de « la liberté garantie à la femme d'avoir recours à une interruption volontaire de grossesse » dans l'article 34 de la Constitution. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    },
+    {
+      "id": "emeutes-nouvelle-caledonie",
+      "date": "2024-05-13",
+      "title": "Émeutes en Nouvelle-Calédonie",
+      "summary": "Le 13 mai 2024 débutent des émeutes en Nouvelle-Calédonie ; l'état d'urgence y est déclaré le 15 mai. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    },
+    {
+      "id": "dissolution-2024",
+      "date": "2024-06-09",
+      "title": "Emmanuel Macron dissout l'Assemblée nationale",
+      "summary": "Le 9 juin 2024, le président Emmanuel Macron annonce la dissolution de l'Assemblée nationale ; aucune majorité ne se dégage des élections qui suivent. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2024",
+      "date": "2024-07-07",
+      "title": "Majorité relative pour le Nouveau Front populaire",
+      "summary": "Au second tour des élections législatives anticipées, le 7 juillet 2024, le Nouveau Front populaire obtient une majorité relative de sièges.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "jo-paris-2024",
+      "date": "2024-07-26",
+      "title": "Ouverture des Jeux olympiques de Paris",
+      "summary": "Le 26 juillet 2024 s'ouvrent les Jeux olympiques d'été de Paris, le jour même d'incendies criminels sur les infrastructures du TGV ; ils sont clos le 11 août. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    },
+    {
+      "id": "censure-barnier",
+      "date": "2024-12-04",
+      "title": "Le gouvernement Barnier renversé par une motion de censure",
+      "summary": "Le 4 décembre 2024, le gouvernement de Michel Barnier est renversé par une motion de censure, une première depuis 1962. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    },
+    {
+      "id": "cyclone-chido",
+      "date": "2024-12-14",
+      "title": "Le cyclone Chido dévaste Mayotte",
+      "summary": "Le 14 décembre 2024, le cyclone Chido frappe Mayotte, causant plusieurs morts et des dégâts catastrophiques ; un deuil national est observé le 23 décembre. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2025",
+      "value": 68882600,
+      "unit": "habitants",
+      "previous": 68669303,
+      "change": 213297,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.3,
+      "unit": "%",
+      "previous": 5.7,
+      "change": -3.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 7.4,
+      "unit": "%",
+      "previous": 7.4,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.5,
+      "unit": "%",
+      "previous": 1.6,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 112.6,
+      "unit": "% du PIB",
+      "previous": 109.5,
+      "change": 3.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -5.8,
+      "unit": "% du PIB",
+      "previous": -5.4,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "attal-2024",
+      "date": "2024-01-09",
+      "kind": "government",
+      "title": "Gouvernement Gabriel Attal",
+      "summary": "Le 9 janvier 2024, Gabriel Attal est nommé Premier ministre à 34 ans ; son gouvernement est formé le 11 janvier. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2024",
+      "date": "2024-06-30",
+      "kind": "election",
+      "title": "Élections législatives anticipées des 30 juin et 7 juillet 2024",
+      "summary": "Majorité relative pour le Nouveau Front populaire.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "barnier-2024",
+      "date": "2024-09-05",
+      "kind": "government",
+      "title": "Gouvernement Michel Barnier",
+      "summary": "Michel Barnier est nommé Premier ministre le 5 septembre 2024 ; son gouvernement est formé le 21 septembre. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    },
+    {
+      "id": "bayrou-2024",
+      "date": "2024-12-13",
+      "kind": "government",
+      "title": "Gouvernement François Bayrou",
+      "summary": "François Bayrou est nommé Premier ministre le 13 décembre 2024 ; son gouvernement est formé le 23 décembre. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2024_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "dissolution-2024",
+    "censure-barnier",
+    "jo-paris-2024"
+  ]
+}

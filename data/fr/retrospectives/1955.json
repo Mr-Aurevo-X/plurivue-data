@@ -1,0 +1,128 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1955,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1955",
+  "moments": [
+    {
+      "id": "crue-marne-1955",
+      "date": "1955-01-11",
+      "title": "Crue de la Marne",
+      "summary": "Du 11 au 17 janvier 1955, la Marne et ses affluents sont en crue. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-etat-urgence",
+      "date": "1955-04-03",
+      "title": "Loi relative à l'état d'urgence",
+      "summary": "La loi n° 55-385 du 3 avril 1955 relative à l'état d'urgence est promulguée ; elle autorise le gouvernement à prendre des mesures exceptionnelles sur tout ou partie du territoire. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-crous",
+      "date": "1955-04-16",
+      "title": "Création des CROUS",
+      "summary": "Le 16 avril 1955, les CROUS sont créés. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_France"
+        }
+      ]
+    },
+    {
+      "id": "accident-le-mans",
+      "date": "1955-06-11",
+      "title": "Accident des 24 Heures du Mans",
+      "summary": "Le 11 juin 1955, aux 24 Heures du Mans, la Mercedes de Pierre Levegh est projetée dans la foule et tue 82 personnes. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_France"
+        }
+      ]
+    },
+    {
+      "id": "dissolution-1955",
+      "date": "1955-12-02",
+      "title": "Edgar Faure dissout l'Assemblée nationale",
+      "summary": "Le 2 décembre 1955, Edgar Faure dissout l'Assemblée nationale en application de l'article 51 de la Constitution. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-55-385",
+      "title": "Loi n° 55-385 du 3 avril 1955 relative à l'état d'urgence",
+      "summary": "Autorise des mesures exceptionnelles sur tout ou partie du territoire pour garantir l'ordre public. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1955-04-03",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "faure-1955",
+      "date": "1955-02-23",
+      "kind": "government",
+      "title": "Second gouvernement Edgar Faure",
+      "summary": "Investi le 23 février 1955 par 369 voix contre 210. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1955_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "dissolution-1955",
+    "loi-etat-urgence",
+    "accident-le-mans"
+  ]
+}

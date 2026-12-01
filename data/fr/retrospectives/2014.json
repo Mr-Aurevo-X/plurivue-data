@@ -1,0 +1,193 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2014,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2014",
+  "moments": [
+    {
+      "id": "non-cumul-mandats",
+      "date": "2014-01-22",
+      "title": "Adoption de la loi sur le non-cumul des mandats",
+      "summary": "Le 22 janvier 2014, l'Assemblée nationale adopte définitivement la loi sur le non-cumul des mandats par 313 voix contre 225. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2014_en_France"
+        }
+      ]
+    },
+    {
+      "id": "municipales-2014",
+      "date": "2014-03-23",
+      "title": "Déroute de la gauche aux municipales",
+      "summary": "Aux élections municipales des 23 et 30 mars 2014, la gauche subit une déroute et le FN conquiert 11 municipalités. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2014_en_France"
+        }
+      ]
+    },
+    {
+      "id": "senatoriales-2014",
+      "date": "2014-09-28",
+      "title": "La droite retrouve la majorité au Sénat",
+      "summary": "Aux élections sénatoriales du 28 septembre 2014, la droite retrouve la majorité au Sénat et le Front national obtient des élus pour la première fois. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2014_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-delimitation-regions",
+      "date": "2014-12-17",
+      "title": "Adoption de la nouvelle carte des régions",
+      "summary": "Le 17 décembre 2014, la loi relative à la délimitation des régions est définitivement adoptée ; le nouveau découpage entre en vigueur le 1er janvier 2016. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2014_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2016_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2015",
+      "value": 66458153,
+      "unit": "habitants",
+      "previous": 66165980,
+      "change": 292173,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.6,
+      "unit": "%",
+      "previous": 1.0,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 10.3,
+      "unit": "%",
+      "previous": 10.3,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.0,
+      "unit": "%",
+      "previous": 0.8,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 96.2,
+      "unit": "% du PIB",
+      "previous": 94.6,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -4.6,
+      "unit": "% du PIB",
+      "previous": -4.9,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "valls-2014",
+      "date": "2014-04-02",
+      "kind": "government",
+      "title": "Gouvernement Manuel Valls",
+      "summary": "Après la démission de Jean-Marc Ayrault le 31 mars, le gouvernement Valls est formé le 2 avril 2014. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2014_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2014_en_France"
+        }
+      ]
+    },
+    {
+      "id": "valls-2014-ii",
+      "date": "2014-08-26",
+      "kind": "government",
+      "title": "Deuxième gouvernement Manuel Valls",
+      "summary": "Formé le 26 août 2014 après la démission du premier gouvernement Valls. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2014_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "municipales-2014",
+    "senatoriales-2014",
+    "loi-delimitation-regions"
+  ]
+}

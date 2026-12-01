@@ -1,0 +1,104 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1991,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1991",
+  "moments": [
+    {
+      "id": "statut-corse-1991",
+      "date": "1991-04-12",
+      "title": "Nouveau statut de la Corse",
+      "summary": "Le 12 avril 1991, la loi de réforme du statut de la Corse est définitivement adoptée ; l'Assemblée de Corse reçoit des compétences élargies. Le 9 mai, le Conseil constitutionnel censure la mention d'un « peuple corse ». (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1991_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1991_en_France"
+        }
+      ]
+    },
+    {
+      "id": "nomination-cresson",
+      "date": "1991-05-15",
+      "title": "Édith Cresson, première femme Première ministre",
+      "summary": "Le 15 mai 1991, après la démission du gouvernement Rocard, Édith Cresson est nommée Première ministre.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1991_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1992",
+      "value": 58604851,
+      "unit": "habitants",
+      "previous": 58313439,
+      "change": 291412,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.2,
+      "unit": "%",
+      "previous": 2.8,
+      "change": -1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "cresson-1991",
+      "date": "1991-05-15",
+      "kind": "government",
+      "title": "Gouvernement Édith Cresson",
+      "summary": "En fonction du 15 mai 1991 au 31 mars 1992.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1991_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "nomination-cresson",
+    "statut-corse-1991"
+  ]
+}

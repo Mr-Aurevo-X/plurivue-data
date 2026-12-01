@@ -1,0 +1,66 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1963,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1963",
+  "moments": [
+    {
+      "id": "cour-surete-etat",
+      "date": "1963-01-15",
+      "title": "Création de la Cour de sûreté de l'État",
+      "summary": "Les lois du 15 janvier 1963 créent la Cour de sûreté de l'État, chargée de juger en temps de paix les atteintes à la sûreté de l'État. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1963_en_France"
+        }
+      ]
+    },
+    {
+      "id": "greve-mineurs-1963",
+      "date": "1963-03-01",
+      "title": "Grande grève des mineurs",
+      "summary": "Du 1er mars au 4 avril 1963, les mineurs mènent une grève de 35 jours ; le gouvernement Pompidou finit par céder. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1963_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-greves-services-publics",
+      "date": "1963-07-31",
+      "title": "Loi encadrant les grèves dans les services publics",
+      "summary": "La loi du 31 juillet 1963 interdit dans les services publics les « grèves surprises », les grèves tournantes et les grèves du zèle. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1963_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "greve-mineurs-1963"
+  ]
+}

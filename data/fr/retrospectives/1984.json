@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1984,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1984",
+  "moments": [
+    {
+      "id": "loi-savary-superieur",
+      "date": "1984-01-26",
+      "title": "Loi Savary sur l'enseignement supérieur",
+      "summary": "La loi Savary du 26 janvier 1984 confirme l'autonomie des universités et affirme la notion de service public d'enseignement supérieur. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1984_en_France"
+        }
+      ]
+    },
+    {
+      "id": "manifestation-ecole-privee",
+      "date": "1984-06-24",
+      "title": "Manifestation pour l'enseignement privé à Paris",
+      "summary": "Le 24 juin 1984, une manifestation contre la réforme de l'enseignement privé réunit un million de participants à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1984_en_France"
+        }
+      ]
+    },
+    {
+      "id": "demission-mauroy",
+      "date": "1984-07-17",
+      "title": "Démission d'Alain Savary puis du gouvernement Mauroy",
+      "summary": "Le 17 juillet 1984, le ministre de l'Éducation nationale Alain Savary démissionne, puis tout le gouvernement Mauroy. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1984_en_France"
+        }
+      ]
+    },
+    {
+      "id": "lancement-canal-plus",
+      "date": "1984-11-04",
+      "title": "Lancement de Canal+",
+      "summary": "Le 4 novembre 1984, la chaîne Canal+ est lancée. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1984_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 1.3,
+      "change": 0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "fabius-1984",
+      "date": "1984-07-17",
+      "kind": "government",
+      "title": "Gouvernement Laurent Fabius",
+      "summary": "Le gouvernement de Laurent Fabius, formé en juillet 1984, ne comporte pas de ministres communistes.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1984_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "manifestation-ecole-privee",
+    "demission-mauroy"
+  ]
+}

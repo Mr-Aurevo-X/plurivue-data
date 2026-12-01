@@ -1,0 +1,175 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2010,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2010",
+  "moments": [
+    {
+      "id": "tempete-xynthia",
+      "date": "2010-02-28",
+      "title": "La tempête Xynthia ravage les côtes atlantiques",
+      "summary": "Le 28 février 2010, la tempête Xynthia ravage les côtes atlantiques et fait au moins 51 morts, notamment dans des zones littorales submersibles construites. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2010_en_France"
+        }
+      ]
+    },
+    {
+      "id": "regionales-2010",
+      "date": "2010-03-21",
+      "title": "La gauche remporte les élections régionales",
+      "summary": "Au second tour des élections régionales, le 21 mars 2010, l'alliance PS-PRG-MRC, Europe Écologie et Front de gauche obtient 54,1 % des voix et 23 régions sur 26. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2010_en_France"
+        }
+      ]
+    },
+    {
+      "id": "crues-var-2010",
+      "date": "2010-06-15",
+      "title": "Crues meurtrières dans le Var",
+      "summary": "Le 15 juin 2010, des crues exceptionnelles de la Nartuby et de l'Argens font plus de 25 morts dans la région de Draguignan. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2010_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-dissimulation-visage",
+      "date": "2010-10-11",
+      "title": "Loi interdisant la dissimulation du visage dans l'espace public",
+      "summary": "Le 11 octobre 2010 est votée la loi interdisant la dissimulation du visage dans l'espace public, au terme d'une intense polémique. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2010_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2011",
+      "value": 64978721,
+      "unit": "habitants",
+      "previous": 64658856,
+      "change": 319865,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.7,
+      "unit": "%",
+      "previous": 0.1,
+      "change": 1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.3,
+      "unit": "%",
+      "previous": 9.1,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.0,
+      "unit": "%",
+      "previous": -2.8,
+      "change": 4.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 86.3,
+      "unit": "% du PIB",
+      "previous": 84.1,
+      "change": 2.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -7.2,
+      "unit": "% du PIB",
+      "previous": -7.4,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "fillon-2010",
+      "date": "2010-11-14",
+      "kind": "government",
+      "title": "Troisième gouvernement François Fillon",
+      "summary": "Le 14 novembre 2010, François Fillon est reconduit Premier ministre et forme un nouveau gouvernement.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2010_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "tempete-xynthia",
+    "regionales-2010",
+    "crues-var-2010"
+  ]
+}

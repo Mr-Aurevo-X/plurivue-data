@@ -1,0 +1,157 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2009,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2009",
+  "moments": [
+    {
+      "id": "tempete-klaus",
+      "date": "2009-01-24",
+      "title": "La tempête Klaus frappe le Sud-Ouest",
+      "summary": "Le 24 janvier 2009, la tempête Klaus frappe le sud-ouest de la France ; de nombreux foyers sont privés d'électricité et la forêt des Landes est durement touchée. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2009_en_France"
+        }
+      ]
+    },
+    {
+      "id": "manifestations-19-mars-2009",
+      "date": "2009-03-19",
+      "title": "Manifestations pour l'emploi et les salaires",
+      "summary": "Le 19 mars 2009, des manifestations pour l'emploi et les salaires rassemblent 3 millions de personnes selon les syndicats, 1,2 million selon la police. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2009_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-mayotte",
+      "date": "2009-03-29",
+      "title": "Mayotte vote pour la départementalisation",
+      "summary": "Le 29 mars 2009, le oui l'emporte à une majorité écrasante au référendum sur la départementalisation de Mayotte. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2009_en_France"
+        }
+      ]
+    },
+    {
+      "id": "vol-af447",
+      "date": "2009-06-01",
+      "title": "Disparition du vol Rio-Paris AF447",
+      "summary": "Le 1er juin 2009, l'Airbus A330 du vol Air France AF447 Rio-Paris s'abîme dans l'Atlantique ; les 228 personnes à bord meurent. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2009_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2010",
+      "value": 64658856,
+      "unit": "habitants",
+      "previous": 64350226,
+      "change": 308630,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.1,
+      "unit": "%",
+      "previous": 3.2,
+      "change": -3.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.1,
+      "unit": "%",
+      "previous": 7.4,
+      "change": 1.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": -2.8,
+      "unit": "%",
+      "previous": 0.4,
+      "change": -3.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 84.1,
+      "unit": "% du PIB",
+      "previous": 69.8,
+      "change": 14.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -7.4,
+      "unit": "% du PIB",
+      "previous": -3.5,
+      "change": -3.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "vol-af447",
+    "tempete-klaus",
+    "referendum-mayotte"
+  ]
+}

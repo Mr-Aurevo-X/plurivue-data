@@ -1,0 +1,222 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1932,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1932",
+  "moments": [
+    {
+      "id": "loi-landry",
+      "date": "1932-03-11",
+      "title": "Loi Landry sur les allocations familiales",
+      "summary": "La loi Landry du 11 mars 1932 étend les allocations familiales à tous les salariés. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1932",
+      "date": "1932-05-01",
+      "title": "Législatives : victoire de l'Union des gauches",
+      "summary": "Les élections législatives des 1er et 8 mai 1932 sont remportées par l'Union des gauches (socialistes et radicaux).",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives-1932.htm"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-doumer",
+      "date": "1932-05-06",
+      "title": "Assassinat du président Paul Doumer",
+      "summary": "Le 6 mai 1932, le président de la République Paul Doumer est assassiné par Paul Gorgoulov. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        }
+      ]
+    },
+    {
+      "id": "election-lebrun",
+      "date": "1932-05-10",
+      "title": "Albert Lebrun élu président de la République",
+      "summary": "Le 10 mai 1932, Albert Lebrun est élu président de la République pour succéder à Paul Doumer.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "naufrage-promethee",
+      "date": "1932-07-07",
+      "title": "Naufrage du sous-marin Prométhée près de Cherbourg",
+      "summary": "Le 7 juillet 1932, le sous-marin Prométhée sombre au large du cap Lévi, près de Cherbourg ; 62 personnes meurent. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-rennes-1932",
+      "date": "1932-08-07",
+      "title": "Attentat contre un monument à Rennes",
+      "summary": "Le 7 août 1932, un attentat vise à Rennes un monument symbolisant l'union de la Bretagne à la France. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-landry",
+      "title": "Loi Landry du 11 mars 1932",
+      "summary": "Étend les allocations familiales à tous les salariés. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1932-03-11",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "tardieu-1932",
+      "date": "1932-02-20",
+      "kind": "government",
+      "title": "Troisième gouvernement André Tardieu",
+      "summary": "André Tardieu redevient président du Conseil le 20 février 1932.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1932",
+      "date": "1932-05-01",
+      "kind": "election",
+      "title": "Élections législatives des 1er et 8 mai 1932",
+      "summary": "Victoire de l'Union des gauches (socialistes et radicaux). (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-1932",
+      "date": "1932-05-10",
+      "kind": "election",
+      "title": "Élection d'Albert Lebrun",
+      "summary": "Albert Lebrun est élu président de la République le 10 mai 1932.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "herriot-1932",
+      "date": "1932-06-03",
+      "kind": "government",
+      "title": "Gouvernement Édouard Herriot",
+      "summary": "Édouard Herriot forme le 3 juin 1932 un gouvernement ; il tombe le 14 décembre sur la question du paiement des dettes de guerre aux États-Unis.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        },
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "paul-boncour-1932",
+      "date": "1932-12-18",
+      "kind": "government",
+      "title": "Gouvernement Joseph Paul-Boncour",
+      "summary": "Joseph Paul-Boncour forme un gouvernement le 18 décembre 1932. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1932_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "assassinat-doumer",
+    "legislatives-1932",
+    "loi-landry"
+  ]
+}

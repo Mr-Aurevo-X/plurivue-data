@@ -1,0 +1,134 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2000,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2000",
+  "moments": [
+    {
+      "id": "35-heures-entreprises",
+      "date": "2000-02-01",
+      "title": "La semaine de 35 heures entre en vigueur dans les entreprises de plus de 20 salariés",
+      "summary": "Le 1er février 2000, la durée hebdomadaire du travail passe à 35 heures dans les entreprises de plus de 20 salariés. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2000_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-parite-2000",
+      "date": "2000-06-06",
+      "title": "Loi sur la parité aux élections",
+      "summary": "La loi n° 2000-493 du 6 juin 2000 impose la parité dans la constitution des listes électorales. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2000_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-quinquennat",
+      "date": "2000-09-24",
+      "title": "Référendum sur le quinquennat",
+      "summary": "Le 24 septembre 2000, la réduction du mandat présidentiel à cinq ans est approuvée par référendum ; la loi constitutionnelle est promulguée le 2 octobre.",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2000_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/referendums.htm"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2001",
+      "value": 60979315,
+      "unit": "habitants",
+      "previous": 60545022,
+      "change": 434293,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.8,
+      "unit": "%",
+      "previous": 0.6,
+      "change": 1.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 4.1,
+      "unit": "%",
+      "previous": 3.4,
+      "change": 0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 59.7,
+      "unit": "% du PIB",
+      "previous": 61.4,
+      "change": -1.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -1.3,
+      "unit": "% du PIB",
+      "previous": -1.5,
+      "change": 0.2,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "referendum-quinquennat",
+    "35-heures-entreprises",
+    "loi-parite-2000"
+  ]
+}

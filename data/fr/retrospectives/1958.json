@@ -1,0 +1,152 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1958,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1958",
+  "moments": [
+    {
+      "id": "investiture-de-gaulle-1958",
+      "date": "1958-06-01",
+      "title": "L'Assemblée accorde sa confiance au gouvernement de Gaulle",
+      "summary": "Le 1er juin 1958, par 329 voix contre 224, l'Assemblée nationale accorde sa confiance au gouvernement formé par Charles de Gaulle. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1958_en_France"
+        }
+      ]
+    },
+    {
+      "id": "reacteur-g2-marcoule",
+      "date": "1958-07-21",
+      "title": "Mise en service du réacteur G2 de Marcoule",
+      "summary": "Le 21 juillet 1958, le réacteur nucléaire G2 est mis en service sur le site de Marcoule. (Information non recoupée : une seule source disponible.)",
+      "category": "energie",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1958_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-constitution-1958",
+      "date": "1958-09-28",
+      "title": "Référendum sur la Constitution de la Ve République",
+      "summary": "Le 28 septembre 1958, la Constitution de la Cinquième République est approuvée par référendum avec 82,6 % des voix. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1958_en_France"
+        }
+      ]
+    },
+    {
+      "id": "crues-gard-1958",
+      "date": "1958-09-30",
+      "title": "Crues catastrophiques du Gard et de la Cèze",
+      "summary": "Du 30 septembre au 4 octobre 1958, les crues du Gard et de la Cèze font trente-sept victimes. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1958_en_France"
+        }
+      ]
+    },
+    {
+      "id": "election-de-gaulle-1958",
+      "date": "1958-12-21",
+      "title": "Charles de Gaulle élu président de la République",
+      "summary": "Le 21 décembre 1958, Charles de Gaulle est élu président de la République et de la Communauté au suffrage indirect avec 78,5 % des voix ; il succède à René Coty le 8 janvier 1959.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1958_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "creation-unedic",
+      "date": "1958-12-31",
+      "title": "Création de l'assurance chômage",
+      "summary": "Le 31 décembre 1958, le régime d'assurance chômage des salariés (Unédic et Assedic) est créé. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1958_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "legislatives-1958",
+      "date": "1958-11-23",
+      "kind": "election",
+      "title": "Élections législatives des 23 et 30 novembre 1958",
+      "summary": "Premières élections législatives de la Ve République. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-1958.htm"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-1958",
+      "date": "1958-12-21",
+      "kind": "election",
+      "title": "Élection de Charles de Gaulle",
+      "summary": "Élu au suffrage indirect avec 78,5 % des voix.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1958_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "referendum-constitution-1958",
+    "election-de-gaulle-1958",
+    "investiture-de-gaulle-1958"
+  ]
+}

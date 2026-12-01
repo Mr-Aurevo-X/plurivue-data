@@ -1,0 +1,135 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1973,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1973",
+  "moments": [
+    {
+      "id": "legislatives-1973",
+      "date": "1973-03-04",
+      "title": "Victoire de la droite aux législatives",
+      "summary": "Les élections législatives des 4 et 11 mars 1973 sont remportées par la droite ; le PCF arrive en tête des partis de gauche.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1973_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "periph-acheve",
+      "date": "1973-04-25",
+      "title": "Achèvement du boulevard périphérique de Paris",
+      "summary": "Le 25 avril 1973, le dernier tronçon du boulevard périphérique de Paris est inauguré. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1973_en_France"
+        }
+      ]
+    },
+    {
+      "id": "greve-lip",
+      "date": "1973-06-12",
+      "title": "Début du conflit Lip à Besançon",
+      "summary": "Le 12 juin 1973 commence la grève Lip à Besançon : les ouvriers occupent l'usine et vendent le stock de montres ; le conflit dure jusqu'au 29 janvier 1974. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1973_en_France"
+        }
+      ]
+    },
+    {
+      "id": "rassemblement-larzac",
+      "date": "1973-08-25",
+      "title": "Rassemblement du Larzac",
+      "summary": "Les 25 et 26 août 1973, 80 000 personnes se rassemblent près de La Cavalerie contre l'extension du camp militaire du Larzac. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1973_en_France"
+        }
+      ]
+    },
+    {
+      "id": "tour-montparnasse",
+      "date": "1973-09-13",
+      "title": "Inauguration de la tour Montparnasse",
+      "summary": "Le 13 septembre 1973, la tour Montparnasse est inaugurée. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1973_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "legislatives-1973",
+      "date": "1973-03-04",
+      "kind": "election",
+      "title": "Élections législatives des 4 et 11 mars 1973",
+      "summary": "Victoire de la droite ; le PCF arrive en tête des partis de gauche.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1973_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "messmer-1973",
+      "date": "1973-04-02",
+      "kind": "government",
+      "title": "Deuxième gouvernement Pierre Messmer",
+      "summary": "Pierre Messmer forme son deuxième gouvernement le 2 avril 1973. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "legislatives-1973",
+    "greve-lip"
+  ]
+}

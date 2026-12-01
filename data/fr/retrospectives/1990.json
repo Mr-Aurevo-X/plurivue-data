@@ -1,0 +1,111 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1990,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1990",
+  "moments": [
+    {
+      "id": "profanation-carpentras",
+      "date": "1990-05-10",
+      "title": "Profanation du cimetière juif de Carpentras",
+      "summary": "Le 10 mai 1990 au matin est découverte la profanation de 34 tombes juives à Carpentras. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1990_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-gayssot",
+      "date": "1990-07-13",
+      "title": "Loi Gayssot contre les actes racistes",
+      "summary": "La loi Gayssot du 13 juillet 1990 tend à réprimer tout acte raciste, antisémite ou xénophobe. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1990_en_France"
+        }
+      ]
+    },
+    {
+      "id": "emeutes-vaulx-en-velin",
+      "date": "1990-10-06",
+      "title": "Émeutes à Vaulx-en-Velin",
+      "summary": "Le 6 octobre 1990, des émeutes éclatent à Vaulx-en-Velin après la mort accidentelle de Thomas Claudio. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1990_en_France"
+        }
+      ]
+    },
+    {
+      "id": "censure-csg",
+      "date": "1990-11-16",
+      "title": "Le gouvernement Rocard échappe à la censure sur la CSG",
+      "summary": "Le 16 novembre 1990, une motion de censure est déposée contre le projet de contribution sociale généralisée ; le gouvernement Rocard n'est pas renversé. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1990_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-gayssot",
+      "title": "Loi Gayssot du 13 juillet 1990",
+      "summary": "Réprime tout acte raciste, antisémite ou xénophobe. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1990-07-13",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1990_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.8,
+      "unit": "%",
+      "previous": 4.4,
+      "change": -1.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "censure-csg",
+    "loi-gayssot",
+    "profanation-carpentras"
+  ]
+}

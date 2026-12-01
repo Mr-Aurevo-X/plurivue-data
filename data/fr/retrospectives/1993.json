@@ -1,0 +1,164 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1993,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1993",
+  "moments": [
+    {
+      "id": "legislatives-1993",
+      "date": "1993-03-21",
+      "title": "Victoire massive de la droite aux législatives",
+      "summary": "Aux élections législatives des 21 et 28 mars 1993, le RPR et l'UDF obtiennent 472 députés.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1993_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "suicide-beregovoy",
+      "date": "1993-05-01",
+      "title": "Suicide de Pierre Bérégovoy",
+      "summary": "Le 1er mai 1993, l'ancien Premier ministre Pierre Bérégovoy se suicide. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1993_en_France"
+        }
+      ]
+    },
+    {
+      "id": "prise-otages-neuilly",
+      "date": "1993-05-13",
+      "title": "Prise d'otages dans une école maternelle de Neuilly",
+      "summary": "Le 13 mai 1993, Erick Schmitt prend en otage une classe d'école maternelle à Neuilly-sur-Seine ; il est abattu par le RAID. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1993_en_France"
+        }
+      ]
+    },
+    {
+      "id": "emprunt-balladur",
+      "date": "1993-05-25",
+      "title": "Lancement de l'emprunt Balladur",
+      "summary": "Le 25 mai 1993, l'emprunt Balladur, emprunt national de 40 milliards de francs à 6 %, est lancé ; 110 milliards sont récoltés. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1993_en_France"
+        }
+      ]
+    },
+    {
+      "id": "reforme-nationalite-1993",
+      "date": "1993-06-24",
+      "title": "Réforme du code de la nationalité",
+      "summary": "Le 24 juin 1993, la loi de réforme du code de la nationalité est adoptée. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1993_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1994",
+      "value": 59104320,
+      "unit": "habitants",
+      "previous": 58885929,
+      "change": 218391,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": -0.4,
+      "unit": "%",
+      "previous": 1.5,
+      "change": -1.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "legislatives-1993",
+      "date": "1993-03-21",
+      "kind": "election",
+      "title": "Élections législatives des 21 et 28 mars 1993",
+      "summary": "Le RPR et l'UDF obtiennent 472 députés à l'Assemblée nationale.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1993_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "balladur-1993",
+      "date": "1993-03-29",
+      "kind": "government",
+      "title": "Gouvernement Édouard Balladur (deuxième cohabitation)",
+      "summary": "Le gouvernement Balladur commence le 29 mars 1993 ; Charles Pasqua revient à l'Intérieur.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1993_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "legislatives-1993",
+    "suicide-beregovoy"
+  ]
+}

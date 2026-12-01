@@ -1,0 +1,151 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1927,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1927",
+  "moments": [
+    {
+      "id": "crue-lot-1927",
+      "date": "1927-03-09",
+      "title": "Crue de la rivière Lot",
+      "summary": "Les 9 et 10 mars 1927, le Lot connaît une crue. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1927_en_France"
+        }
+      ]
+    },
+    {
+      "id": "retour-scrutin-arrondissement",
+      "date": "1927-07-21",
+      "title": "Rétablissement du scrutin d'arrondissement",
+      "summary": "La loi du 21 juillet 1927 rétablit le scrutin majoritaire uninominal à deux tours dans le cadre de l'arrondissement pour l'élection des députés.",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1927_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives-1928.htm"
+        }
+      ]
+    },
+    {
+      "id": "loi-nationalite-1927",
+      "date": "1927-08-10",
+      "title": "Nouvelle loi sur la nationalité",
+      "summary": "La loi du 10 août 1927 sur la nationalité ramène de dix à trois ans la durée de résidence nécessaire pour être naturalisé. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1927_en_France"
+        }
+      ]
+    },
+    {
+      "id": "coupe-davis-1927",
+      "date": "1927-09-10",
+      "title": "La France remporte pour la première fois la Coupe Davis",
+      "summary": "Le 10 septembre 1927, l'équipe de France de tennis, celle des « Quatre Mousquetaires », remporte pour la première fois la Coupe Davis. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1927_en_France"
+        }
+      ]
+    },
+    {
+      "id": "fondation-croix-de-feu",
+      "date": "1927-11-26",
+      "title": "Fondation des Croix-de-Feu",
+      "summary": "Le 26 novembre 1927, Maurice d'Hartoy fonde les Croix-de-Feu, mouvement d'anciens combattants. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1927_en_France"
+        }
+      ]
+    },
+    {
+      "id": "gratuite-sixieme-1927",
+      "date": "1927-12-27",
+      "title": "Gratuité des lycées en classe de sixième",
+      "summary": "La loi de finances du 27 décembre 1927 accorde la gratuité dans les lycées en classe de sixième, étendue jusqu'à la troisième l'année suivante. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1927_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-scrutin-1927",
+      "title": "Loi du 21 juillet 1927 sur l'élection des députés",
+      "summary": "Rétablit le scrutin majoritaire uninominal à deux tours dans le cadre de l'arrondissement.",
+      "adopted_on": "1927-07-21",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1927_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-1928.htm"
+        }
+      ]
+    },
+    {
+      "id": "loi-nationalite-1927",
+      "title": "Loi du 10 août 1927 sur la nationalité",
+      "summary": "Réduit de dix à trois ans la durée de résidence exigée pour la naturalisation. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1927-08-10",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1927_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "retour-scrutin-arrondissement",
+    "loi-nationalite-1927"
+  ]
+}

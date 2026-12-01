@@ -1,0 +1,102 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1948,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1948",
+  "moments": [
+    {
+      "id": "loi-andre-marie",
+      "date": "1948-08-17",
+      "title": "Loi André Marie de redressement économique et financier",
+      "summary": "La loi André Marie du 17 août 1948 de redressement économique et financier amorce une réforme du système fiscal. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1948_en_France"
+        }
+      ]
+    },
+    {
+      "id": "greve-mineurs-1948",
+      "date": "1948-10-04",
+      "title": "Grève des mineurs organisée par la CGT",
+      "summary": "Du 4 octobre au 29 novembre 1948, la CGT organise une grève des mineurs ; le gouvernement rappelle 60 000 réservistes le 11 octobre. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1948_en_France"
+        }
+      ]
+    },
+    {
+      "id": "fusillade-firminy",
+      "date": "1948-10-21",
+      "title": "Deux mineurs tués à Firminy",
+      "summary": "Le 21 octobre 1948, à Firminy, près de Saint-Étienne, les CRS tirent sur une manifestation de mineurs : deux morts et plusieurs dizaines de blessés. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1948_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "marie-1948",
+      "date": "1948-07-24",
+      "kind": "government",
+      "title": "Gouvernement André Marie",
+      "summary": "Le radical André Marie forme un gouvernement le 24 juillet 1948 ; il tombe le 27 août.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1948_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1945-1958.htm"
+        }
+      ]
+    },
+    {
+      "id": "queuille-1948",
+      "date": "1948-09-11",
+      "kind": "government",
+      "title": "Premier gouvernement Henri Queuille",
+      "summary": "Le premier gouvernement Queuille commence le 11 septembre 1948, jusqu'au 5 octobre 1949.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1948_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1945-1958.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "greve-mineurs-1948",
+    "loi-andre-marie"
+  ]
+}

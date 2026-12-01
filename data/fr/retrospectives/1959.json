@@ -1,0 +1,133 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1959,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1959",
+  "moments": [
+    {
+      "id": "ordonnance-lois-finances",
+      "date": "1959-01-02",
+      "title": "Ordonnance sur les lois de finances",
+      "summary": "L'ordonnance du 2 janvier 1959 définit l'unicité du budget de l'État : impôts et dépenses sont votés chaque année par le Parlement dans une loi de finances. (Information non recoupée : une seule source disponible.)",
+      "category": "budget",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1959_en_France"
+        }
+      ]
+    },
+    {
+      "id": "de-gaulle-president-1959",
+      "date": "1959-01-08",
+      "title": "Charles de Gaulle prend ses fonctions de président",
+      "summary": "Le 8 janvier 1959, Charles de Gaulle devient officiellement le premier président de la Cinquième République, pour sept ans.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1959_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "ministere-culture",
+      "date": "1959-02-03",
+      "title": "Décret sur le nouveau ministère de la Culture",
+      "summary": "Le décret du 3 février 1959 fixe les attributions du nouveau ministère de la Culture confié à André Malraux. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1959_en_France"
+        }
+      ]
+    },
+    {
+      "id": "catastrophe-malpasset",
+      "date": "1959-12-02",
+      "title": "Rupture du barrage de Malpasset à Fréjus",
+      "summary": "Le 2 décembre 1959, le barrage de Malpasset, sur les hauteurs de Fréjus, cède et fait 423 morts. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1959_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-debre-enseignement",
+      "date": "1959-12-31",
+      "title": "Loi Debré sur l'enseignement privé",
+      "summary": "La loi Debré du 31 décembre 1959 organise les rapports entre l'État et l'enseignement privé sous contrat. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1959_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-debre",
+      "title": "Loi Debré du 31 décembre 1959",
+      "summary": "Rapports entre l'État et les établissements d'enseignement privés sous contrat. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1959-12-31",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1959_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "debre-1959",
+      "date": "1959-01-09",
+      "kind": "government",
+      "title": "Gouvernement Michel Debré",
+      "summary": "Michel Debré est Premier ministre à partir du 9 janvier 1959 ; André Malraux devient ministre des Affaires culturelles. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1959_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "catastrophe-malpasset",
+    "de-gaulle-president-1959",
+    "loi-debre-enseignement"
+  ]
+}

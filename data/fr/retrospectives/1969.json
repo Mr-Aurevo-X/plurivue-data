@@ -1,0 +1,141 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1969,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1969",
+  "moments": [
+    {
+      "id": "referendum-1969",
+      "date": "1969-04-27",
+      "title": "Rejet du référendum sur le Sénat et la régionalisation",
+      "summary": "Le 27 avril 1969, le projet de réforme du Sénat et de régionalisation est rejeté par référendum par 52,41 % des suffrages exprimés. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1969_en_France"
+        }
+      ]
+    },
+    {
+      "id": "demission-de-gaulle-1969",
+      "date": "1969-04-28",
+      "title": "Démission du général de Gaulle",
+      "summary": "Le 28 avril 1969, après le rejet du référendum, Charles de Gaulle annonce sa démission ; Alain Poher, président du Sénat, assure l'intérim.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1969_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "election-pompidou",
+      "date": "1969-06-15",
+      "title": "Georges Pompidou élu président de la République",
+      "summary": "Le 15 juin 1969, Georges Pompidou est élu président avec 58,2 % des suffrages contre 41,8 % à Alain Poher.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1969_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "devaluation-1969",
+      "date": "1969-08-08",
+      "title": "Dévaluation du franc de 11,1 %",
+      "summary": "Le 8 août 1969, le franc est dévalué de 11,1 %. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1969_en_France"
+        }
+      ]
+    },
+    {
+      "id": "nouvelle-societe",
+      "date": "1969-09-16",
+      "title": "Discours de Jacques Chaban-Delmas sur la « Nouvelle société »",
+      "summary": "Le 16 septembre 1969, le Premier ministre Jacques Chaban-Delmas présente aux députés son projet de « Nouvelle société ». (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1969_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "presidentielle-1969",
+      "date": "1969-06-15",
+      "kind": "election",
+      "title": "Élection présidentielle de 1969",
+      "summary": "Georges Pompidou est élu au second tour avec 58,2 %.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1969_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "chaban-delmas-1969",
+      "date": "1969-06-21",
+      "kind": "government",
+      "title": "Gouvernement Jacques Chaban-Delmas",
+      "summary": "Jacques Chaban-Delmas forme le gouvernement ; Valéry Giscard d'Estaing revient aux Finances. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1969_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "demission-de-gaulle-1969",
+    "election-pompidou",
+    "referendum-1969"
+  ]
+}

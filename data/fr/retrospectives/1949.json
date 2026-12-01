@@ -1,0 +1,113 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1949,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1949",
+  "moments": [
+    {
+      "id": "devaluation-avril-1949",
+      "date": "1949-04-27",
+      "title": "Dévaluation du franc de 17 %",
+      "summary": "Le 27 avril 1949, le franc est dévalué de 17 %. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1949_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-publications-jeunesse",
+      "date": "1949-07-16",
+      "title": "Loi sur les publications destinées à la jeunesse",
+      "summary": "La loi du 16 juillet 1949 encadre les publications destinées à la jeunesse. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1949_en_France"
+        }
+      ]
+    },
+    {
+      "id": "incendie-landes-1949",
+      "date": "1949-08-19",
+      "title": "Incendie de la forêt des Landes",
+      "summary": "Le 19 août 1949 débute l'incendie de la forêt des Landes, qui fait 82 morts. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1949_en_France"
+        }
+      ]
+    },
+    {
+      "id": "devaluation-septembre-1949",
+      "date": "1949-09-19",
+      "title": "Nouvelle dévaluation du franc",
+      "summary": "Le 19 septembre 1949, le franc est à nouveau dévalué, de 22,27 %. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1949_en_France"
+        }
+      ]
+    },
+    {
+      "id": "mort-cerdan",
+      "date": "1949-10-28",
+      "title": "Marcel Cerdan tué dans un accident d'avion",
+      "summary": "Le 28 octobre 1949, le boxeur Marcel Cerdan est tué dans l'accident du vol Paris-New York d'Air France. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1949_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "bidault-1949",
+      "date": "1949-10-27",
+      "kind": "government",
+      "title": "Second gouvernement Georges Bidault",
+      "summary": "Le second gouvernement Bidault commence le 27 octobre 1949, après la chute du gouvernement Queuille le 6 octobre. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1949_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "incendie-landes-1949",
+    "devaluation-septembre-1949"
+  ]
+}

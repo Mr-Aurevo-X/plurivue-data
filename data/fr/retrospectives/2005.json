@@ -1,0 +1,160 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2005,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2005",
+  "moments": [
+    {
+      "id": "charte-environnement",
+      "date": "2005-03-01",
+      "title": "Promulgation de la Charte de l'environnement",
+      "summary": "Le 1er mars 2005, la Charte de l'environnement est promulguée et intégrée au préambule de la Constitution. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2005_en_France"
+        }
+      ]
+    },
+    {
+      "id": "clichy-sous-bois-2005",
+      "date": "2005-10-27",
+      "title": "Mort de deux adolescents à Clichy-sous-Bois et début des émeutes",
+      "summary": "Le 27 octobre 2005, deux mineurs poursuivis par la police meurent électrocutés dans un transformateur à Clichy-sous-Bois ; les émeutes commencent le lendemain. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2005_en_France"
+        }
+      ]
+    },
+    {
+      "id": "etat-urgence-2005",
+      "date": "2005-11-08",
+      "title": "Proclamation de l'état d'urgence",
+      "summary": "Le 8 novembre 2005, le gouvernement proclame l'état d'urgence dans les communes touchées par les violences ; il est prolongé de trois mois par un vote du 15 novembre. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2005_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2005_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2006",
+      "value": 63229635,
+      "unit": "habitants",
+      "previous": 62772870,
+      "change": 456765,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 2.3,
+      "change": -0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.9,
+      "unit": "%",
+      "previous": 8.9,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 2.9,
+      "change": -1.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 68.2,
+      "unit": "% du PIB",
+      "previous": 66.9,
+      "change": 1.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.5,
+      "unit": "% du PIB",
+      "previous": -3.6,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "villepin-2005",
+      "date": "2005-05-31",
+      "kind": "government",
+      "title": "Gouvernement Dominique de Villepin",
+      "summary": "Dominique de Villepin est nommé Premier ministre le 31 mai 2005 en remplacement de Jean-Pierre Raffarin. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2005_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "clichy-sous-bois-2005",
+    "etat-urgence-2005",
+    "charte-environnement"
+  ]
+}

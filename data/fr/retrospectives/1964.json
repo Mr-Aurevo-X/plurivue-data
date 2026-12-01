@@ -1,0 +1,67 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1964,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1964",
+  "moments": [
+    {
+      "id": "prefets-region",
+      "date": "1964-03-14",
+      "title": "Création des préfets de région",
+      "summary": "Le 14 mars 1964, un décret institue les commissions de développement économique régional ; les 22 circonscriptions d'action régionale sont dotées d'un préfet de région. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1964_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-ortf",
+      "date": "1964-06-27",
+      "title": "Création de l'ORTF",
+      "summary": "La loi du 27 juin 1964 crée l'Office de radiodiffusion-télévision française (ORTF), qui remplace la RTF. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1964_en_France"
+        }
+      ]
+    },
+    {
+      "id": "reorganisation-region-parisienne",
+      "date": "1964-07-10",
+      "title": "Réorganisation des départements de la région parisienne",
+      "summary": "La loi du 10 juillet 1964 programme la suppression de la Seine et de la Seine-et-Oise au profit de nouveaux départements, dont les Yvelines, l'Essonne, les Hauts-de-Seine, la Seine-Saint-Denis et le Val-de-Marne. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1964_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "reorganisation-region-parisienne",
+    "prefets-region"
+  ]
+}

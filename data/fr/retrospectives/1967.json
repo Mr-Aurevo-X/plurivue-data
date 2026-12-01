@@ -1,0 +1,134 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1967,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1967",
+  "moments": [
+    {
+      "id": "legislatives-1967",
+      "date": "1967-03-05",
+      "title": "Législatives : courte majorité pour les gaullistes",
+      "summary": "Aux élections législatives des 5 et 12 mars 1967, la gauche progresse ; le Comité d'action pour la Ve République conserve une courte majorité avec 244 sièges sur 486.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1967_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "torrey-canyon",
+      "date": "1967-03-18",
+      "title": "Naufrage du Torrey Canyon et marée noire en Bretagne",
+      "summary": "Le 18 mars 1967, le naufrage du Torrey Canyon provoque la première grande pollution des plages de Bretagne. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1967_en_France"
+        }
+      ]
+    },
+    {
+      "id": "creation-anpe",
+      "date": "1967-07-13",
+      "title": "Création de l'Agence nationale pour l'emploi",
+      "summary": "Le 13 juillet 1967, une ordonnance crée l'Agence nationale pour l'emploi ; le pays compte alors 300 000 chômeurs. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1967_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-neuwirth",
+      "date": "1967-12-28",
+      "title": "Loi Neuwirth sur la contraception",
+      "summary": "La loi Neuwirth sur la contraception, votée par l'Assemblée le 19 décembre 1967, est promulguée le 28 décembre ; elle autorise la fabrication et l'importation de contraceptifs oraux. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1967_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-neuwirth",
+      "title": "Loi Neuwirth du 28 décembre 1967",
+      "summary": "Autorise la contraception, notamment orale. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1967-12-28",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1967_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "legislatives-1967",
+      "date": "1967-03-05",
+      "kind": "election",
+      "title": "Élections législatives des 5 et 12 mars 1967",
+      "summary": "Courte majorité pour la droite : 244 sièges sur 486.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1967_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "pompidou-1967",
+      "date": "1967-04-06",
+      "kind": "government",
+      "title": "Troisième gouvernement Georges Pompidou",
+      "summary": "Georges Pompidou forme son troisième gouvernement le 6 avril 1967. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/gouvernements.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "loi-neuwirth",
+    "legislatives-1967",
+    "torrey-canyon"
+  ]
+}

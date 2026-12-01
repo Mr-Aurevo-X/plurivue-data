@@ -1,0 +1,210 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2018,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2018",
+  "moments": [
+    {
+      "id": "abandon-notre-dame-des-landes",
+      "date": "2018-01-17",
+      "title": "Abandon du projet d'aéroport de Notre-Dame-des-Landes",
+      "summary": "Le 17 janvier 2018, le gouvernement décide l'abandon du projet d'aéroport du Grand Ouest à Notre-Dame-des-Landes. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentats-trebes",
+      "date": "2018-03-23",
+      "title": "Attentats de Carcassonne et Trèbes",
+      "summary": "Le 23 mars 2018, des attentats sont commis à Carcassonne et à Trèbes, dans l'Aude. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_en_France"
+        }
+      ]
+    },
+    {
+      "id": "affaire-benalla",
+      "date": "2018-07-18",
+      "title": "Début de l'affaire Benalla",
+      "summary": "Le 18 juillet 2018 commence l'affaire Benalla, du nom d'un proche collaborateur d'Emmanuel Macron. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_en_France"
+        }
+      ]
+    },
+    {
+      "id": "referendum-nouvelle-caledonie-2018",
+      "date": "2018-11-04",
+      "title": "La Nouvelle-Calédonie refuse l'indépendance",
+      "summary": "Le 4 novembre 2018, lors du référendum sur l'indépendance de la Nouvelle-Calédonie, celle-ci est refusée par 56,6 % des suffrages exprimés. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_en_France"
+        }
+      ]
+    },
+    {
+      "id": "effondrement-rue-aubagne",
+      "date": "2018-11-05",
+      "title": "Effondrement d'immeubles à Marseille",
+      "summary": "Le 5 novembre 2018, l'effondrement d'immeubles à Marseille fait huit morts. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_en_France"
+        }
+      ]
+    },
+    {
+      "id": "gilets-jaunes",
+      "date": "2018-11-17",
+      "title": "Début du mouvement des Gilets jaunes",
+      "summary": "À partir du 17 novembre 2018, le mouvement des Gilets jaunes proteste contre la hausse des prix du carburant ; le 1er décembre, la manifestation de « l'acte 3 » dégénère en émeute à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-strasbourg",
+      "date": "2018-12-11",
+      "title": "Attentat de Strasbourg",
+      "summary": "Le 11 décembre 2018, un attentat terroriste islamiste fait cinq morts à Strasbourg. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2018_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2019",
+      "value": 67290471,
+      "unit": "habitants",
+      "previous": 67026224,
+      "change": 264247,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 2.1,
+      "unit": "%",
+      "previous": 1.2,
+      "change": 0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 9.1,
+      "unit": "%",
+      "previous": 9.4,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.6,
+      "unit": "%",
+      "previous": 2.1,
+      "change": -0.5,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 98.5,
+      "unit": "% du PIB",
+      "previous": 98.8,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -2.3,
+      "unit": "% du PIB",
+      "previous": -3.4,
+      "change": 1.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "gilets-jaunes",
+    "referendum-nouvelle-caledonie-2018",
+    "attentat-strasbourg"
+  ]
+}

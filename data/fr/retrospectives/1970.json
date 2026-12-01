@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1970,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1970",
+  "moments": [
+    {
+      "id": "creation-smic",
+      "date": "1970-01-02",
+      "title": "Création du SMIC",
+      "summary": "Le 2 janvier 1970, le salaire minimum interprofessionnel de croissance (SMIC) est créé. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1970_en_France"
+        }
+      ]
+    },
+    {
+      "id": "avalanche-val-d-isere",
+      "date": "1970-02-10",
+      "title": "Avalanche meurtrière à Val-d'Isère",
+      "summary": "Le 10 février 1970, une avalanche sur le chalet de l'UCPA à Val-d'Isère fait 39 morts. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1970_en_France"
+        }
+      ]
+    },
+    {
+      "id": "autorite-parentale",
+      "date": "1970-06-04",
+      "title": "L'autorité parentale remplace l'autorité paternelle",
+      "summary": "Le 4 juin 1970, une réforme institue l'autorité parentale, partagée entre le père et la mère, en remplacement de l'autorité paternelle. (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1970_en_France"
+        }
+      ]
+    },
+    {
+      "id": "incendie-5-7",
+      "date": "1970-11-01",
+      "title": "Incendie du dancing « 5-7 » à Saint-Laurent-du-Pont",
+      "summary": "Le 1er novembre 1970, l'incendie du dancing « 5-7 » à Saint-Laurent-du-Pont fait 146 morts parmi des jeunes de moins de 25 ans. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1970_en_France"
+        }
+      ]
+    },
+    {
+      "id": "mort-de-gaulle",
+      "date": "1970-11-09",
+      "title": "Mort du général de Gaulle",
+      "summary": "Le 9 novembre 1970, le général Charles de Gaulle meurt à Colombey-les-Deux-Églises. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1970_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-autorite-parentale",
+      "title": "Loi du 4 juin 1970 relative à l'autorité parentale",
+      "summary": "L'autorité parentale, partagée entre le père et la mère, remplace l'autorité paternelle. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1970-06-04",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1970_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "mort-de-gaulle",
+    "incendie-5-7",
+    "creation-smic"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1954,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1954",
+  "moments": [
+    {
+      "id": "gouvernement-mendes-france",
+      "date": "1954-06-18",
+      "title": "Pierre Mendès France président du Conseil",
+      "summary": "Le 18 juin 1954 commence le gouvernement de Pierre Mendès France, qui dure jusqu'au 5 février 1955. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1954_en_France"
+        }
+      ]
+    },
+    {
+      "id": "rejet-ced",
+      "date": "1954-08-30",
+      "title": "L'Assemblée refuse de ratifier le traité de la CED",
+      "summary": "Le 30 août 1954, l'Assemblée nationale refuse, sans débat sur le fond, de ratifier le traité instituant la Communauté européenne de défense. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1954_en_France"
+        }
+      ]
+    },
+    {
+      "id": "condamnation-dominici",
+      "date": "1954-11-28",
+      "title": "Gaston Dominici condamné à mort",
+      "summary": "Le 28 novembre 1954, Gaston Dominici est condamné à mort pour le triple meurtre de Lurs. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1954_en_France"
+        }
+      ]
+    },
+    {
+      "id": "reforme-constitutionnelle-1954",
+      "date": "1954-11-30",
+      "title": "Révision constitutionnelle : fin de la double investiture",
+      "summary": "Le 30 novembre 1954, une révision constitutionnelle est votée, qui renonce notamment à la double investiture du président du Conseil. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1954_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "coty-1954",
+      "date": "1954-01-16",
+      "kind": "government",
+      "title": "Début de la présidence de René Coty",
+      "summary": "René Coty prend ses fonctions de président de la République le 16 janvier 1954. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1954_en_France"
+        }
+      ]
+    },
+    {
+      "id": "mendes-france-1954",
+      "date": "1954-06-18",
+      "kind": "government",
+      "title": "Gouvernement Pierre Mendès France",
+      "summary": "En fonction du 18 juin 1954 au 5 février 1955. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1954_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "rejet-ced",
+    "gouvernement-mendes-france"
+  ]
+}

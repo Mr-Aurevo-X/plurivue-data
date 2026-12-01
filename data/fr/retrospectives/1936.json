@@ -1,0 +1,276 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1936,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1936",
+  "moments": [
+    {
+      "id": "victoire-front-populaire",
+      "date": "1936-04-26",
+      "title": "Le Front populaire remporte les élections législatives",
+      "summary": "Aux élections législatives des 26 avril et 3 mai 1936, le Front populaire obtient 375 députés contre 220 à l'opposition ; les députés communistes passent de 10 à 72.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives-1936.htm"
+        }
+      ]
+    },
+    {
+      "id": "gouvernement-blum",
+      "date": "1936-06-04",
+      "title": "Premier gouvernement Léon Blum, avec trois femmes",
+      "summary": "Le 4 juin 1936, Léon Blum forme le premier gouvernement à direction socialiste ; pour la première fois, trois femmes y entrent comme sous-secrétaires d'État : Irène Joliot-Curie, Cécile Brunschvicg et Suzanne Lacore.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "accords-matignon",
+      "date": "1936-06-07",
+      "title": "Signature des accords de Matignon",
+      "summary": "Dans la nuit du 7 au 8 juin 1936, la CGT, les délégués du patronat et le gouvernement signent les accords de Matignon. (Information non recoupée : une seule source disponible.)",
+      "category": "syndicats",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "conges-payes",
+      "date": "1936-06-20",
+      "title": "Loi instituant les congés payés",
+      "summary": "La loi du 20 juin 1936 institue deux semaines de congés payés. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "semaine-40-heures",
+      "date": "1936-06-21",
+      "title": "Loi sur la semaine de 40 heures",
+      "summary": "La loi du 21 juin 1936 sur la réglementation du travail prévoit la semaine de 40 heures. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-jean-zay-14-ans",
+      "date": "1936-08-09",
+      "title": "Scolarité obligatoire jusqu'à 14 ans",
+      "summary": "La loi Jean Zay du 9 août 1936 prolonge l'obligation scolaire jusqu'à 14 ans. (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "office-du-ble",
+      "date": "1936-08-15",
+      "title": "Création de l'Office national interprofessionnel du blé",
+      "summary": "La loi du 15 août 1936 institue l'Office national interprofessionnel du blé, chargé de stabiliser les cours agricoles. (Information non recoupée : une seule source disponible.)",
+      "category": "matieres",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "devaluation-1936",
+      "date": "1936-10-01",
+      "title": "Dévaluation du franc",
+      "summary": "La loi monétaire du 1er octobre 1936 dévalue le franc de 29 %, sur la base d'un franc pour 44,1 milligrammes d'or fin. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-conges-payes",
+      "title": "Loi du 20 juin 1936 sur les congés payés",
+      "summary": "Institue deux semaines de congés payés. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1936-06-20",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-40-heures",
+      "title": "Loi du 21 juin 1936 sur la semaine de 40 heures",
+      "summary": "Réglementation du travail prévoyant la semaine de 40 heures. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1936-06-21",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-conventions-collectives",
+      "title": "Loi du 24 juin 1936 sur les conventions collectives",
+      "summary": "Adoptée sur le rapport d'Ambroise Croizat. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1936-06-24",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-jean-zay",
+      "title": "Loi Jean Zay du 9 août 1936",
+      "summary": "Prolonge l'obligation scolaire jusqu'à 14 ans. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1936-08-09",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-nationalisation-armement",
+      "title": "Loi du 11 août 1936 sur la nationalisation des industries d'armement",
+      "summary": "L'industrie aéronautique est réorganisée en six sociétés nationales de constructions aéronautiques. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1936-08-11",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [
+    {
+      "id": "sarraut-1936",
+      "date": "1936-01-24",
+      "kind": "government",
+      "title": "Gouvernement Albert Sarraut",
+      "summary": "Albert Sarraut forme le 24 janvier 1936 un cabinet dit « de transition », jusqu'au 4 juin.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-1936",
+      "date": "1936-04-26",
+      "kind": "election",
+      "title": "Élections législatives des 26 avril et 3 mai 1936",
+      "summary": "Victoire du Front populaire : 375 députés contre 220 à l'opposition.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives-1936.htm"
+        }
+      ]
+    },
+    {
+      "id": "blum-1936",
+      "date": "1936-06-04",
+      "kind": "government",
+      "title": "Premier gouvernement Léon Blum",
+      "summary": "Gouvernement de Front populaire ; les communistes le soutiennent sans y participer.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1936_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "victoire-front-populaire",
+    "accords-matignon",
+    "conges-payes"
+  ]
+}

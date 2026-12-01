@@ -1,0 +1,182 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1998,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1998",
+  "moments": [
+    {
+      "id": "stade-de-france",
+      "date": "1998-01-28",
+      "title": "Inauguration du Stade de France",
+      "summary": "Le 28 janvier 1998, le Stade de France est inauguré à Saint-Denis. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1998_en_France"
+        }
+      ]
+    },
+    {
+      "id": "assassinat-erignac",
+      "date": "1998-02-06",
+      "title": "Assassinat du préfet Claude Érignac",
+      "summary": "Le 6 février 1998, le préfet de Corse Claude Érignac est assassiné. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1998_en_France"
+        }
+      ]
+    },
+    {
+      "id": "condamnation-papon",
+      "date": "1998-04-02",
+      "title": "Maurice Papon condamné",
+      "summary": "Le 2 avril 1998, Maurice Papon est condamné à dix ans de prison pour complicité de crime contre l'humanité. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1998_en_France"
+        }
+      ]
+    },
+    {
+      "id": "accords-noumea",
+      "date": "1998-05-05",
+      "title": "Signature de l'accord de Nouméa",
+      "summary": "Le 5 mai 1998, l'accord de Nouméa sur la Nouvelle-Calédonie est signé ; il est approuvé par référendum le 8 novembre avec 72 % de oui. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1998_en_France"
+        },
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1998_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-aubry-35-heures",
+      "date": "1998-06-13",
+      "title": "Adoption de la loi Aubry sur les 35 heures",
+      "summary": "Le 13 juin 1998, la loi de Martine Aubry sur les 35 heures est adoptée, malgré l'opposition du patronat. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1998_en_France"
+        }
+      ]
+    },
+    {
+      "id": "france-championne-du-monde-1998",
+      "date": "1998-07-12",
+      "title": "La France championne du monde de football",
+      "summary": "Le 12 juillet 1998, la France bat le Brésil 3 à 0 en finale de la Coupe du monde de football et remporte son premier titre mondial. (Information non recoupée : une seule source disponible.)",
+      "category": "sport",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1998_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 1999",
+      "value": 60158533,
+      "unit": "habitants",
+      "previous": 59934884,
+      "change": 223649,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.7,
+      "unit": "%",
+      "previous": 1.3,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.5,
+      "unit": "%",
+      "previous": 2.5,
+      "change": 1.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 62.1,
+      "unit": "% du PIB",
+      "previous": 62.0,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -2.4,
+      "unit": "% du PIB",
+      "previous": -3.7,
+      "change": 1.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "france-championne-du-monde-1998",
+    "assassinat-erignac",
+    "accords-noumea"
+  ]
+}

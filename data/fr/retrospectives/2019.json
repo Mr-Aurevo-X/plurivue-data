@@ -1,0 +1,157 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2019,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2019",
+  "moments": [
+    {
+      "id": "europeennes-2019-france",
+      "date": "2019-05-26",
+      "title": "Le RN arrive en tête des européennes en France",
+      "summary": "Le 26 mai 2019, en France, le Rassemblement national arrive en tête des élections européennes avec 23,31 % des voix et 22 sièges. (Information non recoupée : une seule source disponible.)",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_en_France"
+        }
+      ]
+    },
+    {
+      "id": "lubrizol-mort-chirac",
+      "date": "2019-09-26",
+      "title": "Incendie de Lubrizol et mort de Jacques Chirac",
+      "summary": "Le 26 septembre 2019, l'usine Lubrizol de Rouen est ravagée par un incendie ; le même jour meurt l'ancien président Jacques Chirac. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_en_France"
+        }
+      ]
+    },
+    {
+      "id": "attentat-prefecture-police",
+      "date": "2019-10-03",
+      "title": "Attentat à la préfecture de police de Paris",
+      "summary": "Le 3 octobre 2019, l'attentat de la préfecture de police de Paris fait quatre morts, en plus du terroriste abattu. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_en_France"
+        }
+      ]
+    },
+    {
+      "id": "greve-retraites-2019",
+      "date": "2019-12-05",
+      "title": "Début du mouvement contre la réforme des retraites",
+      "summary": "Le 5 décembre 2019 débute un mouvement de grèves et de manifestations contre la réforme des retraites, avec entre 806 000 et 1 500 000 manifestants selon les sources. (Information non recoupée : une seule source disponible.)",
+      "category": "pensions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2019_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2020",
+      "value": 67473651,
+      "unit": "habitants",
+      "previous": 67290471,
+      "change": 183180,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.3,
+      "unit": "%",
+      "previous": 2.1,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.5,
+      "unit": "%",
+      "previous": 9.1,
+      "change": -0.6,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.0,
+      "unit": "%",
+      "previous": 1.6,
+      "change": 0.4,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 98.2,
+      "unit": "% du PIB",
+      "previous": 98.5,
+      "change": -0.3,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -2.4,
+      "unit": "% du PIB",
+      "previous": -2.3,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "greve-retraites-2019",
+    "lubrizol-mort-chirac",
+    "attentat-prefecture-police"
+  ]
+}

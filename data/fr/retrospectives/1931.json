@@ -1,0 +1,136 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1931,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1931",
+  "moments": [
+    {
+      "id": "recensement-1931",
+      "date": "1931-03-08",
+      "title": "Recensement : la population urbaine dépasse la population rurale",
+      "summary": "Le recensement du 8 mars 1931 dénombre 41 834 923 habitants, dont 2 890 923 étrangers ; pour la première fois, la population urbaine dépasse la population rurale. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1931_en_France"
+        }
+      ]
+    },
+    {
+      "id": "exposition-coloniale",
+      "date": "1931-05-06",
+      "title": "Ouverture de l'Exposition coloniale internationale de Vincennes",
+      "summary": "L'Exposition coloniale internationale ouvre le 6 mai 1931 à Vincennes ; elle accueille près de 8 millions de visiteurs. (Information non recoupée : une seule source disponible.)",
+      "category": "culture",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1931_en_France"
+        }
+      ]
+    },
+    {
+      "id": "election-doumer",
+      "date": "1931-05-13",
+      "title": "Paul Doumer élu président de la République",
+      "summary": "Le 13 mai 1931, Paul Doumer est élu président de la République ; il succède à Gaston Doumergue le 13 juin.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1931_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "naufrage-saint-philibert",
+      "date": "1931-06-14",
+      "title": "Naufrage du Saint-Philibert à l'embouchure de la Loire",
+      "summary": "Le 14 juin 1931, le naufrage du vapeur Saint-Philibert à l'embouchure de la Loire fait 450 victimes. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1931_en_France"
+        }
+      ]
+    },
+    {
+      "id": "premier-prisunic",
+      "date": "1931-12-01",
+      "title": "Ouverture du premier Prisunic à Paris",
+      "summary": "Le 1er décembre 1931, le premier magasin Prisunic ouvre rue de Caumartin, à Paris. (Information non recoupée : une seule source disponible.)",
+      "category": "societe",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1931_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [],
+  "government": [
+    {
+      "id": "laval-1931",
+      "date": "1931-01-27",
+      "kind": "government",
+      "title": "Gouvernement Pierre Laval",
+      "summary": "Pierre Laval devient président du Conseil le 27 janvier 1931, sans participation des radicaux.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1931_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/vie-politique-1871-1940.htm"
+        }
+      ]
+    },
+    {
+      "id": "presidentielle-1931",
+      "date": "1931-05-13",
+      "kind": "election",
+      "title": "Élection présidentielle par le Parlement",
+      "summary": "Paul Doumer est élu président de la République le 13 mai 1931. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1931_en_France"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "election-doumer",
+    "exposition-coloniale",
+    "naufrage-saint-philibert"
+  ]
+}

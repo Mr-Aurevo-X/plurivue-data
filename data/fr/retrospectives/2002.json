@@ -1,0 +1,224 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2002,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2002",
+  "moments": [
+    {
+      "id": "euro-fiduciaire",
+      "date": "2002-01-01",
+      "title": "L'euro remplace le franc",
+      "summary": "Le 1er janvier 2002, l'euro devient la monnaie officielle en circulation en France. (Information non recoupée : une seule source disponible.)",
+      "category": "macro",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2002_en_France"
+        }
+      ]
+    },
+    {
+      "id": "21-avril-2002",
+      "date": "2002-04-21",
+      "title": "Jean-Marie Le Pen qualifié au second tour de la présidentielle",
+      "summary": "Le 21 avril 2002, au premier tour de l'élection présidentielle, Jacques Chirac (19,88 %) et Jean-Marie Le Pen sont qualifiés pour le second tour.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2002_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-presidentielles.htm"
+        }
+      ]
+    },
+    {
+      "id": "reelection-chirac",
+      "date": "2002-05-05",
+      "title": "Jacques Chirac réélu avec 82 % des voix",
+      "summary": "Le 5 mai 2002, Jacques Chirac est réélu président de la République avec 82 % des voix ; Jean-Marie Le Pen obtient 18 %.",
+      "category": "politique",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2002_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/presidents-de-la-republique.htm"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2002",
+      "date": "2002-06-09",
+      "title": "L'UMP obtient la majorité absolue",
+      "summary": "Aux élections législatives des 9 et 16 juin 2002, l'UMP obtient la majorité absolue des sièges à l'Assemblée nationale.",
+      "category": "politique",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2002_en_France"
+        },
+        {
+          "outlet": "France Politique (Laurent de Boissieu)",
+          "language": "fr",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    },
+    {
+      "id": "inondations-gard-2002",
+      "date": "2002-09-08",
+      "title": "Inondations dans le Gard",
+      "summary": "Les 8 et 9 septembre 2002, des inondations dans le sud de la France font 23 morts, dont 22 dans le Gard. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2002_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2003",
+      "value": 61864088,
+      "unit": "habitants",
+      "previous": 61424036,
+      "change": 440052,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 1.8,
+      "change": 0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 1.1,
+      "unit": "%",
+      "previous": 1.9,
+      "change": -0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 61.3,
+      "unit": "% du PIB",
+      "previous": 59.3,
+      "change": 2.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -3.2,
+      "unit": "% du PIB",
+      "previous": -1.4,
+      "change": -1.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [
+    {
+      "id": "presidentielle-2002",
+      "date": "2002-05-05",
+      "kind": "election",
+      "title": "Élection présidentielle des 21 avril et 5 mai 2002",
+      "summary": "Jacques Chirac est réélu avec 82 % des voix face à Jean-Marie Le Pen.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2002_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-presidentielles.htm"
+        }
+      ]
+    },
+    {
+      "id": "raffarin-2002",
+      "date": "2002-05-06",
+      "kind": "government",
+      "title": "Gouvernement Jean-Pierre Raffarin",
+      "summary": "Le 6 mai 2002, Jean-Pierre Raffarin est nommé Premier ministre après la démission de Lionel Jospin. (Information non recoupée : une seule source disponible.)",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2002_en_France"
+        }
+      ]
+    },
+    {
+      "id": "legislatives-2002",
+      "date": "2002-06-09",
+      "kind": "election",
+      "title": "Élections législatives des 9 et 16 juin 2002",
+      "summary": "L'UMP obtient la majorité absolue des sièges à l'Assemblée nationale.",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/2002_en_France"
+        },
+        {
+          "label": "France Politique (Laurent de Boissieu)",
+          "url": "https://www.france-politique.fr/elections-legislatives.htm"
+        }
+      ]
+    }
+  ],
+  "top_moments": [
+    "21-avril-2002",
+    "reelection-chirac",
+    "euro-fiduciaire"
+  ]
+}

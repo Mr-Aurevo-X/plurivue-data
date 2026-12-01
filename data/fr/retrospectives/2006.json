@@ -1,0 +1,156 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 2006,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 2006",
+  "moments": [
+    {
+      "id": "commission-outreau",
+      "date": "2006-01-10",
+      "title": "Commission d'enquête sur l'affaire d'Outreau",
+      "summary": "Le 10 janvier 2006, l'Assemblée nationale et le Sénat votent à l'unanimité la création d'une commission chargée de rechercher les causes des dysfonctionnements de la justice dans l'affaire d'Outreau. (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2006_en_France"
+        }
+      ]
+    },
+    {
+      "id": "presentation-cpe",
+      "date": "2006-01-16",
+      "title": "Présentation du contrat première embauche",
+      "summary": "Le 16 janvier 2006, le Premier ministre Dominique de Villepin présente le contrat première embauche (CPE). (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2006_en_France"
+        }
+      ]
+    },
+    {
+      "id": "ilan-halimi",
+      "date": "2006-02-13",
+      "title": "Ilan Halimi découvert agonisant",
+      "summary": "Le 13 février 2006, Ilan Halimi est découvert agonisant dans l'Essonne, après avoir été séquestré plus de trois semaines par le « gang des Barbares ». (Information non recoupée : une seule source disponible.)",
+      "category": "police-justice",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2006_en_France"
+        }
+      ]
+    },
+    {
+      "id": "abandon-cpe",
+      "date": "2006-04-10",
+      "title": "Abandon du CPE",
+      "summary": "Le 10 avril 2006, Dominique de Villepin renonce définitivement au CPE, après deux mois de mobilisation nationale. (Information non recoupée : une seule source disponible.)",
+      "category": "travail",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/2006_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2007",
+      "value": 63645065,
+      "unit": "habitants",
+      "previous": 63229635,
+      "change": 415430,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 1.9,
+      "unit": "%",
+      "previous": 1.9,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "chomage",
+      "label": "Taux de chômage (15-74 ans, BIT)",
+      "value": 8.9,
+      "unit": "%",
+      "previous": 8.9,
+      "change": 0.0,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, une_rt_a (enquête sur les forces de travail)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 2.7,
+      "unit": "%",
+      "previous": 1.9,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 65.4,
+      "unit": "% du PIB",
+      "previous": 68.2,
+      "change": -2.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -2.7,
+      "unit": "% du PIB",
+      "previous": -3.5,
+      "change": 0.8,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "abandon-cpe",
+    "ilan-halimi"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1999,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1999",
+  "moments": [
+    {
+      "id": "incendie-tunnel-mont-blanc",
+      "date": "1999-03-24",
+      "title": "Incendie dans le tunnel du Mont-Blanc",
+      "summary": "Le 24 mars 1999, un incendie dans le tunnel du Mont-Blanc fait une quarantaine de morts ; le trafic est interrompu pendant plusieurs années. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    },
+    {
+      "id": "parite-constitution",
+      "date": "1999-06-28",
+      "title": "Le Congrès adopte la révision sur la parité",
+      "summary": "Le 28 juin 1999, le Congrès vote la révision constitutionnelle sur la parité entre les femmes et les hommes en politique. (Information non recoupée : une seule source disponible.)",
+      "category": "institutions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-cmu",
+      "date": "1999-07-27",
+      "title": "Loi instituant la couverture maladie universelle",
+      "summary": "La loi du 27 juillet 1999 institue la couverture maladie universelle (CMU). (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    },
+    {
+      "id": "adoption-pacs",
+      "date": "1999-10-13",
+      "title": "Adoption du pacte civil de solidarité",
+      "summary": "Le 13 octobre 1999, après un an de débats, la majorité de gauche fait adopter le pacte civil de solidarité (PACS). (Information non recoupée : une seule source disponible.)",
+      "category": "lois",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    },
+    {
+      "id": "inondations-aude-1999",
+      "date": "1999-11-11",
+      "title": "Inondations dans l'Aude",
+      "summary": "Du 11 au 14 novembre 1999, des inondations frappent le Sud ; il tombe 624 mm d'eau en 36 heures à Lézignan-Corbières, et l'on compte 35 morts, dont 26 dans l'Aude. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "standard",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    },
+    {
+      "id": "naufrage-erika",
+      "date": "1999-12-12",
+      "title": "Naufrage de l'Erika et marée noire",
+      "summary": "Le 12 décembre 1999, le pétrolier Erika fait naufrage au large de Penmarc'h avec 37 000 tonnes de fioul ; la marée noire touche les côtes bretonnes, vendéennes et charentaises. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    },
+    {
+      "id": "tempetes-lothar-martin",
+      "date": "1999-12-26",
+      "title": "Tempêtes Lothar et Martin",
+      "summary": "Les 26 et 28 décembre 1999, les tempêtes Lothar puis Martin causent d'importants dégâts, avec des vents localement de 180 à 200 km/h. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-cmu",
+      "title": "Loi du 27 juillet 1999 portant création de la CMU",
+      "summary": "Institue la couverture maladie universelle. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1999-07-27",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-pacs",
+      "title": "Loi sur le pacte civil de solidarité",
+      "summary": "Adoption du PACS par le Parlement le 13 octobre 1999. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1999-10-13",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1999_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "population",
+      "label": "Population au 1er janvier 2000",
+      "value": 60545022,
+      "unit": "habitants",
+      "previous": 60158533,
+      "change": 386489,
+      "change_kind": "absolute",
+      "change_unit": "habitants",
+      "source": "Eurostat, demo_pjan (population au 1er janvier, France, données Insee)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=fr"
+    },
+    {
+      "id": "inflation-ipch",
+      "label": "Inflation annuelle moyenne (IPCH)",
+      "value": 0.6,
+      "unit": "%",
+      "previous": 0.7,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, prc_hicp_aind (indice harmonisé, France)",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=fr"
+    },
+    {
+      "id": "pib",
+      "label": "Croissance du PIB en volume",
+      "value": 3.4,
+      "unit": "%",
+      "previous": 3.5,
+      "change": -0.1,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, nama_10_gdp",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=fr"
+    },
+    {
+      "id": "dette-publique",
+      "label": "Dette publique",
+      "value": 61.4,
+      "unit": "% du PIB",
+      "previous": 62.1,
+      "change": -0.7,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    },
+    {
+      "id": "solde-public",
+      "label": "Solde des administrations publiques",
+      "value": -1.5,
+      "unit": "% du PIB",
+      "previous": -2.4,
+      "change": 0.9,
+      "change_kind": "absolute",
+      "change_unit": "point",
+      "source": "Eurostat, gov_10dd_edpt1",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr"
+    }
+  ],
+  "government": [],
+  "top_moments": [
+    "tempetes-lothar-martin",
+    "naufrage-erika",
+    "adoption-pacs"
+  ]
+}

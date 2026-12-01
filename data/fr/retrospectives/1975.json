@@ -1,0 +1,95 @@
+{
+  "schema_version": "1",
+  "document_type": "retrospective",
+  "scope": "fr",
+  "year": 1975,
+  "generated_at": "2026-12-01T13:00:00+01:00",
+  "sample": false,
+  "language": "fr",
+  "title": "France — rétrospective 1975",
+  "moments": [
+    {
+      "id": "loi-veil",
+      "date": "1975-01-17",
+      "title": "Adoption définitive de la loi Veil sur l'IVG",
+      "summary": "Le 17 janvier 1975, l'Assemblée nationale adopte définitivement, par 277 voix contre 192, la loi relative à l'interruption volontaire de grossesse défendue par Simone Veil. (Information non recoupée : une seule source disponible.)",
+      "category": "sante",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1975_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-haby",
+      "date": "1975-07-11",
+      "title": "Loi Haby instituant le collège unique",
+      "summary": "La loi Haby du 11 juillet 1975 sur l'enseignement secondaire institue le « collège unique ». (Information non recoupée : une seule source disponible.)",
+      "category": "education",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1975_en_France"
+        }
+      ]
+    },
+    {
+      "id": "affaire-aleria",
+      "date": "1975-08-21",
+      "title": "Affaire d'Aléria en Corse",
+      "summary": "Le 21 août 1975, l'affaire d'Aléria, en Corse, cause la mort de deux gendarmes mobiles. (Information non recoupée : une seule source disponible.)",
+      "category": "regions",
+      "importance": "important",
+      "image": null,
+      "sources": [
+        {
+          "outlet": "Wikipédia",
+          "language": "fr",
+          "url": "https://fr.wikipedia.org/wiki/1975_en_France"
+        }
+      ]
+    }
+  ],
+  "laws_adopted": [
+    {
+      "id": "loi-veil",
+      "title": "Loi Veil relative à l'interruption volontaire de grossesse",
+      "summary": "Adoptée définitivement le 17 janvier 1975 par 277 voix contre 192. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1975-01-17",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1975_en_France"
+        }
+      ]
+    },
+    {
+      "id": "loi-haby",
+      "title": "Loi Haby du 11 juillet 1975",
+      "summary": "Institue le collège unique. (Information non recoupée : une seule source disponible.)",
+      "adopted_on": "1975-07-11",
+      "level": "federal",
+      "sources": [
+        {
+          "label": "Wikipédia (fr)",
+          "url": "https://fr.wikipedia.org/wiki/1975_en_France"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "government": [],
+  "top_moments": [
+    "loi-veil",
+    "loi-haby",
+    "affaire-aleria"
+  ]
+}
