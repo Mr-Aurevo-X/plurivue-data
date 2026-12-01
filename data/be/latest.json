@@ -5024,6 +5024,52 @@
         "title": "Plafonds du crédit à la consommation",
         "summary": "Plusieurs taux annuels effectifs globaux maximaux augmentent d'un point de pourcentage pour les contrats conclus à partir du 1er décembre, selon les comptes rendus de la RTBF et de VRT NWS déjà cités dans l'édition."
       }
+    ],
+    "petitions": [
+      {
+        "id": "petition-norme-salariale",
+        "title": "Pétition norme salariale",
+        "parliament": "Chambre des représentants",
+        "signatures": 87388,
+        "status": "clôturée",
+        "url": "https://petitions.lachambre.be/fr/toutes-les-petitions"
+      }
+    ],
+    "consultations": [
+      {
+        "id": "elia-plan-federal-2028-2038",
+        "title": "Plan de développement fédéral d'Elia 2028-2038",
+        "body": "SPF Economie",
+        "closes_on": "2026-12-13",
+        "url": "https://emis.vito.be/sites/emis/files/legislation/91/2026/sb280926-3.pdf"
+      }
     ]
-  }
+  },
+  "pledges": [
+    {
+      "id": "arizona-defense-2-pourcent",
+      "title": "Porter les dépenses de défense à 2 % du PIB",
+      "theme": "défense",
+      "level": "federal",
+      "announced": "L'accord fédéral 2025-2029, au chapitre Défense, prévoit un chemin accéléré vers 2 % du PIB de dépenses de défense au plus tard en 2029, puis 2,5 % au plus tard en 2034.",
+      "agreement": {
+        "document": "Federaal regeerakkoord 2025-2029",
+        "page": "182",
+        "section": "Defensie",
+        "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Regeerakkoord-Bart_De_Wever_nl.pdf"
+      },
+      "outcome": "La page fixe le chemin et les échéances. Elle ne constate pas que le seuil de 2 % du PIB est déjà atteint.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Accord fédéral officiel (PDF)",
+          "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Regeerakkoord-Bart_De_Wever_nl.pdf"
+        },
+        {
+          "label": "Même PDF, copie VRT NWS",
+          "url": "https://www.vrt.be/content/dam/vrtnieuws/bestanden/2025/regeerakkoord_01022025.pdf"
+        }
+      ]
+    }
+  ]
 }

@@ -2288,6 +2288,38 @@
         "title": "Entrée en application du budget 2027 de l'UE",
         "summary": "Le budget approuvé le 25 novembre prévoit 199,7 milliards d'euros de crédits d'engagement et 211,5 milliards de crédits de paiement. Il s'applique au 1er janvier 2027."
       }
+    ],
+    "consultations": [
+      {
+        "id": "crcf-stockage-carbone-batiments",
+        "title": "Certification du stockage de carbone dans les bâtiments",
+        "body": "Commission européenne",
+        "closes_on": "2026-12-10",
+        "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16414-Certification-methodologies-for-carbon-storage-in-long-lasting-products_en"
+      }
     ]
-  }
+  },
+  "pledges": [
+    {
+      "id": "orientations-defense-2024-2029",
+      "title": "Dépenser plus, mieux et ensemble pour la défense",
+      "theme": "défense",
+      "level": "international",
+      "announced": "Les orientations politiques du 18 juillet 2024 disent qu'en période de réarmement la première priorité est d'augmenter nettement l'investissement, et de dépenser plus, mieux et ensemble.",
+      "agreement": {
+        "document": "Political Guidelines for the next European Commission 2024-2029",
+        "page": "14",
+        "section": "A new era for European Defence and Security",
+        "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+      },
+      "outcome": "La page fixe la priorité. Elle ne donne pas, à cet endroit, un montant total ni une date à laquelle l'effort doit être atteint.",
+      "status": "en_cours",
+      "sources": [
+        {
+          "label": "Political Guidelines 2024-2029 (PDF)",
+          "url": "https://commission.europa.eu/document/download/e6cd4328-673c-4e7a-8683-f63ffb2cf648_en?filename=PoliticalGuidelines2024-2029_EN.pdf"
+        }
+      ]
+    }
+  ]
 }
