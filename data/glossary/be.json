@@ -6,6 +6,297 @@
   "sample": false,
   "terms": [
     {
+      "id": "accord-de-gouvernement",
+      "term": "Accord de gouvernement",
+      "definition": "Document négocié par les partis d'une coalition, qui fixe le programme et les priorités du gouvernement pour la législature. Au fédéral, l'accord de la coalition Arizona a été conclu fin janvier 2025. Il n'a pas de valeur juridique : chaque mesure doit être traduite en loi ou en arrêté.",
+      "sources": [
+        {
+          "label": "Accord de coalition fédérale 2025-2029 (PDF)",
+          "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "ape",
+      "term": "APE (aides à la promotion de l'emploi)",
+      "definition": "Dispositif wallon d'aides à l'emploi qui finance une partie des salaires de travailleurs dans les pouvoirs locaux, le secteur non marchand et l'enseignement. Il représente près de 1,2 milliard d'euros et environ 60.000 emplois ; une réforme doit être votée fin 2026.",
+      "sources": [
+        {
+          "label": "Wallonie.be — aide à la promotion de l'emploi",
+          "url": "https://www.wallonie.be/fr/demarches/beneficier-de-laide-la-promotion-de-lemploi-ape"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "arizona",
+      "term": "Arizona (coalition)",
+      "definition": "Surnom de la coalition fédérale formée en février 2025 autour du Premier ministre Bart De Wever : N-VA, MR, Les Engagés, Vooruit et CD&V. Le nom vient des couleurs des partis, qui rappellent le drapeau de l'État américain de l'Arizona.",
+      "sources": [
+        {
+          "label": "Wikipédia — Gouvernement De Wever",
+          "url": "https://fr.wikipedia.org/wiki/Gouvernement_De_Wever"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "banque-nationale",
+      "term": "Banque nationale de Belgique (BNB)",
+      "definition": "Banque centrale du pays, membre de l'Eurosystème. Elle participe à la politique monétaire de la zone euro, supervise les banques et les assureurs, publie des statistiques et des prévisions économiques et émet les billets en euros pour la Belgique.",
+      "sources": [
+        {
+          "label": "Banque nationale de Belgique",
+          "url": "https://www.nbb.be/fr"
+        },
+        {
+          "label": "Wikipédia — Banque nationale de Belgique",
+          "url": "https://fr.wikipedia.org/wiki/Banque_nationale_de_Belgique"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "bel-20",
+      "term": "BEL 20",
+      "definition": "Principal indice de la Bourse de Bruxelles (Euronext Brussels). Il suit l'évolution des cours d'une vingtaine de grandes sociétés cotées, pondérées selon leur capitalisation flottante.",
+      "sources": [
+        {
+          "label": "Wikipédia — BEL 20",
+          "url": "https://fr.wikipedia.org/wiki/BEL_20"
+        },
+        {
+          "label": "Wikipédia — Euronext Brussels",
+          "url": "https://fr.wikipedia.org/wiki/Euronext_Brussels"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "bureau-federal-du-plan",
+      "term": "Bureau fédéral du Plan",
+      "definition": "Organisme public d'intérêt public qui réalise des études et des prévisions économiques, sociales et environnementales pour les autorités : perspectives économiques, prévisions d'inflation et de dépassement de l'indice-pivot, coût du vieillissement.",
+      "sources": [
+        {
+          "label": "Bureau fédéral du Plan",
+          "url": "https://www.plan.be/fr"
+        },
+        {
+          "label": "Wikipédia — Bureau fédéral du Plan",
+          "url": "https://fr.wikipedia.org/wiki/Bureau_f%C3%A9d%C3%A9ral_du_Plan"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "capitale-europeenne-de-la-culture",
+      "term": "Capitale européenne de la culture",
+      "definition": "Titre attribué chaque année par l'Union européenne à des villes qui organisent un programme culturel d'un an. Louvain (Leuven) portera ce titre en 2030 avec le programme LOV2030.",
+      "sources": [
+        {
+          "label": "Wikipédia — Capitale européenne de la culture",
+          "url": "https://fr.wikipedia.org/wiki/Capitale_europ%C3%A9enne_de_la_culture"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "chambre-des-representants",
+      "term": "Chambre des représentants",
+      "definition": "Assemblée législative fédérale de 150 députés élus pour cinq ans. Elle vote les lois, le budget, contrôle le gouvernement et peut le renverser. Elle est divisée en un groupe linguistique français et un groupe linguistique néerlandais.",
+      "sources": [
+        {
+          "label": "Chambre des représentants",
+          "url": "https://www.lachambre.be/"
+        },
+        {
+          "label": "Wikipédia — Chambre des représentants (Belgique)",
+          "url": "https://fr.wikipedia.org/wiki/Chambre_des_repr%C3%A9sentants_(Belgique)"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "chomage-limite-dans-le-temps",
+      "term": "Limitation des allocations de chômage dans le temps",
+      "definition": "Réforme fédérale en vigueur depuis 2026 : le droit aux allocations de chômage est limité à 12 mois, prolongeables de 12 mois au maximum selon le passé professionnel ; les personnes concernées perdent leur droit par vagues. La Cour constitutionnelle a validé le principe en septembre 2026 mais annulé une partie du régime transitoire.",
+      "sources": [
+        {
+          "label": "ONEM — après l'arrêt de la Cour constitutionnelle",
+          "url": "https://www.onem.be/page/quest-ce-qui-change-apres-larret-de-la-cour-constitutionnelle-"
+        },
+        {
+          "label": "Accord de coalition fédérale 2025-2029, p. 16",
+          "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf"
+        }
+      ],
+      "related_laws": [
+        "loi-limitation-chomage"
+      ]
+    },
+    {
+      "id": "comite-de-concertation",
+      "term": "Comité de concertation",
+      "definition": "Organe réunissant le gouvernement fédéral et les gouvernements des Communautés et des Régions, à parité linguistique. Il cherche à prévenir et à régler par consensus les conflits d'intérêts entre les différentes entités du pays.",
+      "sources": [
+        {
+          "label": "Wikipédia — Comité de concertation",
+          "url": "https://fr.wikipedia.org/wiki/Comit%C3%A9_de_concertation"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "comite-de-monitoring",
+      "term": "Comité de monitoring",
+      "definition": "Groupe de hauts fonctionnaires des finances et du budget qui estime, plusieurs fois par an, l'évolution des recettes, des dépenses et du solde de l'État fédéral et de la sécurité sociale à politique inchangée. Ses chiffres servent de base aux décisions budgétaires du gouvernement. La Région bruxelloise s'est dotée de son propre comité.",
+      "sources": [
+        {
+          "label": "BOSA — Comité de monitoring, juillet 2026",
+          "url": "https://bosa.belgium.be/fr/news/comite-de-monitoring-actualisation-2026-estimation-2027-et-estimation-pluriannuelle-2028-2031"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "communaute-germanophone",
+      "term": "Communauté germanophone",
+      "definition": "Entité fédérée compétente pour les quelque 80.000 habitants des neuf communes de langue allemande de l'est de la province de Liège. Elle exerce les compétences communautaires (enseignement, culture, médias) et certaines compétences régionales transférées par la Wallonie.",
+      "sources": [
+        {
+          "label": "Ostbelgien",
+          "url": "https://ostbelgienlive.be/"
+        },
+        {
+          "label": "Wikipédia — Communauté germanophone de Belgique",
+          "url": "https://fr.wikipedia.org/wiki/Communaut%C3%A9_germanophone_de_Belgique"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "conflit-d-interets",
+      "term": "Conflit d'intérêts (entre assemblées)",
+      "definition": "Procédure qui permet à une assemblée ou à un gouvernement de Belgique d'estimer qu'un texte ou une décision d'une autre entité lèse gravement ses intérêts. Elle suspend la procédure le temps d'une concertation, d'abord entre les entités concernées, puis au Comité de concertation, qui décide par consensus. Elle ne permet pas d'annuler définitivement le texte.",
+      "sources": [
+        {
+          "label": "Wikipédia — Comité de concertation",
+          "url": "https://fr.wikipedia.org/wiki/Comit%C3%A9_de_concertation"
+        },
+        {
+          "label": "RTBF — Crucke et le conflit d'intérêts flamand, 1er décembre 2026",
+          "url": "https://www.rtbf.be/article/nuisances-des-avions-crucke-met-en-garde-contre-les-consequences-du-conflit-d-interet-flamand-11823784"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cour-constitutionnelle",
+      "term": "Cour constitutionnelle",
+      "definition": "Juridiction qui contrôle si les lois, décrets et ordonnances respectent la répartition des compétences, les droits fondamentaux de la Constitution et certains autres principes. Elle peut annuler une norme sur recours, introduit dans les six mois de sa publication, ou répondre à une question préjudicielle.",
+      "sources": [
+        {
+          "label": "Cour constitutionnelle",
+          "url": "https://www.const-court.be/"
+        },
+        {
+          "label": "Wikipédia — Cour constitutionnelle (Belgique)",
+          "url": "https://fr.wikipedia.org/wiki/Cour_constitutionnelle_(Belgique)"
+        }
+      ],
+      "related_laws": [
+        "loi-reforme-pensions",
+        "loi-limitation-chomage"
+      ]
+    },
+    {
+      "id": "cour-des-comptes",
+      "term": "Cour des comptes",
+      "definition": "Institution qui dépend du Parlement et contrôle les finances publiques de l'État fédéral, des Communautés, des Régions et des provinces. Elle rend notamment des avis sur les projets de budget et vérifie la légalité et le bon usage des dépenses.",
+      "sources": [
+        {
+          "label": "Cour des comptes",
+          "url": "https://www.ccrek.be/"
+        },
+        {
+          "label": "Wikipédia — Cour des comptes (Belgique)",
+          "url": "https://fr.wikipedia.org/wiki/Cour_des_comptes_(Belgique)"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "cpas",
+      "term": "CPAS",
+      "definition": "Centre public d'action sociale : institution présente dans chaque commune (OCMW en Flandre) qui garantit l'aide sociale, octroie le revenu d'intégration et accompagne les personnes vers l'emploi. Il est financé en partie par la commune, en partie par l'État fédéral.",
+      "sources": [
+        {
+          "label": "Wikipédia — Centre public d'action sociale",
+          "url": "https://fr.wikipedia.org/wiki/Centre_public_d%27action_sociale"
+        }
+      ],
+      "related_laws": [
+        "loi-limitation-chomage"
+      ]
+    },
+    {
+      "id": "declaration-de-politique-regionale",
+      "term": "Déclaration de politique régionale (DPR)",
+      "definition": "Programme d'un gouvernement régional pour la législature, présenté au Parlement lors de son investiture. Pour la Fédération Wallonie-Bruxelles, on parle de déclaration de politique communautaire (DPC). Le suivi des engagements de Plurivue renvoie aux pages de ces documents.",
+      "sources": [
+        {
+          "label": "DPR wallonne 2024-2029 (PDF)",
+          "url": "https://www.wallonie.be/sites/default/files/2024-07/DPR2024-2029.pdf"
+        },
+        {
+          "label": "DPC 2024-2029 (PDF)",
+          "url": "https://gouvernement.cfwb.be/files/Documents/DPC2024-2029.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "dotation",
+      "term": "Dotation",
+      "definition": "Montant versé chaque année par une autorité publique à une autre institution pour son fonctionnement : par exemple la dotation fédérale aux partis politiques, à la famille royale, ou la dotation d'une commune à son CPAS ou à sa zone de police. L'accord fédéral 2025-2029 prévoit de ne pas indexer la dotation des partis.",
+      "sources": [
+        {
+          "label": "Accord de coalition fédérale 2025-2029, p. 6",
+          "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "douziemes-provisoires",
+      "term": "Douzièmes provisoires",
+      "definition": "Mécanisme qui permet à une autorité sans budget voté de dépenser, chaque mois, au maximum un douzième des crédits de l'année précédente. Au niveau fédéral, la Chambre doit voter une loi qui accorde ces douzièmes, généralement par tranches de quelques mois.",
+      "sources": [
+        {
+          "label": "Wikipédia — Douzième provisoire",
+          "url": "https://fr.wikipedia.org/wiki/Douzi%C3%A8me_provisoire"
+        },
+        {
+          "label": "Chambre des représentants",
+          "url": "https://www.lachambre.be/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "droits-d-enregistrement",
+      "term": "Droits d'enregistrement",
+      "definition": "Impôt régional payé lors de l'achat d'un bien immobilier, calculé sur le prix. Les taux diffèrent selon les Régions : 2 % en Flandre et 3 % en Wallonie pour l'habitation propre et unique depuis 2025, avec un abattement à Bruxelles.",
+      "sources": [
+        {
+          "label": "SPF Finances — droits d'enregistrement",
+          "url": "https://fin.belgium.be/fr/particuliers/habitation/acheter-vendre/droit-enregistrement"
+        }
+      ],
+      "related_laws": []
+    },
+    {
       "id": "entite-i",
       "term": "Entité I",
       "definition": "Dans les comptes publics belges, l'Entité I regroupe le pouvoir fédéral et la sécurité sociale. Le rapport du Comité de monitoring de juillet 2026 l'utilise pour les recettes, les dépenses, le solde et la dette.",
@@ -16,6 +307,384 @@
         }
       ],
       "related_laws": []
+    },
+    {
+      "id": "entite-ii",
+      "term": "Entité II",
+      "definition": "Dans les comptes publics belges, l'Entité II regroupe les Communautés, les Régions et les pouvoirs locaux (communes, provinces, CPAS, zones de police). Elle se distingue de l'Entité I, qui couvre le pouvoir fédéral et la sécurité sociale.",
+      "sources": [
+        {
+          "label": "BOSA — Comité de monitoring, juillet 2026",
+          "url": "https://bosa.belgium.be/fr/news/comite-de-monitoring-actualisation-2026-estimation-2027-et-estimation-pluriannuelle-2028-2031"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "feb",
+      "term": "FEB (Fédération des entreprises de Belgique)",
+      "definition": "Principale organisation patronale interprofessionnelle du pays, qui représente les grandes entreprises et les fédérations sectorielles. Elle siège au Groupe des Dix. Niko Demeester doit en devenir le CEO le 1er mars 2027.",
+      "sources": [
+        {
+          "label": "Wikipédia — Fédération des entreprises de Belgique",
+          "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_des_entreprises_de_Belgique"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "federation-wallonie-bruxelles",
+      "term": "Fédération Wallonie-Bruxelles",
+      "definition": "Nom utilisé par la Communauté française de Belgique. Elle est compétente pour l'enseignement, la culture, les médias, la jeunesse, la petite enfance (via l'ONE) et le sport pour les francophones de Wallonie et de Bruxelles.",
+      "sources": [
+        {
+          "label": "Fédération Wallonie-Bruxelles",
+          "url": "https://www.fwb.be/"
+        },
+        {
+          "label": "Wikipédia — Fédération Wallonie-Bruxelles",
+          "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_Wallonie-Bruxelles"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "fsma",
+      "term": "FSMA",
+      "definition": "Autorité des services et marchés financiers, chargée de contrôler les marchés financiers, les sociétés cotées, l'information aux investisseurs et le respect des règles de conduite par les intermédiaires financiers en Belgique.",
+      "sources": [
+        {
+          "label": "FSMA",
+          "url": "https://www.fsma.be/fr"
+        },
+        {
+          "label": "Wikipédia — Autorité des services et marchés financiers",
+          "url": "https://fr.wikipedia.org/wiki/Autorit%C3%A9_des_services_et_march%C3%A9s_financiers"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "groupe-des-dix",
+      "term": "Groupe des Dix",
+      "definition": "Principale instance informelle de concertation sociale interprofessionnelle en Belgique. Il réunit les dirigeants des grandes organisations d'employeurs (FEB, UCM, Unizo, Boerenbond) et des syndicats (CSC, FGTB, Synova). Il négocie notamment les accords interprofessionnels et la marge salariale.",
+      "sources": [
+        {
+          "label": "La Libre — le Groupe des Dix sans accord, 30 novembre 2026",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/11/30/le-groupe-des-dix-nest-pas-parvenu-a-un-accord-sur-la-reforme-des-salaires-HBACFRLWFFFHDM76FUWHWKQYM4/"
+        },
+        {
+          "label": "Conseil central de l'économie",
+          "url": "https://www.ccecrb.fgov.be/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "indexation-automatique",
+      "term": "Indexation automatique des salaires",
+      "definition": "Système belge qui adapte automatiquement les salaires et les allocations à l'évolution des prix, mesurée par l'indice santé lissé. Les modalités (moment et fréquence) varient selon les commissions paritaires. Le gouvernement fédéral a demandé aux partenaires sociaux un avis sur sa réforme pour le 31 décembre 2026.",
+      "sources": [
+        {
+          "label": "Wikipédia — Échelle mobile des salaires",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_mobile_des_salaires"
+        },
+        {
+          "label": "Accord de coalition fédérale 2025-2029, p. 24",
+          "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "indexation-plafonnee",
+      "term": "Indexation plafonnée",
+      "definition": "Mécanisme inscrit dans la loi-programme du 30 mai 2026, appelé « indexation en centimes » par ses opposants : en 2026 et en 2028, l'indexation est limitée pour la part des salaires au-delà de 4.000 euros bruts et pour la part des pensions et allocations au-delà de 2.000 euros bruts. Des syndicats et des associations l'attaquent devant la Cour constitutionnelle et l'OIT.",
+      "sources": [
+        {
+          "label": "L'Avenir, 1er décembre 2026",
+          "url": "https://www.lavenir.net/actu/belgique/2026/12/01/indexation-plafonnee-en-belgique-les-syndicats-se-tournent-vers-la-cour-constitutionnelle-et-lorganisation-internationale-du-travail-5QFJ7XQ3PRBQJHH6Z3VXVVVGXU/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "indice-pivot",
+      "term": "Indice-pivot",
+      "definition": "Seuil de l'indice santé lissé dont le dépassement déclenche l'indexation de 2 % des allocations sociales, puis des traitements de la fonction publique. Quand il est atteint, un nouvel indice-pivot est fixé 2 % plus haut. Le Bureau fédéral du Plan publie chaque mois une prévision de la date de dépassement.",
+      "sources": [
+        {
+          "label": "Bureau fédéral du Plan",
+          "url": "https://www.plan.be/fr"
+        },
+        {
+          "label": "Statbel — Indice santé",
+          "url": "https://statbel.fgov.be/fr/themes/prix-la-consommation/indice-sante"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "indice-sante",
+      "term": "Indice santé",
+      "definition": "Version de l'indice des prix à la consommation calculée par Statbel sans l'alcool, le tabac, l'essence et le diesel. Sa moyenne lissée sur quatre mois sert de référence pour l'indexation des salaires, des allocations sociales et des loyers.",
+      "sources": [
+        {
+          "label": "Statbel — Indice santé",
+          "url": "https://statbel.fgov.be/fr/themes/prix-la-consommation/indice-sante"
+        },
+        {
+          "label": "Wikipédia — Indice santé",
+          "url": "https://fr.wikipedia.org/wiki/Indice_sant%C3%A9"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "inspection-des-finances",
+      "term": "Inspection des finances",
+      "definition": "Corps d'inspecteurs fédéraux qui conseillent les ministres sur l'opportunité et l'impact budgétaire de leurs projets de dépenses. Son avis est requis avant certaines décisions, comme les grands marchés publics, mais il ne lie pas le gouvernement.",
+      "sources": [
+        {
+          "label": "Wikipédia — Inspection des finances (Belgique)",
+          "url": "https://fr.wikipedia.org/wiki/Inspection_des_finances_(Belgique)"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "kern",
+      "term": "Kern",
+      "definition": "Conseil restreint du gouvernement fédéral, composé du Premier ministre et des vice-Premiers ministres, un par parti de la majorité. C'est là que se négocient en pratique les arbitrages politiques avant le Conseil des ministres.",
+      "sources": [
+        {
+          "label": "Wikipédia — Kern (Belgique)",
+          "url": "https://fr.wikipedia.org/wiki/Kern_(Belgique)"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "loi-programme",
+      "term": "Loi-programme",
+      "definition": "Loi fédérale qui regroupe dans un seul texte de nombreuses mesures de nature différente (fiscales, sociales, budgétaires) nécessaires à l'exécution du budget. Exemples récents : la loi-programme du 18 juillet 2025 (limitation du chômage) et celle du 30 mai 2026 (indexation plafonnée).",
+      "sources": [
+        {
+          "label": "Justel — base de données législative",
+          "url": "https://www.ejustice.just.fgov.be/"
+        }
+      ],
+      "related_laws": [
+        "loi-limitation-chomage"
+      ]
+    },
+    {
+      "id": "loi-speciale",
+      "term": "Loi spéciale",
+      "definition": "Loi qui doit être votée à une double majorité : la majorité dans chaque groupe linguistique (français et néerlandais) de la Chambre, avec la présence de la majorité de chaque groupe, et les deux tiers des suffrages exprimés au total. Elle règle notamment les compétences et le financement des Communautés et des Régions.",
+      "sources": [
+        {
+          "label": "Wikipédia — Loi spéciale",
+          "url": "https://fr.wikipedia.org/wiki/Loi_sp%C3%A9ciale"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "loterie-nationale",
+      "term": "Loterie nationale",
+      "definition": "Société anonyme de droit public qui organise les jeux de loterie en Belgique. Une partie de ses bénéfices finance des projets culturels, sportifs, sociaux et scientifiques, comme LOV2030 à Louvain.",
+      "sources": [
+        {
+          "label": "Wikipédia — Loterie nationale (Belgique)",
+          "url": "https://fr.wikipedia.org/wiki/Loterie_nationale_(Belgique)"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "malus-pension",
+      "term": "Malus pension",
+      "definition": "Réduction définitive du montant de la pension pour une personne qui part en pension anticipée sans compter au moins 35 années de carrière de 156 jours et 7.020 jours au total. Selon le Service fédéral des Pensions, il s'applique à partir de 2027.",
+      "sources": [
+        {
+          "label": "Service fédéral des Pensions — malus pension",
+          "url": "https://www.sfpd.fgov.be/fr/montant-de-la-pension/calcul/malus-pension"
+        }
+      ],
+      "related_laws": [
+        "loi-reforme-pensions"
+      ]
+    },
+    {
+      "id": "moniteur-belge",
+      "term": "Moniteur belge",
+      "definition": "Journal officiel de la Belgique, publié par le SPF Justice. Une loi, un décret ou une ordonnance n'entre en vigueur qu'après sa publication, en principe dix jours plus tard sauf disposition contraire.",
+      "sources": [
+        {
+          "label": "Wikipédia — Moniteur belge",
+          "url": "https://fr.wikipedia.org/wiki/Moniteur_belge"
+        },
+        {
+          "label": "Justel",
+          "url": "https://www.ejustice.just.fgov.be/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "norme-salariale",
+      "term": "Norme salariale",
+      "definition": "Marge maximale d'augmentation des salaires, en plus de l'indexation, fixée tous les deux ans en vertu de la loi du 26 juillet 1996 sur la compétitivité (révisée en 2017). Elle est calculée sur la base d'un rapport du Conseil central de l'économie comparant l'évolution des salaires en Belgique avec celle des pays voisins.",
+      "sources": [
+        {
+          "label": "SPF Emploi — Norme salariale",
+          "url": "https://emploi.belgique.be/fr/themes/remuneration/norme-salariale"
+        },
+        {
+          "label": "Conseil central de l'économie",
+          "url": "https://www.ccecrb.fgov.be/"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "oit",
+      "term": "OIT (Organisation internationale du travail)",
+      "definition": "Agence des Nations unies qui élabore les normes internationales du travail. Des syndicats peuvent y déposer une plainte s'ils estiment qu'un État ne respecte pas une convention qu'il a ratifiée, par exemple sur la négociation collective.",
+      "sources": [
+        {
+          "label": "Wikipédia — Organisation internationale du travail",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_internationale_du_travail"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "olo",
+      "term": "OLO (obligation linéaire)",
+      "definition": "Principal instrument de la dette à long terme de l'État fédéral belge, émis par l'Agence fédérale de la dette. Le rendement de l'OLO à dix ans sert de référence pour le coût d'emprunt de la Belgique.",
+      "sources": [
+        {
+          "label": "Wikipédia — Obligation linéaire",
+          "url": "https://fr.wikipedia.org/wiki/Obligation_lin%C3%A9aire"
+        },
+        {
+          "label": "Agence fédérale de la dette",
+          "url": "https://www.debtagency.be/fr"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "onem",
+      "term": "ONEM",
+      "definition": "Office national de l'emploi : institution fédérale de sécurité sociale qui gère l'assurance chômage, décide du droit aux allocations et en fixe le montant ; les syndicats et la CAPAC les versent. Depuis la réforme de 2025, il applique la limitation des allocations dans le temps.",
+      "sources": [
+        {
+          "label": "ONEM",
+          "url": "https://www.onem.be/"
+        },
+        {
+          "label": "Wikipédia — Office national de l'emploi",
+          "url": "https://fr.wikipedia.org/wiki/Office_national_de_l%27emploi"
+        }
+      ],
+      "related_laws": [
+        "loi-limitation-chomage"
+      ]
+    },
+    {
+      "id": "revenu-d-integration",
+      "term": "Revenu d'intégration",
+      "definition": "Revenu minimum versé par le CPAS aux personnes qui n'ont pas de ressources suffisantes et remplissent les conditions légales, en contrepartie d'une disponibilité à travailler ou d'un projet d'intégration. L'État fédéral en rembourse une partie aux CPAS.",
+      "sources": [
+        {
+          "label": "Wikipédia — Revenu d'intégration sociale",
+          "url": "https://fr.wikipedia.org/wiki/Revenu_d%27int%C3%A9gration_sociale"
+        }
+      ],
+      "related_laws": [
+        "loi-limitation-chomage"
+      ]
+    },
+    {
+      "id": "senat",
+      "term": "Sénat",
+      "definition": "Seconde assemblée fédérale, devenue depuis 2014 une chambre des entités fédérées de 60 sénateurs, compétente notamment pour les révisions de la Constitution et les lois spéciales. La coalition Arizona veut le supprimer ; la Chambre a approuvé en juillet 2026 la révision de l'article 195 de la Constitution.",
+      "sources": [
+        {
+          "label": "Sénat",
+          "url": "https://www.senate.be/"
+        },
+        {
+          "label": "Wikipédia — Sénat (Belgique)",
+          "url": "https://fr.wikipedia.org/wiki/S%C3%A9nat_(Belgique)"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "sonnette-d-alarme",
+      "term": "Sonnette d'alarme",
+      "definition": "Procédure prévue par l'article 54 de la Constitution : si au moins trois quarts des membres d'un groupe linguistique de la Chambre estiment qu'un projet ou une proposition de loi peut gravement nuire aux relations entre les communautés, la procédure parlementaire est suspendue et le texte est renvoyé au Conseil des ministres, qui dispose de trente jours pour rendre un avis.",
+      "sources": [
+        {
+          "label": "Wikipédia — Sonnette d'alarme",
+          "url": "https://fr.wikipedia.org/wiki/Sonnette_d%27alarme"
+        },
+        {
+          "label": "Wikipédia — Article 54 de la Constitution belge",
+          "url": "https://fr.wikipedia.org/wiki/Article_54_de_la_Constitution_belge"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "vivaldi",
+      "term": "Vivaldi (coalition)",
+      "definition": "Surnom de la coalition fédérale du gouvernement De Croo (2020-2025), composée de sept partis : libéraux, socialistes et écologistes des deux côtés de la frontière linguistique, et CD&V. Le nom renvoie aux « Quatre Saisons » de Vivaldi, pour les quatre familles politiques.",
+      "sources": [
+        {
+          "label": "Wikipédia — Gouvernement De Croo",
+          "url": "https://fr.wikipedia.org/wiki/Gouvernement_De_Croo"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "vote-electronique",
+      "term": "Vote électronique",
+      "definition": "Système de vote sur ordinateur utilisé dans une partie des communes belges. Les systèmes de première génération, utilisés en Flandre, arrivent en fin de contrat en janvier 2027 ; ceux de deuxième génération, utilisés notamment à Bruxelles et en Communauté germanophone, sont prolongés jusqu'à mi-2031.",
+      "sources": [
+        {
+          "label": "SPF Intérieur — élections",
+          "url": "https://elections.fgov.be/"
+        },
+        {
+          "label": "Wikipédia — Vote électronique",
+          "url": "https://fr.wikipedia.org/wiki/Vote_%C3%A9lectronique"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "zone-de-police",
+      "term": "Zone de police",
+      "definition": "Territoire d'une ou de plusieurs communes où une police locale assure les missions de base. La Belgique en compte environ 180. La loi du 25 mai 2026 prévoit de fusionner les six zones bruxelloises en une zone unique au plus tard le 1er janvier 2028.",
+      "sources": [
+        {
+          "label": "Wikipédia — Zone de police",
+          "url": "https://fr.wikipedia.org/wiki/Zone_de_police"
+        },
+        {
+          "label": "IBZ — réforme de la loi sur la police intégrée",
+          "url": "https://www.ibz.be/fr/actualites/la-reforme-de-la-loi-sur-la-police-integree-est-publiee"
+        }
+      ],
+      "related_laws": [
+        "loi-zone-police-bruxelles"
+      ]
     }
   ]
 }
