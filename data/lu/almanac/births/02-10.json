@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "month_day": "02-10",
+  "people": [
+    {
+      "id": "nicolas-funck",
+      "name": "Nicolas Funck",
+      "year": 1816,
+      "country": "lu",
+      "domain": "science",
+      "summary": "Illustrateur et botaniste luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Nicolas Funck (Zoolog)",
+        "url": "https://lb.wikipedia.org/wiki/Nicolas_Funck_(Zoolog)"
+      },
+      "image": null
+    },
+    {
+      "id": "adolphe-krieps",
+      "name": "Adolphe Krieps",
+      "year": 1882,
+      "country": "lu",
+      "domain": "politique",
+      "summary": "Homme politique luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Adolphe Krieps",
+        "url": "https://fr.wikipedia.org/wiki/Adolphe_Krieps"
+      },
+      "image": null
+    },
+    {
+      "id": "albert-elter",
+      "name": "Albert Elter",
+      "year": 1890,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Albert Elter",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Elter"
+      },
+      "image": null
+    },
+    {
+      "id": "narce-lutz",
+      "name": "Narce Lutz",
+      "year": 1925,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Architecte luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Narce Lutz",
+        "url": "https://lb.wikipedia.org/wiki/Narce_Lutz"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-sontag",
+      "name": "Paul Sontag",
+      "year": 1912,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Chanteur et compositeur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Paul Sontag",
+        "url": "https://lb.wikipedia.org/wiki/Paul_Sontag"
+      },
+      "image": null
+    },
+    {
+      "id": "gust-altzinger",
+      "name": "Gust Altzinger",
+      "year": 1928,
+      "country": "lu",
+      "domain": "education",
+      "summary": "Professeur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Gust Altzinger",
+        "url": "https://lb.wikipedia.org/wiki/Gust_Altzinger"
+      },
+      "image": null
+    },
+    {
+      "id": "anouk-wagener",
+      "name": "Anouk Wagener",
+      "year": 1988,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Actrice luxembourgeoise.",
+      "source": {
+        "label": "Wikipedia (lb) : Anouk Wagener",
+        "url": "https://lb.wikipedia.org/wiki/Anouk_Wagener"
+      },
+      "image": null
+    },
+    {
+      "id": "laura-zanella",
+      "name": "Laura Zanella",
+      "year": 1999,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Volleyeuse luxembourgeoise.",
+      "source": {
+        "label": "Wikipedia (lb) : Laura Zanella",
+        "url": "https://lb.wikipedia.org/wiki/Laura_Zanella"
+      },
+      "image": null
+    }
+  ]
+}

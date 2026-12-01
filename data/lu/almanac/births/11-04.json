@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "month_day": "11-04",
+  "people": [
+    {
+      "id": "nicolas-frantz",
+      "name": "Nicolas Frantz",
+      "year": 1899,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Cycliste luxembourgeois (1899-1985).",
+      "source": {
+        "label": "Wikipédia : Nicolas Frantz",
+        "url": "https://fr.wikipedia.org/wiki/Nicolas_Frantz"
+      },
+      "image": null
+    },
+    {
+      "id": "marc-thome",
+      "name": "Marc Thomé",
+      "year": 1963,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Marc Thomé",
+        "url": "https://lb.wikipedia.org/wiki/Marc_Thom%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "michel-dechmann",
+      "name": "Michel Dechmann",
+      "year": 1896,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Lutteur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Michel Dechmann",
+        "url": "https://lb.wikipedia.org/wiki/Michel_Dechmann"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-pierre-stein",
+      "name": "Jean-Pierre Stein",
+      "year": 1892,
+      "country": "lu",
+      "domain": "education",
+      "summary": "Enseignant, né au Luxembourg.",
+      "source": {
+        "label": "Wikipedia (lb) : Jean-Pierre Stein",
+        "url": "https://lb.wikipedia.org/wiki/Jean-Pierre_Stein"
+      },
+      "image": null
+    },
+    {
+      "id": "norbert-etringer",
+      "name": "Norbert Etringer",
+      "year": 1913,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Historien luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Norbert Etringer",
+        "url": "https://lb.wikipedia.org/wiki/Norbert_Etringer"
+      },
+      "image": null
+    },
+    {
+      "id": "misch-bervard",
+      "name": "Misch Bervard",
+      "year": 1965,
+      "country": "lu",
+      "domain": "societe",
+      "summary": "Monteur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Misch Bervard",
+        "url": "https://lb.wikipedia.org/wiki/Misch_Bervard"
+      },
+      "image": null
+    },
+    {
+      "id": "charles-chevallier",
+      "name": "Charles Chevallier",
+      "year": 1966,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Auteur de jeux de société. Né au Luxembourg.",
+      "source": {
+        "label": "Wikipédia : Charles Chevallier",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Chevallier"
+      },
+      "image": null
+    },
+    {
+      "id": "letizia-romanini",
+      "name": "Letizia Romanini",
+      "year": 1980,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Artiste italienne. Née au Luxembourg.",
+      "source": {
+        "label": "Wikipedia (lb) : Letizia Romanini",
+        "url": "https://lb.wikipedia.org/wiki/Letizia_Romanini"
+      },
+      "image": null
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "1",
+  "month_day": "12-31",
+  "people": [
+    {
+      "id": "auguste-tremont",
+      "name": "Auguste Trémont",
+      "year": 1892,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Artiste luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Auguste Trémont",
+        "url": "https://fr.wikipedia.org/wiki/Auguste_Tr%C3%A9mont"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-pierre-weber",
+      "name": "Jean-Pierre Weber",
+      "year": 1899,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Jean-Pierre Weber",
+        "url": "https://lb.wikipedia.org/wiki/Jean-Pierre_Weber"
+      },
+      "image": null
+    },
+    {
+      "id": "georges-wivenes",
+      "name": "Georges Wivenes",
+      "year": 1954,
+      "country": "lu",
+      "domain": "politique",
+      "summary": "Avocat et homme politique luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Georges Wivenes",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Wivenes"
+      },
+      "image": null
+    },
+    {
+      "id": "sarah-elias",
+      "name": "Sarah Elias",
+      "year": 1996,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueuse de football luxembourgeoise.",
+      "source": {
+        "label": "Wikipedia (lb) : Sarah Elias",
+        "url": "https://lb.wikipedia.org/wiki/Sarah_Elias"
+      },
+      "image": null
+    },
+    {
+      "id": "sixo",
+      "name": "Sixo",
+      "year": 2001,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Rappeur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Sixo",
+        "url": "https://lb.wikipedia.org/wiki/Sixo"
+      },
+      "image": null
+    },
+    {
+      "id": "joseph-tschiderer",
+      "name": "Joseph Tschiderer",
+      "year": 1799,
+      "country": "lu",
+      "domain": "politique",
+      "summary": "Homme politique luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Joseph Tschiderer",
+        "url": "https://lb.wikipedia.org/wiki/Joseph_Tschiderer"
+      },
+      "image": null
+    },
+    {
+      "id": "raymond-erbs",
+      "name": "Raymond Erbs",
+      "year": 1951,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Photographe luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Raymond Erbs",
+        "url": "https://lb.wikipedia.org/wiki/Raymond_Erbs"
+      },
+      "image": null
+    },
+    {
+      "id": "marguerite-peggy-eischen",
+      "name": "Marguerite Peggy Eischen",
+      "year": 1968,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Volleyeuse luxembourgeoise.",
+      "source": {
+        "label": "Wikipedia (lb) : Marguerite Peggy Eischen",
+        "url": "https://lb.wikipedia.org/wiki/Marguerite_Peggy_Eischen"
+      },
+      "image": null
+    },
+    {
+      "id": "sven-gauthier",
+      "name": "Sven Gauthier",
+      "year": 1981,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Handballeur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Sven Gauthier",
+        "url": "https://lb.wikipedia.org/wiki/Sven_Gauthier"
+      },
+      "image": null
+    }
+  ]
+}

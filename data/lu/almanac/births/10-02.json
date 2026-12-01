@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "month_day": "10-02",
+  "people": [
+    {
+      "id": "curt-von-francois",
+      "name": "Curt von François",
+      "year": 1852,
+      "country": "de",
+      "domain": "science",
+      "summary": "Géographe et cartographe allemand. Né au Luxembourg.",
+      "source": {
+        "label": "Wikipédia : Curt von François",
+        "url": "https://fr.wikipedia.org/wiki/Curt_von_Fran%C3%A7ois"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-francois-rischard",
+      "name": "Jean-François Rischard",
+      "year": 1948,
+      "country": "lu",
+      "domain": "macro",
+      "summary": "Économiste et banquier luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Jean-François Rischard",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Rischard"
+      },
+      "image": null
+    },
+    {
+      "id": "victor-klein",
+      "name": "Víctor Klein",
+      "year": 1917,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football chilien. De nationalité luxembourgeoise.",
+      "source": {
+        "label": "Wikipedia (de) : Víctor Klein",
+        "url": "https://de.wikipedia.org/wiki/V%C3%ADctor_Klein"
+      },
+      "image": null
+    },
+    {
+      "id": "lucas-fox",
+      "name": "Lucas Fox",
+      "year": 2000,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (de) : Lucas Fox (Fußballspieler)",
+        "url": "https://de.wikipedia.org/wiki/Lucas_Fox_(Fu%C3%9Fballspieler)"
+      },
+      "image": null
+    },
+    {
+      "id": "gust-van-werveke",
+      "name": "Gust van Werveke",
+      "year": 1896,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Journaliste luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Gust van Werveke",
+        "url": "https://lb.wikipedia.org/wiki/Gust_van_Werveke"
+      },
+      "image": null
+    },
+    {
+      "id": "catherine-elvinger",
+      "name": "Catherine Elvinger",
+      "year": 1995,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Skieuse alpine luxembourgeoise.",
+      "source": {
+        "label": "Wikipedia (lb) : Catherine Elvinger",
+        "url": "https://lb.wikipedia.org/wiki/Catherine_Elvinger"
+      },
+      "image": null
+    },
+    {
+      "id": "emile-andre-schlesser",
+      "name": "Emile André Schlesser",
+      "year": 1848,
+      "country": "lu",
+      "domain": "politique",
+      "summary": "Magistrat luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Emile André Schlesser",
+        "url": "https://lb.wikipedia.org/wiki/Emile_Andr%C3%A9_Schlesser"
+      },
+      "image": null
+    },
+    {
+      "id": "marc-reuland",
+      "name": "Marc Reuland",
+      "year": 1978,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Marc Reuland",
+        "url": "https://lb.wikipedia.org/wiki/Marc_Reuland"
+      },
+      "image": null
+    }
+  ]
+}

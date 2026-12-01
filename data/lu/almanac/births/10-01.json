@@ -1,0 +1,97 @@
+{
+  "schema_version": "1",
+  "month_day": "10-01",
+  "people": [
+    {
+      "id": "yves-mersch",
+      "name": "Yves Mersch",
+      "year": 1949,
+      "country": "lu",
+      "domain": "macro",
+      "summary": "Économiste luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Yves Mersch",
+        "url": "https://lb.wikipedia.org/wiki/Yves_Mersch"
+      },
+      "image": null
+    },
+    {
+      "id": "arthur-bernard",
+      "name": "Arthur Bernard",
+      "year": 1915,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Arthur Bernard",
+        "url": "https://lb.wikipedia.org/wiki/Arthur_Bernard"
+      },
+      "image": null
+    },
+    {
+      "id": "joseph-bintener",
+      "name": "Joseph Bintener",
+      "year": 1917,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Cycliste luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Joseph Bintener",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Bintener"
+      },
+      "image": null
+    },
+    {
+      "id": "friedrich-wilhelm-engelhardt",
+      "name": "Friedrich Wilhelm Engelhardt",
+      "year": 1824,
+      "country": "lu",
+      "domain": "education",
+      "summary": "Enseignant et historien, né au Luxembourg.",
+      "source": {
+        "label": "Wikipedia (lb) : Friedrich Wilhelm Engelhardt",
+        "url": "https://lb.wikipedia.org/wiki/Friedrich_Wilhelm_Engelhardt"
+      },
+      "image": null
+    },
+    {
+      "id": "jos-kinze",
+      "name": "Jos Kinzé",
+      "year": 1918,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Compositeur et organiste luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Jos Kinzé",
+        "url": "https://lb.wikipedia.org/wiki/Jos_Kinz%C3%A9"
+      },
+      "image": null
+    },
+    {
+      "id": "albert-graff",
+      "name": "Albert Graff",
+      "year": 1956,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Albert Graff",
+        "url": "https://lb.wikipedia.org/wiki/Albert_Graff"
+      },
+      "image": null
+    },
+    {
+      "id": "maxime-weber",
+      "name": "Maxime Weber",
+      "year": 1993,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Écrivain, né au Luxembourg.",
+      "source": {
+        "label": "Wikipedia (de) : Maxime Weber",
+        "url": "https://de.wikipedia.org/wiki/Maxime_Weber"
+      },
+      "image": null
+    }
+  ]
+}

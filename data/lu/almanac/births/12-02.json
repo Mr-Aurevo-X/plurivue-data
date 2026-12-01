@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "month_day": "12-02",
+  "people": [
+    {
+      "id": "edouard-didier",
+      "name": "Édouard Didier",
+      "year": 1939,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Escrimeur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Edouard Didier",
+        "url": "https://lb.wikipedia.org/wiki/Edouard_Didier"
+      },
+      "image": null
+    },
+    {
+      "id": "francis-kirps",
+      "name": "Francis Kirps",
+      "year": 1971,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Écrivain luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Francis Kirps",
+        "url": "https://lb.wikipedia.org/wiki/Francis_Kirps"
+      },
+      "image": null
+    },
+    {
+      "id": "paul-bertemes",
+      "name": "Paul Bertemes",
+      "year": 1953,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Traducteur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Paul Bertemes",
+        "url": "https://lb.wikipedia.org/wiki/Paul_Bertemes"
+      },
+      "image": null
+    },
+    {
+      "id": "alain-poeckes",
+      "name": "Alain Poeckes",
+      "year": 1983,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Handballeur luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Alain Poeckes",
+        "url": "https://lb.wikipedia.org/wiki/Alain_Poeckes"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-pierre-suttor",
+      "name": "Jean-Pierre Suttor",
+      "year": 1760,
+      "country": "lu",
+      "domain": "politique",
+      "summary": "Personnalité politique locale et personnalité politique, né au Luxembourg.",
+      "source": {
+        "label": "Wikipedia (lb) : Jean Pierre Suttor",
+        "url": "https://lb.wikipedia.org/wiki/Jean_Pierre_Suttor"
+      },
+      "image": null
+    },
+    {
+      "id": "alfred-von-francois",
+      "name": "Alfred von François",
+      "year": 1849,
+      "country": "lu",
+      "domain": "science",
+      "summary": "Explorateur scientifique, né au Luxembourg.",
+      "source": {
+        "label": "Wikipedia (de) : Alfred von François",
+        "url": "https://de.wikipedia.org/wiki/Alfred_von_Fran%C3%A7ois"
+      },
+      "image": null
+    },
+    {
+      "id": "marcel-greischer",
+      "name": "Marcel Greischer",
+      "year": 1933,
+      "country": "lu",
+      "domain": "macro",
+      "summary": "Homme d'affaires luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Marcel Greischer",
+        "url": "https://lb.wikipedia.org/wiki/Marcel_Greischer"
+      },
+      "image": null
+    },
+    {
+      "id": "fernand-remakel",
+      "name": "Fernand Remakel",
+      "year": 1947,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Fernand Remakel",
+        "url": "https://lb.wikipedia.org/wiki/Fernand_Remakel"
+      },
+      "image": null
+    }
+  ]
+}

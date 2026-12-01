@@ -1,0 +1,58 @@
+{
+  "schema_version": "1",
+  "month_day": "12-05",
+  "people": [
+    {
+      "id": "jean-back",
+      "name": "Jean Back",
+      "year": 1953,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Écrivain luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Jean Back",
+        "url": "https://lb.wikipedia.org/wiki/Jean_Back"
+      },
+      "image": null
+    },
+    {
+      "id": "theodore-risch",
+      "name": "Theodore Risch",
+      "year": 1854,
+      "country": "lu",
+      "domain": "societe",
+      "summary": "Avocat luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Théodore Risch",
+        "url": "https://lb.wikipedia.org/wiki/Th%C3%A9odore_Risch"
+      },
+      "image": null
+    },
+    {
+      "id": "alfred-mousset",
+      "name": "Alfred Mousset",
+      "year": 1920,
+      "country": "lu",
+      "domain": "science",
+      "summary": "Zoologiste luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Alfred Mousset",
+        "url": "https://lb.wikipedia.org/wiki/Alfred_Mousset"
+      },
+      "image": null
+    },
+    {
+      "id": "romain-lenertz",
+      "name": "Romain Lenertz",
+      "year": 1953,
+      "country": "lu",
+      "domain": "societe",
+      "summary": "Caricaturiste luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Romain Lenertz",
+        "url": "https://lb.wikipedia.org/wiki/Romain_Lenertz"
+      },
+      "image": null
+    }
+  ]
+}

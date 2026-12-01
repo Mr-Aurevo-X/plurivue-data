@@ -1,0 +1,84 @@
+{
+  "schema_version": "1",
+  "month_day": "10-31",
+  "people": [
+    {
+      "id": "isidore-engler",
+      "name": "Isidore Engler",
+      "year": 1888,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Architecte luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Isidore Engler",
+        "url": "https://lb.wikipedia.org/wiki/Isidore_Engler"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolas-kinsch",
+      "name": "Nicolas Kinsch",
+      "year": 1904,
+      "country": "lu",
+      "domain": "societe",
+      "summary": "Prêtre catholique et évêque catholique luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Nicolas Kinsch",
+        "url": "https://lb.wikipedia.org/wiki/Nicolas_Kinsch"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-chretien-sibertin-blanc",
+      "name": "Jean-Chrétien Sibertin-Blanc",
+      "year": 1960,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Acteur luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Jean-Chrétien Sibertin-Blanc",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Chr%C3%A9tien_Sibertin-Blanc"
+      },
+      "image": null
+    },
+    {
+      "id": "pierre-wiser",
+      "name": "Pierre Wiser",
+      "year": 1846,
+      "country": "lu",
+      "domain": "macro",
+      "summary": "Homme d'affaires luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Pierre Wiser",
+        "url": "https://lb.wikipedia.org/wiki/Pierre_Wiser"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolas-majerus",
+      "name": "Nicolas Majerus",
+      "year": 1892,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Historien luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Nicolas Majerus (Geeschtlechen)",
+        "url": "https://lb.wikipedia.org/wiki/Nicolas_Majerus_(Geeschtlechen)"
+      },
+      "image": null
+    },
+    {
+      "id": "albert-thorn",
+      "name": "Albert Thorn",
+      "year": 1895,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Musicien luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Albert Thorn",
+        "url": "https://lb.wikipedia.org/wiki/Albert_Thorn"
+      },
+      "image": null
+    }
+  ]
+}

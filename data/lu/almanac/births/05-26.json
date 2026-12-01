@@ -1,0 +1,110 @@
+{
+  "schema_version": "1",
+  "month_day": "05-26",
+  "people": [
+    {
+      "id": "tilly-metz",
+      "name": "Tilly Metz",
+      "year": 1967,
+      "country": "lu",
+      "domain": "politique",
+      "summary": "Femme politique luxembourgeoise.",
+      "source": {
+        "label": "Wikipédia : Tilly Metz",
+        "url": "https://fr.wikipedia.org/wiki/Tilly_Metz"
+      },
+      "image": null
+    },
+    {
+      "id": "claus-cito",
+      "name": "Claus Cito",
+      "year": 1882,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Sculpteur luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Claus Cito",
+        "url": "https://fr.wikipedia.org/wiki/Claus_Cito"
+      },
+      "image": null
+    },
+    {
+      "id": "ernest-feltgen",
+      "name": "Ernest Feltgen",
+      "year": 1867,
+      "country": "lu",
+      "domain": "sante",
+      "summary": "Médecin et botaniste luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Ernest Feltgen",
+        "url": "https://lb.wikipedia.org/wiki/Ernest_Feltgen"
+      },
+      "image": null
+    },
+    {
+      "id": "felix-hulsemann",
+      "name": "Félix Hulsemann",
+      "year": 1915,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Peintre luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Félix Hülsemann",
+        "url": "https://lb.wikipedia.org/wiki/F%C3%A9lix_H%C3%BClsemann"
+      },
+      "image": null
+    },
+    {
+      "id": "felix-servais",
+      "name": "Félix Servais",
+      "year": 1873,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Écrivain luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Félix Servais",
+        "url": "https://lb.wikipedia.org/wiki/F%C3%A9lix_Servais"
+      },
+      "image": null
+    },
+    {
+      "id": "felix-molitor",
+      "name": "Félix Molitor",
+      "year": 1958,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Poète luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Félix Molitor",
+        "url": "https://lb.wikipedia.org/wiki/F%C3%A9lix_Molitor"
+      },
+      "image": null
+    },
+    {
+      "id": "ben-homan",
+      "name": "Ben Homan",
+      "year": 1961,
+      "country": "lu",
+      "domain": "politique",
+      "summary": "Homme politique luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Ben Homan",
+        "url": "https://lb.wikipedia.org/wiki/Ben_Homan"
+      },
+      "image": null
+    },
+    {
+      "id": "guy-hoffmann",
+      "name": "Guy Hoffmann",
+      "year": 1964,
+      "country": "lu",
+      "domain": "macro",
+      "summary": "Banquier luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Guy Hoffmann",
+        "url": "https://lb.wikipedia.org/wiki/Guy_Hoffmann"
+      },
+      "image": null
+    }
+  ]
+}

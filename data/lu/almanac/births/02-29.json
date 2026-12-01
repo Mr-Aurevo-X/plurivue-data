@@ -1,0 +1,71 @@
+{
+  "schema_version": "1",
+  "month_day": "02-29",
+  "people": [
+    {
+      "id": "karl-stammer",
+      "name": "Karl Stammer",
+      "year": 1828,
+      "country": "lu",
+      "domain": "science",
+      "summary": "Chimiste luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Karl Stammer",
+        "url": "https://lb.wikipedia.org/wiki/Karl_Stammer"
+      },
+      "image": null
+    },
+    {
+      "id": "willy-dumont",
+      "name": "Willy Dumont",
+      "year": 1880,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Dramaturge luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Willy Dumont",
+        "url": "https://lb.wikipedia.org/wiki/Willy_Dumont"
+      },
+      "image": null
+    },
+    {
+      "id": "nicolas-mathieu",
+      "name": "Nicolas Mathieu",
+      "year": 1880,
+      "country": "lu",
+      "domain": "politique",
+      "summary": "Homme politique luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Nicolas Mathieu",
+        "url": "https://lb.wikipedia.org/wiki/Nicolas_Mathieu"
+      },
+      "image": null
+    },
+    {
+      "id": "jean-lieners",
+      "name": "Jean Lieners",
+      "year": 1932,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Joueur de football luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Jean Lieners",
+        "url": "https://lb.wikipedia.org/wiki/Jean_Lieners"
+      },
+      "image": null
+    },
+    {
+      "id": "jemp-schuster",
+      "name": "Jemp Schuster",
+      "year": 1948,
+      "country": "lu",
+      "domain": "culture",
+      "summary": "Artiste de cabaret et dramaturge luxembourgeois.",
+      "source": {
+        "label": "Wikipedia (lb) : Jemp Schuster",
+        "url": "https://lb.wikipedia.org/wiki/Jemp_Schuster"
+      },
+      "image": null
+    }
+  ]
+}
