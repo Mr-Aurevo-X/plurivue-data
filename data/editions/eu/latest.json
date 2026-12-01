@@ -215,6 +215,12 @@
       "outlet": "L'Avenir",
       "language": "fr",
       "url": "https://www.lavenir.net/"
+    },
+    {
+      "id": "eurostat-flash",
+      "outlet": "Eurostat — estimation rapide de novembre 2026",
+      "language": "fr",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
     }
   ],
   "stories": [
@@ -1295,6 +1301,50 @@
         }
       ],
       "image": null
+    },
+    {
+      "id": "inflation-flash-novembre",
+      "category": "economie-bce",
+      "region": "europe",
+      "importance": "important",
+      "image": null,
+      "title": "Inflation de la zone euro estimée à 3,7 % en novembre, contre 4,0 % en octobre",
+      "summary": "Selon l'estimation rapide publiée par Eurostat le 1er décembre, l'inflation annuelle de la zone euro reculerait à 3,7 % en novembre 2026, après 4,0 % en octobre. L'énergie reste la composante la plus élevée (18,1 %, contre 21,0 % en octobre), devant les services (3,1 %, contre 3,3 %), l'alimentation, l'alcool et le tabac (1,7 %, contre 1,5 %) et les biens industriels hors énergie (1,1 %, contre 1,2 %). Hors énergie, alimentation, alcool et tabac, la hausse des prix serait de 2,4 % (2,6 % en octobre). En Belgique, l'estimation est de 5,1 % (5,2 % en octobre). Les chiffres complets de novembre sont attendus le 17 décembre.",
+      "summary_simple": "Les prix dans la zone euro ont augmenté de 3,7 % en un an, un peu moins vite qu'en octobre (4,0 %). L'énergie reste beaucoup plus chère qu'il y a un an. Ce chiffre est une première estimation.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Zone euro : 3,7 % en novembre (estimation rapide), 4,0 % en octobre",
+          "source_id": "eurostat-flash",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Énergie : 18,1 % sur un an (21,0 % en octobre)",
+          "source_id": "eurostat-flash",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Belgique : 5,1 % (5,2 % en octobre)",
+          "source_id": "eurostat-flash",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Chiffres complets attendus le 17 décembre 2026",
+          "source_id": "eurostat-flash",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eurostat-flash",
+          "outlet": "Eurostat — estimation rapide de novembre 2026",
+          "language": "fr",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        }
+      ]
     }
   ],
   "regulations": [
@@ -1568,11 +1618,11 @@
       "kind": "statistic",
       "title": "Eurostat : estimation rapide de l'inflation de novembre",
       "summary": "Publication de l'estimation rapide de l'inflation de la zone euro pour novembre 2026.",
-      "related_id": "inflation-zone-euro-4-pour-cent",
+      "related_id": "inflation-flash-novembre",
       "sources": [
         {
           "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/web/euro-indicators"
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
         }
       ]
     },
@@ -1758,17 +1808,18 @@
     {
       "id": "ipch-zone-euro",
       "label": "Inflation zone euro (IPCH)",
-      "value": 4.0,
+      "value": 3.7,
       "unit": "%",
-      "previous": 3.8,
-      "change": 0.2,
-      "released_on": "2026-11-18",
-      "source": "Eurostat",
-      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+      "previous": 4.0,
+      "change": -0.3,
+      "released_on": "2026-12-01",
+      "source": "Eurostat (estimation rapide)",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "previous_label": "octobre"
     },
     {
       "id": "ipch-ue",
-      "label": "Inflation UE (IPCH)",
+      "label": "Inflation UE (IPCH, octobre)",
       "value": 4.0,
       "unit": "%",
       "previous": 3.8,
@@ -1780,24 +1831,26 @@
     {
       "id": "ipch-belgique",
       "label": "Inflation Belgique (IPCH)",
-      "value": 5.2,
+      "value": 5.1,
       "unit": "%",
-      "previous": 4.5,
-      "change": 0.7,
-      "released_on": "2026-11-18",
-      "source": "Eurostat",
-      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+      "previous": 5.2,
+      "change": -0.1,
+      "released_on": "2026-12-01",
+      "source": "Eurostat (estimation rapide)",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "previous_label": "octobre"
     },
     {
       "id": "ipch-energie-zone-euro",
       "label": "Prix de l'énergie, zone euro",
-      "value": 21.0,
+      "value": 18.1,
       "unit": "% sur un an",
-      "previous": 19.0,
-      "change": 2.0,
-      "released_on": "2026-11-18",
-      "source": "Eurostat",
-      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+      "previous": 21.0,
+      "change": -2.9,
+      "released_on": "2026-12-01",
+      "source": "Eurostat (estimation rapide)",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+      "previous_label": "octobre"
     },
     {
       "id": "chomage-zone-euro",
@@ -1849,8 +1902,8 @@
       "id": "ipch-zone-euro-mensuel",
       "title": "Inflation annuelle de la zone euro (IPCH)",
       "unit": "%",
-      "source": "Eurostat, communiqué du 18 novembre 2026",
-      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap",
+      "source": "Eurostat, communiqués du 18 novembre et du 1er décembre 2026 (novembre : estimation rapide)",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
       "series": [
         {
           "period": "2025-10",
@@ -1879,6 +1932,10 @@
         {
           "period": "2026-10",
           "value": 4.0
+        },
+        {
+          "period": "2026-11",
+          "value": 3.7
         }
       ]
     },
@@ -1886,8 +1943,8 @@
       "id": "ipch-belgique-mensuel",
       "title": "Inflation annuelle en Belgique (IPCH)",
       "unit": "%",
-      "source": "Eurostat, communiqué du 18 novembre 2026",
-      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap",
+      "source": "Eurostat, communiqués du 18 novembre et du 1er décembre 2026 (novembre : estimation rapide)",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
       "region": "belgique",
       "series": [
         {
@@ -1917,6 +1974,10 @@
         {
           "period": "2026-10",
           "value": 5.2
+        },
+        {
+          "period": "2026-11",
+          "value": 5.1
         }
       ]
     },

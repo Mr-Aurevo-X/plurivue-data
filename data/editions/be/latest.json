@@ -397,6 +397,12 @@
       "outlet": "CNBC",
       "language": "en",
       "url": "https://www.cnbc.com/"
+    },
+    {
+      "id": "eurostat-flash",
+      "outlet": "Eurostat",
+      "language": "fr",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
     }
   ],
   "stories": [
@@ -3612,6 +3618,44 @@
         }
       ],
       "image": null
+    },
+    {
+      "id": "inflation-zone-euro-flash-novembre",
+      "category": "taux",
+      "region": "federal",
+      "importance": "important",
+      "image": null,
+      "title": "Inflation harmonisée : 5,1 % en Belgique et 3,7 % dans la zone euro en novembre, selon l'estimation rapide d'Eurostat",
+      "summary": "Eurostat a publié le 1er décembre son estimation rapide de l'inflation de novembre 2026. Mesurée par l'indice harmonisé (IPCH), l'inflation belge serait de 5,1 %, après 5,2 % en octobre ; celle de la zone euro reculerait à 3,7 %, après 4,0 %. L'énergie reste la composante la plus forte dans la zone euro (18,1 % sur un an). L'indice harmonisé d'Eurostat suit une autre méthode que l'indice des prix à la consommation de Statbel (5,09 % en novembre). La BCE tiendra sa prochaine réunion de politique monétaire les 16 et 17 décembre.",
+      "summary_simple": "Selon une première estimation européenne, les prix ont augmenté d'environ 5 % en un an en Belgique en novembre, et de 3,7 % en moyenne dans la zone euro.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Belgique (IPCH) : 5,1 % en novembre, 5,2 % en octobre",
+          "source_id": "eurostat-flash",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Zone euro : 3,7 % en novembre, 4,0 % en octobre",
+          "source_id": "eurostat-flash",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Énergie, zone euro : 18,1 % sur un an",
+          "source_id": "eurostat-flash",
+          "verified_at": "2026-12-01T12:00:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "eurostat-flash",
+          "outlet": "Eurostat",
+          "language": "fr",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        }
+      ]
     }
   ],
   "laws": [
@@ -4791,6 +4835,30 @@
       "released_on": "2026-12-01",
       "source": "SPF Économie via L'Avenir",
       "source_url": "https://www.lavenir.net/actu/conso/2026/12/01/bonne-nouvelle-a-la-pompe-le-prix-du-diesel-en-baisse-de-4-centimes-ce-mercredi-le-mazout-egalement-moins-cher-infographies-HWUUXLPC7RF4XAPGNRQMV7VSQY/"
+    },
+    {
+      "id": "ipch-belgique-flash",
+      "label": "Inflation harmonisée Belgique (IPCH, estimation rapide)",
+      "value": 5.1,
+      "unit": "%",
+      "previous": 5.2,
+      "previous_label": "octobre",
+      "change": -0.1,
+      "released_on": "2026-12-01",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+      "id": "ipch-zone-euro-flash",
+      "label": "Inflation zone euro (IPCH, estimation rapide)",
+      "value": 3.7,
+      "unit": "%",
+      "previous": 4.0,
+      "previous_label": "octobre",
+      "change": -0.3,
+      "released_on": "2026-12-01",
+      "source": "Eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
     }
   ]
 }
