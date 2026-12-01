@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "03-15",
+  "people": [
+    {
+      "id": "paul-pogba",
+      "name": "Paul Pogba",
+      "year": 1993,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur international français d'origine guinéenne.",
+      "source": {
+        "label": "Wikipédia : Paul Pogba",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Pogba"
+      }
+    },
+    {
+      "id": "ruth-bader-ginsburg",
+      "name": "Ruth Bader Ginsburg",
+      "year": 1933,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Née Joan Ruth Bader, avocate, juriste, universitaire et juge américaine de la Cour suprême fédérale des États-Unis d'Amérique de 1993 à 2020, deuxième femme à y être nommée.",
+      "source": {
+        "label": "Wikipédia : Ruth Bader Ginsburg",
+        "url": "https://fr.wikipedia.org/wiki/Ruth_Bader_Ginsburg"
+      }
+    },
+    {
+      "id": "eva-longoria",
+      "name": "Eva Longoria",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine d’origine mexicaine.",
+      "source": {
+        "label": "Wikipédia : Eva Longoria",
+        "url": "https://fr.wikipedia.org/wiki/Eva_Longoria"
+      }
+    },
+    {
+      "id": "david-cronenberg",
+      "name": "David Cronenberg",
+      "year": 1943,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste canadien.",
+      "source": {
+        "label": "Wikipédia : David Cronenberg",
+        "url": "https://fr.wikipedia.org/wiki/David_Cronenberg"
+      }
+    },
+    {
+      "id": "alan-bean",
+      "name": "Alan Bean",
+      "year": 1932,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : Alan Bean",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Bean"
+      }
+    },
+    {
+      "id": "edward-donnall-thomas",
+      "name": "Edward Donnall Thomas",
+      "year": 1920,
+      "country": "us",
+      "domain": "sante",
+      "summary": "Médecin américain, prix Nobel de physiologie ou médecine en 1990.",
+      "source": {
+        "label": "Wikipédia : Edward Donnall Thomas",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Donnall_Thomas"
+      }
+    },
+    {
+      "id": "kellan-lutz",
+      "name": "Kellan Lutz",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Kellan Lutz",
+        "url": "https://fr.wikipedia.org/wiki/Kellan_Lutz"
+      }
+    },
+    {
+      "id": "ben-okri",
+      "name": "Ben Okri",
+      "year": 1959,
+      "country": "ng",
+      "domain": "culture",
+      "summary": "Poète et romancier nigérian.",
+      "source": {
+        "label": "Wikipédia : Ben Okri",
+        "url": "https://fr.wikipedia.org/wiki/Ben_Okri"
+      }
+    },
+    {
+      "id": "sabrina-salerno",
+      "name": "Sabrina Salerno",
+      "year": 1968,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Chanteuse italienne.",
+      "source": {
+        "label": "Wikipédia : Sabrina Salerno",
+        "url": "https://fr.wikipedia.org/wiki/Sabrina_Salerno"
+      }
+    },
+    {
+      "id": "naoko-takeuchi",
+      "name": "Naoko Takeuchi",
+      "year": 1967,
+      "country": "jp",
+      "domain": "sante",
+      "summary": "Mangaka japonaise.",
+      "source": {
+        "label": "Wikipédia : Naoko Takeuchi",
+        "url": "https://fr.wikipedia.org/wiki/Naoko_Takeuchi"
+      }
+    },
+    {
+      "id": "kurt-koch",
+      "name": "Kurt Koch",
+      "year": 1950,
+      "country": "ch",
+      "domain": "education",
+      "summary": "Cardinal suisse de l'Église catholique romaine.",
+      "source": {
+        "label": "Wikipédia : Kurt Koch",
+        "url": "https://fr.wikipedia.org/wiki/Kurt_Koch"
+      }
+    },
+    {
+      "id": "louis-paul-boon",
+      "name": "Louis Paul Boon",
+      "year": 1912,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Écrivain belge (1912-1979).",
+      "source": {
+        "label": "Wikipédia : Louis Paul Boon",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Paul_Boon"
+      }
+    }
+  ]
+}

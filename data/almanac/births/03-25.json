@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "03-25",
+  "people": [
+    {
+      "id": "elton-john",
+      "name": "Elton John",
+      "year": 1947,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur et pianiste britannique anglais.",
+      "source": {
+        "label": "Wikipédia : Elton John",
+        "url": "https://fr.wikipedia.org/wiki/Elton_John"
+      }
+    },
+    {
+      "id": "aretha-franklin",
+      "name": "Aretha Franklin",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Aretha Franklin",
+        "url": "https://fr.wikipedia.org/wiki/Aretha_Franklin"
+      }
+    },
+    {
+      "id": "gloria-steinem",
+      "name": "Gloria Steinem",
+      "year": 1934,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Journaliste et promotrice du droit des femmes américaine.",
+      "source": {
+        "label": "Wikipédia : Gloria Steinem",
+        "url": "https://fr.wikipedia.org/wiki/Gloria_Steinem"
+      }
+    },
+    {
+      "id": "sarah-jessica-parker",
+      "name": "Sarah Jessica Parker",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sarah Jessica Parker",
+        "url": "https://fr.wikipedia.org/wiki/Sarah_Jessica_Parker"
+      }
+    },
+    {
+      "id": "simone-signoret",
+      "name": "Simone Signoret",
+      "year": 1921,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Simone Signoret",
+        "url": "https://fr.wikipedia.org/wiki/Simone_Signoret"
+      }
+    },
+    {
+      "id": "james-lovell",
+      "name": "James Lovell",
+      "year": 1928,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : James Lovell",
+        "url": "https://fr.wikipedia.org/wiki/James_Lovell"
+      }
+    },
+    {
+      "id": "david-lean",
+      "name": "David Lean",
+      "year": 1908,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Réalisateur britannique.",
+      "source": {
+        "label": "Wikipédia : David Lean",
+        "url": "https://fr.wikipedia.org/wiki/David_Lean"
+      }
+    },
+    {
+      "id": "rob-jetten",
+      "name": "Rob Jetten",
+      "year": 1987,
+      "country": "nl",
+      "domain": "politique",
+      "summary": "Homme politique néerlandais.",
+      "source": {
+        "label": "Wikipédia : Rob Jetten",
+        "url": "https://fr.wikipedia.org/wiki/Rob_Jetten"
+      }
+    },
+    {
+      "id": "wladimir-klitschko",
+      "name": "Wladimir Klitschko",
+      "year": 1976,
+      "country": "ua",
+      "domain": "sport",
+      "summary": "Boxeur professionnel ukrainien.",
+      "source": {
+        "label": "Wikipédia : Wladimir Klitschko",
+        "url": "https://fr.wikipedia.org/wiki/Wladimir_Klitschko"
+      }
+    },
+    {
+      "id": "stefka-kostadinova",
+      "name": "Stefka Kostadinova",
+      "year": 1965,
+      "country": "bg",
+      "domain": "sport",
+      "summary": "Athlète bulgare, championne olympique du saut en hauteur.",
+      "source": {
+        "label": "Wikipédia : Stefka Kostadinova",
+        "url": "https://fr.wikipedia.org/wiki/Stefka_Kostadinova"
+      }
+    },
+    {
+      "id": "jack-ruby",
+      "name": "Jack Ruby",
+      "year": 1911,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Homme d'affaires américain, propriétaire de boîte de nuit et assassin de Lee Harvey Oswald.",
+      "source": {
+        "label": "Wikipédia : Jack Ruby",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Ruby"
+      }
+    },
+    {
+      "id": "sam-johnstone",
+      "name": "Sam Johnstone",
+      "year": 1993,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Sam Johnstone",
+        "url": "https://fr.wikipedia.org/wiki/Sam_Johnstone"
+      }
+    },
+    {
+      "id": "laszlo-papp",
+      "name": "László Papp",
+      "year": 1926,
+      "country": "hu",
+      "domain": "sport",
+      "summary": "Boxeur hongrois, triple champion olympique.",
+      "source": {
+        "label": "Wikipédia : László Papp",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Papp"
+      }
+    },
+    {
+      "id": "gustave-van-slembrouck",
+      "name": "Gustave Van Slembrouck",
+      "year": 1902,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge (1902-1968).",
+      "source": {
+        "label": "Wikipédia : Gustave Van Slembrouck",
+        "url": "https://fr.wikipedia.org/wiki/Gustave_Van_Slembrouck"
+      }
+    }
+  ]
+}

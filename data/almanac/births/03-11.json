@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-11",
+  "people": [
+    {
+      "id": "douglas-adams",
+      "name": "Douglas Adams",
+      "year": 1952,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Douglas Adams",
+        "url": "https://fr.wikipedia.org/wiki/Douglas_Adams"
+      }
+    },
+    {
+      "id": "harold-wilson",
+      "name": "Harold Wilson",
+      "year": 1916,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme d'État britannique, premier ministre du Royaume-Uni de 1964 à 1970 et de 1974 à 1976.",
+      "source": {
+        "label": "Wikipédia : Harold Wilson",
+        "url": "https://fr.wikipedia.org/wiki/Harold_Wilson"
+      }
+    },
+    {
+      "id": "rupert-murdoch",
+      "name": "Rupert Murdoch",
+      "year": 1931,
+      "country": "au",
+      "domain": "macro",
+      "summary": "Journaliste et homme d'affaires australien, 88e fortune mondiale en 2006.",
+      "source": {
+        "label": "Wikipédia : Rupert Murdoch",
+        "url": "https://fr.wikipedia.org/wiki/Rupert_Murdoch"
+      }
+    },
+    {
+      "id": "didier-drogba",
+      "name": "Didier Drogba",
+      "year": 1978,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Didier Drogba",
+        "url": "https://fr.wikipedia.org/wiki/Didier_Drogba"
+      }
+    },
+    {
+      "id": "nicolaas-bloembergen",
+      "name": "Nicolaas Bloembergen",
+      "year": 1920,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Physicien américain d’origine néerlandaise, prix Nobel de physique en 1981.",
+      "source": {
+        "label": "Wikipédia : Nicolaas Bloembergen",
+        "url": "https://fr.wikipedia.org/wiki/Nicolaas_Bloembergen"
+      }
+    },
+    {
+      "id": "harald-zur-hausen",
+      "name": "Harald zur Hausen",
+      "year": 1936,
+      "country": "de",
+      "domain": "sante",
+      "summary": "Médecin et virologue allemand, prix Nobel de physiologie ou médecine en 2008.",
+      "source": {
+        "label": "Wikipédia : Harald zur Hausen",
+        "url": "https://fr.wikipedia.org/wiki/Harald_zur_Hausen"
+      }
+    },
+    {
+      "id": "fabio-coentrao",
+      "name": "Fábio Coentrão",
+      "year": 1988,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur international portugais.",
+      "source": {
+        "label": "Wikipédia : Fábio Coentrão",
+        "url": "https://fr.wikipedia.org/wiki/F%C3%A1bio_Coentr%C3%A3o"
+      }
+    },
+    {
+      "id": "nina-hagen",
+      "name": "Nina Hagen",
+      "year": 1955,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Chanteuse allemande.",
+      "source": {
+        "label": "Wikipédia : Nina Hagen",
+        "url": "https://fr.wikipedia.org/wiki/Nina_Hagen"
+      }
+    },
+    {
+      "id": "astor-piazzolla",
+      "name": "Astor Piazzolla",
+      "year": 1921,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Compositeur argentin, père du tango moderne.",
+      "source": {
+        "label": "Wikipédia : Astor Piazzolla",
+        "url": "https://fr.wikipedia.org/wiki/Astor_Piazzolla"
+      }
+    },
+    {
+      "id": "terrence-howard",
+      "name": "Terrence Howard",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Terrence Howard",
+        "url": "https://fr.wikipedia.org/wiki/Terrence_Howard"
+      }
+    },
+    {
+      "id": "agatha-barbara",
+      "name": "Agatha Barbara",
+      "year": 1923,
+      "country": "mt",
+      "domain": "politique",
+      "summary": "Femme politique maltaise, première et seule femme présidente de la république de Malte, de 1982 à 1987.",
+      "source": {
+        "label": "Wikipédia : Agatha Barbara",
+        "url": "https://fr.wikipedia.org/wiki/Agatha_Barbara"
+      }
+    },
+    {
+      "id": "anthony-davis",
+      "name": "Anthony Davis",
+      "year": 1993,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Anthony Davis (basket-ball)",
+        "url": "https://fr.wikipedia.org/wiki/Anthony_Davis_(basket-ball)"
+      }
+    },
+    {
+      "id": "stephane-demol",
+      "name": "Stéphane Demol",
+      "year": 1966,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Stéphane Demol",
+        "url": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Demol"
+      }
+    },
+    {
+      "id": "tiesj-benoot",
+      "name": "Tiesj Benoot",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Tiesj Benoot",
+        "url": "https://fr.wikipedia.org/wiki/Tiesj_Benoot"
+      }
+    },
+    {
+      "id": "arnaud-bodart",
+      "name": "Arnaud Bodart",
+      "year": 1998,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Arnaud Bodart",
+        "url": "https://fr.wikipedia.org/wiki/Arnaud_Bodart"
+      }
+    }
+  ]
+}

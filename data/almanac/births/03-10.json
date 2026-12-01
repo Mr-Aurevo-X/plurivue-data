@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-10",
+  "people": [
+    {
+      "id": "oussama-ben-laden",
+      "name": "Oussama ben Laden",
+      "year": 1957,
+      "country": "sa",
+      "domain": "science",
+      "summary": "Islamiste saoudien puis apatride, dirigeant principal du réseau djihadiste Al-Qaïda.",
+      "source": {
+        "label": "Wikipédia : Oussama ben Laden",
+        "url": "https://fr.wikipedia.org/wiki/Oussama_ben_Laden"
+      }
+    },
+    {
+      "id": "chuck-norris",
+      "name": "Chuck Norris",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Chuck Norris",
+        "url": "https://fr.wikipedia.org/wiki/Chuck_Norris"
+      }
+    },
+    {
+      "id": "sharon-stone",
+      "name": "Sharon Stone",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Sharon Stone",
+        "url": "https://fr.wikipedia.org/wiki/Sharon_Stone"
+      }
+    },
+    {
+      "id": "samuel-eto-o",
+      "name": "Samuel Eto'o",
+      "year": 1981,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur international camerounais.",
+      "source": {
+        "label": "Wikipédia : Samuel Eto'o",
+        "url": "https://fr.wikipedia.org/wiki/Samuel_Eto'o"
+      }
+    },
+    {
+      "id": "ivan-rakitic",
+      "name": "Ivan Rakitić",
+      "year": 1988,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Footballeur croate.",
+      "source": {
+        "label": "Wikipédia : Ivan Rakitić",
+        "url": "https://fr.wikipedia.org/wiki/Ivan_Rakiti%C4%87"
+      }
+    },
+    {
+      "id": "olivia-wilde",
+      "name": "Olivia Wilde",
+      "year": 1984,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Olivia Wilde",
+        "url": "https://fr.wikipedia.org/wiki/Olivia_Wilde"
+      }
+    },
+    {
+      "id": "boris-vian",
+      "name": "Boris Vian",
+      "year": 1920,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Écrivain français, ingénieur, poète, chanteur et musicien.",
+      "source": {
+        "label": "Wikipédia : Boris Vian",
+        "url": "https://fr.wikipedia.org/wiki/Boris_Vian"
+      }
+    },
+    {
+      "id": "kim-campbell",
+      "name": "Kim Campbell",
+      "year": 1947,
+      "country": "ca",
+      "domain": "politique",
+      "summary": "Femme d'État canadienne, 19e première ministre du Canada du 25 juin au 4 novembre 1993.",
+      "source": {
+        "label": "Wikipédia : Kim Campbell",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Campbell"
+      }
+    },
+    {
+      "id": "morgan-tsvangirai",
+      "name": "Morgan Tsvangirai",
+      "year": 1952,
+      "country": "zw",
+      "domain": "politique",
+      "summary": "Homme politique zimbabwéen.",
+      "source": {
+        "label": "Wikipédia : Morgan Tsvangirai",
+        "url": "https://fr.wikipedia.org/wiki/Morgan_Tsvangirai"
+      }
+    },
+    {
+      "id": "carrie-underwood",
+      "name": "Carrie Underwood",
+      "year": 1983,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et compositrice américaine.",
+      "source": {
+        "label": "Wikipédia : Carrie Underwood",
+        "url": "https://fr.wikipedia.org/wiki/Carrie_Underwood"
+      }
+    },
+    {
+      "id": "charles-de-ketelaere",
+      "name": "Charles De Ketelaere",
+      "year": 2001,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Charles De Ketelaere",
+        "url": "https://fr.wikipedia.org/wiki/Charles_De_Ketelaere"
+      }
+    },
+    {
+      "id": "lassana-diarra",
+      "name": "Lassana Diarra",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Lassana Diarra",
+        "url": "https://fr.wikipedia.org/wiki/Lassana_Diarra"
+      }
+    },
+    {
+      "id": "eva-herzigova",
+      "name": "Eva Herzigová",
+      "year": 1973,
+      "country": "cz",
+      "domain": "culture",
+      "summary": "Mannequin tchèque.",
+      "source": {
+        "label": "Wikipédia : Eva Herzigová",
+        "url": "https://fr.wikipedia.org/wiki/Eva_Herzigov%C3%A1"
+      }
+    },
+    {
+      "id": "martin-van-den-bossche",
+      "name": "Martin Van Den Bossche",
+      "year": 1941,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste professionnel belge.",
+      "source": {
+        "label": "Wikipédia : Martin Van Den Bossche",
+        "url": "https://fr.wikipedia.org/wiki/Martin_Van_Den_Bossche"
+      }
+    },
+    {
+      "id": "claude-laydu",
+      "name": "Claude Laydu",
+      "year": 1927,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Acteur, auteur et producteur belge.",
+      "source": {
+        "label": "Wikipédia : Claude Laydu",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Laydu"
+      }
+    }
+  ]
+}

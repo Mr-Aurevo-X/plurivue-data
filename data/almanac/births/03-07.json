@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-07",
+  "people": [
+    {
+      "id": "rachel-weisz",
+      "name": "Rachel Weisz",
+      "year": 1970,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice et productrice britannique.",
+      "source": {
+        "label": "Wikipédia : Rachel Weisz",
+        "url": "https://fr.wikipedia.org/wiki/Rachel_Weisz"
+      }
+    },
+    {
+      "id": "bryan-cranston",
+      "name": "Bryan Cranston",
+      "year": 1956,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, scénariste, réalisateur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Bryan Cranston",
+        "url": "https://fr.wikipedia.org/wiki/Bryan_Cranston"
+      }
+    },
+    {
+      "id": "reinhard-heydrich",
+      "name": "Reinhard Heydrich",
+      "year": 1904,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Directeur du Reichssicherheitshauptamt (RSHA) et protecteur adjoint du Reich en Bohême-Moravie.",
+      "source": {
+        "label": "Wikipédia : Reinhard Heydrich",
+        "url": "https://fr.wikipedia.org/wiki/Reinhard_Heydrich"
+      }
+    },
+    {
+      "id": "albert-fert",
+      "name": "Albert Fert",
+      "year": 1938,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français, prix Nobel de physique en 2007.",
+      "source": {
+        "label": "Wikipédia : Albert Fert",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Fert"
+      }
+    },
+    {
+      "id": "anna-magnani",
+      "name": "Anna Magnani",
+      "year": 1908,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice italienne.",
+      "source": {
+        "label": "Wikipédia : Anna Magnani",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Magnani"
+      }
+    },
+    {
+      "id": "abe-kobo",
+      "name": "Abe Kōbō",
+      "year": 1924,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Écrivain japonais.",
+      "source": {
+        "label": "Wikipédia : Kōbō Abe",
+        "url": "https://fr.wikipedia.org/wiki/K%C5%8Db%C5%8D_Abe"
+      }
+    },
+    {
+      "id": "david-baltimore",
+      "name": "David Baltimore",
+      "year": 1938,
+      "country": "us",
+      "domain": "science",
+      "summary": "Biologiste américain, Prix Nobel de physiologie ou médecine en 1975.",
+      "source": {
+        "label": "Wikipédia : David Baltimore",
+        "url": "https://fr.wikipedia.org/wiki/David_Baltimore"
+      }
+    },
+    {
+      "id": "laura-prepon",
+      "name": "Laura Prepon",
+      "year": 1980,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Laura Prepon actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Laura Prepon",
+        "url": "https://fr.wikipedia.org/wiki/Laura_Prepon"
+      }
+    },
+    {
+      "id": "ivan-lendl",
+      "name": "Ivan Lendl",
+      "year": 1960,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Joueur de tennis tchèque.",
+      "source": {
+        "label": "Wikipédia : Ivan Lendl",
+        "url": "https://fr.wikipedia.org/wiki/Ivan_Lendl"
+      }
+    },
+    {
+      "id": "hatem-ben-arfa",
+      "name": "Hatem Ben Arfa",
+      "year": 1987,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Hatem Ben Arfa",
+        "url": "https://fr.wikipedia.org/wiki/Hatem_Ben_Arfa"
+      }
+    },
+    {
+      "id": "luciano-spalletti",
+      "name": "Luciano Spalletti",
+      "year": 1959,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur puis entraîneur italien.",
+      "source": {
+        "label": "Wikipédia : Luciano Spalletti",
+        "url": "https://fr.wikipedia.org/wiki/Luciano_Spalletti"
+      }
+    },
+    {
+      "id": "mathieu-flamini",
+      "name": "Mathieu Flamini",
+      "year": 1984,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de football français.",
+      "source": {
+        "label": "Wikipédia : Mathieu Flamini",
+        "url": "https://fr.wikipedia.org/wiki/Mathieu_Flamini"
+      }
+    },
+    {
+      "id": "kazuo-ozaki",
+      "name": "Kazuo Ozaki",
+      "year": 1960,
+      "country": "jp",
+      "domain": "sport",
+      "summary": "Footballeur japonais.",
+      "source": {
+        "label": "Wikipédia : Kazuo Ozaki",
+        "url": "https://fr.wikipedia.org/wiki/Kazuo_Ozaki"
+      }
+    },
+    {
+      "id": "michael-rosbash",
+      "name": "Michael Rosbash",
+      "year": 1944,
+      "country": "us",
+      "domain": "science",
+      "summary": "Généticien et chronobiologiste américain, co-prix Nobel de médecine en 2017.",
+      "source": {
+        "label": "Wikipédia : Michael Rosbash",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Rosbash"
+      }
+    },
+    {
+      "id": "an-sophie-mestach",
+      "name": "An-Sophie Mestach",
+      "year": 1994,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : An-Sophie Mestach",
+        "url": "https://fr.wikipedia.org/wiki/An-Sophie_Mestach"
+      }
+    }
+  ]
+}

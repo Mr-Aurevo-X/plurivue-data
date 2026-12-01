@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-19",
+  "people": [
+    {
+      "id": "bruce-willis",
+      "name": "Bruce Willis",
+      "year": 1955,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Bruce Willis",
+        "url": "https://fr.wikipedia.org/wiki/Bruce_Willis"
+      }
+    },
+    {
+      "id": "adolf-eichmann",
+      "name": "Adolf Eichmann",
+      "year": 1906,
+      "country": "de",
+      "domain": "politique",
+      "summary": "Haut responsable nazi.",
+      "source": {
+        "label": "Wikipédia : Adolf Eichmann",
+        "url": "https://fr.wikipedia.org/wiki/Adolf_Eichmann"
+      }
+    },
+    {
+      "id": "philip-roth",
+      "name": "Philip Roth",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Philip Roth",
+        "url": "https://fr.wikipedia.org/wiki/Philip_Roth"
+      }
+    },
+    {
+      "id": "albert-speer",
+      "name": "Albert Speer",
+      "year": 1905,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Premier architecte du troisième Reich.",
+      "source": {
+        "label": "Wikipédia : Albert Speer",
+        "url": "https://fr.wikipedia.org/wiki/Albert_Speer"
+      }
+    },
+    {
+      "id": "glenn-close",
+      "name": "Glenn Close",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Glenn Close",
+        "url": "https://fr.wikipedia.org/wiki/Glenn_Close"
+      }
+    },
+    {
+      "id": "frederic-joliot-curie",
+      "name": "Frédéric Joliot-Curie",
+      "year": 1900,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français, prix Nobel de chimie 1935.",
+      "source": {
+        "label": "Wikipédia : Frédéric Joliot-Curie",
+        "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie"
+      }
+    },
+    {
+      "id": "ursula-andress",
+      "name": "Ursula Andress",
+      "year": 1936,
+      "country": "ch",
+      "domain": "culture",
+      "summary": "Actrice suisse.",
+      "source": {
+        "label": "Wikipédia : Ursula Andress",
+        "url": "https://fr.wikipedia.org/wiki/Ursula_Andress"
+      }
+    },
+    {
+      "id": "alessandro-nesta",
+      "name": "Alessandro Nesta",
+      "year": 1976,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Alessandro Nesta",
+        "url": "https://fr.wikipedia.org/wiki/Alessandro_Nesta"
+      }
+    },
+    {
+      "id": "hakim-ziyech",
+      "name": "Hakim Ziyech",
+      "year": 1993,
+      "country": "ma",
+      "domain": "sport",
+      "summary": "Footballeur international marocain.",
+      "source": {
+        "label": "Wikipédia : Hakim Ziyech",
+        "url": "https://fr.wikipedia.org/wiki/Hakim_Ziyech"
+      }
+    },
+    {
+      "id": "kolo-toure",
+      "name": "Kolo Touré",
+      "year": 1981,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Kolo Touré",
+        "url": "https://fr.wikipedia.org/wiki/Kolo_Tour%C3%A9"
+      }
+    },
+    {
+      "id": "harvey-weinstein",
+      "name": "Harvey Weinstein",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Producteur américain.",
+      "source": {
+        "label": "Wikipédia : Harvey Weinstein",
+        "url": "https://fr.wikipedia.org/wiki/Harvey_Weinstein"
+      }
+    },
+    {
+      "id": "egon-krenz",
+      "name": "Egon Krenz",
+      "year": 1937,
+      "country": "de",
+      "domain": "societe",
+      "summary": "Dernier dirigeant est-allemand de l'ex-R.",
+      "source": {
+        "label": "Wikipédia : Egon Krenz",
+        "url": "https://fr.wikipedia.org/wiki/Egon_Krenz"
+      }
+    },
+    {
+      "id": "hans-kung",
+      "name": "Hans Küng",
+      "year": 1928,
+      "country": "ch",
+      "domain": "education",
+      "summary": "Théologien suisse.",
+      "source": {
+        "label": "Wikipédia : Hans Küng",
+        "url": "https://fr.wikipedia.org/wiki/Hans_K%C3%BCng"
+      }
+    },
+    {
+      "id": "ruta-meilutyte",
+      "name": "Rūta Meilutytė",
+      "year": 1997,
+      "country": "lt",
+      "domain": "sport",
+      "summary": "Nageuse lituanienne spécialiste de brasse.",
+      "source": {
+        "label": "Wikipédia : Rūta Meilutytė",
+        "url": "https://fr.wikipedia.org/wiki/R%C5%ABta_Meilutyt%C4%97"
+      }
+    },
+    {
+      "id": "tessa-wullaert",
+      "name": "Tessa Wullaert",
+      "year": 1993,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeuse belge.",
+      "source": {
+        "label": "Wikipédia : Tessa Wullaert",
+        "url": "https://fr.wikipedia.org/wiki/Tessa_Wullaert"
+      }
+    }
+  ]
+}

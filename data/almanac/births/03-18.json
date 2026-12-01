@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-18",
+  "people": [
+    {
+      "id": "john-updike",
+      "name": "John Updike",
+      "year": 1932,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : John Updike",
+        "url": "https://fr.wikipedia.org/wiki/John_Updike"
+      }
+    },
+    {
+      "id": "luc-besson",
+      "name": "Luc Besson",
+      "year": 1959,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Luc Besson",
+        "url": "https://fr.wikipedia.org/wiki/Luc_Besson"
+      }
+    },
+    {
+      "id": "lily-collins",
+      "name": "Lily Collins",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, mannequin, écrivaine et productrice britannico-américaine.",
+      "source": {
+        "label": "Wikipédia : Lily Collins",
+        "url": "https://fr.wikipedia.org/wiki/Lily_Collins"
+      }
+    },
+    {
+      "id": "adam-levine",
+      "name": "Adam Levine",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, chanteur et guitariste américain.",
+      "source": {
+        "label": "Wikipédia : Adam Levine",
+        "url": "https://fr.wikipedia.org/wiki/Adam_Levine"
+      }
+    },
+    {
+      "id": "fidel-v-ramos",
+      "name": "Fidel V. Ramos",
+      "year": 1928,
+      "country": "ph",
+      "domain": "politique",
+      "summary": "Général puis homme d'État philippin, président de 1992 à 1998.",
+      "source": {
+        "label": "Wikipédia : Fidel V. Ramos",
+        "url": "https://fr.wikipedia.org/wiki/Fidel_V._Ramos"
+      }
+    },
+    {
+      "id": "queen-latifah",
+      "name": "Queen Latifah",
+      "year": 1970,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeuse, chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Queen Latifah",
+        "url": "https://fr.wikipedia.org/wiki/Queen_Latifah"
+      }
+    },
+    {
+      "id": "christa-wolf",
+      "name": "Christa Wolf",
+      "year": 1929,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Romancière et essayiste allemande.",
+      "source": {
+        "label": "Wikipédia : Christa Wolf",
+        "url": "https://fr.wikipedia.org/wiki/Christa_Wolf"
+      }
+    },
+    {
+      "id": "galeazzo-ciano",
+      "name": "Galeazzo Ciano",
+      "year": 1903,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien.",
+      "source": {
+        "label": "Wikipédia : Galeazzo Ciano",
+        "url": "https://fr.wikipedia.org/wiki/Galeazzo_Ciano"
+      }
+    },
+    {
+      "id": "vassili-ivantchouk",
+      "name": "Vassili Ivantchouk",
+      "year": 1969,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Joueur d'échecs soviétique puis ukrainien grand maître international (GMI).",
+      "source": {
+        "label": "Wikipédia : Vassili Ivantchouk",
+        "url": "https://fr.wikipedia.org/wiki/Vassili_Ivantchouk"
+      }
+    },
+    {
+      "id": "ingemar-stenmark",
+      "name": "Ingemar Stenmark",
+      "year": 1956,
+      "country": "se",
+      "domain": "sport",
+      "summary": "Skieur alpin suédois.",
+      "source": {
+        "label": "Wikipédia : Ingemar Stenmark",
+        "url": "https://fr.wikipedia.org/wiki/Ingemar_Stenmark"
+      }
+    },
+    {
+      "id": "diogo-dalot",
+      "name": "Diogo Dalot",
+      "year": 1999,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Footballeur portugais.",
+      "source": {
+        "label": "Wikipédia : Diogo Dalot",
+        "url": "https://fr.wikipedia.org/wiki/Diogo_Dalot"
+      }
+    },
+    {
+      "id": "timo-glock",
+      "name": "Timo Glock",
+      "year": 1982,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Pilote de Formule 1 allemand.",
+      "source": {
+        "label": "Wikipédia : Timo Glock",
+        "url": "https://fr.wikipedia.org/wiki/Timo_Glock"
+      }
+    },
+    {
+      "id": "fabian-cancellara",
+      "name": "Fabian Cancellara",
+      "year": 1981,
+      "country": "ch",
+      "domain": "sport",
+      "summary": "Coureur cycliste suisse.",
+      "source": {
+        "label": "Wikipédia : Fabian Cancellara",
+        "url": "https://fr.wikipedia.org/wiki/Fabian_Cancellara"
+      }
+    },
+    {
+      "id": "orel-mangala",
+      "name": "Orel Mangala",
+      "year": 1998,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Orel Mangala",
+        "url": "https://fr.wikipedia.org/wiki/Orel_Mangala"
+      }
+    },
+    {
+      "id": "robert-lamoot",
+      "name": "Robert Lamoot",
+      "year": 1911,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Robert Lamoot",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Lamoot"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-28",
+  "people": [
+    {
+      "id": "lady-gaga",
+      "name": "Lady Gaga",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Lady Gaga",
+        "url": "https://fr.wikipedia.org/wiki/Lady_Gaga"
+      }
+    },
+    {
+      "id": "mario-vargas-llosa",
+      "name": "Mario Vargas Llosa",
+      "year": 1936,
+      "country": "pe",
+      "domain": "culture",
+      "summary": "Romancier, poète et essayiste espagnol d'origine péruvienne, prix Nobel de littérature 2010.",
+      "source": {
+        "label": "Wikipédia : Mario Vargas Llosa",
+        "url": "https://fr.wikipedia.org/wiki/Mario_Vargas_Llosa"
+      }
+    },
+    {
+      "id": "zbigniew-brzezinski",
+      "name": "Zbigniew Brzezinski",
+      "year": 1928,
+      "country": "us",
+      "domain": "science",
+      "summary": "Politologue américain d'origine polonaise.",
+      "source": {
+        "label": "Wikipédia : Zbigniew Brzeziński",
+        "url": "https://fr.wikipedia.org/wiki/Zbigniew_Brzezi%C5%84ski"
+      }
+    },
+    {
+      "id": "daniel-dennett",
+      "name": "Daniel Dennett",
+      "year": 1942,
+      "country": "us",
+      "domain": "science",
+      "summary": "Philosophe américain.",
+      "source": {
+        "label": "Wikipédia : Daniel Dennett",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Dennett"
+      }
+    },
+    {
+      "id": "stanislas-wawrinka",
+      "name": "Stanislas Wawrinka",
+      "year": 1985,
+      "country": "ch",
+      "domain": "sport",
+      "summary": "Tennisman suisse.",
+      "source": {
+        "label": "Wikipédia : Stanislas Wawrinka",
+        "url": "https://fr.wikipedia.org/wiki/Stanislas_Wawrinka"
+      }
+    },
+    {
+      "id": "reba-mcentire",
+      "name": "Reba McEntire",
+      "year": 1955,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Reba McEntire",
+        "url": "https://fr.wikipedia.org/wiki/Reba_McEntire"
+      }
+    },
+    {
+      "id": "benjamin-pavard",
+      "name": "Benjamin Pavard",
+      "year": 1996,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur international français, champion du monde 2018.",
+      "source": {
+        "label": "Wikipédia : Benjamin Pavard",
+        "url": "https://fr.wikipedia.org/wiki/Benjamin_Pavard"
+      }
+    },
+    {
+      "id": "julia-stiles",
+      "name": "Julia Stiles",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Julia Stiles",
+        "url": "https://fr.wikipedia.org/wiki/Julia_Stiles"
+      }
+    },
+    {
+      "id": "alexandre-grothendieck",
+      "name": "Alexandre Grothendieck",
+      "year": 1928,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : Alexandre Grothendieck",
+        "url": "https://fr.wikipedia.org/wiki/Alexandre_Grothendieck"
+      }
+    },
+    {
+      "id": "steve-mandanda",
+      "name": "Steve Mandanda",
+      "year": 1985,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Steve Mandanda",
+        "url": "https://fr.wikipedia.org/wiki/Steve_Mandanda"
+      }
+    },
+    {
+      "id": "eric-emmanuel-schmitt",
+      "name": "Éric-Emmanuel Schmitt",
+      "year": 1960,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Romancier et dramaturge franco-belge.",
+      "source": {
+        "label": "Wikipédia : Éric-Emmanuel Schmitt",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89ric-Emmanuel_Schmitt"
+      }
+    },
+    {
+      "id": "dirk-bogarde",
+      "name": "Dirk Bogarde",
+      "year": 1921,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Dirk Bogarde",
+        "url": "https://fr.wikipedia.org/wiki/Dirk_Bogarde"
+      }
+    },
+    {
+      "id": "marina-raskova",
+      "name": "Marina Raskova",
+      "year": 1912,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Aviatrice soviétique.",
+      "source": {
+        "label": "Wikipédia : Marina Raskova",
+        "url": "https://fr.wikipedia.org/wiki/Marina_Raskova"
+      }
+    },
+    {
+      "id": "joaquin-seys",
+      "name": "Joaquin Seys",
+      "year": 2005,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Joaquin Seys",
+        "url": "https://fr.wikipedia.org/wiki/Joaquin_Seys"
+      }
+    },
+    {
+      "id": "manuel-benson",
+      "name": "Manuel Benson",
+      "year": 1997,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Manuel Benson",
+        "url": "https://fr.wikipedia.org/wiki/Manuel_Benson"
+      }
+    }
+  ]
+}

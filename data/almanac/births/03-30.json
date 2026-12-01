@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-30",
+  "people": [
+    {
+      "id": "celine-dion",
+      "name": "Céline Dion",
+      "year": 1968,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Céline Dion",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9line_Dion"
+      }
+    },
+    {
+      "id": "eric-clapton",
+      "name": "Eric Clapton",
+      "year": 1945,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Guitariste, chanteur et compositeur de blues et de rock britannique.",
+      "source": {
+        "label": "Wikipédia : Eric Clapton",
+        "url": "https://fr.wikipedia.org/wiki/Eric_Clapton"
+      }
+    },
+    {
+      "id": "sergio-ramos",
+      "name": "Sergio Ramos",
+      "year": 1986,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Sergio Ramos",
+        "url": "https://fr.wikipedia.org/wiki/Sergio_Ramos"
+      }
+    },
+    {
+      "id": "norah-jones",
+      "name": "Norah Jones",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse, musicienne et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Norah Jones",
+        "url": "https://fr.wikipedia.org/wiki/Norah_Jones"
+      }
+    },
+    {
+      "id": "warren-beatty",
+      "name": "Warren Beatty",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Comédien américain.",
+      "source": {
+        "label": "Wikipédia : Warren Beatty",
+        "url": "https://fr.wikipedia.org/wiki/Warren_Beatty"
+      }
+    },
+    {
+      "id": "ingvar-kamprad",
+      "name": "Ingvar Kamprad",
+      "year": 1926,
+      "country": "se",
+      "domain": "macro",
+      "summary": "Homme d’affaires suédois, fondateur de la chaîne Ikea.",
+      "source": {
+        "label": "Wikipédia : Ingvar Kamprad",
+        "url": "https://fr.wikipedia.org/wiki/Ingvar_Kamprad"
+      }
+    },
+    {
+      "id": "samantha-stosur",
+      "name": "Samantha Stosur",
+      "year": 1984,
+      "country": "au",
+      "domain": "sport",
+      "summary": "Joueuse de tennis professionnelle australienne.",
+      "source": {
+        "label": "Wikipédia : Samantha Stosur",
+        "url": "https://fr.wikipedia.org/wiki/Samantha_Stosur"
+      }
+    },
+    {
+      "id": "philippe-mexes",
+      "name": "Philippe Mexès",
+      "year": 1982,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Philippe Mexès",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Mex%C3%A8s"
+      }
+    },
+    {
+      "id": "jan-koller",
+      "name": "Jan Koller",
+      "year": 1973,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Footballeur tchèque.",
+      "source": {
+        "label": "Wikipédia : Jan Koller",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Koller"
+      }
+    },
+    {
+      "id": "felix-guattari",
+      "name": "Félix Guattari",
+      "year": 1930,
+      "country": "fr",
+      "domain": "sante",
+      "summary": "Psychanalyste et philosophe français.",
+      "source": {
+        "label": "Wikipédia : Félix Guattari",
+        "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Guattari"
+      }
+    },
+    {
+      "id": "robert-badinter",
+      "name": "Robert Badinter",
+      "year": 1928,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Avocat et homme politique français, ministre de la Justice, garde des sceaux, porteur de la loi d'abolition de la peine capitale en France devant le Parlement, puis président du Conseil constitutionnel à Paris, auteur.",
+      "source": {
+        "label": "Wikipédia : Robert Badinter",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Badinter"
+      }
+    },
+    {
+      "id": "jerry-lucas",
+      "name": "Jerry Lucas",
+      "year": 1940,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Jerry Lucas",
+        "url": "https://fr.wikipedia.org/wiki/Jerry_Lucas"
+      }
+    },
+    {
+      "id": "edgar-p-jacobs",
+      "name": "Edgar P. Jacobs",
+      "year": 1904,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Auteur belge de bandes dessinées.",
+      "source": {
+        "label": "Wikipédia : Edgar P. Jacobs",
+        "url": "https://fr.wikipedia.org/wiki/Edgar_P._Jacobs"
+      }
+    },
+    {
+      "id": "essyla",
+      "name": "Essyla",
+      "year": 1996,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Essyla",
+        "url": "https://fr.wikipedia.org/wiki/Essyla"
+      }
+    },
+    {
+      "id": "gerard-plessers",
+      "name": "Gérard Plessers",
+      "year": 1959,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Gérard Plessers",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Plessers"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-02",
+  "people": [
+    {
+      "id": "mikhail-gorbatchev",
+      "name": "Mikhaïl Gorbatchev",
+      "year": 1931,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Dernier président soviétique, prix Nobel de la paix en 1990.",
+      "source": {
+        "label": "Wikipédia : Mikhaïl Gorbatchev",
+        "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Gorbatchev"
+      }
+    },
+    {
+      "id": "daniel-craig",
+      "name": "Daniel Craig",
+      "year": 1968,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Daniel Craig",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Craig"
+      }
+    },
+    {
+      "id": "abd-el-aziz-bouteflika",
+      "name": "Abd el-Aziz Bouteflika",
+      "year": 1937,
+      "country": "dz",
+      "domain": "politique",
+      "summary": "Président algérien.",
+      "source": {
+        "label": "Wikipédia : Abdelaziz Bouteflika",
+        "url": "https://fr.wikipedia.org/wiki/Abdelaziz_Bouteflika"
+      }
+    },
+    {
+      "id": "lou-reed",
+      "name": "Lou Reed",
+      "year": 1942,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et guitariste américain.",
+      "source": {
+        "label": "Wikipédia : Lou Reed",
+        "url": "https://fr.wikipedia.org/wiki/Lou_Reed"
+      }
+    },
+    {
+      "id": "jon-bon-jovi",
+      "name": "Jon Bon Jovi",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur, auteur et acteur américain.",
+      "source": {
+        "label": "Wikipédia : Jon Bon Jovi",
+        "url": "https://fr.wikipedia.org/wiki/Jon_Bon_Jovi"
+      }
+    },
+    {
+      "id": "chris-martin",
+      "name": "Chris Martin",
+      "year": 1977,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique du groupe Coldplay.",
+      "source": {
+        "label": "Wikipédia : Chris Martin",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Martin"
+      }
+    },
+    {
+      "id": "jennifer-jones",
+      "name": "Jennifer Jones",
+      "year": 1919,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Jennifer Jones",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Jones"
+      }
+    },
+    {
+      "id": "toby-alderweireld",
+      "name": "Toby Alderweireld",
+      "year": 1989,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Toby Alderweireld",
+        "url": "https://fr.wikipedia.org/wiki/Toby_Alderweireld"
+      }
+    },
+    {
+      "id": "bryce-dallas-howard",
+      "name": "Bryce Dallas Howard",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Bryce Dallas Howard",
+        "url": "https://fr.wikipedia.org/wiki/Bryce_Dallas_Howard"
+      }
+    },
+    {
+      "id": "murray-rothbard",
+      "name": "Murray Rothbard",
+      "year": 1926,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Murray Rothbard",
+        "url": "https://fr.wikipedia.org/wiki/Murray_Rothbard"
+      }
+    },
+    {
+      "id": "ricardo-lagos",
+      "name": "Ricardo Lagos",
+      "year": 1938,
+      "country": "cl",
+      "domain": "politique",
+      "summary": "Homme politique, ancien président du Chili.",
+      "source": {
+        "label": "Wikipédia : Ricardo Lagos",
+        "url": "https://fr.wikipedia.org/wiki/Ricardo_Lagos"
+      }
+    },
+    {
+      "id": "kevin-kuranyi",
+      "name": "Kevin Kurányi",
+      "year": 1982,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Kevin Kurányi",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_Kur%C3%A1nyi"
+      }
+    },
+    {
+      "id": "damien-duff",
+      "name": "Damien Duff",
+      "year": 1979,
+      "country": "ie",
+      "domain": "sport",
+      "summary": "Footballeur irlandais.",
+      "source": {
+        "label": "Wikipédia : Damien Duff",
+        "url": "https://fr.wikipedia.org/wiki/Damien_Duff"
+      }
+    },
+    {
+      "id": "jasper-philipsen",
+      "name": "Jasper Philipsen",
+      "year": 1998,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Jasper Philipsen",
+        "url": "https://fr.wikipedia.org/wiki/Jasper_Philipsen"
+      }
+    },
+    {
+      "id": "zuhal-demir",
+      "name": "Zuhal Demir",
+      "year": 1980,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Femme politique belge et juriste.",
+      "source": {
+        "label": "Wikipédia : Zuhal Demir",
+        "url": "https://fr.wikipedia.org/wiki/Zuhal_Demir"
+      }
+    }
+  ]
+}

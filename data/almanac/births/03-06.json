@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-06",
+  "people": [
+    {
+      "id": "gabriel-garcia-marquez",
+      "name": "Gabriel García Márquez",
+      "year": 1927,
+      "country": "co",
+      "domain": "culture",
+      "summary": "Écrivain colombien, prix Nobel de littérature 1982.",
+      "source": {
+        "label": "Wikipédia : Gabriel García Márquez",
+        "url": "https://fr.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez"
+      }
+    },
+    {
+      "id": "valentina-terechkova",
+      "name": "Valentina Terechkova",
+      "year": 1937,
+      "country": "ru",
+      "domain": "politique",
+      "summary": "Cosmonaute russe, première femme dans l'espace extra-atmosphérique.",
+      "source": {
+        "label": "Wikipédia : Valentina Terechkova",
+        "url": "https://fr.wikipedia.org/wiki/Valentina_Terechkova"
+      }
+    },
+    {
+      "id": "shaquille-o-neal",
+      "name": "Shaquille O'Neal",
+      "year": 1972,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball américain.",
+      "source": {
+        "label": "Wikipédia : Shaquille O'Neal",
+        "url": "https://fr.wikipedia.org/wiki/Shaquille_O'Neal"
+      }
+    },
+    {
+      "id": "andrzej-wajda",
+      "name": "Andrzej Wajda",
+      "year": 1926,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste polonais.",
+      "source": {
+        "label": "Wikipédia : Andrzej Wajda",
+        "url": "https://fr.wikipedia.org/wiki/Andrzej_Wajda"
+      }
+    },
+    {
+      "id": "david-gilmour",
+      "name": "David Gilmour",
+      "year": 1946,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Guitariste et chanteur britannique du groupe Pink Floyd.",
+      "source": {
+        "label": "Wikipédia : David Gilmour",
+        "url": "https://fr.wikipedia.org/wiki/David_Gilmour"
+      }
+    },
+    {
+      "id": "rob-reiner",
+      "name": "Rob Reiner",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, producteur, réalisateur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Rob Reiner",
+        "url": "https://fr.wikipedia.org/wiki/Rob_Reiner"
+      }
+    },
+    {
+      "id": "alan-greenspan",
+      "name": "Alan Greenspan",
+      "year": 1926,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Président américain de la Réserve fédérale, la banque centrale des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Alan Greenspan",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Greenspan"
+      }
+    },
+    {
+      "id": "timo-werner",
+      "name": "Timo Werner",
+      "year": 1996,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Timo Werner",
+        "url": "https://fr.wikipedia.org/wiki/Timo_Werner"
+      }
+    },
+    {
+      "id": "kevin-prince-boateng",
+      "name": "Kevin-Prince Boateng",
+      "year": 1987,
+      "country": "gh",
+      "domain": "sport",
+      "summary": "Footballeur ghanéen.",
+      "source": {
+        "label": "Wikipédia : Kevin-Prince Boateng",
+        "url": "https://fr.wikipedia.org/wiki/Kevin-Prince_Boateng"
+      }
+    },
+    {
+      "id": "tim-howard",
+      "name": "Tim Howard",
+      "year": 1979,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de football américain.",
+      "source": {
+        "label": "Wikipédia : Tim Howard",
+        "url": "https://fr.wikipedia.org/wiki/Tim_Howard"
+      }
+    },
+    {
+      "id": "stanis-aw-jerzy-lec",
+      "name": "Stanisław Jerzy Lec",
+      "year": 1909,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Poète et écrivain polonais.",
+      "source": {
+        "label": "Wikipédia : Stanisław Jerzy Lec",
+        "url": "https://fr.wikipedia.org/wiki/Stanis%C5%82aw_Jerzy_Lec"
+      }
+    },
+    {
+      "id": "simon-mignolet",
+      "name": "Simon Mignolet",
+      "year": 1988,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Simon Mignolet",
+        "url": "https://fr.wikipedia.org/wiki/Simon_Mignolet"
+      }
+    },
+    {
+      "id": "moira-kelly",
+      "name": "Moira Kelly",
+      "year": 1968,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Moira Kelly",
+        "url": "https://fr.wikipedia.org/wiki/Moira_Kelly"
+      }
+    },
+    {
+      "id": "bronis-aw-geremek",
+      "name": "Bronisław Geremek",
+      "year": 1932,
+      "country": "pl",
+      "domain": "politique",
+      "summary": "Professeur d'histoire et homme politique polonais.",
+      "source": {
+        "label": "Wikipédia : Bronisław Geremek",
+        "url": "https://fr.wikipedia.org/wiki/Bronis%C5%82aw_Geremek"
+      }
+    },
+    {
+      "id": "ameen-al-dakhil",
+      "name": "Ameen Al-Dakhil",
+      "year": 2002,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur international belge.",
+      "source": {
+        "label": "Wikipédia : Ameen Al-Dakhil",
+        "url": "https://fr.wikipedia.org/wiki/Ameen_Al-Dakhil"
+      }
+    }
+  ]
+}

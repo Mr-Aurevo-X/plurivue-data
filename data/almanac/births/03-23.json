@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "03-23",
+  "people": [
+    {
+      "id": "akira-kurosawa",
+      "name": "Akira Kurosawa",
+      "year": 1910,
+      "country": "jp",
+      "domain": "culture",
+      "summary": "Réalisateur japonais.",
+      "source": {
+        "label": "Wikipédia : Akira Kurosawa",
+        "url": "https://fr.wikipedia.org/wiki/Akira_Kurosawa"
+      }
+    },
+    {
+      "id": "wernher-von-braun",
+      "name": "Wernher von Braun",
+      "year": 1912,
+      "country": "us",
+      "domain": "science",
+      "summary": "Ingénieur allemand puis américain.",
+      "source": {
+        "label": "Wikipédia : Wernher von Braun",
+        "url": "https://fr.wikipedia.org/wiki/Wernher_von_Braun"
+      }
+    },
+    {
+      "id": "erich-fromm",
+      "name": "Erich Fromm",
+      "year": 1900,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Psychanalyste, philosophe et écrivain allemand puis américain.",
+      "source": {
+        "label": "Wikipédia : Erich Fromm",
+        "url": "https://fr.wikipedia.org/wiki/Erich_Fromm"
+      }
+    },
+    {
+      "id": "joan-crawford",
+      "name": "Joan Crawford",
+      "year": 1905,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Joan Crawford",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Crawford"
+      }
+    },
+    {
+      "id": "michael-haneke",
+      "name": "Michael Haneke",
+      "year": 1942,
+      "country": "at",
+      "domain": "culture",
+      "summary": "Réalisateur autrichien.",
+      "source": {
+        "label": "Wikipédia : Michael Haneke",
+        "url": "https://fr.wikipedia.org/wiki/Michael_Haneke"
+      }
+    },
+    {
+      "id": "daniel-bovet",
+      "name": "Daniel Bovet",
+      "year": 1907,
+      "country": "it",
+      "domain": "sante",
+      "summary": "Médecin italien d’origine suisse, prix Nobel de médecine en 1957.",
+      "source": {
+        "label": "Wikipédia : Daniel Bovet",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Bovet"
+      }
+    },
+    {
+      "id": "michelle-monaghan",
+      "name": "Michelle Monaghan",
+      "year": 1976,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Michelle Monaghan",
+        "url": "https://fr.wikipedia.org/wiki/Michelle_Monaghan"
+      }
+    },
+    {
+      "id": "viktor-kortchnoi",
+      "name": "Viktor Kortchnoï",
+      "year": 1931,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Joueur d'échecs soviétique puis suisse.",
+      "source": {
+        "label": "Wikipédia : Viktor Kortchnoï",
+        "url": "https://fr.wikipedia.org/wiki/Viktor_Kortchno%C3%AF"
+      }
+    },
+    {
+      "id": "kyrie-irving",
+      "name": "Kyrie Irving",
+      "year": 1992,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur australo-américain.",
+      "source": {
+        "label": "Wikipédia : Kyrie Irving",
+        "url": "https://fr.wikipedia.org/wiki/Kyrie_Irving"
+      }
+    },
+    {
+      "id": "eric-maxim-choupo-moting",
+      "name": "Eric-Maxim Choupo-Moting",
+      "year": 1989,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Footballeur germano-camerounais.",
+      "source": {
+        "label": "Wikipédia : Eric Maxim Choupo-Moting",
+        "url": "https://fr.wikipedia.org/wiki/Eric_Maxim_Choupo-Moting"
+      }
+    },
+    {
+      "id": "mohamed-farah",
+      "name": "Mohamed Farah",
+      "year": 1983,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Athlète de demi-fond britannique.",
+      "source": {
+        "label": "Wikipédia : Mohamed Farah",
+        "url": "https://fr.wikipedia.org/wiki/Mohamed_Farah"
+      }
+    },
+    {
+      "id": "eric-de-vlaeminck",
+      "name": "Eric De Vlaeminck",
+      "year": 1945,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Eric De Vlaeminck",
+        "url": "https://fr.wikipedia.org/wiki/Eric_De_Vlaeminck"
+      }
+    },
+    {
+      "id": "etienne-de-wilde",
+      "name": "Etienne De Wilde",
+      "year": 1958,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Etienne De Wilde",
+        "url": "https://fr.wikipedia.org/wiki/Etienne_De_Wilde"
+      }
+    },
+    {
+      "id": "igor-vetokele",
+      "name": "Igor Vetokele",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Igor Vetokele",
+        "url": "https://fr.wikipedia.org/wiki/Igor_Vetokele"
+      }
+    }
+  ]
+}

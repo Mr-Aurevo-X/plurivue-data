@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-05",
+  "people": [
+    {
+      "id": "pier-paolo-pasolini",
+      "name": "Pier Paolo Pasolini",
+      "year": 1922,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Écrivain et cinéaste italien.",
+      "source": {
+        "label": "Wikipédia : Pier Paolo Pasolini",
+        "url": "https://fr.wikipedia.org/wiki/Pier_Paolo_Pasolini"
+      }
+    },
+    {
+      "id": "daniel-kahneman",
+      "name": "Daniel Kahneman",
+      "year": 1934,
+      "country": "il",
+      "domain": "macro",
+      "summary": "Économiste israélien, Prix de la Banque de Suède en sciences économiques en mémoire d'Alfred Nobel en 2002.",
+      "source": {
+        "label": "Wikipédia : Daniel Kahneman",
+        "url": "https://fr.wikipedia.org/wiki/Daniel_Kahneman"
+      }
+    },
+    {
+      "id": "eva-mendes",
+      "name": "Eva Mendes",
+      "year": 1974,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Eva Mendes",
+        "url": "https://fr.wikipedia.org/wiki/Eva_Mendes"
+      }
+    },
+    {
+      "id": "harry-maguire",
+      "name": "Harry Maguire",
+      "year": 1993,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Harry Maguire",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Maguire"
+      }
+    },
+    {
+      "id": "bernard-arnault",
+      "name": "Bernard Arnault",
+      "year": 1949,
+      "country": "fr",
+      "domain": "macro",
+      "summary": "Homme d'affaires français.",
+      "source": {
+        "label": "Wikipédia : Bernard Arnault",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Arnault"
+      }
+    },
+    {
+      "id": "felipe-gonzalez",
+      "name": "Felipe González",
+      "year": 1942,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Homme d’État espagnol, président du gouvernement de 1982 à 1996.",
+      "source": {
+        "label": "Wikipédia : Felipe González",
+        "url": "https://fr.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez"
+      }
+    },
+    {
+      "id": "james-tobin",
+      "name": "James Tobin",
+      "year": 1918,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : James Tobin",
+        "url": "https://fr.wikipedia.org/wiki/James_Tobin"
+      }
+    },
+    {
+      "id": "rex-harrison",
+      "name": "Rex Harrison",
+      "year": 1908,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Rex Harrison",
+        "url": "https://fr.wikipedia.org/wiki/Rex_Harrison"
+      }
+    },
+    {
+      "id": "john-frusciante",
+      "name": "John Frusciante",
+      "year": 1970,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien guitariste américain du groupe Red Hot Chili Peppers.",
+      "source": {
+        "label": "Wikipédia : John Frusciante",
+        "url": "https://fr.wikipedia.org/wiki/John_Frusciante"
+      }
+    },
+    {
+      "id": "canaan-sodindo-banana",
+      "name": "Canaan Sodindo Banana",
+      "year": 1936,
+      "country": "zw",
+      "domain": "politique",
+      "summary": "Homme d’État zimbabwéen, président du Zimbabwe de 1980 à 1987.",
+      "source": {
+        "label": "Wikipédia : Canaan Banana",
+        "url": "https://fr.wikipedia.org/wiki/Canaan_Banana"
+      }
+    },
+    {
+      "id": "anna-chakvetadze",
+      "name": "Anna Chakvetadze",
+      "year": 1987,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueuse de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Anna Chakvetadze",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Chakvetadze"
+      }
+    },
+    {
+      "id": "samantha-eggar",
+      "name": "Samantha Eggar",
+      "year": 1939,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Samantha Eggar",
+        "url": "https://fr.wikipedia.org/wiki/Samantha_Eggar"
+      }
+    },
+    {
+      "id": "dean-stockwell",
+      "name": "Dean Stockwell",
+      "year": 1936,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Dean Stockwell",
+        "url": "https://fr.wikipedia.org/wiki/Dean_Stockwell"
+      }
+    },
+    {
+      "id": "erwin-vandendaele",
+      "name": "Erwin Vandendaele",
+      "year": 1945,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Erwin Vandendaele",
+        "url": "https://fr.wikipedia.org/wiki/Erwin_Vandendaele"
+      }
+    },
+    {
+      "id": "filip-meirhaeghe",
+      "name": "Filip Meirhaeghe",
+      "year": 1971,
+      "country": "be",
+      "domain": "societe",
+      "summary": "Politicien belge.",
+      "source": {
+        "label": "Wikipédia : Filip Meirhaeghe",
+        "url": "https://fr.wikipedia.org/wiki/Filip_Meirhaeghe"
+      }
+    }
+  ]
+}

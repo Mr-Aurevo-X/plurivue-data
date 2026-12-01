@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "month_day": "03-31",
+  "people": [
+    {
+      "id": "al-gore",
+      "name": "Al Gore",
+      "year": 1948,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, vice-président fédéral de Bill Clinton jusqu'en 2000, prix Nobel de la paix avec le GIEC.",
+      "source": {
+        "label": "Wikipédia : Al Gore",
+        "url": "https://fr.wikipedia.org/wiki/Al_Gore"
+      }
+    },
+    {
+      "id": "octavio-paz",
+      "name": "Octavio Paz",
+      "year": 1914,
+      "country": "mx",
+      "domain": "culture",
+      "summary": "Écrivain mexicain.",
+      "source": {
+        "label": "Wikipédia : Octavio Paz",
+        "url": "https://fr.wikipedia.org/wiki/Octavio_Paz"
+      }
+    },
+    {
+      "id": "ewan-mcgregor",
+      "name": "Ewan McGregor",
+      "year": 1971,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Ewan McGregor",
+        "url": "https://fr.wikipedia.org/wiki/Ewan_McGregor"
+      }
+    },
+    {
+      "id": "christopher-walken",
+      "name": "Christopher Walken",
+      "year": 1943,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Christopher Walken",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Walken"
+      }
+    },
+    {
+      "id": "angus-young",
+      "name": "Angus Young",
+      "year": 1955,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien australo-écossais, le guitariste du groupe AC/DC.",
+      "source": {
+        "label": "Wikipédia : Angus Young",
+        "url": "https://fr.wikipedia.org/wiki/Angus_Young"
+      }
+    },
+    {
+      "id": "richard-chamberlain",
+      "name": "Richard Chamberlain",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Richard Chamberlain",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Chamberlain"
+      }
+    },
+    {
+      "id": "shirley-jones",
+      "name": "Shirley Jones",
+      "year": 1934,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Shirley Jones",
+        "url": "https://fr.wikipedia.org/wiki/Shirley_Jones"
+      }
+    },
+    {
+      "id": "cesar-chavez",
+      "name": "Cesar Chavez",
+      "year": 1927,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Syndicaliste agricole américain.",
+      "source": {
+        "label": "Wikipédia : César Chávez",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9sar_Ch%C3%A1vez"
+      }
+    },
+    {
+      "id": "cesar-gaviria",
+      "name": "César Gaviria",
+      "year": 1947,
+      "country": "co",
+      "domain": "politique",
+      "summary": "Homme d’État colombien, ancien président de la République de Colombie.",
+      "source": {
+        "label": "Wikipédia : César Gaviria",
+        "url": "https://fr.wikipedia.org/wiki/C%C3%A9sar_Gaviria"
+      }
+    },
+    {
+      "id": "stefan-hertmans",
+      "name": "Stefan Hertmans",
+      "year": 1951,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Écrivain belge néerlandophone.",
+      "source": {
+        "label": "Wikipédia : Stefan Hertmans",
+        "url": "https://fr.wikipedia.org/wiki/Stefan_Hertmans"
+      }
+    }
+  ]
+}

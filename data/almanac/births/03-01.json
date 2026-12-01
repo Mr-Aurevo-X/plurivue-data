@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-01",
+  "people": [
+    {
+      "id": "justin-bieber",
+      "name": "Justin Bieber",
+      "year": 1994,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Auteur-compositeur-interprète, danseur, musicien et acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Justin Bieber",
+        "url": "https://fr.wikipedia.org/wiki/Justin_Bieber"
+      }
+    },
+    {
+      "id": "yitzhak-rabin",
+      "name": "Yitzhak Rabin",
+      "year": 1922,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Premier ministre israélien prix Nobel de la paix en 1994.",
+      "source": {
+        "label": "Wikipédia : Yitzhak Rabin",
+        "url": "https://fr.wikipedia.org/wiki/Yitzhak_Rabin"
+      }
+    },
+    {
+      "id": "dalia-grybauskaite",
+      "name": "Dalia Grybauskaitė",
+      "year": 1956,
+      "country": "lt",
+      "domain": "politique",
+      "summary": "Femme d'État lituanienne, présidente de la République de Lituanie de 2009 à 2019.",
+      "source": {
+        "label": "Wikipédia : Dalia Grybauskaitė",
+        "url": "https://fr.wikipedia.org/wiki/Dalia_Grybauskait%C4%97"
+      }
+    },
+    {
+      "id": "javier-bardem",
+      "name": "Javier Bardem",
+      "year": 1969,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Acteur espagnol.",
+      "source": {
+        "label": "Wikipédia : Javier Bardem",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Bardem"
+      }
+    },
+    {
+      "id": "denis-mukwege",
+      "name": "Denis Mukwege",
+      "year": 1955,
+      "country": "cd",
+      "domain": "sante",
+      "summary": "Gynécologue congolais, prix Nobel de la paix 2018.",
+      "source": {
+        "label": "Wikipédia : Denis Mukwege",
+        "url": "https://fr.wikipedia.org/wiki/Denis_Mukwege"
+      }
+    },
+    {
+      "id": "harry-belafonte",
+      "name": "Harry Belafonte",
+      "year": 1927,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et acteur américain.",
+      "source": {
+        "label": "Wikipédia : Harry Belafonte",
+        "url": "https://fr.wikipedia.org/wiki/Harry_Belafonte"
+      }
+    },
+    {
+      "id": "ron-howard",
+      "name": "Ron Howard",
+      "year": 1954,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Ron Howard",
+        "url": "https://fr.wikipedia.org/wiki/Ron_Howard"
+      }
+    },
+    {
+      "id": "david-niven",
+      "name": "David Niven",
+      "year": 1910,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : David Niven",
+        "url": "https://fr.wikipedia.org/wiki/David_Niven"
+      }
+    },
+    {
+      "id": "glenn-miller",
+      "name": "Glenn Miller",
+      "year": 1904,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Compositeur, musicien et chef d'orchestre américain.",
+      "source": {
+        "label": "Wikipédia : Glenn Miller",
+        "url": "https://fr.wikipedia.org/wiki/Glenn_Miller"
+      }
+    },
+    {
+      "id": "carlos-vela",
+      "name": "Carlos Vela",
+      "year": 1989,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Footballeur international mexicain.",
+      "source": {
+        "label": "Wikipédia : Carlos Vela",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Vela"
+      }
+    },
+    {
+      "id": "lamberto-dini",
+      "name": "Lamberto Dini",
+      "year": 1931,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien un temps président du conseil des ministres du pays.",
+      "source": {
+        "label": "Wikipédia : Lamberto Dini",
+        "url": "https://fr.wikipedia.org/wiki/Lamberto_Dini"
+      }
+    },
+    {
+      "id": "carlos-queiroz",
+      "name": "Carlos Queiroz",
+      "year": 1953,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Entraîneur portugais de football.",
+      "source": {
+        "label": "Wikipédia : Carlos Queiroz",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Queiroz"
+      }
+    },
+    {
+      "id": "dylan-teuns",
+      "name": "Dylan Teuns",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Dylan Teuns",
+        "url": "https://fr.wikipedia.org/wiki/Dylan_Teuns"
+      }
+    },
+    {
+      "id": "wilfried-van-moer",
+      "name": "Wilfried Van Moer",
+      "year": 1945,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Wilfried Van Moer",
+        "url": "https://fr.wikipedia.org/wiki/Wilfried_Van_Moer"
+      }
+    },
+    {
+      "id": "dick-norman",
+      "name": "Dick Norman",
+      "year": 1971,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur belge de tennis.",
+      "source": {
+        "label": "Wikipédia : Dick Norman",
+        "url": "https://fr.wikipedia.org/wiki/Dick_Norman"
+      }
+    }
+  ]
+}

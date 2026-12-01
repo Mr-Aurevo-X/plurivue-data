@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "03-27",
+  "people": [
+    {
+      "id": "mariah-carey",
+      "name": "Mariah Carey",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Mariah Carey",
+        "url": "https://fr.wikipedia.org/wiki/Mariah_Carey"
+      }
+    },
+    {
+      "id": "quentin-tarantino",
+      "name": "Quentin Tarantino",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Quentin Tarantino",
+        "url": "https://fr.wikipedia.org/wiki/Quentin_Tarantino"
+      }
+    },
+    {
+      "id": "mariano-rajoy",
+      "name": "Mariano Rajoy",
+      "year": 1955,
+      "country": "es",
+      "domain": "politique",
+      "summary": "Ancien président conservateur du gouvernement espagnol.",
+      "source": {
+        "label": "Wikipédia : Mariano Rajoy",
+        "url": "https://fr.wikipedia.org/wiki/Mariano_Rajoy"
+      }
+    },
+    {
+      "id": "manuel-neuer",
+      "name": "Manuel Neuer",
+      "year": 1986,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Manuel Neuer",
+        "url": "https://fr.wikipedia.org/wiki/Manuel_Neuer"
+      }
+    },
+    {
+      "id": "james-callaghan",
+      "name": "James Callaghan",
+      "year": 1912,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique britannique, Premier ministre du Royaume-Uni de 1976 à 1979.",
+      "source": {
+        "label": "Wikipédia : James Callaghan",
+        "url": "https://fr.wikipedia.org/wiki/James_Callaghan"
+      }
+    },
+    {
+      "id": "eisaku-sato",
+      "name": "Eisaku Satō",
+      "year": 1901,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Homme d’État japonais, trois fois Premier ministre du Japon entre 1964 et 1972, prix Nobel de la paix en 1974.",
+      "source": {
+        "label": "Wikipédia : Eisaku Satō",
+        "url": "https://fr.wikipedia.org/wiki/Eisaku_Sat%C5%8D"
+      }
+    },
+    {
+      "id": "fergie",
+      "name": "Fergie",
+      "year": 1975,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Fergie (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Fergie_(chanteuse)"
+      }
+    },
+    {
+      "id": "jessie-j",
+      "name": "Jessie J",
+      "year": 1988,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Autrice, compositrice et interprète anglaise.",
+      "source": {
+        "label": "Wikipédia : Jessie J",
+        "url": "https://fr.wikipedia.org/wiki/Jessie_J"
+      }
+    },
+    {
+      "id": "mstislav-rostropovitch",
+      "name": "Mstislav Rostropovitch",
+      "year": 1927,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Violoncelliste et chef d'orchestre russe.",
+      "source": {
+        "label": "Wikipédia : Mstislav Rostropovitch",
+        "url": "https://fr.wikipedia.org/wiki/Mstislav_Rostropovitch"
+      }
+    },
+    {
+      "id": "ivan-gasparovic",
+      "name": "Ivan Gašparovič",
+      "year": 1941,
+      "country": "sk",
+      "domain": "politique",
+      "summary": "Homme politique slovaque, président de la Slovaquie de 2004 à 2014.",
+      "source": {
+        "label": "Wikipédia : Ivan Gašparovič",
+        "url": "https://fr.wikipedia.org/wiki/Ivan_Ga%C5%A1parovi%C4%8D"
+      }
+    },
+    {
+      "id": "brenda-song",
+      "name": "Brenda Song",
+      "year": 1988,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Brenda Song",
+        "url": "https://fr.wikipedia.org/wiki/Brenda_Song"
+      }
+    },
+    {
+      "id": "david-coulthard",
+      "name": "David Coulthard",
+      "year": 1971,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Pilote automobile britannique.",
+      "source": {
+        "label": "Wikipédia : David Coulthard",
+        "url": "https://fr.wikipedia.org/wiki/David_Coulthard"
+      }
+    },
+    {
+      "id": "gaizka-mendieta",
+      "name": "Gaizka Mendieta",
+      "year": 1974,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Gaizka Mendieta",
+        "url": "https://fr.wikipedia.org/wiki/Gaizka_Mendieta"
+      }
+    },
+    {
+      "id": "jimmy-floyd-hasselbaink",
+      "name": "Jimmy Floyd Hasselbaink",
+      "year": 1972,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Jimmy Floyd Hasselbaink",
+        "url": "https://fr.wikipedia.org/wiki/Jimmy_Floyd_Hasselbaink"
+      }
+    },
+    {
+      "id": "stijn-de-smet",
+      "name": "Stijn De Smet",
+      "year": 1985,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Stijn De Smet",
+        "url": "https://fr.wikipedia.org/wiki/Stijn_De_Smet"
+      }
+    }
+  ]
+}
