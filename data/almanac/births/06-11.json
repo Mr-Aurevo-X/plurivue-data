@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "06-11",
+  "people": [
+    {
+      "id": "gene-wilder",
+      "name": "Gene Wilder",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, scénariste, et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Gene Wilder",
+        "url": "https://fr.wikipedia.org/wiki/Gene_Wilder"
+      }
+    },
+    {
+      "id": "jacques-yves-cousteau",
+      "name": "Jacques-Yves Cousteau",
+      "year": 1910,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Océanographe français.",
+      "source": {
+        "label": "Wikipédia : Jacques-Yves Cousteau",
+        "url": "https://fr.wikipedia.org/wiki/Jacques-Yves_Cousteau"
+      }
+    },
+    {
+      "id": "shia-labeouf",
+      "name": "Shia LaBeouf",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Shia LaBeouf",
+        "url": "https://fr.wikipedia.org/wiki/Shia_LaBeouf"
+      }
+    },
+    {
+      "id": "peter-dinklage",
+      "name": "Peter Dinklage",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Peter Dinklage",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Dinklage"
+      }
+    },
+    {
+      "id": "hugh-laurie",
+      "name": "Hugh Laurie",
+      "year": 1959,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Homme de cinéma, compositeur, musicien et comédien britannique.",
+      "source": {
+        "label": "Wikipédia : Hugh Laurie",
+        "url": "https://fr.wikipedia.org/wiki/Hugh_Laurie"
+      }
+    },
+    {
+      "id": "claire-holt",
+      "name": "Claire Holt",
+      "year": 1988,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Actrice et mannequin australienne.",
+      "source": {
+        "label": "Wikipédia : Claire Holt",
+        "url": "https://fr.wikipedia.org/wiki/Claire_Holt"
+      }
+    },
+    {
+      "id": "jackie-stewart",
+      "name": "Jackie Stewart",
+      "year": 1939,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Pilote de course automobile écossais.",
+      "source": {
+        "label": "Wikipédia : Jackie Stewart",
+        "url": "https://fr.wikipedia.org/wiki/Jackie_Stewart"
+      }
+    },
+    {
+      "id": "sebastien-lecornu",
+      "name": "Sébastien Lecornu",
+      "year": 1986,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français.",
+      "source": {
+        "label": "Wikipédia : Sébastien Lecornu",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Lecornu"
+      }
+    },
+    {
+      "id": "fabiola-de-mora-y-aragon",
+      "name": "Fabiola de Mora y Aragón",
+      "year": 1928,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Reine des Belges, épouse du roi Baudouin Ier.",
+      "source": {
+        "label": "Wikipédia : Fabiola de Mora y Aragón",
+        "url": "https://fr.wikipedia.org/wiki/Fabiola_de_Mora_y_Arag%C3%B3n"
+      }
+    },
+    {
+      "id": "jean-alesi",
+      "name": "Jean Alesi",
+      "year": 1964,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Pilote de F1 français.",
+      "source": {
+        "label": "Wikipédia : Jean Alesi",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Alesi"
+      }
+    },
+    {
+      "id": "youri-sedykh",
+      "name": "Youri Sedykh",
+      "year": 1955,
+      "country": "ua",
+      "domain": "sport",
+      "summary": "Athlète ukrainien double champion olympique du lancer de marteau.",
+      "source": {
+        "label": "Wikipédia : Youri Sedykh",
+        "url": "https://fr.wikipedia.org/wiki/Youri_Sedykh"
+      }
+    },
+    {
+      "id": "christophe-lemaitre",
+      "name": "Christophe Lemaitre",
+      "year": 1990,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Athlète français spécialiste du sprint.",
+      "source": {
+        "label": "Wikipédia : Christophe Lemaitre",
+        "url": "https://fr.wikipedia.org/wiki/Christophe_Lemaitre"
+      }
+    },
+    {
+      "id": "vince-lombardi",
+      "name": "Vince Lombardi",
+      "year": 1913,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Instructeur de football américain.",
+      "source": {
+        "label": "Wikipédia : Vince Lombardi",
+        "url": "https://fr.wikipedia.org/wiki/Vince_Lombardi"
+      }
+    },
+    {
+      "id": "lukas-dhont",
+      "name": "Lukas Dhont",
+      "year": 1991,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste belge.",
+      "source": {
+        "label": "Wikipédia : Lukas Dhont",
+        "url": "https://fr.wikipedia.org/wiki/Lukas_Dhont"
+      }
+    },
+    {
+      "id": "gaetan-englebert",
+      "name": "Gaëtan Englebert",
+      "year": 1976,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Gaëtan Englebert",
+        "url": "https://fr.wikipedia.org/wiki/Ga%C3%ABtan_Englebert"
+      }
+    }
+  ]
+}

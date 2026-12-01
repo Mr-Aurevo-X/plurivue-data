@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "06-21",
+  "people": [
+    {
+      "id": "jean-paul-sartre",
+      "name": "Jean-Paul Sartre",
+      "year": 1905,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Philosophe et écrivain français.",
+      "source": {
+        "label": "Wikipédia : Jean-Paul Sartre",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Sartre"
+      }
+    },
+    {
+      "id": "lana-del-rey",
+      "name": "Lana Del Rey",
+      "year": 1985,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Autrice, compositrice et interprète américaine.",
+      "source": {
+        "label": "Wikipédia : Lana Del Rey",
+        "url": "https://fr.wikipedia.org/wiki/Lana_Del_Rey"
+      }
+    },
+    {
+      "id": "benazir-bhutto",
+      "name": "Benazir Bhutto",
+      "year": 1953,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Femme politique pakistanaise, Première ministre de 1993 à 1996.",
+      "source": {
+        "label": "Wikipédia : Benazir Bhutto",
+        "url": "https://fr.wikipedia.org/wiki/Benazir_Bhutto"
+      }
+    },
+    {
+      "id": "chris-pratt",
+      "name": "Chris Pratt",
+      "year": 1979,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Chris Pratt",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Pratt"
+      }
+    },
+    {
+      "id": "michel-platini",
+      "name": "Michel Platini",
+      "year": 1955,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Michel Platini",
+        "url": "https://fr.wikipedia.org/wiki/Michel_Platini"
+      }
+    },
+    {
+      "id": "francoise-sagan",
+      "name": "Françoise Sagan",
+      "year": 1935,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Romancière française.",
+      "source": {
+        "label": "Wikipédia : Françoise Sagan",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Sagan"
+      }
+    },
+    {
+      "id": "andrzej-sapkowski",
+      "name": "Andrzej Sapkowski",
+      "year": 1948,
+      "country": "pl",
+      "domain": "culture",
+      "summary": "Écrivain polonais.",
+      "source": {
+        "label": "Wikipédia : Andrzej Sapkowski",
+        "url": "https://fr.wikipedia.org/wiki/Andrzej_Sapkowski"
+      }
+    },
+    {
+      "id": "ian-mcewan",
+      "name": "Ian McEwan",
+      "year": 1948,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : Ian McEwan",
+        "url": "https://fr.wikipedia.org/wiki/Ian_McEwan"
+      }
+    },
+    {
+      "id": "yang-liwei",
+      "name": "Yang Liwei",
+      "year": 1965,
+      "country": "cn",
+      "domain": "societe",
+      "summary": "Taïkonaute chinois.",
+      "source": {
+        "label": "Wikipédia : Yang Liwei",
+        "url": "https://fr.wikipedia.org/wiki/Yang_Liwei"
+      }
+    },
+    {
+      "id": "giovanni-spadolini",
+      "name": "Giovanni Spadolini",
+      "year": 1925,
+      "country": "it",
+      "domain": "societe",
+      "summary": "Historien, universitaire, journaliste et homme d'État italien.",
+      "source": {
+        "label": "Wikipédia : Giovanni Spadolini",
+        "url": "https://fr.wikipedia.org/wiki/Giovanni_Spadolini"
+      }
+    },
+    {
+      "id": "hadja-lahbib",
+      "name": "Hadja Lahbib",
+      "year": 1970,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Journaliste et femme politique belge.",
+      "source": {
+        "label": "Wikipédia : Hadja Lahbib",
+        "url": "https://fr.wikipedia.org/wiki/Hadja_Lahbib"
+      }
+    },
+    {
+      "id": "andre-vandeweyer",
+      "name": "André Vandeweyer",
+      "year": 1909,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : André Vandeweyer",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Vandeweyer"
+      }
+    },
+    {
+      "id": "gerben-thijssen",
+      "name": "Gerben Thijssen",
+      "year": 1998,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Gerben Thijssen",
+        "url": "https://fr.wikipedia.org/wiki/Gerben_Thijssen"
+      }
+    }
+  ]
+}

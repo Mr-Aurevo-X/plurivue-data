@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "06-07",
+  "people": [
+    {
+      "id": "orhan-pamuk",
+      "name": "Orhan Pamuk",
+      "year": 1952,
+      "country": "tr",
+      "domain": "culture",
+      "summary": "Écrivain turc, prix Nobel de littérature en 2006.",
+      "source": {
+        "label": "Wikipédia : Orhan Pamuk",
+        "url": "https://fr.wikipedia.org/wiki/Orhan_Pamuk"
+      }
+    },
+    {
+      "id": "mike-pence",
+      "name": "Mike Pence",
+      "year": 1959,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain à la C.",
+      "source": {
+        "label": "Wikipédia : Mike Pence",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Pence"
+      }
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien, chanteur et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Prince (musicien)",
+        "url": "https://fr.wikipedia.org/wiki/Prince_(musicien)"
+      }
+    },
+    {
+      "id": "liam-neeson",
+      "name": "Liam Neeson",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Liam Neeson",
+        "url": "https://fr.wikipedia.org/wiki/Liam_Neeson"
+      }
+    },
+    {
+      "id": "marguerite-yourcenar",
+      "name": "Marguerite Yourcenar",
+      "year": 1903,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Femme de lettres française.",
+      "source": {
+        "label": "Wikipédia : Marguerite Yourcenar",
+        "url": "https://fr.wikipedia.org/wiki/Marguerite_Yourcenar"
+      }
+    },
+    {
+      "id": "anna-kournikova",
+      "name": "Anna Kournikova",
+      "year": 1981,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueuse de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Anna Kournikova",
+        "url": "https://fr.wikipedia.org/wiki/Anna_Kournikova"
+      }
+    },
+    {
+      "id": "dean-martin",
+      "name": "Dean Martin",
+      "year": 1917,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Dean Martin",
+        "url": "https://fr.wikipedia.org/wiki/Dean_Martin"
+      }
+    },
+    {
+      "id": "iggy-azalea",
+      "name": "Iggy Azalea",
+      "year": 1990,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Rappeuse et mannequin australienne.",
+      "source": {
+        "label": "Wikipédia : Iggy Azalea",
+        "url": "https://fr.wikipedia.org/wiki/Iggy_Azalea"
+      }
+    },
+    {
+      "id": "cafu",
+      "name": "Cafu",
+      "year": 1970,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Cafu",
+        "url": "https://fr.wikipedia.org/wiki/Cafu"
+      }
+    },
+    {
+      "id": "jan-theuninck",
+      "name": "Jan Theuninck",
+      "year": 1954,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Artiste-peintre et poète cosmopolite.",
+      "source": {
+        "label": "Wikipédia : Jan Theuninck",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Theuninck"
+      }
+    },
+    {
+      "id": "mika-godts",
+      "name": "Mika Godts",
+      "year": 2005,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Mika Godts",
+        "url": "https://fr.wikipedia.org/wiki/Mika_Godts"
+      }
+    },
+    {
+      "id": "charles-de-tornaco",
+      "name": "Charles de Tornaco",
+      "year": 1927,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Pilote automobile belge.",
+      "source": {
+        "label": "Wikipédia : Charles de Tornaco",
+        "url": "https://fr.wikipedia.org/wiki/Charles_de_Tornaco"
+      }
+    }
+  ]
+}

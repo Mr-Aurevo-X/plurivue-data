@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "06-24",
+  "people": [
+    {
+      "id": "lionel-messi",
+      "name": "Lionel Messi",
+      "year": 1987,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Joueur de football argentin.",
+      "source": {
+        "label": "Wikipédia : Lionel Messi",
+        "url": "https://fr.wikipedia.org/wiki/Lionel_Messi"
+      }
+    },
+    {
+      "id": "julia-kristeva",
+      "name": "Julia Kristeva",
+      "year": 1941,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Critique littéraire, psychanalyste, écrivaine et professeure française.",
+      "source": {
+        "label": "Wikipédia : Julia Kristeva",
+        "url": "https://fr.wikipedia.org/wiki/Julia_Kristeva"
+      }
+    },
+    {
+      "id": "juan-manuel-fangio",
+      "name": "Juan Manuel Fangio",
+      "year": 1911,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Coureur automobile argentin.",
+      "source": {
+        "label": "Wikipédia : Juan Manuel Fangio",
+        "url": "https://fr.wikipedia.org/wiki/Juan_Manuel_Fangio"
+      }
+    },
+    {
+      "id": "ernesto-sabato",
+      "name": "Ernesto Sábato",
+      "year": 1911,
+      "country": "ar",
+      "domain": "culture",
+      "summary": "Écrivain argentin.",
+      "source": {
+        "label": "Wikipédia : Ernesto Sábato",
+        "url": "https://fr.wikipedia.org/wiki/Ernesto_S%C3%A1bato"
+      }
+    },
+    {
+      "id": "fred-hoyle",
+      "name": "Fred Hoyle",
+      "year": 1915,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Cosmologiste britannique.",
+      "source": {
+        "label": "Wikipédia : Fred Hoyle",
+        "url": "https://fr.wikipedia.org/wiki/Fred_Hoyle"
+      }
+    },
+    {
+      "id": "jeff-beck",
+      "name": "Jeff Beck",
+      "year": 1944,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique.",
+      "source": {
+        "label": "Wikipédia : Jeff Beck",
+        "url": "https://fr.wikipedia.org/wiki/Jeff_Beck"
+      }
+    },
+    {
+      "id": "claude-chabrol",
+      "name": "Claude Chabrol",
+      "year": 1930,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisateur et metteur en scène français.",
+      "source": {
+        "label": "Wikipédia : Claude Chabrol",
+        "url": "https://fr.wikipedia.org/wiki/Claude_Chabrol"
+      }
+    },
+    {
+      "id": "peter-weller",
+      "name": "Peter Weller",
+      "year": 1947,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Peter Weller",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Weller"
+      }
+    },
+    {
+      "id": "richard-zven-kruspe",
+      "name": "Richard Zven Kruspe",
+      "year": 1967,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Guitariste allemand du groupe Rammstein.",
+      "source": {
+        "label": "Wikipédia : Richard Zven Kruspe",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Zven_Kruspe"
+      }
+    },
+    {
+      "id": "nancy-allen",
+      "name": "Nancy Allen",
+      "year": 1950,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Nancy Allen",
+        "url": "https://fr.wikipedia.org/wiki/Nancy_Allen"
+      }
+    },
+    {
+      "id": "ellison-onizuka",
+      "name": "Ellison Onizuka",
+      "year": 1946,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : Ellison Onizuka",
+        "url": "https://fr.wikipedia.org/wiki/Ellison_Onizuka"
+      }
+    },
+    {
+      "id": "gustaaf-deloor",
+      "name": "Gustaaf Deloor",
+      "year": 1913,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Gustaaf Deloor",
+        "url": "https://fr.wikipedia.org/wiki/Gustaaf_Deloor"
+      }
+    },
+    {
+      "id": "auguste-hellemans",
+      "name": "Auguste Hellemans",
+      "year": 1907,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : August Hellemans",
+        "url": "https://fr.wikipedia.org/wiki/August_Hellemans"
+      }
+    },
+    {
+      "id": "fons-van-brandt",
+      "name": "Fons Van Brandt",
+      "year": 1927,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Fons Van Brandt",
+        "url": "https://fr.wikipedia.org/wiki/Fons_Van_Brandt"
+      }
+    }
+  ]
+}

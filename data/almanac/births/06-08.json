@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "06-08",
+  "people": [
+    {
+      "id": "tim-berners-lee",
+      "name": "Tim Berners-Lee",
+      "year": 1955,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien et informaticien britannique, principal inventeur du World Wide Web.",
+      "source": {
+        "label": "Wikipédia : Tim Berners-Lee",
+        "url": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee"
+      }
+    },
+    {
+      "id": "kanye-west",
+      "name": "Kanye West",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Kanye West",
+        "url": "https://fr.wikipedia.org/wiki/Kanye_West"
+      }
+    },
+    {
+      "id": "marguerite-yourcenar",
+      "name": "Marguerite Yourcenar",
+      "year": 1903,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Femme de lettres et historiquement première femme académicienne française.",
+      "source": {
+        "label": "Wikipédia : Marguerite Yourcenar",
+        "url": "https://fr.wikipedia.org/wiki/Marguerite_Yourcenar"
+      }
+    },
+    {
+      "id": "joan-rivers",
+      "name": "Joan Rivers",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et animatrice américaine.",
+      "source": {
+        "label": "Wikipédia : Joan Rivers",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Rivers"
+      }
+    },
+    {
+      "id": "kim-clijsters",
+      "name": "Kim Clijsters",
+      "year": 1983,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Kim Clijsters",
+        "url": "https://fr.wikipedia.org/wiki/Kim_Clijsters"
+      }
+    },
+    {
+      "id": "javier-mascherano",
+      "name": "Javier Mascherano",
+      "year": 1984,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Javier Mascherano",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Mascherano"
+      }
+    },
+    {
+      "id": "bonnie-tyler",
+      "name": "Bonnie Tyler",
+      "year": 1951,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteuse britannique.",
+      "source": {
+        "label": "Wikipédia : Bonnie Tyler",
+        "url": "https://fr.wikipedia.org/wiki/Bonnie_Tyler"
+      }
+    },
+    {
+      "id": "lindsay-davenport",
+      "name": "Lindsay Davenport",
+      "year": 1976,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueuse de tennis américaine.",
+      "source": {
+        "label": "Wikipédia : Lindsay Davenport",
+        "url": "https://fr.wikipedia.org/wiki/Lindsay_Davenport"
+      }
+    },
+    {
+      "id": "nancy-sinatra",
+      "name": "Nancy Sinatra",
+      "year": 1940,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Nancy Sinatra",
+        "url": "https://fr.wikipedia.org/wiki/Nancy_Sinatra"
+      }
+    },
+    {
+      "id": "nadia-petrova",
+      "name": "Nadia Petrova",
+      "year": 1982,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueuse de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Nadia Petrova",
+        "url": "https://fr.wikipedia.org/wiki/Nadia_Petrova"
+      }
+    },
+    {
+      "id": "jelena-ostapenko",
+      "name": "Jeļena Ostapenko",
+      "year": 1997,
+      "country": "lv",
+      "domain": "sport",
+      "summary": "Joueuse de tennis lettone.",
+      "source": {
+        "label": "Wikipédia : Jeļena Ostapenko",
+        "url": "https://fr.wikipedia.org/wiki/Je%C4%BCena_Ostapenko"
+      }
+    },
+    {
+      "id": "julianna-margulies",
+      "name": "Julianna Margulies",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Julianna Margulies",
+        "url": "https://fr.wikipedia.org/wiki/Julianna_Margulies"
+      }
+    },
+    {
+      "id": "marc-ouellet",
+      "name": "Marc Ouellet",
+      "year": 1944,
+      "country": "ca",
+      "domain": "education",
+      "summary": "Prélat canadien.",
+      "source": {
+        "label": "Wikipédia : Marc Ouellet",
+        "url": "https://fr.wikipedia.org/wiki/Marc_Ouellet"
+      }
+    },
+    {
+      "id": "angelo-amato",
+      "name": "Angelo Amato",
+      "year": 1938,
+      "country": "it",
+      "domain": "education",
+      "summary": "Cardinal italien.",
+      "source": {
+        "label": "Wikipédia : Angelo Amato",
+        "url": "https://fr.wikipedia.org/wiki/Angelo_Amato"
+      }
+    },
+    {
+      "id": "ben-hermans",
+      "name": "Ben Hermans",
+      "year": 1986,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Ben Hermans",
+        "url": "https://fr.wikipedia.org/wiki/Ben_Hermans"
+      }
+    }
+  ]
+}

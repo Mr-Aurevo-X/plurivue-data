@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "06-22",
+  "people": [
+    {
+      "id": "meryl-streep",
+      "name": "Meryl Streep",
+      "year": 1949,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Meryl Streep",
+        "url": "https://fr.wikipedia.org/wiki/Meryl_Streep"
+      }
+    },
+    {
+      "id": "dan-brown",
+      "name": "Dan Brown",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Auteur américain de romans policiers.",
+      "source": {
+        "label": "Wikipédia : Dan Brown",
+        "url": "https://fr.wikipedia.org/wiki/Dan_Brown"
+      }
+    },
+    {
+      "id": "ada-yonath",
+      "name": "Ada Yonath",
+      "year": 1939,
+      "country": "il",
+      "domain": "science",
+      "summary": "Biologiste moléculaire israélienne.",
+      "source": {
+        "label": "Wikipédia : Ada Yonath",
+        "url": "https://fr.wikipedia.org/wiki/Ada_Yonath"
+      }
+    },
+    {
+      "id": "billy-wilder",
+      "name": "Billy Wilder",
+      "year": 1906,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Producteur, réalisateur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Billy Wilder",
+        "url": "https://fr.wikipedia.org/wiki/Billy_Wilder"
+      }
+    },
+    {
+      "id": "lee-min-ho",
+      "name": "Lee Min-ho",
+      "year": 1987,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Acteur et chanteur sud-coréen.",
+      "source": {
+        "label": "Wikipédia : Lee Min-ho",
+        "url": "https://fr.wikipedia.org/wiki/Lee_Min-ho"
+      }
+    },
+    {
+      "id": "cyndi-lauper",
+      "name": "Cyndi Lauper",
+      "year": 1953,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Cyndi Lauper",
+        "url": "https://fr.wikipedia.org/wiki/Cyndi_Lauper"
+      }
+    },
+    {
+      "id": "abbas-kiarostami",
+      "name": "Abbas Kiarostami",
+      "year": 1940,
+      "country": "ir",
+      "domain": "culture",
+      "summary": "Réalisateur, scénariste et producteur iranien « palmé » à Cannes.",
+      "source": {
+        "label": "Wikipédia : Abbas Kiarostami",
+        "url": "https://fr.wikipedia.org/wiki/Abbas_Kiarostami"
+      }
+    },
+    {
+      "id": "konrad-zuse",
+      "name": "Konrad Zuse",
+      "year": 1910,
+      "country": "de",
+      "domain": "science",
+      "summary": "Ingénieur allemand, pionnier du calcul programmable.",
+      "source": {
+        "label": "Wikipédia : Konrad Zuse",
+        "url": "https://fr.wikipedia.org/wiki/Konrad_Zuse"
+      }
+    },
+    {
+      "id": "gerard-mourou",
+      "name": "Gérard Mourou",
+      "year": 1944,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français, prix Nobel de physique 2018.",
+      "source": {
+        "label": "Wikipédia : Gérard Mourou",
+        "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Mourou"
+      }
+    },
+    {
+      "id": "bruno-latour",
+      "name": "Bruno Latour",
+      "year": 1947,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Sociologue et philosophe français.",
+      "source": {
+        "label": "Wikipédia : Bruno Latour",
+        "url": "https://fr.wikipedia.org/wiki/Bruno_Latour"
+      }
+    },
+    {
+      "id": "dianne-feinstein",
+      "name": "Dianne Feinstein",
+      "year": 1933,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Femme politique américaine, maire de San Francisco puis doyenne du Sénat au Congrès fédéral.",
+      "source": {
+        "label": "Wikipédia : Dianne Feinstein",
+        "url": "https://fr.wikipedia.org/wiki/Dianne_Feinstein"
+      }
+    },
+    {
+      "id": "jo-cox",
+      "name": "Jo Cox",
+      "year": 1974,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Femme politique britannique.",
+      "source": {
+        "label": "Wikipédia : Jo Cox",
+        "url": "https://fr.wikipedia.org/wiki/Jo_Cox"
+      }
+    },
+    {
+      "id": "kristof-vliegen",
+      "name": "Kristof Vliegen",
+      "year": 1982,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Kristof Vliegen",
+        "url": "https://fr.wikipedia.org/wiki/Kristof_Vliegen"
+      }
+    },
+    {
+      "id": "alfons-de-wolf",
+      "name": "Alfons De Wolf",
+      "year": 1956,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Alfons De Wolf",
+        "url": "https://fr.wikipedia.org/wiki/Alfons_De_Wolf"
+      }
+    },
+    {
+      "id": "heidi-rakels",
+      "name": "Heidi Rakels",
+      "year": 1968,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Judoka belge et entrepreneuse.",
+      "source": {
+        "label": "Wikipédia : Heidi Rakels",
+        "url": "https://fr.wikipedia.org/wiki/Heidi_Rakels"
+      }
+    }
+  ]
+}

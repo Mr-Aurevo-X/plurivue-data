@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "06-23",
+  "people": [
+    {
+      "id": "alan-turing",
+      "name": "Alan Turing",
+      "year": 1912,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Mathématicien britannique.",
+      "source": {
+        "label": "Wikipédia : Alan Turing",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Turing"
+      }
+    },
+    {
+      "id": "zinedine-zidane",
+      "name": "Zinedine Zidane",
+      "year": 1972,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Joueur de football français.",
+      "source": {
+        "label": "Wikipédia : Zinédine Zidane",
+        "url": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane"
+      }
+    },
+    {
+      "id": "frances-mcdormand",
+      "name": "Frances McDormand",
+      "year": 1957,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Frances McDormand",
+        "url": "https://fr.wikipedia.org/wiki/Frances_McDormand"
+      }
+    },
+    {
+      "id": "jean-anouilh",
+      "name": "Jean Anouilh",
+      "year": 1910,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Écrivain français.",
+      "source": {
+        "label": "Wikipédia : Jean Anouilh",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Anouilh"
+      }
+    },
+    {
+      "id": "richard-bach",
+      "name": "Richard Bach",
+      "year": 1936,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain américain.",
+      "source": {
+        "label": "Wikipédia : Richard Bach",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Bach"
+      }
+    },
+    {
+      "id": "patrick-vieira",
+      "name": "Patrick Vieira",
+      "year": 1976,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Patrick Vieira",
+        "url": "https://fr.wikipedia.org/wiki/Patrick_Vieira"
+      }
+    },
+    {
+      "id": "bob-fosse",
+      "name": "Bob Fosse",
+      "year": 1927,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chorégraphe et metteur en scène de comédies musicales américain.",
+      "source": {
+        "label": "Wikipédia : Bob Fosse",
+        "url": "https://fr.wikipedia.org/wiki/Bob_Fosse"
+      }
+    },
+    {
+      "id": "wilma-rudolph",
+      "name": "Wilma Rudolph",
+      "year": 1940,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Athlète américaine, triple championne olympique en sprint.",
+      "source": {
+        "label": "Wikipédia : Wilma Rudolph",
+        "url": "https://fr.wikipedia.org/wiki/Wilma_Rudolph"
+      }
+    },
+    {
+      "id": "francesca-schiavone",
+      "name": "Francesca Schiavone",
+      "year": 1980,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Joueuse de tennis italienne.",
+      "source": {
+        "label": "Wikipédia : Francesca Schiavone",
+        "url": "https://fr.wikipedia.org/wiki/Francesca_Schiavone"
+      }
+    },
+    {
+      "id": "oliver-smithies",
+      "name": "Oliver Smithies",
+      "year": 1925,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Généticien américain d'origine britannique.",
+      "source": {
+        "label": "Wikipédia : Oliver Smithies",
+        "url": "https://fr.wikipedia.org/wiki/Oliver_Smithies"
+      }
+    },
+    {
+      "id": "konstantinos-simitis",
+      "name": "Konstantínos Simítis",
+      "year": 1936,
+      "country": "gr",
+      "domain": "politique",
+      "summary": "Homme politique grec, Premier ministre de 1996 à 2004.",
+      "source": {
+        "label": "Wikipédia : Konstantínos Simítis",
+        "url": "https://fr.wikipedia.org/wiki/Konstant%C3%ADnos_Sim%C3%ADtis"
+      }
+    },
+    {
+      "id": "jean-tigana",
+      "name": "Jean Tigana",
+      "year": 1955,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français, reconverti en tant qu'entraîneur.",
+      "source": {
+        "label": "Wikipédia : Jean Tigana",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Tigana"
+      }
+    },
+    {
+      "id": "henri-pousseur",
+      "name": "Henri Pousseur",
+      "year": 1929,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Compositeur belge.",
+      "source": {
+        "label": "Wikipédia : Henri Pousseur",
+        "url": "https://fr.wikipedia.org/wiki/Henri_Pousseur"
+      }
+    },
+    {
+      "id": "gordan-vidovic",
+      "name": "Gordan Vidovic",
+      "year": 1968,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Gordan Vidović",
+        "url": "https://fr.wikipedia.org/wiki/Gordan_Vidovi%C4%87"
+      }
+    },
+    {
+      "id": "jan-hoet",
+      "name": "Jan Hoet",
+      "year": 1936,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Historien de l'art belge flamand.",
+      "source": {
+        "label": "Wikipédia : Jan Hoet",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Hoet"
+      }
+    }
+  ]
+}

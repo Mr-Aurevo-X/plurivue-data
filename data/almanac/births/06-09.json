@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "06-09",
+  "people": [
+    {
+      "id": "johnny-depp",
+      "name": "Johnny Depp",
+      "year": 1963,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : Johnny Depp",
+        "url": "https://fr.wikipedia.org/wiki/Johnny_Depp"
+      }
+    },
+    {
+      "id": "natalie-portman",
+      "name": "Natalie Portman",
+      "year": 1981,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice israélo-américaine.",
+      "source": {
+        "label": "Wikipédia : Natalie Portman",
+        "url": "https://fr.wikipedia.org/wiki/Natalie_Portman"
+      }
+    },
+    {
+      "id": "miroslav-klose",
+      "name": "Miroslav Klose",
+      "year": 1978,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Miroslav Klose",
+        "url": "https://fr.wikipedia.org/wiki/Miroslav_Klose"
+      }
+    },
+    {
+      "id": "michael-j-fox",
+      "name": "Michael J. Fox",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Michael J. Fox",
+        "url": "https://fr.wikipedia.org/wiki/Michael_J._Fox"
+      }
+    },
+    {
+      "id": "wesley-sneijder",
+      "name": "Wesley Sneijder",
+      "year": 1984,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Wesley Sneijder",
+        "url": "https://fr.wikipedia.org/wiki/Wesley_Sneijder"
+      }
+    },
+    {
+      "id": "les-paul",
+      "name": "Les Paul",
+      "year": 1915,
+      "country": "us",
+      "domain": "science",
+      "summary": "Guitariste de jazz américain.",
+      "source": {
+        "label": "Wikipédia : Les Paul",
+        "url": "https://fr.wikipedia.org/wiki/Les_Paul"
+      }
+    },
+    {
+      "id": "robert-mcnamara",
+      "name": "Robert McNamara",
+      "year": 1916,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain.",
+      "source": {
+        "label": "Wikipédia : Robert McNamara",
+        "url": "https://fr.wikipedia.org/wiki/Robert_McNamara"
+      }
+    },
+    {
+      "id": "jon-lord",
+      "name": "Jon Lord",
+      "year": 1941,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique du groupe Deep Purple.",
+      "source": {
+        "label": "Wikipédia : Jon Lord",
+        "url": "https://fr.wikipedia.org/wiki/Jon_Lord"
+      }
+    },
+    {
+      "id": "youssouf-raza-gilani",
+      "name": "Youssouf Raza Gilani",
+      "year": 1952,
+      "country": "pk",
+      "domain": "politique",
+      "summary": "Homme politique pakistanais.",
+      "source": {
+        "label": "Wikipédia : Youssouf Raza Gilani",
+        "url": "https://fr.wikipedia.org/wiki/Youssouf_Raza_Gilani"
+      }
+    },
+    {
+      "id": "matt-bellamy",
+      "name": "Matt Bellamy",
+      "year": 1978,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur et musicien britannique du groupe Muse.",
+      "source": {
+        "label": "Wikipédia : Matthew Bellamy",
+        "url": "https://fr.wikipedia.org/wiki/Matthew_Bellamy"
+      }
+    },
+    {
+      "id": "marcin-wasilewski",
+      "name": "Marcin Wasilewski",
+      "year": 1980,
+      "country": "pl",
+      "domain": "sport",
+      "summary": "Footballeur polonais.",
+      "source": {
+        "label": "Wikipédia : Marcin Wasilewski (football)",
+        "url": "https://fr.wikipedia.org/wiki/Marcin_Wasilewski_(football)"
+      }
+    },
+    {
+      "id": "gilles-de-bilde",
+      "name": "Gilles De Bilde",
+      "year": 1971,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Gilles De Bilde",
+        "url": "https://fr.wikipedia.org/wiki/Gilles_De_Bilde"
+      }
+    },
+    {
+      "id": "lisa-del-bo",
+      "name": "Lisa del Bo",
+      "year": 1961,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Lisa del Bo",
+        "url": "https://fr.wikipedia.org/wiki/Lisa_del_Bo"
+      }
+    }
+  ]
+}

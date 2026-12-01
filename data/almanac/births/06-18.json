@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "06-18",
+  "people": [
+    {
+      "id": "paul-mccartney",
+      "name": "Paul McCartney",
+      "year": 1942,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur et musicien britannique d'abord du quartette pop des Beatles.",
+      "source": {
+        "label": "Wikipédia : Paul McCartney",
+        "url": "https://fr.wikipedia.org/wiki/Paul_McCartney"
+      }
+    },
+    {
+      "id": "lech-kaczynski",
+      "name": "Lech Kaczyński",
+      "year": 1949,
+      "country": "pl",
+      "domain": "societe",
+      "summary": "Homme d’État polonais.",
+      "source": {
+        "label": "Wikipédia : Lech Kaczyński",
+        "url": "https://fr.wikipedia.org/wiki/Lech_Kaczy%C5%84ski"
+      }
+    },
+    {
+      "id": "thabo-mbeki",
+      "name": "Thabo Mbeki",
+      "year": 1942,
+      "country": "za",
+      "domain": "politique",
+      "summary": "Homme d’État sud-africain président élu de son pays entre Nelson Mandela et Jacob Zuma puis Cyril Ramaphosa.",
+      "source": {
+        "label": "Wikipédia : Thabo Mbeki",
+        "url": "https://fr.wikipedia.org/wiki/Thabo_Mbeki"
+      }
+    },
+    {
+      "id": "jurgen-habermas",
+      "name": "Jürgen Habermas",
+      "year": 1929,
+      "country": "de",
+      "domain": "education",
+      "summary": "Philosophe et sociologue allemand.",
+      "source": {
+        "label": "Wikipédia : Jürgen Habermas",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%BCrgen_Habermas"
+      }
+    },
+    {
+      "id": "roumen-radev",
+      "name": "Roumen Radev",
+      "year": 1963,
+      "country": "bg",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État bulgare, président de la Bulgarie du 22 janvier 2017 au 20 janvier 2026.",
+      "source": {
+        "label": "Wikipédia : Roumen Radev",
+        "url": "https://fr.wikipedia.org/wiki/Roumen_Radev"
+      }
+    },
+    {
+      "id": "jaros-aw-kaczynski",
+      "name": "Jarosław Kaczyński",
+      "year": 1949,
+      "country": "pl",
+      "domain": "societe",
+      "summary": "Homme d’État polonais.",
+      "source": {
+        "label": "Wikipédia : Jarosław Kaczyński",
+        "url": "https://fr.wikipedia.org/wiki/Jaros%C5%82aw_Kaczy%C5%84ski"
+      }
+    },
+    {
+      "id": "isabella-rossellini",
+      "name": "Isabella Rossellini",
+      "year": 1952,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Actrice italienne.",
+      "source": {
+        "label": "Wikipédia : Isabella Rossellini",
+        "url": "https://fr.wikipedia.org/wiki/Isabella_Rossellini"
+      }
+    },
+    {
+      "id": "anastasia-nikolaievna-de-russie",
+      "name": "Anastasia Nikolaïevna de Russie",
+      "year": 1901,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Grande-duchesse de Russie.",
+      "source": {
+        "label": "Wikipédia : Anastasia Nikolaïevna de Russie",
+        "url": "https://fr.wikipedia.org/wiki/Anastasia_Nikola%C3%AFevna_de_Russie"
+      }
+    },
+    {
+      "id": "fernando-henrique-cardoso",
+      "name": "Fernando Henrique Cardoso",
+      "year": 1931,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Homme d’État brésilien.",
+      "source": {
+        "label": "Wikipédia : Fernando Henrique Cardoso",
+        "url": "https://fr.wikipedia.org/wiki/Fernando_Henrique_Cardoso"
+      }
+    },
+    {
+      "id": "fabio-capello",
+      "name": "Fabio Capello",
+      "year": 1946,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Entraîneur italien.",
+      "source": {
+        "label": "Wikipédia : Fabio Capello",
+        "url": "https://fr.wikipedia.org/wiki/Fabio_Capello"
+      }
+    },
+    {
+      "id": "franco-modigliani",
+      "name": "Franco Modigliani",
+      "year": 1918,
+      "country": "it",
+      "domain": "macro",
+      "summary": "Économiste italien.",
+      "source": {
+        "label": "Wikipédia : Franco Modigliani",
+        "url": "https://fr.wikipedia.org/wiki/Franco_Modigliani"
+      }
+    },
+    {
+      "id": "varlam-chalamov",
+      "name": "Varlam Chalamov",
+      "year": 1907,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Écrivain soviétique.",
+      "source": {
+        "label": "Wikipédia : Varlam Chalamov",
+        "url": "https://fr.wikipedia.org/wiki/Varlam_Chalamov"
+      }
+    },
+    {
+      "id": "marie-gillain",
+      "name": "Marie Gillain",
+      "year": 1975,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Actrice belge francophone.",
+      "source": {
+        "label": "Wikipédia : Marie Gillain",
+        "url": "https://fr.wikipedia.org/wiki/Marie_Gillain"
+      }
+    },
+    {
+      "id": "jean-claessens",
+      "name": "Jean Claessens",
+      "year": 1908,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean Claessens",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Claessens"
+      }
+    },
+    {
+      "id": "dimitri-claeys",
+      "name": "Dimitri Claeys",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Dimitri Claeys",
+        "url": "https://fr.wikipedia.org/wiki/Dimitri_Claeys"
+      }
+    }
+  ]
+}

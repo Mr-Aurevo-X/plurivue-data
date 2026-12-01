@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "06-01",
+  "people": [
+    {
+      "id": "marilyn-monroe",
+      "name": "Marilyn Monroe",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Marilyn Monroe",
+        "url": "https://fr.wikipedia.org/wiki/Marilyn_Monroe"
+      }
+    },
+    {
+      "id": "morgan-freeman",
+      "name": "Morgan Freeman",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Morgan Freeman",
+        "url": "https://fr.wikipedia.org/wiki/Morgan_Freeman"
+      }
+    },
+    {
+      "id": "tom-holland",
+      "name": "Tom Holland",
+      "year": 1996,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Tom Holland (acteur)",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Holland_(acteur)"
+      }
+    },
+    {
+      "id": "ghil-ad-zuckermann",
+      "name": "Ghil'ad Zuckermann",
+      "year": 1971,
+      "country": "il",
+      "domain": "education",
+      "summary": "Linguiste israélien.",
+      "source": {
+        "label": "Wikipédia : Ghil'ad Zuckermann",
+        "url": "https://fr.wikipedia.org/wiki/Ghil'ad_Zuckermann"
+      }
+    },
+    {
+      "id": "alanis-morissette",
+      "name": "Alanis Morissette",
+      "year": 1974,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Chanteuse canadienne.",
+      "source": {
+        "label": "Wikipédia : Alanis Morissette",
+        "url": "https://fr.wikipedia.org/wiki/Alanis_Morissette"
+      }
+    },
+    {
+      "id": "heidi-klum",
+      "name": "Heidi Klum",
+      "year": 1973,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Mannequin germano-américain.",
+      "source": {
+        "label": "Wikipédia : Heidi Klum",
+        "url": "https://fr.wikipedia.org/wiki/Heidi_Klum"
+      }
+    },
+    {
+      "id": "javier-hernandez-balcazar",
+      "name": "Javier Hernández Balcázar",
+      "year": 1988,
+      "country": "mx",
+      "domain": "sport",
+      "summary": "Footballeur mexicain .",
+      "source": {
+        "label": "Wikipédia : Javier Hernández (football, 1988)",
+        "url": "https://fr.wikipedia.org/wiki/Javier_Hern%C3%A1ndez_(football,_1988)"
+      }
+    },
+    {
+      "id": "norman-foster",
+      "name": "Norman Foster",
+      "year": 1935,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Architecte britannique.",
+      "source": {
+        "label": "Wikipédia : Norman Foster (architecte)",
+        "url": "https://fr.wikipedia.org/wiki/Norman_Foster_(architecte)"
+      }
+    },
+    {
+      "id": "justine-henin",
+      "name": "Justine Henin",
+      "year": 1982,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Justine Henin",
+        "url": "https://fr.wikipedia.org/wiki/Justine_Henin"
+      }
+    },
+    {
+      "id": "tirunesh-dibaba",
+      "name": "Tirunesh Dibaba",
+      "year": 1985,
+      "country": "et",
+      "domain": "sport",
+      "summary": "Athlète éthiopienne, championne olympique de course de fond en 2008 et 2012.",
+      "source": {
+        "label": "Wikipédia : Tirunesh Dibaba",
+        "url": "https://fr.wikipedia.org/wiki/Tirunesh_Dibaba"
+      }
+    },
+    {
+      "id": "andreas-schjelderup",
+      "name": "Andreas Schjelderup",
+      "year": 2004,
+      "country": "no",
+      "domain": "sport",
+      "summary": "Footballeur norvégien.",
+      "source": {
+        "label": "Wikipédia : Andreas Schjelderup",
+        "url": "https://fr.wikipedia.org/wiki/Andreas_Schjelderup"
+      }
+    },
+    {
+      "id": "gueorgui-dobrovolski",
+      "name": "Gueorgui Dobrovolski",
+      "year": 1928,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Cosmonaute russe.",
+      "source": {
+        "label": "Wikipédia : Gueorgui Dobrovolski",
+        "url": "https://fr.wikipedia.org/wiki/Gueorgui_Dobrovolski"
+      }
+    },
+    {
+      "id": "vital-borkelmans",
+      "name": "Vital Borkelmans",
+      "year": 1963,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Vital Borkelmans",
+        "url": "https://fr.wikipedia.org/wiki/Vital_Borkelmans"
+      }
+    },
+    {
+      "id": "frederik-deburghgraeve",
+      "name": "Frederik Deburghgraeve",
+      "year": 1973,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Nageur belge, champion olympique.",
+      "source": {
+        "label": "Wikipédia : Frederik Deburghgraeve",
+        "url": "https://fr.wikipedia.org/wiki/Frederik_Deburghgraeve"
+      }
+    }
+  ]
+}

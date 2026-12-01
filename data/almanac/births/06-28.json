@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "06-28",
+  "people": [
+    {
+      "id": "elon-musk",
+      "name": "Elon Musk",
+      "year": 1971,
+      "country": "us",
+      "domain": "science",
+      "summary": "Inventeur et entrepreneur américain.",
+      "source": {
+        "label": "Wikipédia : Elon Musk",
+        "url": "https://fr.wikipedia.org/wiki/Elon_Musk"
+      }
+    },
+    {
+      "id": "muhammad-yunus",
+      "name": "Muhammad Yunus",
+      "year": 1940,
+      "country": "bd",
+      "domain": "macro",
+      "summary": "Économiste bangladais, promoteur du micro-crédit, prix Nobel de la paix en 2006.",
+      "source": {
+        "label": "Wikipédia : Muhammad Yunus",
+        "url": "https://fr.wikipedia.org/wiki/Muhammad_Yunus"
+      }
+    },
+    {
+      "id": "maria-goeppert-mayer",
+      "name": "Maria Goeppert-Mayer",
+      "year": 1906,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicienne américaine, prix Nobel de physique 1963.",
+      "source": {
+        "label": "Wikipédia : Maria Goeppert-Mayer",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Goeppert-Mayer"
+      }
+    },
+    {
+      "id": "kevin-de-bruyne",
+      "name": "Kevin De Bruyne",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Kevin De Bruyne",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_De_Bruyne"
+      }
+    },
+    {
+      "id": "kathy-bates",
+      "name": "Kathy Bates",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Kathy Bates",
+        "url": "https://fr.wikipedia.org/wiki/Kathy_Bates"
+      }
+    },
+    {
+      "id": "mel-brooks",
+      "name": "Mel Brooks",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Homme de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Mel Brooks",
+        "url": "https://fr.wikipedia.org/wiki/Mel_Brooks"
+      }
+    },
+    {
+      "id": "klaus-von-klitzing",
+      "name": "Klaus von Klitzing",
+      "year": 1943,
+      "country": "de",
+      "domain": "science",
+      "summary": "Physicien allemand, prix Nobel de physique 1985.",
+      "source": {
+        "label": "Wikipédia : Klaus von Klitzing",
+        "url": "https://fr.wikipedia.org/wiki/Klaus_von_Klitzing"
+      }
+    },
+    {
+      "id": "john-cusack",
+      "name": "John Cusack",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : John Cusack",
+        "url": "https://fr.wikipedia.org/wiki/John_Cusack"
+      }
+    },
+    {
+      "id": "gueorgui-parvanov",
+      "name": "Gueorgui Parvanov",
+      "year": 1957,
+      "country": "bg",
+      "domain": "politique",
+      "summary": "Homme d’État bulgare, président de Bulgarie de 2002 à 2012.",
+      "source": {
+        "label": "Wikipédia : Gueorgui Parvanov",
+        "url": "https://fr.wikipedia.org/wiki/Gueorgui_Parvanov"
+      }
+    },
+    {
+      "id": "itamar-franco",
+      "name": "Itamar Franco",
+      "year": 1930,
+      "country": "br",
+      "domain": "politique",
+      "summary": "Homme politique brésilien, président du Brésil de 1992 à 1995.",
+      "source": {
+        "label": "Wikipédia : Itamar Franco",
+        "url": "https://fr.wikipedia.org/wiki/Itamar_Franco"
+      }
+    },
+    {
+      "id": "pamulaparthi-venkata-narasimha-rao",
+      "name": "Pamulaparthi Venkata Narasimha Rao",
+      "year": 1921,
+      "country": "in",
+      "domain": "politique",
+      "summary": "Homme d’État indien, premier ministre de l'Inde de 1991 à 1996.",
+      "source": {
+        "label": "Wikipédia : Pamulaparthi Venkata Narasimha Rao",
+        "url": "https://fr.wikipedia.org/wiki/Pamulaparthi_Venkata_Narasimha_Rao"
+      }
+    },
+    {
+      "id": "fabien-barthez",
+      "name": "Fabien Barthez",
+      "year": 1971,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Fabien Barthez",
+        "url": "https://fr.wikipedia.org/wiki/Fabien_Barthez"
+      }
+    },
+    {
+      "id": "georges-wolinski",
+      "name": "Georges Wolinski",
+      "year": 1934,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Dessinateur français.",
+      "source": {
+        "label": "Wikipédia : Georges Wolinski",
+        "url": "https://fr.wikipedia.org/wiki/Georges_Wolinski"
+      }
+    },
+    {
+      "id": "jason-denayer",
+      "name": "Jason Denayer",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jason Denayer",
+        "url": "https://fr.wikipedia.org/wiki/Jason_Denayer"
+      }
+    },
+    {
+      "id": "benoit-sokal",
+      "name": "Benoît Sokal",
+      "year": 1954,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Scénariste et dessinateur de bande dessinée belge.",
+      "source": {
+        "label": "Wikipédia : Benoît Sokal",
+        "url": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Sokal"
+      }
+    }
+  ]
+}

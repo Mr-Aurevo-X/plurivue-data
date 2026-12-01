@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "06-25",
+  "people": [
+    {
+      "id": "george-orwell",
+      "name": "George Orwell",
+      "year": 1903,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Écrivain britannique.",
+      "source": {
+        "label": "Wikipédia : George Orwell",
+        "url": "https://fr.wikipedia.org/wiki/George_Orwell"
+      }
+    },
+    {
+      "id": "george-michael",
+      "name": "George Michael",
+      "year": 1963,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : George Michael",
+        "url": "https://fr.wikipedia.org/wiki/George_Michael"
+      }
+    },
+    {
+      "id": "vladimir-kramnik",
+      "name": "Vladimir Kramnik",
+      "year": 1975,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Grand maître d'échecs russe.",
+      "source": {
+        "label": "Wikipédia : Vladimir Kramnik",
+        "url": "https://fr.wikipedia.org/wiki/Vladimir_Kramnik"
+      }
+    },
+    {
+      "id": "sidney-lumet",
+      "name": "Sidney Lumet",
+      "year": 1924,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur américain.",
+      "source": {
+        "label": "Wikipédia : Sidney Lumet",
+        "url": "https://fr.wikipedia.org/wiki/Sidney_Lumet"
+      }
+    },
+    {
+      "id": "jean-castex",
+      "name": "Jean Castex",
+      "year": 1965,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, Monsieur déconfinement jusqu'en mai/juin 2020, premier ministre de juillet 2020 à mai 2022.",
+      "source": {
+        "label": "Wikipédia : Jean Castex",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Castex"
+      }
+    },
+    {
+      "id": "louis-mountbatten",
+      "name": "Louis Mountbatten",
+      "year": 1900,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Militaire et homme d'État britannique, oncle du prince Philip.",
+      "source": {
+        "label": "Wikipédia : Louis Mountbatten",
+        "url": "https://fr.wikipedia.org/wiki/Louis_Mountbatten"
+      }
+    },
+    {
+      "id": "ricky-gervais",
+      "name": "Ricky Gervais",
+      "year": 1961,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Humoriste, acteur, scénariste et réalisateur britannique.",
+      "source": {
+        "label": "Wikipédia : Ricky Gervais",
+        "url": "https://fr.wikipedia.org/wiki/Ricky_Gervais"
+      }
+    },
+    {
+      "id": "sonia-sotomayor",
+      "name": "Sonia Sotomayor",
+      "year": 1954,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Juriste américaine.",
+      "source": {
+        "label": "Wikipédia : Sonia Sotomayor",
+        "url": "https://fr.wikipedia.org/wiki/Sonia_Sotomayor"
+      }
+    },
+    {
+      "id": "rodrigo-bentancur",
+      "name": "Rodrigo Bentancur",
+      "year": 1997,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen.",
+      "source": {
+        "label": "Wikipédia : Rodrigo Bentancur",
+        "url": "https://fr.wikipedia.org/wiki/Rodrigo_Bentancur"
+      }
+    },
+    {
+      "id": "william-howard-stein",
+      "name": "William Howard Stein",
+      "year": 1911,
+      "country": "us",
+      "domain": "science",
+      "summary": "Chimiste américain, prix Nobel de chimie en 1972.",
+      "source": {
+        "label": "Wikipédia : William Howard Stein",
+        "url": "https://fr.wikipedia.org/wiki/William_Howard_Stein"
+      }
+    },
+    {
+      "id": "mikhail-youzhny",
+      "name": "Mikhail Youzhny",
+      "year": 1982,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Mikhail Youzhny",
+        "url": "https://fr.wikipedia.org/wiki/Mikhail_Youzhny"
+      }
+    },
+    {
+      "id": "erki-nool",
+      "name": "Erki Nool",
+      "year": 1970,
+      "country": "ee",
+      "domain": "sport",
+      "summary": "Décathlonien estonien, champion olympique.",
+      "source": {
+        "label": "Wikipédia : Erki Nool",
+        "url": "https://fr.wikipedia.org/wiki/Erki_Nool"
+      }
+    },
+    {
+      "id": "koen-casteels",
+      "name": "Koen Casteels",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Koen Casteels",
+        "url": "https://fr.wikipedia.org/wiki/Koen_Casteels"
+      }
+    },
+    {
+      "id": "peyo",
+      "name": "Peyo",
+      "year": 1928,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Auteur de bande dessinée belge.",
+      "source": {
+        "label": "Wikipédia : Peyo",
+        "url": "https://fr.wikipedia.org/wiki/Peyo"
+      }
+    },
+    {
+      "id": "arnold-badjou",
+      "name": "Arnold Badjou",
+      "year": 1909,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Arnold Badjou",
+        "url": "https://fr.wikipedia.org/wiki/Arnold_Badjou"
+      }
+    }
+  ]
+}

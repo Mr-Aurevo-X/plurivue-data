@@ -1,0 +1,150 @@
+{
+  "schema_version": "1",
+  "month_day": "06-02",
+  "people": [
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "year": 1988,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Sergio Agüero",
+        "url": "https://fr.wikipedia.org/wiki/Sergio_Ag%C3%BCero"
+      }
+    },
+    {
+      "id": "wentworth-miller",
+      "name": "Wentworth Miller",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Wentworth Miller",
+        "url": "https://fr.wikipedia.org/wiki/Wentworth_Miller"
+      }
+    },
+    {
+      "id": "johnny-weissmuller",
+      "name": "Johnny Weissmuller",
+      "year": 1904,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Nageur et acteur américain.",
+      "source": {
+        "label": "Wikipédia : Johnny Weissmuller",
+        "url": "https://fr.wikipedia.org/wiki/Johnny_Weissmuller"
+      }
+    },
+    {
+      "id": "bernard-cazeneuve",
+      "name": "Bernard Cazeneuve",
+      "year": 1963,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français.",
+      "source": {
+        "label": "Wikipédia : Bernard Cazeneuve",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Cazeneuve"
+      }
+    },
+    {
+      "id": "charles-conrad",
+      "name": "Charles Conrad",
+      "year": 1930,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : Charles Conrad",
+        "url": "https://fr.wikipedia.org/wiki/Charles_Conrad"
+      }
+    },
+    {
+      "id": "zachary-quinto",
+      "name": "Zachary Quinto",
+      "year": 1977,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Zachary Quinto",
+        "url": "https://fr.wikipedia.org/wiki/Zachary_Quinto"
+      }
+    },
+    {
+      "id": "charlie-watts",
+      "name": "Charlie Watts",
+      "year": 1941,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique, batteur du groupe The Rolling Stones.",
+      "source": {
+        "label": "Wikipédia : Charlie Watts",
+        "url": "https://fr.wikipedia.org/wiki/Charlie_Watts"
+      }
+    },
+    {
+      "id": "nikolay-davydenko",
+      "name": "Nikolay Davydenko",
+      "year": 1981,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Nikolay Davydenko",
+        "url": "https://fr.wikipedia.org/wiki/Nikolay_Davydenko"
+      }
+    },
+    {
+      "id": "justin-long",
+      "name": "Justin Long",
+      "year": 1978,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, producteur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Justin Long",
+        "url": "https://fr.wikipedia.org/wiki/Justin_Long"
+      }
+    },
+    {
+      "id": "dominic-cooper",
+      "name": "Dominic Cooper",
+      "year": 1978,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Dominic Cooper",
+        "url": "https://fr.wikipedia.org/wiki/Dominic_Cooper"
+      }
+    },
+    {
+      "id": "lasse-hallstrom",
+      "name": "Lasse Hallström",
+      "year": 1946,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste suédois.",
+      "source": {
+        "label": "Wikipédia : Lasse Hallström",
+        "url": "https://fr.wikipedia.org/wiki/Lasse_Hallstr%C3%B6m"
+      }
+    },
+    {
+      "id": "jean-van-steen",
+      "name": "Jean Van Steen",
+      "year": 1929,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jan Van Steen",
+        "url": "https://fr.wikipedia.org/wiki/Jan_Van_Steen"
+      }
+    }
+  ]
+}

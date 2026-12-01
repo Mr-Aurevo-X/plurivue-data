@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "06-10",
+  "people": [
+    {
+      "id": "judy-garland",
+      "name": "Judy Garland",
+      "year": 1922,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Judy Garland",
+        "url": "https://fr.wikipedia.org/wiki/Judy_Garland"
+      }
+    },
+    {
+      "id": "saul-bellow",
+      "name": "Saul Bellow",
+      "year": 1915,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Écrivain américain d’origine québécoise, prix Nobel de littérature en 1976.",
+      "source": {
+        "label": "Wikipédia : Saul Bellow",
+        "url": "https://fr.wikipedia.org/wiki/Saul_Bellow"
+      }
+    },
+    {
+      "id": "carlo-ancelotti",
+      "name": "Carlo Ancelotti",
+      "year": 1959,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur italien.",
+      "source": {
+        "label": "Wikipédia : Carlo Ancelotti",
+        "url": "https://fr.wikipedia.org/wiki/Carlo_Ancelotti"
+      }
+    },
+    {
+      "id": "edward-osborne-wilson",
+      "name": "Edward Osborne Wilson",
+      "year": 1929,
+      "country": "us",
+      "domain": "science",
+      "summary": "Biologiste, entomologiste et sociobiologiste américain fondateur de la sociobiologie et concepteur du terme « biodiversité ».",
+      "source": {
+        "label": "Wikipédia : Edward Osborne Wilson",
+        "url": "https://fr.wikipedia.org/wiki/Edward_Osborne_Wilson"
+      }
+    },
+    {
+      "id": "elizabeth-hurley",
+      "name": "Elizabeth Hurley",
+      "year": 1965,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Elizabeth Hurley",
+        "url": "https://fr.wikipedia.org/wiki/Elizabeth_Hurley"
+      }
+    },
+    {
+      "id": "joao-gilberto",
+      "name": "João Gilberto",
+      "year": 1931,
+      "country": "br",
+      "domain": "culture",
+      "summary": "Chanteur brésilien.",
+      "source": {
+        "label": "Wikipédia : João Gilberto",
+        "url": "https://fr.wikipedia.org/wiki/Jo%C3%A3o_Gilberto"
+      }
+    },
+    {
+      "id": "maurice-sendak",
+      "name": "Maurice Sendak",
+      "year": 1928,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Écrivain et illustrateur américain.",
+      "source": {
+        "label": "Wikipédia : Maurice Sendak",
+        "url": "https://fr.wikipedia.org/wiki/Maurice_Sendak"
+      }
+    },
+    {
+      "id": "tara-lipinski",
+      "name": "Tara Lipinski",
+      "year": 1982,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Patineuse artistique américaine.",
+      "source": {
+        "label": "Wikipédia : Tara Lipinski",
+        "url": "https://fr.wikipedia.org/wiki/Tara_Lipinski"
+      }
+    },
+    {
+      "id": "laszlo-kubala",
+      "name": "László Kubala",
+      "year": 1927,
+      "country": "hu",
+      "domain": "sport",
+      "summary": "Footballeur hongrois.",
+      "source": {
+        "label": "Wikipédia : László Kubala",
+        "url": "https://fr.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Kubala"
+      }
+    },
+    {
+      "id": "andy-schleck",
+      "name": "Andy Schleck",
+      "year": 1985,
+      "country": "lu",
+      "domain": "sport",
+      "summary": "Coureur cycliste luxembourgeois.",
+      "source": {
+        "label": "Wikipédia : Andy Schleck",
+        "url": "https://fr.wikipedia.org/wiki/Andy_Schleck"
+      }
+    },
+    {
+      "id": "blanche",
+      "name": "Blanche",
+      "year": 1999,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Blanche (chanteuse)",
+        "url": "https://fr.wikipedia.org/wiki/Blanche_(chanteuse)"
+      }
+    },
+    {
+      "id": "james-mcdivitt",
+      "name": "James McDivitt",
+      "year": 1929,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Astronaute américain.",
+      "source": {
+        "label": "Wikipédia : James McDivitt",
+        "url": "https://fr.wikipedia.org/wiki/James_McDivitt"
+      }
+    },
+    {
+      "id": "robert-maxwell",
+      "name": "Robert Maxwell",
+      "year": 1923,
+      "country": "cz",
+      "domain": "macro",
+      "summary": "Magnat de la presse britannique d’origine tchécoslovaque.",
+      "source": {
+        "label": "Wikipédia : Robert Maxwell",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Maxwell"
+      }
+    },
+    {
+      "id": "petra-de-sutter",
+      "name": "Petra De Sutter",
+      "year": 1963,
+      "country": "be",
+      "domain": "politique",
+      "summary": "Gynécologue et femme politique belge.",
+      "source": {
+        "label": "Wikipédia : Petra De Sutter",
+        "url": "https://fr.wikipedia.org/wiki/Petra_De_Sutter"
+      }
+    },
+    {
+      "id": "nathan-ngoy",
+      "name": "Nathan Ngoy",
+      "year": 2003,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Nathan Ngoy",
+        "url": "https://fr.wikipedia.org/wiki/Nathan_Ngoy"
+      }
+    }
+  ]
+}

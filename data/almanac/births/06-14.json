@@ -1,0 +1,138 @@
+{
+  "schema_version": "1",
+  "month_day": "06-14",
+  "people": [
+    {
+      "id": "donald-trump",
+      "name": "Donald Trump",
+      "year": 1946,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme d'affaires, de médias et d’État américain, 45e et 47e président des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Donald Trump",
+        "url": "https://fr.wikipedia.org/wiki/Donald_Trump"
+      }
+    },
+    {
+      "id": "steffi-graf",
+      "name": "Steffi Graf",
+      "year": 1969,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Joueuse de tennis allemande.",
+      "source": {
+        "label": "Wikipédia : Steffi Graf",
+        "url": "https://fr.wikipedia.org/wiki/Steffi_Graf"
+      }
+    },
+    {
+      "id": "lucy-hale",
+      "name": "Lucy Hale",
+      "year": 1989,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lucy Hale",
+        "url": "https://fr.wikipedia.org/wiki/Lucy_Hale"
+      }
+    },
+    {
+      "id": "lang-lang",
+      "name": "Lang Lang",
+      "year": 1982,
+      "country": "cn",
+      "domain": "culture",
+      "summary": "Musicien chinois.",
+      "source": {
+        "label": "Wikipédia : Lang Lang",
+        "url": "https://fr.wikipedia.org/wiki/Lang_Lang"
+      }
+    },
+    {
+      "id": "boy-george",
+      "name": "Boy George",
+      "year": 1961,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : Boy George",
+        "url": "https://fr.wikipedia.org/wiki/Boy_George"
+      }
+    },
+    {
+      "id": "burl-ives",
+      "name": "Burl Ives",
+      "year": 1909,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Burl Ives",
+        "url": "https://fr.wikipedia.org/wiki/Burl_Ives"
+      }
+    },
+    {
+      "id": "massimo-oddo",
+      "name": "Massimo Oddo",
+      "year": 1976,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Massimo Oddo",
+        "url": "https://fr.wikipedia.org/wiki/Massimo_Oddo"
+      }
+    },
+    {
+      "id": "eric-heiden",
+      "name": "Eric Heiden",
+      "year": 1958,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Patineur de vitesse américain.",
+      "source": {
+        "label": "Wikipédia : Eric Heiden",
+        "url": "https://fr.wikipedia.org/wiki/Eric_Heiden"
+      }
+    },
+    {
+      "id": "robert-brout",
+      "name": "Robert Brout",
+      "year": 1928,
+      "country": "be",
+      "domain": "science",
+      "summary": "Physicien belge d'origine américaine (1928–2011).",
+      "source": {
+        "label": "Wikipédia : Robert Brout",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Brout"
+      }
+    },
+    {
+      "id": "luc-tuymans",
+      "name": "Luc Tuymans",
+      "year": 1958,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Peintre et graveur belge.",
+      "source": {
+        "label": "Wikipédia : Luc Tuymans",
+        "url": "https://fr.wikipedia.org/wiki/Luc_Tuymans"
+      }
+    },
+    {
+      "id": "raymond-rouleau",
+      "name": "Raymond Rouleau",
+      "year": 1904,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Acteur et metteur en scène belge.",
+      "source": {
+        "label": "Wikipédia : Raymond Rouleau",
+        "url": "https://fr.wikipedia.org/wiki/Raymond_Rouleau"
+      }
+    }
+  ]
+}
