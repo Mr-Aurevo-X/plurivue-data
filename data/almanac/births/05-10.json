@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-10",
+  "people": [
+    {
+      "id": "bono",
+      "name": "Bono",
+      "year": 1960,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Chanteur du groupe irlandais U2.",
+      "source": {
+        "label": "Wikipédia : Bono (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Bono_(chanteur)"
+      }
+    },
+    {
+      "id": "heydar-aliyev",
+      "name": "Heydar Aliyev",
+      "year": 1923,
+      "country": "su",
+      "domain": "politique",
+      "summary": "Homme politique azerbaïdjanais.",
+      "source": {
+        "label": "Wikipédia : Heydar Aliyev",
+        "url": "https://fr.wikipedia.org/wiki/Heydar_Aliyev"
+      }
+    },
+    {
+      "id": "dennis-bergkamp",
+      "name": "Dennis Bergkamp",
+      "year": 1969,
+      "country": "nl",
+      "domain": "sport",
+      "summary": "Footballeur néerlandais.",
+      "source": {
+        "label": "Wikipédia : Dennis Bergkamp",
+        "url": "https://fr.wikipedia.org/wiki/Dennis_Bergkamp"
+      }
+    },
+    {
+      "id": "sid-vicious",
+      "name": "Sid Vicious",
+      "year": 1957,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique, bassiste des Sex Pistols.",
+      "source": {
+        "label": "Wikipédia : Sid Vicious",
+        "url": "https://fr.wikipedia.org/wiki/Sid_Vicious"
+      }
+    },
+    {
+      "id": "george-e-smith",
+      "name": "George E. Smith",
+      "year": 1930,
+      "country": "us",
+      "domain": "science",
+      "summary": "Scientifique américain.",
+      "source": {
+        "label": "Wikipédia : George E. Smith",
+        "url": "https://fr.wikipedia.org/wiki/George_E._Smith"
+      }
+    },
+    {
+      "id": "cecilia-payne-gaposchkin",
+      "name": "Cecilia Payne-Gaposchkin",
+      "year": 1900,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronome anglo-américaine.",
+      "source": {
+        "label": "Wikipédia : Cecilia Payne-Gaposchkin",
+        "url": "https://fr.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin"
+      }
+    },
+    {
+      "id": "arnold-ruutel",
+      "name": "Arnold Rüütel",
+      "year": 1928,
+      "country": "ee",
+      "domain": "politique",
+      "summary": "Homme politique estonien.",
+      "source": {
+        "label": "Wikipédia : Arnold Rüütel",
+        "url": "https://fr.wikipedia.org/wiki/Arnold_R%C3%BC%C3%BCtel"
+      }
+    },
+    {
+      "id": "mark-david-chapman",
+      "name": "Mark David Chapman",
+      "year": 1955,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Assassin de John Lennon.",
+      "source": {
+        "label": "Wikipédia : Mark David Chapman",
+        "url": "https://fr.wikipedia.org/wiki/Mark_David_Chapman"
+      }
+    },
+    {
+      "id": "adam-lallana",
+      "name": "Adam Lallana",
+      "year": 1988,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Adam Lallana",
+        "url": "https://fr.wikipedia.org/wiki/Adam_Lallana"
+      }
+    },
+    {
+      "id": "nick-heidfeld",
+      "name": "Nick Heidfeld",
+      "year": 1977,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Pilote automobile allemand.",
+      "source": {
+        "label": "Wikipédia : Nick Heidfeld",
+        "url": "https://fr.wikipedia.org/wiki/Nick_Heidfeld"
+      }
+    },
+    {
+      "id": "linda-evangelista",
+      "name": "Linda Evangelista",
+      "year": 1965,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Mannequine canadienne.",
+      "source": {
+        "label": "Wikipédia : Linda Evangelista",
+        "url": "https://fr.wikipedia.org/wiki/Linda_Evangelista"
+      }
+    },
+    {
+      "id": "david-o-selznick",
+      "name": "David O. Selznick",
+      "year": 1902,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Producteur de cinéma et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : David O. Selznick",
+        "url": "https://fr.wikipedia.org/wiki/David_O._Selznick"
+      }
+    },
+    {
+      "id": "bernard-voorhoof",
+      "name": "Bernard Voorhoof",
+      "year": 1910,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Bernard Voorhoof",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Voorhoof"
+      }
+    },
+    {
+      "id": "tim-wellens",
+      "name": "Tim Wellens",
+      "year": 1991,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Tim Wellens",
+        "url": "https://fr.wikipedia.org/wiki/Tim_Wellens"
+      }
+    },
+    {
+      "id": "marieke-vervoort",
+      "name": "Marieke Vervoort",
+      "year": 1979,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Athlète belge handisport.",
+      "source": {
+        "label": "Wikipédia : Marieke Vervoort",
+        "url": "https://fr.wikipedia.org/wiki/Marieke_Vervoort"
+      }
+    }
+  ]
+}

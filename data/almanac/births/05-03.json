@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-03",
+  "people": [
+    {
+      "id": "bing-crosby",
+      "name": "Bing Crosby",
+      "year": 1903,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et acteur américain.",
+      "source": {
+        "label": "Wikipédia : Bing Crosby",
+        "url": "https://fr.wikipedia.org/wiki/Bing_Crosby"
+      }
+    },
+    {
+      "id": "james-brown",
+      "name": "James Brown",
+      "year": 1933,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur américain, un des créateurs de la musique soul.",
+      "source": {
+        "label": "Wikipédia : James Brown",
+        "url": "https://fr.wikipedia.org/wiki/James_Brown"
+      }
+    },
+    {
+      "id": "steven-weinberg",
+      "name": "Steven Weinberg",
+      "year": 1933,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique en 1979.",
+      "source": {
+        "label": "Wikipédia : Steven Weinberg (physicien)",
+        "url": "https://fr.wikipedia.org/wiki/Steven_Weinberg_(physicien)"
+      }
+    },
+    {
+      "id": "pete-seeger",
+      "name": "Pete Seeger",
+      "year": 1919,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Compositeur et chanteur folk américain.",
+      "source": {
+        "label": "Wikipédia : Pete Seeger",
+        "url": "https://fr.wikipedia.org/wiki/Pete_Seeger"
+      }
+    },
+    {
+      "id": "alfred-kastler",
+      "name": "Alfred Kastler",
+      "year": 1902,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Physicien français, prix Nobel de physique en 1966.",
+      "source": {
+        "label": "Wikipédia : Alfred Kastler",
+        "url": "https://fr.wikipedia.org/wiki/Alfred_Kastler"
+      }
+    },
+    {
+      "id": "mary-astor",
+      "name": "Mary Astor",
+      "year": 1906,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Mary Astor",
+        "url": "https://fr.wikipedia.org/wiki/Mary_Astor"
+      }
+    },
+    {
+      "id": "ezequiel-lavezzi",
+      "name": "Ezequiel Lavezzi",
+      "year": 1985,
+      "country": "ar",
+      "domain": "sport",
+      "summary": "Footballeur argentin.",
+      "source": {
+        "label": "Wikipédia : Ezequiel Lavezzi",
+        "url": "https://fr.wikipedia.org/wiki/Ezequiel_Lavezzi"
+      }
+    },
+    {
+      "id": "kiro-gligorov",
+      "name": "Kiro Gligorov",
+      "year": 1917,
+      "country": "mk",
+      "domain": "politique",
+      "summary": "Homme d'État macédonien, ancien président de la Macédoine de 1991 à 1999.",
+      "source": {
+        "label": "Wikipédia : Kiro Gligorov",
+        "url": "https://fr.wikipedia.org/wiki/Kiro_Gligorov"
+      }
+    },
+    {
+      "id": "vera-caslavska",
+      "name": "Věra Čáslavská",
+      "year": 1942,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Gymnaste tchécoslovaque, sept fois championne olympique.",
+      "source": {
+        "label": "Wikipédia : Věra Čáslavská",
+        "url": "https://fr.wikipedia.org/wiki/V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1"
+      }
+    },
+    {
+      "id": "luce-irigaray",
+      "name": "Luce Irigaray",
+      "year": 1930,
+      "country": "fr",
+      "domain": "education",
+      "summary": "Linguiste, philosophe et psychanalyste féministe française.",
+      "source": {
+        "label": "Wikipédia : Luce Irigaray",
+        "url": "https://fr.wikipedia.org/wiki/Luce_Irigaray"
+      }
+    },
+    {
+      "id": "alexander-gerst",
+      "name": "Alexander Gerst",
+      "year": 1976,
+      "country": "de",
+      "domain": "science",
+      "summary": "Spationaute allemand.",
+      "source": {
+        "label": "Wikipédia : Alexander Gerst",
+        "url": "https://fr.wikipedia.org/wiki/Alexander_Gerst"
+      }
+    },
+    {
+      "id": "domantas-sabonis",
+      "name": "Domantas Sabonis",
+      "year": 1996,
+      "country": "lt",
+      "domain": "sport",
+      "summary": "Basketteur lituanien.",
+      "source": {
+        "label": "Wikipédia : Domantas Sabonis",
+        "url": "https://fr.wikipedia.org/wiki/Domantas_Sabonis"
+      }
+    },
+    {
+      "id": "selah-sue",
+      "name": "Selah Sue",
+      "year": 1989,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteuse belge.",
+      "source": {
+        "label": "Wikipédia : Selah Sue",
+        "url": "https://fr.wikipedia.org/wiki/Selah_Sue"
+      }
+    },
+    {
+      "id": "ferdinand-adams",
+      "name": "Ferdinand Adams",
+      "year": 1903,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Ferdinand Adams",
+        "url": "https://fr.wikipedia.org/wiki/Ferdinand_Adams"
+      }
+    },
+    {
+      "id": "may-sarton",
+      "name": "May Sarton",
+      "year": 1912,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Poétesse et romancière américaine d'origine belge.",
+      "source": {
+        "label": "Wikipédia : May Sarton",
+        "url": "https://fr.wikipedia.org/wiki/May_Sarton"
+      }
+    }
+  ]
+}

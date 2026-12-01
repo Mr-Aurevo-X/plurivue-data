@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-27",
+  "people": [
+    {
+      "id": "henry-kissinger",
+      "name": "Henry Kissinger",
+      "year": 1923,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme d'État américain d'origine allemande.",
+      "source": {
+        "label": "Wikipédia : Henry Kissinger",
+        "url": "https://fr.wikipedia.org/wiki/Henry_Kissinger"
+      }
+    },
+    {
+      "id": "rachel-carson",
+      "name": "Rachel Carson",
+      "year": 1907,
+      "country": "us",
+      "domain": "science",
+      "summary": "Zoologiste et biologiste américaine.",
+      "source": {
+        "label": "Wikipédia : Rachel Carson",
+        "url": "https://fr.wikipedia.org/wiki/Rachel_Carson"
+      }
+    },
+    {
+      "id": "christopher-lee",
+      "name": "Christopher Lee",
+      "year": 1922,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Christopher Lee",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Lee"
+      }
+    },
+    {
+      "id": "donna-strickland",
+      "name": "Donna Strickland",
+      "year": 1959,
+      "country": "ca",
+      "domain": "science",
+      "summary": "Physicienne canadienne, prix Nobel de physique 2018.",
+      "source": {
+        "label": "Wikipédia : Donna Strickland",
+        "url": "https://fr.wikipedia.org/wiki/Donna_Strickland"
+      }
+    },
+    {
+      "id": "hubert-humphrey",
+      "name": "Hubert Humphrey",
+      "year": 1911,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Homme politique américain, 38e vice-président des États-Unis.",
+      "source": {
+        "label": "Wikipédia : Hubert Humphrey",
+        "url": "https://fr.wikipedia.org/wiki/Hubert_Humphrey"
+      }
+    },
+    {
+      "id": "yasuhiro-nakasone",
+      "name": "Yasuhiro Nakasone",
+      "year": 1918,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Homme politique japonais, Premier ministre du Japon de 1982 à 1987.",
+      "source": {
+        "label": "Wikipédia : Yasuhiro Nakasone",
+        "url": "https://fr.wikipedia.org/wiki/Yasuhiro_Nakasone"
+      }
+    },
+    {
+      "id": "vincent-price",
+      "name": "Vincent Price",
+      "year": 1911,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Vincent Price",
+        "url": "https://fr.wikipedia.org/wiki/Vincent_Price"
+      }
+    },
+    {
+      "id": "paul-bettany",
+      "name": "Paul Bettany",
+      "year": 1971,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur anglais.",
+      "source": {
+        "label": "Wikipédia : Paul Bettany",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Bettany"
+      }
+    },
+    {
+      "id": "giuseppe-tornatore",
+      "name": "Giuseppe Tornatore",
+      "year": 1956,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Cinéaste italien.",
+      "source": {
+        "label": "Wikipédia : Giuseppe Tornatore",
+        "url": "https://fr.wikipedia.org/wiki/Giuseppe_Tornatore"
+      }
+    },
+    {
+      "id": "richard-schiff",
+      "name": "Richard Schiff",
+      "year": 1955,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Richard Schiff",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Schiff"
+      }
+    },
+    {
+      "id": "paul-gascoigne",
+      "name": "Paul Gascoigne",
+      "year": 1967,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Joueur de football anglais.",
+      "source": {
+        "label": "Wikipédia : Paul Gascoigne",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Gascoigne"
+      }
+    },
+    {
+      "id": "gervinho",
+      "name": "Gervinho",
+      "year": 1987,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Gervinho",
+        "url": "https://fr.wikipedia.org/wiki/Gervinho"
+      }
+    },
+    {
+      "id": "jeremy-doku",
+      "name": "Jérémy Doku",
+      "year": 2002,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jérémy Doku",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%A9my_Doku"
+      }
+    },
+    {
+      "id": "lode-wouters",
+      "name": "Lode Wouters",
+      "year": 1929,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Lode Wouters",
+        "url": "https://fr.wikipedia.org/wiki/Lode_Wouters"
+      }
+    },
+    {
+      "id": "kevin-de-weert",
+      "name": "Kevin De Weert",
+      "year": 1982,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Kevin De Weert",
+        "url": "https://fr.wikipedia.org/wiki/Kevin_De_Weert"
+      }
+    }
+  ]
+}

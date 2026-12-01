@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-15",
+  "people": [
+    {
+      "id": "madeleine-albright",
+      "name": "Madeleine Albright",
+      "year": 1937,
+      "country": "us",
+      "domain": "politique",
+      "summary": "Femme politique américaine, secrétaire d'État aux Affaires étrangères sous la présidence de Bill Clinton.",
+      "source": {
+        "label": "Wikipédia : Madeleine Albright",
+        "url": "https://fr.wikipedia.org/wiki/Madeleine_Albright"
+      }
+    },
+    {
+      "id": "layal-abboud",
+      "name": "Layal Abboud",
+      "year": 1982,
+      "country": "lb",
+      "domain": "culture",
+      "summary": "Chanteuse libanaise.",
+      "source": {
+        "label": "Wikipédia : Layal Abboud",
+        "url": "https://fr.wikipedia.org/wiki/Layal_Abboud"
+      }
+    },
+    {
+      "id": "paul-samuelson",
+      "name": "Paul Samuelson",
+      "year": 1915,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste américain.",
+      "source": {
+        "label": "Wikipédia : Paul Samuelson",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Samuelson"
+      }
+    },
+    {
+      "id": "andy-murray",
+      "name": "Andy Murray",
+      "year": 1987,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Joueur de tennis écossais.",
+      "source": {
+        "label": "Wikipédia : Andy Murray",
+        "url": "https://fr.wikipedia.org/wiki/Andy_Murray"
+      }
+    },
+    {
+      "id": "ousmane-dembele",
+      "name": "Ousmane Dembélé",
+      "year": 1997,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Ousmane Dembélé",
+        "url": "https://fr.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9"
+      }
+    },
+    {
+      "id": "madhuri-dixit",
+      "name": "Madhuri Dixit",
+      "year": 1967,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Actrice indienne.",
+      "source": {
+        "label": "Wikipédia : Madhuri Dixit",
+        "url": "https://fr.wikipedia.org/wiki/Madhuri_Dixit"
+      }
+    },
+    {
+      "id": "max-frisch",
+      "name": "Max Frisch",
+      "year": 1911,
+      "country": "ch",
+      "domain": "culture",
+      "summary": "Romancier et dramaturge suisse.",
+      "source": {
+        "label": "Wikipédia : Max Frisch",
+        "url": "https://fr.wikipedia.org/wiki/Max_Frisch"
+      }
+    },
+    {
+      "id": "patrice-evra",
+      "name": "Patrice Évra",
+      "year": 1981,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Patrice Évra",
+        "url": "https://fr.wikipedia.org/wiki/Patrice_%C3%89vra"
+      }
+    },
+    {
+      "id": "brian-eno",
+      "name": "Brian Eno",
+      "year": 1948,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique.",
+      "source": {
+        "label": "Wikipédia : Brian Eno",
+        "url": "https://fr.wikipedia.org/wiki/Brian_Eno"
+      }
+    },
+    {
+      "id": "james-mason",
+      "name": "James Mason",
+      "year": 1909,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : James Mason",
+        "url": "https://fr.wikipedia.org/wiki/James_Mason"
+      }
+    },
+    {
+      "id": "mike-oldfield",
+      "name": "Mike Oldfield",
+      "year": 1953,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Compositeur et musicien britannique.",
+      "source": {
+        "label": "Wikipédia : Mike Oldfield",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Oldfield"
+      }
+    },
+    {
+      "id": "veronica-campbell-brown",
+      "name": "Veronica Campbell-Brown",
+      "year": 1982,
+      "country": "jm",
+      "domain": "sport",
+      "summary": "Athlète de sprint jamaïcaine.",
+      "source": {
+        "label": "Wikipédia : Veronica Campbell-Brown",
+        "url": "https://fr.wikipedia.org/wiki/Veronica_Campbell-Brown"
+      }
+    },
+    {
+      "id": "rai-souza-vieira-de-oliveira",
+      "name": "Raí Souza Vieira de Oliveira",
+      "year": 1965,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Raí (Raí Souza Vieira de Oliveira dit), footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Raí",
+        "url": "https://fr.wikipedia.org/wiki/Ra%C3%AD"
+      }
+    },
+    {
+      "id": "maria-reiche",
+      "name": "Maria Reiche",
+      "year": 1903,
+      "country": "de",
+      "domain": "science",
+      "summary": "Archéologue allemand.",
+      "source": {
+        "label": "Wikipédia : Maria Reiche",
+        "url": "https://fr.wikipedia.org/wiki/Maria_Reiche"
+      }
+    },
+    {
+      "id": "gustaaf-de-smet",
+      "name": "Gustaaf De Smet",
+      "year": 1935,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge (1935-2020).",
+      "source": {
+        "label": "Wikipédia : Gustaaf De Smet",
+        "url": "https://fr.wikipedia.org/wiki/Gustaaf_De_Smet"
+      }
+    }
+  ]
+}

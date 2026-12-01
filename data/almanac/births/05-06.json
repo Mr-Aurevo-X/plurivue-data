@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-06",
+  "people": [
+    {
+      "id": "tony-blair",
+      "name": "Tony Blair",
+      "year": 1953,
+      "country": "gb",
+      "domain": "politique",
+      "summary": "Homme politique britannique, premier ministre de 1997 au début des années 2000.",
+      "source": {
+        "label": "Wikipédia : Tony Blair",
+        "url": "https://fr.wikipedia.org/wiki/Tony_Blair"
+      }
+    },
+    {
+      "id": "george-clooney",
+      "name": "George Clooney",
+      "year": 1961,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur, scénariste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : George Clooney",
+        "url": "https://fr.wikipedia.org/wiki/George_Clooney"
+      }
+    },
+    {
+      "id": "orson-welles",
+      "name": "Orson Welles",
+      "year": 1915,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur, scénariste et producteur américain.",
+      "source": {
+        "label": "Wikipédia : Orson Welles",
+        "url": "https://fr.wikipedia.org/wiki/Orson_Welles"
+      }
+    },
+    {
+      "id": "dani-alves",
+      "name": "Dani Alves",
+      "year": 1983,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Dani Alves",
+        "url": "https://fr.wikipedia.org/wiki/Dani_Alves"
+      }
+    },
+    {
+      "id": "mateo-kovacic",
+      "name": "Mateo Kovačić",
+      "year": 1994,
+      "country": "hr",
+      "domain": "sport",
+      "summary": "Footballeur croate.",
+      "source": {
+        "label": "Wikipédia : Mateo Kovačić",
+        "url": "https://fr.wikipedia.org/wiki/Mateo_Kova%C4%8Di%C4%87"
+      }
+    },
+    {
+      "id": "dries-mertens",
+      "name": "Dries Mertens",
+      "year": 1987,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Dries Mertens",
+        "url": "https://fr.wikipedia.org/wiki/Dries_Mertens"
+      }
+    },
+    {
+      "id": "chris-paul",
+      "name": "Chris Paul",
+      "year": 1985,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Chris Paul",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Paul"
+      }
+    },
+    {
+      "id": "samuel-doe",
+      "name": "Samuel Doe",
+      "year": 1951,
+      "country": "lr",
+      "domain": "societe",
+      "summary": "Militaire et homme d'État libérien.",
+      "source": {
+        "label": "Wikipédia : Samuel Doe",
+        "url": "https://fr.wikipedia.org/wiki/Samuel_Doe"
+      }
+    },
+    {
+      "id": "andre-weil",
+      "name": "André Weil",
+      "year": 1906,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Mathématicien français.",
+      "source": {
+        "label": "Wikipédia : André Weil",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Weil"
+      }
+    },
+    {
+      "id": "christian-clavier",
+      "name": "Christian Clavier",
+      "year": 1952,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Acteur français.",
+      "source": {
+        "label": "Wikipédia : Christian Clavier",
+        "url": "https://fr.wikipedia.org/wiki/Christian_Clavier"
+      }
+    },
+    {
+      "id": "anne-parillaud",
+      "name": "Anne Parillaud",
+      "year": 1960,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Actrice française.",
+      "source": {
+        "label": "Wikipédia : Anne Parillaud",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Parillaud"
+      }
+    },
+    {
+      "id": "chiaki-mukai",
+      "name": "Chiaki Mukai",
+      "year": 1952,
+      "country": "jp",
+      "domain": "sante",
+      "summary": "Spationaute japonaise.",
+      "source": {
+        "label": "Wikipédia : Chiaki Mukai",
+        "url": "https://fr.wikipedia.org/wiki/Chiaki_Mukai"
+      }
+    },
+    {
+      "id": "willie-mays",
+      "name": "Willie Mays",
+      "year": 1931,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de baseball américain.",
+      "source": {
+        "label": "Wikipédia : Willie Mays",
+        "url": "https://fr.wikipedia.org/wiki/Willie_Mays"
+      }
+    },
+    {
+      "id": "andre-leonard",
+      "name": "André Léonard",
+      "year": 1940,
+      "country": "be",
+      "domain": "education",
+      "summary": "Prélat catholique belge.",
+      "source": {
+        "label": "Wikipédia : André Léonard",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_L%C3%A9onard"
+      }
+    },
+    {
+      "id": "christophe-brandt",
+      "name": "Christophe Brandt",
+      "year": 1977,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge et directeur sportif.",
+      "source": {
+        "label": "Wikipédia : Christophe Brandt",
+        "url": "https://fr.wikipedia.org/wiki/Christophe_Brandt"
+      }
+    }
+  ]
+}

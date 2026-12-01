@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-31",
+  "people": [
+    {
+      "id": "clint-eastwood",
+      "name": "Clint Eastwood",
+      "year": 1930,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur, réalisateur, producteur et musicien américain.",
+      "source": {
+        "label": "Wikipédia : Clint Eastwood",
+        "url": "https://fr.wikipedia.org/wiki/Clint_Eastwood"
+      }
+    },
+    {
+      "id": "viktor-orban",
+      "name": "Viktor Orbán",
+      "year": 1963,
+      "country": "hu",
+      "domain": "politique",
+      "summary": "Homme politique hongrois.",
+      "source": {
+        "label": "Wikipédia : Viktor Orbán",
+        "url": "https://fr.wikipedia.org/wiki/Viktor_Orb%C3%A1n"
+      }
+    },
+    {
+      "id": "marco-reus",
+      "name": "Marco Reus",
+      "year": 1989,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Joueur de football allemand et joueur du Borussia Dortmund.",
+      "source": {
+        "label": "Wikipédia : Marco Reus",
+        "url": "https://fr.wikipedia.org/wiki/Marco_Reus"
+      }
+    },
+    {
+      "id": "colin-farrell",
+      "name": "Colin Farrell",
+      "year": 1976,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Acteur irlandais actif à Hollywood.",
+      "source": {
+        "label": "Wikipédia : Colin Farrell",
+        "url": "https://fr.wikipedia.org/wiki/Colin_Farrell"
+      }
+    },
+    {
+      "id": "brooke-shields",
+      "name": "Brooke Shields",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Brooke Shields",
+        "url": "https://fr.wikipedia.org/wiki/Brooke_Shields"
+      }
+    },
+    {
+      "id": "laurent-gbagbo",
+      "name": "Laurent Gbagbo",
+      "year": 1945,
+      "country": "ci",
+      "domain": "politique",
+      "summary": "Homme politique ivoirien, président de la Côte-d'Ivoire de 2000 à 2011.",
+      "source": {
+        "label": "Wikipédia : Laurent Gbagbo",
+        "url": "https://fr.wikipedia.org/wiki/Laurent_Gbagbo"
+      }
+    },
+    {
+      "id": "maurice-allais",
+      "name": "Maurice Allais",
+      "year": 1911,
+      "country": "fr",
+      "domain": "science",
+      "summary": "Économiste et physicien français.",
+      "source": {
+        "label": "Wikipédia : Maurice Allais",
+        "url": "https://fr.wikipedia.org/wiki/Maurice_Allais"
+      }
+    },
+    {
+      "id": "rainer-werner-fassbinder",
+      "name": "Rainer Werner Fassbinder",
+      "year": 1945,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Cinéaste allemand.",
+      "source": {
+        "label": "Wikipédia : Rainer Werner Fassbinder",
+        "url": "https://fr.wikipedia.org/wiki/Rainer_Werner_Fassbinder"
+      }
+    },
+    {
+      "id": "rainier-iii-de-monaco",
+      "name": "Rainier III de Monaco",
+      "year": 1923,
+      "country": "mc",
+      "domain": "politique",
+      "summary": "Prince de Monaco.",
+      "source": {
+        "label": "Wikipédia : Rainier III",
+        "url": "https://fr.wikipedia.org/wiki/Rainier_III"
+      }
+    },
+    {
+      "id": "john-bonham",
+      "name": "John Bonham",
+      "year": 1948,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien britannique, batteur du groupe Led Zeppelin.",
+      "source": {
+        "label": "Wikipédia : John Bonham",
+        "url": "https://fr.wikipedia.org/wiki/John_Bonham"
+      }
+    },
+    {
+      "id": "paolo-sorrentino",
+      "name": "Paolo Sorrentino",
+      "year": 1970,
+      "country": "it",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste italien.",
+      "source": {
+        "label": "Wikipédia : Paolo Sorrentino",
+        "url": "https://fr.wikipedia.org/wiki/Paolo_Sorrentino"
+      }
+    },
+    {
+      "id": "bernard-lewis",
+      "name": "Bernard Lewis",
+      "year": 1916,
+      "country": "us",
+      "domain": "education",
+      "summary": "Historien et enseignant universitaire britannico-américain.",
+      "source": {
+        "label": "Wikipédia : Bernard Lewis",
+        "url": "https://fr.wikipedia.org/wiki/Bernard_Lewis"
+      }
+    },
+    {
+      "id": "jean-francois-gillet",
+      "name": "Jean-François Gillet",
+      "year": 1979,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean-François Gillet",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Gillet"
+      }
+    },
+    {
+      "id": "dominique-monami",
+      "name": "Dominique Monami",
+      "year": 1973,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueuse de tennis belge.",
+      "source": {
+        "label": "Wikipédia : Dominique Monami",
+        "url": "https://fr.wikipedia.org/wiki/Dominique_Monami"
+      }
+    },
+    {
+      "id": "jean-luc-vandenbroucke",
+      "name": "Jean-Luc Vandenbroucke",
+      "year": 1955,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Jean-Luc Vandenbroucke",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Luc_Vandenbroucke"
+      }
+    }
+  ]
+}

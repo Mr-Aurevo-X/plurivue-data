@@ -1,0 +1,174 @@
+{
+  "schema_version": "1",
+  "month_day": "05-11",
+  "people": [
+    {
+      "id": "salvador-dali",
+      "name": "Salvador Dalí",
+      "year": 1904,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Peintre espagnol.",
+      "source": {
+        "label": "Wikipédia : Salvador Dalí",
+        "url": "https://fr.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+      }
+    },
+    {
+      "id": "richard-feynman",
+      "name": "Richard Feynman",
+      "year": 1918,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique 1965.",
+      "source": {
+        "label": "Wikipédia : Richard Feynman",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Feynman"
+      }
+    },
+    {
+      "id": "andres-iniesta",
+      "name": "Andrés Iniesta",
+      "year": 1984,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Andrés Iniesta",
+        "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+      }
+    },
+    {
+      "id": "camilo-jose-cela",
+      "name": "Camilo José Cela",
+      "year": 1916,
+      "country": "es",
+      "domain": "culture",
+      "summary": "Écrivain espagnol.",
+      "source": {
+        "label": "Wikipédia : Camilo José Cela",
+        "url": "https://fr.wikipedia.org/wiki/Camilo_Jos%C3%A9_Cela"
+      }
+    },
+    {
+      "id": "thibaut-courtois",
+      "name": "Thibaut Courtois",
+      "year": 1992,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Thibaut Courtois",
+        "url": "https://fr.wikipedia.org/wiki/Thibaut_Courtois"
+      }
+    },
+    {
+      "id": "sabrina-carpenter",
+      "name": "Sabrina Carpenter",
+      "year": 1999,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice et chanteuse américaine.",
+      "source": {
+        "label": "Wikipédia : Sabrina Carpenter",
+        "url": "https://fr.wikipedia.org/wiki/Sabrina_Carpenter"
+      }
+    },
+    {
+      "id": "edsger-dijkstra",
+      "name": "Edsger Dijkstra",
+      "year": 1930,
+      "country": "nl",
+      "domain": "science",
+      "summary": "Mathématicien et informaticien néerlandais, co-développeur de THE Operating system.",
+      "source": {
+        "label": "Wikipédia : Edsger Dijkstra",
+        "url": "https://fr.wikipedia.org/wiki/Edsger_Dijkstra"
+      }
+    },
+    {
+      "id": "natasha-richardson",
+      "name": "Natasha Richardson",
+      "year": 1963,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Natasha Richardson",
+        "url": "https://fr.wikipedia.org/wiki/Natasha_Richardson"
+      }
+    },
+    {
+      "id": "laetitia-casta",
+      "name": "Laetitia Casta",
+      "year": 1978,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Mannequin et actrice française.",
+      "source": {
+        "label": "Wikipédia : Laetitia Casta",
+        "url": "https://fr.wikipedia.org/wiki/Laetitia_Casta"
+      }
+    },
+    {
+      "id": "abou-diaby",
+      "name": "Abou Diaby",
+      "year": 1986,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Abou Diaby",
+        "url": "https://fr.wikipedia.org/wiki/Abou_Diaby"
+      }
+    },
+    {
+      "id": "cory-monteith",
+      "name": "Cory Monteith",
+      "year": 1982,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Acteur canadien.",
+      "source": {
+        "label": "Wikipédia : Cory Monteith",
+        "url": "https://fr.wikipedia.org/wiki/Cory_Monteith"
+      }
+    },
+    {
+      "id": "pedro-petrone",
+      "name": "Pedro Petrone",
+      "year": 1905,
+      "country": "uy",
+      "domain": "sport",
+      "summary": "Footballeur uruguayen, champion du monde et double champion olympique.",
+      "source": {
+        "label": "Wikipédia : Pedro Petrone",
+        "url": "https://fr.wikipedia.org/wiki/Pedro_Petrone"
+      }
+    },
+    {
+      "id": "marcel-kittel",
+      "name": "Marcel Kittel",
+      "year": 1988,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Cycliste sur route allemand.",
+      "source": {
+        "label": "Wikipédia : Marcel Kittel",
+        "url": "https://fr.wikipedia.org/wiki/Marcel_Kittel"
+      }
+    },
+    {
+      "id": "jelle-wallays",
+      "name": "Jelle Wallays",
+      "year": 1989,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Jelle Wallays",
+        "url": "https://fr.wikipedia.org/wiki/Jelle_Wallays"
+      }
+    }
+  ]
+}

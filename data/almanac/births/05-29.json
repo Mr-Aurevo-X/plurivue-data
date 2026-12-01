@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-29",
+  "people": [
+    {
+      "id": "peter-higgs",
+      "name": "Peter Higgs",
+      "year": 1929,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Physicien britannique, prix Nobel de physique 2013.",
+      "source": {
+        "label": "Wikipédia : Peter Higgs",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Higgs"
+      }
+    },
+    {
+      "id": "bob-hope",
+      "name": "Bob Hope",
+      "year": 1903,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et humoriste américain.",
+      "source": {
+        "label": "Wikipédia : Bob Hope",
+        "url": "https://fr.wikipedia.org/wiki/Bob_Hope"
+      }
+    },
+    {
+      "id": "annette-bening",
+      "name": "Annette Bening",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Annette Bening",
+        "url": "https://fr.wikipedia.org/wiki/Annette_Bening"
+      }
+    },
+    {
+      "id": "andrei-archavine",
+      "name": "Andreï Archavine",
+      "year": 1981,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Footballeur russe.",
+      "source": {
+        "label": "Wikipédia : Andreï Archavine",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Archavine"
+      }
+    },
+    {
+      "id": "danny-elfman",
+      "name": "Danny Elfman",
+      "year": 1953,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Compositeur et chanteur américain.",
+      "source": {
+        "label": "Wikipédia : Danny Elfman",
+        "url": "https://fr.wikipedia.org/wiki/Danny_Elfman"
+      }
+    },
+    {
+      "id": "noel-gallagher",
+      "name": "Noel Gallagher",
+      "year": 1967,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Musicien rockeur britannique.",
+      "source": {
+        "label": "Wikipédia : Noel Gallagher",
+        "url": "https://fr.wikipedia.org/wiki/Noel_Gallagher"
+      }
+    },
+    {
+      "id": "rupert-everett",
+      "name": "Rupert Everett",
+      "year": 1959,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Rupert Everett",
+        "url": "https://fr.wikipedia.org/wiki/Rupert_Everett"
+      }
+    },
+    {
+      "id": "abdoulaye-wade",
+      "name": "Abdoulaye Wade",
+      "year": 1926,
+      "country": "sn",
+      "domain": "politique",
+      "summary": "Avocat, homme politique et ancien président sénégalais entre 2000 et 2012.",
+      "source": {
+        "label": "Wikipédia : Abdoulaye Wade",
+        "url": "https://fr.wikipedia.org/wiki/Abdoulaye_Wade"
+      }
+    },
+    {
+      "id": "carmelo-anthony",
+      "name": "Carmelo Anthony",
+      "year": 1984,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Basketteur américain.",
+      "source": {
+        "label": "Wikipédia : Carmelo Anthony",
+        "url": "https://fr.wikipedia.org/wiki/Carmelo_Anthony"
+      }
+    },
+    {
+      "id": "arne-friedrich",
+      "name": "Arne Friedrich",
+      "year": 1979,
+      "country": "de",
+      "domain": "sport",
+      "summary": "Footballeur allemand.",
+      "source": {
+        "label": "Wikipédia : Arne Friedrich",
+        "url": "https://fr.wikipedia.org/wiki/Arne_Friedrich"
+      }
+    },
+    {
+      "id": "massimo-ambrosini",
+      "name": "Massimo Ambrosini",
+      "year": 1977,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Footballeur italien.",
+      "source": {
+        "label": "Wikipédia : Massimo Ambrosini",
+        "url": "https://fr.wikipedia.org/wiki/Massimo_Ambrosini"
+      }
+    },
+    {
+      "id": "iannis-xenakis",
+      "name": "Iannis Xenakis",
+      "year": 1922,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Compositeur français.",
+      "source": {
+        "label": "Wikipédia : Iannis Xenakis",
+        "url": "https://fr.wikipedia.org/wiki/Iannis_Xenakis"
+      }
+    },
+    {
+      "id": "john-harsanyi",
+      "name": "John Harsanyi",
+      "year": 1920,
+      "country": "us",
+      "domain": "macro",
+      "summary": "Économiste hongrois, naturalisé américain, prix Nobel d'économie 1994.",
+      "source": {
+        "label": "Wikipédia : John Harsanyi",
+        "url": "https://fr.wikipedia.org/wiki/John_Harsanyi"
+      }
+    },
+    {
+      "id": "nicolas-pepe",
+      "name": "Nicolas Pépé",
+      "year": 1995,
+      "country": "ci",
+      "domain": "sport",
+      "summary": "Footballeur ivoirien.",
+      "source": {
+        "label": "Wikipédia : Nicolas Pépé",
+        "url": "https://fr.wikipedia.org/wiki/Nicolas_P%C3%A9p%C3%A9"
+      }
+    },
+    {
+      "id": "georges-putmans",
+      "name": "Georges Putmans",
+      "year": 1914,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Victor Putmans",
+        "url": "https://fr.wikipedia.org/wiki/Victor_Putmans"
+      }
+    }
+  ]
+}

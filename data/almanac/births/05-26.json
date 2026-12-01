@@ -1,0 +1,114 @@
+{
+  "schema_version": "1",
+  "month_day": "05-26",
+  "people": [
+    {
+      "id": "john-wayne",
+      "name": "John Wayne",
+      "year": 1907,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et cinéaste américain.",
+      "source": {
+        "label": "Wikipédia : John Wayne",
+        "url": "https://fr.wikipedia.org/wiki/John_Wayne"
+      }
+    },
+    {
+      "id": "miles-davis",
+      "name": "Miles Davis",
+      "year": 1926,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : Miles Davis",
+        "url": "https://fr.wikipedia.org/wiki/Miles_Davis"
+      }
+    },
+    {
+      "id": "sally-ride",
+      "name": "Sally Ride",
+      "year": 1951,
+      "country": "us",
+      "domain": "science",
+      "summary": "Astronaute américaine.",
+      "source": {
+        "label": "Wikipédia : Sally Ride",
+        "url": "https://fr.wikipedia.org/wiki/Sally_Ride"
+      }
+    },
+    {
+      "id": "helena-bonham-carter",
+      "name": "Helena Bonham Carter",
+      "year": 1966,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique.",
+      "source": {
+        "label": "Wikipédia : Helena Bonham Carter",
+        "url": "https://fr.wikipedia.org/wiki/Helena_Bonham_Carter"
+      }
+    },
+    {
+      "id": "lenny-kravitz",
+      "name": "Lenny Kravitz",
+      "year": 1964,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteur et musicien américain.",
+      "source": {
+        "label": "Wikipédia : Lenny Kravitz",
+        "url": "https://fr.wikipedia.org/wiki/Lenny_Kravitz"
+      }
+    },
+    {
+      "id": "janos-kadar",
+      "name": "János Kádár",
+      "year": 1912,
+      "country": "hu",
+      "domain": "politique",
+      "summary": "Homme politique hongrois.",
+      "source": {
+        "label": "Wikipédia : János Kádár",
+        "url": "https://fr.wikipedia.org/wiki/J%C3%A1nos_K%C3%A1d%C3%A1r"
+      }
+    },
+    {
+      "id": "stevie-nicks",
+      "name": "Stevie Nicks",
+      "year": 1948,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse américaine du groupe Fleetwood Mac.",
+      "source": {
+        "label": "Wikipédia : Stevie Nicks",
+        "url": "https://fr.wikipedia.org/wiki/Stevie_Nicks"
+      }
+    },
+    {
+      "id": "peter-cushing",
+      "name": "Peter Cushing",
+      "year": 1913,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Peter Cushing",
+        "url": "https://fr.wikipedia.org/wiki/Peter_Cushing"
+      }
+    },
+    {
+      "id": "paul-put",
+      "name": "Paul Put",
+      "year": 1956,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur et entraîneur belge.",
+      "source": {
+        "label": "Wikipédia : Paul Put",
+        "url": "https://fr.wikipedia.org/wiki/Paul_Put"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-23",
+  "people": [
+    {
+      "id": "john-bardeen",
+      "name": "John Bardeen",
+      "year": 1908,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien américain, prix Nobel de physique en 1956 et 1972.",
+      "source": {
+        "label": "Wikipédia : John Bardeen",
+        "url": "https://fr.wikipedia.org/wiki/John_Bardeen"
+      }
+    },
+    {
+      "id": "anatoli-karpov",
+      "name": "Anatoli Karpov",
+      "year": 1951,
+      "country": "ru",
+      "domain": "societe",
+      "summary": "Joueur d’échecs russe.",
+      "source": {
+        "label": "Wikipédia : Anatoli Karpov",
+        "url": "https://fr.wikipedia.org/wiki/Anatoli_Karpov"
+      }
+    },
+    {
+      "id": "lena-meyer-landrut",
+      "name": "Lena Meyer-Landrut",
+      "year": 1991,
+      "country": "de",
+      "domain": "culture",
+      "summary": "Chanteuse allemande ayant gagné l'Eurovision 2010.",
+      "source": {
+        "label": "Wikipédia : Lena Meyer-Landrut",
+        "url": "https://fr.wikipedia.org/wiki/Lena_Meyer-Landrut"
+      }
+    },
+    {
+      "id": "alan-garcia",
+      "name": "Alan García",
+      "year": 1949,
+      "country": "pe",
+      "domain": "politique",
+      "summary": "Homme d’État péruvien, président du Pérou de 2006 à 2011.",
+      "source": {
+        "label": "Wikipédia : Alan García",
+        "url": "https://fr.wikipedia.org/wiki/Alan_Garc%C3%ADa"
+      }
+    },
+    {
+      "id": "rubens-barrichello",
+      "name": "Rubens Barrichello",
+      "year": 1972,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Pilote de F1 brésilien.",
+      "source": {
+        "label": "Wikipédia : Rubens Barrichello",
+        "url": "https://fr.wikipedia.org/wiki/Rubens_Barrichello"
+      }
+    },
+    {
+      "id": "joan-collins",
+      "name": "Joan Collins",
+      "year": 1933,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Actrice britannique active aussi outre-Atlantique.",
+      "source": {
+        "label": "Wikipédia : Joan Collins",
+        "url": "https://fr.wikipedia.org/wiki/Joan_Collins"
+      }
+    },
+    {
+      "id": "robert-moog",
+      "name": "Robert Moog",
+      "year": 1934,
+      "country": "us",
+      "domain": "science",
+      "summary": "Ingénieur américain.",
+      "source": {
+        "label": "Wikipédia : Robert Moog",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Moog"
+      }
+    },
+    {
+      "id": "rosemary-clooney",
+      "name": "Rosemary Clooney",
+      "year": 1928,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Rosemary Clooney",
+        "url": "https://fr.wikipedia.org/wiki/Rosemary_Clooney"
+      }
+    },
+    {
+      "id": "joe-gomez",
+      "name": "Joe Gomez",
+      "year": 1997,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Joe Gomez",
+        "url": "https://fr.wikipedia.org/wiki/Joe_Gomez"
+      }
+    },
+    {
+      "id": "hugo-almeida",
+      "name": "Hugo Almeida",
+      "year": 1984,
+      "country": "pt",
+      "domain": "sport",
+      "summary": "Joueur de football portugais.",
+      "source": {
+        "label": "Wikipédia : Hugo Almeida",
+        "url": "https://fr.wikipedia.org/wiki/Hugo_Almeida"
+      }
+    },
+    {
+      "id": "drew-carey",
+      "name": "Drew Carey",
+      "year": 1958,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et humoriste américain.",
+      "source": {
+        "label": "Wikipédia : Drew Carey",
+        "url": "https://fr.wikipedia.org/wiki/Drew_Carey"
+      }
+    },
+    {
+      "id": "angelo-ogbonna",
+      "name": "Angelo Ogbonna",
+      "year": 1988,
+      "country": "it",
+      "domain": "sport",
+      "summary": "Joueur de football italien.",
+      "source": {
+        "label": "Wikipédia : Angelo Ogbonna",
+        "url": "https://fr.wikipedia.org/wiki/Angelo_Ogbonna"
+      }
+    },
+    {
+      "id": "ryan-coogler",
+      "name": "Ryan Coogler",
+      "year": 1986,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Réalisateur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : Ryan Coogler",
+        "url": "https://fr.wikipedia.org/wiki/Ryan_Coogler"
+      }
+    },
+    {
+      "id": "silvio-proto",
+      "name": "Silvio Proto",
+      "year": 1983,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de football belge.",
+      "source": {
+        "label": "Wikipédia : Silvio Proto",
+        "url": "https://fr.wikipedia.org/wiki/Silvio_Proto"
+      }
+    },
+    {
+      "id": "philippe-van-parijs",
+      "name": "Philippe Van Parijs",
+      "year": 1951,
+      "country": "be",
+      "domain": "macro",
+      "summary": "Philosophe, économiste et universitaire belge.",
+      "source": {
+        "label": "Wikipédia : Philippe Van Parijs",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Van_Parijs"
+      }
+    }
+  ]
+}

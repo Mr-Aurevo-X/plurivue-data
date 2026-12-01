@@ -1,0 +1,126 @@
+{
+  "schema_version": "1",
+  "month_day": "05-24",
+  "people": [
+    {
+      "id": "bob-dylan",
+      "name": "Bob Dylan",
+      "year": 1941,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien et chanteur de folk américain auréolé d'un prix Nobel de littérature.",
+      "source": {
+        "label": "Wikipédia : Bob Dylan",
+        "url": "https://fr.wikipedia.org/wiki/Bob_Dylan"
+      }
+    },
+    {
+      "id": "joseph-brodsky",
+      "name": "Joseph Brodsky",
+      "year": 1940,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Poète russe, prix Nobel de littérature en 1987.",
+      "source": {
+        "label": "Wikipédia : Joseph Brodsky",
+        "url": "https://fr.wikipedia.org/wiki/Joseph_Brodsky"
+      }
+    },
+    {
+      "id": "mikhail-cholokhov",
+      "name": "Mikhaïl Cholokhov",
+      "year": 1905,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Écrivain russe, prix Nobel de littérature 1965.",
+      "source": {
+        "label": "Wikipédia : Mikhaïl Cholokhov",
+        "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Cholokhov"
+      }
+    },
+    {
+      "id": "eric-cantona",
+      "name": "Éric Cantona",
+      "year": 1966,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur et acteur français.",
+      "source": {
+        "label": "Wikipédia : Éric Cantona",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Cantona"
+      }
+    },
+    {
+      "id": "john-c-reilly",
+      "name": "John C. Reilly",
+      "year": 1965,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur et scénariste américain.",
+      "source": {
+        "label": "Wikipédia : John C. Reilly",
+        "url": "https://fr.wikipedia.org/wiki/John_C._Reilly"
+      }
+    },
+    {
+      "id": "deborah-francois",
+      "name": "Déborah François",
+      "year": 1987,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Actrice belge.",
+      "source": {
+        "label": "Wikipédia : Déborah François",
+        "url": "https://fr.wikipedia.org/wiki/D%C3%A9borah_Fran%C3%A7ois"
+      }
+    },
+    {
+      "id": "tracy-mcgrady",
+      "name": "Tracy McGrady",
+      "year": 1979,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur de basketball américain.",
+      "source": {
+        "label": "Wikipédia : Tracy McGrady",
+        "url": "https://fr.wikipedia.org/wiki/Tracy_McGrady"
+      }
+    },
+    {
+      "id": "strahinja-pavlovic",
+      "name": "Strahinja Pavlović",
+      "year": 2001,
+      "country": "rs",
+      "domain": "sport",
+      "summary": "Footballeur serbe.",
+      "source": {
+        "label": "Wikipédia : Strahinja Pavlović",
+        "url": "https://fr.wikipedia.org/wiki/Strahinja_Pavlovi%C4%87"
+      }
+    },
+    {
+      "id": "jean-dockx",
+      "name": "Jean Dockx",
+      "year": 1941,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Jean Dockx",
+        "url": "https://fr.wikipedia.org/wiki/Jean_Dockx"
+      }
+    },
+    {
+      "id": "philippe-lafontaine",
+      "name": "Philippe Lafontaine",
+      "year": 1955,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Auteur-compositeur et interprète belge.",
+      "source": {
+        "label": "Wikipédia : Philippe Lafontaine",
+        "url": "https://fr.wikipedia.org/wiki/Philippe_Lafontaine"
+      }
+    }
+  ]
+}

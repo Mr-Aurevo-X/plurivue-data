@@ -1,0 +1,162 @@
+{
+  "schema_version": "1",
+  "month_day": "05-12",
+  "people": [
+    {
+      "id": "katharine-hepburn",
+      "name": "Katharine Hepburn",
+      "year": 1907,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Katharine Hepburn",
+        "url": "https://fr.wikipedia.org/wiki/Katharine_Hepburn"
+      }
+    },
+    {
+      "id": "dorothy-crowfoot-hodgkin",
+      "name": "Dorothy Crowfoot Hodgkin",
+      "year": 1910,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Chimiste britannique, prix Nobel de chimie 1964.",
+      "source": {
+        "label": "Wikipédia : Dorothy Crowfoot Hodgkin",
+        "url": "https://fr.wikipedia.org/wiki/Dorothy_Crowfoot_Hodgkin"
+      }
+    },
+    {
+      "id": "george-carlin",
+      "name": "George Carlin",
+      "year": 1937,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Humoriste américain.",
+      "source": {
+        "label": "Wikipédia : George Carlin",
+        "url": "https://fr.wikipedia.org/wiki/George_Carlin"
+      }
+    },
+    {
+      "id": "maryam-mirzakhani",
+      "name": "Maryam Mirzakhani",
+      "year": 1977,
+      "country": "ir",
+      "domain": "science",
+      "summary": "Mathématicienne iranienne.",
+      "source": {
+        "label": "Wikipédia : Maryam Mirzakhani",
+        "url": "https://fr.wikipedia.org/wiki/Maryam_Mirzakhani"
+      }
+    },
+    {
+      "id": "rami-malek",
+      "name": "Rami Malek",
+      "year": 1981,
+      "country": "eg",
+      "domain": "culture",
+      "summary": "Acteur américano-égyptien.",
+      "source": {
+        "label": "Wikipédia : Rami Malek",
+        "url": "https://fr.wikipedia.org/wiki/Rami_Malek"
+      }
+    },
+    {
+      "id": "marcelo",
+      "name": "Marcelo",
+      "year": 1988,
+      "country": "br",
+      "domain": "sport",
+      "summary": "Footballeur brésilien.",
+      "source": {
+        "label": "Wikipédia : Marcelo (football, 1988)",
+        "url": "https://fr.wikipedia.org/wiki/Marcelo_(football,_1988)"
+      }
+    },
+    {
+      "id": "emilio-estevez",
+      "name": "Emilio Estevez",
+      "year": 1962,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Homme de cinéma américain.",
+      "source": {
+        "label": "Wikipédia : Emilio Estevez",
+        "url": "https://fr.wikipedia.org/wiki/Emilio_Estevez"
+      }
+    },
+    {
+      "id": "tony-hawk",
+      "name": "Tony Hawk",
+      "year": 1968,
+      "country": "us",
+      "domain": "societe",
+      "summary": "Skateboarder américain.",
+      "source": {
+        "label": "Wikipédia : Tony Hawk",
+        "url": "https://fr.wikipedia.org/wiki/Tony_Hawk"
+      }
+    },
+    {
+      "id": "yogi-berra",
+      "name": "Yogi Berra",
+      "year": 1925,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Joueur et gérant de baseball américain.",
+      "source": {
+        "label": "Wikipédia : Yogi Berra",
+        "url": "https://fr.wikipedia.org/wiki/Yogi_Berra"
+      }
+    },
+    {
+      "id": "johan-ferrier",
+      "name": "Johan Ferrier",
+      "year": 1910,
+      "country": "nl",
+      "domain": "politique",
+      "summary": "Enseignant et homme politique surinamien, premier président du Surinam de 1975 à 1980.",
+      "source": {
+        "label": "Wikipédia : Johan Ferrier",
+        "url": "https://fr.wikipedia.org/wiki/Johan_Ferrier"
+      }
+    },
+    {
+      "id": "axel-hervelle",
+      "name": "Axel Hervelle",
+      "year": 1983,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Joueur de basket-ball belge.",
+      "source": {
+        "label": "Wikipédia : Axel Hervelle",
+        "url": "https://fr.wikipedia.org/wiki/Axel_Hervelle"
+      }
+    },
+    {
+      "id": "misha-defonseca",
+      "name": "Misha Defonseca",
+      "year": 1937,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Romancière belge.",
+      "source": {
+        "label": "Wikipédia : Misha Defonseca",
+        "url": "https://fr.wikipedia.org/wiki/Misha_Defonseca"
+      }
+    },
+    {
+      "id": "dries-van-noten",
+      "name": "Dries Van Noten",
+      "year": 1958,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Créateur de mode et styliste belge.",
+      "source": {
+        "label": "Wikipédia : Dries Van Noten",
+        "url": "https://fr.wikipedia.org/wiki/Dries_Van_Noten"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-21",
+  "people": [
+    {
+      "id": "andrei-sakharov",
+      "name": "Andreï Sakharov",
+      "year": 1921,
+      "country": "ru",
+      "domain": "science",
+      "summary": "Physicien russe, prix Nobel de la paix 1975.",
+      "source": {
+        "label": "Wikipédia : Andreï Sakharov",
+        "url": "https://fr.wikipedia.org/wiki/Andre%C3%AF_Sakharov"
+      }
+    },
+    {
+      "id": "mary-robinson",
+      "name": "Mary Robinson",
+      "year": 1944,
+      "country": "ie",
+      "domain": "politique",
+      "summary": "Femme politique irlandaise.",
+      "source": {
+        "label": "Wikipédia : Mary Robinson",
+        "url": "https://fr.wikipedia.org/wiki/Mary_Robinson"
+      }
+    },
+    {
+      "id": "the-notorious-b-i-g",
+      "name": "The Notorious B.I.G.",
+      "year": 1972,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Rappeur américain.",
+      "source": {
+        "label": "Wikipédia : The Notorious B.I.G.",
+        "url": "https://fr.wikipedia.org/wiki/The_Notorious_B.I.G."
+      }
+    },
+    {
+      "id": "romain-gary",
+      "name": "Romain Gary",
+      "year": 1914,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Aviateur, militaire, résistant, diplomate, romancier, scénariste et réalisateur français.",
+      "source": {
+        "label": "Wikipédia : Romain Gary",
+        "url": "https://fr.wikipedia.org/wiki/Romain_Gary"
+      }
+    },
+    {
+      "id": "tom-daley",
+      "name": "Tom Daley",
+      "year": 1994,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Plongeur britannique.",
+      "source": {
+        "label": "Wikipédia : Tom Daley",
+        "url": "https://fr.wikipedia.org/wiki/Tom_Daley"
+      }
+    },
+    {
+      "id": "lisa-edelstein",
+      "name": "Lisa Edelstein",
+      "year": 1966,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Lisa Edelstein",
+        "url": "https://fr.wikipedia.org/wiki/Lisa_Edelstein"
+      }
+    },
+    {
+      "id": "malcolm-fraser",
+      "name": "Malcolm Fraser",
+      "year": 1930,
+      "country": "au",
+      "domain": "politique",
+      "summary": "Homme politique australien.",
+      "source": {
+        "label": "Wikipédia : Malcolm Fraser",
+        "url": "https://fr.wikipedia.org/wiki/Malcolm_Fraser"
+      }
+    },
+    {
+      "id": "chris-benoit",
+      "name": "Chris Benoit",
+      "year": 1967,
+      "country": "ca",
+      "domain": "sport",
+      "summary": "Catcheur canadien.",
+      "source": {
+        "label": "Wikipédia : Chris Benoit",
+        "url": "https://fr.wikipedia.org/wiki/Chris_Benoit"
+      }
+    },
+    {
+      "id": "mister-t",
+      "name": "Mister T.",
+      "year": 1952,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : Mister T.",
+        "url": "https://fr.wikipedia.org/wiki/Mister_T."
+      }
+    },
+    {
+      "id": "mark-cavendish",
+      "name": "Mark Cavendish",
+      "year": 1985,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Coureur cycliste britannique.",
+      "source": {
+        "label": "Wikipédia : Mark Cavendish",
+        "url": "https://fr.wikipedia.org/wiki/Mark_Cavendish"
+      }
+    },
+    {
+      "id": "gotye",
+      "name": "Gotye",
+      "year": 1980,
+      "country": "au",
+      "domain": "culture",
+      "summary": "Auteur-compositeur et musicien belgo-australien.",
+      "source": {
+        "label": "Wikipédia : Gotye",
+        "url": "https://fr.wikipedia.org/wiki/Gotye"
+      }
+    },
+    {
+      "id": "karen-khachanov",
+      "name": "Karen Khachanov",
+      "year": 1996,
+      "country": "ru",
+      "domain": "sport",
+      "summary": "Joueur de tennis russe.",
+      "source": {
+        "label": "Wikipédia : Karen Khachanov",
+        "url": "https://fr.wikipedia.org/wiki/Karen_Khachanov"
+      }
+    },
+    {
+      "id": "tiril-eckhoff",
+      "name": "Tiril Eckhoff",
+      "year": 1990,
+      "country": "no",
+      "domain": "sport",
+      "summary": "Biathlète norvégienne.",
+      "source": {
+        "label": "Wikipédia : Tiril Eckhoff",
+        "url": "https://fr.wikipedia.org/wiki/Tiril_Eckhoff"
+      }
+    },
+    {
+      "id": "arno",
+      "name": "Arno",
+      "year": 1949,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Chanteur belge.",
+      "source": {
+        "label": "Wikipédia : Arno (chanteur)",
+        "url": "https://fr.wikipedia.org/wiki/Arno_(chanteur)"
+      }
+    },
+    {
+      "id": "suzanne-lilar",
+      "name": "Suzanne Lilar",
+      "year": 1901,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Femme de lettres belge.",
+      "source": {
+        "label": "Wikipédia : Suzanne Lilar",
+        "url": "https://fr.wikipedia.org/wiki/Suzanne_Lilar"
+      }
+    }
+  ]
+}

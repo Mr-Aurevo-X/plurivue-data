@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-30",
+  "people": [
+    {
+      "id": "steven-gerrard",
+      "name": "Steven Gerrard",
+      "year": 1980,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Footballeur anglais.",
+      "source": {
+        "label": "Wikipédia : Steven Gerrard",
+        "url": "https://fr.wikipedia.org/wiki/Steven_Gerrard"
+      }
+    },
+    {
+      "id": "hannes-alfven",
+      "name": "Hannes Alfvén",
+      "year": 1908,
+      "country": "se",
+      "domain": "science",
+      "summary": "Astrophysicien suédois.",
+      "source": {
+        "label": "Wikipédia : Hannes Alfvén",
+        "url": "https://fr.wikipedia.org/wiki/Hannes_Alfv%C3%A9n"
+      }
+    },
+    {
+      "id": "agnes-varda",
+      "name": "Agnès Varda",
+      "year": 1928,
+      "country": "fr",
+      "domain": "culture",
+      "summary": "Réalisatrice française.",
+      "source": {
+        "label": "Wikipédia : Agnès Varda",
+        "url": "https://fr.wikipedia.org/wiki/Agn%C3%A8s_Varda"
+      }
+    },
+    {
+      "id": "benny-goodman",
+      "name": "Benny Goodman",
+      "year": 1909,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Musicien américain.",
+      "source": {
+        "label": "Wikipédia : Benny Goodman",
+        "url": "https://fr.wikipedia.org/wiki/Benny_Goodman"
+      }
+    },
+    {
+      "id": "idina-menzel",
+      "name": "Idina Menzel",
+      "year": 1971,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice, chanteuse et compositrice américaine.",
+      "source": {
+        "label": "Wikipédia : Idina Menzel",
+        "url": "https://fr.wikipedia.org/wiki/Idina_Menzel"
+      }
+    },
+    {
+      "id": "david-sassoli",
+      "name": "David Sassoli",
+      "year": 1956,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Journaliste et homme politique italien.",
+      "source": {
+        "label": "Wikipédia : David Sassoli",
+        "url": "https://fr.wikipedia.org/wiki/David_Sassoli"
+      }
+    },
+    {
+      "id": "marie-fredriksson",
+      "name": "Marie Fredriksson",
+      "year": 1958,
+      "country": "se",
+      "domain": "culture",
+      "summary": "Chanteuse suédoise du duo Roxette.",
+      "source": {
+        "label": "Wikipédia : Marie Fredriksson",
+        "url": "https://fr.wikipedia.org/wiki/Marie_Fredriksson"
+      }
+    },
+    {
+      "id": "yoona",
+      "name": "Yoona",
+      "year": 1990,
+      "country": "kr",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice sud-coréenne.",
+      "source": {
+        "label": "Wikipédia : Yoona",
+        "url": "https://fr.wikipedia.org/wiki/Yoona"
+      }
+    },
+    {
+      "id": "jennifer-winget",
+      "name": "Jennifer Winget",
+      "year": 1985,
+      "country": "in",
+      "domain": "culture",
+      "summary": "Actrice indienne.",
+      "source": {
+        "label": "Wikipédia : Jennifer Winget",
+        "url": "https://fr.wikipedia.org/wiki/Jennifer_Winget"
+      }
+    },
+    {
+      "id": "helen-sharman",
+      "name": "Helen Sharman",
+      "year": 1963,
+      "country": "gb",
+      "domain": "science",
+      "summary": "Spationaute britannique.",
+      "source": {
+        "label": "Wikipédia : Helen Sharman",
+        "url": "https://fr.wikipedia.org/wiki/Helen_Sharman"
+      }
+    },
+    {
+      "id": "colm-toibin",
+      "name": "Colm Tóibín",
+      "year": 1955,
+      "country": "ie",
+      "domain": "societe",
+      "summary": "Romancier et journaliste irlandais.",
+      "source": {
+        "label": "Wikipédia : Colm Tóibín",
+        "url": "https://fr.wikipedia.org/wiki/Colm_T%C3%B3ib%C3%ADn"
+      }
+    },
+    {
+      "id": "bertrand-delanoe",
+      "name": "Bertrand Delanoë",
+      "year": 1950,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, maire de Paris de 2001 à 2014.",
+      "source": {
+        "label": "Wikipédia : Bertrand Delanoë",
+        "url": "https://fr.wikipedia.org/wiki/Bertrand_Delano%C3%AB"
+      }
+    },
+    {
+      "id": "noor-vidts",
+      "name": "Noor Vidts",
+      "year": 1996,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Heptathlonienne belge.",
+      "source": {
+        "label": "Wikipédia : Noor Vidts",
+        "url": "https://fr.wikipedia.org/wiki/Noor_Vidts"
+      }
+    },
+    {
+      "id": "johan-de-muynck",
+      "name": "Johan De Muynck",
+      "year": 1948,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Johan De Muynck",
+        "url": "https://fr.wikipedia.org/wiki/Johan_De_Muynck"
+      }
+    },
+    {
+      "id": "lindsay-de-vylder",
+      "name": "Lindsay De Vylder",
+      "year": 1995,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Lindsay De Vylder",
+        "url": "https://fr.wikipedia.org/wiki/Lindsay_De_Vylder"
+      }
+    }
+  ]
+}

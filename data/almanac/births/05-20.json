@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-20",
+  "people": [
+    {
+      "id": "cher",
+      "name": "Cher",
+      "year": 1946,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Chanteuse et actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Cher (artiste)",
+        "url": "https://fr.wikipedia.org/wiki/Cher_(artiste)"
+      }
+    },
+    {
+      "id": "jose-mujica",
+      "name": "José Mujica",
+      "year": 1935,
+      "country": "uy",
+      "domain": "politique",
+      "summary": "Homme d'État uruguayen, président de la République de 2010 à 2015.",
+      "source": {
+        "label": "Wikipédia : José Mujica",
+        "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Mujica"
+      }
+    },
+    {
+      "id": "iker-casillas",
+      "name": "Iker Casillas",
+      "year": 1981,
+      "country": "es",
+      "domain": "sport",
+      "summary": "Footballeur espagnol.",
+      "source": {
+        "label": "Wikipédia : Iker Casillas",
+        "url": "https://fr.wikipedia.org/wiki/Iker_Casillas"
+      }
+    },
+    {
+      "id": "james-stewart",
+      "name": "James Stewart",
+      "year": 1908,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Acteur américain.",
+      "source": {
+        "label": "Wikipédia : James Stewart",
+        "url": "https://fr.wikipedia.org/wiki/James_Stewart"
+      }
+    },
+    {
+      "id": "joe-cocker",
+      "name": "Joe Cocker",
+      "year": 1944,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Chanteur britannique.",
+      "source": {
+        "label": "Wikipédia : Joe Cocker",
+        "url": "https://fr.wikipedia.org/wiki/Joe_Cocker"
+      }
+    },
+    {
+      "id": "yoshihiko-noda",
+      "name": "Yoshihiko Noda",
+      "year": 1957,
+      "country": "jp",
+      "domain": "politique",
+      "summary": "Homme d’État japonais, premier ministre du Japon de 2011 à 2012.",
+      "source": {
+        "label": "Wikipédia : Yoshihiko Noda",
+        "url": "https://fr.wikipedia.org/wiki/Yoshihiko_Noda"
+      }
+    },
+    {
+      "id": "moshe-dayan",
+      "name": "Moshe Dayan",
+      "year": 1915,
+      "country": "il",
+      "domain": "politique",
+      "summary": "Général et homme politique israélien.",
+      "source": {
+        "label": "Wikipédia : Moshe Dayan",
+        "url": "https://fr.wikipedia.org/wiki/Moshe_Dayan"
+      }
+    },
+    {
+      "id": "max-euwe",
+      "name": "Max Euwe",
+      "year": 1901,
+      "country": "nl",
+      "domain": "education",
+      "summary": "Joueur d'échecs néerlandais.",
+      "source": {
+        "label": "Wikipédia : Max Euwe",
+        "url": "https://fr.wikipedia.org/wiki/Max_Euwe"
+      }
+    },
+    {
+      "id": "petr-cech",
+      "name": "Petr Čech",
+      "year": 1982,
+      "country": "cz",
+      "domain": "sport",
+      "summary": "Footballeur tchèque.",
+      "source": {
+        "label": "Wikipédia : Petr Čech",
+        "url": "https://fr.wikipedia.org/wiki/Petr_%C4%8Cech"
+      }
+    },
+    {
+      "id": "boris-akounine",
+      "name": "Boris Akounine",
+      "year": 1956,
+      "country": "ru",
+      "domain": "culture",
+      "summary": "Écrivain géorgien de langue russe.",
+      "source": {
+        "label": "Wikipédia : Boris Akounine",
+        "url": "https://fr.wikipedia.org/wiki/Boris_Akounine"
+      }
+    },
+    {
+      "id": "christopher-froome",
+      "name": "Christopher Froome",
+      "year": 1985,
+      "country": "gb",
+      "domain": "sport",
+      "summary": "Coureur cycliste de nationalités kényane et britannique.",
+      "source": {
+        "label": "Wikipédia : Christopher Froome",
+        "url": "https://fr.wikipedia.org/wiki/Christopher_Froome"
+      }
+    },
+    {
+      "id": "roger-milla",
+      "name": "Roger Milla",
+      "year": 1952,
+      "country": "cm",
+      "domain": "sport",
+      "summary": "Ancien footballeur professionnel camerounais.",
+      "source": {
+        "label": "Wikipédia : Roger Milla",
+        "url": "https://fr.wikipedia.org/wiki/Roger_Milla"
+      }
+    },
+    {
+      "id": "chaim-perelman",
+      "name": "Chaïm Perelman",
+      "year": 1912,
+      "country": "be",
+      "domain": "education",
+      "summary": "Philosophe et théoricien du droit belge.",
+      "source": {
+        "label": "Wikipédia : Chaïm Perelman",
+        "url": "https://fr.wikipedia.org/wiki/Cha%C3%AFm_Perelman"
+      }
+    },
+    {
+      "id": "bouli-lanners",
+      "name": "Bouli Lanners",
+      "year": 1965,
+      "country": "be",
+      "domain": "culture",
+      "summary": "Cinéaste et acteur belge.",
+      "source": {
+        "label": "Wikipédia : Bouli Lanners",
+        "url": "https://fr.wikipedia.org/wiki/Bouli_Lanners"
+      }
+    },
+    {
+      "id": "robert-van-de-walle",
+      "name": "Robert Van de Walle",
+      "year": 1954,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Judoka belge, champion olympique.",
+      "source": {
+        "label": "Wikipédia : Robert Van de Walle",
+        "url": "https://fr.wikipedia.org/wiki/Robert_Van_de_Walle"
+      }
+    }
+  ]
+}

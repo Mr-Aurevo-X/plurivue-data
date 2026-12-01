@@ -1,0 +1,186 @@
+{
+  "schema_version": "1",
+  "month_day": "05-25",
+  "people": [
+    {
+      "id": "ian-mckellen",
+      "name": "Ian McKellen",
+      "year": 1939,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Acteur britannique.",
+      "source": {
+        "label": "Wikipédia : Ian McKellen",
+        "url": "https://fr.wikipedia.org/wiki/Ian_McKellen"
+      }
+    },
+    {
+      "id": "cillian-murphy",
+      "name": "Cillian Murphy",
+      "year": 1976,
+      "country": "ie",
+      "domain": "culture",
+      "summary": "Acteur et musicien irlandais.",
+      "source": {
+        "label": "Wikipédia : Cillian Murphy",
+        "url": "https://fr.wikipedia.org/wiki/Cillian_Murphy"
+      }
+    },
+    {
+      "id": "mike-myers",
+      "name": "Mike Myers",
+      "year": 1963,
+      "country": "ca",
+      "domain": "culture",
+      "summary": "Homme de cinéma canadien.",
+      "source": {
+        "label": "Wikipédia : Mike Myers",
+        "url": "https://fr.wikipedia.org/wiki/Mike_Myers"
+      }
+    },
+    {
+      "id": "jack-steinberger",
+      "name": "Jack Steinberger",
+      "year": 1921,
+      "country": "us",
+      "domain": "science",
+      "summary": "Physicien helvético-américain, prix Nobel de physique 1988.",
+      "source": {
+        "label": "Wikipédia : Jack Steinberger",
+        "url": "https://fr.wikipedia.org/wiki/Jack_Steinberger"
+      }
+    },
+    {
+      "id": "dixie-carter",
+      "name": "Dixie Carter",
+      "year": 1939,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Dixie Carter",
+        "url": "https://fr.wikipedia.org/wiki/Dixie_Carter"
+      }
+    },
+    {
+      "id": "ibrahima-konate",
+      "name": "Ibrahima Konaté",
+      "year": 1999,
+      "country": "fr",
+      "domain": "sport",
+      "summary": "Footballeur français.",
+      "source": {
+        "label": "Wikipédia : Ibrahima Konaté",
+        "url": "https://fr.wikipedia.org/wiki/Ibrahima_Konat%C3%A9"
+      }
+    },
+    {
+      "id": "francois-bayrou",
+      "name": "François Bayrou",
+      "year": 1951,
+      "country": "fr",
+      "domain": "politique",
+      "summary": "Homme politique français, maire de Pau et Premier ministre de la France.",
+      "source": {
+        "label": "Wikipédia : François Bayrou",
+        "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Bayrou"
+      }
+    },
+    {
+      "id": "anne-heche",
+      "name": "Anne Heche",
+      "year": 1969,
+      "country": "us",
+      "domain": "culture",
+      "summary": "Actrice américaine.",
+      "source": {
+        "label": "Wikipédia : Anne Heche",
+        "url": "https://fr.wikipedia.org/wiki/Anne_Heche"
+      }
+    },
+    {
+      "id": "frank-oz",
+      "name": "Frank Oz",
+      "year": 1944,
+      "country": "gb",
+      "domain": "culture",
+      "summary": "Réalisateur et marionnettiste britannique.",
+      "source": {
+        "label": "Wikipédia : Frank Oz",
+        "url": "https://fr.wikipedia.org/wiki/Frank_Oz"
+      }
+    },
+    {
+      "id": "enrico-berlinguer",
+      "name": "Enrico Berlinguer",
+      "year": 1922,
+      "country": "it",
+      "domain": "politique",
+      "summary": "Homme politique italien, secrétaire général du Parti communiste italien de 1972 à sa mort.",
+      "source": {
+        "label": "Wikipédia : Enrico Berlinguer",
+        "url": "https://fr.wikipedia.org/wiki/Enrico_Berlinguer"
+      }
+    },
+    {
+      "id": "u-nu",
+      "name": "U Nu",
+      "year": 1907,
+      "country": "mm",
+      "domain": "politique",
+      "summary": "Homme politique birman, premier ministre de Birmanie à trois reprises entre 1948 et 1962.",
+      "source": {
+        "label": "Wikipédia : U Nu",
+        "url": "https://fr.wikipedia.org/wiki/U_Nu"
+      }
+    },
+    {
+      "id": "carlos-bocanegra",
+      "name": "Carlos Bocanegra",
+      "year": 1979,
+      "country": "us",
+      "domain": "sport",
+      "summary": "Footballeur américain.",
+      "source": {
+        "label": "Wikipédia : Carlos Bocanegra",
+        "url": "https://fr.wikipedia.org/wiki/Carlos_Bocanegra"
+      }
+    },
+    {
+      "id": "arthur-theate",
+      "name": "Arthur Theate",
+      "year": 2000,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Arthur Theate",
+        "url": "https://fr.wikipedia.org/wiki/Arthur_Theate"
+      }
+    },
+    {
+      "id": "luc-nilis",
+      "name": "Luc Nilis",
+      "year": 1967,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Footballeur belge.",
+      "source": {
+        "label": "Wikipédia : Luc Nilis",
+        "url": "https://fr.wikipedia.org/wiki/Luc_Nilis"
+      }
+    },
+    {
+      "id": "ferdinand-bracke",
+      "name": "Ferdinand Bracke",
+      "year": 1939,
+      "country": "be",
+      "domain": "sport",
+      "summary": "Ferdinand Bracke coureur cycliste belge.",
+      "source": {
+        "label": "Wikipédia : Ferdinand Bracke",
+        "url": "https://fr.wikipedia.org/wiki/Ferdinand_Bracke"
+      }
+    }
+  ]
+}
