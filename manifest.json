@@ -3,7 +3,8 @@
   "editions": [
     {
       "id": "be",
-      "cadence": "daily",
+      "cadence": "weekly",
+      "update_time": "07:00",
       "latest": "data/be/latest.json",
       "editions": "data/be/editions/",
       "retrospectives": "data/be/retrospectives/",
@@ -11,7 +12,8 @@
     },
     {
       "id": "fr",
-      "cadence": "daily",
+      "cadence": "weekly",
+      "update_time": "07:05",
       "latest": "data/fr/latest.json",
       "editions": "data/fr/editions/",
       "retrospectives": "data/fr/retrospectives/",
@@ -19,7 +21,8 @@
     },
     {
       "id": "lu",
-      "cadence": "daily",
+      "cadence": "weekly",
+      "update_time": "07:10",
       "latest": "data/lu/latest.json",
       "editions": "data/lu/editions/",
       "retrospectives": "data/lu/retrospectives/",
@@ -28,6 +31,7 @@
     {
       "id": "eu",
       "cadence": "weekly",
+      "update_time": "07:15",
       "latest": "data/eu/latest.json",
       "editions": "data/eu/editions/",
       "retrospectives": "data/eu/retrospectives/",
@@ -36,6 +40,7 @@
     {
       "id": "world",
       "cadence": "weekly",
+      "update_time": "07:20",
       "latest": "data/world/latest.json",
       "editions": "data/world/editions/",
       "retrospectives": "data/world/retrospectives/",
