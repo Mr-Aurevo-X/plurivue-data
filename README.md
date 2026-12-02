@@ -1,6 +1,6 @@
 # Plurivue — données et installateur
 
-Plurivue est une application Windows de synthèse d'actualité neutre et sourcée. Elle propose cinq éditions : Belgique, France et Luxembourg chaque jour, Europe et Monde chaque semaine. Chaque édition a aussi une rétrospective sur 100 ans (1926–2025).
+Plurivue est une application Windows de synthèse d'actualité neutre et sourcée. Elle propose cinq éditions : Belgique, France, Luxembourg, Europe et Monde. À partir du samedi 5 décembre 2026, chaque édition paraît une seule fois par semaine, le samedi matin (heure de Bruxelles). Chaque édition a aussi une rétrospective sur 100 ans (1926–2025).
 
 ## Télécharger Plurivue
 
@@ -9,7 +9,7 @@ Plurivue est une application Windows de synthèse d'actualité neutre et sourcé
 
 Configuration requise : Windows 10 ou 11, 64 bits. Une fois installée, l'application se met à jour d'elle-même.
 
-Horaires de mise à jour, heure de Bruxelles : Belgique vers 21h00, France vers 21h30, Luxembourg vers 22h00, Europe et Monde vers 22h30 (une édition par semaine, complétée chaque soir).
+Horaires de publication, heure de Bruxelles, à partir du samedi 5 décembre 2026 : une seule édition par semaine, le samedi matin. Belgique (`data/be`) à 07h00, France (`data/fr`) à 07h05, Luxembourg (`data/lu`) à 07h10, Europe (`data/eu`) à 07h15, Monde (`data/world`) à 07h20. Ce rythme remplace l'ancien : Belgique, France et Luxembourg chaque soir, Europe et Monde tous les cinq jours ou une fois par semaine.
 
 ## Contenu du dépôt
 
@@ -27,7 +27,8 @@ Aucun jeton n'est nécessaire pour lire ces fichiers.
   "editions": [
     {
       "id": "be",
-      "cadence": "daily",
+      "cadence": "weekly",
+      "update_time": "07:00",
       "latest": "data/be/latest.json",
       "editions": "data/be/editions/",
       "retrospectives": "data/be/retrospectives/",
@@ -37,9 +38,9 @@ Aucun jeton n'est nécessaire pour lire ces fichiers.
 }
 ```
 
-`cadence` vaut `daily` pour `be`, `fr` et `lu`, `weekly` pour `eu` et `world`.
+`cadence` vaut `weekly` pour `be`, `fr`, `lu`, `eu` et `world`. L'application n'accepte que `daily` ou `weekly` sur ce champ.
 
-Champ optionnel, pas encore écrit dans le manifeste public : `update_time`, une heure `HH:MM` de Bruxelles sur chaque édition (`"21:00"`, `"21:30"`, `"22:00"`, `"22:30"`). Les versions avant 1.2.2 ignorent ce champ. 1.2.2 l'affiche dans Paramètres. S'il manque ou s'il est illisible, l'application garde `config/schedules.yaml` et charge quand même le manifeste.
+`update_time` est une heure `HH:MM` de Bruxelles sur chaque édition : `"07:00"` (Belgique), `"07:05"` (France), `"07:10"` (Luxembourg), `"07:15"` (Europe), `"07:20"` (Monde). Les versions avant 1.2.2 ignorent ce champ. 1.2.2 l'affiche dans Paramètres. S'il manque ou s'il est illisible, l'application garde `config/schedules.yaml` et charge quand même le manifeste. Le schéma lu par l'application n'a pas de champ pour le jour : le samedi est le jour de publication, il n'est pas écrit dans le manifeste.
 
 ## Un dossier par édition
 
