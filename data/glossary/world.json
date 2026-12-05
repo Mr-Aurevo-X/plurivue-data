@@ -656,6 +656,30 @@
         }
       ],
       "related_laws": []
+    },
+    {
+      "id": "cryptographie-post-quantique",
+      "term": "Cryptographie post-quantique",
+      "definition": "Ensemble de méthodes de chiffrement conçues pour résister aux attaques d'un futur ordinateur quantique, qui pourrait casser les algorithmes actuels comme RSA ou les courbes elliptiques utilisées par le bitcoin. Des agences de sécurité poussent à les adopter dès maintenant.",
+      "sources": [
+        {
+          "label": "Wikipédia — Cryptographie post-quantique",
+          "url": "https://fr.wikipedia.org/wiki/Cryptographie_post-quantique"
+        }
+      ],
+      "related_laws": []
+    },
+    {
+      "id": "ocde",
+      "term": "Organisation de coopération et de développement économiques (OCDE)",
+      "definition": "Organisation intergouvernementale dont le siège est à Paris et dont les membres sont pour la plupart des pays développés. Elle publie des études, des statistiques et des prévisions de croissance mondiale, les Perspectives économiques de l'OCDE.",
+      "sources": [
+        {
+          "label": "Wikipédia — Organisation de coopération et de développement économiques",
+          "url": "https://fr.wikipedia.org/wiki/Organisation_de_coop%C3%A9ration_et_de_d%C3%A9veloppement_%C3%A9conomiques"
+        }
+      ],
+      "related_laws": []
     }
   ]
 }

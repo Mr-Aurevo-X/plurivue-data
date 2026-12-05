@@ -7,12 +7,12 @@
     "end": "2026-12-06"
   },
   "country": "world",
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T23:55:00+01:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:46:21+01:00",
   "sample": false,
   "language": "fr",
-  "title": "Monde — édition du mardi 1er décembre 2026 (semaine 49)",
-  "sources_note": "Édition du soir du mardi 1er décembre 2026, en mode allégé : elle reprend l'édition de midi et y ajoute sept sujets de l'actualité des 30 novembre et 1er décembre (naufrage au large de la Mauritanie, réforme parlementaire en Inde, rapport de l'ONU sur le Liban, églises incendiées en Cisjordanie, centrale de Zaporijjia, essai de vaccin contre Ebola en RDC, cyberattaques au Ghana). Les marchés, indicateurs, agenda, lois et vérifications sont inchangés (clôtures du 30 novembre ; cryptomonnaies du 1er décembre à 09 h 26, heure de Bruxelles). Certains sites (AP, AFP, Oxford, OHCHR, Conseil de l'UE, OCDE, Axios, Bloomberg) bloquent les vérifications automatiques ; leurs liens ont été repérés par recherche et recoupés avec d'autres médias. Les dates de publication (published_at) figurent quand la page les donne. Les affirmations des parties en conflit sont attribuées et n'ont pas toujours été vérifiées de façon indépendante. Ce fichier de semaine est mis à jour vers 22 h 30 (heure de Bruxelles) ; jusqu'au 15 décembre, le rythme est allégé.",
+  "title": "Monde — édition du samedi 5 décembre 2026 (semaine 49)",
+  "sources_note": "Édition hebdomadaire du samedi 5 décembre 2026 (semaine 49, du 30 novembre au 6 décembre), en mode allégé : elle reprend l'édition du 1er décembre et ajoute sept sujets des 2 au 4 décembre (perspectives de l'OCDE, alerte de la NSA sur la cryptographie et chute du bitcoin, frappe sur un centre commercial de Kyiv, émeutes en Papouasie indonésienne, inondations à Gaza, négociations gouvernementales en Israël, découverte sur le cerveau des calmars). Marchés : clôtures du vendredi 4 décembre (Yahoo Finance, taux de référence BCE via Frankfurter, portail de données de la BCE) ; cryptomonnaies au 5 décembre à 07 h 43, heure de Bruxelles (CoinGecko). Le Brent est passé sur le contrat de février 2027 après l'échéance du 30 novembre ; sa variation hebdomadaire compare ce même contrat. Lois, vérifications et chiffres clés sont inchangés. Certains sites (AP, OCDE, The Block, CoinDesk, Guardian) bloquent les vérifications automatiques ; leurs liens ont été repérés par recherche et recoupés avec d'autres médias. Les affirmations des parties en conflit sont attribuées et n'ont pas toujours été vérifiées de façon indépendante.",
   "sources": [
     {
       "id": "afp",
@@ -397,6 +397,90 @@
       "outlet": "Haut-Commissariat de l’ONU aux droits de l’homme",
       "language": "en",
       "url": "https://www.ohchr.org/"
+    },
+    {
+      "id": "oecd",
+      "outlet": "OCDE",
+      "language": "en",
+      "url": "https://www.oecd.org/"
+    },
+    {
+      "id": "xinhua",
+      "outlet": "Xinhua",
+      "language": "en",
+      "url": "https://english.news.cn/"
+    },
+    {
+      "id": "theblock",
+      "outlet": "The Block",
+      "language": "en",
+      "url": "https://www.theblock.co/"
+    },
+    {
+      "id": "coindesk",
+      "outlet": "CoinDesk",
+      "language": "en",
+      "url": "https://www.coindesk.com/"
+    },
+    {
+      "id": "kyivpost",
+      "outlet": "Kyiv Post",
+      "language": "en",
+      "url": "https://www.kyivpost.com/"
+    },
+    {
+      "id": "bbcukrainian",
+      "outlet": "BBC News Україна",
+      "language": "uk",
+      "url": "https://www.bbc.com/ukrainian"
+    },
+    {
+      "id": "jakartaglobe",
+      "outlet": "Jakarta Globe",
+      "language": "en",
+      "url": "https://jakartaglobe.id/"
+    },
+    {
+      "id": "thehindu",
+      "outlet": "The Hindu",
+      "language": "en",
+      "url": "https://www.thehindu.com/"
+    },
+    {
+      "id": "jpost",
+      "outlet": "The Jerusalem Post",
+      "language": "en",
+      "url": "https://www.jpost.com/"
+    },
+    {
+      "id": "i24news",
+      "outlet": "i24NEWS",
+      "language": "en",
+      "url": "https://www.i24news.tv/en"
+    },
+    {
+      "id": "ynet",
+      "outlet": "Ynetnews",
+      "language": "en",
+      "url": "https://www.ynetnews.com/"
+    },
+    {
+      "id": "efe",
+      "outlet": "EFE",
+      "language": "es",
+      "url": "https://efe.com/"
+    },
+    {
+      "id": "hopkins",
+      "outlet": "Johns Hopkins Medicine",
+      "language": "en",
+      "url": "https://www.hopkinsmedicine.org/"
+    },
+    {
+      "id": "sciam",
+      "outlet": "Scientific American",
+      "language": "en",
+      "url": "https://www.scientificamerican.com/"
     }
   ],
   "stories": [
@@ -679,6 +763,148 @@
       "image": null,
       "verification": "cross_checked",
       "written_at": "2026-12-01T23:50:00+01:00"
+    },
+    {
+      "id": "indonesie-papouasie-emeutes-64-morts",
+      "title": "Indonésie : 64 morts dans les émeutes liées à la Papouasie après une attaque à Kendari",
+      "summary": "La police indonésienne a fait état le 4 décembre de 64 morts dans les violences qui ont éclaté en Papouasie et à Kendari (Sulawesi) les 1er et 2 décembre, dont 39 à Wamena. Elles ont suivi l'attaque, le 1er décembre, d'une résidence d'étudiants originaires de Nduga, en Papouasie, à Kendari. Selon la police, de fausses informations affirmant que 18 étudiants avaient été tués ont attisé les tensions ; deux personnes ont été arrêtées. Des milliers d'habitants ont été déplacés, selon la police citée par The Hindu.",
+      "summary_simple": "En Indonésie, des émeutes ont fait 64 morts en Papouasie, une région où une partie de la population veut l'indépendance. Tout a commencé par l'attaque d'un foyer d'étudiants papous. De fausses rumeurs sur les réseaux sociaux ont aggravé la situation.",
+      "why": "Ces violences sont parmi les plus meurtrières en Papouasie depuis des années, dans une région marquée par un mouvement indépendantiste ancien.",
+      "category": "geopolitique",
+      "region": "asie-pacifique",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Selon la police, 62 des 64 morts ont été recensés en Papouasie, dont 39 à Wamena, et 2 à Kendari.",
+          "source_id": "jakartaglobe"
+        },
+        {
+          "kind": "statement",
+          "text": "La police du Sulawesi du Sud-Est qualifie de fausse l'affirmation selon laquelle 18 étudiants papous auraient été tués dans l'attaque de Kendari.",
+          "source_id": "jakartaglobe"
+        },
+        {
+          "kind": "fact",
+          "text": "Les violences ont éclaté le mardi 1er et le mercredi 2 décembre et ont déplacé des milliers de personnes dans plusieurs villes, selon la police.",
+          "source_id": "thehindu"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "jakartaglobe",
+          "outlet": "Jakarta Globe",
+          "language": "en",
+          "url": "https://jakartaglobe.id/news/police-report-64-deaths-in-kendari-papua-unrest-arrest-two-over-fake-news",
+          "published_at": "2026-12-04T17:29:00+07:00"
+        },
+        {
+          "outlet_id": "thehindu",
+          "outlet": "The Hindu",
+          "language": "en",
+          "url": "https://www.thehindu.com/news/top-news-of-the-day-december-4-2026/article71776963.ece",
+          "published_at": "2026-12-04T18:23:43+05:30"
+        },
+        {
+          "outlet_id": "guardian",
+          "outlet": "The Guardian",
+          "language": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "xinhua",
+          "outlet": "Xinhua",
+          "language": "en",
+          "url": "https://english.news.cn/20261204/621645776c5a498aa57e1af3c9f86bad/c.html",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:45:00+01:00"
+    },
+    {
+      "id": "israel-netanyahou-offre-unite-eisenkot",
+      "title": "Israël : Netanyahou accepte pour la première fois une commission d'enquête sur le 7-Octobre pour séduire Eisenkot",
+      "summary": "Le 4 décembre, Benyamin Netanyahou a proposé à Gadi Eisenkot, chef du parti Yashar chargé de former un gouvernement, un gouvernement d'union : il accepterait une commission d'enquête d'État sur l'attaque du 7 octobre 2023 avec un juge choisi d'un commun accord, le gel de la réforme judiciaire et une loi sur la conscription des ultraorthodoxes, et céderait le premier tour de la rotation au poste de Premier ministre. Gadi Eisenkot dit vouloir former un gouvernement la semaine prochaine ; son mandat expire le 6 décembre, prolongeable de 14 jours.",
+      "summary_simple": "En Israël, l'opposant Gadi Eisenkot essaie de former un gouvernement. Benyamin Netanyahou lui propose de gouverner ensemble et fait de nouvelles concessions. Eisenkot cherche plutôt à former son propre gouvernement et doit donner une réponse d'ici dimanche.",
+      "why": "L'issue décidera si Benyamin Netanyahou reste au pouvoir ou si Israël change de gouvernement, voire retourne aux urnes.",
+      "category": "geopolitique",
+      "region": "moyen-orient",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "« Nous sommes prêts à une commission d'enquête d'État avec un juge choisi d'un commun accord », a déclaré Benyamin Netanyahou.",
+          "source_id": "ynet"
+        },
+        {
+          "kind": "fact",
+          "text": "Le mandat de Gadi Eisenkot pour former un gouvernement expire dimanche ; le président Isaac Herzog peut le prolonger de 14 jours au plus.",
+          "source_id": "i24news"
+        },
+        {
+          "kind": "fact",
+          "text": "Le mandat confié par le président Herzog au chef de l'opposition était de 28 jours.",
+          "source_id": "efe"
+        },
+        {
+          "kind": "statement",
+          "text": "Gadi Eisenkot dit vouloir former la semaine prochaine le gouvernement le plus large possible, ou soumettre à la Knesset un gouvernement d'urgence.",
+          "source_id": "i24news"
+        }
+      ],
+      "opposing_views": {
+        "sides": [
+          {
+            "label": "Benyamin Netanyahou (Likoud)",
+            "arguments": [
+              {
+                "attribution": "Benyamin Netanyahou, déclaration du 4 décembre",
+                "text": "Il présente l'union comme une nécessité de sécurité nationale et dit que toutes ses offres restent sur la table, y compris passer second dans la rotation.",
+                "source_id": "ynet"
+              }
+            ]
+          },
+          {
+            "label": "Gadi Eisenkot (Yashar)",
+            "arguments": [
+              {
+                "attribution": "Parti Yashar, cité par i24NEWS",
+                "text": "L'offre publique de Benyamin Netanyahou serait en contradiction avec ce que son équipe a dit en privé.",
+                "source_id": "i24news"
+              }
+            ]
+          }
+        ]
+      },
+      "covering_sources": [
+        {
+          "outlet_id": "i24news",
+          "outlet": "i24NEWS",
+          "language": "en",
+          "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-aims-to-form-government-next-week-as-netanyahu-offers-state-inquiry-into-october-7",
+          "published_at": "2026-12-04T16:04:17Z"
+        },
+        {
+          "outlet_id": "ynet",
+          "outlet": "Ynetnews",
+          "language": "en",
+          "url": "https://www.ynetnews.com/article/bkhppnlxql",
+          "published_at": "2026-12-04T13:23:51Z"
+        },
+        {
+          "outlet_id": "efe",
+          "outlet": "EFE",
+          "language": "es",
+          "url": "https://efe.com/mundo/2026-12-04/netanyahu-pide-eisenkot-gobierno-unidad/",
+          "published_at": "2026-12-04T14:37:39+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:45:00+01:00"
     },
     {
       "id": "espagne-elections-pp-vox-majorite",
@@ -1010,6 +1236,63 @@
       "image": null,
       "verification": "cross_checked",
       "written_at": "2026-12-01T23:50:00+01:00"
+    },
+    {
+      "id": "kyiv-frappe-centre-commercial-obolon",
+      "title": "Kyiv : cinq morts dans une frappe russe sur un centre commercial d'Obolon",
+      "summary": "Le 3 décembre au matin, une frappe russe a touché le toit du centre commercial Oasis, au-dessus de la station de métro Heroïv Dnipra, dans le quartier d'Obolon à Kyiv, provoquant un incendie. Les autorités de la ville font état de cinq morts et de 31 blessés, selon le Kyiv Post. C'était le troisième jour consécutif de frappes sur la capitale ukrainienne : selon BBC News Ukraine, l'attaque du 2 décembre avait fait 9 morts et 59 blessés.",
+      "summary_simple": "La Russie a frappé un centre commercial à Kyiv, la capitale de l'Ukraine, un matin de semaine. Cinq personnes sont mortes et plus de 30 ont été blessées. Kyiv a été bombardée trois jours de suite.",
+      "why": "Les frappes de jour sur des lieux très fréquentés de Kyiv se multiplient alors que des discussions sur un cessez-le-feu restent en suspens.",
+      "category": "conflits",
+      "region": "europe",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Selon le maire Vitali Klitschko, le toit du centre commercial a été touché, avec des destructions et un incendie dans le bâtiment.",
+          "source_id": "kyivpost"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Les autorités de Kyiv font état de 5 morts et de 31 blessés dans l'attaque du centre commercial.",
+          "source_id": "kyivpost"
+        },
+        {
+          "kind": "fact",
+          "text": "Le centre commercial visé est l'Oasis, situé au-dessus de la station de métro Heroïv Dnipra.",
+          "source_id": "bbcukrainian"
+        },
+        {
+          "kind": "official_figure",
+          "text": "L'attaque russe du 2 décembre sur Kyiv avait fait 9 morts et 59 blessés.",
+          "source_id": "bbcukrainian"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "kyivpost",
+          "outlet": "Kyiv Post",
+          "language": "en",
+          "url": "https://www.kyivpost.com/post/91931",
+          "published_at": "2026-12-03T09:10:00+02:00"
+        },
+        {
+          "outlet_id": "bbcukrainian",
+          "outlet": "BBC News Україна",
+          "language": "uk",
+          "url": "https://www.bbc.com/ukrainian/articles/c6vg2j7ejpdgo",
+          "published_at": "2026-12-03T07:08:41Z"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:45:00+01:00"
     },
     {
       "id": "zelensky-cessez-le-feu-ligne-de-front",
@@ -1355,6 +1638,64 @@
       ],
       "image": null,
       "verification": "cross_checked"
+    },
+    {
+      "id": "ocde-perspectives-economiques-decembre-2026",
+      "title": "L'OCDE relève sa prévision de croissance mondiale à 3,2 % mais juge les « amortisseurs » usés",
+      "summary": "Dans ses Perspectives économiques publiées le 4 décembre, l'OCDE prévoit une croissance mondiale de 3,2 % en 2026, puis 3,3 % en 2027 et en 2028, contre 2,9 % et 3,0 % dans sa prévision intermédiaire de septembre. L'organisation estime que l'économie a mieux résisté que prévu au choc énergétique lié au conflit au Moyen-Orient, grâce aux investissements dans l'IA, mais que les réserves qui l'ont amorti s'épuisent. Elle prévoit 2,5 % aux États-Unis, 1,0 % dans la zone euro et 4,6 % en Chine pour 2026.",
+      "summary_simple": "L'OCDE, un club de pays riches, pense que l'économie mondiale grandira de 3,2 % cette année. C'est un peu mieux que prévu en septembre. Mais elle prévient que les prix élevés de l'énergie et une chute de la Bourse pourraient freiner la croissance.",
+      "why": "Ces prévisions servent de référence aux gouvernements et aux banques centrales, à quelques jours des décisions de la Fed et de la BCE.",
+      "category": "economie",
+      "region": "international",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Croissance mondiale prévue par l'OCDE : 3,2 % en 2026, 3,3 % en 2027 et 3,3 % en 2028, après 3,4 % en 2025.",
+          "source_id": "cnbc"
+        },
+        {
+          "kind": "official_figure",
+          "text": "La prévision 2026 est relevée de 0,3 point par rapport aux 2,9 % de la prévision intermédiaire de septembre.",
+          "source_id": "xinhua"
+        },
+        {
+          "kind": "statement",
+          "text": "Selon l'OCDE, des prix de l'énergie durablement élevés combinés à une nouvelle correction boursière pourraient retrancher environ 0,7 point à la croissance mondiale en 2027.",
+          "source_id": "oecd"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Prévisions 2026 de l'OCDE : 2,5 % aux États-Unis, 1,0 % dans la zone euro, 4,6 % en Chine.",
+          "source_id": "oecd"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "oecd",
+          "outlet": "OCDE",
+          "language": "en",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+          "published_at": "2026-12-04T13:57:27Z"
+        },
+        {
+          "outlet_id": "xinhua",
+          "outlet": "Xinhua",
+          "language": "en",
+          "url": "https://english.news.cn/20261204/621645776c5a498aa57e1af3c9f86bad/c.html",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:45:00+01:00"
     },
     {
       "id": "chine-pmi-manufacturier-novembre",
@@ -1742,6 +2083,83 @@
       "verification": "cross_checked"
     },
     {
+      "id": "gaza-tempetes-inondations-abris",
+      "title": "Gaza : les tempêtes inondent plus de 2 800 abris, l'ONU demande la levée des obstacles à l'aide",
+      "summary": "De fortes pluies et des vents violents ont inondé ou endommagé plus de 2 800 abris dans la bande de Gaza, selon le porte-parole du secrétaire général de l'ONU ; un garçon de cinq ans se serait noyé au nord de Khan Younès. António Guterres a appelé Israël à lever rapidement les obstacles à l'aide humanitaire. L'armée israélienne accuse de son côté le Hamas d'avoir bouché des évacuations d'eau pluviale, selon le Jerusalem Post.",
+      "summary_simple": "À Gaza, des tempêtes ont inondé des milliers de tentes et d'abris où vivent des familles déplacées. Un enfant serait mort noyé. L'ONU demande à Israël de laisser entrer plus de matériel.",
+      "why": "Environ deux tiers des habitants de Gaza vivent sous des tentes ou dans des abris de fortune à l'entrée de l'hiver, selon l'ONU.",
+      "category": "climat",
+      "region": "moyen-orient",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Selon l'ONU, les dernières tempêtes ont endommagé ou inondé plus de 2 800 abris à Gaza.",
+          "source_id": "unnews"
+        },
+        {
+          "kind": "fact",
+          "text": "Environ deux tiers de la population de Gaza vivent dans des tentes ou des abris de fortune, selon le porte-parole du secrétaire général.",
+          "source_id": "unnews"
+        },
+        {
+          "kind": "statement",
+          "text": "António Guterres juge « inacceptable » que les Palestiniens de Gaza affrontent leur quatrième hiver sans abri adéquat.",
+          "source_id": "jpost"
+        }
+      ],
+      "opposing_views": {
+        "sides": [
+          {
+            "label": "ONU",
+            "arguments": [
+              {
+                "attribution": "António Guterres, secrétaire général",
+                "text": "Il appelle les autorités israéliennes à lever rapidement tous les obstacles à l'aide humanitaire, les restrictions entravant selon lui la réponse aux inondations.",
+                "source_id": "jpost"
+              }
+            ]
+          },
+          {
+            "label": "Armée israélienne",
+            "arguments": [
+              {
+                "attribution": "Armée israélienne, citée par le Jerusalem Post",
+                "text": "Le Hamas bloquerait délibérément des évacuations d'eau pluviale pour aggraver les inondations et tourner des vidéos de propagande.",
+                "source_id": "jpost"
+              }
+            ]
+          }
+        ]
+      },
+      "covering_sources": [
+        {
+          "outlet_id": "unnews",
+          "outlet": "ONU Info (UN News)",
+          "language": "en",
+          "url": "https://news.un.org/en/story/2026/12/1168928",
+          "published_at": "2026-12-03T16:50:49-05:00"
+        },
+        {
+          "outlet_id": "jpost",
+          "outlet": "The Jerusalem Post",
+          "language": "en",
+          "url": "https://www.jpost.com/middle-east/article-917092",
+          "published_at": "2026-12-04T09:29:09Z"
+        },
+        {
+          "outlet_id": "aa",
+          "outlet": "Anadolu Agency",
+          "language": "en",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-4-2026/4147370",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:45:00+01:00"
+    },
+    {
       "id": "rdc-ebola-bundibugyo-essai-vaccin",
       "title": "RDC : premières doses d'un vaccin conçu contre le virus Ebola Bundibugyo",
       "summary": "Les premières doses du candidat vaccin ChAdOx1 BDBV, mis au point par l'université d'Oxford avec le Serum Institute of India, ont été administrées à Bunia, en Ituri, dans l'essai Tumaini. Aucun vaccin n'est approuvé contre cette souche, à l'origine de la plus grande épidémie d'Ebola enregistrée en RDC : plus de 12 200 cas et plus de 6 000 morts selon les autorités citées par l'AFP. Les premiers résultats d'efficacité sont espérés début 2027.",
@@ -1977,6 +2395,57 @@
       "verification": "cross_checked"
     },
     {
+      "id": "calmar-fontaines-neurales-cerveau",
+      "title": "Des « fontaines neurales » hors du cerveau expliquent la croissance éclair du cerveau des calmars",
+      "summary": "Une étude publiée le 3 décembre dans Science montre que les neurones du cerveau de jeunes calmars à queue courte (« bobtail squid ») proviennent d'un organe situé hors du système nerveux central, l'organe de la chambre antérieure. Les chercheurs de Johns Hopkins, de Harvard et du Marine Biological Laboratory proposent d'appeler ces sites « fontes neurales ». Quand cet organe est retiré d'un côté, certaines régions du cerveau cessent de recevoir de nouveaux neurones.",
+      "summary_simple": "Les bébés calmars ont un cerveau qui grandit très vite. Des chercheurs ont découvert que leurs nouveaux neurones naissent en dehors du cerveau, dans un organe près des yeux. Puis ils voyagent jusqu'au cerveau.",
+      "why": "La découverte montre une autre voie que celle des vertébrés pour construire un grand cerveau.",
+      "category": "science",
+      "region": "ameriques",
+      "importance": "standard",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le cerveau des céphalopodes grossit de plus de 200 fois en quelques mois après l'éclosion.",
+          "source_id": "hopkins"
+        },
+        {
+          "kind": "fact",
+          "text": "Les neurones naissent dans l'organe de la chambre antérieure et migrent en deux flux vers la région supra-œsophagienne et le lobe optique.",
+          "source_id": "hopkins"
+        },
+        {
+          "kind": "statement",
+          "text": "« La voie empruntée par les vertébrés vers un grand cerveau n'est pas la seule », selon Loyal Goff, auteur principal de l'étude.",
+          "source_id": "hopkins"
+        },
+        {
+          "kind": "fact",
+          "text": "L'étude porte sur le calmar colibri à queue courte, dont les neurones sont produits dans des « fontaines neurales ».",
+          "source_id": "sciam"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "hopkins",
+          "outlet": "Johns Hopkins Medicine",
+          "language": "en",
+          "url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/12/scientists-discover-a-new-organ-that-supports-rapid-brain-growth-in-squid",
+          "published_at": "2026-12-03"
+        },
+        {
+          "outlet_id": "sciam",
+          "outlet": "Scientific American",
+          "language": "en",
+          "url": "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/",
+          "published_at": "2026-12-03T14:00:00-05:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:45:00+01:00"
+    },
+    {
       "id": "anthropic-retarde-entrainement-modele",
       "title": "Anthropic repousse à janvier l'entraînement de son prochain modèle d'IA",
       "summary": "Le patron d'Anthropic, Dario Amodei, a annoncé le 30 novembre un report d'environ six semaines du pré-entraînement du prochain modèle Claude, de novembre à janvier, pour renforcer la sécurité des poids du modèle et l'« alignement ». L'entreprise instaure aussi un délai expérimental de 14 jours avant d'utiliser un nouveau modèle pour la recherche visant à améliorer les modèles suivants. Selon lui, le report n'est pas lié à un incident précis.",
@@ -2075,6 +2544,94 @@
       "image": null,
       "verification": "cross_checked",
       "written_at": "2026-12-01T23:50:00+01:00"
+    },
+    {
+      "id": "nsa-alerte-cryptographie-chute-bitcoin",
+      "title": "Alerte de la NSA sur la cryptographie face à l'IA : le bitcoin passe sous 42 000 dollars",
+      "summary": "Le 2 décembre, la NSA, l'agence américaine de cybersécurité CISA et le bureau du directeur national de la cybersécurité ont appelé à accélérer le passage à la cryptographie post-quantique, en indiquant que des modèles d'IA avancés avaient découvert des failles touchant « certaines » méthodes de chiffrement, sans menace « immédiate et généralisée ». Les cryptomonnaies ont chuté : selon CNBC, le bitcoin perdait 12 % le 3 décembre ; selon CoinDesk, il est tombé vers 41 700 dollars le 4 au soir, sur fond de ventes forcées et de recul des valeurs technologiques.",
+      "summary_simple": "Une agence de sécurité américaine a prévenu que l'intelligence artificielle pourrait affaiblir certains codes secrets qui protègent Internet. Le bitcoin repose sur ce type de codes. Son prix a fortement baissé cette semaine.",
+      "why": "La sécurité du chiffrement protège les banques, les messageries et les cryptomonnaies ; l'alerte relance le chantier de la cryptographie post-quantique.",
+      "category": "tech",
+      "region": "international",
+      "importance": "important",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Selon la NSA, la CISA et l'ONCD, des entreprises d'IA ont révélé des découvertes qui « touchent la sécurité de certaines cryptographies en usage », sans menace « immédiate et généralisée ».",
+          "source_id": "cnbc"
+        },
+        {
+          "kind": "fact",
+          "text": "Le bitcoin a reculé de 12 % à 52 124 dollars le 3 décembre, après un plus bas à 50 910 dollars, son niveau le plus faible depuis août 2024 selon Coin Metrics.",
+          "source_id": "cnbc"
+        },
+        {
+          "kind": "fact",
+          "text": "Plus de 2 milliards de dollars de positions sur les cryptomonnaies ont été liquidées en 24 heures, selon les données CoinGlass citées par The Block.",
+          "source_id": "theblock"
+        },
+        {
+          "kind": "fact",
+          "text": "Le 4 décembre au soir, le bitcoin est tombé vers 41 700 dollars avant de remonter vers 44 600 dollars, en baisse d'environ 16,5 % sur 24 heures.",
+          "source_id": "coindesk"
+        }
+      ],
+      "opposing_views": {
+        "sides": [
+          {
+            "label": "Inquiétude sur le chiffrement",
+            "arguments": [
+              {
+                "attribution": "James Butterfill, CoinShares, cité par CNBC",
+                "text": "Les ventes sont en grande partie liées aux craintes sur la sécurité cryptographique après l'appel de la NSA à accélérer les mises à niveau post-quantiques.",
+                "source_id": "cnbc"
+              }
+            ]
+          },
+          {
+            "label": "Pas de menace immédiate",
+            "arguments": [
+              {
+                "attribution": "Analystes de Bernstein, cités par The Block",
+                "text": "Les signatures du bitcoin pourraient être cassées par un ordinateur quantique assez puissant, mais une telle machine n'existe pas aujourd'hui.",
+                "source_id": "theblock"
+              }
+            ]
+          }
+        ]
+      },
+      "covering_sources": [
+        {
+          "outlet_id": "cnbc",
+          "outlet": "CNBC",
+          "language": "en",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+          "published_at": "2026-12-03T10:19:36Z"
+        },
+        {
+          "outlet_id": "theblock",
+          "outlet": "The Block",
+          "language": "en",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+          "published_at": "2026-12-03"
+        },
+        {
+          "outlet_id": "coindesk",
+          "outlet": "CoinDesk",
+          "language": "en",
+          "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "ap",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/bitcoin-cryptocurrencies-cryptography-anthropic-nsa-openai-1e6abba3256a98cad39f81ef2f42677d"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:45:00+01:00"
     },
     {
       "id": "openai-contre-attaque-apple",
@@ -2465,143 +3022,75 @@
     "disclaimer": "information, pas un conseil financier",
     "recap": {
       "period": {
-        "start": "2026-11-23",
-        "end": "2026-11-27"
+        "start": "2026-11-30",
+        "end": "2026-12-04"
       },
-      "title": "Semaine du 23 au 27 novembre : rebond des actions, le Brent et l’or en hausse",
-      "summary": "Entre les clôtures du 20 et du 27 novembre, le S&P 500 a gagné +5,60 % et le Nasdaq +6,68 %, selon les cours publiés par Yahoo Finance ; Reuters attribue ce rebond aux valeurs liées à l'intelligence artificielle. En Europe, l'Euro Stoxx 50 a progressé de +2,48 %. L'once d'or a pris +3,53 % et le Brent +3,10 %, dans un contexte de tensions persistantes dans le détroit d'Ormuz. L'euro a reculé de 0,30 % face au dollar selon les taux de référence de la BCE. Selon CNBC, novembre se termine malgré tout en baisse pour les trois grands indices américains.",
+      "title": "Semaine du 30 novembre au 4 décembre : l’Europe monte, Wall Street et le bitcoin reculent",
+      "summary": "Entre les clôtures du 27 novembre et du 4 décembre, selon les cours publiés par Yahoo Finance, le S&P 500 a varié de −0,01 % et le Nasdaq de +0,24 %, malgré un repli de 2,4 % du Nasdaq vendredi, entraîné par les valeurs des semi-conducteurs selon CoinDesk. L'Europe a mieux résisté : DAX +1,87 %, CAC 40 +2,35 %, FTSE 100 +2,59 %. L'or a pris +3,95 % ; le Brent, passé sur le contrat de février, varie de +0,87 % à échéance comparable. Le bitcoin a perdu 26,20 % en sept jours selon CoinGecko, après l'alerte de la NSA sur la cryptographie. L'euro a reculé de 1,42 % face au dollar (taux de référence BCE).",
       "highlights": [
         {
           "instrument_id": "sp500",
           "label": "S&P 500",
-          "change_pct": 5.6,
-          "note": "Rebond sur la semaine ; le mois de novembre reste en recul de 3,1 % selon CNBC."
+          "change_pct": -0.01,
+          "note": "Proche de l’équilibre sur la semaine malgré la chute du vendredi."
         },
         {
           "instrument_id": "nasdaq",
           "label": "Nasdaq",
-          "change_pct": 6.68,
-          "note": "Rebond porté par les valeurs technologiques, selon Reuters ; novembre en baisse de 3,8 % selon CNBC."
+          "change_pct": 0.24,
+          "note": "Repli de 2,4 % le 4 décembre, mené par les semi-conducteurs, selon CoinDesk."
         },
         {
-          "instrument_id": "eurostoxx50",
-          "label": "Euro Stoxx 50",
-          "change_pct": 2.48,
-          "note": "Hausse plus modérée qu’à Wall Street sur la semaine."
+          "instrument_id": "dax",
+          "label": "DAX",
+          "change_pct": 1.87,
+          "note": "Clôture du 4 décembre, la plus haute de la semaine."
+        },
+        {
+          "instrument_id": "nikkei",
+          "label": "Nikkei 225",
+          "change_pct": 2.1,
+          "note": "Clôture de Tokyo du 4 décembre, en baisse de plus de 2,5 % sur la séance."
         },
         {
           "instrument_id": "gold",
           "label": "Or",
-          "change_pct": 3.53,
-          "note": "Contrat à terme sur l’once, en dollars, clôture du 27 novembre."
+          "change_pct": 3.95,
+          "note": "Contrat à terme sur l’once, en dollars, clôture du 4 décembre."
         },
         {
           "instrument_id": "brent",
           "label": "Pétrole Brent",
-          "change_pct": 3.1,
-          "note": "Contrat à terme, sur fond de trafic réduit dans le détroit d’Ormuz."
+          "change_pct": 0.87,
+          "note": "Contrat de février 2027, du 27 novembre au 4 décembre ; le contrat de janvier a expiré le 30 novembre."
+        },
+        {
+          "instrument_id": "btc",
+          "label": "Bitcoin",
+          "change_pct": -26.2,
+          "note": "Sur sept jours au 5 décembre, 07 h 43 (heure de Bruxelles), en euros, selon CoinGecko."
         },
         {
           "instrument_id": "eur-usd",
           "label": "EUR/USD",
-          "change_pct": -0.3,
-          "note": "Taux de référence de la BCE, du 20 au 27 novembre."
+          "change_pct": -1.42,
+          "note": "Taux de référence de la BCE, du 27 novembre au 4 décembre."
         }
       ]
     },
     "quotes": [
-      {
-        "id": "eurostoxx50",
-        "kind": "index",
-        "symbol": "^SX5E",
-        "name": "Euro Stoxx 50",
-        "currency": "EUR",
-        "price": 6092.0898,
-        "change_24h": 0.05,
-        "change_7d": 0.29,
-        "change_1y": 7.48,
-        "change_unit": "percent",
-        "sparkline": [
-          6413.1699,
-          6311.5601,
-          6268.9702,
-          6325.1299,
-          6260.3799,
-          6236.5,
-          6266.5,
-          6322.8999,
-          6236.2002,
-          6318.2002,
-          6324.7202,
-          6299.8198,
-          6272.5,
-          6302.8198,
-          6301.2798,
-          6320.2598,
-          6269.02,
-          6175.4502,
-          6238.5,
-          6242.1401,
-          6272.23,
-          6180.29,
-          6126.73,
-          6173.3701,
-          6201.21,
-          6167.0098,
-          6190.3701,
-          6168.2598,
-          6204.23,
-          6144.8101,
-          6121.6602,
-          6207.52,
-          6087.0098,
-          6068.2202,
-          6116.23,
-          6164.6899,
-          6167.8101,
-          6207.0698,
-          6131.3101,
-          6176.0601,
-          6144.5601,
-          6265.71,
-          6231.54,
-          6170.4902,
-          6290.4502,
-          6327.8701,
-          6393.3901,
-          6398.98,
-          6386.8599,
-          6348.3501,
-          6212.1099,
-          6154.3901,
-          6113.8599,
-          5941.9502,
-          6074.4702,
-          6003.7598,
-          5894.46,
-          6014.7402,
-          6089.2002,
-          6092.0898
-        ],
-        "as_of": "2026-11-30T22:00:00+00:00",
-        "source": "Yahoo Finance, clôture du 30 novembre 2026"
-      },
       {
         "id": "cac40",
         "kind": "index",
         "symbol": "^CAC",
         "name": "CAC 40",
         "currency": "EUR",
-        "price": 8150.1099,
-        "change_24h": -0.07,
-        "change_7d": 1.31,
-        "change_1y": 0.34,
+        "price": 8347.4004,
+        "change_24h": -0.22,
+        "change_7d": 2.35,
+        "change_1y": 2.77,
         "change_unit": "percent",
         "sparkline": [
-          8317.9805,
-          8156.6699,
-          8116.7598,
-          8179.77,
           8117.7798,
           8090.2798,
           8140.5898,
@@ -2657,10 +3146,14 @@
           7980.5698,
           8108.7402,
           8156.0898,
-          8150.1099
+          8150.1099,
+          8217.6904,
+          8359.0898,
+          8365.5898,
+          8347.4004
         ],
-        "as_of": "2026-11-30T22:00:00+00:00",
-        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 4 décembre 2026"
       },
       {
         "id": "dax",
@@ -2668,16 +3161,12 @@
         "symbol": "^DAX",
         "name": "DAX",
         "currency": "EUR",
-        "price": 25373.6797,
-        "change_24h": -0.27,
-        "change_7d": 0.14,
-        "change_1y": 6.45,
+        "price": 25917.0508,
+        "change_24h": 0.4,
+        "change_7d": 1.87,
+        "change_1y": 8.52,
         "change_unit": "percent",
         "sparkline": [
-          26007.6309,
-          25576.4492,
-          25361.1504,
-          25568.5605,
           25440.8105,
           25402.2793,
           25537.75,
@@ -2733,10 +3222,90 @@
           24702.1309,
           25215.5195,
           25441.2402,
-          25373.6797
+          25373.6797,
+          25558.8008,
+          25801.2402,
+          25812.6797,
+          25917.0508
         ],
-        "as_of": "2026-11-30T22:00:00+00:00",
-        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 4 décembre 2026"
+      },
+      {
+        "id": "ftse",
+        "kind": "index",
+        "symbol": "^FTSE",
+        "name": "FTSE 100",
+        "currency": "GBP",
+        "price": 10976.2998,
+        "change_24h": 0.46,
+        "change_7d": 2.59,
+        "change_1y": 13.03,
+        "change_unit": "percent",
+        "sparkline": [
+          10697.5996,
+          10658.0996,
+          10688.5,
+          10816.0996,
+          10659.0996,
+          10739.0,
+          10708.2998,
+          10705.2998,
+          10680.0,
+          10695.2998,
+          10684.9004,
+          10636.7002,
+          10606.0,
+          10428.2998,
+          10462.0,
+          10497.9004,
+          10541.7002,
+          10458.5,
+          10441.5996,
+          10552.0996,
+          10656.2998,
+          10650.2998,
+          10724.9004,
+          10840.4004,
+          10881.9004,
+          10764.7002,
+          10733.0,
+          10752.9004,
+          10725.0,
+          10690.4004,
+          10767.2998,
+          10686.5,
+          10694.5,
+          10722.0996,
+          10729.7998,
+          10761.2998,
+          10638.4004,
+          10829.2002,
+          10782.7002,
+          10673.9004,
+          10782.9004,
+          10751.5996,
+          10835.5,
+          10863.0996,
+          10902.5996,
+          10881.5996,
+          10689.9004,
+          10551.2002,
+          10452.7002,
+          10346.2998,
+          10480.7998,
+          10467.0996,
+          10426.9004,
+          10609.2998,
+          10698.7998,
+          10695.2002,
+          10785.4004,
+          10924.0996,
+          10926.5,
+          10976.2998
+        ],
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 4 décembre 2026"
       },
       {
         "id": "sp500",
@@ -2744,16 +3313,12 @@
         "symbol": "^SPX",
         "name": "S&P 500",
         "currency": "USD",
-        "price": 7344.73,
-        "change_24h": 0.65,
-        "change_7d": 1.49,
-        "change_1y": 7.24,
+        "price": 7297.0698,
+        "change_24h": -1.47,
+        "change_7d": -0.01,
+        "change_1y": 6.42,
         "change_unit": "percent",
         "sparkline": [
-          7718.6001,
-          7673.52,
-          7636.3599,
-          7591.7002,
           7656.98,
           7619.98,
           7585.73,
@@ -2809,10 +3374,90 @@
           7201.0898,
           7182.7798,
           7297.4902,
-          7344.73
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698
         ],
-        "as_of": "2026-11-30T22:00:00+00:00",
-        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 4 décembre 2026"
+      },
+      {
+        "id": "dow",
+        "kind": "index",
+        "symbol": "^DJI",
+        "name": "Dow Jones",
+        "currency": "USD",
+        "price": 50760.7891,
+        "change_24h": -0.77,
+        "change_7d": -0.03,
+        "change_1y": 6.08,
+        "change_unit": "percent",
+        "sparkline": [
+          52573.2891,
+          52421.1992,
+          52093.1094,
+          51461.8984,
+          51778.0391,
+          51682.6406,
+          52048.8281,
+          51863.6914,
+          51511.5898,
+          51349.9805,
+          51828.6211,
+          51481.5117,
+          51349.9219,
+          50906.0508,
+          50926.5586,
+          51176.9609,
+          51267.8984,
+          51521.2812,
+          51179.8711,
+          51231.6406,
+          51654.9492,
+          51850.5508,
+          51670.1016,
+          51621.4805,
+          52177.6914,
+          52002.4102,
+          51966.0312,
+          52495.8789,
+          52856.0898,
+          52867.9805,
+          52215.1602,
+          52361.5781,
+          52377.5703,
+          52475.1016,
+          52342.5586,
+          51770.3086,
+          51983.9805,
+          51786.7188,
+          53356.1211,
+          51523.0586,
+          51285.7305,
+          52389.75,
+          52231.8906,
+          52486.4883,
+          52297.0898,
+          52347.5508,
+          51608.1719,
+          50759.4219,
+          50198.1719,
+          49097.0586,
+          48147.3281,
+          49595.3086,
+          50018.6992,
+          50182.9492,
+          50774.9414,
+          50823.7305,
+          50935.3281,
+          51257.3203,
+          51156.8711,
+          50760.7891
+        ],
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 4 décembre 2026"
       },
       {
         "id": "nasdaq",
@@ -2820,16 +3465,12 @@
         "symbol": "^NDQ",
         "name": "Nasdaq",
         "currency": "USD",
-        "price": 24479.2109,
-        "change_24h": 1.45,
-        "change_7d": 1.62,
-        "change_1y": 4.77,
+        "price": 24186.7793,
+        "change_24h": -2.37,
+        "change_7d": 0.24,
+        "change_1y": 2.9,
         "change_unit": "percent",
         "sparkline": [
-          26506.9902,
-          26421.4102,
-          26253.3398,
-          26081.7207,
           26333.0391,
           26186.4102,
           25981.5703,
@@ -2885,10 +3526,90 @@
           23733.5391,
           23585.8008,
           24129.5,
-          24479.2109
+          24479.2109,
+          24800.0508,
+          24689.0098,
+          24773.0195,
+          24186.7793
         ],
-        "as_of": "2026-11-30T22:00:00+00:00",
-        "source": "Yahoo Finance, clôture du 30 novembre 2026"
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance, clôture du 4 décembre 2026"
+      },
+      {
+        "id": "nikkei",
+        "kind": "index",
+        "symbol": "^N225",
+        "name": "Nikkei 225",
+        "currency": "JPY",
+        "price": 59944.7305,
+        "change_24h": -2.7,
+        "change_7d": 2.1,
+        "change_1y": 17.47,
+        "change_unit": "percent",
+        "sparkline": [
+          65020.9414,
+          66399.8438,
+          65269.3281,
+          65142.7812,
+          65270.9492,
+          64011.3398,
+          63492.9883,
+          63484.1016,
+          63923.0,
+          64136.25,
+          65018.9492,
+          65513.9883,
+          66364.2031,
+          65877.6172,
+          65481.2695,
+          66753.7188,
+          68956.7188,
+          68309.4609,
+          69946.8594,
+          70683.9766,
+          70035.7109,
+          69042.1094,
+          69030.9219,
+          67777.5234,
+          67744.2891,
+          64425.9492,
+          65324.2891,
+          64916.6992,
+          64075.4219,
+          64621.2383,
+          62907.8398,
+          62693.1602,
+          62189.6484,
+          63268.3711,
+          63954.1914,
+          64659.4688,
+          63290.1094,
+          63081.8594,
+          62188.6289,
+          61077.8984,
+          57434.7695,
+          58775.5,
+          60459.5781,
+          61248.5898,
+          60819.3594,
+          61142.3516,
+          59662.0195,
+          58860.4297,
+          59024.2812,
+          59444.2109,
+          56436.6484,
+          58644.6289,
+          57011.6211,
+          57499.1602,
+          58711.1094,
+          60070.75,
+          60355.8516,
+          60632.7305,
+          61609.8984,
+          59944.7305
+        ],
+        "as_of": "2026-12-04T06:00:00+00:00",
+        "source": "Yahoo Finance, clôture de Tokyo du 4 décembre 2026"
       },
       {
         "id": "gold",
@@ -2896,16 +3617,12 @@
         "symbol": "XAUUSD",
         "name": "Or",
         "currency": "USD",
-        "price": 3665.8,
-        "change_24h": 0.72,
-        "change_7d": 0.39,
-        "change_1y": -13.85,
+        "price": 3783.3,
+        "change_24h": 0.33,
+        "change_7d": 3.95,
+        "change_1y": -10.83,
         "change_unit": "percent",
         "sparkline": [
-          4476.6001,
-          4439.0,
-          4460.7002,
-          4407.2998,
           4408.8999,
           4351.8999,
           4332.7998,
@@ -2961,10 +3678,14 @@
           3561.8999,
           3535.8,
           3639.6001,
-          3665.8
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3
         ],
-        "as_of": "2026-11-30T22:00:00+00:00",
-        "source": "Yahoo Finance (contrat à terme GC=F), clôture du 30 novembre 2026"
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance (contrat à terme GC=F), clôture du 4 décembre 2026"
       },
       {
         "id": "brent",
@@ -2972,16 +3693,12 @@
         "symbol": "BRN",
         "name": "Pétrole Brent",
         "currency": "USD",
-        "price": 95.66,
-        "change_24h": 0.23,
-        "change_7d": 7.04,
-        "change_1y": 51.36,
+        "price": 91.63,
+        "change_24h": -1.41,
+        "change_7d": 0.87,
+        "change_1y": 44.85,
         "change_unit": "percent",
         "sparkline": [
-          96.28,
-          97.92,
-          101.21,
-          107.63,
           104.61,
           105.68,
           108.75,
@@ -3037,10 +3754,14 @@
           91.4,
           94.61,
           95.44,
-          95.66
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63
         ],
-        "as_of": "2026-11-30T22:00:00+00:00",
-        "source": "Yahoo Finance (contrat à terme BZ=F), clôture du 30 novembre 2026"
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance (BZ=F, contrat de février 2027 après l’échéance du 30 novembre), clôture du 4 décembre 2026"
       },
       {
         "id": "gas",
@@ -3048,16 +3769,12 @@
         "symbol": "NG",
         "name": "Gaz naturel",
         "currency": "USD",
-        "price": 3.383,
-        "change_24h": -3.09,
-        "change_7d": 6.25,
-        "change_1y": -30.25,
+        "price": 3.584,
+        "change_24h": -2.05,
+        "change_7d": 2.66,
+        "change_1y": -29.21,
         "change_unit": "percent",
         "sparkline": [
-          2.975,
-          2.916,
-          2.822,
-          2.834,
           2.831,
           2.896,
           2.919,
@@ -3113,10 +3830,14 @@
           3.323,
           3.269,
           3.491,
-          3.383
+          3.383,
+          3.485,
+          3.552,
+          3.659,
+          3.584
         ],
-        "as_of": "2026-11-30T22:00:00+00:00",
-        "source": "Yahoo Finance (contrat à terme NG=F), clôture du 30 novembre 2026"
+        "as_of": "2026-12-04T22:00:00+00:00",
+        "source": "Yahoo Finance (contrat à terme NG=F), clôture du 4 décembre 2026"
       },
       {
         "id": "eur-usd",
@@ -3124,16 +3845,12 @@
         "symbol": "EURUSD",
         "name": "EUR/USD",
         "currency": "USD",
-        "price": 1.0894,
-        "change_24h": -0.57,
-        "change_7d": -0.41,
-        "change_1y": -5.81,
+        "price": 1.0801,
+        "change_24h": -0.24,
+        "change_7d": -1.42,
+        "change_1y": -7.41,
         "change_unit": "percent",
         "sparkline": [
-          1.1614,
-          1.1652,
-          1.1616,
-          1.1592,
           1.1551,
           1.1539,
           1.1537,
@@ -3189,10 +3906,14 @@
           1.0935,
           1.0975,
           1.0957,
-          1.0894
+          1.0894,
+          1.0907,
+          1.0856,
+          1.0827,
+          1.0801
         ],
-        "as_of": "2026-11-30T15:00:00+01:00",
-        "source": "Frankfurter (taux de référence BCE), 30 novembre 2026"
+        "as_of": "2026-12-04T15:00:00+01:00",
+        "source": "Frankfurter (taux de référence BCE), 4 décembre 2026"
       },
       {
         "id": "btc",
@@ -3200,106 +3921,12 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "currency": "EUR",
-        "price": 55494,
-        "change_24h": 1.99,
-        "change_7d": 0.25,
-        "change_1y": -29.72,
+        "price": 41187,
+        "change_24h": -15.07,
+        "change_7d": -26.2,
+        "change_1y": -51.99,
         "change_unit": "percent",
         "sparkline": [
-          60368.11,
-          60199.88,
-          59915.74,
-          59702.16,
-          60374.44,
-          60390.43,
-          59952.6,
-          60355.14,
-          59685.28,
-          59375.76,
-          60042.96,
-          59827.16,
-          59619.08,
-          59689.32,
-          59833.83,
-          59898.14,
-          59758.92,
-          59588.23,
-          59216.48,
-          59165.86,
-          59331.93,
-          59137.65,
-          59083.66,
-          59164.33,
-          58679.19,
-          59350.53,
-          58985.9,
-          58816.96,
-          58591.1,
-          58683.06,
-          58012.72,
-          58131.22,
-          58302.09,
-          58512.26,
-          59547.64,
-          59708.75,
-          59840.72,
-          60216.33,
-          60189.22,
-          60047.36,
-          60374.15,
-          60447.39,
-          60792.11,
-          60653.13,
-          60708.56,
-          60899.93,
-          60743.82,
-          60485.65,
-          60468.22,
-          60842.0,
-          60866.56,
-          60459.52,
-          60645.73,
-          60776.23,
-          60809.62,
-          60692.58,
-          60562.8,
-          60467.88,
-          60462.75,
-          60422.25,
-          60662.34,
-          60702.33,
-          60766.52,
-          60478.23,
-          60510.4,
-          60623.73,
-          60657.35,
-          61264.23,
-          61355.38,
-          61351.33,
-          61701.34,
-          61638.88,
-          61616.53,
-          61670.02,
-          61577.4,
-          61598.09,
-          61597.09,
-          61566.29,
-          61432.37,
-          59185.98,
-          60099.29,
-          59942.23,
-          59824.69,
-          59858.3,
-          59860.95,
-          59762.87,
-          59754.15,
-          59705.96,
-          59871.67,
-          59849.02,
-          60140.37,
-          59916.93,
-          59974.73,
-          59943.51,
           59686.33,
           59700.66,
           59811.67,
@@ -3373,10 +4000,104 @@
           60499.76,
           60485.93,
           60391.01,
-          60507.38
+          60507.38,
+          60628.43,
+          60842.41,
+          60922.76,
+          61242.97,
+          61181.92,
+          61160.9,
+          60591.26,
+          61042.45,
+          60988.69,
+          60688.77,
+          60470.89,
+          60723.5,
+          60612.29,
+          60424.06,
+          60333.73,
+          59805.34,
+          59632.82,
+          59808.59,
+          59641.08,
+          59721.5,
+          59810.76,
+          60093.5,
+          59857.26,
+          59831.3,
+          60139.33,
+          60014.32,
+          59645.55,
+          59565.87,
+          59968.45,
+          59951.85,
+          59782.08,
+          59564.49,
+          59655.22,
+          59691.01,
+          59493.47,
+          59358.67,
+          59745.44,
+          59591.5,
+          59109.72,
+          59125.43,
+          58890.49,
+          59198.91,
+          59465.94,
+          59250.75,
+          59309.49,
+          58639.84,
+          56813.63,
+          56958.56,
+          56088.33,
+          55851.65,
+          52859.38,
+          52826.52,
+          52440.56,
+          51288.58,
+          52451.14,
+          52766.18,
+          54528.03,
+          54032.68,
+          52790.91,
+          51801.85,
+          51338.81,
+          52509.03,
+          53677.15,
+          53662.05,
+          52885.58,
+          52809.69,
+          52518.14,
+          51952.77,
+          51990.4,
+          51605.69,
+          51471.88,
+          51380.26,
+          50508.09,
+          51114.8,
+          50444.82,
+          51187.21,
+          51064.24,
+          51928.99,
+          51907.74,
+          51469.48,
+          51108.35,
+          50687.32,
+          50140.37,
+          48966.91,
+          48710.97,
+          48711.4,
+          48011.27,
+          45979.27,
+          45365.09,
+          44029.01,
+          43303.29,
+          43945.46,
+          44089.95,
+          44511.13
         ],
-        "as_of": "2026-12-01T08:26:50+00:00",
-        "source": "CoinGecko, 1er décembre 2026 à 09 h 26 (heure de Bruxelles)"
+        "as_of": "2026-12-05T06:43:54+00:00",
+        "source": "CoinGecko, 5 décembre 2026 à 07 h 43 (heure de Bruxelles)"
       },
       {
         "id": "eth",
@@ -3384,106 +4105,12 @@
         "symbol": "ETH",
         "name": "Ether",
         "currency": "EUR",
-        "price": 1554.11,
-        "change_24h": 2.38,
-        "change_7d": 0.04,
-        "change_1y": -39.81,
+        "price": 1295.99,
+        "change_24h": -10.79,
+        "change_7d": -15.9,
+        "change_1y": -55.92,
         "change_unit": "percent",
         "sparkline": [
-          1696.29,
-          1691.29,
-          1681.68,
-          1681.96,
-          1701.41,
-          1701.37,
-          1688.44,
-          1691.49,
-          1676.68,
-          1667.05,
-          1683.81,
-          1677.61,
-          1672.0,
-          1673.67,
-          1678.63,
-          1682.95,
-          1677.95,
-          1671.32,
-          1656.76,
-          1654.12,
-          1661.89,
-          1658.14,
-          1655.33,
-          1658.12,
-          1639.14,
-          1651.34,
-          1642.21,
-          1645.77,
-          1637.43,
-          1646.19,
-          1630.07,
-          1643.49,
-          1647.13,
-          1643.1,
-          1677.63,
-          1680.01,
-          1683.15,
-          1688.24,
-          1684.71,
-          1685.01,
-          1690.52,
-          1694.94,
-          1700.03,
-          1696.49,
-          1696.04,
-          1700.26,
-          1693.0,
-          1685.55,
-          1688.27,
-          1699.18,
-          1701.96,
-          1693.14,
-          1698.59,
-          1704.72,
-          1702.4,
-          1696.63,
-          1690.96,
-          1690.37,
-          1692.49,
-          1698.59,
-          1702.92,
-          1702.77,
-          1703.64,
-          1691.55,
-          1687.92,
-          1698.97,
-          1699.64,
-          1720.35,
-          1726.63,
-          1730.24,
-          1739.54,
-          1732.73,
-          1733.36,
-          1729.67,
-          1727.22,
-          1728.16,
-          1722.18,
-          1722.98,
-          1723.95,
-          1653.85,
-          1671.93,
-          1669.49,
-          1669.48,
-          1669.89,
-          1669.62,
-          1666.49,
-          1662.58,
-          1655.63,
-          1661.11,
-          1660.38,
-          1668.4,
-          1663.11,
-          1664.46,
-          1661.65,
           1654.89,
           1656.15,
           1657.88,
@@ -3557,10 +4184,104 @@
           1704.2,
           1698.57,
           1696.5,
-          1696.02
+          1696.02,
+          1701.74,
+          1701.0,
+          1702.15,
+          1709.84,
+          1708.46,
+          1715.43,
+          1701.96,
+          1707.29,
+          1698.38,
+          1685.77,
+          1680.68,
+          1688.77,
+          1688.03,
+          1684.18,
+          1679.0,
+          1661.55,
+          1661.87,
+          1664.32,
+          1659.31,
+          1661.45,
+          1663.72,
+          1672.41,
+          1668.61,
+          1666.86,
+          1675.86,
+          1677.72,
+          1666.54,
+          1663.78,
+          1679.92,
+          1682.08,
+          1677.61,
+          1668.85,
+          1666.55,
+          1671.17,
+          1666.58,
+          1663.34,
+          1676.21,
+          1671.96,
+          1656.67,
+          1655.63,
+          1645.41,
+          1656.68,
+          1665.94,
+          1658.23,
+          1661.69,
+          1645.92,
+          1583.34,
+          1594.66,
+          1575.19,
+          1567.72,
+          1525.99,
+          1519.4,
+          1519.7,
+          1506.5,
+          1546.8,
+          1569.04,
+          1608.01,
+          1614.3,
+          1598.4,
+          1577.11,
+          1568.84,
+          1614.22,
+          1635.44,
+          1631.36,
+          1614.5,
+          1609.49,
+          1600.98,
+          1588.72,
+          1587.9,
+          1573.11,
+          1546.4,
+          1551.58,
+          1544.25,
+          1548.74,
+          1545.12,
+          1567.2,
+          1565.35,
+          1579.04,
+          1580.84,
+          1566.4,
+          1557.19,
+          1555.49,
+          1551.5,
+          1539.78,
+          1546.59,
+          1535.21,
+          1500.37,
+          1406.26,
+          1412.19,
+          1394.79,
+          1363.04,
+          1384.82,
+          1388.24,
+          1400.16
         ],
-        "as_of": "2026-12-01T08:26:50+00:00",
-        "source": "CoinGecko, 1er décembre 2026 à 09 h 26 (heure de Bruxelles)"
+        "as_of": "2026-12-05T06:43:54+00:00",
+        "source": "CoinGecko, 5 décembre 2026 à 07 h 43 (heure de Bruxelles)"
       },
       {
         "id": "ecb-deposit",
@@ -3635,7 +4356,7 @@
           2.5,
           2.5
         ],
-        "as_of": "2026-11-30T12:00:00+01:00",
+        "as_of": "2026-12-04T12:00:00+01:00",
         "source": "BCE, portail de données (FM.D.U2.EUR.4F.KR.DFR.LEV)"
       },
       {
@@ -3711,7 +4432,7 @@
           2.65,
           2.65
         ],
-        "as_of": "2026-11-30T12:00:00+01:00",
+        "as_of": "2026-12-04T12:00:00+01:00",
         "source": "BCE, portail de données (FM.B.U2.EUR.4F.KR.MRR_FR.LEV)"
       }
     ]
@@ -3741,6 +4462,20 @@
         {
           "label": "Splash247",
           "url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/"
+        }
+      ]
+    },
+    {
+      "id": "ag-israel-mandat-eisenkot",
+      "date": "2026-12-06",
+      "kind": "meeting",
+      "title": "Israël : fin du mandat de Gadi Eisenkot pour former un gouvernement",
+      "summary": "Gadi Eisenkot doit annoncer au président Isaac Herzog qu'il a formé une coalition ou demander une prolongation de 14 jours au plus.",
+      "related_id": "israel-netanyahou-offre-unite-eisenkot",
+      "sources": [
+        {
+          "label": "i24NEWS, 4 décembre 2026",
+          "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-aims-to-form-government-next-week-as-netanyahu-offers-state-inquiry-into-october-7"
         }
       ]
     },
@@ -3846,6 +4581,19 @@
     }
   ],
   "indicators": [
+    {
+      "id": "ocde-croissance-mondiale-2026",
+      "label": "OCDE : prévision de croissance mondiale 2026",
+      "value": 3.2,
+      "unit": "%",
+      "previous": 2.9,
+      "previous_label": "prévision intermédiaire de septembre 2026",
+      "change": 0.3,
+      "sense": "up_is_better",
+      "released_on": "2026-12-04",
+      "source": "OCDE, Perspectives économiques (décembre 2026)",
+      "source_url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en.html"
+    },
     {
       "id": "chine-pmi-manufacturier",
       "label": "Chine : PMI manufacturier officiel (novembre)",
@@ -4215,9 +4963,9 @@
     }
   ],
   "funfact": {
-    "title": "Une visite d’État attendue depuis 1982",
-    "text": "Avant Kim Jong Un, le dernier dirigeant nord-coréen à effectuer une visite d'État en Chine était son grand-père, Kim Il Sung, en 1982. Kim Jong Un et Xi Jinping s'étaient pourtant déjà rencontrés sept fois depuis 2018.",
-    "source": "NBC News",
-    "source_url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+    "title": "Un cerveau qui grossit 200 fois",
+    "text": "Le cerveau des calmars et des autres céphalopodes grossit de plus de 200 fois en quelques mois après l'éclosion. Selon une étude parue le 3 décembre dans Science, ses neurones naissent hors du cerveau, dans des « fontaines neurales ».",
+    "source": "Johns Hopkins Medicine",
+    "source_url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/12/scientists-discover-a-new-organ-that-supports-rapid-brain-growth-in-squid"
   }
 }
