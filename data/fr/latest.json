@@ -3,15 +3,15 @@
   "scope": "country",
   "cadence": "daily",
   "country": "fr",
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T21:56:27+01:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:23:09+01:00",
   "sample": false,
   "language": "fr",
-  "title": "France — édition du mardi 1 décembre 2026",
+  "title": "France — édition hebdomadaire du samedi 5 décembre 2026",
   "title_i18n": {
-    "en": "France — edition of Tuesday 1 December 2026"
+    "en": "France — weekly edition of Saturday 5 December 2026"
   },
-  "sources_note": "Édition France du 1er décembre 2026, mise à jour en soirée (heure de Bruxelles). Les pages qui ont répondu 403 au contrôle curl (Europe 1, Challenges, Investing.com, Légifrance, Les Echos, info.gouv.fr) ne sont pas citées. published_at n'est indiqué que lorsqu'une date figure sur la page : date seule si le fuseau n'est pas donné. latest.json est le même document complet, schéma 2.",
+  "sources_note": "Édition hebdomadaire France du samedi 5 décembre 2026 (heure de Bruxelles), couvrant la semaine du 30 novembre au 5 décembre. Les sujets encore d'actualité de l'édition du 1er décembre sont repris sans changement ; les sujets ajoutés portent leur heure de rédaction (written_at). Les pages qui ont répondu 403 ou 402 au contrôle curl (notamment Libération, Le Parisien, Le Monde, articles RFI, Légifrance) ne sont pas citées. published_at n'est indiqué que lorsqu'une date figure sur la page : date seule si le fuseau n'est pas donné. latest.json est le même document complet, schéma 2.",
   "sources": [
     {
       "id": "franceinfo",
@@ -210,6 +210,24 @@
       "outlet": "prix-carburant.eu",
       "language": "fr",
       "url": "https://prix-carburant.eu/"
+    },
+    {
+      "id": "europe1",
+      "outlet": "Europe 1",
+      "language": "fr",
+      "url": "https://www.europe1.fr/"
+    },
+    {
+      "id": "ladepeche",
+      "outlet": "La Dépêche du Midi",
+      "language": "fr",
+      "url": "https://www.ladepeche.fr/"
+    },
+    {
+      "id": "rfi",
+      "outlet": "RFI",
+      "language": "fr",
+      "url": "https://www.rfi.fr/fr/podcasts/"
     }
   ],
   "stories": [
@@ -849,55 +867,6 @@
           "language": "fr",
           "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
           "published_at": "2026-12-01"
-        },
-        {
-          "outlet_id": "humanite",
-          "outlet": "L'Humanité",
-          "language": "fr",
-          "url": "https://www.humanite.fr/social-et-economie/droit-de-greve/greve-du-1er-decembre-pour-les-salaires-a-quoi-faut-il-sattendre-ce-mardi",
-          "published_at": "2026-11-30T19:47:48+01:00"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
-      "id": "greve-ecoles-cantines-periscolaire",
-      "category": "petite-enfance",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Grève du 1er décembre : des perturbations possibles dans les écoles, cantines et accueils périscolaires",
-      "summary": "franceinfo indique que des syndicats d'enseignants du premier et du second degré ont appelé à la grève mardi, sans communiquer sur l'ampleur des perturbations. « Dans de nombreuses communes, des conséquences sont aussi attendues dans les cantines et les services périscolaires », écrit la rédaction. L'Humanité indique également que les cours dans les écoles, collèges et lycées seront perturbés en raison de cet appel, et que plusieurs cantines scolaires sont concernées.",
-      "summary_simple": "La grève des enseignants peut aussi toucher les cantines et les accueils périscolaires, selon franceinfo et L'Humanité, sans bilan chiffré au moment de la rédaction.",
-      "why": "Les familles s'organisent en fonction de l'ouverture réelle des écoles et des accueils.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "franceinfo : des syndicats d'enseignants du premier et du second degré ont appelé à la grève, sans communiquer sur les perturbations occasionnées.",
-          "source_id": "franceinfo",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "franceinfo : des conséquences sont aussi attendues, dans de nombreuses communes, dans les cantines et les services périscolaires.",
-          "source_id": "franceinfo",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "L'Humanité : les cours dans les écoles, collèges et lycées seront perturbés, et plusieurs cantines scolaires sont concernées.",
-          "source_id": "humanite",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "franceinfo",
-          "outlet": "franceinfo",
-          "language": "fr",
-          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
-          "published_at": "2026-12-01T07:40:55+01:00"
         },
         {
           "outlet_id": "humanite",
@@ -1633,36 +1602,6 @@
       "written_at": "2026-12-01T22:03:29+01:00"
     },
     {
-      "id": "nantes-naolib-perturbations-1er-decembre",
-      "category": "regions",
-      "region": "loire-atlantique",
-      "importance": "standard",
-      "title": "Nantes : Naolib annonce des coupures de tram et de busway l'après-midi du 1er décembre",
-      "summary": "France 3 Pays de la Loire indique que Naolib annonce des perturbations sur le réseau nantais de 14 heures à 17 h 30. La ligne 1 du tramway doit être coupée dès 13 h 30 entre Commerce et Duchesse Anne, la ligne 2 ne doit pas circuler entre 50 Otages et Pont Rousseau, la ligne 3 doit être interrompue entre Bretagne et Hôtel Dieu, et la ligne 4 du busway ne doit pas circuler entre Foch Cathédrale et Cité des Congrès dès 13 h 30. Du côté des trains, la rédaction reprend l'absence de préavis rapportée au niveau national. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "À Nantes, plusieurs lignes de tram et le busway doivent être interrompus par tronçons mardi après-midi, selon l'exploitant du réseau.",
-      "why": "Les coupures concernent les déplacements du quotidien dans la métropole.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "France 3 : Naolib annonce des perturbations de 14 h à 17 h 30, avec des coupures dès 13 h 30 sur les lignes de tram 1, 2 et 3 et sur le busway ligne 4, selon des tronçons précisés par la rédaction.",
-          "source_id": "france3",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "france3",
-          "outlet": "France 3 Régions",
-          "language": "fr",
-          "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/mobilisation-du-1er-decembre-manifestations-transports-en-commun-trains-a-quoi-s-attendre-en-pays-de-la-loire-3458204.html",
-          "published_at": "2026-11-30T10:43:31+01:00"
-        }
-      ],
-      "image": null,
-      "verification": "single_source",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
       "id": "stationnement-paris-visiteurs-ve",
       "category": "regions",
       "region": "paris",
@@ -1793,36 +1732,6 @@
       ],
       "image": null,
       "verification": "cross_checked",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
-      "id": "leon-marchand-mondiaux-petit-bassin-pekin",
-      "category": "sport",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Natation : Léon Marchand est à Pékin pour les championnats du monde en petit bassin",
-      "summary": "20 Minutes consacre un article au déplacement de Léon Marchand aux championnats du monde en petit bassin, à Pékin, en évoquant la piscine et les rivaux qu'il doit affronter. Il s'agit d'une compétition internationale suivie ici pour le nageur qui représente la France. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "Léon Marchand dispute les Mondiaux en petit bassin à Pékin. Une seule source ouverte a été retenue.",
-      "why": "Le nageur français est engagé dans une compétition mondiale.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "20 Minutes : Léon Marchand est engagé aux championnats du monde en petit bassin à Pékin.",
-          "source_id": "20minutes",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "20minutes",
-          "outlet": "20 Minutes",
-          "language": "fr",
-          "url": "https://www.20minutes.fr/sport/natation/4266924-20261201-piscine-mythique-nouveaux-rivaux-mater-pourquoi-faut-suivre-leon-marchand",
-          "published_at": "2026-12-01"
-        }
-      ],
-      "image": null,
-      "verification": "single_source",
       "written_at": "2026-12-01T22:03:29+01:00"
     },
     {
@@ -2043,77 +1952,6 @@
       "written_at": "2026-12-01T22:03:29+01:00"
     },
     {
-      "id": "cac40-cloture-30-novembre",
-      "category": "bourse",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Le CAC 40 a clôturé lundi 30 novembre à 8 150,11 points",
-      "summary": "L'historique quotidien de l'API Yahoo Finance pour l'indice ^FCHI donne, pour la séance du 30 novembre 2026, une ouverture à 8 189,75 points, un plus haut à 8 205,96, un plus bas à 8 149,80 et une clôture à 8 150,11. La clôture du 27 novembre était de 8 156,09 points. Ce relevé n'est pas un conseil d'investissement. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "Lundi, le CAC 40 a fini à 8 150,11 points. Le chiffre vient de l'historique Yahoo Finance.",
-      "why": "Cette clôture sert de référence à la séance du mardi.",
-      "tags": [
-        {
-          "kind": "official_figure",
-          "text": "Yahoo Finance, API chart ^FCHI : clôture du 30 novembre 2026 à 8 150,11 points.",
-          "source_id": "yahoo",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "yahoo",
-          "outlet": "Yahoo Finance",
-          "language": "fr",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFCHI?interval=1d&range=10d"
-        }
-      ],
-      "image": null,
-      "verification": "single_source",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
-      "id": "cac40-cloture-1er-decembre",
-      "category": "bourse",
-      "region": "federal",
-      "importance": "important",
-      "title": "Le CAC 40 a clôturé mardi 1er décembre à 8 217,69 points, en hausse de 0,83 %",
-      "summary": "L'API Yahoo Finance indique une clôture du CAC 40 à 8 217,69 points le 1er décembre 2026, soit +0,829 % par rapport à la clôture de 8 150,11 la veille. Le fournisseur horodate le cours à 18:05, fuseau Europe/Paris. Boursorama affichait de son côté « CAC 40 8 217,69 +0,83 % ». Ce n'est pas un conseil d'investissement.",
-      "summary_simple": "Mardi soir, le CAC 40 a fini à 8 217,69 points. Yahoo Finance et Boursorama donnent le même niveau.",
-      "why": "La clôture de Paris résume la séance boursière du jour.",
-      "tags": [
-        {
-          "kind": "official_figure",
-          "text": "Yahoo Finance : CAC 40 à 8 217,69 points le 1er décembre 2026, +0,829 % sur la clôture de la veille.",
-          "source_id": "yahoo",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        },
-        {
-          "kind": "official_figure",
-          "text": "Boursorama : « CAC 40 8 217,69 +0,83 % ».",
-          "source_id": "boursorama",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "yahoo",
-          "outlet": "Yahoo Finance",
-          "language": "fr",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFCHI?interval=1d&range=10d",
-          "published_at": "2026-12-01T18:05:02+01:00"
-        },
-        {
-          "outlet_id": "boursorama",
-          "outlet": "Boursorama",
-          "language": "fr",
-          "url": "https://www.boursorama.com/bourse/indices/cours/1rPCAC/"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
       "id": "gaz-marches-octobre-et-prix-repere",
       "category": "matieres",
       "region": "federal",
@@ -2243,92 +2081,6 @@
       ],
       "image": null,
       "verification": "single_source",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
-      "id": "lyceens-etudiants-journee-du-1er-decembre",
-      "category": "education",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Lycéens et étudiants appelés à rejoindre la journée du 1er décembre",
-      "summary": "franceinfo indique que des lycéens restent mobilisés et cite Alice de Brito, vice-présidente de l'UNEF, auprès de l'AFP : « La jeunesse sera massivement dans la rue ». L'Interfac Île-de-France, présentée comme l'assemblée générale des étudiants des facultés franciliennes, a également appelé à participer à cette journée d'action, selon la même rédaction. Midi Libre reprend la déclaration d'Alice de Brito et précise que l'UNEF participera aux côtés de l'intersyndicale de la jeunesse (UNEF, Union syndicale lycéenne, Fage et Union étudiante), ainsi que l'appel de l'Interfac Île-de-France.",
-      "summary_simple": "Des organisations lycéennes et étudiantes appellent à manifester ce mardi, en plus de la grève des enseignants.",
-      "why": "La participation des jeunes élargit le mouvement au-delà de la seule fonction publique.",
-      "tags": [
-        {
-          "kind": "statement",
-          "text": "Alice de Brito, vice-présidente de l'UNEF, auprès de l'AFP, citée par franceinfo et Midi Libre : « La jeunesse sera massivement dans la rue ».",
-          "source_id": "franceinfo",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "Midi Libre : l'UNEF participera aux côtés de l'intersyndicale de la jeunesse (UNEF, USL, Fage et Union étudiante) ; l'Interfac Île-de-France a aussi appelé à cette journée.",
-          "source_id": "midilibre",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "franceinfo",
-          "outlet": "franceinfo",
-          "language": "fr",
-          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
-          "published_at": "2026-12-01T07:40:55+01:00"
-        },
-        {
-          "outlet_id": "midilibre",
-          "outlet": "Midi Libre",
-          "language": "fr",
-          "url": "https://www.midilibre.fr/2026/11/30/manifestations-du-1er-decembre-jeunesse-dans-la-rue-transports-perturbes-cantines-fermees-a-quoi-faut-il-sattendre-ce-mardi-13679258.php",
-          "published_at": "2026-11-30T19:00:04+00:00"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
-      "id": "huit-syndicats-fonction-publique-appel",
-      "category": "syndicats",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Huit organisations portent l'appel à la grève dans la fonction publique",
-      "summary": "France 3 Provence-Alpes indique qu'au niveau national, huit organisations portent l'appel à la grève dans la fonction publique : la CGT, FO, la CFDT, l'UNSA, la FSU, Solidaires, la CFE-CGC et la FA-FP. La CFDT et la CGT appellent aussi les salariés du privé, précise la même rédaction, ce que confirme le direct de franceinfo.",
-      "summary_simple": "L'appel dans le public est porté par huit syndicats. Deux d'entre eux, la CGT et la CFDT, demandent aussi au privé de se joindre au mouvement.",
-      "why": "La composition de l'intersyndicale indique le périmètre du mouvement.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "France 3 : huit organisations portent l'appel dans la fonction publique : CGT, FO, CFDT, UNSA, FSU, Solidaires, CFE-CGC et FA-FP.",
-          "source_id": "france3",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "France 3 et franceinfo : la CFDT et la CGT appellent aussi les salariés du privé.",
-          "source_id": "franceinfo",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "france3",
-          "outlet": "France 3 Régions",
-          "language": "fr",
-          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/greve-et-manifestations-du-1er-decembre-a-quoi-faut-il-s-attendre-a-marseille-avignon-gap-ou-digne-les-bains-3458702.html",
-          "published_at": "2026-11-30T19:35:51+01:00"
-        },
-        {
-          "outlet_id": "franceinfo",
-          "outlet": "franceinfo",
-          "language": "fr",
-          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html",
-          "published_at": "2026-12-01T07:40:55+01:00"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked",
       "written_at": "2026-12-01T22:03:29+01:00"
     },
     {
@@ -2621,65 +2373,6 @@
       "written_at": "2026-12-01T22:03:29+01:00"
     },
     {
-      "id": "sbf120-cloture-1er-decembre",
-      "category": "bourse",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Le SBF 120 a clôturé le 1er décembre à 6 216,53 points, en hausse de 0,85 %",
-      "summary": "L'API Yahoo Finance pour ^SBF120 indique un dernier cours de 6 216,53 points le 1er décembre 2026, en hausse de 0,85 %, avec un cours de référence précédent de 6 164,13 points. L'horodatage du fournisseur est 18:05, fuseau Europe/Paris. Ce n'est pas un conseil d'investissement. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "L'indice large de la Bourse de Paris a fini à 6 216,53 points. Une seule source de cours a répondu.",
-      "why": "Le SBF 120 élargit le CAC 40 aux valeurs françaises plus petites.",
-      "tags": [
-        {
-          "kind": "official_figure",
-          "text": "Yahoo Finance, API ^SBF120 : 6 216,53 points le 1er décembre 2026, variation affichée de +0,85 %.",
-          "source_id": "yahoo",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "yahoo",
-          "outlet": "Yahoo Finance",
-          "language": "fr",
-          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESBF120?interval=1d&range=10d",
-          "published_at": "2026-12-01T18:05:02+01:00"
-        }
-      ],
-      "image": null,
-      "verification": "single_source",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
-      "id": "chilly-mazarin-creches-greve",
-      "category": "petite-enfance",
-      "region": "essonne",
-      "importance": "standard",
-      "title": "Chilly-Mazarin : crèches et périscolaire perturbés par la grève du 1er décembre",
-      "summary": "La ville de Chilly-Mazarin indique que la grève nationale du 1er décembre 2026 perturbe ses services. Elle annonce une ouverture partielle de la micro-crèche Château, de 7 h 30 à 13 h avec repas, et des fermetures ou horaires réduits dans des sections des crèches Mazarin et de la Maison de la petite enfance. Un accueil minimum est prévu pour les élèves, sans repas le midi. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "À Chilly-Mazarin, plusieurs crèches ont tourné en service réduit ou fermé à cause de la grève. La ville le détaille sur son site.",
-      "why": "Les familles du département devaient savoir si l'accueil du matin était ouvert.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Ville de Chilly-Mazarin : micro-crèche Château ouverte partiellement de 7 h 30 à 13 h avec repas le 1er décembre 2026.",
-          "source_id": "chilly",
-          "verified_at": "2026-12-01T21:56:27+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "chilly",
-          "outlet": "Ville de Chilly-Mazarin",
-          "language": "fr",
-          "url": "https://www.ville-chilly-mazarin.fr/greve-du-mardi-1er-decembre-le-point-sur-les-services-periscolaires-et-de-la-petite-enfance/"
-        }
-      ],
-      "image": null,
-      "verification": "single_source",
-      "written_at": "2026-12-01T22:03:29+01:00"
-    },
-    {
       "id": "suspension-retraites-application-septembre",
       "category": "pensions",
       "region": "federal",
@@ -2814,6 +2507,1772 @@
       "image": null,
       "verification": "single_source",
       "written_at": "2026-12-01T22:03:29+01:00"
+    },
+    {
+      "id": "budget-2027-49-3-autorise-conseil-ministres",
+      "category": "budget",
+      "region": "federal",
+      "importance": "important",
+      "title": "Budget 2027 : le Conseil des ministres autorise un éventuel recours au 49.3",
+      "summary": "Le Conseil des ministres a autorisé mercredi 2 décembre le gouvernement à recourir éventuellement à l'article 49, alinéa 3, pour les budgets de l'État et de la Sécurité sociale, a confirmé le porte-parole Mathieu Lefèvre, selon 20 Minutes. « Cela ne préjuge évidemment en rien du choix définitif » du Premier ministre, a-t-il ajouté. Sébastien Lecornu redit viser un budget « avant Noël » avec un déficit de 5 % en 2027. Le 4 décembre, Public Sénat relève qu'en cas de 49.3, le gouvernement déciderait des amendements sénatoriaux conservés.",
+      "summary_simple": "Le gouvernement a reçu le feu vert pour utiliser le 49.3 sur le budget, sans l'avoir encore fait. Cet outil permet d'adopter un texte sans vote, mais expose à la censure.",
+      "why": "L'usage du 49.3 exposerait le gouvernement à une motion de censure en pleine campagne présidentielle.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes : le Conseil des ministres a autorisé le 2 décembre un recours éventuel à l'article 49, alinéa 3, de la Constitution.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Mathieu Lefèvre, porte-parole du gouvernement, cité par 20 Minutes : « Cela ne préjuge évidemment en rien du choix définitif » du Premier ministre.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/politique/4267366-20261202-budget-2027-conseil-ministres-autorise-utilisation-49-3-placant-lecornu-merci-rn",
+          "published_at": "2026-12-02T15:16:24.423Z"
+        },
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/agriculture-le-senat-retablit-a-lunanimite-une-subvention-de-100-millions-aux-regions-supprimee-par-le-gouvernement",
+          "published_at": "2026-12-05T00:19:10+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "remaniement-debut-janvier-envisage",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Sébastien Lecornu envisage un remaniement resserré début janvier",
+      "summary": "Sébastien Lecornu envisage un remaniement début janvier, selon des sources concordantes à l'AFP citées par 20 Minutes, qui confirment une information du Parisien. Le projet aurait été évoqué le 2 décembre par son directeur de cabinet, Philippe Gustin : réduire les dépenses de fonctionnement du gouvernement et permettre aux ministres qui le souhaitent de partir en campagne présidentielle. Matignon n'a ni confirmé ni infirmé ces fuites, selon la même source. La Dépêche écrit le 5 décembre que l'équipe gouvernementale serait allégée.",
+      "summary_simple": "Le Premier ministre pourrait changer son gouvernement en janvier. Il y aurait moins de ministres, et ceux qui veulent faire campagne pourraient partir.",
+      "why": "Un gouvernement resserré changerait les interlocuteurs ministériels à quelques mois de la présidentielle.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Philippe Gustin, cité par 20 Minutes : « Les ministres qui souhaitent s'engager dans la campagne pourront quitter le gouvernement s'ils le veulent ».",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/politique/4267463-20261202-lecornu-envisage-remanier-gouvernement-debut-janvier-afin-liberer-certains-ministres",
+          "published_at": "2026-12-02T20:34:27.869Z"
+        },
+        {
+          "outlet_id": "ladepeche",
+          "outlet": "La Dépêche du Midi",
+          "language": "fr",
+          "url": "https://www.ladepeche.fr/2026/12/05/remaniement-du-gouvernement-lecornu-qui-sont-ces-ministres-qui-devraient-etre-remercies-13686771.php",
+          "published_at": "2026-12-05T05:31:04+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "macron-time-battrait-le-pen",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Dans Time et Politico, Emmanuel Macron dit qu'il battrait Marine Le Pen s'il pouvait se représenter",
+      "summary": "Dans des entretiens accordés à Politico et au magazine Time, Emmanuel Macron estime qu'il battrait « sans aucun doute » Marine Le Pen si la Constitution l'autorisait à briguer un troisième mandat consécutif, rapporte Public Sénat le 2 décembre. « Si j'étais en mesure de briguer un nouveau mandat, je le ferais probablement », déclare-t-il au Time, selon la même source. Il juge que « rien n'est joué » pour 2027. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le président dit qu'il aurait sans doute gagné contre Marine Le Pen s'il avait pu se représenter. La Constitution lui interdit un troisième mandat de suite.",
+      "why": "Le président sortant commente une élection à laquelle la Constitution lui interdit de se présenter.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Emmanuel Macron au Time, cité par Public Sénat : « Si j'étais en mesure de briguer un nouveau mandat [présidentiel], je le ferais probablement ».",
+          "source_id": "publicsenat",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-emmanuel-macron-estime-quil-battrait-marine-le-pen-sans-aucun-doute-sil-pouvait-se-presenter-en-2027-et-ouvre-la-porte-a-un-retour",
+          "published_at": "2026-12-02T18:20:47+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "bouamrane-retire-candidature-glucksmann",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Karim Bouamrane retire sa candidature à la présidentielle et soutient Raphaël Glucksmann",
+      "summary": "Le maire socialiste de Saint-Ouen, Karim Bouamrane, a annoncé jeudi 3 décembre sur BFMTV qu'il retirait sa candidature à l'élection présidentielle de 2027 et soutenait Raphaël Glucksmann, rapportent franceinfo et Public Sénat. Il estime que le député européen est « le meilleur candidat pour incarner la social-démocratie » et assure n'avoir « rien négocié ». Candidat depuis juin, il n'avait jamais décollé dans les sondages, selon franceinfo.",
+      "summary_simple": "Un candidat de gauche abandonne et rejoint Raphaël Glucksmann. Il dit ne rien avoir obtenu en échange.",
+      "why": "Ce retrait réduit le nombre de candidatures à gauche hors La France insoumise.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Karim Bouamrane, cité par Public Sénat : « Force est de constater que le meilleur candidat pour incarner la social-démocratie, c'est Raphaël Glucksmann ».",
+          "source_id": "publicsenat",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html",
+          "published_at": "2026-12-03T11:40:20+01:00"
+        },
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann",
+          "published_at": "2026-12-03T09:18:43+00:00"
+        },
+        {
+          "outlet_id": "lefigaro",
+          "outlet": "Le Figaro",
+          "language": "fr",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rejoint-raphael-glucksmann-20261203",
+          "published_at": "2026-12-03T09:44:11+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "sondage-lisnard-second-tour-seul-droite",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Présidentielle : un sondage place David Lisnard au second tour s'il est seul candidat de la droite et du centre",
+      "summary": "Un sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publié le 1er décembre au soir, donne David Lisnard qualifié pour le second tour dans l'hypothèse où il serait le seul candidat de la droite et du centre, rapporte 20 Minutes : 22 % au premier tour, contre 34 % pour Marine Le Pen et 20 % pour Jean-Luc Mélenchon, puis 47 % contre 53 % face à la candidate du RN. Dans un baromètre OpinionWay, Midi Libre relève 11 % pour le maire de Cannes, devant Raphaël Glucksmann (10 %) et Édouard Philippe (7 %).",
+      "summary_simple": "Selon un sondage, le maire de Cannes pourrait atteindre le second tour s'il était le seul candidat de son camp. Marine Le Pen gagnerait dans tous les cas testés.",
+      "why": "Ces enquêtes pèsent sur le débat à droite sur le choix d'un candidat unique.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes, d'après le sondage Ifop-Fiducial : 47 % pour David Lisnard contre 53 % pour Marine Le Pen au second tour testé.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Midi Libre, d'après OpinionWay : David Lisnard à 11 %, Raphaël Glucksmann à 10 %, Édouard Philippe à 7 %.",
+          "source_id": "midilibre",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/politique/4267351-20261202-presidentielle-2027-sondage-qualifie-lisnard-deuxieme-tour-seul-candidat-droite",
+          "published_at": "2026-12-02T13:42:02.147Z"
+        },
+        {
+          "outlet_id": "midilibre",
+          "outlet": "Midi Libre",
+          "language": "fr",
+          "url": "https://www.midilibre.fr/2026/12/03/sondage-presidentielle-2027-le-pen-melenchon-glucksmann-lisnard-philippe-ce-quil-faut-retenir-du-dernier-barometre-dopinionway-13685119.php",
+          "published_at": "2026-12-03T19:46:38+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "hommage-national-victimes-trappes",
+      "category": "societe",
+      "region": "federal",
+      "importance": "important",
+      "title": "Hommage national aux victimes de l'attentat raciste de Trappes et La Verrière",
+      "summary": "Le Premier ministre Sébastien Lecornu a rendu vendredi 4 décembre aux Invalides un hommage national aux victimes de l'attentat raciste du 23 octobre à Trappes et La Verrière (Yvelines), qui a tué Pengo Bossio Wangi, Français noir de 26 ans, et blessé sept personnes, selon Public Sénat. « Aimer la France oblige à regarder en face le racisme qui tue en France », a-t-il déclaré. franceinfo rapporte le discours de la mère de la victime et la présence de deux élus du RN, contestée par des victimes.",
+      "summary_simple": "La nation a rendu hommage aux victimes d'un attentat raciste commis en octobre dans les Yvelines. Le Premier ministre a appelé à regarder le racisme en face.",
+      "why": "La cérémonie a été marquée par une polémique sur la présence d'élus du Rassemblement national.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Sébastien Lecornu, cité par Public Sénat : « Aimer la France oblige à regarder en face le racisme qui tue en France ».",
+          "source_id": "publicsenat",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "franceinfo : deux élus du Rassemblement national étaient présents, alors que des victimes s'étaient opposées à la venue du parti.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html",
+          "published_at": "2026-12-04T14:43:17+01:00"
+        },
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/politique/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-sebastien-lecornu-appelle-a-regarder-en-face-le-racisme-qui-tue-en-france",
+          "published_at": "2026-12-04T10:49:25+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "chatillon-loustau-mis-en-examen-campagnes-rn",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "important",
+      "title": "Frédéric Chatillon et Axel Loustau mis en examen dans l'enquête sur les campagnes du RN",
+      "summary": "Frédéric Chatillon et Axel Loustau, anciens proches de Marine Le Pen, ont été mis en examen à Paris le 4 décembre, notamment pour « détournement de fonds publics en bande organisée », « escroqueries au préjudice d'une personne publique » et « blanchiment en bande organisée », selon le parquet de Paris cité par franceinfo et La Croix. Ils sont soupçonnés de surfacturations dans de récentes campagnes du Rassemblement national, dans une information judiciaire ouverte en juillet 2024, et ont été placés sous contrôle judiciaire.",
+      "summary_simple": "Deux anciens proches de Marine Le Pen sont poursuivis par la justice. Ils sont soupçonnés d'avoir gonflé des factures lors de campagnes du RN.",
+      "why": "L'enquête porte sur le financement de campagnes du premier parti d'opposition, avant la présidentielle.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Parquet de Paris, cité par franceinfo : mise en examen pour « détournement de fonds publics en bande organisée » et placement sous contrôle judiciaire.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html",
+          "published_at": "2026-12-04T17:31:11+01:00"
+        },
+        {
+          "outlet_id": "lacroix",
+          "outlet": "La Croix",
+          "language": "fr",
+          "url": "https://www.la-croix.com/politique/enquete-sur-les-campagnes-electorales-du-rn-frederic-chatillon-et-axel-loustau-mis-en-examen-20261204",
+          "published_at": "2026-12-04T17:49:11+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "villepin-statuettes-classement-sans-suite",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "standard",
+      "title": "L'enquête sur les statuettes reçues par Dominique de Villepin classée sans suite",
+      "summary": "Le Parquet national financier a annoncé le 4 décembre le classement sans suite, « pour infraction insuffisamment caractérisée », de l'enquête sur des statuettes reçues par Dominique de Villepin lorsqu'il était ministre des Affaires étrangères, rapportent franceinfo et Midi Libre. L'enquête préliminaire avait été ouverte le 19 mai 2026. Selon le parquet, aucune infraction ne pouvait être caractérisée « avec une force probante suffisante » et la prescription s'appliquait.",
+      "summary_simple": "La justice abandonne une enquête visant Dominique de Villepin sur des statuettes reçues quand il était ministre. Elle estime ne pas avoir assez d'éléments.",
+      "why": "Midi Libre relie cette décision à la campagne présidentielle de 2027, où Dominique de Villepin s'exprime.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Parquet national financier, cité par franceinfo : aucune infraction n'était « susceptible d'être caractérisée avec une force probante suffisante ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/societe/justice/l-enquete-sur-des-statuettes-recues-par-dominique-de-villepin-lorsqu-il-etait-ministre-des-affaires-etrangeres-a-ete-classee-sans-suite_8314092.html",
+          "published_at": "2026-12-04T11:39:47+01:00"
+        },
+        {
+          "outlet_id": "midilibre",
+          "outlet": "Midi Libre",
+          "language": "fr",
+          "url": "https://www.midilibre.fr/2026/12/04/presidentielle-2027-lenquete-qui-visait-dominique-de-villepin-dans-laffaire-des-statuettes-classee-sans-suites-13686222.php",
+          "published_at": "2026-12-04T10:56:58+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "menard-condamne-refus-mariage-oqtf",
+      "category": "police-justice",
+      "region": "herault",
+      "importance": "standard",
+      "title": "Robert Ménard condamné à 10 000 euros d'amende pour avoir refusé de marier un homme sous OQTF",
+      "summary": "Le maire de Béziers, Robert Ménard, a été condamné le 1er décembre par le tribunal correctionnel de Montpellier à 10 000 euros d'amende et un an d'inéligibilité, sans exécution provisoire, pour avoir refusé de marier un Algérien sous obligation de quitter le territoire, rapporte 20 Minutes. Le procureur avait requis 7 500 euros d'amende. Le 3 décembre, 20 Minutes indique que des maires demandent une clarification du droit. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le maire de Béziers est condamné pour avoir refusé un mariage. Le tribunal rappelle qu'un maire doit célébrer les mariages.",
+      "why": "Le jugement rappelle l'obligation des maires de célébrer les mariages, dont débattent des élus.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes : 10 000 euros d'amende et un an d'inéligibilité, sans exécution provisoire, prononcés par le tribunal correctionnel de Montpellier.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/justice/4267134-20261201-refus-mariage-beziers-robert-menard-reconnu-coupable-condamne-10-000-euros-amende",
+          "published_at": "2026-12-01T13:09:14.391Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "andreas-malm-interpelle-expulse",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le militant suédois Andreas Malm interpellé à Paris puis expulsé vers la Suède",
+      "summary": "L'universitaire et militant écologiste et propalestinien suédois Andreas Malm, interpellé le 3 décembre au soir à Paris, a été expulsé vers la Suède le 4 décembre, a affirmé le ministre de l'Intérieur Laurent Nuñez, cité par franceinfo. Selon le ministre, il est « interdit de séjour sur le territoire national » et « susceptible de représenter des troubles à l'ordre public », en raison de propos sur les attaques du Hamas du 7 octobre 2023. Des élus de La France insoumise dénoncent un « scandale politique », selon franceinfo ; Mediapart relate aussi l'expulsion.",
+      "summary_simple": "Un universitaire suédois venu donner une conférence a été arrêté puis renvoyé dans son pays. Le ministre de l'Intérieur invoque des risques pour l'ordre public.",
+      "why": "L'expulsion oppose le gouvernement à La France insoumise sur la liberté d'expression et l'ordre public.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Laurent Nuñez, cité par franceinfo : Andreas Malm est « interdit de séjour sur le territoire national ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-a-ete-expulse-vers-la-suede_8315082.html",
+          "published_at": "2026-12-04T17:19:33+01:00"
+        },
+        {
+          "outlet_id": "mediapart",
+          "outlet": "Mediapart",
+          "language": "fr",
+          "url": "https://www.mediapart.fr/journal/france/041226/arrete-paris-le-theoricien-ecologiste-andreas-malm-expulse-vers-la-suede",
+          "published_at": "2026-12-04T18:46:00+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "senat-coupe-400-millions-ame",
+      "category": "budget",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Budget 2027 : le Sénat réduit de 400 millions d'euros les crédits de l'aide médicale d'État",
+      "summary": "Le Sénat a réduit le 3 décembre de 400 millions d'euros les crédits de l'aide médicale d'État (AME) pour les étrangers sans papiers, par 196 voix contre 130, rapporte franceinfo. Selon Public Sénat, la majorité de droite et du centre, avec l'appui du Rassemblement national, ramène l'enveloppe de 1,2 milliard à 800 millions d'euros et appelle à recentrer le panier de soins pour la remplacer par une aide médicale d'urgence. Rien n'assure que cette mesure figure dans le budget final, selon franceinfo.",
+      "summary_simple": "Les sénateurs veulent baisser fortement le budget des soins des étrangers sans papiers. La décision n'est pas définitive.",
+      "why": "Le vote relance le débat sur l'AME, sans garantie de survivre à la fin de l'examen du budget.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "franceinfo : amendements adoptés par 196 voix pour et 130 contre au Sénat.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Public Sénat : crédits ramenés de 1,2 milliard à 800 millions d'euros.",
+          "source_id": "publicsenat",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html",
+          "published_at": "2026-12-04T07:13:36+01:00"
+        },
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/sante/budget-la-majorite-senatoriale-vote-une-coupe-de-400-millions-deuros-dans-laide-medicale-detat-devenue-totem-politique",
+          "published_at": "2026-12-04T00:37:29+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "senat-credits-collectivites-plus-333-millions",
+      "category": "budget",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Budget 2027 : le Sénat adopte 4,1 milliards d'euros de crédits pour les collectivités",
+      "summary": "Le Sénat a adopté le 2 décembre la mission budgétaire de 4,1 milliards d'euros consacrée par l'État aux collectivités territoriales, en hausse de 333 millions d'euros, rapporte Public Sénat. Le rapporteur LR Stéphane Sautarel parle d'une « dynamique trompeuse », la hausse compensant selon lui surtout les coupes de 2026. Les sénateurs ont ajouté une enveloppe de 150 millions d'euros pour aider les territoires à se prémunir des cyberattaques. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Les sénateurs ont voté l'argent que l'État donne aux communes, départements et régions. Le rapporteur juge la hausse en partie trompeuse.",
+      "why": "Ces crédits financent une partie des investissements locaux, dont la cybersécurité.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Stéphane Sautarel, rapporteur LR, cité par Public Sénat : une « dynamique trompeuse ».",
+          "source_id": "publicsenat",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-le-senat-adopte-des-credits-en-hausse-de-333-millions-deuros-pour-les-collectivites-territoriales-une-dynamique-trompeuse-alerte-le-rapporteur",
+          "published_at": "2026-12-02T20:54:40+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "senat-retablit-100-millions-installation-agricole",
+      "category": "budget",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le Sénat rétablit à l'unanimité 100 millions d'euros pour l'installation agricole dans les régions",
+      "summary": "Lors de l'examen du budget de l'agriculture, le Sénat a rétabli à l'unanimité une dotation de 100 millions d'euros destinée aux régions pour financer l'installation de nouvelles exploitations, supprimée par le gouvernement, rapporte Public Sénat le 5 décembre. Le gouvernement s'était engagé en 2023 à la verser chaque année jusqu'en 2027. En cas de 49.3, c'est le gouvernement qui déciderait de conserver ou non la mesure. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Les sénateurs ont remis une aide de 100 millions d'euros pour aider de nouveaux agriculteurs à s'installer. Le gouvernement aura le dernier mot s'il utilise le 49.3.",
+      "why": "La dotation finance l'installation de jeunes agriculteurs via les régions.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Public Sénat : dotation de 100 millions d'euros aux régions rétablie à l'unanimité au Sénat.",
+          "source_id": "publicsenat",
+          "verified_at": "2026-12-05T07:17:50+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/agriculture-le-senat-retablit-a-lunanimite-une-subvention-de-100-millions-aux-regions-supprimee-par-le-gouvernement",
+          "published_at": "2026-12-05T00:19:10+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:17:50+01:00"
+    },
+    {
+      "id": "assemblee-dpi-a-embryons-pma",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "title": "PMA : les députés autorisent un test génétique des embryons pour limiter les fausses couches",
+      "summary": "L'Assemblée nationale a adopté le 2 décembre en première lecture, par 121 voix contre 26, une proposition de loi transpartisane autorisant le diagnostic préimplantatoire des aneuploïdies (DPI-A), rapporte 20 Minutes. Ce test vérifie qu'un embryon issu d'une fécondation in vitro ne présente pas un nombre anormal de chromosomes. La rapporteure Constance de Pélichy y voit une cause majeure d'échecs d'implantation et de fausses couches précoces. Le texte doit encore être examiné par le Sénat. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Les députés veulent permettre de tester les embryons avant une implantation en PMA. Le but est d'éviter des fausses couches. Le Sénat doit encore voter.",
+      "why": "Le texte modifierait les parcours de PMA s'il est adopté définitivement.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "20 Minutes : texte adopté par 121 voix pour et 26 contre à l'Assemblée nationale, en première lecture.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/sante/4267470-20261203-pma-eviter-fausses-couches-deputes-votent-autoriser-depistage-anomalies-embryons",
+          "published_at": "2026-12-02T23:01:51.215Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "loi-reparations-resilientes-adoptee",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Catastrophes naturelles : le Parlement adopte définitivement la loi sur les « réparations résilientes »",
+      "summary": "Le Parlement a définitivement adopté le 4 décembre une loi qui permet d'utiliser les indemnités d'assurance après une catastrophe naturelle pour des travaux plus résistants aux risques climatiques, et non plus seulement pour une reconstruction à l'identique, rapporte franceinfo. Selon le député PS Fabrice Barusseau, auteur du texte, l'assureur ne pourra plus imposer la réparation à l'identique pour verser l'indemnité. Les critères de résilience doivent être fixés par décret. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Après une inondation ou une tempête, l'argent de l'assurance pourra payer des travaux qui protègent mieux la maison. Un décret doit préciser les règles.",
+      "why": "La loi change l'usage des indemnités pour les sinistrés des catastrophes naturelles.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Fabrice Barusseau, cité par franceinfo : « L'assureur ne pourra plus imposer cette réparation à l'identique pour verser l'indemnité ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/politique/parlement-francais/le-parlement-adopte-une-loi-favorisant-les-reparations-resilientes-apres-une-catastrophe-naturelle_8315241.html",
+          "published_at": "2026-12-04T18:40:42+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "loi-logement-echec-commission-mixte-paritaire",
+      "category": "lois",
+      "region": "federal",
+      "importance": "important",
+      "title": "Projet de loi logement : députés et sénateurs échouent à trouver un compromis",
+      "summary": "Députés et sénateurs réunis en commission mixte paritaire ont échoué le 2 décembre au soir à s'accorder sur le projet de loi logement, rapporte Public Sénat. Selon 20 Minutes, les discussions ont achoppé sur le droit de veto des maires dans l'attribution des logements sociaux ; deux députés RN et cinq élus de gauche ont voté contre. Le président d'Action Logement, Bruno Arcadipane, parle d'« un coup grave, sinon fatal » pour le secteur.",
+      "summary_simple": "Les deux chambres du Parlement ne se sont pas mises d'accord sur la loi logement. Les professionnels de l'immobilier sont déçus.",
+      "why": "L'échec retarde un texte destiné à relancer la construction de logements.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Bruno Arcadipane, président d'Action Logement, cité par 20 Minutes : « Un coup grave, sinon fatal, au logement et au secteur de la construction ».",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/logement-deputes-et-senateurs-echouent-a-trouver-un-compromis-sur-le-projet-de-loi",
+          "published_at": "2026-12-03T08:05:04+00:00"
+        },
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/societe/4267757-20261203-coup-grave-sinon-fatal-secteur-logement-depite-apres-absence-compromis-loi-logement",
+          "published_at": "2026-12-03T21:35:51.145Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "interdiction-vente-chiens-chats-foires",
+      "category": "lois",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Les députés votent l'interdiction de la vente de chiens et de chats dans les foires et salons",
+      "summary": "L'Assemblée nationale a adopté le 1er décembre en première lecture une proposition de loi du député LR Ian Boucard, soutenue par le gouvernement, visant à interdire la vente de chiens et de chats dans les foires et salons, rapporte 20 Minutes. Les « salons du chiot » pourraient continuer, mais sans vente ni présentation d'animaux de moins de quatre mois ; le texte vise aussi le « click and collect » en animalerie. Près de 400 000 chiens et chats ont été abandonnés en 2025, selon le ministère de l'Agriculture. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Les députés veulent interdire de vendre des chiots et des chatons dans les salons. L'objectif est de limiter les achats impulsifs et les abandons.",
+      "why": "Le texte vise à réduire les abandons d'animaux de compagnie.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "20 Minutes, d'après le ministère de l'Agriculture : près de 400 000 chiens et chats abandonnés en 2025.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/societe/4267339-20261202-animaux-deputes-font-interdiction-vente-chiens-chats-foires-salons",
+          "published_at": "2026-12-02T13:00:51.244Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "resolution-cancer-sein-maladie-professionnelle",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "title": "L'Assemblée appelle à l'unanimité à faciliter la reconnaissance du cancer du sein comme maladie professionnelle",
+      "summary": "L'Assemblée nationale a adopté le 3 décembre à l'unanimité, par 168 voix, une proposition de résolution de la députée Danielle Simonnet appelant le gouvernement à faciliter la reconnaissance de l'origine professionnelle du cancer du sein, rapporte 20 Minutes. Le texte a été examiné lors de la journée réservée au groupe écologiste. franceinfo a recueilli le témoignage de Sophie Lainault, présentée comme la première femme à avoir obtenu cette reconnaissance.",
+      "summary_simple": "Les députés demandent au gouvernement de mieux reconnaître les cancers du sein liés au travail. Une résolution n'est pas une loi.",
+      "why": "Une reconnaissance en maladie professionnelle ouvre des droits à indemnisation pour les salariées concernées.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "20 Minutes : résolution adoptée à l'unanimité, par 168 voix.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/sante/4267614-20261203-cancer-sein-assemblee-unanime-faciliter-reconnaissance-comme-maladie-professionnelle",
+          "published_at": "2026-12-03T14:10:36.681Z"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/sante/ce-serait-incroyable-que-le-cancer-du-sein-soit-reconnu-comme-maladie-professionnelle-salue-sophie-lainault-premiere-femme-a-avoir-obtenu-cette-reconnaissance_8312292.html",
+          "published_at": "2026-12-03T09:06:36+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "grippe-epidemie-idf-hauts-de-france",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Grippe : l'Île-de-France et les Hauts-de-France passent en épidémie",
+      "summary": "L'Île-de-France et les Hauts-de-France sont les deux premières régions de l'Hexagone passées en phase d'épidémie de grippe, selon le bulletin de Santé publique France du 2 décembre cité par franceinfo et 20 Minutes. Huit autres régions sont en pré-épidémie. En Île-de-France, les passages aux urgences pour grippe atteignent 1 659 pour 100 000, contre 1 392 un an plus tôt ; dans les Hauts-de-France, 891 contre 645.",
+      "summary_simple": "La grippe est désormais en phase d'épidémie dans deux régions. D'autres régions pourraient suivre.",
+      "why": "Le niveau d'épidémie déclenche une pression accrue sur les urgences en période de fêtes.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Santé publique France, cité par franceinfo : 1 659 passages aux urgences pour grippe pour 100 000 en Île-de-France.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/sante/maladie/grippe/carte-visualisez-quelles-sont-les-premieres-regions-en-epidemie-de-grippe-ou-en-pre-epidemie_8312490.html",
+          "published_at": "2026-12-03T16:36:46+01:00"
+        },
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/sante/4267460-20261202-grippe-regions-ile-france-hauts-france-passent-stade-epidemique",
+          "published_at": "2026-12-02T20:03:31.514Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "chu-bordeaux-cyberattaque-quatre-millions",
+      "category": "sante",
+      "region": "gironde",
+      "importance": "important",
+      "title": "Cyberattaque au CHU de Bordeaux : les données de près de quatre millions de personnes concernées",
+      "summary": "La cyberattaque constatée le 23 novembre au CHU de Bordeaux a conduit à une fuite de données d'identité et de santé concernant « près de quatre millions de personnes », a annoncé la direction le 4 décembre, selon franceinfo et La Dépêche. Elle avait d'abord évoqué 30 gigaoctets de données. Le CHU a porté plainte ; le parquet de Bordeaux s'est dessaisi au profit d'une section spécialisée du parquet de Paris, selon franceinfo.",
+      "summary_simple": "Un piratage de l'hôpital de Bordeaux a exposé des données de santé de millions de personnes. Une enquête est en cours.",
+      "why": "La fuite touche des données médicales sensibles d'un très grand nombre de patients.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Direction du CHU de Bordeaux, citée par franceinfo : une fuite concernant « près de quatre millions de personnes ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-donnees-de-pres-de-quatre-millions-de-personnes-concernees-par-le-piratage-du-chu-de-bordeaux-fin-novembre_8314320.html",
+          "published_at": "2026-12-04T13:08:15+01:00"
+        },
+        {
+          "outlet_id": "ladepeche",
+          "outlet": "La Dépêche du Midi",
+          "language": "fr",
+          "url": "https://www.ladepeche.fr/2026/12/04/le-chu-de-bordeaux-victime-dune-cyberattaque-les-donnees-de-pres-de-quatre-millions-de-personnes-ont-fuite-13686290.php",
+          "published_at": "2026-12-04T11:56:48+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "vrs-masque-hopitaux-ile-de-france",
+      "category": "sante",
+      "region": "ile-de-france",
+      "importance": "standard",
+      "title": "Bronchiolite : le masque de retour dans les hôpitaux publics parisiens",
+      "summary": "L'AP-HP a de nouveau rendu obligatoire cette semaine le port du masque dans ses hôpitaux en raison du virus respiratoire syncytial (VRS), principal responsable de la bronchiolite, rapporte 20 Minutes. Du 16 au 22 novembre, 492 nourrissons de moins d'un an sont passés aux urgences d'Île-de-France pour bronchiolite, selon Santé publique France. franceinfo indique que l'Île-de-France, la Normandie et la Martinique sont en épidémie de VRS depuis le 3 décembre.",
+      "summary_simple": "Les hôpitaux de Paris imposent de nouveau le masque. Le virus de la bronchiolite circule fortement chez les bébés.",
+      "why": "Le VRS menace surtout les nourrissons et augmente les hospitalisations.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Santé publique France, cité par 20 Minutes : 492 nourrissons aux urgences d'Île-de-France pour bronchiolite du 16 au 22 novembre.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/sante/4267275-20261202-paris-masque-nouveau-obligatoire-hopitaux-publics-cause-virus-respiratoire",
+          "published_at": "2026-12-02T09:48:23.508Z"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/sante/bronchiolite-le-port-du-masque-recommande-dans-les-hopitaux-d-ile-de-france_8312361.html",
+          "published_at": "2026-12-03T09:52:36+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "senat-revalorisation-enseignants-budget",
+      "category": "education",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Budget 2027 : les sénateurs votent une revalorisation des enseignants en milieu de carrière",
+      "summary": "Lors de l'examen des crédits de l'enseignement scolaire, rapporté le 4 décembre par Public Sénat, le Sénat a voté dans le budget 2027 une disposition de sa commission des finances pour améliorer la progression salariale des enseignants en milieu de carrière. Il a aussi adopté les amendements du ministre Édouard Geffray traduisant ses engagements du 26 octobre face au mouvement lycéen, dont l'annulation de suppressions de postes pour plafonner à 28 élèves des classes de seconde dans la moitié des établissements. Matignon a annoncé une conférence de presse lundi sur les lycéens et étudiants. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Les sénateurs veulent mieux payer les enseignants au milieu de leur carrière. Ils ont aussi voté des mesures promises aux lycéens.",
+      "why": "Ces votes concernent la rémunération des enseignants et la taille des classes de seconde.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Public Sénat : annulation de suppressions de postes pour un plafond de 28 élèves par classe de seconde dans la moitié des établissements, dans un premier temps.",
+          "source_id": "publicsenat",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "publicsenat",
+          "outlet": "Public Sénat",
+          "language": "fr",
+          "url": "https://www.publicsenat.fr/actualites/education/les-enseignants-francais-sont-devenus-les-smicards-de-lecole-europeenne-les-senateurs-votent-une-revalorisation-des-enseignants-dans-le-budget-2027",
+          "published_at": "2026-12-04T15:42:57+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "depp-baisse-eleves-premier-degre",
+      "category": "education",
+      "region": "federal",
+      "importance": "standard",
+      "title": "École : le nombre d'élèves du premier degré recule de 2,2 % à la rentrée 2026",
+      "summary": "Le nombre d'élèves du premier degré a reculé de 137 200 sur un an à la rentrée 2026, soit -2,2 %, selon une étude de la Depp, le service statistique du ministère de l'Éducation, publiée le 1er décembre et citée par 20 Minutes. La baisse était de 1,7 % un an plus tôt. Elle est plus forte en maternelle (-3,1 %) qu'en élémentaire (-1,8 %), et dans le public (-2,3 %) que dans le privé sous contrat (-1,7 %). (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Il y a moins d'enfants à l'école primaire, parce qu'il naît moins d'enfants. La baisse est la plus forte en maternelle.",
+      "why": "La baisse des effectifs pèse sur la carte scolaire et les fermetures de classes.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Depp, citée par 20 Minutes : -137 200 élèves dans le premier degré à la rentrée 2026 (-2,2 %).",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/societe/4267152-20261201-ecole-baisse-nombre-eleves-premier-degre-accelere",
+          "published_at": "2026-12-01T14:16:16.090Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "lormont-parents-troisieme-enseignant-cp",
+      "category": "education",
+      "region": "gironde",
+      "importance": "standard",
+      "title": "Lormont : des parents manifestent après un troisième changement d'enseignant en trois mois",
+      "summary": "Une quarantaine de parents d'élèves de l'école Marie-Curie de Lormont, près de Bordeaux, classée REP+, ont manifesté le 30 novembre contre un troisième changement d'enseignant en trois mois dans une classe de CP-CE1, rapporte 20 Minutes, citant France 3 Nouvelle-Aquitaine. Le premier changement avait suivi le départ à la retraite de l'enseignante titulaire en octobre. Le syndicat FSU-SNUipp dénonce aussi la situation. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Dans une école près de Bordeaux, une classe a changé trois fois d'enseignant depuis la rentrée. Les parents protestent.",
+      "why": "Les remplacements successifs pèsent sur les apprentissages d'élèves de CP en éducation prioritaire.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes : une quarantaine de parents ont manifesté devant l'école Marie-Curie de Lormont.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/bordeaux/4267293-20261202-gironde-parents-manifestent-apres-troisieme-enseignant-trois-mois-classe-cp",
+          "published_at": "2026-12-02T10:26:31.347Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "paris-periscolaire-281-suspensions",
+      "category": "petite-enfance",
+      "region": "paris",
+      "importance": "important",
+      "title": "Périscolaire à Paris : 281 agents suspendus depuis début 2026, dont 108 pour violences sexuelles supposées",
+      "summary": "La Ville de Paris a suspendu 281 agents du périscolaire depuis le début de 2026, dont 108 pour « violences sexuelles supposées » sur des enfants, a annoncé le 4 décembre le maire Emmanuel Grégoire, selon franceinfo et La Croix. Le précédent bilan, fin août, faisait état de 195 suspensions, dont 74 pour violences sexuelles. Plus de 230 enquêtes sont en cours dans les écoles et crèches de la capitale, et un plan d'action de 20 millions d'euros a été engagé, selon franceinfo.",
+      "summary_simple": "À Paris, de nombreux animateurs qui encadrent les enfants après l'école ont été écartés. Beaucoup sont soupçonnés de violences sexuelles.",
+      "why": "Le bilan concerne la sécurité des enfants accueillis dans les écoles et crèches parisiennes.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Emmanuel Grégoire, cité par franceinfo : des violences « systémiques et inacceptables ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Ville de Paris, citée par franceinfo : 281 suspensions depuis début 2026, dont 108 pour violences sexuelles supposées.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html",
+          "published_at": "2026-12-04T16:43:49+01:00"
+        },
+        {
+          "outlet_id": "lacroix",
+          "outlet": "La Croix",
+          "language": "fr",
+          "url": "https://www.la-croix.com/societe/periscolaire-a-paris-281-animateurs-suspendus-dont-108-pour-suspicions-de-violences-sexuelles-20261204",
+          "published_at": "2026-12-04T16:50:52+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "haute-commissaire-enfance-jouets-ia",
+      "category": "petite-enfance",
+      "region": "federal",
+      "importance": "standard",
+      "title": "La haute-commissaire à l'Enfance demande de suspendre la vente des jouets dotés d'IA",
+      "summary": "La haute-commissaire à l'Enfance, Sarah El Haïry, appelle à « suspendre la commercialisation » des jouets dotés d'intelligence artificielle « tant que leur innocuité n'est pas démontrée », a-t-elle déclaré le 3 décembre sur France Inter, selon franceinfo et 20 Minutes. Elle se joint aux inquiétudes exprimées au Royaume-Uni, où plus de 150 associations et experts demandent à Amazon et eBay de retirer ces produits. Elle s'interroge notamment sur les données enregistrées par ces jouets.",
+      "summary_simple": "Une responsable du gouvernement veut arrêter la vente de jouets avec intelligence artificielle. Elle s'inquiète pour la sécurité et les données des enfants.",
+      "why": "L'appel intervient avant Noël, au moment des achats de jouets.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Sarah El Haïry, citée par franceinfo : suspendre la commercialisation « tant que leur innocuité n'est pas démontrée ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-haute-commissaire-a-l-enfance-appelle-a-suspendre-la-commercialisation-des-jouets-dotes-d-ia-tant-que-leur-innocuite-n-est-pas-demontree_8312700.html",
+          "published_at": "2026-12-03T14:05:02+01:00"
+        },
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/societe/4267684-20261203-haute-commissaire-enfance-demande-suspension-vente-jouets-animes-ia",
+          "published_at": "2026-12-03T16:51:00.213Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "france-assureurs-per-tous-salaries",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Retraite : France Assureurs propose de généraliser le plan d'épargne retraite d'entreprise",
+      "summary": "France Assureurs propose de généraliser le plan d'épargne retraite (PER) d'entreprise à tous les salariés, a déclaré le 3 décembre sa présidente Florence Lustman, citée par 20 Minutes. L'association professionnelle estime que près de 12 millions de salariés n'ont pas accès à une solution d'épargne retraite collective, souvent en raison de la petite taille de leur employeur. 20 Minutes relève que des candidats de droite et d'extrême droite défendent aussi une part de capitalisation. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Les assureurs veulent que tous les salariés aient une épargne retraite par leur entreprise. Ce serait un complément à la retraite de base.",
+      "why": "La proposition nourrit le débat présidentiel sur la place de la capitalisation dans les retraites.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Florence Lustman, citée par 20 Minutes : « Nous proposons aujourd'hui de généraliser le PER d'entreprise à tous les salariés ».",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/societe/4267628-20261203-retraite-assureurs-militent-capitalisation-obligatoire-tous-salaries",
+          "published_at": "2026-12-03T14:02:01.767Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "amiel-retraites-effort-budget",
+      "category": "pensions",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Budget : David Amiel juge « indispensable » la réforme de l'abattement de 10 % des retraités",
+      "summary": "Invité de franceinfo le 4 décembre, le ministre David Amiel a jugé « indispensable » la réforme de l'abattement fiscal de 10 % dont bénéficient les retraités. Il a rappelé que le budget initial prévoyait, sur 54 milliards d'euros d'efforts en 2027, 5,5 milliards concernant les retraités, soit 10 % de l'effort, alors qu'ils représentent selon lui 25 % de la population. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Un ministre défend un changement de l'avantage fiscal des retraités. Il estime que les retraités participent moins que leur poids à l'effort budgétaire.",
+      "why": "La fiscalité des retraités est au cœur des négociations pour éviter une censure du budget.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "David Amiel sur franceinfo : 5,5 milliards d'euros d'efforts sur 54 milliards concerneraient les retraités, « 10 % de l'effort global ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html",
+          "published_at": "2026-12-04T08:39:47+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "ocde-arrets-maladie-plus-longs-france",
+      "category": "travail",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Arrêts maladie : leur durée moyenne a augmenté de 28 % en dix ans en France, selon l'OCDE",
+      "summary": "La durée moyenne des arrêts de travail pour maladie est passée en France de 3,2 semaines en 2015 à 4,1 semaines en 2025, selon une note de l'OCDE publiée le 2 décembre et citée par 20 Minutes, soit une hausse plus forte que la moyenne des pays de l'organisation (+23,5 %, à 2,7 semaines). La France passe de la septième à la cinquième place des pays de l'OCDE aux arrêts les plus longs, derrière la Norvège, la Slovénie, l'Espagne et la Finlande. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Les Français restent plus longtemps en arrêt maladie qu'il y a dix ans. La hausse est plus forte que chez la plupart des voisins.",
+      "why": "La durée des arrêts pèse sur les comptes de l'Assurance maladie et sur l'organisation du travail.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "OCDE, citée par 20 Minutes : 4,1 semaines d'arrêt maladie en moyenne en France en 2025, contre 3,2 en 2015.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/sante/4267451-20261202-duree-arrets-maladie-augmente-tout-ocde-davantage-france",
+          "published_at": "2026-12-02T18:31:04.016Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "pompiers-greve-casques-prefectures",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "standard",
+      "title": "En grève jusqu'à mi-février, les pompiers professionnels déposent leurs casques devant les préfectures",
+      "summary": "Les pompiers professionnels, qui ont reconduit leur grève jusqu'à mi-février 2027, ont mené le 4 décembre une journée d'action en déposant casques et cercueils devant les préfectures, rapportent franceinfo et Midi Libre. L'intersyndicale a remis aux préfets une lettre au ministre de l'Intérieur, Laurent Nuñez, l'exhortant à « agir ». Elle réclame un financement pérenne des services départementaux d'incendie et de secours, des recrutements et de meilleures conditions de travail.",
+      "summary_simple": "Les pompiers sont en grève et protestent devant les préfectures. Ils demandent plus de moyens et de personnel.",
+      "why": "Le mouvement porte sur les moyens des services de secours, sollicités par les feux et les interventions.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : grève reconduite jusqu'à mi-février, lettre de l'intersyndicale remise aux préfets pour le ministre de l'Intérieur.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html",
+          "published_at": "2026-12-04T16:24:17+01:00"
+        },
+        {
+          "outlet_id": "midilibre",
+          "outlet": "Midi Libre",
+          "language": "fr",
+          "url": "https://www.midilibre.fr/2026/12/04/greve-des-pompiers-un-sentiment-de-colere-de-ne-pas-etre-entendu-pourquoi-les-soldats-du-feu-sont-mobilises-partout-en-france-13686078.php",
+          "published_at": "2026-12-04T10:17:02+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "coordination-rurale-blocage-a20-lot",
+      "category": "syndicats",
+      "region": "lot",
+      "importance": "standard",
+      "title": "Lot : la Coordination rurale a bloqué l'autoroute A20 pour réclamer un revenu décent",
+      "summary": "Des agriculteurs de la Coordination rurale ont bloqué à partir du 1er décembre l'autoroute A20 dans le Lot, entre Cahors-Nord et Souillac, pour dénoncer leur faible revenu face à la hausse des coûts de production, rapporte 20 Minutes. « Notre principale revendication, c'est le revenu agricole », a déclaré le coprésident départemental Nicolas Espinaco. France 3 Occitanie indique le 4 décembre que l'autoroute a rouvert et que le syndicat promet d'autres actions avant Noël.",
+      "summary_simple": "Des agriculteurs ont bloqué une autoroute dans le Lot pendant plusieurs jours. Ils demandent de pouvoir vivre de leur travail.",
+      "why": "Le blocage a coupé un axe Toulouse-Brive et annonce d'autres mobilisations agricoles.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Nicolas Espinaco, coprésident de la Coordination rurale du Lot, cité par 20 Minutes : leur « principale revendication, c'est le revenu agricole ».",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:19:01+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/societe/4267333-20261202-revenu-decent-agriculteurs-coordination-rurale-bloquent-autoroute-a20-lot",
+          "published_at": "2026-12-02T12:06:45.221Z"
+        },
+        {
+          "outlet_id": "france3",
+          "outlet": "France 3 Régions",
+          "language": "fr",
+          "url": "https://france3-regions.franceinfo.fr/occitanie/lot/cahors/autoroute-a20-rouverte-les-agriculteurs-de-la-coordination-rurale-levent-le-blocage-mais-promettent-d-autres-actions-avant-noel-3460598.html",
+          "published_at": "2026-12-04T08:14:03+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:19:01+01:00"
+    },
+    {
+      "id": "ocde-abaisse-croissance-france-2026",
+      "category": "macro",
+      "region": "federal",
+      "importance": "important",
+      "title": "L'OCDE abaisse sa prévision de croissance pour la France à 0,2 % en 2026",
+      "summary": "L'OCDE a relevé le 4 décembre sa prévision de croissance mondiale pour 2026 à 3,2 %, mais l'a abaissée pour la France, rapportent franceinfo et Europe 1. La croissance française n'atteindrait que 0,2 % en 2026 (-0,2 point) et 0,5 % en 2027 (-0,2 point), avant un rebond attendu à 1,1 % en 2028, selon franceinfo. L'organisation juge la France « particulièrement exposée », citant des finances publiques exsangues, un processus budgétaire difficile et une présidentielle à l'issue incertaine.",
+      "summary_simple": "L'OCDE prévoit une croissance quasi nulle en France cette année. Elle cite les difficultés budgétaires et l'incertitude politique.",
+      "why": "Une croissance plus faible réduit les recettes publiques et complique le budget 2027.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "OCDE, citée par franceinfo : croissance française de 0,2 % en 2026 et 0,5 % en 2027.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html",
+          "published_at": "2026-12-04T12:37:45+01:00"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/economie/02-contre-32-locde-revoit-a-la-hausse-ses-previsions-de-croissance-globale-mais-la-france-reste-dans-une-perspective-atone-1251065",
+          "published_at": "2026-12-04T11:48:00+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "observatoire-inegalites-pauvrete-record",
+      "category": "macro",
+      "region": "federal",
+      "importance": "standard",
+      "title": "L'Observatoire des inégalités alerte sur un niveau record de pauvreté : 5,6 millions de personnes",
+      "summary": "L'Observatoire des inégalités a publié son cinquième rapport sur la pauvreté, qui fait état d'un niveau record de 5,6 millions de personnes pauvres en France, dont la moitié a moins de 30 ans, rapporte RFI le 4 décembre. Son directeur, Louis Maurin, estime que « les jeunes issus des classes populaires et les immigrés sont les plus touchés » et met en cause les politiques publiques de ces dernières années. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Une association compte 5,6 millions de pauvres en France, un record. La moitié a moins de 30 ans.",
+      "why": "Le rapport intervient en pleine campagne présidentielle, sur un sujet social central.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Louis Maurin, cité par RFI : « Les jeunes issus des classes populaires et les immigrés sont les plus touchés par la pauvreté ».",
+          "source_id": "rfi",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rfi",
+          "outlet": "RFI",
+          "language": "fr",
+          "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261204-pauvret%C3%A9-record-en-france-c-est-un-ph%C3%A9nom%C3%A8ne-lent-durable-et-tr%C3%A8s-profond-alerte-l-observatoire-des-in%C3%A9galit%C3%A9s",
+          "published_at": "2026-12-04T17:40:17+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "macron-trois-nouveaux-projets-smr",
+      "category": "energie",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Nucléaire : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs modulaires",
+      "summary": "Emmanuel Macron a annoncé le 3 décembre, lors du cinquième anniversaire du plan d'investissement France 2030, le passage en phase 2 de trois nouveaux projets de petits réacteurs nucléaires modulaires (SMR) : Otrera, Blue Capsule et NUWARD, rapportent franceinfo et Midi Libre. Ils s'ajoutent aux deux projets validés en mars. Selon franceinfo, le chef de l'État a confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs EPR.",
+      "summary_simple": "Le président soutient trois nouveaux projets de petits réacteurs nucléaires. Il doit aussi annoncer de grands réacteurs la semaine prochaine.",
+      "why": "Ces annonces orientent la production d'électricité française pour les prochaines décennies.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Emmanuel Macron, cité par franceinfo : « C'est une formidable accélération ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html",
+          "published_at": "2026-12-03T22:30:09+01:00"
+        },
+        {
+          "outlet_id": "midilibre",
+          "outlet": "Midi Libre",
+          "language": "fr",
+          "url": "https://www.midilibre.fr/2026/12/04/au-sommet-france-2030-emmanuel-macron-annonce-trois-projets-de-petits-reacteurs-nucleaires-modulaires-13685831.php",
+          "published_at": "2026-12-04T06:29:28+00:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "angers-reseaux-chaleur-hlm",
+      "category": "energie",
+      "region": "maine-et-loire",
+      "importance": "standard",
+      "title": "Angers : les réseaux de chaleur au bois s'étendent dans les HLM pour contenir les factures",
+      "summary": "À Angers, des logements sociaux du quartier de la Roseraie sont raccordés à des réseaux de chaleur alimentés au bois, rapporte franceinfo le 5 décembre. Un locataire cité dit avoir payé 909 euros de chauffage en 2025, contre 984 euros en 2024 et plus de 1 000 euros en 2023. Le reportage rappelle la hausse de 5,8 % du prix repère du gaz au 1er décembre. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "À Angers, des HLM sont chauffés par un réseau qui brûle du bois. Les factures de certains locataires ont baissé.",
+      "why": "Le prix du bois varie moins que celui du gaz, selon les acteurs cités, ce qui stabilise les factures.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : un locataire de la Roseraie a payé 909 euros de chauffage en 2025, contre 984 euros en 2024.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html",
+          "published_at": "2026-12-05T06:58:51+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "annee-2026-plus-chaude-france",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "title": "2026 sera l'année la plus chaude jamais enregistrée en France, annonce le gouvernement",
+      "summary": "Avec une température moyenne de 15 °C, l'année 2026 sera « la plus chaude jamais enregistrée en France », a annoncé le 3 décembre la ministre de la Transition écologique, Monique Barbut, lors du bilan climatique de l'année, rapporte franceinfo. L'anomalie atteint +3,3 °C par rapport à la période préindustrielle 1850-1900, selon franceinfo. La ministre a aussi évoqué 100 000 hectares brûlés cet été, « un triste record historique ». (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Il n'a jamais fait aussi chaud en France que cette année. La ministre parle aussi d'un record de surfaces brûlées.",
+      "why": "Le bilan climatique sert de base aux politiques d'adaptation au réchauffement.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Monique Barbut, citée par franceinfo : « Le panorama de l'année nous enjoint plus que jamais à l'action ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-annee-2026-a-ete-la-plus-chaude-jamais-enregistree-en-france-avec-une-temperature-moyenne-de-15-c-annonce-la-ministre-de-la-transition-ecologique_8312388.html",
+          "published_at": "2026-12-03T10:17:10+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "telethon-40e-edition-fiori",
+      "category": "societe",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le Téléthon fête sa 40e édition les 4 et 5 décembre, avec Patrick Fiori pour parrain",
+      "summary": "La 40e édition du Téléthon se tient les 4 et 5 décembre, rapporte RFI, qui rappelle que l'émission est apparue à la télévision française il y a 40 ans pour financer la recherche sur les maladies génétiques. Le chanteur Patrick Fiori en est le parrain, selon franceinfo, à qui il a dit avoir accepté « tout de suite ».",
+      "summary_simple": "Le Téléthon a lieu ce week-end pour la 40e fois. Il récolte des dons pour la recherche sur les maladies génétiques.",
+      "why": "Les dons financent la recherche et l'accompagnement des familles touchées par les maladies génétiques.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "RFI : la 40e édition du Téléthon se tient les 4 et 5 décembre 2026.",
+          "source_id": "rfi",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rfi",
+          "outlet": "RFI",
+          "language": "fr",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261203-40-ans-du-t%C3%A9l%C3%A9thon-les-visages-de-la-campagne-2026",
+          "published_at": "2026-12-03T23:52:53+00:00"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/societe/telethon/telethon-2026-j-ai-dit-oui-tout-de-suite-confie-patrick-fiori-parrain-de-la-40e-edition_8315091.html",
+          "published_at": "2026-12-04T17:40:08+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "bardella-convoi-bloque-guadeloupe",
+      "category": "regions",
+      "region": "guadeloupe",
+      "importance": "standard",
+      "title": "Guadeloupe : le convoi de Jordan Bardella bloqué par des manifestants, plaintes déposées",
+      "summary": "Le convoi de Jordan Bardella a été bloqué le 3 décembre au soir en Guadeloupe par des manifestants alors qu'il se rendait à une interview sur Guadeloupe la 1ère, rapportent franceinfo et Europe 1. Selon franceinfo, les gendarmes ont fait usage de gaz lacrymogène ; le député RN du Gard Yoann Gillet, visé par des jets d'eau et de projectiles, a porté plainte, et d'autres plaintes sont annoncées. Europe 1 évoque une soixantaine de militants insoumis et indépendantistes.",
+      "summary_simple": "Le président du RN a été bloqué par des opposants pendant sa visite en Guadeloupe. Son parti porte plainte.",
+      "why": "L'incident s'inscrit dans une campagne présidentielle marquée par des tensions, selon plusieurs responsables.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : une plainte a été déposée par le député RN Yoann Gillet après le blocage du convoi.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html",
+          "published_at": "2026-12-04T06:53:48+01:00"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/politique/une-violence-inouie-jordan-bardella-chahute-avant-son-arrivee-a-guadeloupe-la-1ere-par-une-cinquantaine-dopposants-1250912",
+          "published_at": "2026-12-04T07:58:00+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "vatry-fin-activite-fret-petits-colis",
+      "category": "regions",
+      "region": "marne",
+      "importance": "standard",
+      "title": "Marne : l'aéroport de Vatry va cesser son activité de fret, victime de la taxe sur les petits colis",
+      "summary": "Le département de la Marne a voté le 4 décembre la cessation de l'activité de fret de l'aéroport de Vatry, rapportent franceinfo et Europe 1. Selon son directeur général, Fabrice Pauquet, cité par franceinfo, l'aéroport recevait avant la taxe sur les petits colis, instaurée en mars, sept gros-porteurs par semaine en provenance de Chine, soit 100 tonnes de fret à l'import, contre « zéro » aujourd'hui. Environ 90 % des marchandises traitées venaient du commerce en ligne.",
+      "summary_simple": "Un aéroport de fret de la Marne va arrêter son activité. Les colis venus de Chine ont disparu depuis une nouvelle taxe.",
+      "why": "La fermeture touche un équipement régional et illustre l'effet de la taxe sur les petits colis.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Fabrice Pauquet, cité par franceinfo : « On avait 100 tonnes de fret à l'import par semaine. Aujourd'hui, on en a zéro ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-de-vatry-dans-la-marne-va-cesser-son-activite-de-fret-mise-a-mal-par-la-taxe-sur-les-petits-colis_8314905.html",
+          "published_at": "2026-12-04T16:06:18+01:00"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/societe/laeroport-de-vatry-fermera-progressivement-victime-de-la-taxe-sur-les-petits-colis-1251323",
+          "published_at": "2026-12-04T17:10:17+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "venissieux-tramway-collision-blesses",
+      "category": "regions",
+      "region": "rhone",
+      "importance": "standard",
+      "title": "Vénissieux : un tramway déraille après une collision avec une voiture, une dizaine de blessés",
+      "summary": "Un tramway de la ligne T4 a déraillé le 4 décembre vers 18 h 40 après une collision avec une voiture dans le quartier des Minguettes, à Vénissieux (Rhône), rapporte Le Progrès, qui faisait d'abord état de neuf blessés. franceinfo indique dix blessés, dont un grave.",
+      "summary_simple": "Un tramway est sorti des rails près de Lyon après avoir heurté une voiture. Une dizaine de personnes sont blessées.",
+      "why": "L'accident a touché une ligne de tramway très fréquentée de la métropole de Lyon.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : dix blessés, dont un grave, dans la collision entre un tramway et une voiture près de Lyon.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "leprogres",
+          "outlet": "Le Progrès",
+          "language": "fr",
+          "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/04/un-tramway-deraille-apres-avoir-percute-une-voiture-neuf-blesses-a-venissieux",
+          "published_at": "2026-12-04T18:48:00Z"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/faits-divers/accident/un-tramway-et-une-voiture-entrent-en-collision-pres-de-lyon-dix-blesses-dont-un-grave_8315457.html",
+          "published_at": "2026-12-04T23:32:35+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "ile-de-france-tarifs-transports-2027",
+      "category": "regions",
+      "region": "ile-de-france",
+      "importance": "standard",
+      "title": "Île-de-France : le passe Navigo annuel dépassera 1 000 euros en 2027",
+      "summary": "Île-de-France Mobilités a annoncé le 30 novembre ses tarifs 2027, en hausse de 2,8 %, rapporte 20 Minutes. Le passe Navigo annuel passe de 998,80 à 1 027,40 euros et le mensuel de 90,80 à 93,40 euros. Le ticket métro-train coûtera 2,60 euros et le ticket bus-tram 2,10 euros. IDFM justifie la hausse par le renouvellement des trains, RER et métros. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Les transports en commun franciliens coûteront plus cher en 2027. L'abonnement annuel dépasse 1 000 euros.",
+      "why": "La hausse touche des millions d'usagers quotidiens des transports franciliens.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Île-de-France Mobilités, citée par 20 Minutes : passe Navigo annuel à 1 027,40 euros en 2027.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/societe/4267454-20261202-transports-ile-france-navigo-annuel-plus-1-000-euros-ticket-2-60-euros-voici-nouveaux-tarifs-2027",
+          "published_at": "2026-12-02T19:08:41.503Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "leon-marchand-records-du-monde-pekin",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Mondiaux en petit bassin : Léon Marchand enchaîne les records du monde à Pékin",
+      "summary": "Léon Marchand a remporté le 3 décembre le titre mondial du 200 m papillon en petit bassin à Pékin en battant le record du monde en 1'46\"30, rapporte franceinfo. Le 4 décembre, il a battu le record du monde du 200 m nage libre en 1'38\"42 en lançant le relais 4x200 m, dont l'équipe de France a pris l'argent derrière les États-Unis, selon Europe 1, qui parle de son troisième record du monde de la semaine.",
+      "summary_simple": "Le nageur français bat plusieurs records du monde aux championnats de Pékin. Il gagne aussi un titre et une médaille d'argent en relais.",
+      "why": "Ces performances font de Léon Marchand la figure de ces championnats du monde.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Europe 1 : record du monde du 200 m nage libre en petit bassin en 1'38\"42, le 4 décembre.",
+          "source_id": "europe1",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-bat-encore-le-record-du-monde-sur-200-m-papillon-et-decroche-son-deuxieme-titre-mondial-en-petit-bassin_8312535.html",
+          "published_at": "2026-12-03T13:00:14+01:00"
+        },
+        {
+          "outlet_id": "europe1",
+          "outlet": "Europe 1",
+          "language": "fr",
+          "url": "https://www.europe1.fr/sport/mondiaux-petit-bassin-leon-marchand-bat-le-record-du-monde-du-200-m-nage-libre-1251218",
+          "published_at": "2026-12-04T14:52:39+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "ligue-1-droits-tv-decision-reportee",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Ligue 1 : la décision sur l'appel d'offres des droits TV reportée de plusieurs jours",
+      "summary": "La Ligue de football professionnel a reporté de plusieurs jours sa décision sur l'appel d'offres des droits TV de la Ligue 1 pour 2027-2032, rapportent franceinfo et 20 Minutes. Selon 20 Minutes, des offres de beIN Sports et de Disney+ ont été déposées le 3 décembre, et le prix de réserve fixé par la Ligue n'aurait « pas été atteint », selon une source au fait des négociations. Ligue 1+ pourrait continuer à diffuser le championnat au moins jusqu'en 2029.",
+      "summary_simple": "La Ligue n'a pas encore choisi qui diffusera le championnat de France à partir de 2027. Les offres reçues seraient trop basses.",
+      "why": "Les droits TV sont la principale ressource des clubs professionnels français.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes : offres de beIN Sports et de Disney+ déposées, prix de réserve « pas atteint » selon une source.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/la-decision-pour-l-appel-d-offres-des-droits-tv-de-la-ligue-1-reportee-de-plusieurs-jours-par-la-ligue-de-football-professionnel_8315460.html",
+          "published_at": "2026-12-04T23:28:21+01:00"
+        },
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/sport/football/ligue-1/4267995-20261204-ligue-1-decision-appel-offres-droits-tv-reportee",
+          "published_at": "2026-12-04T21:55:29.411Z"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "jo-2030-epreuves-relocalisees-serre-chevalier",
+      "category": "sport",
+      "region": "hautes-alpes",
+      "importance": "standard",
+      "title": "JO d'hiver 2030 : trois épreuves relocalisées à Serre Chevalier pour raisons environnementales",
+      "summary": "Les organisateurs des Jeux d'hiver Alpes 2030 ont confirmé le 4 décembre la relocalisation du ski de bosses, du saut acrobatique et du big air au sein de la station de Serre Chevalier (Hautes-Alpes), rapporte franceinfo. Selon le comité d'organisation, les études sur la piste de la Casse du bœuf, à La Salle-les-Alpes, ont identifié des impacts significatifs sur des espèces protégées et en matière de défrichement. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Trois épreuves des Jeux d'hiver de 2030 changeront de piste. Le premier site menaçait des espèces protégées.",
+      "why": "La décision illustre les contraintes environnementales des Jeux de 2030 dans les Alpes françaises.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Cojop Alpes 2030, cité par franceinfo : des « impacts environnementaux significatifs, notamment sur des espèces protégées ».",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/les-epreuves-de-ski-de-bosses-saut-acrobatique-et-big-air-des-jo-2030-relocalisees-pour-raisons-environnementales_8315037.html",
+          "published_at": "2026-12-04T17:12:53+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "orsay-acquiert-caillebotte-boulevard-vu-d-en-haut",
+      "category": "culture",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le musée d'Orsay acquiert « Boulevard vu d'en haut » de Gustave Caillebotte",
+      "summary": "Le musée d'Orsay a acquis le tableau « Boulevard vu d'en haut », peint en 1880 par Gustave Caillebotte depuis le balcon de l'appartement familial du boulevard Haussmann, rapporte franceinfo le 4 décembre. L'œuvre, classée trésor national, a été achetée grâce au mécénat d'une grande banque française. Orsay possède désormais 16 œuvres de Caillebotte, 13 peintures et trois pastels, selon franceinfo. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le musée d'Orsay achète un tableau célèbre de Caillebotte. Il montre un boulevard parisien vu d'un balcon.",
+      "why": "L'acquisition enrichit une collection publique d'une œuvre classée trésor national.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo : Orsay possède désormais 16 œuvres de Gustave Caillebotte, dont 13 peintures.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/un-nouveau-tableau-du-peintre-gustave-caillebotte-pour-le-musee-d-orsay_8313858.html",
+          "published_at": "2026-12-04T08:43:57+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "goncourt-lyceens-lilia-hassaine",
+      "category": "culture",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le prix Goncourt des lycéens décerné à Lilia Hassaine pour « JE »",
+      "summary": "Les quelque 2 000 lycéens d'une cinquantaine d'établissements ont décerné le prix Goncourt des lycéens à Lilia Hassaine pour « JE », paru chez Gallimard, rapporte La Croix le 4 décembre. Le journal rappelle que la dernière sélection du prix Goncourt était composée de romans publiés par les maisons du groupe Madrigall, ce qui a nourri le débat sur la concentration de l'édition. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Des lycéens de toute la France ont choisi le roman de Lilia Hassaine. Le livre s'appelle « JE ».",
+      "why": "Ce prix, choisi par des lycéens, compte parmi les plus suivis de la rentrée littéraire.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La Croix : prix Goncourt des lycéens attribué à Lilia Hassaine pour « JE » (Gallimard).",
+          "source_id": "lacroix",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lacroix",
+          "outlet": "La Croix",
+          "language": "fr",
+          "url": "https://www.la-croix.com/a-vif/lilia-hassaine-prix-goncourt-des-lyceens-des-jeunes-qui-lisent-20261204",
+          "published_at": "2026-12-04T19:25:11+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "air-france-klm-devient-aravel-group",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Air France-KLM change de nom et devient Aravel Group",
+      "summary": "Le groupe franco-néerlandais Air France-KLM a présenté le 3 décembre à Paris son nouveau nom, Aravel Group, pour « art of travel », rapportent 20 Minutes et franceinfo. Selon Catherine Villar, directrice de la stratégie des marques, citée par 20 Minutes, ce nom doit mieux représenter les marques de la maison mère : Air France, KLM, Transavia et le programme Flying Blue, avant l'intégration de SAS.",
+      "summary_simple": "La maison mère d'Air France et de KLM change de nom. Les compagnies gardent leur propre nom.",
+      "why": "Le changement concerne une société cotée à la Bourse de Paris, l'un des premiers groupes aériens européens.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes : Air France-KLM, nom du groupe depuis 2004, s'appelle désormais Aravel Group.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/economie/4267685-20261203-avion-air-france-klm-change-nom-devient-aravel-group",
+          "published_at": "2026-12-03T17:42:12.844Z"
+        },
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/22-ans-apres-sa-creation-le-groupe-air-france-klm-rebaptise-aravel_8313027.html",
+          "published_at": "2026-12-03T20:00:01+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "cac40-cloture-4-decembre-semaine",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le CAC 40 termine la semaine à 8 347,40 points, en hausse de 2,35 % sur cinq séances",
+      "summary": "Le CAC 40 a clôturé vendredi 4 décembre à 8 347,40 points, en baisse de 0,22 % sur la séance, selon Boursorama et l'API Yahoo Finance. Sur la semaine, l'indice gagne 2,35 % par rapport à la clôture du 27 novembre (8 156,09 points), d'après les données Yahoo Finance. Il avait atteint 8 365,59 points le 3 décembre. Ces relevés ne sont pas un conseil d'investissement.",
+      "summary_simple": "Le principal indice de la Bourse de Paris a progressé cette semaine. Il a un peu reculé vendredi.",
+      "why": "Le CAC 40 sert de baromètre de la confiance des investisseurs dans les grandes entreprises françaises.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Boursorama : CAC 40 à 8 347,40 points, -0,22 %, le 4 décembre.",
+          "source_id": "boursorama",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Yahoo Finance : clôture du 27 novembre à 8 156,09 points.",
+          "source_id": "yahoo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "boursorama",
+          "outlet": "Boursorama",
+          "language": "fr",
+          "url": "https://www.boursorama.com/bourse/indices/cours/1rPCAC/"
+        },
+        {
+          "outlet_id": "yahoo",
+          "outlet": "Yahoo Finance",
+          "language": "fr",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFCHI?interval=1d&range=1mo"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "sbf120-cloture-4-decembre",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le SBF 120 a clôturé le 4 décembre à 6 315,33 points, en baisse de 0,22 %",
+      "summary": "Le SBF 120 a terminé la séance du vendredi 4 décembre à 6 315,33 points, en recul de 0,22 % par rapport à la veille (6 329,44 points), selon l'API Yahoo Finance, horodatée à 18 h 05, heure de Paris. Ce relevé n'est pas un conseil d'investissement. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "L'indice des 120 grandes valeurs de Paris a un peu baissé vendredi. Il reste au-dessus de 6 300 points.",
+      "why": "Le SBF 120 donne une image plus large de la Bourse de Paris que le CAC 40.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Yahoo Finance : SBF 120 à 6 315,33 points le 4 décembre, contre 6 329,44 la veille.",
+          "source_id": "yahoo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "yahoo",
+          "outlet": "Yahoo Finance",
+          "language": "fr",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESBF120?interval=1d&range=10d"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "taux-dix-ans-france-baisse-4-59",
+      "category": "taux",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Le taux d'emprunt à dix ans de la France recule à 4,59 %, au plus bas depuis septembre",
+      "summary": "Le taux d'emprunt de l'État français à dix ans a baissé le 2 décembre jusqu'à 4,59 % vers 17 heures, son plus bas niveau depuis début septembre, soit -0,11 point sur la veille, rapporte 20 Minutes. L'écart avec le taux allemand s'est réduit à 1,27 point, contre plus de 1,70 point en octobre. Le journal relie ce mouvement à la percée de David Lisnard dans les sondages, qui rendrait moins probable aux yeux des investisseurs un duel Le Pen-Mélenchon. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "L'État français emprunte un peu moins cher sur les marchés. L'écart avec l'Allemagne se réduit.",
+      "why": "Le coût de la dette publique dépend directement de ce taux.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "20 Minutes : taux à dix ans à 4,59 % le 2 décembre vers 17 heures, écart avec l'Allemagne à 1,27 point.",
+          "source_id": "20minutes",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "20minutes",
+          "outlet": "20 Minutes",
+          "language": "fr",
+          "url": "https://www.20minutes.fr/economie/4267449-20261202-taux-emprunt-france-baisse-coup-lisnard-melenchon",
+          "published_at": "2026-12-02T18:15:31.308Z"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
+    },
+    {
+      "id": "lactalis-hausse-prix-lait-mars-2027",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Lactalis augmentera une partie du prix du lait payé aux éleveurs au 1er mars 2027",
+      "summary": "Le groupe Lactalis a annoncé le 4 décembre qu'il augmenterait de 14,30 euros pour 1 000 litres, à partir du 1er mars 2027, une partie du prix du lait payé aux éleveurs français, celle du lait destiné aux produits de consommation courante, rapporte franceinfo d'après ICI Mayenne. Selon ICI Mayenne, les éleveurs toucheraient environ 300 à 400 euros de plus par mois, hors fluctuations des marchés mondiaux. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le géant du lait va payer un peu plus cher le lait des éleveurs à partir de mars. La hausse ne concerne qu'une partie du lait.",
+      "why": "Le prix du lait conditionne le revenu des éleveurs, au cœur des mobilisations agricoles.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "franceinfo, d'après ICI Mayenne : +14,30 euros pour 1 000 litres à partir du 1er mars 2027.",
+          "source_id": "franceinfo",
+          "verified_at": "2026-12-05T07:20:46+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "franceinfo",
+          "outlet": "franceinfo",
+          "language": "fr",
+          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html",
+          "published_at": "2026-12-04T20:37:28+01:00"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:20:46+01:00"
     }
   ],
   "laws": [],
@@ -2910,17 +4369,17 @@
     "disclaimer": "information, pas un conseil financier",
     "recap": {
       "period": {
-        "start": "2026-11-24",
-        "end": "2026-12-01"
+        "start": "2026-11-30",
+        "end": "2026-12-04"
       },
-      "title": "Clôtures de Paris du 24 novembre au 1er décembre 2026",
-      "summary": "Le CAC 40 a clôturé le 1er décembre 2026 à 8 217,69 points, en hausse de 0,829 % sur la veille (8 150,11), selon l'API Yahoo Finance, horodatée à 18:05 heure de Paris. Boursorama affichait 8 217,69 points, soit +0,83 %. Entre la clôture du 24 novembre (8 040,49) et celle du 1er décembre, l'écart est de 2.204 %. Le SBF 120 a fini à 6 216,53 points, +0,85 % selon Yahoo Finance. Ces relevés ne sont pas un conseil d'investissement.",
+      "title": "Clôtures de Paris du 30 novembre au 4 décembre 2026",
+      "summary": "Le CAC 40 a clôturé le vendredi 4 décembre 2026 à 8 347,40 points, en baisse de 0,22 % sur la séance, selon Boursorama et l'API Yahoo Finance (horodatage 18:05, heure de Paris). Sur la semaine, l'indice gagne 2,346 % par rapport à la clôture du vendredi 27 novembre (8 156,09 points), d'après Yahoo Finance. Le SBF 120 a fini à 6 315,33 points, -0,22 % selon Yahoo Finance. Ces relevés ne sont pas un conseil d'investissement.",
       "highlights": [
         {
           "instrument_id": "cac40",
           "label": "CAC 40",
-          "change_pct": 2.204,
-          "note": "Écart entre les clôtures Yahoo du 24 novembre (8 040,49) et du 1er décembre (8 217,69)."
+          "change_pct": 2.346,
+          "note": "Écart entre les clôtures Yahoo du 27 novembre (8 156,09) et du 4 décembre (8 347,40)."
         }
       ]
     },
@@ -2931,24 +4390,23 @@
         "symbol": "^FCHI",
         "name": "CAC 40",
         "currency": "EUR",
-        "price": 8217.69,
-        "change_24h": 0.829,
-        "change_7d": 2.204,
+        "price": 8347.4,
+        "change_24h": -0.217,
+        "change_7d": 2.346,
         "change_1y": null,
         "change_unit": "percent",
         "sparkline": [
-          8146.83,
-          8080.74,
-          7927.75,
-          8044.84,
           8040.49,
           7980.57,
           8108.74,
           8156.09,
           8150.11,
-          8217.69
+          8217.69,
+          8359.09,
+          8365.59,
+          8347.4
         ],
-        "as_of": "2026-12-01T18:05:02+01:00",
+        "as_of": "2026-12-04T18:05:02+01:00",
         "source": "Yahoo Finance, API chart ^FCHI, fuseau Europe/Paris indiqué par le fournisseur"
       },
       {
@@ -2957,31 +4415,46 @@
         "symbol": "^SBF120",
         "name": "SBF 120",
         "currency": "EUR",
-        "price": 6216.53,
-        "change_24h": 0.85,
+        "price": 6315.33,
+        "change_24h": -0.223,
         "change_7d": null,
         "change_1y": null,
         "change_unit": "percent",
         "sparkline": [
-          6216.53
+          6329.44,
+          6315.33
         ],
-        "as_of": "2026-12-01T18:05:02+01:00",
+        "as_of": "2026-12-04T18:05:02+01:00",
         "source": "Yahoo Finance, API chart ^SBF120, fuseau Europe/Paris indiqué par le fournisseur"
       }
     ]
   },
   "agenda": [
     {
-      "id": "agenda-greve-1er-decembre",
-      "date": "2026-12-01",
-      "kind": "strike",
-      "title": "Journée de grève et de manifestations dans plus de 150 villes",
-      "summary": "Appel notamment de la CGT et de la CFDT, dans le public et, pour ces deux syndicats, dans le privé.",
-      "related_id": "greve-1er-decembre-fonction-publique-prive",
+      "id": "agenda-lecornu-annonces-lyceens",
+      "date": "2026-12-07",
+      "kind": "meeting",
+      "title": "Conférence de presse du Premier ministre sur les lycéens et les étudiants",
+      "summary": "Matignon a annoncé des « annonces importantes concernant les lycéens et les étudiants » dans le cadre du budget, selon Public Sénat.",
+      "related_id": "senat-revalorisation-enseignants-budget",
       "sources": [
         {
-          "label": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html"
+          "label": "Public Sénat, 4 décembre 2026",
+          "url": "https://www.publicsenat.fr/actualites/education/les-enseignants-francais-sont-devenus-les-smicards-de-lecole-europeenne-les-senateurs-votent-une-revalorisation-des-enseignants-dans-le-budget-2027"
+        }
+      ]
+    },
+    {
+      "id": "agenda-annonce-epr",
+      "date": "2026-12-08",
+      "kind": "meeting",
+      "title": "Annonce attendue de huit nouveaux réacteurs EPR par Emmanuel Macron",
+      "summary": "Le chef de l'État a confirmé le 3 décembre qu'il annoncerait mardi huit nouveaux grands réacteurs EPR, selon franceinfo.",
+      "related_id": "macron-trois-nouveaux-projets-smr",
+      "sources": [
+        {
+          "label": "franceinfo, 3 décembre 2026",
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html"
         }
       ]
     },
@@ -3137,7 +4610,7 @@
         "section": "Partage du pouvoir avec le Parlement",
         "url": "https://www.publicsenat.fr/app/uploads/2025/10/DPG-Sebastien-Lecornu.pdf"
       },
-      "outcome": "Le 1er décembre 2026, BFMTV rapporte qu'il évoquera le 2 décembre l'engagement de la responsabilité du gouvernement, et une saisine du Conseil d'État sur des ordonnances et une loi spéciale. Public Sénat cite Patrick Kanner : aucune option n'est arrêtée. Aucune des deux sources n'établit qu'un 49.3 a été engagé ce jour. Statut en cours.",
+      "outcome": "Le 2 décembre 2026, le Conseil des ministres a autorisé un recours éventuel à l'article 49.3 pour les budgets de l'État et de la Sécurité sociale ; le porte-parole Mathieu Lefèvre précise que cela « ne préjuge évidemment en rien du choix définitif » (20 Minutes). Aucune source consultée au 5 décembre n'établit qu'il a été engagé. Statut en cours.",
       "status": "en_cours",
       "sources": [
         {
@@ -3151,6 +4624,10 @@
         {
           "label": "Public Sénat, 1er décembre 2026",
           "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-un-premier-round-de-negociations-avec-sebastien-lecornu-laisse-les-parlementaires-socialistes-sur-leur-faim"
+        },
+        {
+          "label": "20 Minutes, 2 décembre 2026",
+          "url": "https://www.20minutes.fr/politique/4267366-20261202-budget-2027-conseil-ministres-autorise-utilisation-49-3-placant-lecornu-merci-rn"
         }
       ]
     },
