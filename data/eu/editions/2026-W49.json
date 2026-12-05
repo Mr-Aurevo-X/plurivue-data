@@ -7,16 +7,16 @@
     "end": "2026-12-06"
   },
   "country": "eu",
-  "date": "2026-12-01",
-  "generated_at": "2026-12-02T00:07:08+01:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:21:48+01:00",
   "sample": false,
   "language": "fr",
-  "title": "Union européenne — semaine du 30 novembre au 6 décembre 2026 (état au soir du 1er décembre)",
+  "title": "Union européenne — semaine du 30 novembre au 6 décembre 2026 (état au samedi 5 décembre)",
   "title_i18n": {
-    "nl": "Europese Unie — week van 30 november tot 6 december 2026 (stand op de avond van 1 december)",
-    "en": "European Union — week of 30 November to 6 December 2026 (as of the evening of 1 December)"
+    "nl": "Europese Unie — week van 30 november tot 6 december 2026 (stand op zaterdag 5 december)",
+    "en": "European Union — week of 30 November to 6 December 2026 (as of Saturday 5 December)"
   },
-  "sources_note": "Édition hebdomadaire en cours (semaine du 30 novembre au 6 décembre 2026), mise à jour le mardi 1er décembre au soir, heure de Bruxelles. Les sujets déjà en ligne sont conservés. S'y ajoutent les faits du jour : accord provisoire sur le MACF, plateforme logement, avis Schengen sur Chypre, Global Gateway télécoms, évaluation préliminaire du paiement espagnol du plan de relance, avances du Fonds de solidarité, accords PNR, application de voyage numérique et aide à Haïti. Le site du Conseil refuse les requêtes automatisées : ses communiqués du 1er décembre ont été lus via l'index de recherche. Les promesses citent les orientations du 18 juillet 2024 et le programme de travail 2027 du 4 novembre 2026, aux pages lues dans les PDF.",
+  "sources_note": "Édition hebdomadaire de la semaine du 30 novembre au 6 décembre 2026, mise à jour le samedi 5 décembre au matin, heure de Bruxelles. Tous les sujets déjà en ligne sont conservés. S'y ajoutent huit sujets de la semaine : conclusions préliminaires contre Meta sur les publicités frauduleuses, interdiction des applications d'IA de « dénudage », directive sur le travail via les plateformes, paquet sur la sécurité énergétique, accord provisoire sur le contrôle technique, position du Conseil sur le trafic d'armes à feu, protocole de pêche UE-Mauritanie et candidature de Roberta Metsola à un troisième mandat. Les sites du Conseil, de l'Associated Press et d'Euronews refusent les requêtes automatisées : leurs pages ont été lues via l'index de recherche. Les promesses citent les orientations du 18 juillet 2024 et le programme de travail 2027 du 4 novembre 2026, aux pages lues dans les PDF ; aucun statut n'a changé cette semaine.",
   "sources": [
     {
       "id": "consilium",
@@ -343,6 +343,30 @@
       "outlet": "Commission — aide humanitaire (ECHO)",
       "language": "en",
       "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/"
+    },
+    {
+      "id": "dg-move",
+      "outlet": "Commission — mobilité et transports (DG MOVE)",
+      "language": "en",
+      "url": "https://transport.ec.europa.eu/"
+    },
+    {
+      "id": "dg-mare",
+      "outlet": "Commission — océans et pêche (DG MARE)",
+      "language": "en",
+      "url": "https://oceans-and-fisheries.ec.europa.eu/"
+    },
+    {
+      "id": "maltatoday",
+      "outlet": "MaltaToday",
+      "language": "en",
+      "url": "https://www.maltatoday.com.mt/"
+    },
+    {
+      "id": "apnews",
+      "outlet": "Associated Press",
+      "language": "en",
+      "url": "https://apnews.com/"
     }
   ],
   "stories": [
@@ -2105,6 +2129,414 @@
       "image": null,
       "verification": "cross_checked",
       "written_at": "2026-12-01T23:20:00+01:00"
+    },
+    {
+      "id": "meta-dsa-publicites-arnaques",
+      "category": "numerique",
+      "region": "europe",
+      "importance": "important",
+      "title": "Services numériques : la Commission accuse à titre préliminaire Meta de laisser passer des publicités frauduleuses",
+      "summary": "La Commission a conclu à titre préliminaire, le 3 décembre 2026, que Meta enfreint le règlement sur les services numériques faute d'avoir correctement évalué et limité le risque de publicités frauduleuses sur Facebook et Instagram, dont de fausses publicités d'investissement créées par IA. Selon elle, ces annonces ont généré des milliards d'affichages dans l'Union. Meta peut répondre ; si les griefs sont confirmés, l'amende peut atteindre 6 % du chiffre d'affaires mondial. Selon l'Associated Press, Meta « rejette fermement » ces conclusions.",
+      "summary_simple": "Bruxelles reproche provisoirement à Meta de ne pas protéger assez les utilisateurs de Facebook et d'Instagram contre les fausses publicités. Meta conteste. Une amende reste possible.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Conclusions préliminaires du 3 décembre 2026 : Meta n'aurait pas correctement évalué ni atténué le risque de publicités frauduleuses sur Facebook et Instagram.",
+          "source_id": "ec-digital",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Amende possible jusqu'à 6 % du chiffre d'affaires mondial annuel si les conclusions sont confirmées.",
+          "source_id": "ec-digital",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Meta dit rejeter fermement les conclusions et affirme avoir supprimé 16 millions de comptes liés à des arnaques et 159 millions de publicités en un an.",
+          "source_id": "apnews",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ec-digital",
+          "outlet": "Commission — Stratégie numérique",
+          "language": "en",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+          "published_at": "2026-12-03"
+        },
+        {
+          "outlet_id": "apnews",
+          "outlet": "Associated Press",
+          "language": "en",
+          "url": "https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774"
+        }
+      ],
+      "verification": "cross_checked",
+      "summary_detailed": "La Commission a conclu à titre préliminaire, le 3 décembre 2026, que Meta enfreint le règlement sur les services numériques faute d'avoir correctement évalué et limité le risque de publicités frauduleuses sur Facebook et Instagram. Selon la Commission, des millions de ces annonces ont généré des milliards d'affichages dans l'Union ; elle cite notamment de fausses publicités d'investissement créées par IA qui usurpent l'image de personnalités. Meta peut consulter le dossier et répondre ; si les griefs sont confirmés, l'amende peut atteindre 6 % du chiffre d'affaires mondial. Selon l'Associated Press, Meta « rejette fermement » ces conclusions et dit avoir supprimé 16 millions de comptes liés à des arnaques en un an.",
+      "image": null,
+      "written_at": "2026-12-05T07:21:48+01:00"
+    },
+    {
+      "id": "ia-interdiction-applications-denudage",
+      "category": "numerique",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Règlement sur l'IA : l'interdiction des applications de « dénudage » s'applique depuis le 2 décembre",
+      "summary": "Depuis le 2 décembre 2026, le règlement européen sur l'IA interdit dans l'Union les systèmes qui produisent des contenus sexuels intimes non consentis, dont les applications de « dénudage », ou du matériel pédopornographique, selon la Commission. Les amendes peuvent atteindre 35 millions d'euros ou 7 % du chiffre d'affaires mondial. Le même jour, la Commission a envoyé des demandes d'informations à Google Play, à l'App Store d'Apple, à Google Search et à Meta ; Euronews rappelle qu'une telle demande ne signifie pas en soi une infraction.",
+      "summary_simple": "Les applications d'IA qui fabriquent de fausses images dénudées de personnes réelles sont interdites dans l'UE depuis le 2 décembre. Bruxelles interroge Apple, Google et Meta.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Interdiction applicable depuis le 2 décembre 2026 aux systèmes d'IA générant des contenus sexuels intimes non consentis ou du matériel pédopornographique.",
+          "source_id": "ec-digital",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Amendes jusqu'à 35 millions d'euros ou 7 % du chiffre d'affaires annuel mondial.",
+          "source_id": "ec-digital",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Henna Virkkunen : les faux nus non consentis sont une forme de violence fondée sur le genre, visant surtout les femmes et les filles.",
+          "source_id": "ec-digital",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Demandes d'informations envoyées à Google Play, à l'App Store d'Apple, à Google Search et à Meta ; elles n'impliquent pas en soi une infraction.",
+          "source_id": "euronews",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "ec-digital",
+          "outlet": "Commission — Stratégie numérique",
+          "language": "fr",
+          "url": "https://digital-strategy.ec.europa.eu/fr/news/eu-ban-ai-nudification-apps-starts-apply",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "euronews",
+          "outlet": "Euronews",
+          "language": "en",
+          "url": "https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect",
+          "published_at": "2026-12-02T14:59:00+01:00"
+        }
+      ],
+      "verification": "cross_checked",
+      "summary_detailed": "Depuis le 2 décembre 2026, le règlement européen sur l'intelligence artificielle interdit de mettre sur le marché, de mettre en service ou d'utiliser dans l'Union des systèmes d'IA qui produisent des contenus sexuels intimes non consentis, dont les applications de « dénudage », ou du matériel pédopornographique, selon la Commission. Les amendes peuvent atteindre 35 millions d'euros ou 7 % du chiffre d'affaires mondial. Le même jour, la Commission a envoyé, au titre du règlement sur les services numériques, des demandes d'informations à Google Play, à l'App Store d'Apple, à Google Search et à Meta. Euronews rappelle qu'une telle demande ne signifie pas en soi qu'une infraction a été commise. Un projet de lignes directrices est ouvert aux commentaires jusqu'au 8 janvier 2027.",
+      "image": null,
+      "written_at": "2026-12-05T07:21:48+01:00"
+    },
+    {
+      "id": "travail-plateformes-directive-applicable",
+      "category": "economie-bce",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Travail via les plateformes : la directive européenne s'applique depuis le 2 décembre",
+      "summary": "La directive (UE) 2024/2831 sur le travail via des plateformes devait être transposée pour le 2 décembre 2026, date que la Commission présente comme l'entrée en application de nouveaux droits. Elle instaure une présomption légale d'emploi : si une plateforme contrôle et dirige le travail, la personne est présumée salariée et la plateforme doit prouver le contraire. Les travailleurs doivent être informés des décisions automatisées, et la fermeture d'un compte doit être décidée par un humain. Selon le texte, la présomption n'a pas d'effet rétroactif.",
+      "summary_simple": "Livreurs, chauffeurs et autres travailleurs passant par une appli ont de nouveaux droits dans l'UE : ils sont présumés salariés si la plateforme dirige leur travail.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Présomption légale d'emploi : si la plateforme contrôle et dirige le travail, la charge de la preuve de l'indépendance lui revient.",
+          "source_id": "commission",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Les décisions de restreindre, suspendre ou fermer un compte doivent être prises par un être humain.",
+          "source_id": "commission",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Directive (UE) 2024/2831 du 23 octobre 2024 relative à l'amélioration des conditions de travail dans le cadre du travail via une plateforme.",
+          "source_id": "eurlex",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://commission.europa.eu/news-and-media/news/gig-economy-rights-platform-workers-reinforced-2026-12-02_en",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "eurlex",
+          "outlet": "EUR-Lex",
+          "language": "en",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L2831"
+        }
+      ],
+      "verification": "cross_checked",
+      "summary_detailed": "La directive sur le travail via des plateformes numériques (UE) 2024/2831 devait être transposée par les États membres pour le 2 décembre 2026, et la Commission présente ce jour comme l'entrée en application de nouveaux droits. Le texte instaure une présomption légale d'emploi : quand une plateforme contrôle et dirige le travail, la personne est présumée salariée et c'est à la plateforme de prouver le contraire. Les travailleurs doivent être informés de la surveillance et des décisions automatisées ; une décision de suspendre ou de fermer un compte doit être prise par un humain. Les plateformes ne peuvent plus traiter certaines données, comme l'état émotionnel ou les conversations privées. Selon le texte, la présomption ne joue pour les contrats en cours qu'à partir de cette date, sans effet rétroactif.",
+      "image": null,
+      "written_at": "2026-12-05T07:21:48+01:00"
+    },
+    {
+      "id": "securite-energetique-paquet-stockage-gaz",
+      "category": "climat-energie",
+      "region": "europe",
+      "importance": "important",
+      "title": "Sécurité énergétique : la Commission propose de nouvelles règles et l'abandon des objectifs de remplissage du gaz",
+      "summary": "La Commission a présenté le 2 décembre 2026 deux propositions de règlement : l'une fusionne les règles de sécurité d'approvisionnement en gaz et en électricité, l'autre modernise les stocks pétroliers d'urgence. Selon Politico, elle propose de supprimer l'objectif de remplissage des stockages de gaz à 90 % avant l'hiver, au profit de mesures de crise temporaires. Le commissaire Dan Jørgensen a déclaré : « Nous n'abandonnons pas le stockage, nous changeons le système. » Le Parlement et le Conseil doivent encore négocier les textes.",
+      "summary_simple": "Bruxelles veut revoir les règles pour éviter les pénuries de gaz, d'électricité et de carburant, et ne plus imposer de remplir les réserves de gaz à 90 % avant l'hiver.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Deux propositions de règlement présentées le 2 décembre 2026 : gaz et électricité d'une part, stocks pétroliers d'urgence d'autre part.",
+          "source_id": "commission",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La Commission propose de supprimer l'objectif de remplissage des stockages de gaz à 90 % avant l'hiver, instauré en 2022.",
+          "source_id": "politico",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Dan Jørgensen : « Nous n'abandonnons pas le stockage, nous changeons le système. »",
+          "source_id": "politico",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Stocks pétroliers minimaux : le plus élevé de 90 jours d'importations nettes moyennes ou 61 jours de consommation intérieure moyenne.",
+          "source_id": "2eu",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "commission",
+          "outlet": "Commission européenne",
+          "language": "en",
+          "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "politico",
+          "outlet": "Politico Europe",
+          "language": "en",
+          "url": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/",
+          "published_at": "2026-12-02T11:44:00+01:00"
+        },
+        {
+          "outlet_id": "2eu",
+          "outlet": "2eu.brussels",
+          "language": "en",
+          "url": "https://2eu.brussels/en/news/commission-proposes-common-rules-for-gas-and-electricity-crises-and-reform-of-emergency-fuel-stocks",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "verification": "cross_checked",
+      "summary_detailed": "La Commission a présenté le 2 décembre 2026 deux propositions de règlement : l'une fusionne les règles de sécurité d'approvisionnement en gaz et de préparation aux risques dans l'électricité, l'autre modernise les stocks d'urgence de produits pétroliers. Selon Politico, elle propose de supprimer l'obligation de remplir les stockages de gaz à 90 % avant l'hiver, au profit de mesures de crise temporaires qu'elle pourrait déclencher au niveau régional ou européen. Le commissaire Dan Jørgensen a déclaré : « Nous n'abandonnons pas le stockage, nous changeons le système. » Selon 2eu.brussels, les stocks pétroliers restent fixés au plus élevé de 90 jours d'importations nettes ou 61 jours de consommation intérieure, et des clients protégés seraient prioritaires dans l'électricité. Les textes doivent être négociés par le Parlement et le Conseil.",
+      "image": null,
+      "written_at": "2026-12-05T07:21:48+01:00"
+    },
+    {
+      "id": "controle-technique-accord-provisoire",
+      "category": "institutions",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Contrôle technique : accord provisoire entre le Parlement et le Conseil sur les nouvelles règles",
+      "summary": "Le Parlement européen et le Conseil ont conclu le 2 décembre 2026 un accord provisoire sur le paquet « contrôle technique », selon le Conseil. La Commission, qui l'a salué le 3 décembre, cite des contrôles des véhicules électriques et des aides à la conduite, de nouvelles mesures des émissions, des certificats numériques et des mesures contre la fraude au compteur. Un contrôle passé dans un autre pays de l'UE vaudrait six mois. La Commission regrette l'absence de télédétection obligatoire. Le texte doit encore être adopté formellement.",
+      "summary_simple": "Les règles européennes du contrôle technique vont être modernisées, avec des vérifications des voitures électriques et des aides à la conduite, et davantage de mesures contre la fraude au compteur.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Accord provisoire Parlement-Conseil du 2 décembre 2026 sur les règles d'inspection technique et d'immatriculation des véhicules.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Certificat de contrôle temporaire obtenu dans un autre État membre, valable six mois.",
+          "source_id": "dg-move",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "La Commission regrette que l'usage obligatoire de la télédétection dans toute l'Union n'ait pas été retenu.",
+          "source_id": "dg-move",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE / Conseil européen",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/roadworthiness-package-council-and-parliament-agree-on-updated-eu-rules-on-inspections-of-vehicles-and-their-registration/",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "dg-move",
+          "outlet": "Commission — mobilité et transports (DG MOVE)",
+          "language": "en",
+          "url": "https://transport.ec.europa.eu/news-events/news/commission-welcomes-political-agreement-modernising-eus-road-safety-and-vehicle-registration-rules-2026-12-03_en",
+          "published_at": "2026-12-03"
+        }
+      ],
+      "verification": "cross_checked",
+      "summary_detailed": "Le Parlement européen et le Conseil sont parvenus le 2 décembre 2026 à un accord provisoire sur le paquet « contrôle technique », qui révise les règles d'inspection et d'immatriculation des véhicules, selon le Conseil. La Commission, qui a salué l'accord le 3 décembre, indique qu'il introduit des contrôles des véhicules électriques et des systèmes d'aide à la conduite, de nouvelles méthodes de mesure des émissions, des certificats numériques et des mesures contre la fraude au compteur kilométrique. Un contrôle effectué dans un autre pays de l'UE donnerait un certificat valable six mois. La Commission regrette que les colégislateurs n'aient pas rendu obligatoire la télédétection des émissions. Le texte doit encore être adopté formellement, puis transposé.",
+      "image": null,
+      "written_at": "2026-12-05T07:21:48+01:00"
+    },
+    {
+      "id": "armes-a-feu-position-conseil",
+      "category": "institutions",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Trafic d'armes à feu : le Conseil arrête sa position, y compris sur les armes imprimées en 3D",
+      "summary": "Les ministres de la Justice ont arrêté le 4 décembre 2026 la position du Conseil sur une directive fixant des règles minimales pour les infractions liées aux armes à feu illicites, y compris les plans de fabrication pour l'impression 3D, selon le Conseil. Il veut des peines maximales d'au moins trois ans pour la fabrication et le trafic, et d'au moins deux ans pour les plans. Chaque État désignerait un point focal national. Selon The Brussels Times, les négociations avec le Parlement doivent commencer plus tard en décembre.",
+      "summary_simple": "Les Vingt-Sept veulent des peines minimales communes contre le trafic d'armes, y compris pour les plans d'armes imprimées en 3D. Ils doivent encore négocier avec le Parlement.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Position du Conseil arrêtée le 4 décembre 2026 sur la directive relative au trafic d'armes à feu.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Peine maximale d'au moins trois ans pour la fabrication et le trafic, d'au moins deux ans pour les plans de fabrication.",
+          "source_id": "consilium",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Jim O'Callaghan, ministre irlandais de la Justice : le trafic d'armes à feu « représente une menace importante pour notre sécurité ».",
+          "source_id": "brusselstimes",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "consilium",
+          "outlet": "Conseil de l'UE / Conseil européen",
+          "language": "en",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/combating-firearms-trafficking-council-ready-to-start-talks-with-european-parliament/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "brusselstimes",
+          "outlet": "The Brussels Times",
+          "language": "en",
+          "url": "https://www.brusselstimes.com/eu-affairs/2436611/eu-eyes-tougher-fight-against-firearms-trafficking-targeting-3d-printed-weapons/",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "verification": "cross_checked",
+      "summary_detailed": "Les ministres de la Justice ont arrêté le 4 décembre 2026 la position du Conseil sur une directive fixant des règles minimales pour les infractions et les sanctions liées aux armes à feu illicites, selon le Conseil. Le texte vise aussi la détention, la création et la diffusion de plans de fabrication, par exemple pour l'impression 3D. Le Conseil veut des peines maximales d'au moins trois ans pour la fabrication et le trafic, d'un ou deux ans pour la détention selon la catégorie d'arme, de deux ans pour les plans et d'un an pour la falsification des marquages. Chaque État désignerait un point focal national. Selon The Brussels Times, les négociations avec le Parlement doivent commencer plus tard en décembre, une fois sa position arrêtée.",
+      "image": null,
+      "written_at": "2026-12-05T07:21:48+01:00"
+    },
+    {
+      "id": "mauritanie-protocole-peche-2027-2032",
+      "category": "relations-exterieures",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Pêche : nouveau protocole UE-Mauritanie pour 2027-2032, avec des captures réduites de plus de moitié",
+      "summary": "L'Union et la Mauritanie ont conclu un nouveau protocole de cinq ans (2027-2032) à leur accord de partenariat de pêche durable, a annoncé la Commission le 3 décembre 2026. Il prévoit 126 700 tonnes de possibilités de pêche par an et une contribution européenne de 217,5 millions d'euros sur cinq ans, soit 40,2 millions par an pour l'accès et 3,3 millions de soutien sectoriel. Selon Agence Europe, le protocole précédent, expiré le 14 novembre, autorisait 280 050 tonnes et 60,8 millions d'euros par an. Europa Press indique qu'une trentaine de navires espagnols sont concernés. L'entrée en vigueur est attendue au premier trimestre 2027, après l'approbation des deux parties.",
+      "summary_simple": "Les bateaux européens pourront de nouveau pêcher au large de la Mauritanie à partir de 2027, mais avec des quotas plus que divisés par deux et moins d'argent versé par l'UE.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "126 700 tonnes par an et 217,5 millions d'euros de contribution de l'UE sur cinq ans.",
+          "source_id": "dg-mare",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Le protocole précédent autorisait 280 050 tonnes par an pour 60,8 millions d'euros annuels.",
+          "source_id": "agenceeurope",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Une trentaine de navires espagnols sont concernés, selon Europa Press.",
+          "source_id": "europapress",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "dg-mare",
+          "outlet": "Commission — océans et pêche (DG MARE)",
+          "language": "en",
+          "url": "https://oceans-and-fisheries.ec.europa.eu/news/eu-and-mauritania-reach-agreement-new-fisheries-protocol-2026-12-03_en",
+          "published_at": "2026-12-03"
+        },
+        {
+          "outlet_id": "agenceeurope",
+          "outlet": "Agence Europe",
+          "language": "fr",
+          "url": "https://agenceurope.eu/fr/bulletin/article/13997/18/le-nouvel-accord-ue-mauritanie-reduit-de-plus-de-moitie-les-captures-annuelles-autorisees",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "europapress",
+          "outlet": "Europa Press",
+          "language": "es",
+          "url": "https://www.europapress.es/epagro/union-europea/noticia-bruselas-ultima-acuerdo-pesquero-mauritania-aportacion-2175-millones-euros-cinco-anos-20261204101749.html",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "verification": "cross_checked",
+      "image": null,
+      "written_at": "2026-12-05T07:21:48+01:00"
+    },
+    {
+      "id": "metsola-troisieme-mandat-candidature",
+      "category": "institutions",
+      "region": "europe",
+      "importance": "standard",
+      "title": "Parlement européen : Roberta Metsola candidate à un troisième mandat de présidente",
+      "summary": "Roberta Metsola a déposé sa candidature pour être la candidate du Parti populaire européen (PPE) à la présidence du Parlement européen, selon MaltaToday le 4 décembre 2026, ce qui ouvrirait la voie à un troisième mandat, une première selon le journal. Le PPE devait se prononcer le mercredi suivant et l'élection est attendue en plénière le 19 janvier 2027. Politico rapportait le 25 novembre que les socialistes (S&D), qui estiment que la présidence leur revient, et les libéraux de Renew avaient suspendu les négociations de coalition avec le PPE après un vote de celui-ci avec l'extrême droite. On ignore encore si elle aura un adversaire.",
+      "summary_simple": "La présidente du Parlement européen, Roberta Metsola, veut un troisième mandat. Le vote est prévu le 19 janvier, mais le soutien des socialistes n'est pas acquis.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Roberta Metsola a demandé à être la candidate du PPE pour la présidence du Parlement ; élection attendue le 19 janvier 2027.",
+          "source_id": "maltatoday",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Les groupes S&D et Renew avaient suspendu le 25 novembre leurs négociations de coalition avec le PPE ; le S&D revendique la présidence.",
+          "source_id": "politico",
+          "verified_at": "2026-12-05T07:21:48+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "maltatoday",
+          "outlet": "MaltaToday",
+          "language": "en",
+          "url": "https://www.maltatoday.com.mt/news/europe/146161/metsola_seeks_third_term_as_european_parliament_president_applies_to_be_epps_nominee",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "politico",
+          "outlet": "Politico Europe",
+          "language": "en",
+          "url": "https://www.politico.eu/article/eu-parliaments-socialists-and-liberals-halt-talks-with-epp/",
+          "published_at": "2026-11-25T15:48:00+01:00"
+        }
+      ],
+      "verification": "cross_checked",
+      "image": null,
+      "written_at": "2026-12-05T07:21:48+01:00"
     }
   ],
   "regulations": [
