@@ -3,16 +3,16 @@
   "scope": "country",
   "cadence": "daily",
   "country": "be",
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T21:37:43+01:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:13:32+01:00",
   "sample": false,
   "language": "fr",
-  "title": "Belgique — édition du mardi 1er décembre 2026",
+  "title": "Belgique — édition hebdomadaire du samedi 5 décembre 2026",
   "title_i18n": {
-    "nl": "België — editie van dinsdag 1 december 2026",
-    "en": "Belgium — edition of Tuesday 1 December 2026"
+    "nl": "België — weekeditie van zaterdag 5 december 2026",
+    "en": "Belgium — weekly edition of Saturday 5 December 2026"
   },
-  "sources_note": "Mise à jour du soir (vers 21 h) de l'édition du 1er décembre 2026 : sujets de l'après-midi ajoutés, sujets en cours actualisés (Vooruit, Red Flames, Groupe des Dix, F-35, recours contre la réforme des pensions). Les chiffres régionaux du budget proviennent de sources différentes et ne sont pas directement comparables entre entités. Le BEL 20 est celui de la clôture du 1er décembre. Première édition avec un suivi des engagements des accords de gouvernement (fédéral, régions, communautés) : chaque statut repose sur les sources citées ; à défaut de preuve, l'engagement est classé « en cours » ou « pas commencé ».",
+  "sources_note": "Première édition hebdomadaire (publication le samedi matin) : elle reprend l'édition du 1er décembre et ajoute les sujets de la semaine jusqu'au vendredi 4 décembre (conclave budgétaire fédéral, Comité de monitoring, enquête au SPF Justice, F-35 et F-16, budget wallon, Skeyes, Croky Cup). Les chiffres régionaux du budget proviennent de sources différentes et ne sont pas directement comparables entre entités. Le BEL 20 est celui de la clôture du vendredi 4 décembre. Les statuts des engagements reposent sur les sources citées ; à défaut de preuve, l'engagement est classé « en cours » ou « pas commencé ».",
   "sources": [
     {
       "id": "rtbf",
@@ -321,18 +321,6 @@
       "url": "https://www.ondernemeninsinttruiden.be/"
     },
     {
-      "id": "bof",
-      "outlet": "The Business of Fashion",
-      "language": "en",
-      "url": "https://www.businessoffashion.com/"
-    },
-    {
-      "id": "fashionunited",
-      "outlet": "FashionUnited",
-      "language": "en",
-      "url": "https://fashionunited.com/"
-    },
-    {
       "id": "kw",
       "outlet": "Krant van West-Vlaanderen",
       "language": "nl",
@@ -386,12 +374,6 @@
       "outlet": "L'Echo",
       "language": "fr",
       "url": "https://www.lecho.be/"
-    },
-    {
-      "id": "levif",
-      "outlet": "Le Vif",
-      "language": "fr",
-      "url": "https://www.levif.be/"
     },
     {
       "id": "knack",
@@ -452,43 +434,96 @@
       "outlet": "Dokters van de Wereld",
       "language": "nl",
       "url": "https://doktersvandewereld.be/"
+    },
+    {
+      "id": "rtl",
+      "outlet": "RTL info",
+      "language": "fr",
+      "url": "https://www.rtl.be/"
+    },
+    {
+      "id": "stooq",
+      "outlet": "Stooq",
+      "language": "en",
+      "url": "https://stooq.com/"
+    },
+    {
+      "id": "investing",
+      "outlet": "Investing.com",
+      "language": "en",
+      "url": "https://www.investing.com/"
+    },
+    {
+      "id": "clubbrugge",
+      "outlet": "Club Brugge",
+      "language": "nl",
+      "url": "https://www.clubbrugge.be/"
+    },
+    {
+      "id": "fsma",
+      "outlet": "FSMA",
+      "language": "fr",
+      "url": "https://www.fsma.be/"
+    },
+    {
+      "id": "testachats",
+      "outlet": "Testachats",
+      "language": "fr",
+      "url": "https://www.test-achats.be/"
+    },
+    {
+      "id": "opennieuws",
+      "outlet": "OpenNieuws",
+      "language": "nl",
+      "url": "https://opennieuws.be/"
+    },
+    {
+      "id": "ochtendkrant",
+      "outlet": "OchtendKrant",
+      "language": "fr",
+      "url": "https://ochtendkrant.be/"
+    },
+    {
+      "id": "lpost",
+      "outlet": "L-Post",
+      "language": "fr",
+      "url": "https://lpost.be/"
     }
   ],
   "stories": [
     {
-      "id": "vooruit-absent-mercredi",
+      "id": "conclave-budgetaire-vooruit",
       "category": "politique",
       "region": "federal",
       "importance": "important",
-      "title": "Crise budgétaire : Vooruit évoque un malentendu, la présence de Conner Rousseau mercredi n'est plus exclue",
-      "summary": "Lundi soir, Vooruit avait fait savoir que Conner Rousseau ne viendrait pas, à ce stade, à la réunion des présidents de la majorité, faute de garanties sur une taxe sur les millionnaires et la préservation de l'indexation. Mardi, selon une source socialiste citée par BRUZZ, sa présence n'est plus exclue lorsque le Premier ministre Bart De Wever réunira les présidents après le nouveau rapport du Comité de monitoring, peut-être dès mercredi. Vooruit estime que le communiqué des autres partis a pu être mal compris ; ceux-ci assurent qu'il se voulait une ouverture.",
-      "summary_simple": "Le parti Vooruit pourrait finalement revenir à la table du gouvernement mercredi. Il parle d'un malentendu avec ses partenaires.",
-      "summary_detailed": "Selon la RTBF, c'est le communiqué diffusé par le cabinet du Premier ministre après la réunion de lundi qui n'a pas convaincu Vooruit. Le parti estime que les quatre autres partenaires « devaient accepter la proposition d'accord entre Conner et le Premier ministre ». D'après des sources citées par la RTBF, le volet indexation de cet « accord » porterait sur l'exécution des modalités de réforme de l'indexation adoptées par les partenaires sociaux. Lundi, Vooruit avait d'abord vu dans cette réunion « un pas dans sa direction » (VRT). La réunion de mercredi doit se tenir sur la base des chiffres actualisés du Comité de monitoring.",
-      "why": "Sans accord des cinq partis, le gouvernement fédéral ne peut pas boucler le budget 2027.",
+      "title": "Budget fédéral : Bart De Wever annonce un conclave « jusqu'au finish », Vooruit y participera",
+      "summary": "Réunis jeudi 3 décembre au 16 rue de la Loi, les cinq partis de la majorité Arizona n'ont pas accepté le nouveau tableau budgétaire du Premier ministre. Bart De Wever a annoncé à la Chambre un conclave budgétaire et rappelé qu'à défaut d'accord au 1er janvier, il constaterait la fin du gouvernement. Conner Rousseau a confirmé la participation de Vooruit, qui rejette toutefois le dernier tableau, jugé trop dur sur l'indexation.",
+      "summary_simple": "Les cinq partis du gouvernement fédéral vont négocier en conclave jusqu'à trouver un budget. Sans accord au 1er janvier, le Premier ministre dit que le gouvernement tombera.",
+      "why": "Sans budget 2027, la coalition fédérale risque de tomber et l'État reste sous douzièmes provisoires.",
       "tags": [
         {
           "kind": "fact",
-          "text": "Réunion de cinq heures lundi 30 novembre sans Vooruit ; nouvelle réunion convoquée mercredi 2 décembre.",
+          "text": "Bart De Wever annonce à la Chambre, jeudi 3 décembre, l'organisation d'un conclave budgétaire ; l'absence d'accord au 1er janvier signifierait la fin du gouvernement.",
           "source_id": "rtbf",
-          "verified_at": "2026-12-01T12:00:00+01:00"
+          "verified_at": "2026-12-05T07:30:00+01:00"
         },
         {
           "kind": "statement",
-          "text": "Vooruit : les partenaires « devaient accepter la proposition d'accord entre Conner et le Premier ministre, et ils ne le font pas ».",
+          "text": "Frank Vandenbroucke (Vooruit) : le tableau « va trop loin sur l'index » ; Vooruit est prêt à négocier, mais pas sur cette base.",
           "source_id": "rtbf",
-          "verified_at": "2026-12-01T12:00:00+01:00"
+          "verified_at": "2026-12-05T07:30:00+01:00"
         },
         {
           "kind": "statement",
-          "text": "Vooruit voyait lundi « un pas dans sa direction ».",
-          "source_id": "vrtfr",
-          "verified_at": "2026-12-01T12:00:00+01:00"
+          "text": "Conner Rousseau, sur Facebook : Vooruit ira au conclave et veut « un accord juste ».",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-05T07:30:00+01:00"
         },
         {
           "kind": "fact",
-          "text": "Selon une source socialiste citée par BRUZZ, la présence de Conner Rousseau à la réunion des présidents n'est pas exclue.",
-          "source_id": "bruzz",
-          "verified_at": "2026-12-01T21:30:00+01:00"
+          "text": "Selon la VRT citée par OchtendKrant, le tableau prévoyait encore 1,1 milliard d'euros d'économies via l'indexation.",
+          "source_id": "ochtendkrant",
+          "verified_at": "2026-12-05T07:30:00+01:00"
         }
       ],
       "covering_sources": [
@@ -496,112 +531,447 @@
           "outlet_id": "rtbf",
           "outlet": "RTBF",
           "language": "fr",
-          "url": "https://www.rtbf.be/article/conner-rousseau-refroidit-a-nouveau-les-ardeurs-de-l-arizona-11823486",
-          "published_at": "2026-11-30T21:02:20+01:00"
-        },
-        {
-          "outlet_id": "vrtfr",
-          "outlet": "VRT NWS (français)",
-          "language": "fr",
-          "url": "https://www.vrt.be/vrtnws/fr/2026/11/30/valerie-van-peel-espere-que-conner-rousseau-participera-finaleme/",
-          "published_at": "2026-11-30T11:44:55+01:00"
-        },
-        {
-          "outlet_id": "lavenir",
-          "outlet": "L'Avenir",
-          "language": "fr",
-          "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/30/crise-gouvernementale-les-presidents-des-quatre-partis-a-nouveau-reunis-autour-du-premier-ministre-ZBXBEK4D6NGCDLEICN4UELDCHQ/",
-          "published_at": "2026-11-30T16:56:04.546Z"
-        },
-        {
-          "outlet_id": "7sur7",
-          "outlet": "7sur7",
-          "language": "fr",
-          "url": "https://www.7sur7.be/belgique/une-proposition-rejetee-en-19-minutes-pourquoi-les-concessions-de-de-wever-ne-suffisent-pas-a-rousseau~a7ba1d67/",
-          "published_at": "2026-12-01T08:25:00Z"
-        },
-        {
-          "outlet_id": "bruzz",
-          "outlet": "BRUZZ",
-          "language": "nl",
-          "url": "https://www.bruzz.be/actua/politiek/de-wever-roept-partijvoorzitters-opnieuw-samen-vooruit-wil-niet-nog-niet-aanschuiven-2026-11-30",
-          "published_at": "2026-11-30T18:19:47Z"
-        },
-        {
-          "outlet_id": "demorgen",
-          "outlet": "De Morgen",
-          "language": "nl",
-          "url": "https://www.demorgen.be/politiek/dit-is-allemaal-een-schijnvertoning-vooruit-blijft-simpele-ja-eisen~b3722165/",
-          "published_at": "2026-12-01T02:00:24Z"
-        },
-        {
-          "outlet_id": "hln",
-          "outlet": "HLN",
-          "language": "nl",
-          "url": "https://www.hln.be/nieuws/nu-vooruit-opnieuw-weigert-morgen-rond-de-tafel-te-komen-deze-3-opties-heeft-premier-de-wever~abf31fbe/",
-          "published_at": "2026-12-01T06:00:15Z"
-        },
-        {
-          "outlet_id": "bruzz",
-          "outlet": "BRUZZ",
-          "language": "nl",
-          "url": "https://www.bruzz.be/actua/politiek/rousseau-overweegt-om-toch-naar-vergadering-met-arizona-partijen-af-te-zakken-2026-12-01",
-          "published_at": "2026-12-01"
+          "url": "https://www.rtbf.be/article/bart-de-wever-a-la-chambre-un-conclave-budgetaire-jusqu-au-finish-11824691",
+          "published_at": "2026-12-03"
         },
         {
           "outlet_id": "lalibre",
           "outlet": "La Libre",
           "language": "fr",
-          "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/01/crise-federale-la-presence-de-conner-rousseau-a-la-reunion-des-presidents-de-mercredi-nest-pas-exclue-5C4WMREZH5DPNIXAQ7BTDHXZUM/",
-          "published_at": "2026-12-01T16:38:38.133Z"
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/03/cest-tout-ou-rien-la-nouvelle-reunion-pour-sortir-de-la-crise-gouvernementale-debute-C4SYZOUM5JCVXDOK6TLMHHKNFQ/",
+          "published_at": "2026-12-03"
+        },
+        {
+          "outlet_id": "lecho",
+          "outlet": "L'Echo",
+          "language": "fr",
+          "url": "https://www.lecho.be/dossiers/gouvernement-federal/l-arizona-se-quitte-sans-accord-sur-le-budget-une-reunion-difficile/10708014.html"
+        },
+        {
+          "outlet_id": "rtl",
+          "outlet": "RTL info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/belgique/politique/negociations-budgetaires-bart-de-wever-annonce-la-tenue-dun-conclave-au-finish/2026-12-03/article/808658",
+          "published_at": "2026-12-03"
+        },
+        {
+          "outlet_id": "ochtendkrant",
+          "outlet": "OchtendKrant",
+          "language": "fr",
+          "url": "https://ochtendkrant.be/fr/2026-12-04/begroting-conclaaf-vooruit-schuift-aan-tabel-de-wever-afgewezen",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "comite-monitoring-8-4-milliards",
+      "category": "budget",
+      "region": "federal",
+      "importance": "important",
+      "title": "Comité de monitoring : 8,4 milliards d'écart à combler d'ici 2029, l'effort fédéral reste à 10 milliards",
+      "summary": "Le rapport actualisé du Comité de monitoring, remis mercredi 2 décembre, estime le déficit de l'Entité I (fédéral et sécurité sociale) à 4,0 % du PIB en 2026, 4,8 % en 2027 et 5,4 % en 2029, soit 39,1 milliards d'euros. L'écart avec la norme européenne de dépenses passe de 7,7 à 8,4 milliards en 2029 ; selon La Libre, l'objectif d'effort de 10 milliards resterait inchangé. Le comité appelle à interpréter ces chiffres avec prudence.",
+      "summary_simple": "Les experts budgétaires ont refait leurs calculs. Il manque environ 800 millions de plus qu'en juillet, mais l'effort prévu de 10 milliards ne change pas.",
+      "why": "Ces chiffres servent de base aux négociations budgétaires de la majorité fédérale.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Déficit de l'Entité I : 4,0 % du PIB (26,6 milliards) en 2026, 4,8 % (32,9 milliards) en 2027, 5,4 % (39,1 milliards) en 2029.",
+          "source_id": "bosa-mc",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Dette de l'Entité I : 86,7 % du PIB en 2026, 93,3 % en 2029.",
+          "source_id": "bosa-mc",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "L'écart avec la norme européenne de dépenses passe de 7,7 à 8,4 milliards d'euros à l'horizon 2029.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Georges-Louis Bouchez (MR) : les recettes rentrent mieux que prévu mais sont absorbées par la hausse des dépenses sociales.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "bosa-mc",
+          "outlet": "BOSA — Comité de monitoring (juillet 2026)",
+          "language": "nl",
+          "url": "https://bosa.belgium.be/nl/news/gedeeltelijke-begrotingsactualisering-voor-entiteit-i-2026-2029",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/02/budget-federal-les-estimations-du-comite-de-monitoring-plus-pessimistes-quen-juillet-HN2DGIKQPRCI7JHIFZIXG63JXA/",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/l-arizona-doit-faire-800-millions-d-euros-d-economies-supplementaires-selon-le-comite-de-monitoring-11824274",
+          "published_at": "2026-12-02"
         },
         {
           "outlet_id": "dhnet",
           "outlet": "La DH",
           "language": "fr",
-          "url": "https://www.dhnet.be/actu/belgique/2026/12/01/quelle-mouche-a-pique-vooruit-jai-limpression-quil-na-plus-envie-au-sein-de-larizona-plus-personne-ne-comprend-lattitude-de-conner-rousseau-RNEWHVVQXRF23DUJEFBRWC4KVQ/",
-          "published_at": "2026-12-01T16:07:40.788Z"
-        },
-        {
-          "outlet_id": "hln",
-          "outlet": "HLN",
-          "language": "nl",
-          "url": "https://www.hln.be/binnenland/bereidt-vooruit-de-bocht-voor-als-we-het-verkeerd-begrepen-hebben-willen-we-dat-erkennen~a132eb96/",
-          "published_at": "2026-12-01T19:38:30Z"
-        },
-        {
-          "outlet_id": "levif",
-          "outlet": "Le Vif",
-          "language": "fr",
-          "url": "https://www.levif.be/belgique/politique/live/budget-federal/la-presence-de-conner-rousseau-a-la-reunion-des-presidents-de-mercredi-nest-pas-exclue-ce-nest-pas-la-fin-de-larizona-1472017/",
-          "published_at": "2026-12-01T17:06:26Z"
+          "url": "https://www.dhnet.be/actu/belgique/2026/12/02/crise-de-larizona-vooruit-revient-a-table-mais-exige-toujours-une-contribution-supplementaires-aux-millionnaires-6T435JUQWZFJ7F2HQQAYO6DWUM/",
+          "published_at": "2026-12-02"
         }
       ],
       "image": null,
       "verification": "cross_checked",
-      "written_at": "2026-12-01T21:37:43+01:00"
+      "written_at": "2026-12-05T07:08:16+01:00"
     },
     {
-      "id": "f35-inspection-finances",
+      "id": "f35-avis-positif-commission",
       "category": "politique",
       "region": "federal",
-      "importance": "important",
-      "title": "F-35 supplémentaires : l'Inspection des finances émet des réserves avant l'examen en commission mercredi",
-      "summary": "L'Inspection des finances s'interroge sur l'achat de onze F-35 supplémentaires, selon un rapport consulté par L'Echo et De Tijd et relayé par La Libre. Elle estime le marché à un peu moins de 2,4 milliards d'euros entre 2026 et 2035, dont 1,38 milliard pour les appareils. Le dossier doit être examiné mercredi par la commission des achats militaires de la Chambre.",
-      "summary_simple": "Le gouvernement veut acheter onze avions de chasse en plus. Un organe de contrôle des dépenses a des doutes. Les députés en parlent mercredi.",
-      "why": "La décision engage le budget de la Défense jusqu'en 2035, en pleine crise budgétaire.",
+      "importance": "standard",
+      "title": "F-35 supplémentaires : avis positif de la commission des achats militaires de la Chambre",
+      "summary": "Mercredi 2 décembre, la Commission des achats et des ventes militaires de la Chambre a rendu, majorité contre opposition et à huis clos, un avis positif sur le marché « Air Combat Multirole », qui comprend onze F-35A supplémentaires. Selon l'Inspection des finances, le marché est estimé à un peu moins de 2,4 milliards d'euros entre 2026 et 2035. Le dossier doit encore être approuvé en Conseil des ministres.",
+      "summary_simple": "Une commission de la Chambre a donné son feu vert à l'achat de onze avions F-35 en plus. Le gouvernement doit encore confirmer.",
+      "why": "L'avis de la commission était un préalable à l'approbation de cet achat militaire par le gouvernement.",
       "tags": [
         {
           "kind": "fact",
-          "text": "Coût estimé : un peu moins de 2,4 milliards d'euros étalés entre 2026 et 2035, dont 1,38 milliard (euros de 2026) pour les 11 appareils.",
-          "source_id": "lalibre",
-          "verified_at": "2026-12-01T12:00:00+01:00"
+          "text": "Avis positif obtenu majorité contre opposition, après cinq heures de réunion à huis clos.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Le marché est estimé à un peu moins de 2,4 milliards d'euros sur 2026-2035, dont 1,38 milliard pour les onze appareils (Inspection des finances).",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Nabil Boukili (PTB) : « un achat qui n'a pas sa place » ; il réclame un débat en séance publique.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/defense-avis-positif-de-la-commission-des-achats-et-des-ventes-militaires-pour-l-achat-de-onze-f-35-supplementaires-11824314",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "lesoir",
+          "outlet": "Le Soir",
+          "language": "fr",
+          "url": "https://www.lesoir.be/786257/article/2026-12-02/avis-positif-en-commission-pour-lachat-de-onze-f-35",
+          "published_at": "2026-12-02"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "spf-justice-enquete-corruption-verlinden",
+      "category": "police-justice",
+      "region": "federal",
+      "importance": "important",
+      "title": "SPF Justice : enquête pour corruption sur la nomination du président, une collaboratrice de la ministre Verlinden sous mandat d'arrêt",
+      "summary": "Le parquet de Bruxelles enquête sur de possibles fraudes dans la sélection de Geert De Poorter, président du SPF Justice depuis le 15 juin. Il a été inculpé et laissé en liberté sous conditions ; Daisy Vervenne, cheffe de cabinet adjointe de la ministre Annelies Verlinden, a été placée sous mandat d'arrêt. La ministre se constitue partie civile et n'envisage pas de démissionner ; le PS et Anders réclament son départ.",
+      "summary_simple": "La justice soupçonne une nomination truquée à la tête de l'administration de la Justice. Une collaboratrice de la ministre est en détention et l'opposition demande la démission de la ministre.",
+      "why": "L'affaire touche directement le cabinet de la ministre de la Justice en pleine crise budgétaire fédérale.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Un juge d'instruction est saisi pour faux et usage de faux, corruption publique, prise illégale d'intérêts et association de malfaiteurs, après une dénonciation reçue le 10 juillet 2026.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-05T07:30:00+01:00"
         },
         {
           "kind": "fact",
-          "text": "Examen par la commission des achats militaires de la Chambre le mercredi 2 décembre.",
+          "text": "Le CD&V a suspendu Daisy Vervenne de la présidence de sa section courtraisienne.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Annelies Verlinden se constitue partie civile et n'envisage pas de démission.",
+          "source_id": "lesoir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le PS réclame la démission de la ministre de la Justice ; Anders adopte la même position.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/le-recap-du-4-decembre-verlinden-de-nouveau-dans-la-tourmente-mules-financieres-et-explosion-dans-un-centre-nucleaire-russe-11825465",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/enquete-pour-corruption-au-spf-justice-placee-sous-mandat-d-arret-la-cheffe-de-cabinet-adjointe-d-annelies-verlinden-suspendue-par-le-cd-v-11825551",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "lesoir",
+          "outlet": "Le Soir",
+          "language": "fr",
+          "url": "https://www.lesoir.be/786651/article/2026-12-04/soupcon-de-trucage-au-cabinet-verlinden-la-ministre-se-porte-partie-civile-et",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/04/enquete-pour-corruption-au-spf-justice-le-ps-reclame-la-demission-dannelies-verlinden-XKERAPKAKFEEDB6W62IX2UBENY/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/2026/12/04/le-recap-la-demission-dannelies-verlinden-reclamee-namur-60-de-lhotel-de-ville-devraient-etre-demolis-mort-danas-12-ans-un-homme-arrete-4DA3N2Q3ENFOBKRTUMMISQB4RE/",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "f16-ukraine-feu-vert-usa",
+      "category": "politique",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Défense : les États-Unis autorisent la Belgique à livrer huit F-16 à l'Ukraine",
+      "summary": "Les États-Unis, fournisseurs d'origine des appareils, ont donné leur accord à la cession de huit F-16 belges à l'Ukraine, rapporte la VRT le 4 décembre. Ces avions totalisent près de 8.000 heures de vol et doivent surtout servir contre les drones et missiles de croisière russes. Aucune date de livraison n'est fixée ; le gouvernement voulait conclure avant la fin de l'année.",
+      "summary_simple": "La Belgique a reçu l'accord américain pour donner huit vieux avions F-16 à l'Ukraine. La date de livraison n'est pas encore connue.",
+      "why": "Cette autorisation conditionne l'aide militaire promise par la Belgique à l'Ukraine.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Huit F-16 de la composante Air, proches de 8.000 heures de vol, peuvent être cédés à l'Ukraine après l'accord des États-Unis.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "La Belgique compte céder 30 appareils à l'Ukraine d'ici 2028, selon la VRT.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/f-16-s-belgie-oekraine-verenigde-staten/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "opennieuws",
+          "outlet": "OpenNieuws",
+          "language": "nl",
+          "url": "https://opennieuws.be/nieuws/vs-geeft-belgie-groen-licht-voor-levering-f-16s-aan-oekraine/"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "herstal-mort-anas-mandat-arret",
+      "category": "police-justice",
+      "region": "liege",
+      "importance": "standard",
+      "title": "Herstal : après la mort d'Anas, 12 ans, son beau-père placé sous mandat d'arrêt",
+      "summary": "Un homme de 54 ans, beau-père d'Anas, a été inculpé et placé sous mandat d'arrêt pour non-assistance à personne en danger et délaissement d'un enfant ayant entraîné la mort. Le garçon avait été retrouvé sans vie dans l'appartement familial à Herstal, après l'hospitalisation de sa mère. Aucune inculpation pour meurtre n'est retenue à ce stade ; l'enquête se poursuit.",
+      "summary_simple": "Un garçon de 12 ans est mort à Herstal. Son beau-père est en prison pour ne pas l'avoir aidé ; l'enquête continue.",
+      "why": "L'enquête doit établir les circonstances du décès d'un enfant resté seul avec un adulte.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Mandat d'arrêt pour non-assistance à personne en danger et délaissement d'un enfant ayant entraîné la mort ; pas d'inculpation pour meurtre à ce stade.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Le suspect, 54 ans, est le beau-père de l'enfant.",
+          "source_id": "sudinfo",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/mort-d-un-enfant-de-12-ans-a-herstal-un-suspect-inculpe-et-place-sous-mandat-d-arret-11825255"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/liege/herstal/2026/12/04/mort-danas-12-ans-a-herstal-un-homme-de-54-ans-arrete-mais-aucune-inculpation-pour-meurtre-retenue-a-ce-stade-G2MH3WYVT5H4BMO3AOH2KVZD64/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "lalibre",
+          "outlet": "La Libre",
+          "language": "fr",
+          "url": "https://www.lalibre.be/regions/liege/2026/12/04/herstal-un-homme-de-54-ans-arrete-apres-la-mort-du-petit-anas-12-ans-LNAYI7IXM5AKRNUSF2NLRCINFU/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "sudinfo",
+          "outlet": "Sudinfo",
+          "language": "fr",
+          "url": "https://www.sudinfo.be/id1235266/article/2026-12-04/anas-12-ans-retrouve-sans-vie-herstal-son-beau-pere-ete-place-sous-mandat-darret",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "namur-hotel-de-ville-demolition",
+      "category": "regions",
+      "region": "namur",
+      "importance": "standard",
+      "title": "Namur : au moins 60 % de l'hôtel de ville incendié devront être démolis",
+      "summary": "Après l'incendie de fin novembre, au moins 60 % de l'hôtel de ville de Namur devraient être démolis : les ailes donnant sur la rue de Fer et la rue du Chemin des Écoliers sont condamnées. Les 40 % restants pourraient être difficiles à réhabiliter en raison des dégâts aux installations électriques et de chauffage. L'échevin Tanguy Auspert assure que « la Ville n'est pas à l'arrêt ».",
+      "summary_simple": "Une grande partie de l'hôtel de ville de Namur, touché par un incendie, va être démolie. Le reste pourrait aussi être difficile à sauver.",
+      "why": "Le sort du bâtiment conditionne l'organisation des services communaux namurois pour plusieurs années.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les deux ailes côté rue de Fer et rue du Chemin des Écoliers sont condamnées ; au moins 60 % du bâtiment devraient être démolis.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "L'échevin Tanguy Auspert : « la Ville n'est pas à l'arrêt ».",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/namur/2026/12/04/namur-minimum-60-de-lhotel-de-ville-devraient-etre-demoli-et-les-parties-epargnees-pourraient-etre-difficiles-a-rehabiliter-BTLIILLAR5ARLGDPWBK5GCUYDY/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "dhnet",
+          "outlet": "La DH",
+          "language": "fr",
+          "url": "https://www.dhnet.be/regions/namur/2026/12/04/namur-minimum-60-de-lhotel-de-ville-devraient-etre-demolis-et-les-parties-epargnees-pourraient-etre-difficiles-a-rehabiliter-7DV3GUD5TFCSFJTRQ76EJJ7UHE/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/namur/andenne/2026/12/04/namur-60-de-lhotel-de-ville-voue-a-la-demolition-mais-la-ville-nest-pas-a-larret-assure-lechevin-tanguy-auspert-IWILQNS3FZHNFBLCGVJCNDKV6E/",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "wallonie-budget-2027-commission",
+      "category": "budget",
+      "region": "wallonie",
+      "importance": "standard",
+      "title": "Budget wallon 2027 : les projets de décret adoptés en commission, majorité contre opposition",
+      "summary": "Vendredi 4 décembre, la commission des Affaires générales et du Budget du Parlement de Wallonie a approuvé les projets de décret du budget 2027, majorité contre opposition. L'opposition socialiste y voit « une grosse louche de factures pour les ménages ». Le texte doit encore être voté en séance plénière.",
+      "summary_simple": "Le budget 2027 de la Wallonie a passé l'étape de la commission au Parlement. Le vote final aura lieu en séance plénière.",
+      "why": "Le vote en commission ouvre la voie à l'adoption du budget régional avant la fin de l'année.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Les projets de décret budgétaires 2027 ont été approuvés majorité contre opposition en commission le 4 décembre.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "L'opposition socialiste dénonce « une grosse louche de factures pour les ménages ».",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/belgique/2026/12/04/le-budget-wallon-2027-finalement-adopte-en-commission-une-grosse-louche-de-factures-pour-les-menages-selon-lopposition-socialiste-KOYBCNF5TVDMNAWMDX4SMRSRBA/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "lesoir",
+          "outlet": "Le Soir",
+          "language": "fr",
+          "url": "https://www.lesoir.be/786634/article/2026-12-04/le-budget-wallon-finalement-adopte-en-commission",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "engie-recours-tihange-demolition",
+      "category": "energie",
+      "region": "liege",
+      "importance": "standard",
+      "title": "Tihange : Engie conteste au Conseil d'État les conditions qui bloquent la démolition des tours de refroidissement",
+      "summary": "Electrabel (Engie) a introduit un recours au Conseil d'État contre les conditions suspensives imposées par le ministre wallon François Desquesnes à son permis de démolition des tours de refroidissement de Tihange, rapporte La Libre le 3 décembre. L'entreprise dit ne pas vouloir accélérer les démolitions tant que les négociations Aurora sur la reprise du parc nucléaire par l'État, dont l'échéance est fixée au 12 décembre, sont en cours.",
+      "summary_simple": "Engie va en justice pour pouvoir démolir des tours de la centrale de Tihange. Elle promet de ne rien démolir pendant les négociations avec l'État.",
+      "why": "Le recours pèse sur les négociations entre l'État et Engie sur l'avenir du nucléaire belge.",
+      "tags": [
+        {
+          "kind": "statement",
+          "text": "Porte-parole d'Engie : « Nous estimons avoir le droit d'exécuter le permis, indépendamment de ces conditions » ; le recours « ne traduit aucune volonté d'accélérer » les démolitions.",
           "source_id": "lalibre",
-          "verified_at": "2026-12-01T12:00:00+01:00"
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Une condition suspensive impose l'accord des ministres fédéraux de l'Intérieur et de l'Énergie avant toute démolition.",
+          "source_id": "lalibre",
+          "verified_at": "2026-12-05T07:30:00+01:00"
         }
       ],
       "covering_sources": [
@@ -609,41 +979,553 @@
           "outlet_id": "lalibre",
           "outlet": "La Libre",
           "language": "fr",
-          "url": "https://www.lalibre.be/economie/conjoncture/2026/12/01/achat-de-11-avions-f-35-supplementaires-linspection-des-finances-doute-du-choix-du-gouvernement-et-demande-NDIA7LLVSVADPPH4UUAFJYMQGQ/",
-          "published_at": "2026-12-01T08:03:46.193Z"
+          "url": "https://www.lalibre.be/economie/conjoncture/2026/12/03/engie-en-recours-contre-linterdiction-de-demolir-la-tour-de-refroidissement-de-tihange-1-TWFXKYYUUZCOFNDHYZPT424WRM/",
+          "published_at": "2026-12-03"
         },
         {
-          "outlet_id": "7sur7",
-          "outlet": "7sur7",
+          "outlet_id": "lpost",
+          "outlet": "L-Post",
           "language": "fr",
-          "url": "https://www.7sur7.be/belgique/linspection-des-finances-emet-des-reserves-sur-lachat-de-onze-f-35-en-plus~af182683/",
-          "published_at": "2026-12-01T05:27:00Z"
+          "url": "https://lpost.be/nucleaire-electrabel-engie-introduit-un-recours-au-conseil-detat-contre-le-permis-de-demolition-des-tours-de-tihange-1-et-2/"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "skeyes-conciliation",
+      "category": "syndicats",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Skeyes : une procédure de conciliation entamée avant la période couverte par le préavis de grève",
+      "summary": "La direction de Skeyes et les syndicats CSC Transcom et SLFP ont entamé mercredi 2 décembre une procédure de conciliation, après le dépôt d'un préavis couvrant la période du 9 décembre au 9 janvier. La direction, qui l'avait d'abord refusée, a accepté un calendrier de réunions. Aucune date d'action n'était annoncée.",
+      "summary_simple": "Les contrôleurs aériens et leur direction ont commencé à discuter pour éviter une grève pendant les fêtes.",
+      "why": "Une grève du contrôle aérien perturberait les vols à Brussels Airport et Charleroi pendant les vacances.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Procédure de conciliation entamée le 2 décembre entre Skeyes, la CSC Transcom et le SLFP.",
+          "source_id": "lesoir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
         },
         {
-          "outlet_id": "lavenir",
-          "outlet": "L'Avenir",
+          "kind": "fact",
+          "text": "Le préavis couvre la période du 9 décembre 2026 au 9 janvier 2027.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lesoir",
+          "outlet": "Le Soir",
           "language": "fr",
-          "url": "https://www.lavenir.net/actu/belgique/2026/12/01/linspection-des-finances-emet-des-reserves-sur-lachat-de-onze-f-35-en-plus-par-le-gouvernement-arizona-SIAHBMNFRJCSDMGBN3C4YFBKW4/",
-          "published_at": "2026-12-01T06:43:39.454Z"
+          "url": "https://www.lesoir.be/786142/article/2026-12-02/mecontentement-social-persistant-debut-de-la-procedure-de-conciliation-chez",
+          "published_at": "2026-12-02"
         },
         {
           "outlet_id": "lalibre",
           "outlet": "La Libre",
           "language": "fr",
-          "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/01/nouvelle-poussee-de-fievre-autour-de-lachat-de-onze-f-35-supplementaires-ce-marche-est-absurde-GOKPB27P2JGWRNLHCJYBLSCY4I/",
-          "published_at": "2026-12-01T18:20:48.178Z"
+          "url": "https://www.lalibre.be/economie/entreprises-startup/2026/12/02/debut-de-la-procedure-de-conciliation-chez-skeyes-64R3BQ2CV5FYBBE6QYDSOKEEHE/",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "sudinfo",
+          "outlet": "Sudinfo",
+          "language": "fr",
+          "url": "https://www.sudinfo.be/id1234342/article/2026-12-02/preavis-de-greve-chez-skeyes-une-procedure-de-conciliation-ete-entamee-ce",
+          "published_at": "2026-12-02"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/nouveau-preavis-de-greve-chez-skeyes-des-le-9-decembre-11820058"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "croky-cup-beveren-elimine-bruges",
+      "category": "sport",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Croky Cup : le Club Bruges éliminé en huitièmes de finale par Beveren (1-2)",
+      "summary": "Vendredi 4 décembre, le Club Bruges a été battu 1-2 à domicile par le SK Beveren en huitièmes de finale de la Croky Cup. Verschueren (54e) et Margaritha (79e) ont marqué pour Beveren, Mechele réduisant l'écart dans les arrêts de jeu. Selon Krant van West-Vlaanderen, il s'agit de la troisième défaite d'affilée des Brugeois.",
+      "summary_simple": "Le Club Bruges est sorti de la Coupe de Belgique, battu à domicile par Beveren.",
+      "why": "L'élimination prive le Club Bruges d'un trophée national cette saison.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Club Bruges - SK Beveren : 1-2, buts de Verschueren (54e) et Margaritha (79e), Mechele en fin de match.",
+          "source_id": "clubbrugge",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Troisième défaite consécutive pour le Club Bruges.",
+          "source_id": "kw",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "clubbrugge",
+          "outlet": "Club Brugge",
+          "language": "nl",
+          "url": "https://www.clubbrugge.be/nl/news/club-ligt-uit-de-croky-cup-na-1-2-nederlaag-tegen-beveren"
+        },
+        {
+          "outlet_id": "sporza",
+          "outlet": "Sporza",
+          "language": "nl",
+          "url": "https://sporza.be/nl/matches/voetbal/croky-cup/2026-2027/achtste-finale/01/club-brugge-sk-beveren-ferme-stunt-op-jan-breydel-beveren-wipt-club-brugge-in-1-8e-finales-al-uit-croky-cup-dankzij-twee-perfecte-counters~1792355223895/"
+        },
+        {
+          "outlet_id": "kw",
+          "outlet": "Krant van West-Vlaanderen",
+          "language": "nl",
+          "url": "https://kw.be/sport/voetbal/beker/crisis-op-jan-breydel-club-brugge-uitgeschakeld-in-de-croky-cup-na-derde-nederlaag-op-rij/"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "bel20-record-4-decembre",
+      "category": "bourse",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Bourse de Bruxelles : le BEL 20 termine la semaine sur un record à 6.291,42 points",
+      "summary": "Le BEL 20 a clôturé vendredi 4 décembre en hausse de 0,60 %, à 6.291,42 points, un nouveau record selon Investing.com, après +0,48 % jeudi. Elia (+3,47 %), UCB (+2,44 %) et Lotus Bakeries (+1,64 %) ont été les meilleures valeurs de la séance. Sur la semaine, l'indice est passé de 6.005 points (clôture du 30 novembre) à plus de 6.290.",
+      "summary_simple": "La Bourse de Bruxelles a atteint un nouveau sommet vendredi. Elia et UCB ont tiré l'indice vers le haut.",
+      "why": "Le BEL 20 reflète la valeur des vingt grandes entreprises cotées à Bruxelles.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "BEL 20 : 6.291,42 points à la clôture du 4 décembre (+0,60 %), après 6.253,61 points le 3 décembre.",
+          "source_id": "stooq",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Elia +3,47 % à 143,30 euros, UCB +2,44 % à 310,40 euros, Lotus Bakeries +1,64 % ; nouveau plus haut historique.",
+          "source_id": "investing",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "stooq",
+          "outlet": "Stooq",
+          "language": "en",
+          "url": "https://stooq.com/q/d/?s=%5Ebel20"
+        },
+        {
+          "outlet_id": "investing",
+          "outlet": "Investing.com",
+          "language": "en",
+          "url": "https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-060-5067754",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "essence-hausse-samedi",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Carburants : l'essence repart à la hausse samedi après sept semaines de baisse, le diesel aussi",
+      "summary": "Selon le SPF Économie, le litre d'essence 95 (E10) coûte au maximum 1,82 euro à partir de samedi 5 décembre, soit quatre centimes de plus, tandis que le 98 reste quasi stable à 1,88 euro. Le diesel était déjà remonté vendredi à 2,223 euros le litre (+2,2 centimes). Le mazout de chauffage a légèrement reculé vendredi.",
+      "summary_simple": "L'essence augmente de quatre centimes ce samedi, après des semaines de baisse. Le diesel avait déjà augmenté vendredi.",
+      "why": "Les prix maximums des carburants pèsent directement sur le budget des ménages et des entreprises.",
+      "tags": [
+        {
+          "kind": "official_figure",
+          "text": "Essence 95 (E10) : 1,82 euro le litre au maximum à partir du 5 décembre (+4 centimes) ; 98 (E5) : 1,88 euro.",
+          "source_id": "rtl",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "official_figure",
+          "text": "Diesel B7 : 2,223 euros le litre au maximum le 4 décembre (+2,2 centimes) ; mazout moins de 2.000 l : 1,3448 euro.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtl",
+          "outlet": "RTL info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/conso/apres-7-semaines-de-baisse-le-prix-de-lessence-repart-la-hausse-voici-le-nouveau/2026-12-04/article/808760",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/actu/conso/2026/12/03/le-prix-du-mazout-redescend-le-diesel-repart-a-la-hausse-a-la-pompe-voici-les-nouveaux-tarifs-en-belgique-infographies-XXMK32VLKJFERKQGHB7PXHYXDY/",
+          "published_at": "2026-12-03"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "or-recul-35-pourcent",
+      "category": "matieres",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Or : le métal précieux a perdu environ 35 % depuis son record de janvier",
+      "summary": "Selon RTL info, l'or a perdu environ 35 % de sa valeur depuis son record de janvier 2026, quand l'once s'échangeait autour de 4.600 euros, et atteint son niveau le plus bas depuis août 2025. L'économiste Philippe Ledent y voit une normalisation liée notamment à des taux d'intérêt plus élevés. Un racheteur d'or interrogé fait état de ventes en hausse de 110 %. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Le prix de l'or a fortement baissé depuis janvier. Des Belges vendent davantage leurs bijoux.",
+      "why": "L'or reste un placement refuge prisé des épargnants belges.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Recul d'environ 35 % depuis le record de janvier 2026 ; plus bas niveau depuis août 2025.",
+          "source_id": "rtl",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Philippe Ledent, économiste : il s'agit d'une « normalisation » plutôt que d'un effondrement.",
+          "source_id": "rtl",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtl",
+          "outlet": "RTL info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/belgique/economie/lor-chute-de-35-faut-il-investir-maintenant-ou-encore-attendre/2026-12-05/article/808865",
+          "published_at": "2026-12-05"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "fsma-recovery-room-crypto",
+      "category": "crypto",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Crypto-actifs : la FSMA met en garde contre de faux services de récupération des fonds perdus",
+      "summary": "Le 26 novembre, la FSMA a publié une nouvelle mise en garde contre la fraude de type « recovery room », qui cible les victimes d'escroqueries à l'investissement en leur promettant de récupérer leurs pertes. Elle cite quinze entités, dont plusieurs actives dans les crypto-actifs, et signale des fraudeurs qui demandent d'ouvrir un portefeuille (« wallet ») sur une plateforme de crypto-actifs. Elle rappelle qu'aucune autorité ne contacte les victimes pour récupérer des fonds. (Information non recoupée : une seule source disponible.)",
+      "summary_simple": "Des escrocs promettent aux victimes d'arnaques de récupérer leur argent, souvent via les cryptomonnaies. Le gendarme financier belge met en garde.",
+      "why": "Les victimes d'escroqueries financières sont souvent ciblées une seconde fois par les mêmes réseaux.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "La FSMA liste quinze sociétés irrégulièrement actives et plusieurs usurpations d'identité d'entreprises connues.",
+          "source_id": "fsma",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "FSMA : les autorités de supervision « n'ont pas de compétence à récupérer des fonds perdus ».",
+          "source_id": "fsma",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "fsma",
+          "outlet": "FSMA",
+          "language": "fr",
+          "url": "https://www.fsma.be/fr/warnings/la-fsma-met-nouveau-en-garde-contre-la-fraude-de-type-recovery-room",
+          "published_at": "2026-11-26"
+        }
+      ],
+      "image": null,
+      "verification": "single_source",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "code-jaune-infections-respiratoires",
+      "category": "sante",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Infections respiratoires : la Belgique en code jaune, plus tôt que l'an dernier",
+      "summary": "Grippe, Covid-19 et autres virus respiratoires circulent davantage : la Belgique est passée en code jaune et un plan hivernal a été adopté, rapporte RTL info. Selon Sciensano, les consultations pour symptômes grippaux sont légèrement plus nombreuses que l'an dernier. Aux cliniques Saint-Luc, le code jaune a été activé trois semaines plus tôt qu'en 2025 ; la pression sur les hôpitaux reste sous contrôle selon la VRT.",
+      "summary_simple": "Beaucoup de virus de l'hiver circulent déjà. Les autorités demandent de rester chez soi quand on est malade et d'éviter les urgences pour un simple rhume.",
+      "why": "Le code jaune déclenche des mesures de prévention dans les soins pour protéger les patients fragiles.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Code jaune activé aux cliniques universitaires Saint-Luc trois semaines plus tôt que l'an dernier ; port du masque près des patients fragiles.",
+          "source_id": "rtl",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Hausse des infections respiratoires mais pression sur le système de soins sous contrôle.",
+          "source_id": "vrt",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "rtl",
+          "outlet": "RTL info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/magazine/sante/fievre-toux-courbatures-les-infections-respiratoires-se-multiplient-plus-tot-que/2026-12-01/article/808422",
+          "published_at": "2026-12-01"
+        },
+        {
+          "outlet_id": "vrt",
+          "outlet": "VRT NWS",
+          "language": "nl",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/toename-van-luchtweginfecties-maar-druk-op-zorgsysteem-onder-co/",
+          "published_at": "2026-11-27"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "pacte-enseignants-flandre-demir",
+      "category": "education",
+      "region": "flandre",
+      "importance": "standard",
+      "title": "Flandre : un accord sur la carrière des enseignants serait proche, la nomination définitive maintenue",
+      "summary": "Selon De Tijd et De Morgen, la ministre flamande de l'Enseignement Zuhal Demir et les syndicats sont dans la dernière ligne droite d'un pacte sur la carrière enseignante. Le compromis prévoirait plus d'accompagnement des débutants, moins de charges administratives et plus de liberté pour les écoles, tout en maintenant la nomination définitive. Il pourrait être soumis au gouvernement flamand le 11 décembre.",
+      "summary_simple": "En Flandre, la ministre de l'Enseignement et les syndicats seraient près d'un accord sur le métier d'enseignant.",
+      "why": "Un tel accord sur la carrière enseignante est négocié depuis plusieurs législatures.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Le compromis maintient la nomination définitive et donne plus de liberté aux écoles.",
+          "source_id": "demorgen",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "De Tijd parle d'un pacte « historique » porté par la bonne entente entre Zuhal Demir et les syndicats.",
+          "source_id": "tijd",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "tijd",
+          "outlet": "De Tijd",
+          "language": "nl",
+          "url": "https://www.tijd.be/politiek-economie/belgie/vlaanderen/met-motor-demir-vakbonden-zet-historisch-onderwijspact-landing-in/10708000.html"
+        },
+        {
+          "outlet_id": "demorgen",
+          "outlet": "De Morgen",
+          "language": "nl",
+          "url": "https://www.demorgen.be/nieuws/na-jaren-onderhandelen-akkoord-over-lerarenberoep-in-zicht-meer-vrijheid-voor-scholen-vaste-benoeming-blijft~bd1f0b7eb/"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "ronquieres-festival-2027",
+      "category": "culture",
+      "region": "hainaut",
+      "importance": "standard",
+      "title": "Ronquières Festival 2027 : Pomme, Hoshi et Mosimann rejoignent l'affiche",
+      "summary": "Le Ronquières Festival, prévu du 6 au 8 août 2027 au Plan incliné, a annoncé cette semaine Pomme et Hoshi pour le dimanche 8 août, aux côtés de Bigflo & Oli. Mosimann y présentera un show électro inédit le vendredi 6 août.",
+      "summary_simple": "Le festival de Ronquières annonce trois nouveaux artistes pour l'été 2027.",
+      "why": "Ronquières est l'un des principaux festivals de musique en Wallonie.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Mosimann le vendredi 6 août ; Hoshi et Pomme le dimanche 8 août 2027.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Pomme rejoint Bigflo & Oli à l'affiche du dimanche.",
+          "source_id": "dhnet",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/mons-centre/2026/12/04/mosimann-et-hoshi-rejoignent-laffiche-du-ronquieres-festival-2027-SPZT4CAU3RGULHGSXGI55ZWK2I/",
+          "published_at": "2026-12-04"
         },
         {
           "outlet_id": "dhnet",
           "outlet": "La DH",
           "language": "fr",
-          "url": "https://www.dhnet.be/actu/belgique/2026/12/01/plus-de-50-000-dollars-lheure-de-vol-et-une-disponibilite-decevante-la-belgique-doit-elle-vraiment-acheter-onze-f-35-supplementaires-SNHEYKRFZVDCDLA4G2AEI3VG6Q/",
-          "published_at": "2026-12-01T14:21:40.447Z"
+          "url": "https://www.dhnet.be/regions/centre/2026/12/04/mosimann-prepare-un-show-inedit-pour-le-ronquieres-festival-hoshi-rejoint-pomme-a-laffiche-du-dimanche-ZCFXGYJPV5D6VHRPHY7XCSPE5Q/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "rtl",
+          "outlet": "RTL info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/magazine/culture/elle-avait-conquis-le-public-avec-les-failles-la-chanteuse-pomme-sera-au/2026-12-02/article/808492",
+          "published_at": "2026-12-02"
         }
       ],
       "image": null,
       "verification": "cross_checked",
-      "written_at": "2026-12-01T21:37:43+01:00"
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "contrats-energie-fixes-baisse",
+      "category": "energie",
+      "region": "federal",
+      "importance": "standard",
+      "title": "Électricité et gaz : les contrats fixes légèrement moins chers en décembre",
+      "summary": "Selon Testachats, les nouveaux contrats d'énergie à prix fixe baissent légèrement en décembre ; en Wallonie, -7 % pour l'électricité et -11 % pour le gaz par rapport à novembre. Ils restent toutefois plus chers que les contrats variables, selon la RTBF. Les associations conseillent de comparer les offres à l'échéance du contrat.",
+      "summary_simple": "Les contrats d'électricité et de gaz à prix fixe sont un peu moins chers ce mois-ci. Il vaut la peine de comparer avant de renouveler.",
+      "why": "Le prix de l'énergie reste un poste important pour les ménages, avec une inflation énergétique élevée.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "En Wallonie, les contrats fixes baissent de 7 % pour l'électricité et de 11 % pour le gaz par rapport à novembre.",
+          "source_id": "testachats",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Plusieurs baisses de prix au 1er décembre, mais les tarifs fixes restent élevés.",
+          "source_id": "rtbf",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "testachats",
+          "outlet": "Testachats",
+          "language": "fr",
+          "url": "https://www.test-achats.be/maison-energie/gaz-electricite-mazout-pellets/presse/contrats-denergie-fixes-legerement-en-baisse-en-decembre-2026"
+        },
+        {
+          "outlet_id": "rtbf",
+          "outlet": "RTBF",
+          "language": "fr",
+          "url": "https://www.rtbf.be/article/nouvelles-conditions-des-contrats-energie-au-1er-decembre-plusieurs-baisses-de-prix-mais-les-tarifs-fixes-restent-eleves-11823619"
+        },
+        {
+          "outlet_id": "rtl",
+          "outlet": "RTL info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/conso/le-prix-des-contrats-fixe-en-baisse-pour-lelectricite-et-le-gaz-est-ce-le-moment/2026-12-02/article/808587",
+          "published_at": "2026-12-02"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "non-marchand-manifestation-10-decembre",
+      "category": "syndicats",
+      "region": "bruxelles",
+      "importance": "standard",
+      "title": "Non-marchand : manifestation nationale en front commun le 10 décembre à Bruxelles",
+      "summary": "Les syndicats du non-marchand (social, santé, culture, entreprises de travail adapté) manifestent en front commun le jeudi 10 décembre à Bruxelles, avec un départ prévu à 10 h 30 de la gare du Nord selon Synova. Ils réclament des investissements immédiats, plus de personnel et des conditions de travail soutenables.",
+      "summary_simple": "Les travailleurs du social, de la santé et de la culture manifestent jeudi prochain à Bruxelles.",
+      "why": "Le secteur non marchand emploie des centaines de milliers de personnes financées en partie par les pouvoirs publics.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Manifestation nationale du non-marchand le 10 décembre ; départ à 10 h 30 de Bruxelles-Nord.",
+          "source_id": "synova",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "statement",
+          "text": "Front commun : « Investir, c'est maintenant ! »",
+          "source_id": "csc",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "synova",
+          "outlet": "SYNOVA — lois Clarinval",
+          "language": "fr",
+          "url": "https://www.synova.be/fr/actualites-et-informations/manifestation-nationale-non-marchand-10-decembre-2026"
+        },
+        {
+          "outlet_id": "csc",
+          "outlet": "CSC — recours contre les lois de flexibilisation",
+          "language": "fr",
+          "url": "https://www.lacsc.be/page-dactualites/2026/10/16/non-marchand---une-grande-manifestation-nationale-le-10-decembre-a-bruxelles",
+          "published_at": "2026-10-16"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
+    },
+    {
+      "id": "sandra-rowies-jumet-sanary",
+      "category": "police-justice",
+      "region": "hainaut",
+      "importance": "standard",
+      "title": "Disparue de Jumet : le corps retrouvé dans le Var est bien celui de Sandra Rowies",
+      "summary": "Le corps découvert mercredi 2 décembre dans un camion poubelle à Sanary-sur-Mer, dans le Var, est bien celui de Sandra Rowies, mère de famille de 39 ans disparue de Jumet depuis le 21 novembre. Selon RTL info, l'hypothèse d'une mort accidentelle liée au mécanisme du camion est sérieusement envisagée par les enquêteurs.",
+      "summary_simple": "Une Carolorégienne disparue a été retrouvée morte dans le sud de la France. Les enquêteurs pensent surtout à un accident.",
+      "why": "Les circonstances de la mort de cette Belge restent à établir par l'enquête française.",
+      "tags": [
+        {
+          "kind": "fact",
+          "text": "Sandra Rowies, 39 ans, avait disparu de Jumet le 21 novembre ; son corps a été identifié à Sanary-sur-Mer.",
+          "source_id": "lavenir",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        },
+        {
+          "kind": "fact",
+          "text": "Une hypothèse accidentelle est « sérieusement envisagée » pour la cause de la mort.",
+          "source_id": "rtl",
+          "verified_at": "2026-12-05T07:30:00+01:00"
+        }
+      ],
+      "covering_sources": [
+        {
+          "outlet_id": "lavenir",
+          "outlet": "L'Avenir",
+          "language": "fr",
+          "url": "https://www.lavenir.net/regions/charleroi/charleroi/2026/12/04/le-corps-retrouve-dans-le-sud-de-la-france-est-bien-celui-de-sandra-rowies-jeune-maman-carolo-de-39-ans-disparue-depuis-2-semaines-XOV3CKB42VAZBKZB6UIQWZ2MTE/",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "rtl",
+          "outlet": "RTL info",
+          "language": "fr",
+          "url": "https://www.rtl.be/actu/regions/hainaut/belge-retrouvee-dans-un-camion-poubelle-en-france-une-hypothese-serieusement/2026-12-04/article/808813",
+          "published_at": "2026-12-04"
+        },
+        {
+          "outlet_id": "sudinfo",
+          "outlet": "Sudinfo",
+          "language": "fr",
+          "url": "https://www.sudinfo.be/id1235446/article/2026-12-04/le-corps-de-sandra-rowies-de-jumet-retrouve-dans-un-camion-poubelle-en-france",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "image": null,
+      "verification": "cross_checked",
+      "written_at": "2026-12-05T07:08:16+01:00"
     },
     {
       "id": "defense-banque-dsrb-belgique",
@@ -2396,41 +3278,6 @@
       "written_at": "2026-12-01T21:37:43+01:00"
     },
     {
-      "id": "journee-mondiale-sida-idees-recues",
-      "category": "sante",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Journée mondiale de lutte contre le sida : plusieurs idées reçues sur le VIH restent tenaces",
-      "summary": "À l'occasion de la Journée mondiale du 1er décembre, VRT NWS rappelle que le VIH ne touche pas que les hommes homosexuels : en 2025, 53 % des personnes vivant avec le VIH dans le monde étaient des femmes ou des filles. Aucun vaccin préventif n'est approuvé, notamment parce que le virus change constamment. Le sida a causé plus de 40 millions de décès en plus de 40 ans. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "Le VIH peut toucher tout le monde. Il n'existe pas encore de vaccin. Le 1er décembre est la journée mondiale contre le sida.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "En 2025, 53 % des personnes vivant avec le VIH dans le monde étaient des femmes ou des filles.",
-          "source_id": "vrt",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "Aucun vaccin préventif contre le VIH n'est approuvé.",
-          "source_id": "vrt",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "vrt",
-          "outlet": "VRT NWS",
-          "language": "nl",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/factcheck-hiv-is-geen-homoziekte-of-doodvonnis-maar-waarom-bl/",
-          "published_at": "2026-12-01T05:29:10+01:00"
-        }
-      ],
-      "image": null,
-      "verification": "single_source",
-      "written_at": "2026-12-01T21:37:43+01:00"
-    },
-    {
       "id": "geraardsbergen-urgences",
       "category": "sante",
       "region": "flandre-orientale",
@@ -2494,63 +3341,6 @@
           "language": "nl",
           "url": "https://www.nuus.be/2026/11/24/departement-zorg-spreekt-azorg-tegen-sluiting-gespecialiseerde-spoed-nog-niet-definitief-beslist/",
           "published_at": "2026-11-24T18:52:17+01:00"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked",
-      "written_at": "2026-12-01T21:37:43+01:00"
-    },
-    {
-      "id": "namur-hotel-de-ville-incendie",
-      "category": "regions",
-      "region": "namur",
-      "importance": "important",
-      "title": "Incendie de l'hôtel de ville de Namur : pas de guichet d'urgence ce mardi, le bâtiment reste inaccessible",
-      "summary": "Aucun guichet temporaire n'a pu ouvrir ce mardi malgré le travail des équipes communales après l'incendie de l'hôtel de ville de Namur. La Ville espère organiser un accueil dans les prochains jours, probablement au centre sportif Tabora, à condition de disposer d'un système informatique opérationnel. Le bâtiment reste inaccessible dans l'attente d'un rapport de stabilité ; l'enquête sur les causes se poursuit.",
-      "summary_simple": "L'hôtel de ville de Namur a brûlé. Les habitants ne peuvent pas encore faire leurs démarches sur place. Un guichet provisoire est prévu dans les prochains jours.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Guichet temporaire envisagé au centre sportif Tabora, sous réserve d'un système informatique fonctionnel.",
-          "source_id": "rtbf",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "rtbf",
-          "outlet": "RTBF",
-          "language": "fr",
-          "url": "https://www.rtbf.be/article/incendie-de-l-hotel-de-ville-de-namur-il-n-y-aura-pas-d-ouverture-d-un-service-d-urgence-aux-citoyens-ce-mardi-11823362",
-          "published_at": "2026-11-30T15:21:17+01:00"
-        },
-        {
-          "outlet_id": "7sur7",
-          "outlet": "7sur7",
-          "language": "fr",
-          "url": "https://www.7sur7.be/belgique/incendie-de-lhotel-de-ville-de-namur-des-guichets-temporaires-installes-dans-la-semaine-au-hall-sportif-tabora~a02dd94a0/",
-          "published_at": "2026-11-30T18:41:00Z"
-        },
-        {
-          "outlet_id": "lalibre",
-          "outlet": "La Libre",
-          "language": "fr",
-          "url": "https://www.lalibre.be/regions/namur/2026/11/30/incendie-de-lhotel-de-ville-de-namur-les-pompiers-poursuivent-leur-veille-en-attendant-le-rapport-de-stabilite-du-batiment-YWCXJBCQMBG4VF2XTIWT5N4KZI/",
-          "published_at": "2026-11-30T16:59:29.816Z"
-        },
-        {
-          "outlet_id": "vrt",
-          "outlet": "VRT NWS",
-          "language": "nl",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/namen-tijdelijke-loketten-stadhuis/",
-          "published_at": "2026-11-30T21:01:13+01:00"
-        },
-        {
-          "outlet_id": "vrtde",
-          "outlet": "VRT NWS (Deutsch)",
-          "language": "de",
-          "url": "https://www.vrt.be/vrtnws/de/2026/11/30/schwerer-brand-im-rathaus-der-wallonischen-regionalhauptstadt-na/",
-          "published_at": "2026-11-30T09:57:04+01:00"
         }
       ],
       "image": null,
@@ -3028,56 +3818,6 @@
       "written_at": "2026-12-01T21:37:43+01:00"
     },
     {
-      "id": "debris-spatiaux-alerte-levee",
-      "category": "societe",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Débris de lanceur spatial : l'alerte est levée, rien n'est tombé en Belgique",
-      "summary": "La Politique scientifique fédérale (Belspo) a levé mardi matin l'alerte concernant la retombée possible de débris d'un lanceur spatial, dont la zone d'impact prévue par le système européen EU SST incluait la Belgique avec une probabilité très faible. Aucun débris n'est tombé sur le territoire. Le lieu de retombée n'est pas confirmé officiellement : la RTBF évoque l'Atlantique comme piste la plus probable.",
-      "summary_simple": "Des morceaux de fusée devaient retomber sur Terre. La Belgique était dans la zone possible. Rien n'est tombé chez nous.",
-      "summary_detailed": "Lundi soir vers 19 h 30, plusieurs personnes en Flandre ont observé dans le ciel un objet très lumineux à traînée verte, que des astronomes amateurs ont rapproché d'un débris de satellite ou de fusée, sans confirmation (La DH). Le lieu exact de la rentrée atmosphérique n'avait pas été communiqué par Belspo mardi matin.",
-      "tags": [
-        {
-          "kind": "statement",
-          "text": "Belspo : « Aucun débris n'est tombé à l'intérieur de nos frontières ».",
-          "source_id": "rtbf",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "Phénomène lumineux à traînée verte observé lundi vers 19 h 30 en Flandre.",
-          "source_id": "dhnet",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "rtbf",
-          "outlet": "RTBF",
-          "language": "fr",
-          "url": "https://www.rtbf.be/article/alerte-levee-les-debris-d-une-fusee-spatiale-ne-sont-pas-tombes-sur-le-territoire-belge-11823394",
-          "published_at": "2026-11-30T16:57:09+01:00"
-        },
-        {
-          "outlet_id": "dhnet",
-          "outlet": "La DH",
-          "language": "fr",
-          "url": "https://www.dhnet.be/actu/belgique/2026/11/30/une-trainee-verte-tres-vive-des-debris-spatiaux-visibles-dans-le-ciel-belge-ce-lundi-soir-V2OLVVEARJCVJOVC7JU2PKFRAA/",
-          "published_at": "2026-11-30T21:02:38.087Z"
-        },
-        {
-          "outlet_id": "7sur7",
-          "outlet": "7sur7",
-          "language": "fr",
-          "url": "https://www.7sur7.be/sciences/les-debris-de-la-fusee-chinoise-se-sont-probablement-consumes-au-dessus-de-la-russie~abf56622/",
-          "published_at": "2026-12-01T06:46:00Z"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked",
-      "written_at": "2026-12-01T21:37:43+01:00"
-    },
-    {
       "id": "net-brussel-arnaque-voeux",
       "category": "societe",
       "region": "bruxelles",
@@ -3185,49 +3925,6 @@
           "language": "nl",
           "url": "https://www.bruzz.be/select/expo/bijna-100000-bezoekers-voor-kanal-brussel-tijdens-openingsweek-2026-11-30",
           "published_at": "2026-11-30T05:21:17Z"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked",
-      "written_at": "2026-12-01T21:37:43+01:00"
-    },
-    {
-      "id": "blazy-fashion-awards",
-      "category": "culture",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Le créateur franco-belge Matthieu Blazy (Chanel) sacré designer de l'année aux Fashion Awards",
-      "summary": "Le créateur franco-belge Matthieu Blazy, directeur artistique de Chanel depuis deux ans, a reçu lundi soir à Londres le prix de designer de l'année aux Fashion Awards, des mains de la chanteuse Olivia Dean et de l'actrice Tilda Swinton. Il est le quatrième directeur artistique officiel de la maison.",
-      "summary_simple": "Matthieu Blazy, créateur de mode franco-belge, a reçu un grand prix à Londres. Il dirige la création chez Chanel.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Prix de designer de l'année aux Fashion Awards, Londres, 30 novembre 2026.",
-          "source_id": "vrt",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "vrt",
-          "outlet": "VRT NWS",
-          "language": "nl",
-          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/frans-belgische-matthieu-blazy-chanel-wint-fashion-award/",
-          "published_at": "2026-11-30T22:58:37+01:00"
-        },
-        {
-          "outlet_id": "bof",
-          "outlet": "The Business of Fashion",
-          "language": "en",
-          "url": "https://www.businessoffashion.com/news/creative-class/matthieu-blazy-takes-home-top-prize-at-bfcs-fashion-awards-2026/",
-          "published_at": "2026-11-30T23:22:53.692Z"
-        },
-        {
-          "outlet_id": "fashionunited",
-          "outlet": "FashionUnited",
-          "language": "en",
-          "url": "https://fashionunited.com/news/culture/chanels-matthieu-blazy-named-designer-of-the-year-at-the-fashion-awards-2026/2026120176023",
-          "published_at": "2026-12-01T08:20:30.764649Z"
         }
       ],
       "image": null,
@@ -3539,42 +4236,6 @@
       "written_at": "2026-12-01T21:37:43+01:00"
     },
     {
-      "id": "u17-belgique-italie",
-      "category": "sport",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Coupe du monde U17 : la Belgique bat l'Arabie saoudite 2-0 et affrontera l'Italie en huitièmes",
-      "summary": "Les Diablotins de Sven Vermant se sont imposés 2-0 face à l'Arabie saoudite lundi en seizièmes de finale de la Coupe du monde des moins de 17 ans, grâce à Jelle Driessen (34e) et Xander Dierckx (57e). Jeudi, ils affronteront l'Italie, qui les avait battus aux tirs au but en finale de l'Euro en juin.",
-      "summary_simple": "Les jeunes footballeurs belges ont gagné 2-0. Jeudi, ils jouent contre l'Italie.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Belgique - Arabie saoudite : 2-0 (Driessen 34e, Dierckx 57e).",
-          "source_id": "rtbf",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "rtbf",
-          "outlet": "RTBF",
-          "language": "fr",
-          "url": "https://www.rtbf.be/article/coupe-du-monde-u17-la-belgique-ecarte-l-arabie-saoudite-et-retrouvera-l-italie-en-1-8es-11823389",
-          "published_at": "2026-11-30T16:21:38+01:00"
-        },
-        {
-          "outlet_id": "dhnet",
-          "outlet": "La DH",
-          "language": "fr",
-          "url": "https://www.dhnet.be/sports/football/diablesrouges/2026/11/30/arabie-rime-bien-avec-italie-pour-la-belgique-a-la-coupe-du-monde-u17-ce-sera-une-motivation-en-plus-OEKHOV4JDZGPPJFLZICZIKS7HQ/",
-          "published_at": "2026-11-30T17:57:21.459Z"
-        }
-      ],
-      "image": null,
-      "verification": "cross_checked",
-      "written_at": "2026-12-01T21:37:43+01:00"
-    },
-    {
       "id": "natation-vanotterdijk-mondiaux",
       "category": "sport",
       "region": "federal",
@@ -3869,42 +4530,6 @@
       ],
       "image": null,
       "verification": "cross_checked",
-      "written_at": "2026-12-01T21:37:43+01:00"
-    },
-    {
-      "id": "bourses-mondiales-optimisme",
-      "category": "bourse",
-      "region": "federal",
-      "importance": "standard",
-      "title": "Les Bourses européennes et asiatiques entament la semaine en hausse après un mois de novembre agité",
-      "summary": "Les Bourses européennes ont ouvert la semaine en hausse lundi, après un mois de novembre marqué par des craintes de bulle autour de l'intelligence artificielle. Dans les premiers échanges, Paris gagnait 0,49 %, Francfort 0,40 % et Londres 0,30 %, tandis qu'à Bruxelles le BEL 20 repassait au-dessus de 6.000 points. Les places asiatiques progressaient aussi, portées par les valeurs des semi-conducteurs. (Information non recoupée : une seule source disponible.)",
-      "summary_simple": "Les marchés boursiers ont repris des couleurs lundi en Europe et en Asie, après un mois de novembre difficile.",
-      "summary_detailed": "À Tokyo, le Nikkei gagnait 1,28 % et à Séoul le Kospi 3,50 %. Les investisseurs surveillent cette semaine les chiffres de l'emploi américain, qui peuvent peser sur les prochaines décisions de la Réserve fédérale, ainsi que l'audition du patron de Nvidia, Jensen Huang, devant une commission du Congrès américain.",
-      "tags": [
-        {
-          "kind": "fact",
-          "text": "Ouverture lundi : Paris +0,49 %, Francfort +0,40 %, Londres +0,30 %.",
-          "source_id": "lalibre",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        },
-        {
-          "kind": "fact",
-          "text": "Nikkei +1,28 %, Kospi +3,50 %.",
-          "source_id": "lalibre",
-          "verified_at": "2026-12-01T12:00:00+01:00"
-        }
-      ],
-      "covering_sources": [
-        {
-          "outlet_id": "lalibre",
-          "outlet": "La Libre",
-          "language": "fr",
-          "url": "https://www.lalibre.be/economie/placements/2026/11/30/un-vent-doptimisme-souffle-a-nouveau-sur-les-bourses-mondiales-R2P753ZGHVGTXC76G72KTI7BPA/",
-          "published_at": "2026-11-30T08:39:08.273Z"
-        }
-      ],
-      "image": null,
-      "verification": "single_source",
       "written_at": "2026-12-01T21:37:43+01:00"
     },
     {
@@ -5830,18 +6455,6 @@
       "source_url": "https://stooq.com/q/d/?s=%5Ebel20",
       "series": [
         {
-          "period": "2026-11-23",
-          "value": 5887.79
-        },
-        {
-          "period": "2026-11-24",
-          "value": 5884.12
-        },
-        {
-          "period": "2026-11-25",
-          "value": 5837.71
-        },
-        {
           "period": "2026-11-26",
           "value": 5929.44
         },
@@ -5852,6 +6465,22 @@
         {
           "period": "2026-11-30",
           "value": 6005.0
+        },
+        {
+          "period": "2026-12-01",
+          "value": 6057.65
+        },
+        {
+          "period": "2026-12-02",
+          "value": 6223.8
+        },
+        {
+          "period": "2026-12-03",
+          "value": 6253.61
+        },
+        {
+          "period": "2026-12-04",
+          "value": 6291.42
         }
       ]
     },
@@ -5860,7 +6489,7 @@
       "title": "Diesel B7 — prix maximum officiel",
       "unit": "€/litre",
       "source": "SPF Économie via L'Avenir",
-      "source_url": "https://www.lavenir.net/actu/conso/2026/12/01/bonne-nouvelle-a-la-pompe-le-prix-du-diesel-en-baisse-de-4-centimes-ce-mercredi-le-mazout-egalement-moins-cher-infographies-HWUUXLPC7RF4XAPGNRQMV7VSQY/",
+      "source_url": "https://www.lavenir.net/actu/conso/2026/12/03/le-prix-du-mazout-redescend-le-diesel-repart-a-la-hausse-a-la-pompe-voici-les-nouveaux-tarifs-en-belgique-infographies-XXMK32VLKJFERKQGHB7PXHYXDY/",
       "series": [
         {
           "period": "avant 2 déc.",
@@ -5869,6 +6498,10 @@
         {
           "period": "2026-12-02",
           "value": 2.201
+        },
+        {
+          "period": "2026-12-04",
+          "value": 2.223
         }
       ]
     },
@@ -6065,16 +6698,16 @@
     "recap": {
       "period": {
         "start": "2026-11-30",
-        "end": "2026-12-01"
+        "end": "2026-12-04"
       },
-      "title": "Marchés au mardi 1er décembre 2026, soir",
-      "summary": "Le BEL 20 a clôturé mardi à 6.057,65 points (+0,88 %), juste sous son record du 10 novembre, porté par Elia (+5,59 %) après une augmentation de capital de 1,625 milliard d'euros. Le rendement de l'OLO à dix ans est monté à 4,327 %. Le taux de dépôt de la BCE reste à 2,50 % avant la décision du 17 décembre.",
+      "title": "Marchés de la semaine au vendredi 4 décembre 2026",
+      "summary": "Le BEL 20 a terminé la semaine sur un record, à 6.291,42 points le vendredi 4 décembre (+0,60 %), contre 6.005 points le 30 novembre. Elia, UCB et Lotus Bakeries ont mené la séance de vendredi. Le taux de dépôt de la BCE reste à 2,50 % avant la décision du 17 décembre.",
       "highlights": [
         {
           "instrument_id": "bel20",
           "label": "BEL 20",
-          "change_pct": 0.88,
-          "note": "Clôture du 1er décembre à 6.057,65 points ; Elia +5,59 % à 139,90 euros (La Libre)."
+          "change_pct": 0.6,
+          "note": "Clôture du 4 décembre à 6.291,42 points, record ; Elia +3,47 %, UCB +2,44 % (Investing.com)."
         },
         {
           "instrument_id": "btc",
@@ -6091,21 +6724,21 @@
         "symbol": "^BFX",
         "name": "BEL 20",
         "currency": "EUR",
-        "price": 6057.65,
-        "change_24h": 0.88,
-        "change_7d": 2.95,
+        "price": 6291.42,
+        "change_24h": 0.6,
+        "change_7d": 4.98,
         "change_1y": null,
         "change_unit": "percent",
         "sparkline": [
-          5884.12,
-          5837.71,
-          5929.44,
           5992.96,
           6005.0,
-          6057.65
+          6057.65,
+          6223.8,
+          6253.61,
+          6291.42
         ],
-        "as_of": "2026-12-01T17:55:33Z",
-        "source": "La Libre (dépêche Belga, clôture du 1er décembre) ; points précédents : Stooq / Euronext Brussels (24 au 30 novembre)"
+        "as_of": "2026-12-04T17:05:00Z",
+        "source": "Stooq / Euronext Brussels (clôtures du 27 novembre au 4 décembre) ; heure de clôture : Sharecast (17:05 GMT)"
       },
       {
         "id": "btc",
@@ -6169,8 +6802,8 @@
       "date": "2026-12-02",
       "kind": "vote",
       "title": "Chambre : examen de l'achat de onze F-35 supplémentaires",
-      "summary": "La commission des achats militaires de la Chambre examine l'achat de onze F-35A supplémentaires ; l'Inspection des finances a émis des réserves.",
-      "related_id": "f35-inspection-finances",
+      "summary": "La commission des achats et des ventes militaires a rendu un avis positif, majorité contre opposition, sur l'achat de onze F-35A supplémentaires ; le dossier passe au Conseil des ministres.",
+      "related_id": "f35-avis-positif-commission",
       "sources": [
         {
           "label": "Business AM",
@@ -6191,8 +6824,8 @@
       "date": "2026-12-02",
       "kind": "budget",
       "title": "Comité de monitoring et nouvelle réunion des présidents de la majorité",
-      "summary": "Le Comité de monitoring actualise les chiffres budgétaires ; Bart De Wever réunit les présidents de la majorité. Mardi, la présence de Conner Rousseau (Vooruit) n'était plus exclue.",
-      "related_id": "vooruit-absent-mercredi",
+      "summary": "Le Comité de monitoring chiffre l'écart à combler à 8,4 milliards d'euros en 2029 ; la réunion des présidents du 3 décembre aboutit à l'annonce d'un conclave budgétaire.",
+      "related_id": "comite-monitoring-8-4-milliards",
       "sources": [
         {
           "label": "Sudinfo",
@@ -6209,20 +6842,6 @@
         {
           "label": "BRUZZ",
           "url": "https://www.bruzz.be/actua/politiek/rousseau-overweegt-om-toch-naar-vergadering-met-arizona-partijen-af-te-zakken-2026-12-01"
-        }
-      ]
-    },
-    {
-      "id": "agenda-u17-italie",
-      "date": "2026-12-03",
-      "kind": "meeting",
-      "title": "Coupe du monde U17 : huitième de finale Belgique - Italie",
-      "summary": "Les Diablotins affrontent l'Italie, qui les avait battus en finale de l'Euro U17.",
-      "related_id": "u17-belgique-italie",
-      "sources": [
-        {
-          "label": "RTBF",
-          "url": "https://www.rtbf.be/article/coupe-du-monde-u17-la-belgique-ecarte-l-arabie-saoudite-et-retrouvera-l-italie-en-1-8es-11823389"
         }
       ]
     },
@@ -6269,6 +6888,20 @@
       ]
     },
     {
+      "id": "agenda-fwb-enseignement-7-decembre",
+      "date": "2026-12-07",
+      "kind": "meeting",
+      "title": "Enseignement francophone : nouvelle rencontre entre syndicats et gouvernement de la FWB",
+      "summary": "Les syndicats enseignants et le gouvernement de la Fédération Wallonie-Bruxelles se revoient ; le préavis du SLFP court jusqu'au 18 décembre.",
+      "related_id": "enseignement-fwb-concertation",
+      "sources": [
+        {
+          "label": "RTBF, 10 novembre 2026",
+          "url": "https://www.rtbf.be/article/federation-wallonie-bruxelles-reprise-du-dialogue-social-entre-les-syndicats-des-enseignants-et-le-gouvernement-11813486"
+        }
+      ]
+    },
+    {
       "id": "agenda-action-arret-8-decembre",
       "date": "2026-12-08",
       "kind": "strike",
@@ -6311,6 +6944,20 @@
       ]
     },
     {
+      "id": "agenda-non-marchand-10-decembre",
+      "date": "2026-12-10",
+      "kind": "strike",
+      "title": "Manifestation nationale du non-marchand à Bruxelles",
+      "summary": "Manifestation en front commun des secteurs social, santé, culture et entreprises de travail adapté ; départ à 10 h 30 de Bruxelles-Nord.",
+      "related_id": "non-marchand-manifestation-10-decembre",
+      "sources": [
+        {
+          "label": "Synova",
+          "url": "https://www.synova.be/fr/actualites-et-informations/manifestation-nationale-non-marchand-10-decembre-2026"
+        }
+      ]
+    },
+    {
       "id": "agenda-ecaussinnes-eoliennes-avis",
       "date": "2026-12-11",
       "kind": "meeting",
@@ -6321,6 +6968,20 @@
         {
           "label": "La DH",
           "url": "https://www.dhnet.be/regions/centre/2026/12/01/deux-geantes-de-200-metres-dans-le-paysage-decaussinnes-aspiravi-devoile-son-projet-eolien-B7XNCBH4IRA6FMXXZHZ55MTRRY/"
+        }
+      ]
+    },
+    {
+      "id": "agenda-pacte-enseignants-flandre",
+      "date": "2026-12-11",
+      "kind": "meeting",
+      "title": "Flandre : le pacte sur la carrière enseignante pourrait être soumis au gouvernement",
+      "summary": "Selon la presse flamande, Zuhal Demir souhaite présenter le compromis au gouvernement flamand le 11 décembre.",
+      "related_id": "pacte-enseignants-flandre-demir",
+      "sources": [
+        {
+          "label": "De Tijd",
+          "url": "https://www.tijd.be/politiek-economie/belgie/vlaanderen/met-motor-demir-vakbonden-zet-historisch-onderwijspact-landing-in/10708000.html"
         }
       ]
     },
@@ -6514,14 +7175,14 @@
     {
       "id": "diesel-max",
       "label": "Diesel B7, prix maximum",
-      "value": 2.201,
+      "value": 2.223,
       "unit": "€/l",
-      "previous": 2.241,
-      "change": -0.04,
+      "previous": 2.201,
+      "change": 0.022,
       "sense": "neutral",
-      "released_on": "2026-12-01",
+      "released_on": "2026-12-03",
       "source": "SPF Économie via L'Avenir",
-      "source_url": "https://www.lavenir.net/actu/conso/2026/12/01/bonne-nouvelle-a-la-pompe-le-prix-du-diesel-en-baisse-de-4-centimes-ce-mercredi-le-mazout-egalement-moins-cher-infographies-HWUUXLPC7RF4XAPGNRQMV7VSQY/"
+      "source_url": "https://www.lavenir.net/actu/conso/2026/12/03/le-prix-du-mazout-redescend-le-diesel-repart-a-la-hausse-a-la-pompe-voici-les-nouveaux-tarifs-en-belgique-infographies-XXMK32VLKJFERKQGHB7PXHYXDY/"
     },
     {
       "id": "ipch-belgique-flash",
